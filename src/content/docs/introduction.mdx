@@ -21,13 +21,19 @@ against Alpine Linux 3.24. Everything here describes what that baseline does tod
 - **A Wayland desktop** on the [labwc](https://labwc.github.io/) compositor with the
   `uflinux-desktop` shell — a taskbar written in plain GTK4 and maintained in the
   distribution repository, shipped with a matching dark theme.
-- **UFLinux Settings**, a GTK4 application covering network, sound, power, displays,
-  Bluetooth, WireGuard VPN, wallpaper and About, with a quick-settings flyout on the taskbar.
+- **UFLinux Settings**, a GTK4 application with thirteen pages covering network, displays,
+  sound, power, performance, default applications, date and time, appearance, screen
+  capture, remote desktop, printing, NVIDIA graphics and About, with a quick-settings
+  flyout on the taskbar.
 - **A resident taskbar** with a Start menu, a launcher, pinned favourites, window
   previews on hover, and a clock that opens a calendar and notification centre.
 - **Alpine packages** from the matching stable `main` and `community` branches, plus a
   signed UFLinux repository with the custom packages and a smaller apps repository.
-- **Four CPU architectures** of ISO images, and separate disk images for a few boards.
+- **Kernels built by the project** — its own flavours for x86_64, aarch64 and every board
+  image, with cryptographically signed modules and a documented CPU-mitigation policy. See
+  [Kernel and system tuning](../reference/kernel/).
+- **Four CPU architectures** of ISO images, and six separate disk images for boards and
+  virtual machines.
 - **Small footprint.** The installed desktop is measured and accepted at 512 MiB of
   RAM with one display and no swap.
 
