@@ -50,7 +50,7 @@ a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid
 .uf-language-switcher summary .uf-icon { flex: 0 0 14px; width: 14px; min-width: 14px; font-size: .875rem; }
 .uf-language-switcher summary .uf-icon-chevron-down { font-size: .7rem; }
 .uf-language-switcher details div { position: absolute; z-index: 2; right: 0; top: 100%; width: 112px; padding: 4px; border: 1px solid #3a3a3a; border-radius: 7px; background: #242424; }
-.uf-language-switcher details a { display: block; padding: 8px; border-radius: 4px; text-decoration: none; }
+.uf-language-switcher details a { display: block; padding: 8px; border-radius: 4px; text-decoration: none; color: inherit; }
 .uf-language-switcher details a:hover, .uf-language-switcher [aria-current] { background: #303030; color: #fff; }
 /* The header menu serves both languages on small screens, so the drawer keeps only its icons. */
 .sidebar-pane starlight-lang-select { display: none; }
