@@ -23,7 +23,8 @@ doas apk upgrade
 https://repo.uflinux.org/apk/v3.24/uflinux
 ```
 
-Vedle toho úložiště aplikací publikuje `uflinux-files`, správce souborů na ploše:
+Vedle toho úložiště aplikací publikuje osmnáct balíčků: `uflinux-files`, správce souborů na
+ploše, patnáct aplikací `*craft` na produktivitu a média, Mission Center a HardInfo2:
 
 ```text
 https://apps-repo.uflinux.org/apk/v3.24/uflinux-apps
@@ -32,6 +33,14 @@ https://apps-repo.uflinux.org/apk/v3.24/uflinux-apps
 Úložiště aplikací poskytuje balíčky pro každou podporovanou architekturu. Balíček
 `uflinux-release` nakonfiguruje úložiště a nainstaluje jeho podpisový klíč
 `uflinux3.ec384.pub`.
+
+Na architekturách, které mají flavour jádra UFLinux, nese `/etc/apk/repositories` ještě jeden
+řádek: index balíčků jádra pro danou architekturu,
+`https://repo.uflinux.org/apk/v3.24/uflinux/<arch>/Packages.adb`. Tyto balíčky se sestavují v
+[`UFlinux-project/kernel`](https://github.com/UFlinux-project/kernel) a publikují s jeho
+vydáními, nikoli v buildu distribuce, takže aktualizace jádra přijde do systému přes
+`apk upgrade` jako každý jiný balíček, ověřená proti samostatnému klíči
+`uflinux-kernel.ec.pem.pub`. Viz [Kernel a ladění systému](./reference/kernel.md).
 
 ## Používání podporované kombinace
 
@@ -52,6 +61,8 @@ který jste změnili.
 | `/etc/xdg` | Výchozí nastavení zabalené plochy |
 | `~/.config/labwc/` | Osobní přepisy kompozitoru |
 | `~/.config/uflinux/` | UFLinux Nastavení, hlavní panel a předvolby nabídky Start |
+| `/etc/uflinux/boot.conf` | Politika workarounds na zranitelnosti CPU, kterou čte boot menu |
+| `/etc/uflinux/rds.json` | Konfigurace Remote Desktop Services |
 | `/etc/tlp.d/` | Výkonový profil drop-ins |
 | `/etc/uflinux/power.json` | Fyzická zásada power-button (root-owned) |
 

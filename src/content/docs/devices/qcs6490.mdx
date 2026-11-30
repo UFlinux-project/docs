@@ -18,51 +18,57 @@ labelled experimental is specific and worth understanding before you flash one.
 | Board id | `qcs6490` |
 | Boards | Arrow Dragon Q6A and similar QCS6490 boards |
 | Architecture | aarch64 |
-| Kernel | Nura `linux-postmarketos-qcom-sc7280` |
-| Boot | Board UEFI + `systemd-boot` |
+| Kernel | UFLinux `dragon-q6a` flavour |
+| Boot | Board UEFI + GRUB built for this firmware |
 | Root filesystem | f2fs, label `UFLINUX_ROOT` |
 | Size | 6144 MiB uncompressed |
 | Status | Experimental |
 
-## Why the kernel is not Alpine's
+## Why the kernel is board-specific
 
 Some QCS6490 boards have no firmware-provided device tree, and Alpine's `linux-lts` is
 neither configured nor patched for the platform's display — so HDMI stays black. That was
-observed on real hardware: the board's firmware reached `systemd-boot` and the entry
-loaded, but nothing appeared on the screen.
+observed on real hardware: the board's firmware reached the bootloader and the entry loaded,
+but nothing appeared on the screen.
 
-The image therefore runs the mainline kernel from **Nura**, the postmarketOS distribution.
-It ships the Qualcomm drivers built in, the board device trees under `/boot/dtbs`, and a
-`linux.efi` zboot image that `systemd-boot` loads directly.
+The image therefore runs its own kernel **flavour**, built in the UFLinux kernel repository
+from the board vendor's tree with the Qualcomm drivers it needs and the Dragon Q6A device
+trees. Its initramfs is `gzip`-compressed rather than Zstandard, because that is what this
+board's firmware will read, and it carries the Qualcomm firmware blobs the GPU and display
+need before the root filesystem exists.
 
-Nura's `dtbloader` EFI driver is also carried in `EFI/systemd/drivers`. It installs a board
-device tree before `systemd-boot` runs, which covers boards whose firmware provides none.
+The bootloader is a GRUB built for this board rather than the packaged one: the firmware needs
+a fixup that the packaged build does not carry, so the build compiles GRUB with a small patch
+and writes a standalone image to `EFI/BOOT/BOOTAA64.EFI`. Its embedded configuration loads the
+`dtbloader` driver from `EFI/uflinux/dtbloader.efi` first, which installs a board device tree
+before the menu runs — covering boards whose firmware provides none — and only then reads
+`boot/grub/grub.cfg`.
 
 ## What Nura is — and is not — used for
 
-Nura is used **only** as an extra aarch64 package source pinned to a specific branch, and
-only for that kernel and driver. The index itself is not pinned — postmarketOS rebuilds a
-release branch's index regularly — so the branch is the pin. Bootloaders and every other
-driver come from Alpine, and no Nura `device-*` package is ever installed.
+Nura, the postmarketOS distribution, is now used **only** for that `dtbloader` EFI driver: an
+extra aarch64 package source pinned to a specific branch, fetched and unpacked rather than
+installed. The index itself is not pinned — postmarketOS rebuilds a release branch's index
+regularly — so the branch is the pin. The kernel, the bootloader and every other driver come
+from UFLinux and Alpine, and no Nura `device-*` package is ever installed.
 
-Both packages are *fetched and unpacked* rather than installed. Nura ships its own
+That driver is *fetched and unpacked* rather than installed. Nura ships its own
 `mkinitfs` replacement that conflicts with Alpine's, and apk solves against everything in
 `/etc/apk/repositories` — with both visible, apk refuses to select any package set that
-pulls in a kernel. So the files are unpacked at their package paths and become ordinary
-rootfs content, with no Nura entry in the installed database.
+pulls in a kernel. So the file is unpacked at its package path and becomes ordinary rootfs
+content, with no Nura entry in the installed database.
 
-Two consequences you should know about:
+Two consequences follow:
 
-- Because the kernel is unpacked, no `update-kernel` hook runs. The image profile assembles
-  the boot files by hand and generates the initramfs with Alpine's `mkinitfs` against the
-  unpacked `/lib/modules` tree — postmarketOS is a merged-usr distribution and unpacks its
-  modules under `/usr/lib/modules`, so the profile links `/lib/modules` there.
-- Unpacked packages get no triggers and **cannot be upgraded with `apk`**. To move the
-  kernel forward, flash a newer image.
+- An unpacked package gets no triggers and **cannot be upgraded with `apk`**. It is a
+  firmware blob, so that costs little; it is replaced by flashing a newer image.
+- The kernel, by contrast, is an ordinary installed package: `update-kernel` and Alpine's
+  `mkinitfs` manage its boot files, and a kernel update reaches the board the same way it
+  reaches a PC.
 
 ## Early-boot details specific to this board
 
-- **The initramfs must be gzip-compressed.** The inspected Nura `7.0.8-r0` kernel enables
+- **The initramfs must be gzip-compressed.** The vendor kernel this board boots enables
   `CONFIG_RD_GZIP` but disables `CONFIG_RD_ZSTD`, so the ISO's Zstandard setting would stop
   the kernel from unpacking the early userspace. `qcs6490` therefore sets
   `initramfs_compression: gzip` in `config/devices.json`; other boards default to
@@ -82,11 +88,12 @@ Two consequences you should know about:
   accelerated graphical session still needs hardware verification. The reconstructed
   initramfs was inspected and all four early firmware files were present and intact, but
   that is archive-level evidence, not a board test.
-- **The module index is regenerated after the kernel is unpacked.** The profile always runs
-  `depmod -a` on it: the inspected Nura `7.0.8-r0` package ships a `modules.dep` whose
-  WireGuard entry has no prerequisites, although the module declares crypto and UDP-tunnel
-  ones. Regenerating restores the dependencies, so both mkinitfs and the installed `modprobe`
-  load the required modules first.
+- **The module index is regenerated for the installed kernel.** The profile always runs
+  `depmod -a` on it rather than trusting the shipped `modules.dep`. The reason was concrete:
+  the Nura `7.0.8-r0` kernel package inspected when this board was first brought up shipped a
+  `modules.dep` whose WireGuard entry had no prerequisites, although the module declares crypto
+  and UDP-tunnel ones. Regenerating restores the dependencies, so both mkinitfs and the
+  installed `modprobe` load the required modules first.
 - **Display modules are loaded from `/etc/modules`.** The whole HDMI chain is loadable
   modules — the Dragon Q6A's bridge is described in the device tree as `radxa,ra620`, which
   the generic `simple-bridge` driver claims — so the board lists them in
@@ -98,9 +105,10 @@ Support depends on which interface you use:
 
 - The USB RTL8153 Ethernet device (`0bda:8153`) is driven by `r8152`, which needs the `mii`
   module — another reason the dependency index is regenerated.
-- The onboard AIC USB Wi-Fi device (`a69c:8d80`) has **no matching driver** in the inspected
-  Nura 7.0.8 module package. Firmware or `iwd` alone does not supply a missing driver, so
-  onboard Wi-Fi is not supported by this image's kernel. Use an external adapter.
+- The onboard AIC USB Wi-Fi device (`a69c:8d80`) had **no matching driver** in the Nura
+  7.0.8 module package that was inspected when this image was first assembled. Firmware or
+  `iwd` alone does not supply a missing driver, so onboard Wi-Fi should be assumed unsupported;
+  the board's own kernel flavour has not been re-checked for it. Use an external adapter.
 
 ## Writing it
 

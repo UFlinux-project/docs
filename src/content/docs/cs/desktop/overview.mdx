@@ -30,8 +30,9 @@ nebo napsána pro konkrétní úlohu. Nemá žádné závislosti GNOME nebo KDE.
 
 Nastavení a prostředí plochy jsou pracovní plochy Rust používající prostý GTK4 a uživatelské
 téma GTK. Ani jedno nezávisí na libadwaita, GNOME Settings nebo GNOME nastavení démona.
-Nabídka Start je zkompilována do binárního formátu `uflinux-desktop`, takže hlavní panel a
-nabídka jsou jeden proces.
+Výjimkou jsou Soubory UFLinux: jsou aplikací libadwaita, takže libadwaita v systému je kvůli
+tomuto jednomu programu. Nabídka Start je zkompilována do binárního formátu `uflinux-desktop`,
+takže hlavní panel a nabídka jsou jeden proces.
 
 ## Spuštění relace
 
@@ -40,10 +41,16 @@ nastavuje `rc_parallel="YES"` v `/etc/rc.conf.d/uflinux.conf`; Závislosti služ
 pořadí. Při diagnostice problému se spouštěním nastavte v tomto souboru `rc_parallel="NO"` –
 změna se projeví při příštím spuštění a přežije upgrady.
 
-ReGreet spustí relaci UFLinux přímo. Neexistuje žádný selektor relace. Sjednocená plocha je
-výchozí relací: `uflinux-autostart` spustí `uflinux-desktop --supervise`, která udržuje
-rezidentní prostředí spuštěné. Nabídka Start začíná skrytě s již připravenými widgety,
-rozložením a katalogem aplikací, takže její otevření je rychlé.
+Přihlašovací obrazovkou je ReGreet, běžící uvnitř `cage` — jednodoknový kompozitor použitý jen
+na přihlašovací obrazovku, ne na plochu. Přihlášení spustí `/usr/bin/uflinux-session`, který
+nastaví prostředí relace, otevře soukromou relační sběrnici D-Bus a předá řízení
+`/usr/libexec/uflinux-compositor`; selektor relace neexistuje, `uflinux.desktop` je jediná
+položka. Kompozitor pak spustí `labwc` a jeho autostart spustí `/usr/libexec/uflinux-autostart`:
+PipeWire a WirePlumber, pomocníky pro synchronizaci motivu a tisku, Mako, službu relace
+`uflinux-settingsd` a `uflinux-desktop --supervise`, která udržuje rezidentní prostředí
+spuštěné. Nabídka Start je zkompilována, ale začíná skrytě, s již připravenými widgety,
+rozložením a katalogem aplikací, takže její otevření je rychlé. Živý obraz přihlašovací
+obrazovku přeskočí a přihlásí uživatele `live` stejným způsobem.
 
 ## Výběr vykreslovacího modulu
 
@@ -58,22 +65,34 @@ quick-settings pustí svůj rozmazaný stín, aby se snížilo přidělení soft
 
 ## Nainstalované aplikace
 
-Každá architektura se dodává:
+Nainstalovaný systém dostane meta balíček `uflinux-desktop` a do něj patří:
 
-- **Firefox** s uBlock Origin
-- Terminál **Ptyxis**, otevřený pomocí `Super` + `Enter`
-- Prohlížeč obrazů **Lupa** a **htop**
-- Přehrávač médií **Celuloid**
-- **Přenos** BitTorrent klient
-- Upozornění **Mako**
-- **Disky GNOME** a **File Roller** pro obrazy a archivy
-- **gpu-screen-recorder** jako snímek obrazovky a backend screen-recording
-- **BlueZ** pro Bluetooth a ConnMan démon VPN pro WireGuard tunely
+- terminál **Ptyxis**, otevíraný pomocí `Super` + `Enter`
+- prohlížeč obrázků **Loupe** a **htop**
+- přehrávač médií **Celuloid** a BitTorrent klient **Transmission**
+- upozornění **Mako**
+- **GNOME Disks** a **File Roller** pro obrazy a archivy
+- **gpu-screen-recorder** jako backend snímků obrazovky a nahrávání obrazovky, s ovladačem
+  VA-API Mesa, takže hardwarové kódování funguje
+- **Soubory UFLinux** (`uflinux-files`) z úložiště aplikací
+- **BlueZ** pro Bluetooth a VPN démon ConnMan pro WireGuard tunely
+- zásobník **CUPS** a **SANE** pro tisk a skenování
 
-**Soubory UFLinux** (`uflinux-files`) pochází z úložiště aplikací na každé podporované
-architektuře. **Vzdálená plocha** (RDP) se dodává také v obrazu, ale **ve výchozím nastavení
-zakázáno**, takže na žádném portu nic neposlouchá, dokud jej nezapnete – viz [Vzdálená
+Prohlížeč se volí podle architektury: **Firefox** s **uBlock Origin** na x86_64, aarch64 a
+ppc64le a **Firefox ESR** na riscv64, kde Alpine nesestavuje současný Firefox a rozšíření nemá
+kam nainstalovat.
+
+Tisk a skenování jsou **nainstalované, ale nečinné**: `cupsd` a `avahi-daemon` nejsou v žádném
+runlevelu a Dokumentový skener zůstává skrytý, dokud zásobník nezapne přepínač v
+[Nastavení → Tisk](./settings.md#tisk).
+
+**Vzdálená plocha** (RDP) se dodává také v obrazu, ale **ve výchozím nastavení
+zakázána**, takže na žádném portu nic neposlouchá, dokud ji nezapnete — viz [Vzdálená
 plocha](./remote-desktop.md).
+
+Úložiště aplikací nese víc, než je předinstalováno: patnáct aplikací `*craft` na produktivitu
+a média, Mission Center a HardInfo2 jsou ve stejném repozitáři jako Soubory, takže jsou na dosah
+`apk add` místo stahování a flatpak.
 
 ## Paměť
 

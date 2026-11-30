@@ -57,8 +57,9 @@ sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the GTK4 porta
 labwc themes and ReGreet), feature choices, and the default source epoch. Downloaded files are
 re-checked on every reuse.
 
-The `apps` section pins UFLinux's own apps repository, which publishes `uflinux-files`: its
-URL, signing key, key hash and indexed architectures. The index itself is not pinned by
+The `apps` section pins UFLinux's own apps repository, which publishes eighteen packages
+including `uflinux-files`: its URL, signing key, key hash and indexed architectures. The
+index itself is not pinned by
 hash — the repository is republished whenever its packages are rebuilt, so the URL is the
 pin, the same policy as the Nura suite used by the QCS6490 image. `scripts/check.py`
 verifies the pins and that `aports/uflinux/uflinux3.ec384.pub` matches the published key,
@@ -72,7 +73,7 @@ picked up. Resolved package versions and hashes are recorded, but a pinned minir
 
 ## The stages
 
-Forty-seven custom APKs are built, in nine origins:
+Fifty-two custom APKs are built, in ten origins:
 
 | Origin | APKs |
 | --- | --- |
@@ -85,6 +86,18 @@ Forty-seven custom APKs are built, in nine origins:
 | `uflinux-rds` | Remote Desktop: runtime, debug, documentation, server, web client, system helper, VAAPI backend (seven) |
 | `uflinux` | distribution packages (eleven) |
 | `simp1e-cursors` | the Simp1e scheme and its Adwaita-dark variant (two) |
+| `uflinux-nvidia` | userspace for the open NVIDIA kernel modules: driver, libraries, utilities, firmware, OpenCL (five) |
+
+`uflinux-nvidia` is built for x86_64 alone, because the open kernel modules it matches are
+published for that architecture only; the matrix, the merge step and the repository all skip
+it elsewhere.
+
+The **kernel is not one of these origins.** The UFLinux kernel flavours are built in
+[`UFlinux-project/kernel`](https://github.com/UFlinux-project/kernel) and published with its
+releases; this build downloads the signed packages for the flavours it needs, checks each
+asset against the digest GitHub publishes, and stages them as a per-architecture index. Set
+`UFLINUX_KERNEL_TAG` to hold every step of one job on the same kernel release. See
+[Kernel and system tuning](../reference/kernel.md).
 
 ConnMan's pinned upstream source and Alpine compatibility patches are retained with the build
 inputs.
@@ -100,7 +113,7 @@ inputs.
 
 ## Building one package
 
-Use the same entry point, and repeat independently for each of the nine origins:
+Use the same entry point, and repeat independently for each of the ten origins:
 
 ```sh
 sudo --preserve-env=APK_REPOSITORY_URL bash scripts/build.sh --arch x86_64 \
@@ -126,9 +139,10 @@ clean-rebuild report first. Parallel builds retain build APKs, Cargo inputs and 
 separately under `out/inputs/ARCH/ORIGIN`, with the origin in the release asset name;
 sequential builds keep the original four-archive format.
 
-GitHub compiles the nine origins independently: a pull request or `main` push schedules
-nine compile jobs (x86_64 only), and a release tag or full-matrix manual run schedules
-fifty-four — one per architecture and origin — with at most eight compile jobs at a time. Each
+GitHub compiles the ten origins independently: a pull request or `main` push schedules
+ten compile jobs (x86_64 only), and a release tag or full-matrix manual run schedules
+thirty-seven — one per architecture and origin, minus the three architectures where
+`uflinux-nvidia` does not exist — with at most eight compile jobs at a time. Each
 origin gets its own VM, development signing key, timeout and cache.
 
 ## Outputs

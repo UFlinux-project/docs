@@ -7,7 +7,7 @@ source: docs/architectures.md
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
 UFLinux builds packages and ISO images for four Alpine architectures. The important caveat
-is up front: **only the x86_64 ISO is boot-tested.** The other five are built and published,
+is up front: **only the x86_64 ISO is boot-tested.** The other three are built and published,
 but no virtual machine is ever started with them.
 
 ## ISO matrix
@@ -23,22 +23,31 @@ The x86_64 boot test runs on every commit, pull request, tag and full-matrix run
 requires green build reports for all four architectures and green boot reports for both x86_64
 firmware modes — the gate asks only for the boot tests that actually run.
 
+ISOs boot **GRUB** on every architecture. Only x86_64 and aarch64 install a UFLinux kernel
+flavour; ppc64le and riscv64 install Alpine's `linux-lts`, since those architectures have no
+UFLinux flavour for a generic image — see
+[Kernel and system tuning](./kernel.md).
+
 ## Device image targets
 
 | Board id | Package build | Boot firmware | Status |
 | --- | --- | --- | --- |
-| `pc-f2fs` | native x86_64 runner | BIOS `syslinux` and UEFI `systemd-boot` | supported |
-| `pc-xfs` | native x86_64 runners | BIOS `syslinux` and UEFI `systemd-boot` | supported |
-| `rpi` | native ARM64 runner | VideoCore firmware with `config.txt` | supported |
-| `vm` | native x86_64 and ARM64 runners | UEFI with `systemd-boot` | supported |
-| `qcs6490` | native ARM64 runner | board UEFI plus `systemd-boot` | experimental |
+| `pc-f2fs` | native x86_64 runner | GRUB, BIOS and UEFI on one disk | supported |
+| `pc-xfs` | native x86_64 runners | GRUB, BIOS and UEFI on one disk | supported |
+| `rpi` | native ARM64 runner | VideoCore firmware, which loads the kernel directly | supported |
+| `vm` | native x86_64 and ARM64 runners | UEFI with GRUB | supported |
+| `qcs6490` | native ARM64 runner | board UEFI plus GRUB built for that firmware | experimental |
 | `spacemit-k1` | qemu-riscv64 | U-Boot distro boot with `extlinux` | experimental |
+
+Everything that has a bootloader of its own uses **GRUB**; the two exceptions are the two boards
+whose firmware decides how to load a kernel: the Raspberry Pi firmware boots the kernel image
+itself, and the SpacemiT K1 boards boot through U-Boot with an `extlinux` configuration. See
+[Device images](../devices/index.md).
 
 The two `pc-*` targets are not boards but machines: they write to an internal disk or a USB
 stick, boot via BIOS or x86_64 UEFI, and are the only images carrying a BIOS and a UEFI boot chain
 on the same disk. Device images are supplementary: built on tags and attached to the release,
-but not part of the publication gate, and none has a configured boot test. See
-[Device images](../devices/index.md).
+but not part of the publication gate, and none has a configured boot test.
 
 ## What "supported architecture" does not mean
 

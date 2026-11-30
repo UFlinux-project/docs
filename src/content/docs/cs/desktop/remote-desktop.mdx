@@ -47,7 +47,7 @@ Nastavení. Několik běžných hodnot lze zadat i v shell syntaxi v `/etc/conf.
 | --- | --- |
 | Služba | `enabled`, `rdp_port`, `rdp_bind` |
 | Přístup | `allowed_users`, `allowed_groups`, `max_sessions`, `idle_timeout_secs`, `session_command` |
-| Kodek | `codec.h264` (`auto`/`force`/`off`), `codec.allow_remotefx`, `codec.rfx_quant`, `codec.max_fps`, `codec.vaapi_device` |
+| Kodek | `codec.h264` (`auto`/`force`/`software`/`off`), `codec.allow_remotefx`, `codec.rfx_quant`, `codec.max_fps`, `codec.vaapi_device` |
 | Web | `web.enabled`, `web.port`, `web.bind`, `web.https`, `web.certificate`, `web.token_ttl_minutes` |
 
 Nativní klienti musí povolovat zabezpečení TLS. NLA vyžadovat nelze, protože PAM backend
@@ -68,7 +68,8 @@ přepínač v Nastavení — kdežto jakékoli jiné pole se převezme bez ruše
 pak na RemoteFX nebo obyčejné bitmapové aktualizace podle toho, na čem se klient domluvil.
 Hardwarové kódování spouští `ffmpeg -c:v h264_vaapi` **mimo proces**, takže pád ovladače
 srazí jeden kodér místo relace; potřebuje volitelný balíček `uflinux-rds-vaapi`. `force` u
-nativních spojení vyžaduje podporu AVC a kodér, a `off` H.264 zcela vypíná.
+nativních spojení vyžaduje podporu AVC a kodér, `software` H.264 nechá, ale GPU do toho nezapojuje,
+a `off` H.264 zcela vypíná. Snímkovou frekvenci omezuje `codec.max_fps`, ve výchozím stavu na 30.
 
 H.264 je pro nativní klienty jako mstsc, FreeRDP nebo Remmina. **Klienti v prohlížeči
 vždy dostávají QOI nebo RemoteFX**, protože žádný prohlížeč kanál RDP s H.264 nedekóduje.

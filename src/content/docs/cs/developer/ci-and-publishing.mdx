@@ -13,12 +13,17 @@ poskytnutím soukromého klíče.
 
 ## Průběh sestavení
 
-Kompilace běží jako devět nezávislých package-origin jobs per architecture — `connman`,
-`gpu-screen-recorder`, `musl`, `simp1e-cursors`, `uflinux`, `uflinux-rds`, `uflinux-regreet`,
-`uflinux-settings` and `xdg-desktop-portal-gtk4` — each with its own VM, development signing
-key, timeout and cache. PR a `main` sestavují plán devíti kompilačních úloh; manuál a plán
-spouštění značek fifty-four, jeden pro každou architekturu a původ, s maximálně osmi
-spuštěnými najednou.
+Kompilace běží jako deset nezávislých úloh původů balíčků na architekturu — `connman`,
+`gpu-screen-recorder`, `musl`, `simp1e-cursors`, `uflinux`, `uflinux-nvidia`, `uflinux-rds`,
+`uflinux-regreet`, `uflinux-settings` a `xdg-desktop-portal-gtk4` — každá se vlastním VM,
+vývojovým podpisovým klíčem, časovým limitem a mezipamětí. Sestavení PR a `main` naplánují
+deset kompilačních úloh; ruční spuštění a spuštění podle značky jich naplánují sedmatřicet,
+jednu na architekturu a původ, kromě tří architektur, kde se `uflinux-nvidia` nepublikuje,
+s nejvýše osmi běžícími najednou.
+
+Jádro se tady nekompiluje. První krok spuštění vyřeší nejnovější vydání repozitáře jádra a
+exportuje jeho značku jako `UFLINUX_KERNEL_TAG` všem dalším úlohám, aby vydání publikované
+uprostřed spuštění nemohlo dát jedné úloze novější jádro než jiné.
 
 Sestavy Heavy Rust a jejich nativní porovnání clean-rebuild běží nezávisle. Podepisování a
 sestavení ISO čeká na kompletní ověřenou sadu souborů APK. Úloha obrazu před podpisem
@@ -54,7 +59,8 @@ Přidejte **Obsah souboru PEM** – ne cesty, ne base64 – jako tajemství akc�
 P-384 – například nahraný pár RSA – je spíše odmítnuto než tiše přijato. Viz [Nastavení
 úložiště](./repository-setup.md).
 
-Úložiště aplikací, které publikuje `uflinux-files`, je podepsáno klíčem **oddělit**,
+Úložiště aplikací, které publikuje aplikace pracovního prostředí, je podepsáno
+**samostatným** klíčem
 `uflinux3.ec384.pub`, který `uflinux-release` instaluje a který je také publikován vedle
 indexu aplikací.
 

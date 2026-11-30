@@ -1,0 +1,129 @@
+---
+title: Kernel a ladění systému
+description: Varianty kernelu UFLinux, jak se sestavují a podepisují, výchozí strategie opatření proti zranitelnostem procesoru a ladění I/O a paměti, které systém nastavuje.
+source: docs/building.md
+---
+
+import UpstreamSource from '../../../../components/UpstreamSource.astro';
+
+UFLinux si staví vlastní kernery místo toho, aby používal ty od Alpine, a dodává s nimi malou
+sadu výchozích nastavení spouštění a I/O. Tahle stránka popisuje to, co uživatel nebo správce
+skutečně vidí a může změnit.
+
+## Odkud kernel pochází
+
+Kernery se sestavují v
+[`UFlinux-project/kernel`](https://github.com/UFlinux-project/kernel) a publikují jako assety
+GitHub Release — `linux-uflinux-<flavour>-<version>.apk` a k tomu balíček `modules`.
+Distribuční repozitář nesleduje pohybující se větev: `config/kernels.json` určuje repozitář,
+cíle, které smí která architektura použít, a **hash veřejného klíče**, který ty balíčky
+podepisuje; sestavení vyhodnotí jeden přesný tag vydání (`UFLINUX_KERNEL_TAG` jej připne).
+Kontrolní součty pocházejí z digestů assetů vydání, takže sestavení ví, co stáhlo, dřív než
+něco nainstaluje.
+
+Repozitář kernelu podepisuje **vlastní** klíč `uflinux-kernel.ec.pem.pub`, oddělený od klíče
+`uflinux.ec.pub`, který podepisuje balíčky desktopu.
+
+## Varianty
+
+| Varianta | Architektura | Sestaveno ze | Používá ji |
+| --- | --- | --- | --- |
+| `x86_64` | x86_64 | nejnovější stabilní vydání kernel.org, stabilní obecná konfigurace Alpine | instalace z ISO, `pc-xfs`, `pc-f2fs` |
+| `nvidia` | x86_64 | totéž plus nejnovější open GPU kernel moduly NVIDIA jako třetí balíček | instaluje se s ovladačem NVIDIA ze Nastavení |
+| `virt-x86_64` | x86_64 | týž zdroj, stabilní konfigurace VirtIO hosta od Alpine | obraz `vm` |
+| `aarch64` | aarch64 | nejnovější stabilní vydání kernel.org, stabilní obecná konfigurace Alpine | instalace z ISO na aarch64 |
+| `virt-aarch64` | aarch64 | týž zdroj, stabilní konfigurace VirtIO hosta od Alpine | obraz `vm` |
+| `dragon-q6a` | aarch64 | strom, na nějž odkazuje nejnovější stabilní vydání `linux-qcom` od Radxy pro Q6A | obraz `qcs6490` |
+| `rpi` | aarch64 | strom, na nějž odkazuje nejnovější stabilní vydání firmwaru Raspberry Pi, `bcm2711_defconfig`, jako jeden `kernel8.img` pro Pi 3, 4 a 5 | obraz `rpi` |
+| `orangepi-rv2` | riscv64 | aktuální vendor recept Orange Pi pro RV2, nesoucí `ky/x1_orangepi-rv2.dtb` | obraz `spacemit-k1` |
+
+Každá varianta navíc aplikuje záplatu řízení kongesce BBRv3, která je povinná a je zabudována
+jako výchozí; MGLRU se při startu povolí tam, kde to konečná konfigurace podporuje, a záplaty
+BORE a le9uo se použijí, existují-li pro danou řadu kernelu. Manifest vydání uvádí hash záplat
+pro každý cíl a které optimalizace byly vynechány.
+
+Instalace z ISO vezme na x86_64 a aarch64 příslušnou variantu a jinde `linux-lts` od Alpine —
+**ppc64le a riscv64 žádnou obecnou variantu UFLinux pro ISO nemají**, a proto startují kernel
+od Alpine. Obrazy zařízení vždy nesou variantu dané desky.
+
+## Jak se sestavuje
+
+Sestavení používá Clang, ThinLTO tam, kde je podporováno, a `-O3` tam, kde se na této úrovni
+kernel zkompiluje čistě; na obecném `aarch64` zůstává kernel na vlastní optimalizační úrovni
+Kbuildu, protože link jeho modulů na `-O3` neprošel kontrolou fortified-read. Kernery vydání se
+sestavují s **PGO**: profil se získává ze smíšeného blokového I/O a loopback TCP provozu v QEMU,
+s Clang instrumentací pokrývající vybrané vestavěné kód bloků, paměti, souborového systému a
+sítě, a binárka se pak přepíše **BOLTem** přes tou původní linkovanou, ještě než se vygeneruje
+spouštěcí obraz. Manifesty hlásí PGO a BOLT zvlášť, takže „optimalizováno“ nikdy není jeden
+neurčitý claim — a vydání sestavené přes `force_publish` se obejde bez obojího, pod týmž tagem.
+
+Další volby viditelné navenek: kernel i jeho moduly jsou komprimovány Zstandardem, log buffer
+má 64 KiB, `HZ=1000` je na obecných variantách a na Dragon Q6A (`300` u variant pro virtuální
+stroje, `250` u variant pro Raspberry Pi a Orange Pi) a TCP zásobník je sestaven s **BBRv3 jako
+výchozím řízením kongesce** a s BFQ dostupným na každé frontě.
+
+## Podpis modulů
+
+Každá varianta podepisuje své moduly **klíčem EC NIST P-384 se SHA-384** (`MODULE_SIG_ALL`),
+což je menší a levnější na ověření než výchozí RSA-4096/SHA-256, a moduly v distribuci tak
+nesou skutečného podepisujícího místo toho, aby kernel znečišťovaly. Odpovídající certifikát
+je v každém balíčku kernelu na `/boot/module-cert-uflinux-<flavour>.x509` a vedle vydání je
+publikován jako `uflinux-module-cert.x509`, aby kopie pro jednotlivé varianty nesoutěžily
+o jedinou cestu, když jsou vedle sebe nainstalovány dvě.
+
+`MODULE_SIG_FORCE` je **vypnuto**: lokálně sestavený modul, například ovladač z DKMS, se načte
+také — jen kernel znečistí. To je záměrná výměna přísnosti za možnost sestrojit si ovladač sám.
+
+## Opatření proti zranitelnostem procesoru
+
+UFLinux startuje s `mitigations=off` na všech architekturách i cílech, včetně live obrazu a
+obrazů zařízení. Odůvodnění je takové, že jde o desktop jednoho uživatele, a opatření proti
+spekulativnímu execution stojí od několika procent po zhruba třetinu na starších procesorech,
+podle toho, co se dělá. Stroj, na kterém běží cizí kód naplno, je chtít zapnuté, takže z toho
+není názor, ale nastavení: viz [Nastavení → Výkon](../desktop/settings.md#výkon),
+nebo:
+
+```sh
+uflinux-settingsctl mitigations status   # nebo: on | off
+```
+
+Strategie žije v `/etc/uflinux/boot.conf` a zapisuje se do generovaných spouštěcích záznamů,
+takže její změna vyžaduje oprávnění správce a restart. Zavaděč live ISO má vlastní kopii téhož
+výchozího nastavení, a proto se live systém bez nainstalovaného kernelu chová stejně.
+
+## Ladění I/O a paměti
+
+`uflinux-defaults` instalují tři vendor drop-in soubory. Jsou to výchozí hodnoty, ne strategie,
+ze které se nedá ven.
+
+**`/usr/lib/sysctl.d/60-uflinux.conf`** drží větší rezervu volných stránek
+(`vm.watermark_scale_factor=50`, `vm.watermark_boost_factor=15000`), nenechává smršťovat cache
+dentry a inode příliš horlivě (`vm.vfs_cache_pressure=75`) a omezuje frontu writeback
+**prahovými hodnotami v bajtech** místo procent — `vm.dirty_background_bytes=16 MiB` a
+`vm.dirty_bytes=64 MiB` — protože na stroji s velkou RAM výchozí procenta nechají nahromadit
+stovky megabajtů špinavých stránek a jedno spláchnutí pak zablokuje sezení desktopu na pevném
+disku. Nastavuje `net.core.default_qdisc=fq_codel` a povoluje MTU probing, a záměrně
+**nenastavuje** `net.ipv4.tcp_congestion_control`: kernel už má výchozí BBRv3 a přepisovat jej
+tady by tiše zahodilo to, co přináší.
+
+**`/usr/lib/modules-load.d/uflinux-fq-codel.conf`** zavádí `sch_fq_codel`, který kernel sestavuje
+jako modul, takže řádek výše není mrtý.
+
+**`/usr/lib/udev/rules.d/60-uflinux-bfq.rules`** volí **BFQ v režimu nízké latence** na fyzických
+discích, které jej nabízejí (`sd*`, `nvme*`, `mmcblk*`), a na rotačních médiích zvyšuje
+read-ahead na 128 KiB. Virtuální, loop, dm-crypt a síťová bloková zařízení zůstávají na
+výchozím nastavení kernelu.
+
+Sysctl služba OpenRC čte vendor adresář dřív než `/etc/sysctl.d` a `/etc/sysctl.conf`, takže
+přepsat jednu hodnotu znamená napsat ji do `/etc/sysctl.conf`; vypnout celý soubor znamená
+vytvořit prázdný `/etc/sysctl.d/60-uflinux.conf`.
+
+## Co nese initramfs
+
+Initramfs záměrně dostává malý seznam modulů: features `kms` a `scsi` od mkinitfs jsou nahrazeny
+seznamy pro samotný start, takže se nahrají ovladače rané grafiky a úložiště, zatímco zbytek
+sbírky firmwaru a ovladačů se nahraje až po připojení kořenového souborového systému. Komprese
+initramfs je podle cíle Zstandard, kromě `qcs6490`, jejíž firmware přečte nekomprimovaný nebo
+gzip initramfs. Viz [Komprese zaváděcích obrazů](../developer/compression.md).
+
+<UpstreamSource path="docs/building.md" />

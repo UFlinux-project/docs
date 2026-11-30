@@ -28,7 +28,8 @@ https://repo.uflinux.org/apk/v3.24/uflinux
 ```
 
 To je vlastní doména Pages – záznam `CNAME` ukazující na web `github.io` úložiště. Samostatné
-úložiště aplikací nesoucí `uflinux-files` žije na `https://apps-repo.uflinux.org/` a je
+úložiště aplikací, které nese desktopové aplikace včetně UFLinux Files, žije na
+`https://apps-repo.uflinux.org/` a je
 podepsáno vlastním klíčem `uflinux3.ec384.pub`.
 
 ## Ověření staženého souboru
@@ -61,7 +62,7 @@ zprávy pro **oba režimy firmwaru x86_64**. To znamená:
 
 - **x86_64** je jediná architektura, jejíž ISO byl skutečně spuštěn — v CI, na BIOS a UEFI,
   včetně instalace na XFS a restartu z nainstalovaného disku.
-- Dalších pět architektur je vytvořeno a jejich balíčky a ISO publikovány, ale není s nimi
+- Další tři architektury jsou vytvořeny a jejich balíčky a ISO publikovány, ale není s nimi
   spuštěn žádný virtuální stroj. Očekávejte hrubé hrany.
 - Obrazy zařízení jsou doplňkové. Je postaveno šest cílů – `pc-f2fs`, `pc-xfs`, `qcs6490`,
   `rpi`, `spacemit-k1` a `vm` – připojených k vydání, ale neschopných jej zablokovat a žádný
@@ -77,7 +78,9 @@ Balíčky jsou podepsány klíčem EC P-256 nebo P-384 publikovaným jako `uflin
 nemá žádný tok podpisů ECDSA, takže podpis je přenášen v toku SHA-256 a název streamu `RSA256`
 popisuje souhrn spíše než algoritmus. Úložiště aplikací používá samostatný klíč
 `uflinux3.ec384.pub`, který `uflinux-release` nainstaluje a který je také publikován vedle
-indexu aplikací.
+indexu aplikací, a balíčky kernelu publikované s vlastními vydáními repozitáře kernelu mají
+třetí klíč, `uflinux-kernel.ec.pem.pub`, který `uflinux-release` nainstaluje na architekturách
+s variantou kernelu UFLinux.
 
 Vývojové obrazy a obrazy pre-release jsou podepsány pomocí **efemérní klíč rozvoje**, nikoli
 klíčem k vydání. Nepovažujte vývojový obraz za vydání persistent-key ani jej nepoužívejte k

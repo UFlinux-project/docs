@@ -47,7 +47,7 @@ edits. A few common values can also be set in shell syntax in `/etc/conf.d/uflin
 | --- | --- |
 | Service | `enabled`, `rdp_port`, `rdp_bind` |
 | Access | `allowed_users`, `allowed_groups`, `max_sessions`, `idle_timeout_secs`, `session_command` |
-| Codec | `codec.h264` (`auto`/`force`/`off`), `codec.allow_remotefx`, `codec.rfx_quant`, `codec.max_fps`, `codec.vaapi_device` |
+| Codec | `codec.h264` (`auto`/`force`/`software`/`off`), `codec.allow_remotefx`, `codec.rfx_quant`, `codec.max_fps`, `codec.vaapi_device` |
 | Web | `web.enabled`, `web.port`, `web.bind`, `web.https`, `web.certificate`, `web.token_ttl_minutes` |
 
 Native clients must allow TLS security. NLA cannot be required, because the PAM backend does
@@ -69,7 +69,9 @@ running service.
 RemoteFX or plain bitmap updates depending on what the client negotiated. Hardware encoding
 runs `ffmpeg -c:v h264_vaapi` **out of process**, so a driver crash takes down one encoder
 rather than a session; it needs the optional `uflinux-rds-vaapi` package. `force` requires
-AVC support and an encoder on native connections, and `off` disables H.264 entirely.
+AVC support and an encoder on native connections, `software` keeps H.264 but leaves the GPU out
+of it, and `off` disables H.264 entirely. The frame rate is capped by `codec.max_fps`, 30 by
+default.
 
 H.264 is for native clients such as mstsc, FreeRDP and Remmina. **Browser clients always
 receive QOI or RemoteFX**, because no browser decodes the H.264 RDP channel.

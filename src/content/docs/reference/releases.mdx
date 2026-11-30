@@ -28,7 +28,8 @@ https://repo.uflinux.org/apk/v3.24/uflinux
 ```
 
 That is a custom Pages domain — a `CNAME` record pointing at the repository's
-`github.io` site. The separate apps repository carrying `uflinux-files` lives at
+`github.io` site. The separate apps repository, which carries the desktop applications
+including UFLinux Files, lives at
 `https://apps-repo.uflinux.org/` and is signed by its own `uflinux3.ec384.pub` key.
 
 ## Verifying a download
@@ -61,7 +62,7 @@ for **both x86_64 firmware modes**. That means:
 
 - **x86_64** is the only architecture whose ISO has actually been booted — in CI, on BIOS
   and UEFI, including installation onto XFS and reboot from the installed disk.
-- The other five architectures are built and their packages and ISOs published, but no
+- The other three architectures are built and their packages and ISOs published, but no
   virtual machine is started with them. Expect rough edges.
 - Device images are supplementary. Six targets are built — `pc-f2fs`, `pc-xfs`, `qcs6490`,
   `rpi`, `spacemit-k1` and `vm` — attached to the release but unable to block it, and none has
@@ -77,7 +78,9 @@ Packages are signed with an EC P-256 or P-384 key published as `uflinux.ec.pub`.
 no ECDSA signature stream, so the signature is carried in the SHA-256 stream and the stream
 name `RSA256` describes the digest rather than the algorithm. The apps repository uses a
 separate key, `uflinux3.ec384.pub`, which `uflinux-release` installs and which is also
-published next to the apps index.
+published next to the apps index, and the kernel packages published with the kernel
+repository's own releases use a third key, `uflinux-kernel.ec.pem.pub`, which
+`uflinux-release` installs on the architectures that have a UFLinux kernel flavour.
 
 Development and pre-release images are signed with an **ephemeral development key**, not the
 release key. Do not treat a development image as a persistent-key release or use it to

@@ -49,7 +49,7 @@ Both must hold the EC key above; a previously uploaded RSA pair is rejected by t
 rather than silently accepted. apk v2 has no ECDSA signature type, so the key is carried in
 the SHA-256 signature stream — see [Maintenance](./maintenance.md#signing-keys).
 
-The separate apps repository that publishes `uflinux-files` is signed by its own key,
+The separate apps repository that publishes the desktop applications is signed by its own key,
 `uflinux3.ec384.pub`, pinned in the `apps` section of the source lock.
 
 Back up the private key before publishing a release. Do not commit it or paste it into

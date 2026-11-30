@@ -1,0 +1,130 @@
+---
+title: Kernel and system tuning
+description: The UFLinux kernel flavours, how they are built and signed, the default CPU-mitigation policy, and the I/O and memory tuning the system applies.
+source: docs/building.md
+---
+
+import UpstreamSource from '../../../components/UpstreamSource.astro';
+
+UFLinux builds its own kernels rather than using Alpine's, and ships a small set of boot and
+I/O defaults with them. This page is what a user or administrator can actually observe and
+change.
+
+## Where the kernel comes from
+
+Kernels are built in
+[`UFlinux-project/kernel`](https://github.com/UFlinux-project/kernel) and published as GitHub
+Release assets — `linux-uflinux-<flavour>-<version>.apk` plus a matching `modules` package. The
+distribution repository does not track a moving branch: `config/kernels.json` names the
+repository, the targets each architecture may use, and the **hash of the public key** that signs
+those packages, and a build resolves one exact release tag (`UFLINUX_KERNEL_TAG` pins it).
+Checksums come from the release asset digests, so a build knows what it downloaded before it
+installs anything.
+
+The kernel repository is signed with its **own** key, `uflinux-kernel.ec.pem.pub`, separate from
+the `uflinux.ec.pub` key that signs the desktop packages.
+
+## Flavours
+
+| Flavour | Architecture | Built from | Used by |
+| --- | --- | --- | --- |
+| `x86_64` | x86_64 | latest stable kernel.org release, Alpine's stable generic config | ISO installs, `pc-xfs`, `pc-f2fs` |
+| `nvidia` | x86_64 | the same, plus the latest NVIDIA open GPU kernel modules as a third package | installed with the NVIDIA driver from Settings |
+| `virt-x86_64` | x86_64 | the same source, Alpine's stable VirtIO guest config | `vm` image |
+| `aarch64` | aarch64 | latest stable kernel.org release, Alpine's stable generic config | aarch64 ISO installs |
+| `virt-aarch64` | aarch64 | the same source, Alpine's stable VirtIO guest config | `vm` image |
+| `dragon-q6a` | aarch64 | the tree Radxa's latest stable Q6A `linux-qcom` release references | `qcs6490` image |
+| `rpi` | aarch64 | the tree the latest stable Raspberry Pi firmware release references, `bcm2711_defconfig`, as one `kernel8.img` covering Pi 3, 4 and 5 | `rpi` image |
+| `orangepi-rv2` | riscv64 | Orange Pi's current RV2 vendor recipe, carrying `ky/x1_orangepi-rv2.dtb` | `spacemit-k1` image |
+
+Every flavour also applies the BBRv3 congestion-control patch, which is required and built in
+as the default; MGLRU is enabled at boot where the final configuration supports it, and the
+BORE and le9uo scheduler patches are applied when one exists for that kernel series. The
+release manifest reports per-target patch hashes and which optimizations were omitted.
+
+An ISO install takes the `x86_64` or `aarch64` flavour on those architectures and Alpine's
+`linux-lts` elsewhere — **ppc64le and riscv64 have no UFLinux flavour for the generic ISO** and
+therefore boot Alpine's kernel. Device images always carry their board's flavour.
+
+## How it is built
+
+The build uses Clang, ThinLTO where supported, and `-O3` where the kernel compiles cleanly at
+it; on generic `aarch64` the kernel stays at Kbuild's own optimization level because its module
+link failed a fortified-read check at `-O3`. Release kernels are built with **PGO**, trained on
+mixed block I/O and loopback TCP traffic in QEMU with Clang instrumentation covering selected
+built-in block, memory, filesystem and networking code, and then rewritten with **BOLT** using
+the exact linked binary, before the boot image is generated. The manifests report PGO and BOLT
+separately, so "optimized" is never a single vague claim — and a release built with
+`force_publish` ships without either, under the same tag.
+
+Other choices visible from the outside: the kernel and its modules are Zstandard-compressed, the
+log buffer is 64 KiB, `HZ=1000` on the generic and Dragon Q6A flavours (`300` on the
+virtual-machine flavours, `250` on the Raspberry Pi and Orange Pi ones), and the TCP stack is
+built with **BBRv3 as the default congestion control** and BFQ available on every queue.
+
+## Module signing
+
+Every flavour signs its modules with an **EC NIST P-384 key and SHA-384** (`MODULE_SIG_ALL`),
+which is smaller and cheaper to verify than the RSA-4096/SHA-256 default and means shipped
+modules carry a real signer instead of tainting the kernel. The matching certificate ships in
+each kernel package at `/boot/module-cert-uflinux-<flavour>.x509` and is published beside the
+release as `uflinux-module-cert.x509`, so a per-flavour copy does not fight over one path when
+two flavours are installed side by side.
+
+`MODULE_SIG_FORCE` is **off**: a locally built module, such as a DKMS driver, still loads — it
+just taints the kernel. That is a deliberate trade of strictness for the ability to build a
+driver yourself.
+
+## CPU vulnerability workarounds
+
+UFLinux boots with `mitigations=off` on every architecture and target, including the live image
+and device images. The reasoning is that this is a single-user desktop, and speculative-execution
+workarounds cost between a few percent and about a third on older processors depending on the
+workload. A machine that runs other people's code directly wants them on, so the choice is a
+setting rather than an opinion: see
+[Settings → Performance](../desktop/settings.md#performance), or:
+
+```sh
+uflinux-settingsctl mitigations status   # or: on | off
+```
+
+The policy lives in `/etc/uflinux/boot.conf` and is written into the generated boot entries, so
+changing it needs administrator authorization and a restart. The live ISO's own bootloader keeps
+its copy of the same default, which is why a live system without any installed kernel behaves
+the same way.
+
+## I/O and memory tuning
+
+`uflinux-defaults` installs three vendor drop-ins. They are defaults, not a policy you cannot
+escape.
+
+**`/usr/lib/sysctl.d/60-uflinux.conf`** keeps a larger reserve of free pages
+(`vm.watermark_scale_factor=50`, `vm.watermark_boost_factor=15000`), keeps the dentry and inode
+cache from shrinking too eagerly (`vm.vfs_cache_pressure=75`), and caps the writeback backlog
+with **byte** thresholds rather than percentages — `vm.dirty_background_bytes=16 MiB` and
+`vm.dirty_bytes=64 MiB` — because on a large-RAM machine the percentage defaults let hundreds of
+megabytes of dirty pages accumulate, and one flush then blocks a desktop session on a hard drive.
+It sets `net.core.default_qdisc=fq_codel` and enables MTU probing, and it deliberately does
+**not** set `net.ipv4.tcp_congestion_control`: the kernel already defaults to BBRv3 and
+overriding it here would silently discard that.
+
+**`/usr/lib/modules-load.d/uflinux-fq-codel.conf`** loads `sch_fq_codel`, which the kernel builds
+as a module, so the line above is not inert.
+
+**`/usr/lib/udev/rules.d/60-uflinux-bfq.rules`** selects **BFQ with low-latency mode** on
+physical disks that offer it (`sd*`, `nvme*`, `mmcblk*`) and raises read-ahead to 128 KiB on
+rotating media. Virtual, loop, dm-crypt and network block devices are left on the kernel default.
+
+OpenRC's sysctl service reads the vendor directory before `/etc/sysctl.d` and
+`/etc/sysctl.conf`, so overriding one key is a matter of writing it in `/etc/sysctl.conf`;
+masking the whole file means creating an empty `/etc/sysctl.d/60-uflinux.conf`.
+
+## What the initramfs carries
+
+The initramfs gets a deliberately small module list: the `kms` and `scsi` mkinitfs features are
+replaced with boot-only lists, so early graphics and storage drivers load while the rest of the
+firmware and driver collection loads after the root filesystem is mounted. Per-target initramfs
+compression is Zstandard except on `qcs6490`, whose firmware reads an uncompressed or gzip
+initramfs. See [Boot-image compression](../developer/compression.md).
+
+<UpstreamSource path="docs/building.md" />

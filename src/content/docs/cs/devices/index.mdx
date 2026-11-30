@@ -22,12 +22,18 @@ Berte je jako náhled.
 
 | Id | Stroje a desky | Architektura | Jádro | Start | Kořen | Stav |
 | --- | --- | --- | --- | --- | --- | --- |
-| `pc-f2fs` | Počítače bootované z flash disku nebo SD karty | `x86_64` | `linux-lts` | BIOS syslinux + UEFI systemd-boot | f2fs (lz4) | Podporováno |
-| `pc-xfs` | Počítače s pevným diskem nebo SSD | `x86_64` | `linux-lts` | BIOS syslinux + UEFI systemd-boot | XFS | Podporováno |
-| `rpi` | Raspberry Pi 3, 4 a 5 | `aarch64` | `linux-rpi` | firmware VideoCore | f2fs | Podporováno |
-| `vm` | QEMU, KVM a další hypervize | `x86_64`, `aarch64` | `linux-virt` | UEFI + systemd-boot | XFS | Podporováno |
-| `qcs6490` | Arrow Dragon Q6A a podobné | `aarch64` | Nura `linux-postmarketos-qcom-sc7280` | firmware desky + systemd-boot | f2fs | Experimentální |
-| `spacemit-k1` | Orange Pi RV2, Orange Pi R2S, BananaPi-F3 | `riscv64` | `linux-lts` | distro boot U-Bootu | f2fs | Experimentální |
+| `pc-f2fs` | Počítače bootované z flash disku nebo SD karty | `x86_64` | `x86_64` | GRUB, BIOS + UEFI | f2fs (lz4) | Podporováno |
+| `pc-xfs` | Počítače s pevným diskem nebo SSD | `x86_64` | `x86_64` | GRUB, BIOS + UEFI | XFS | Podporováno |
+| `rpi` | Raspberry Pi 3, 4 a 5 | `aarch64` | `rpi` | firmware VideoCore | f2fs | Podporováno |
+| `vm` | QEMU, KVM a další hypervize | `x86_64`, `aarch64` | `virt-x86_64`, `virt-aarch64` | UEFI + GRUB | XFS | Podporováno |
+| `qcs6490` | Arrow Dragon Q6A a podobné | `aarch64` | `dragon-q6a` | firmware desky + GRUB | f2fs | Experimentální |
+| `spacemit-k1` | Orange Pi RV2, Orange Pi R2S, BananaPi-F3 | `riscv64` | `orangepi-rv2` | distro boot U-Bootu | f2fs | Experimentální |
+
+Názvy v sloupci Jádro jsou varianty (**flavours**) kernelu UFLinux, sestavované v
+[`UFlinux-project/kernel`](https://github.com/UFlinux-project/kernel) ze stromu, který daná
+deska potřebuje: stabilní LTS strom pro x86_64 a obrazy pro virtuální stroje, strom nadace
+Raspberry Pi pro `rpi`, vendor strom desky pro `dragon-q6a` a SpacemiT vendor strom s
+devicetreen Orange Pi RV2 pro `orangepi-rv2`. Viz [Kernel a ladění systému](../reference/kernel.md).
 
 Oba cíle `pc-*` nejsou desky, ale počítače: zapisují se na interní disk nebo USB flash a
 nabootují přes BIOS nebo x86_64 UEFI, takže jsou to jediné obrazy, které mají zaváděcí
@@ -51,9 +57,10 @@ jsou.
 
 ## Společná struktura
 
-Každý obraz má stejné GPT rozdělení o dvou oddílech: zaváděcí ESP (FAT32, název `UFLINUX`) a
-kořen (f2fs na deskách a u `pc-f2fs`, XFS u `vm` a `pc-xfs`, název `UFLINUX_ROOT`), který
-zabývá zbytek disku. Nekomprimovaný obraz má 6144 MiB, jen `vm` 5120 MiB a obrazy `pc-*`
+Každý obraz má GPT s ESP (FAT32, název `UFLINUX`) a kořenem (f2fs na deskách a u `pc-f2fs`,
+XFS u `vm` a `pc-xfs`, název `UFLINUX_ROOT`), který zabývá zbytek disku; oba obrazy `pc-*`
+mají mezi nimi navíc BIOS boot oddíl, protože core image GRUBu pro BIOS potřebuje místo,
+kterým není souborový systém. Nekomprimovaný obraz má 6144 MiB, jen `vm` 5120 MiB a obrazy `pc-*`
 4096 MiB, takže stačí jakákoli větší karta a kořenový oddíl se při prvním startu roztáhne na
 celý zbytek.
 
@@ -114,16 +121,18 @@ passwd
 
 Nainstalovaný `/etc/apk/repositories` obsahuje publikovaný repozitář UFLinux, Alpine a na
 architekturách, které indexuje, také repozitář aplikací, takže `apk update` funguje, jakmile je
-vydání veřejné. Repozitář aplikací nese `uflinux-files`, na který meta balíček pracovního
-prostředí závisí; jeho samostatný klíč `uflinux3.ec384.pub` se při stavbě pro zařízení stáhne,
+vydání veřejné. Repozitář aplikací nese osmnáct balíčků, z nichž meta balíček pracovního
+prostředí závisí na `uflinux-files`; jeho samostatný klíč `uflinux3.ec384.pub` se při stavbě pro zařízení stáhne,
 ověří proti build locku a nainstaluje pod přesně tímto názvem, a `uflinux-release` nese stejný
 soubor i v nainstalovaném systému.
 
-Výjimkou je `qcs6490`. Jeho jádro a EFI ovladač `dtbloader` pocházejí z Nury, distribuce
-postmarketOS, a **stahují se a rozbalují** místo instalace — Nura má vlastní náhradu `mkinitfs`,
+Výjimkou je `qcs6490`. Její EFI ovladač `dtbloader` pochází z Nury, distribuce postmarketOS, a
+**stahuje se a rozbaluje** místo instalace — Nura má vlastní náhradu `mkinitfs`,
 která je v konfliktu s alpine verzí, takže apk nesmí řešit závislosti přes oba repozitáře
-naráz. Nura se v `/etc/apk/repositories` nikdy neobjeví. Cenou za to je, že rozbalené balíčky
-nedostávají triggery a **nejde aktualizovat přes `apk`** — nahradí se nově napáleným obrazem.
+naráz. Nura se v `/etc/apk/repositories` nikdy neobjeví. Cenou za to je, že rozbalený balíček
+nedostává triggery a **nejde aktualizovat přes `apk`** — nahradí se nově napáleným obrazem.
+Jádro desky už mezi takové soubory nepatří: je to varianta UFLinux `dragon-q6a`, postavená z
+vendor stromu desky a instalovaná normálně.
 
 ## Jak číst stav zařízení
 

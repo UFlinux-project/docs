@@ -59,6 +59,11 @@ export const sidebar = [
 				slug: 'reference/architectures',
 			}),
 			page({
+				label: 'Kernel and system tuning',
+				cs: 'Kernel a ladění systému',
+				slug: 'reference/kernel',
+			}),
+			page({
 				label: 'Keyboard shortcuts',
 				cs: 'Klávesové zkratky',
 				slug: 'reference/keyboard-shortcuts',

@@ -10,17 +10,24 @@ UFLinux Settings je aplikace GTK4 pokrývající systémové ovládací prvky, k
 plochy. Je napsán v Rustu s prostým GTK4 a application-local CSS, používá vaše téma GTK a
 závisí **ne** na libadwaita, GNOME Settings nebo GNOME nastavovacím démonu.
 
-`Super` + `I` otevírá rozhraní ten-page: navigační boční panel zůstává viditelný a záhlaví
+`Super` + `I` otevírá rozhraní třinácti stránek: navigační boční panel zůstává viditelný a záhlaví
 nese pole pro vyhledávání nastavení vedle minimalizace, maximalizace a zavření. Stránky jsou
 vytvářeny na vyžádání a zahazovány, když je opustíte, takže UI zůstává malý; náhledy obrazů
 jsou ohraničené a libovolné vzdálené tapety se nikdy nestahují.
 
-Stránky jsou **Síť**, **Displeje**, **Zvuk**, **Moc**, **Výchozí aplikace**, **Datum a čas**,
-**Vzhled**, **Snímání obrazovky**, **Vzdálená plocha** a **O**. Stránka Network je rozdělena
+Stránky jsou **Síť**, **Displeje**, **Zvuk**, **Moc**, **Výkon**, **Výchozí aplikace**,
+**Datum a čas**, **Vzhled**, **Snímání obrazovky**, **Vzdálená plocha**, **Tisk**,
+**NVIDIA Graphics** a **O**. Stránka Network je rozdělena
 na karty **Wi-Fi**, **Ethernet**, **Bluetooth** a **VPN** a Sound rozděluje zařízení na karty
 **Výstup** a **Vstup**. Karty sdílejí jeden pevný rámec, takže jejich přepnutím se nikdy
 nezmění velikost okna ani plovoucí nabídky a karta se vytvoří, až když se její hardware objeví
 na snímku.
+
+Pole pro vyhledávání skočí na první stránku, jejíž název, interní id nebo deklarovaná klíčová
+slova odpovídají tomu, co píšete. Většina stránek klíčová slova deklaruje — `vulnerabilities`
+a `spectre` vedou na Výkon, `driver` a `geforce` na NVIDIA Graphics, `suspend` a `button` na
+Moc — ale stránka bez klíčových slov odpovídá jen svému vlastnímu názvu, takže `printer`
+Tisk nenajde.
 
 ## Panely a příkazová řádka
 
@@ -34,10 +41,16 @@ uflinux-settings --panel network --output DP-1
 uflinux-settings --panel sound --output DP-1
 uflinux-settings --panel power --output DP-1
 uflinux-settingsctl status
+uflinux-settingsctl renderer
 uflinux-settingsctl volume -5
 uflinux-settingsctl brightness 5
 uflinux-settingsctl mute
 uflinux-settingsctl power-profile balanced
+uflinux-settingsctl mitigations status   # nebo: on | off
+uflinux-settingsctl network on | off
+uflinux-settingsctl wifi on | off
+uflinux-settingsctl scan
+uflinux-settingsctl system-request < request.json
 ```
 
 `--quick-settings` je alias pro síťový panel. GUI znovu použije svůj proces a ukončí se po
@@ -131,6 +144,31 @@ power-profile je v konfliktu s tímto balíčkem.
 
 Běžné akce pozastavení, restartování a vypnutí v nabídce Start tuto zásadu nemění.
 
+## Výkon
+
+Jeden přepínač: **Workarounds pro zranitelnosti CPU**. UFLinux bootuje s nimi **vypnutými** — na
+živém obrazu, v položkách instalátoru i v každém obrazu pro zařízení — protože workarounds
+zavírající side channels spekulativního execution stojí reálnou rychlost na stroji, na kterém
+běží jen vaše vlastní programy. Zapnout je chce naopak sdílený přihlašovací server nebo stroj,
+který otevírá nedůvěryhodné webové stránky.
+
+Není to přepínač za běhu. Volba se ukládá do `/etc/uflinux/boot.conf` a při změně se zapisuje do
+generovaných položek menu, takže její použití vyžaduje autorizaci správce a **restart**. Stránka
+hlásí, co je nastaveno, i to, co skutečně tvrdí běžící jádro, takže změna čekající na restart je
+vidět, ne jen naznačena. Netvrdí číslo pro váš stroj: jádro vybere nejlevnější workaround, který
+podle něj potřebuje, takže stránka dává rozmezí — pár procent až zhruba třetina na starších
+procesorech, v závislosti na zátěži a generaci CPU — a nic víc.
+
+Z terminálu, bez GUI:
+
+```sh
+uflinux-settingsctl mitigations status   # nebo: on | off
+```
+
+`/etc/uflinux/boot.conf` vlastní root, takže ruční úprava je také operací správce. Stejný
+pomocník přegenerovává položky menu, a proto se výchozí hodnoty splashu a úrovně logování nedají
+ruční úpravou zcela odstranit.
+
 ## Obrazovky
 
 Nastavení zobrazení používá protokol output-management sazbu pro inzerované rozlišení a režimy
@@ -178,9 +216,10 @@ toto zařízení vyžaduje a co udržuje okraje záznamu čisté při jakémkoli
 Stránka Vzdálená plocha spravuje `uflinux-rds`, server IronRDP-based, který dodává
 **zakázáno**. Zapíná a vypíná službu, nastavuje nativní port RDP a port web-client, omezuje
 přihlášení na seznam uživatelů nebo skupin a omezuje souběžné relace. Každý připojený uživatel
-získá soukromou bezhlavou relaci `labwc` uvnitř `cage`, takže se stroj chová jako terminálový
-server, nikoli sdílení jedné plochy. Sekce kodeků vybírá H.264 (`auto`, `force` nebo `off`),
-RemoteFX a frame-rate čepici; `auto` preferuje kodér out-of-process `ffmpeg -c:v h264_vaapi`,
+získá soukromou bezhlavou relaci `labwc` — vlastní kompozitor, relační sběrnici a autostart —
+takže se stroj chová jako terminálový server, nikoli sdílení jedné plochy. Sekce kodeků vybírá
+H.264 (`auto`, `force`, `software` nebo `off`), RemoteFX a strop snímkové frekvence; `auto`
+preferuje kodér out-of-process `ffmpeg -c:v h264_vaapi`,
 který potřebuje volitelný balíček `uflinux-rds-vaapi`, a vrací se zpět k softwaru OpenH264 a
 poté RemoteFX. Webového klienta na portu 3390 lze úplně deaktivovat, přepnout z HTTPS na HTTP
 a dát mu vlastní certifikát namísto vygenerovaného self-signed.
@@ -189,6 +228,55 @@ Změny jsou zapsány do `/etc/uflinux/rds.json` a odeslány běžícímu brokero
 použití nezastaví živé relace. Povolení služby, její spuštění a odpojení relace proveďte přes
 `org.uflinux.rds.configure` a tedy přes polkit. Úplné podrobnosti jsou na stránce [Vzdálená
 plocha](./remote-desktop.md).
+
+## Tisk
+
+Tisk a skenování se dodávají **nainstalované, ale vypnuté**: `cups`, `cups-client`,
+`cups-filters`, `avahi`, `sane-backends`, `sane-utils`, `sane-airscan`, `sane-udev` a
+`simple-scan` jsou v obrazu, `cupsd` a `avahi-daemon` nejsou v žádném runlevelu a Dokumentový
+skener je skrytý. Nic neposlouchá na portu a žádný plánovač neběží, dokud to neřeknete.
+
+Přepínač **Povolit tisk** udělá čtyři věci najednou: spustí `cupsd` a `avahi-daemon`, přidá váš
+účet do skupin zařízení `lp` a `scanner` a odkryje Dokumentový skener. Členství ve skupinách a
+zástupce skeneru se projeví **až při dalším přihlášení**, což stránka říká, aby chybějící skener
+nebyl čten jako selhání. Samostatná tlačítka **Spustit službu** a **Zastavit službu** ovládají
+plánovač bez změny nastavení při startu, a nadpis říká pravdu slovy: tisk je vypnutý a žádný port
+není otevřený, tisk je povolený při startu, ale teď neběží, nebo tisk je zapnutý s *n* tiskárnami
+a *m* skenery.
+
+Při zapnutém tisku je stránka správou tiskáren: každá nastavená fronta ukazuje svůj stav s
+**Vytisknout zkušební stránku**, **Pozastavit** nebo **Pokračovat**, **Nastavit jako výchozí** a
+**Odebrat**, navíc **Přidat tiskárnu…** a sekci hledání zařízení, která ještě nastavená nejsou.
+Sekce skeneru vypisuje nalezené skenery s tlačítkem **Otevřít Dokumentový skener**.
+
+Pod tím služba relace nenavazuje ani libcups, ani libsane: základní příkazové nástroje
+(`lpadmin`, `cupsdisable`, `lp`) volá přes kořenový pomocník, autorizované po jednotlivých
+operacích akcí `org.uflinux.settings.printing`. Zjišťování skenerů běží nad zrcadlem
+`/etc/sane.d` v `/run/uflinux-printing/sane.d` s backendy, kterým se nedá věřit, že selžou čistě,
+a `uflinux-printing-sync` tento pohled při přihlášení obnoví, takže později zapojený skener se
+objeví bez restartu.
+
+## NVIDIA Graphics
+
+Ovladač NVIDIA je **volitelný**: obraz neobsahuje kernelový modul. Jeho instalací z této stránky
+se nainstaluje `uflinux-nvidia` spolu s flavourem jádra UFLinux, proti kterému byl ovladač
+sestaven, a stroj se přepne na toto jádro, takže změna žádá **restart**.
+
+Stránka odděluje tři věci, které se snadno pletou: jestli je karta NVIDIA vůbec přítomná, jestli
+ji open kernel module podporuje, a jestli nainstalovaný balíček odpovídá běžícímu jádru. Seznam
+karet a přepínač instalace zůstávají viditelné kdyby karta mohla ovladač někdy použít; pravidlo
+**open kernel module podporuje Turing a novější** znamená, že starším kartám se otevřeně řekne,
+že přepínač pro ně není dostupný, a ty dál používají open source ovladač `nouveau` z Mesa.
+Když je balíček nainstalován, nabízí se i odebrání — i poté, co byla karta vytažena nebo detekce
+selhala — protože odstranit jen polovinu by nechalo na haku buď ovladač, nebo jeho jádro.
+
+Co balíček poskytuje: open kernel module, userspace ovladač pod `/opt/nvidia` (knihovny GLVND
+OpenGL, Vulkan ICD, EGL, libcuda, NVML a nástroje NVIDIA), uzly udev a háček pro uspání, takže
+funguje suspend i hibernace. V obrazu není žádný X server; ovladač běží na Waylandu. Podepisování
+modulů následuje jádro: ovladač se staví proti pinned balíčku jádra a jeho moduly jsou podepsané
+klíčem modulů UFLinux, takže se načtou bez toho, že by jádro označilo za tainted.
+
+Stejná věc z terminálu: `apk add uflinux-nvidia` (nebo `apk del uflinux-nvidia`) a pak restart.
 
 ## Výchozí aplikace a informace o systému
 
@@ -209,9 +297,13 @@ kB jsou odmítnuty — toto je rozhraní projektu, nikoli obecné command-forwar
 `uflinux-settingsctl request` čte svůj požadavek ze standardního vstupu; **nikdy nepředávejte
 přihlašovací údaje jako argumenty příkazu**.
 
-Systémový pomocník přijímá pouze hodiny, časová pásma a synchronizaci času, chráněné profily
-Wi-Fi, přesné dodatečné trasy a jas identity-checked DDC. Žádné příkazy shellu, žádné
-libovolné cesty. Správci kol se ověřují vlastním heslem; root zůstane uzamčen. Autorizaci bez
+Systémový pomocník přijímá pouze pevnou množinu typizovaných operací, každou se svou akcí polkit:
+hodiny, časová pásma a synchronizace času (`datetime`), chráněné profily Wi-Fi (`connect`) a
+přesné dodatečné trasy (`network-admin`), na identitu ověřený jas DDC (`brightness`), profil
+napájení (`power-profile`) a politiku tlačítka napájení (`power-admin`), boot politiku CPU
+mitigations (`boot-options`), správu tisku a skenování (`printing`) a instalaci nebo odebrání
+ovladače NVIDIA (`nvidia`). Žádné příkazy shellu, žádné libovolné cesty. Správci z wheel se
+ověřují vlastním heslem; root zůstane uzamčen. Autorizaci bez
 aktivní lokální relace lze odepřít — v takovém případě použijte `doas` na konzole.
 
 Uživatelské předvolby žijí pod `~/.config/uflinux` plus vaše osobní soubory labwc, GTK a XDG.

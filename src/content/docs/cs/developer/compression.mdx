@@ -19,8 +19,12 @@ image-only a použije zamčenou komprimační opravu, zkontroluje kontrolní sou
 pokračováním vyžaduje `CONFIG_RD_ZSTD=y` a `CONFIG_SQUASHFS_ZSTD=y` ve vybrané konfiguraci
 jádra.
 
-Všechny čtyři podporované architektury mají obě možnosti v souborech APK jádra `linux-lts`
-Alpine. Soubor architektury byl zúžen po testech obrazu x86_64 níže; jejich zaznamenané ISO
+Soubory APK jádra `linux-lts` od Alpine poskytují obě možnosti na všech čtyřech architekturách
+a sestavení kernelu UFLinux odmítne variantu, jejíž konečná konfigurace by `RD_ZSTD` nebo
+`SQUASHFS_ZSTD` ztratila, takže obraz nikdy nezjistí pozdě, že jádro nedokáže rozbalit vlastní
+raný uživateský prostor. Jediná výjimka je záměrná: obraz `qcs6490` komprimuje initramfs
+gzipem, protože vendor kernel této desky `CONFIG_RD_ZSTD` zakazuje.
+Soubor architektury byl zúžen po testech obrazu x86_64 níže; jejich zaznamenané ISO
 hashe a inventáře zůstávají historickými důkazy.
 
 Pomocník image-only před podpisem odstraní firmware zařízení z modloop; bezdrátová regulační

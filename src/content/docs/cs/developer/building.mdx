@@ -56,7 +56,8 @@ převzatých zdrojů (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, b
 portálu GTK4, motivy labwc a ReGreet). Určuje také volby funkcí a výchozí časové razítko
 zdrojů. Stažené soubory se kontrolují při každém opětovném použití.
 
-Sekce `apps` připíná vlastní úložiště aplikací UFLinux, které publikuje `uflinux-files`: jeho
+Sekce `apps` připíná vlastní úložiště aplikací UFLinux, které publikuje osmnáct balíčků
+včetně `uflinux-files`: jeho
 URL, podpisový klíč, klíč hash a indexované architektury. Samotný index nemá připnutý kontrolní součet, protože
 repozitář se znovu publikuje při každém sestavení balíčků. Stabilním odkazem je jeho URL.
 Stejný postup platí pro repozitář Nura používaný u obrazu QCS6490. `scripts/check.py` ověřuje kolíky
@@ -70,7 +71,7 @@ bezpečnostní revize. Vyřešené verze balíčků a hash jsou zaznamenány, al
 
 ## Fáze sestavení
 
-Vlastní soubory APK Forty-seven jsou sestaveny v devíti původech:
+Sestavuje se padesát dva vlastních souborů APK, v deseti původech:
 
 | Původ | APK |
 | --- | --- |
@@ -83,6 +84,17 @@ Vlastní soubory APK Forty-seven jsou sestaveny v devíti původech:
 | `uflinux-rds` | Vzdálená plocha: runtime, ladění, dokumentace, server, webový klient, systémový pomocník, VAAPI backend (sedm) |
 | `uflinux` | distribuční balíčky (jedenáct) |
 | `simp1e-cursors` | schéma Simp1e a jeho varianta Adwaita-dark (dvě) |
+| `uflinux-nvidia` | userspace pro open kernel moduly NVIDIA: ovladač, knihovny, utility, firmware, OpenCL (pět) |
+
+`uflinux-nvidia` se sestavuje jen pro x86_64, protože open kernel moduly, ke kterým se hodí, se
+publikují jen pro tuto architekturu; matice, slučovací krok ani repozitář ho jinde nezařazují.
+
+**Jádro mezi těmito původy není.** Flavoury jádra UFLinux se sestavují v
+[`UFlinux-project/kernel`](https://github.com/UFlinux-project/kernel) a publikují s jeho
+vydáními; toto sestavení stáhne podepsané balíčky potřebných flavourů, zkontroluje každé aktivum
+proti digestu, který zveřejní GitHub, a připraví je jako index pro danou architekturu. Nastavením
+`UFLINUX_KERNEL_TAG` udržíte každý krok jedné úlohy na stejném vydání jádra. Viz
+[Kernel a ladění systému](../reference/kernel.md).
 
 Přidělený upstream zdroj ConnMan a patche kompatibility Alpine jsou zachovány se vstupy
 sestavení.
@@ -98,7 +110,7 @@ sestavení.
 
 ## Sestavení jednoho balíčku
 
-Použijte stejný vstupní bod a opakujte nezávisle pro každý z devíti počátků:
+Použijte stejný vstupní bod a opakujte nezávisle pro každý z deseti původů:
 
 ```sh
 sudo --preserve-env=APK_REPOSITORY_URL bash scripts/build.sh --arch x86_64 \
@@ -124,9 +136,10 @@ nejprve svůj report clean-rebuild. Paralelní sestavení uchovávají soubory A
 vstupy nákladu a zdroje samostatně pod `out/inputs/ARCH/ORIGIN`, s původem v názvu aktiva
 vydání; sekvenční sestavení zachovávají původní formát four-archive.
 
-GitHub zkompiluje devět zdrojů nezávisle: požadavek na stažení nebo push `main` naplánuje
-devět úloh kompilace (pouze x86_64) a značka vydání nebo full-matrix naplánuje ruční spuštění
-fifty-four – jeden na architekturu a původ – s maximálně osmi úlohami kompilace najednou.
+GitHub kompiluje deset původů nezávisle: pull request nebo push na `main` naplánuje deset
+kompilačních úloh (pouze x86_64) a značka vydání nebo ruční spuštění full-matrix naplánuje
+sedmatřicet – jednu na architekturu a původ, kromě tří architektur, kde `uflinux-nvidia`
+neexistuje – s nejvýše osmi kompilačními úlohami najednou.
 Každý původ má svůj vlastní VM, vývojový podpisový klíč, časový limit a mezipaměť.
 
 ## Výstupy

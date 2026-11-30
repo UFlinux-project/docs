@@ -13,12 +13,18 @@ private key.
 
 ## The pipeline
 
-Compilation runs as nine independent package-origin jobs per architecture — `connman`,
-`gpu-screen-recorder`, `musl`, `simp1e-cursors`, `uflinux`, `uflinux-rds`, `uflinux-regreet`,
-`uflinux-settings` and `xdg-desktop-portal-gtk4` — each with its own VM, development signing key,
-timeout and cache. PR and `main` builds schedule nine
-compile jobs; manual and tag runs schedule fifty-four, one per architecture and origin, with at
+Compilation runs as ten independent package-origin jobs per architecture — `connman`,
+`gpu-screen-recorder`, `musl`, `simp1e-cursors`, `uflinux`, `uflinux-nvidia`, `uflinux-rds`,
+`uflinux-regreet`, `uflinux-settings` and `xdg-desktop-portal-gtk4` — each with its own VM,
+development signing key,
+timeout and cache. PR and `main` builds schedule ten
+compile jobs; manual and tag runs schedule thirty-seven, one per architecture and origin,
+minus the three architectures where `uflinux-nvidia` is not published, with at
 most eight running at once.
+
+The kernel is not compiled here. The first step of a run resolves the newest release of the
+kernel repository and exports that tag as `UFLINUX_KERNEL_TAG` to every later job, so that a
+release published halfway through the run cannot give one job a newer kernel than another.
 
 Heavy Rust builds and their native clean-rebuild comparisons run independently. Signing and
 ISO assembly wait for a complete validated set of APKs. The image job checks completeness,
@@ -54,7 +60,7 @@ Add the **PEM file contents** — not paths, not base64 — as the `APK_SIGNING_
 uploaded RSA pair, for example — is rejected rather than silently accepted. See
 [Repository setup](./repository-setup.md).
 
-The apps repository that publishes `uflinux-files` is signed by a **separate** key,
+The apps repository that publishes the desktop applications is signed by a **separate** key,
 `uflinux3.ec384.pub`, which `uflinux-release` installs and which is also published next to the
 apps index.
 

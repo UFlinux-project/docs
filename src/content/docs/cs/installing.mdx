@@ -12,13 +12,14 @@ UFLinux se instaluje ze stejného ISO, ze kterého bootujete live systém. Insta
 bere z podepsaného repozitáře na médiu, takže instalace offline funguje; přepínač `--online`
 povolí i oficiální zrcadla Alpine pro balíčky, které na médiu nejsou.
 
-Live obraz i nainstalovaný systém mají sbírku `linux-firmware` od Alpine kromě
-Snapdragon-only `linux-firmware-qcom` (163 MiB Snapdragon blobů, které žádný PC nepotřebuje),
-která se dodává jen v obraze pro Arrow Dragon Q6A. Seznam nese `config/firmware-packages.txt`.
-
-Oba obrazy pro PC a obrazy pro desky — Raspberry Pi, Qualcomm, SpacemiT K1 a virtuální stroje
-— tuto stránku přeskočily: zapisují se na celý disk a nainstalované už jsou. Viz
+Obrazy pro zařízení — PC, Raspberry Pi, Qualcomm, SpacemiT K1 a virtuální stroje — tuto
+stránku přeskočí úplně: zapisují se na celý disk a nainstalované už jsou. Viz
 [Obrazy pro zařízení](./devices/index.md).
+
+Live desktop i jeho základní balíčky startují z média bez sítě. Live obraz i nainstalovaný
+systém obsahují sbírku `linux-firmware` od Alpine kromě Snapdragon-only
+`linux-firmware-qcom`, která se dodává jen v obraze pro Arrow Dragon Q6A; seznam je
+`config/firmware-packages.txt` v repozitáři.
 
 ## Co instalátor očekává
 
@@ -30,13 +31,16 @@ Kořenový systém **musí být XFS** a `/boot` musí být samostatný souborov�
 | Firmware | Kořen | Souborový systém pro /boot |
 | --- | --- | --- |
 | UEFI | XFS na `/mnt` | FAT32 EFI systémový oddíl na `/mnt/boot` |
-| Legacy BIOS | XFS na `/mnt` | ext4 na `/mnt/boot` |
+| Legacy BIOS | XFS na `/mnt` | FAT32 na `/mnt/boot`, a navíc BIOS boot oddíl |
 | PowerPC | XFS na `/mnt` | ext4 na `/mnt/boot` a navíc PReP oddíl |
 
 Praktická velikost `/boot` je 1 GiB, pro kořen aspoň 8 GiB.
 
-U BIOS layoutů musí být oddíl `/boot` označený jako zaváděcí: atribut `LegacyBIOSBootable` na
-GPT, nebo příznak active na primárním oddílu MBR (musí být jediný, který ho má).
+Bootování přes BIOS používá GRUB, takže na GPT disk potřebuje **jeden vyhrazený BIOS boot
+oddíl o velikosti aspoň 1 MiB** (typ `21686148-6449-6E6F-744E-656564454649`) a na MBR aspoň
+1 MiB místa před prvním oddílem pro core image GRUBu. Samotný `/boot` musí být FAT32 na obou
+firmwarech — instalátor nic jiného nepřijme — protože jedno FAT32 rozložení obslouží GRUB na
+BIOS i EFI systémový oddíl na UEFI. Režim BIOS se nabízí jen pro x86_64.
 
 Instalace na ARM a RISC-V vyžadují v této verzi UEFI. Layouty s U-Boot a instalace na
 Raspberry Pi jsou mimo tento instalátor. DASD úložiště se nepodporuje.
@@ -88,15 +92,36 @@ Kořen musí být prázdný kromě `boot` a `lost+found`. Souběžné instalace 
 
 ## Co se zapíše
 
-Systémy s UEFI dostanou **systemd-boot** s jádrem a initramfs přímo na EFI systémovém oddíle,
-takže aktualizace balíčků vymění soubory, které firmware skutečně startuje. UFLinux se
-zaregistruje ve firmware UEFI a nainstaluje i svou záložní cestu.
+Každá třída firmwaru bootuje **GRUB**. Konfiguraci generuje
+`/usr/libexec/uflinux-boot-menu` do `/boot/grub/grub.cfg` motivem UFLinux, obrazy
+mikrokódu CPU, když jsou nainstalované, a Memtest86+, pokud ho instalační médium obsahuje.
+Jádro a initramfs se odkazují jako soubory pod `/boot`, takže aktualizace jádra vymění to,
+co firmware skutečně načítá.
+
+- **UEFI:** GRUB se instaluje jako `EFI/UFLinux/grub<arch>.efi`, kopíruje se na cestu
+  removable media `EFI/BOOT/BOOT<ARCH>.EFI`, aby stejný disk nabotoval i na stroji bez
+  boot proměnné, a položka pro `EFI/UFLinux/…` se ve firmware zaregistruje přes
+  `efibootmgr`.
+- **Legacy BIOS:** core image GRUBu `i386-pc` se zapíše na celý disk předaný přes
+  `--boot-disk`, jeho moduly jsou v `/boot/grub`.
+- **PowerPC:** GRUB zapisuje instalátor Alpine do PReP oddílu.
+
+Nainstalovaný systém nastaví `disable_trigger=1` v `/etc/update-grub.conf`: obraz vlastní
+`grub.cfg`, takže transakce balíčku jádra vymění jádro a initramfs na místě místo toho, aby
+za zády menu přegenerovala.
+
+Nainstalované jádro je **flavour jádra UFLinux** pro danou architekturu — `uflinux-x86_64`
+nebo `uflinux-aarch64` — a `linux-lts` od Alpine na architekturách, které flavour UFLinux
+nemají. Viz [Kernel a ladění systému](./reference/kernel.md). Položky menu se vytvářejí
+s vypnutými workarounds na zranitelnosti CPU; ta politika je zapsaná v
+`/etc/uflinux/boot.conf` a je nastavitelná v [Nastavení → Výkon](./desktop/settings.md#výkon).
 
 Nainstalovaný systém dostane:
 
 - nový běžný účet s `doas` ověřovaným heslem a **zamčeným účtem root**;
 - úplný seznam stabilních repozitářů — podepsaný repozitář UFLinux, odpovídající Alpine
-  `main` a `community` a na architekturách, které indexuje, také repozitář aplikací UFLinux;
+  `main` a `community` a na architekturách, které indexuje, také repozitář aplikací UFLinux
+  (viz [Aktualizace](./updating.md));
 - ReGreet jako přihlašovací obrazovku s tmavým motivem adw-gtk3, která startuje prostředí
   přímo a bez výběru relace;
 - initramfs s grafickými ovladači, které byly aktivní během instalace, takže raná grafika

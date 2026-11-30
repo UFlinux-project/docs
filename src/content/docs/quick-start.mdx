@@ -36,7 +36,8 @@ boot-tested, on both legacy BIOS and UEFI firmware.
 
 ## 2. Boot the live image
 
-Write the ISO to a USB stick — GNOME Disks, `dd`, or `pnpm`-style writers all work:
+Write the ISO to a USB stick — GNOME Disks, `dd`, or any image writer that can copy a
+hybrid ISO:
 
 ```sh
 doas dd if=uflinux-0.1.0-x86_64.iso of=/dev/sdX bs=4M oflag=sync status=progress
@@ -75,7 +76,7 @@ flyout, and the clock, which opens a calendar with a notification centre. The ba
 | Keys | Action |
 | --- | --- |
 | `Super` | Open the Start menu |
-| `Super` + `Space` | Application launcher |
+| `Super` + `R` or `Super` + `Space` | The same menu, for keyboards with only one Super key |
 | `Super` + `Enter` | Terminal (Ptyxis) |
 | `Super` + `E` | Files (UFLinux Files) |
 | `Super` + `I` | Settings |
@@ -83,8 +84,9 @@ flyout, and the clock, which opens a calendar with a notification centre. The ba
 | `Print Screen` | Screenshot and recording tool |
 
 Installed applications include Ptyxis, UFLinux Files, Loupe, htop, Firefox with uBlock
-Origin, Mako, Transmission, Celluloid, GNOME Disks and File Roller. UFLinux Files comes
-from the apps repository and is not published for every architecture. See
+Origin, Mako, Transmission, Celluloid, GNOME Disks and File Roller. The apps repository that
+carries Files — and the `*craft` applications, Mission Center and HardInfo2 — is published for
+every supported architecture. See
 [Desktop overview](./desktop/overview.md) for the full picture and
 [Keyboard shortcuts](./reference/keyboard-shortcuts.md) for every binding.
 

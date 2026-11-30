@@ -34,7 +34,8 @@ startu, a to na legacy BIOS i UEFI.
 
 ## 2. Nabootujte live obraz
 
-Zapište ISO na USB:
+Zapište ISO na USB — GNOME Disks, `dd` nebo jakýkoli program na zápis obrazů, který umí
+zkopírovat hybridní ISO:
 
 ```sh
 doas dd if=uflinux-0.1.0-x86_64.iso of=/dev/sdX bs=4M oflag=sync status=progress
@@ -50,7 +51,8 @@ Live relace běží celá z média a k přístupu k ploše nepotřebuje síť. D
 - SSH není zapnuté, takže stroj není z defaultu dostupný ze sítě.
 
 Live obraz načítá kořenový systém do RAM a obsahuje i sbírku `linux-firmware` od Alpine,
-jen bez Snapdragon-only `linux-firmware-qcom`, takže potřebuje výrazně více paměti než
+jen bez Snapdragon-only `linux-firmware-qcom`, která se dodává jen v obraze pro Arrow Dragon Q6A,
+takže potřebuje výrazně více paměti než
 nainstalovaný systém. Počítejte nejméně s 4 GiB.
 
 ## 3. Připojte se k síti
@@ -70,7 +72,7 @@ nastavení a hodiny, které otevírají kalendář s centrem oznámení. Základ
 | Klávesy | Akce |
 | --- | --- |
 | `Super` | Otevřít nabídku Start |
-| `Super` + `Space` | Spouštěč aplikací |
+| `Super` + `R` nebo `Super` + `Space` | Ta samá nabídka, pro klávesnice s jedinou klávesou Super |
 | `Super` + `Enter` | Terminál (Ptyxis) |
 | `Super` + `E` | Soubory (UFLinux Files) |
 | `Super` + `I` | Nastavení |
@@ -78,8 +80,9 @@ nastavení a hodiny, které otevírají kalendář s centrem oznámení. Základ
 | `Print Screen` | Nástroj na snímky a záznam obrazovky |
 
 Nainstalované aplikace zahrnují Ptyxis, UFLinux Files, Loupe, htop, Firefox s uBlock Origin,
-Mako, Transmission, Celluloid, GNOME Disks a File Roller. UFLinux Files pochází z repozitáře
-aplikací a není publikován pro všechny architektury. Podrobnosti jsou v
+Mako, Transmission, Celluloid, GNOME Disks a File Roller. Repozitář aplikací, který nese Soubory
+— a aplikace `*craft`, Mission Center a HardInfo2 — je publikován pro každou podporovanou
+architekturu. Podrobnosti jsou v
 [Přehledu pracovního prostředí](./desktop/overview.md)
 a všechny vazby v [Klávesových zkratkách](./reference/keyboard-shortcuts.md).
 
@@ -92,6 +95,9 @@ Než to uděláte, zkontrolujte si plán rozdělení disku. UFLinux v režimu �
 neparticionuje ani nformátuje** a vedený režim smaže celý disk. Kořen nainstalovaného systému
 musí být **XFS** s samostatným `/boot`.
 
-Oba režimy i příkazový instalátor popisuje stránka [Instalace](./installing.md).
+Oba režimy i příkazový instalátor popisuje stránka [Instalace](./installing.md). PC, které má
+instalátor přeskočit úplně, se místo toho může zapsat jedním z předinstalovaných obrazů zařízení
+— `pc-xfs` na pevný disk nebo SSD, `pc-f2fs` na flash disk nebo SD kartu, vedle `qcs6490`, `rpi`,
+`spacemit-k1` a `vm`. Viz [Obrazy pro zařízení](./devices/index.md).
 
 <UpstreamSource path="README.md" />

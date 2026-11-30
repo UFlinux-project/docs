@@ -29,9 +29,10 @@ each chosen or written for a specific job. It has no GNOME or KDE dependencies.
 | Time sync | ConnMan's SNTP client |
 
 Settings and the desktop shell are Rust workspaces using plain GTK4 and the user's GTK
-theme. Neither depends on libadwaita, GNOME Settings, or the GNOME settings daemon. The
-Start menu is compiled into the `uflinux-desktop` binary, so the taskbar and the menu are
-one process.
+theme. Neither depends on libadwaita, GNOME Settings, or the GNOME settings daemon. UFLinux
+Files is the exception: it is a libadwaita application, so libadwaita is on the system for
+that one program. The Start menu is compiled into the `uflinux-desktop` binary, so the
+taskbar and the menu are one process.
 
 ## Session start
 
@@ -41,10 +42,16 @@ dependencies still determine ordering. Set `rc_parallel="NO"` in that file when
 diagnosing a boot problem — the change takes effect on the next boot and survives
 upgrades.
 
-ReGreet starts the UFLinux session directly. There is no session selector. The unified
-desktop is the default session: `uflinux-autostart` starts `uflinux-desktop --supervise`,
-which keeps the resident shell running. The Start menu starts hidden with its widgets,
-layout and application catalog already prepared, so opening it is fast.
+The greeter is ReGreet, running inside `cage` — a single-window compositor used only for the
+login screen, not for the desktop. Signing in runs `/usr/bin/uflinux-session`, which sets the
+session environment, opens a private D-Bus session bus and hands over to
+`/usr/libexec/uflinux-compositor`; there is no session selector, `uflinux.desktop` is the only
+entry. The compositor then starts `labwc`, whose autostart hook runs
+`/usr/libexec/uflinux-autostart`: PipeWire and WirePlumber, the theme and printing sync
+helpers, Mako, the `uflinux-settingsd` session service, and `uflinux-desktop --supervise`,
+which keeps the resident shell running. The Start menu is compiled in but starts hidden, with
+its widgets, layout and application catalog already prepared, so opening it is fast. The live
+image skips the greeter and signs the `live` user in the same way.
 
 ## Renderer selection
 
@@ -60,22 +67,33 @@ software-rendering allocations.
 
 ## Installed applications
 
-Every architecture ships:
+The `uflinux-desktop` meta package is what an installed system gets, and it pulls in:
 
-- **Firefox** with uBlock Origin
 - **Ptyxis** terminal, opened with `Super` + `Enter`
 - **Loupe** image viewer and **htop**
-- **Celluloid** media player
-- **Transmission** BitTorrent client
+- **Celluloid** media player and **Transmission** BitTorrent client
 - **Mako** notifications
 - **GNOME Disks** and **File Roller** for images and archives
-- **gpu-screen-recorder** as the screenshot and screen-recording backend
+- **gpu-screen-recorder** as the screenshot and screen-recording backend, with a VA-API Mesa
+  driver so hardware encoding works
+- **UFLinux Files** (`uflinux-files`), from the apps repository
 - **BlueZ** for Bluetooth and ConnMan's VPN daemon for WireGuard tunnels
+- the **CUPS** and **SANE** stack for printing and scanning
 
-**UFLinux Files** (`uflinux-files`) comes from the apps repository on every supported
-architecture. **Remote Desktop** (RDP) ships
-in the image too, but **disabled by default**, so nothing listens on any port until you
+The browser is chosen per architecture: **Firefox** with **uBlock Origin** on x86_64, aarch64
+and ppc64le, and **Firefox ESR** on riscv64, where Alpine builds no current Firefox and the
+extension has nowhere to install.
+
+Printing and scanning are **installed but inert**: `cupsd` and `avahi-daemon` are in no
+runlevel and the Document Scanner stays hidden until the toggle in
+[Settings → Printing](./settings.md#printing) turns the stack on.
+
+**Remote Desktop** (RDP) ships in the image too, but **disabled by default**, so nothing listens on any port until you
 turn it on — see [Remote Desktop](./remote-desktop.md).
+
+The apps repository carries more than what is preinstalled: fifteen `*craft` productivity and
+media applications, Mission Center and HardInfo2 sit in the same repository as Files, so they
+are an `apk add` away rather than a download and a flatpak.
 
 ## Memory
 

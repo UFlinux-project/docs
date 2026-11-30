@@ -24,7 +24,9 @@ The UFLinux repository for the current baseline is:
 https://repo.uflinux.org/apk/v3.24/uflinux
 ```
 
-Alongside it, the apps repository publishes `uflinux-files`, the desktop's file manager:
+Alongside it, the apps repository publishes eighteen packages: UFLinux Files, the desktop's
+file manager, the fifteen `*craft` productivity and media applications, Mission Center and
+HardInfo2:
 
 ```text
 https://apps-repo.uflinux.org/apk/v3.24/uflinux-apps
@@ -33,6 +35,14 @@ https://apps-repo.uflinux.org/apk/v3.24/uflinux-apps
 The apps repository provides packages for every supported architecture. The
 `uflinux-release` package configures the repository and installs its signing key,
 `uflinux3.ec384.pub`.
+
+On the architectures that have a UFLinux kernel flavour, `/etc/apk/repositories` carries one
+more line: a per-architecture index of kernel packages,
+`https://repo.uflinux.org/apk/v3.24/uflinux/<arch>/Packages.adb`. Those packages are built in
+[`UFlinux-project/kernel`](https://github.com/UFlinux-project/kernel) and published with its
+releases rather than compiled in the distribution build, so a kernel update reaches the system
+through `apk upgrade` like any other package, verified against the separate
+`uflinux-kernel.ec.pem.pub` key. See [Kernel and system tuning](./reference/kernel.md).
 
 ## Staying on a supported combination
 
@@ -53,6 +63,8 @@ file you had changed.
 | `/etc/xdg` | Packaged desktop defaults |
 | `~/.config/labwc/` | Personal compositor overrides |
 | `~/.config/uflinux/` | UFLinux Settings, taskbar and Start menu preferences |
+| `/etc/uflinux/boot.conf` | CPU vulnerability workaround policy the boot menu reads |
+| `/etc/uflinux/rds.json` | Remote Desktop Services configuration |
 | `/etc/tlp.d/` | Power profile drop-ins |
 | `/etc/uflinux/power.json` | Physical power-button policy (root-owned) |
 

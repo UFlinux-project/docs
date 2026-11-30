@@ -18,53 +18,57 @@ experimentální, je specifický a stojí za to mu porozumět, než si jeden fla
 | ID desky | `qcs6490` |
 | Desky | Arrow Dragon Q6A a podobné desky QCS6490 |
 | Architektura | aarch64 |
-| Jádro | Nura `linux-postmarketos-qcom-sc7280` |
-| Spouštění | Deska UEFI + `systemd-boot` |
+| Jádro | varianta UFLinux `dragon-q6a` |
+| Spouštění | UEFI desky + GRUB postavený pro tento firmware |
 | Kořenový souborový systém | f2fs, štítek `UFLINUX_ROOT` |
 | Velikost | 6144 MiB nekomprimováno |
 | Stav | Experimentální |
 
-## Proč se nepoužívá jádro Alpine
+## Proč jádro není obecné
 
-Některé desky QCS6490 nemají strom zařízení firmware-provided a `linux-lts` od Alpine není ani
+Některé desky QCS6490 nemají strom zařízení od firmwaru a `linux-lts` od Alpine není ani
 nakonfigurován, ani záplatován pro displej platformy – takže HDMI zůstává černý. To bylo
-pozorováno na skutečném hardwaru: firmware desky dosáhl `systemd-boot` a záznam se načetl, ale
+pozorováno na skutečném hardwaru: firmware desky dosáhl zavaděče a záznam se načetl, ale
 na obrazovce se nic neobjevilo.
 
-Image tedy provozuje hlavní jádro z **Nura**, distribuce postmarketOS. Dodává vestavěné
-ovladače Qualcomm, stromy deskových zařízení pod `/boot/dtbs` a obraz `linux.efi` zboot, který
-`systemd-boot` načítá přímo.
+Obraz tedy provozuje vlastní variantu jádra, postavenou v repozitáři kernelu UFLinux z
+vendor stromu desky s ovladači Qualcomm, které platforma potřebuje, a s devicetreen Dragon
+Q6A. Jeho initramfs je komprimován `gzip` místo Zstandardu, protože to je jediný formát, který
+firmwar této desky přečte, a nese bloby Qualcomm firmwaru, které GPU a displej potřebují
+ještě před existencí kořenového souborového systému.
 
-Ovladač Nura `dtbloader` EFI je také součástí `EFI/systemd/drivers`. Před spuštěním
-`systemd-boot` nainstaluje strom zařízení desky, který pokrývá desky, jejichž firmware žádný
-neposkytuje.
+Zavaděč je GRUB postavený pro tuto desku, nikoli balíček: firmware potřebuje opravu, kterou
+balíčková verze neobsahuje, takže build sestaví GRUB se malou záplatou a zapíše samostatný
+obraz na `EFI/BOOT/BOOTAA64.EFI`. Jeho vestavěná konfigurace nejprve načte ovladač
+`dtbloader` z `EFI/uflinux/dtbloader.efi`, který nainstaluje strom zařízení desky dřív, než se
+spustí menu – což pokrývá desky, jejichž firmware žádný neposkytuje – a teprve pak čte
+`boot/grub/grub.cfg`.
 
 ## K čemu slouží Nura
 
-Nura se používá **pouze** jako další zdroj balíčku aarch64 připojený ke konkrétní větvi a
-pouze pro toto jádro a ovladač. Samotný index není připnutý – postmarketOS pravidelně
-přestavuje index větve vydání – takže větev je připínáček. Bootloadery a všechny ostatní
-ovladače pocházejí od Alpine a žádný balíček Nura `device-*` nebyl nikdy nainstalován.
+Nura, distribuce postmarketOS, se nyní používá **pouze** na onen ovladač `dtbloader` EFI:
+další zdroj balíků aarch64 připnutý ke konkrétní větvi, stahovaný a rozbalovaný místo
+instalaci. Samotný index není připnutý – postmarketOS pravidelně
+přestavuje index větve vydání – takže větev je připínáček. Kernel, zavaděč i všechno ostatní
+pochází z UFLinuxu a Alpine a žádný balíček Nura `device-*` se nikdy neinstaluje.
 
-Oba balíčky jsou spíše *vyzvednut a rozbalen* než nainstalovány. Nura dodává svou vlastní
-náhradu `mkinitfs`, která je v konfliktu s náhradou Alpine, a apk řeší vše v
-`/etc/apk/repositories` – když jsou obě viditelné, apk odmítá vybrat jakoukoli sadu balíčků,
-která stahuje jádro. Soubory jsou tedy rozbaleny na svých cestách balíčků a stanou se běžným
+Onen ovladač je *stažen a rozbalen* místo nainstalován. Nura dodává svou vlastní náhradu
+`mkinitfs`, která je v konfliktu s tou Alpine, a apk řeší vše v
+`/etc/apk/repositories` – když jsou oba repozitáře viditelné, apk odmítne vybrat jakoukoli sadu
+balíčků, která táhne jádro. Soubor je tedy rozbalen na své cestě balíčku a stává se běžným
 obsahem rootfs bez záznamu Nura v nainstalované databázi.
 
-Dva důsledky, o kterých byste měli vědět:
+Dva důsledky:
 
-- Protože je jádro rozbalené, nespustí se žádný háček `update-kernel`. Obrazový profil ručně
-  sestavuje spouštěcí soubory a generuje initramfs s `mkinitfs` Alpine proti rozbalenému
-  stromu `/lib/modules` – postmarketOS je distribuce merged-usr a rozbaluje své moduly pod
-  `/usr/lib/modules`, takže tam profil propojuje `/lib/modules`.
-- Rozbalené balíčky nemají žádné spouštěče a **nelze upgradovat pomocí `apk`**. Chcete-li
-  posunout jádro dopředu, flashujte novější obraz.
+- Rozbalený balíček nemá žádné spouštěče a **nelze jej upgradovat pomocí `apk`**. Jde o
+  firmware, takže to tolik nestojí; nahradí jej novější obraz.
+- Kernel je naopak běžně nainstalovaný balíček: `update-kernel` a `mkinitfs` Alpine spravují
+  jeho spouštěcí soubory a aktualizace jádra se na desku dostane stejně jako na počítač.
 
 ## Počáteční fáze spouštění na této desce
 
-- **Initramfs musí být gzip-compressed.** Kontrolované jádro Nura `7.0.8-r0` povoluje
-  `CONFIG_RD_GZIP`, ale deaktivuje `CONFIG_RD_ZSTD`, takže nastavení Zstandard ISO by
+- **Initramfs musí být komprimován gzipem.** Vendor kernel, který tato deska spouští, povoluje
+  `CONFIG_RD_GZIP`, ale zakazuje `CONFIG_RD_ZSTD`, takže nastavení Zstandard z ISO by
   zabránilo jádru rozbalit raný uživatelský prostor. `qcs6490` tedy nastavuje
   `initramfs_compression: gzip` v `config/devices.json`; ostatní desky jsou standardně
   Zstandard.
@@ -83,10 +87,11 @@ Dva důsledky, o kterých byste měli vědět:
   relace stále vyžaduje ověření hardwaru. Zrekonstruované initramfs byly zkontrolovány a
   všechny čtyři rané soubory firmwaru byly přítomny a neporušené, ale to je důkaz
   archive-level, ne test desky.
-- **Index modulu se vygeneruje po rozbalení jádra.** Profil na něm vždy spouští `depmod -a`:
-  kontrolovaný balíček Nura `7.0.8-r0` dodává `modules.dep`, jehož položka WireGuard nemá
-  žádné předpoklady, ačkoli modul deklaruje šifrovací a UDP tunelové. Regenerace obnoví
-  závislosti, takže mkinitfs i nainstalovaný `modprobe` nejprve načtou požadované moduly.
+- **Index modulů se pro nainstalované jádro regeneruje.** Profil na něm vždy spouští
+  `depmod -a` místo toho, aby věřil přibalenému `modules.dep`. Důvod byl konkrétní: balíček
+  Nura `7.0.8-r0`, zkoumaný při prvním zprovozňování desky, měl v `modules.dep` položku
+  WireGuard bez předpokladů, ačkoli modul deklaruje šifrovací a UDP tunelové. Regenerace
+  závislosti obnoví, takže mkinitfs i nainstalovaný `modprobe` nejprve načtou požadované moduly.
 - **Moduly displeje jsou načteny z `/etc/modules`.** Celý řetězec HDMI jsou načítatelné moduly
   — můstek Dragon Q6A je ve stromu zařízení popsán jako `radxa,ra620`, což generický ovladač
   `simple-bridge` tvrdí — takže deska je uvádí v `initramfs_modules` a profil je zapisuje do
@@ -98,9 +103,10 @@ Podpora závisí na tom, jaké rozhraní používáte:
 
 - Ethernetové zařízení USB RTL8153 (`0bda:8153`) je řízeno `r8152`, které potřebuje modul
   `mii` – další důvod, proč je index závislosti regenerován.
-- Palubní zařízení AIC USB Wi-Fi (`a69c:8d80`) má **žádný odpovídající ovladač** v
-  kontrolovaném balíčku modulu Nura 7.0.8. Firmware nebo `iwd` samotný nedodává chybějící
-  ovladač, takže jádro Wi-Fi na desce není podporováno jádrem tohoto obrazu. Použijte externí
+- Palubní zařízení AIC USB Wi-Fi (`a69c:8d80`) **nemělo odpovídající ovladač** v balíčku
+  modulů Nura 7.0.8, zkoumaném při prvním sestavování tohoto obrazu. Samotný firmware ani `iwd`
+  chybějící ovladač nedodá, takže Wi-Fi na desce je třeba považovat za nepodporovanou;
+  vlastní varianta kernelu pro tuto desku nebyla znovu kontrolována. Použijte externí
   adaptér.
 
 ## Zápis obrazu
