@@ -1,0 +1,134 @@
+---
+title: Software centre
+description: What UFLinux Software shows, where each package comes from, how the source is chosen, and what an update does.
+---
+
+UFLinux Software is the application you open to put something on the machine and
+to take it off again. It shows one list, whatever the package format or the
+repository, and one entry per application even when four sources offer it.
+
+It is installed with the desktop and needs no configuration to be useful: it reads
+the repositories the system already has and the flatpak remotes already added, and
+it shows what they contain.
+
+## What you see
+
+**Explore** holds applications: things with a name, an icon and a description that
+you would choose. **Installed** holds what is on the machine, including the parts
+of the system you never chose. **Updates** holds what has a newer version
+somewhere. Search covers all of it and answers as you type, from the copy on disk
+rather than from a request per keystroke.
+
+A search for `calc` finds the application, not the nine packages whose names
+contain those four letters. The filtering is deliberate and it is described below,
+because a list that hides things has to say what it hides and on what grounds.
+
+## One application, four places
+
+Firefox can be in the UFLinux apps repository, in Alpine's `community`, on Flathub
+and on FlatPark at the same time. Those are four ways of getting one browser, not
+four browsers, so the store shows one entry with four offerings and names the one
+it would use.
+
+The default is a position in an ordered list of sources:
+
+1. **UFLinux apps** — the applications this project builds and signs.
+2. **UFLinux system** — the repository the desktop itself comes from.
+3. **Alpine `main` and `community`** — the distribution underneath.
+4. **Flathub**, then **FlatPark** — sandboxed applications, in that order.
+
+Anything you add yourself is placed after these, with apk repositories ahead of
+flatpak remotes, so adding a repository never quietly puts it in front of the one
+the system was built from.
+
+### Changing the choice
+
+The **Sources** page lists the sources in the order they are used, and you can
+move one up or down. The store writes one file of its own,
+`/etc/apk/repositories.d/uflinux-software.list`, and edits only the lines inside
+it. A repository that came with the system is listed there and can be moved in the
+order, but switching it off would be an edit to `/etc/apk/repositories`, which
+belongs to the system; asking for that gets you the name of the file that owns the
+line, rather than a switch that does nothing and says nothing. Taking the store away
+again deletes one file and leaves the system's own lines exactly as they were.
+
+On an application's own page you can go further and pick a source for just that
+one: `community` for the browser and Flathub for the chat client is a normal thing
+to want. The choice is remembered against the application, not against the package
+name, and it does not change the order for anything else. Clearing it returns the
+application to the list above.
+
+One cost is worth knowing before you switch a flatpak over to an apk package or the
+other way: the two are updated on different schedules by different people, so a
+pinned application stops following whatever the system would have chosen and starts
+following the source you named.
+
+## System tools and components
+
+Two kinds of package are in the catalogue and not in Explore.
+
+A **system tool** is a program that is furniture: a shell, a daemon, a driver
+helper, the tool a service runs. It is on the Installed page and it is never
+offered an Install button on its own, because nobody installs `busybox` by
+browsing for it.
+
+A **component** is a library, a font, a data file, a shell completion. It is what
+an application pulled in, and it has no icon or description of its own to show.
+
+Both are hidden because Alpine publishes no statement beside its package indexes
+about what is an application, so the store decides with a rule it can explain: a
+package that is somebody else's subpackage, or part of the base system, or that
+installs no program and no application metadata, is not a thing you are choosing.
+The **Show all packages** switch turns the rest on, and an entry says which rule
+put it in the category it is in — which is the difference between a filter that
+works and a filter that surprises you.
+
+## Updates
+
+The store refreshes its own copy of the repository indexes in the background, and
+the badge on its icon is raised from that run rather than from the last time you
+had the window open. The repository page shows when each source was last asked and
+what it said.
+
+**Updates** lists what has a newer version, from which source, and how much it
+will download and occupy. Nothing is installed by reading that page. Installing,
+removing and updating ask you for your password once per session; changing the list
+of repositories asks every time, because a new repository is a statement about
+software nobody has looked at yet.
+
+Installing an application is not the same operation as installing an update to it:
+an update replaces what is there, an installation brings in the dependencies that
+were not, and the page tells you which one it is about to do and how big it is
+before it starts.
+
+## When a repository does not answer
+
+A repository that is down, unplugged or behind a captive portal is a fact about
+that repository, not a reason to show you an empty window. The store keeps the copy
+it already had, keeps offering those packages, and marks the source on the
+repository page as not refreshed with the reason it gave. The updates page then
+says which sources it could reach, so "no updates" is never read as "up to date"
+when the real answer is "one repository did not reply".
+
+Nothing is thrown away to make room for a repository that might come back. The
+downloaded indexes are kept as they arrived, and the caches are rebuilt from them
+offline if you ask.
+
+## Where the files are
+
+| Path | What lives there |
+| --- | --- |
+| `~/.cache/uflinux-software/` | the catalogue, the search index, the downloaded indexes and the icons |
+| `~/.config/uflinux/software/` | your preferences, including the source order and per-application choices |
+| `/etc/apk/repositories` | the repositories themselves, which stay the system's |
+
+Deleting the cache directory costs one round of downloads and loses nothing else:
+it is a cache, and the store rebuilds it on the next refresh.
+
+More about packages in general on the [Updates and packages](../updating.md) page.
+
+The store's source is [UFlinux-project/store](https://github.com/UFlinux-project/store)
+and the recipe that builds it is `aports/apps/uflinux-software/APKBUILD` in
+[UFlinux-project/apps](https://github.com/UFlinux-project/apps). There is no
+"derived from a file in the main repository" line here, because that is not where
+this one comes from.

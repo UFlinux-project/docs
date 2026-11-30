@@ -1,0 +1,129 @@
+---
+title: "Centrum softwaru"
+description: "Co Centrum softwaru ukazuje, odkud se balíčky berou, jak se vybírá zdroj a co dělá aktualizace."
+---
+
+Centrum softwaru je aplikace, kterou otevřete, když chcete do počítače něco přidat
+nebo něco naopak odebrat. Má jeden seznam bez ohledu na formát balíčku i na to, z
+kterého repozitáře pochází, a jednu položku na aplikaci — i tehdy, když ji nabízí
+čtyři zdroje.
+
+Je součástí pracovního prostředí a nic v něm nastavovat nemusíte, aby byl
+použitelný: přečte repozitáře, které systém už má, i přidané flatpak remote, a
+ukáže, co v nich je.
+
+## Co v něm uvidíte
+
+**Prohlížet** obsahuje aplikace, tedy věci s názvem, ikonou a popisem, které by
+člověk vybíral. **Nainstalováno** ukazuje vše na počítači, včetně částí systému,
+o kterých jste nikdy nerozhodovali. **Aktualizace** má to, co má někde novější
+verzi. Hledání platí pro všechna tři a odpovídá průběžně z toho, co už je na disku,
+ne dotazem na každé napsané písmeno.
+
+Výraz `calc` najde kalkulačku, ne devět balíčků, které ta čtyři písmena mají v
+názvu. Které věci se schovávají, není náhoda, ale pravidlo popsané níže — seznam,
+který něco skrývá, totiž musí říct co a proč.
+
+## Jedna aplikace, čtyři místa
+
+Firefox může být zároveň v repozitáři aplikací UFLinux, v Alpine `community`, na
+Flathubu i na FlatParku. To jsou čtyři způsoby, jak nainstalovat tentýž prohlížeč,
+ne čtyři prohlížeče. Centrum proto ukazuje jednu položku se čtyřmi nabídkami a říká,
+kterou z nich by použilo.
+
+Rozhoduje pořadí zdrojů:
+
+1. **Aplikace UFLinux** — aplikace, které tento projekt sestavuje a podepisuje.
+2. **Systém UFLinux** — repozitář, ze kterého pochází samo pracovní prostředí.
+3. **Alpine `main` a `community`** — distribuce pod tím.
+4. **Flathub** a pak **FlatPark** — izolované aplikace, v tomto pořadí.
+
+Cokoliv přidáte sami, se řadí za tyto zdroje, apk repozitáře před flatpak remote.
+Přidání vlastního repozitáře vás tedy nikdy nepředřadí ten, ze kterého byl systém
+sestaven.
+
+### Jak zdroj změnit
+
+Stránka **Zdroje** vypisuje zdroje v pořadí, ve kterém se používají, a každý z nich
+se dá posunout nahoru nebo dolů. Centrum zapisuje jeden vlastní soubor,
+`/etc/apk/repositories.d/uflinux-software.list`, a mění jen řádky v něm. Repozitář,
+který přišel se systémem, na stránce také je a v pořadí se přesunout dá, ale
+vypnout by znamenalo sáhnout do `/etc/apk/repositories`, které patří systému; taková
+žádost dostane odpověď se jménem souboru, kterému ten řádek patří, místo přepínače,
+který nic neudělá a nic neřekne. Odstranění centra smaže jeden soubor a systémové
+řádky nechá o samotě.
+
+Na stránce konkrétní aplikace lze zajít dál a zvolit zdroj jen pro ni. Prohlížeč z
+`community` a chatovací klient z Flathubu je běžná kombinace. Volba se pamatuje k
+aplikaci, ne k názvu balíčku, a pořadí pro ostatní nemění. Když ji zrušíte, aplikace
+se vrátí k pravidlům výše.
+
+Jednu cenu za přepnutí flatpak aplikace na apk balíček (nebo naopak) je dobré znát
+předem: ty dva zdroje aktualizují různí lidé v jinou dobu, takže aplikace se
+zvoleným zdrojem přestane následovat to, co by zrovna vybral systém, a začne
+následovat zdroj, který jste pojmenovali vy.
+
+## Systémové nástroje a komponenty
+
+Dva druhy balíčků v katalogu jsou, ale do stránky Prohlížet nechodí.
+
+**Systémový nástroj** je program, který patří k vybavení: shell, démon, nástroj,
+kterým něco běží. Je na stránce Nainstalováno, ale tlačítko Instalovat samo pro sebe
+nedostane — `busybox` si nikdo nevyhledává ručně.
+
+**Komponenta** je knihovna, písmo, datový soubor nebo doplnění pro příkazový řádek.
+Je to něco, co si vyžádala nějaká aplikace, a nemá vlastní ikonu ani popis.
+
+Oba druhy se schovávají proto, že Alpine nezveřejňuje vedle svých indexů žádné
+prohlášení o tom, co je aplikace. Centrum se proto řídí pravidlem, které umí
+vysvětlit: balíček, který je podbalíčkem něčího aportu, nebo součástí základu
+systému, nebo neinstaluje žádný program ani metadata aplikace, není věcí, kterou si
+vybíráte. Přepínač **Zobrazit všechny balíčky** je přidá a každá položka umí říct,
+které pravidlo ji kam zařadilo — to je rozdíl mezi filtrem, kterému věříte, a
+filtrem, který překvapí.
+
+## Aktualizace
+
+Své kopie indexů repozitářů centrum obnovuje samo na pozadí a odznak na ikoně
+pochází z tohohle běhu, ne z naposledy otevřeného okna. Stránka repozitářů říká,
+kdy se naposledy na který zdroj sahalo a co odpověděl.
+
+Stránka **Aktualizace** vypisuje, co má novější verzi, ze kterého zdroje a kolik se
+toho stáhne a zabere. Samotné čtení nic nenainstaluje. Instalace, odebrání a
+aktualizace se ptají na heslo jednou za relaci, změna seznamu repozitářů pokaždé —
+nový repozitář je tvrzení o softwaru, který si nikdo prohlédnout nestihl.
+
+Instalace aplikace a aktualizace téže aplikace nejsou táž operace: aktualizace
+nahrazuje to, co už na disku je, instalace přináší závislosti, které tam ještě
+nejsou. Stránka řekne, kterou z nich chystá a jak bude velká, dřív než s ní začne.
+
+## Když repozitář neodpoví
+
+Repozitář, který je vypnutý, nedostupný nebo za přihlašovací portálem, je
+skutečnost o tom repozitáři, ne důvod ukázat prázdné okno. Centrum si nechá to, co
+už mělo, balíčky nabízí dál a na stránce repozitářů označí daný zdroj jako
+neobnovený i s důvodem, který padl. Stránka aktualizací pak říká, kterých zdrojů se
+dosáhlo, aby „žádné aktualizace“ nebylo čteno jako „vše aktuální“, když ve
+skutečnosti jeden repozitář neodpověděl.
+
+Nic se zahazuje jen proto, aby bylo místo na repozitář, který se možná vrátí.
+Stažené indexy se uchovávají přesně tak, jak přišly, a katalog se z nich dá sestavit
+znovu i bez sítě.
+
+## Kde jsou soubory
+
+| Cesta | Co tam je |
+| --- | --- |
+| `~/.cache/uflinux-software/` | katalog, vyhledávací index, stažené indexy a ikony |
+| `~/.config/uflinux/software/` | vaše předvolby, včetně pořadí zdrojů a voleb pro jednotlivé aplikace |
+| `/etc/apk/repositories` | repozitáře samotné, které zůstávají součástí systému |
+
+Smazání adresáře s cache stojí jedno dotáhnutí dat a nic víc se neztratí: je to
+cache, příští obnovení ji postaví znovu.
+
+Podrobnosti o balíčcích obecněji má stránka [Aktualizace a balíčky](../updating.md).
+
+Zdroj centra je [UFlinux-project/store](https://github.com/UFlinux-project/store) a
+recipe, která je sestavuje, je `aports/apps/uflinux-software/APKBUILD` v
+[UFlinux-project/apps](https://github.com/UFlinux-project/apps). Žádný řádek „odvozeno
+ze souboru v hlavním repozitáři“ tu není — tohle tam nevzniklo.
