@@ -68,8 +68,9 @@ následovat zdroj, který jste pojmenovali vy.
 Dva druhy balíčků v katalogu jsou, ale do stránky Prohlížet nechodí.
 
 **Systémový nástroj** je program, který patří k vybavení: shell, démon, nástroj,
-kterým něco běží. Je na stránce Nainstalováno, ale tlačítko Instalovat samo pro sebe
-nedostane — `busybox` si nikdo nevyhledává ručně.
+kterým něco běží. Je na stránce Nainstalováno, ve vyhledávání má vlastní filtr, a
+lze ho odsud i nainstalovat — ten filtr ho dělá najitelným, ne možným — jen není v
+Prohlížet, protože si nikdo nevybírá `busybox` listováním.
 
 **Komponenta** je knihovna, písmo, datový soubor nebo doplnění pro příkazový řádek.
 Je to něco, co si vyžádala nějaká aplikace, a nemá vlastní ikonu ani popis.
@@ -81,6 +82,14 @@ systému, nebo neinstaluje žádný program ani metadata aplikace, není věcí,
 vybíráte. Přepínač **Zobrazit všechny balíčky** je přidá a každá položka umí říct,
 které pravidlo ji kam zařadilo — to je rozdíl mezi filtrem, kterému věříte, a
 filtrem, který překvapí.
+
+U aplikace, kterou ještě nemáte nainstalovanou, na disku žádné metadata nemluví za
+ni, takže se pozná jen z tabulky, kterou distribuce zveřejňuje:
+`/usr/share/uflinux/software/aliases.json`, jeden řádek na balíček, kterou spravuje
+repozitář s aplikacemi. Balíček, o kterém ta tabulka neví, je systémový nástroj —
+lze ho najít i nainstalovat, jen se nepředkládá jako něco, co se vybírá listováním —
+a aktualizace, která jeho řádek přidá, ho přesune do Prohlížet. Proto je ta tabulka
+datem a ne kódem: chybějící řádek spraví aktualizace, ne překlad.
 
 ## Aktualizace
 
@@ -117,6 +126,7 @@ znovu i bez sítě.
 | `~/.cache/uflinux-software/` | katalog, vyhledávací index, stažené indexy a ikony |
 | `~/.config/uflinux/software/` | vaše předvolby, včetně pořadí zdrojů a voleb pro jednotlivé aplikace |
 | `/etc/apk/repositories` | repozitáře samotné, které zůstávají součástí systému |
+| `/usr/share/uflinux/software/aliases.json` | který apk balíček je která aplikace, pro ty ještě nenainstalované; vydává repozitář s aplikacemi |
 
 Smazání adresáře s cache stojí jedno dotáhnutí dat a nic víc se neztratí: je to
 cache, příští obnovení ji postaví znovu.

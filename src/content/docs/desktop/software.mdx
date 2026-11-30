@@ -68,9 +68,10 @@ following the source you named.
 Two kinds of package are in the catalogue and not in Explore.
 
 A **system tool** is a program that is furniture: a shell, a daemon, a driver
-helper, the tool a service runs. It is on the Installed page and it is never
-offered an Install button on its own, because nobody installs `busybox` by
-browsing for it.
+helper, the tool a service runs. It is on the Installed page, it has its own filter
+in the search field, and it can be installed from there — the filter is what makes
+it findable, not what makes it possible — but it is not in Explore, because nobody
+chooses `busybox` by browsing.
 
 A **component** is a library, a font, a data file, a shell completion. It is what
 an application pulled in, and it has no icon or description of its own to show.
@@ -82,6 +83,14 @@ installs no program and no application metadata, is not a thing you are choosing
 The **Show all packages** switch turns the rest on, and an entry says which rule
 put it in the category it is in — which is the difference between a filter that
 works and a filter that surprises you.
+
+An application you have not installed yet has no metadata on disk to speak for it,
+so it is recognised only from the table the distribution publishes:
+`/usr/share/uflinux/software/aliases.json`, one line per package, maintained in the
+apps repository. A package that table does not name is filed as a system tool —
+still searchable, still installable, just not presented as something to browse for
+— and the update that adds its line moves it into Explore. That is why the table is
+data rather than code: a missing line is fixed by an update, not by a rebuild.
 
 ## Updates
 
@@ -121,6 +130,7 @@ offline if you ask.
 | `~/.cache/uflinux-software/` | the catalogue, the search index, the downloaded indexes and the icons |
 | `~/.config/uflinux/software/` | your preferences, including the source order and per-application choices |
 | `/etc/apk/repositories` | the repositories themselves, which stay the system's |
+| `/usr/share/uflinux/software/aliases.json` | which apk package is which application, for the ones not installed yet; published by the apps repository |
 
 Deleting the cache directory costs one round of downloads and loses nothing else:
 it is a cache, and the store rebuilds it on the next refresh.
