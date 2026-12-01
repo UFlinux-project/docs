@@ -73,10 +73,11 @@ GPL-3.0-only, matching the distribution.
 The documentation follows the dark design of https://uflinux.org/, using Ubuntu typography
 and the live logo and favicons hosted at https://uflinux.org/. Fonts load from Google
 Fonts with system-font fallbacks. Header and footer links follow the selected locale.
-The navbar mirrors the main website’s dimensions, responsive navigation, and language menu.
-Its last item is the storefront at `store.uflinux.org`, in the language of the page; the
-package browser is where the store's own header sends a reader who wants versions and
-dependencies instead.
+The navbar mirrors the main website’s dimensions, responsive navigation, and language menu, and
+the storefront and the package browser use the same header down to their breakpoints. Its last
+item is the storefront at `store.uflinux.org`, in the language of the page. The two sites offer
+the trip between them as a button at the top of every page, level with the page's own heading,
+so the navbar stays the one thing all four share word for word.
 Search and mobile documentation controls sit in a separate toolbar. Both homepages show
 the documentation sidebar (available through the menu on mobile).
 The English and Czech homepages are documentation hubs; the full original introductions
