@@ -20,14 +20,14 @@ doas apk upgrade
 Úložiště UFLinux pro aktuální základní linii je:
 
 ```text
-https://repo.uflinux.org/apk/v3.24/uflinux
+https://repo.uflinux.org/apk/v3.25/uflinux
 ```
 
 Vedle toho úložiště aplikací publikuje osmnáct balíčků: `uflinux-files`, správce souborů na
 ploše, patnáct aplikací `*craft` na produktivitu a média, Mission Center a HardInfo2:
 
 ```text
-https://apps-repo.uflinux.org/apk/v3.24/uflinux-apps
+https://apps-repo.uflinux.org/apk/v3.25/uflinux-apps
 ```
 
 Úložiště aplikací poskytuje balíčky pro každou podporovanou architekturu. Balíček
@@ -36,7 +36,7 @@ https://apps-repo.uflinux.org/apk/v3.24/uflinux-apps
 
 Na architekturách, které mají flavour jádra UFLinux, nese `/etc/apk/repositories` ještě jeden
 řádek: index balíčků jádra pro danou architekturu,
-`https://repo.uflinux.org/apk/v3.24/uflinux/<arch>/Packages.adb`. Tyto balíčky se sestavují v
+`https://repo.uflinux.org/apk/v3.25/uflinux/<arch>/Packages.adb`. Tyto balíčky se sestavují v
 [`UFlinux-project/kernel`](https://github.com/UFlinux-project/kernel) a publikují s jeho
 vydáními, nikoli v buildu distribuce, takže aktualizace jádra přijde do systému přes
 `apk upgrade` jako každý jiný balíček, ověřená proti samostatnému klíči
@@ -49,6 +49,13 @@ uvolňovací větev Alpine** — desktopový stack je vytvořen a testován prot
 smíšené tahy v knihovnách, se kterými nebyl ověřen. Přechod na novější pobočku Alpine znamená
 výslovně otestované vydání UFLinux pro tuto pobočku, nikoli ruční úpravu
 `/etc/apk/repositories`.
+
+Základna se s tímto vydáním přesunula z Alpine 3.24 na 3.25 a stránky Pages obsluhují vždy
+jen jeden strom větve: jakmile se publikuje vydání 3.25, `apk/v3.24/uflinux` přestane být
+dostupný. Stroj nainstalovaný proti 3.24 dál běží a dál bere vlastní aktualizace Alpine z
+`main` — `community` pro 3.24 došlo 1. listopadu 2026 — ale jeho řádek UFLinux odpovídá 404
+a žádný nový balíček UFLinux ani apps se na něj nedostane. To je pravidlo uvedené výše, ne
+stav, který by šel opravit ručně: cesta na 3.25 je přeinstalování z aktuálního ISO.
 
 Po upgradu zkontrolujte soubory `.apk-new`, pokud jste upravili výchozí nastavení systému.
 UFLinux zachovává místní úpravy během upgradů a `.apk-new` uchovává zabalenou verzi souboru,

@@ -31,13 +31,13 @@ neposkytuje izolaci před škodlivým zdrojovým kódem.
 ## Základní příkaz
 
 ```sh
-export APK_REPOSITORY_URL=https://repo.uflinux.org/apk/v3.24/uflinux
+export APK_REPOSITORY_URL=https://repo.uflinux.org/apk/v3.25/uflinux
 sudo --preserve-env=APK_REPOSITORY_URL bash scripts/build.sh --arch x86_64
 ```
 
 `APK_REPOSITORY_URL` je volitelné: sestavení z výchozího úložiště distribuce na
-`https://repo.uflinux.org/apk/v3.24/uflinux` a ostatní úložiště odvozují
-`https://OWNER.github.io/REPO/apk/v3.24/uflinux` z `GITHUB_REPOSITORY`.
+`https://repo.uflinux.org/apk/v3.25/uflinux` a ostatní úložiště odvozují
+`https://OWNER.github.io/REPO/apk/v3.25/uflinux` z `GITHUB_REPOSITORY`.
 
 `--stage` přijímá `bootstrap`, `packages`, `sign`, `image`, `device`, `verify` nebo `all`.
 Stupně sdílejí `--workdir` (výchozí `.state`) a `--outdir` (výchozí `out`); download, APK,
