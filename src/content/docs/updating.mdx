@@ -56,6 +56,12 @@ After upgrading, review `.apk-new` files if you have edited system defaults. UFL
 preserves local edits during upgrades, and `.apk-new` holds the packaged version of a
 file you had changed.
 
+The boot entries are a static file the installer owns, so an upgrade rewrites neither
+`/boot/grub/grub.cfg` nor the policy recorded in `/etc/uflinux/boot.conf`. A machine installed
+before this release therefore keeps showing its boot menu, and Settings → Performance says the
+menu switch is unavailable there, with the reason, rather than recording a choice the existing
+entries cannot act on. A reinstall writes entries that boot straight through.
+
 ## Where configuration lives
 
 | Location | Contents |
@@ -63,7 +69,7 @@ file you had changed.
 | `/etc/xdg` | Packaged desktop defaults |
 | `~/.config/labwc/` | Personal compositor overrides |
 | `~/.config/uflinux/` | UFLinux Settings, taskbar and Start menu preferences |
-| `/etc/uflinux/boot.conf` | CPU vulnerability workaround policy the boot menu reads |
+| `/etc/uflinux/boot.conf` | Boot policy the boot entries are written from: CPU vulnerability workarounds, and whether the boot menu is shown |
 | `/etc/uflinux/rds.json` | Remote Desktop Services configuration |
 | `/etc/tlp.d/` | Power profile drop-ins |
 | `/etc/uflinux/power.json` | Physical power-button policy (root-owned) |

@@ -54,6 +54,12 @@ Po upgradu zkontrolujte soubory `.apk-new`, pokud jste upravili výchozí nastav
 UFLinux zachovává místní úpravy během upgradů a `.apk-new` uchovává zabalenou verzi souboru,
 který jste změnili.
 
+Položky menu jsou statický soubor, který vlastní instalátor, takže upgrade nepřepíše
+`/boot/grub/grub.cfg` ani politiku zapsanou v `/etc/uflinux/boot.conf`. Stroj nainstalovaný
+před touto verzí si tedy svoje boot menu pořád zobrazuje a Nastavení → Výkon tam u přepínače
+řekne, že není dostupný, i proč — místo aby zapsal volbu, kterou stávající položky neumí
+vykonat. Nová instalace už napíše položky, které startují rovnou.
+
 ## Umístění konfigurace
 
 | Umístění | Obsah |
@@ -61,7 +67,7 @@ který jste změnili.
 | `/etc/xdg` | Výchozí nastavení zabalené plochy |
 | `~/.config/labwc/` | Osobní přepisy kompozitoru |
 | `~/.config/uflinux/` | UFLinux Nastavení, hlavní panel a předvolby nabídky Start |
-| `/etc/uflinux/boot.conf` | Politika workarounds na zranitelnosti CPU, kterou čte boot menu |
+| `/etc/uflinux/boot.conf` | Politika startu, ze které se zapisují položky menu: workarounds na zranitelnosti CPU a zda se boot menu zobrazuje |
 | `/etc/uflinux/rds.json` | Konfigurace Remote Desktop Services |
 | `/etc/tlp.d/` | Výkonový profil drop-ins |
 | `/etc/uflinux/power.json` | Fyzická zásada power-button (root-owned) |

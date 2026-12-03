@@ -146,7 +146,9 @@ Běžné akce pozastavení, restartování a vypnutí v nabídce Start tuto zás
 
 ## Výkon
 
-Jeden přepínač: **Workarounds pro zranitelnosti CPU**. UFLinux bootuje s nimi **vypnutými** — na
+Dvě rozhodnutí, obojí o tom, co se stane dřív, než se objeví plocha.
+
+**Workarounds pro zranitelnosti CPU.** UFLinux bootuje s nimi **vypnutými** — na
 živém obrazu, v položkách instalátoru i v každém obrazu pro zařízení — protože workarounds
 zavírající side channels spekulativního execution stojí reálnou rychlost na stroji, na kterém
 běží jen vaše vlastní programy. Zapnout je chce naopak sdílený přihlašovací server nebo stroj,
@@ -159,10 +161,21 @@ vidět, ne jen naznačena. Netvrdí číslo pro váš stroj: jádro vybere nejle
 podle něj potřebuje, takže stránka dává rozmezí — pár procent až zhruba třetina na starších
 procesorech, v závislosti na zátěži a generaci CPU — a nic víc.
 
+**Zobrazit boot menu.** Nainstalovaný stroj při startu nezobrazuje žádnou nabídku: obrázek
+z firmwaru zůstává na obrazovce, dokud nepřevzetne úvodní animace, protože GRUB na cestě
+nenačítá žádné písmo, video ovladač ani motiv. Když nabídku zapnete, můžete si při startu
+vybrat položku — podrobný start, start jen do textu, když se ovladač grafiky chová divně, nebo
+sami nastavení firmwaru — a pětisekundová nabídka s motivem UFLinux se na dalším restartu vrátí,
+s jedním překreslením obrazovky na cestě. Instalační médium ukazuje svou nabídku vždycky a je v
+ní také Memtest86+: test paměti patří k médiu, ne k nainstalovanému stroji. Obraz pro zařízení,
+jehož položky jsou menu od extlinuxu nebo příkazový řádek Raspberry Pi, žádnou nabídku ke
+skrytí nemá, a přepínač to tam místo přijetí změny, kterou by nic nevykonal, prostě řekne.
+
 Z terminálu, bez GUI:
 
 ```sh
 uflinux-settingsctl mitigations status   # nebo: on | off
+uflinux-settingsctl boot-menu status     # nebo: show | hide
 ```
 
 `/etc/uflinux/boot.conf` vlastní root, takže ruční úprava je také operací správce. Stejný

@@ -93,10 +93,9 @@ Kořen musí být prázdný kromě `boot` a `lost+found`. Souběžné instalace 
 ## Co se zapíše
 
 Každá třída firmwaru bootuje **GRUB**. Konfiguraci generuje
-`/usr/libexec/uflinux-boot-menu` do `/boot/grub/grub.cfg` motivem UFLinux, obrazy
-mikrokódu CPU, když jsou nainstalované, a Memtest86+, pokud ho instalační médium obsahuje.
-Jádro a initramfs se odkazují jako soubory pod `/boot`, takže aktualizace jádra vymění to,
-co firmware skutečně načítá.
+`/usr/libexec/uflinux-boot-menu` do `/boot/grub/grub.cfg` motivem UFLinux a obrazy
+mikrokódu CPU, když jsou nainstalované. Jádro a initramfs se odkazují jako soubory pod
+`/boot`, takže aktualizace jádra vymění to, co firmware skutečně načítá.
 
 - **UEFI:** GRUB se instaluje jako `EFI/UFLinux/grub<arch>.efi`, kopíruje se na cestu
   removable media `EFI/BOOT/BOOT<ARCH>.EFI`, aby stejný disk nabotoval i na stroji bez
@@ -109,6 +108,15 @@ co firmware skutečně načítá.
 Nainstalovaný systém nastaví `disable_trigger=1` v `/etc/update-grub.conf`: obraz vlastní
 `grub.cfg`, takže transakce balíčku jádra vymění jádro a initramfs na místě místo toho, aby
 za zády menu přegenerovala.
+
+Nainstalovaný stroj nezobrazuje žádné boot menu. Jde z firmwaru rovnou na úvodní animaci, bez
+odpočtu a bez toho, aby se na cestě překreslila obrazovka — když je menu skryté, GRUB nenačítá
+žádné písmo, video ovladač ani motiv. Položky pořád existují — Standard, Debug a TTY only a na
+kompatibilních strojích také UEFI Firmware Settings — a
+[Nastavení → Výkon](./desktop/settings.md#výkon) → **Zobrazit boot menu**, nebo
+`doas uflinux-settingsctl boot-menu show`, je na dalším startu vypíše na pět sekund. Memtest86+
+patří do vlastního menu instalačního média, které se zobrazuje vždycky; test paměti se na disk
+nekopíruje, protože stroj, který ještě nebyl nainstalován, je ten, u kterého se ho vyplatí udělat.
 
 Nainstalované jádro je **flavour jádra UFLinux** pro danou architekturu — `uflinux-x86_64`
 nebo `uflinux-aarch64` — a `linux-lts` od Alpine na architekturách, které flavour UFLinux

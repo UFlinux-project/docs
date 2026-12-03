@@ -147,7 +147,9 @@ policy.
 
 ## Performance
 
-One switch: **Workarounds for CPU vulnerabilities**. UFLinux boots with them **off** — on the
+Two decisions, both about what happens before the desktop appears.
+
+**Workarounds for CPU vulnerabilities.** UFLinux boots with them **off** — on the
 live image, in the installer's boot entries and in every device image — because the mitigations
 that close speculative-execution side channels cost real speed on a machine that runs only your
 own programs. Turning them on is what a shared login server, or a machine that opens untrusted
@@ -161,10 +163,21 @@ claim a figure for your machine: the kernel picks the cheapest workaround it bel
 so the page gives the range — a few percent up to about a third on older processors, depending
 on workload and CPU generation — and no more.
 
+**Show the boot menu.** An installed machine draws no menu at all: the firmware's own picture
+survives until the startup animation takes the screen, because GRUB loads no font, no video
+driver and no theme on the way. Turn the menu on to choose an entry at boot — the verbose
+startup, a text-only start when the graphics driver misbehaves, or the firmware's own setup
+screen — and the themed five second choice returns on the next restart, with one picture change
+on the way in. The installation media always shows its menu, and that menu is also where
+Memtest86+ lives: the memory tester is a feature of the media, not of an installed machine. A
+device image whose entries are an extlinux menu or a Raspberry Pi command line has no menu to
+hide, and the switch says so there instead of accepting a change nothing would act on.
+
 From a terminal, without the GUI:
 
 ```sh
 uflinux-settingsctl mitigations status   # or: on | off
+uflinux-settingsctl boot-menu status     # or: show | hide
 ```
 
 `/etc/uflinux/boot.conf` is root-owned, so editing it by hand is an administrator operation
