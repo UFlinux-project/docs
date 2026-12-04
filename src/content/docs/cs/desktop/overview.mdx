@@ -78,9 +78,11 @@ Nainstalovaný systém dostane meta balíček `uflinux-desktop` a do něj patř�
 - **BlueZ** pro Bluetooth a VPN démon ConnMan pro WireGuard tunely
 - zásobník **CUPS** a **SANE** pro tisk a skenování
 
-Prohlížeč se volí podle architektury: **Firefox** s **uBlock Origin** na x86_64, aarch64 a
-ppc64le a **Firefox ESR** na riscv64, kde Alpine nesestavuje současný Firefox a rozšíření nemá
-kam nainstalovat.
+Prohlížečem je **Firefox ESR**, jediný prohlížeč, který Alpine vydává pro všechny architektury,
+na které UFLinux míří; předvolby Firefoxu pro desktop dodává balíček `uflinux-defaults`. Vlastní
+značková sestava desktopu, `uflinux-webbrowser`, má **uBlock Origin** zabalený u sebe a právě se
+přestavuje proti základně 3.25, proto v prvním 3.25 indexu aplikací není; až v něm bude, stane se
+znovu výchozím prohlížečem.
 
 Tisk a skenování jsou **nainstalované, ale nečinné**: `cupsd` a `avahi-daemon` nejsou v žádném
 runlevelu a Dokumentový skener zůstává skrytý, dokud zásobník nezapne přepínač v

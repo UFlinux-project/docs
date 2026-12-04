@@ -80,9 +80,11 @@ The `uflinux-desktop` meta package is what an installed system gets, and it pull
 - **BlueZ** for Bluetooth and ConnMan's VPN daemon for WireGuard tunnels
 - the **CUPS** and **SANE** stack for printing and scanning
 
-The browser is chosen per architecture: **Firefox** with **uBlock Origin** on x86_64, aarch64
-and ppc64le, and **Firefox ESR** on riscv64, where Alpine builds no current Firefox and the
-extension has nowhere to install.
+The browser is **Firefox ESR**, the one browser Alpine publishes for every architecture UFLinux
+targets, and `uflinux-defaults` ships the desktop's Firefox preferences. The desktop's own
+branded build, `uflinux-webbrowser`, bundles **uBlock Origin** inside it rather than taking it
+as a package, and is being rebuilt against the 3.25 baseline, so it is not in the first 3.25
+apps index; once it is, it becomes the default again.
 
 Printing and scanning are **installed but inert**: `cupsd` and `avahi-daemon` are in no
 runlevel and the Document Scanner stays hidden until the toggle in
