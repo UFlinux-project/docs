@@ -119,4 +119,22 @@ Meta balíček pracovního prostředí táhne `uflinux-rds` a `uflinux-rds-vaapi
 na nainstalovaném systému už jsou; `uflinux-rds-vaapi` je samostatný, aby stroj, který
 vzdálenou plochu nikdy nezapne, mohl být bez něj.
 
+## Streamování přes Moonlight
+
+V **Nastavení → Vzdálená plocha** zapněte **Moonlight (GameStream)**. Přepínač
+funguje nezávisle na RDP a webovém klientovi.
+
+1. Přidejte počítač s UFLinuxem do Moonlightu. PIN zobrazený v Moonlightu zadejte
+   u příslušné žádosti o spárování v Nastavení. Pro příkazovou řádku Moonlight Qt
+   zvolte v Nastavení **Zobrazit PIN** a do 60 sekund spusťte na klientovi
+   `moonlight pair HOST --pin PIN`.
+2. Vyberte **Desktop** a přihlaste se v ReGreet k účtu v UFLinuxu.
+3. **Odpojení** ponechá plochu pět minut k dispozici. Stejný spárovaný klient se
+   může znovu připojit bez přihlášení. **Ukončení** v Moonlightu nebo odhlášení
+   relaci ukončí. Při dalším spuštění si v ReGreet znovu vyberete účet.
+
+Moonlight používá rozlišení a obnovovací frekvenci požadované klientem v mezích
+serveru. Před opětovným připojením je můžete změnit. Limit počtu relací platí
+pro Moonlight, RDP i webového klienta.
+
 <UpstreamSource path="docs/settings.md" />

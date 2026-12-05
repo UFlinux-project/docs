@@ -122,4 +122,22 @@ The desktop meta package pulls in `uflinux-rds` and `uflinux-rds-vaapi`, so the 
 already on an installed system; `uflinux-rds-vaapi` is separate so a machine that never
 enables Remote Desktop can drop it.
 
+## Moonlight streaming
+
+Turn on **Moonlight (GameStream)** in **Settings → Remote Desktop**. The switch
+works independently of RDP and the browser client.
+
+1. Add the UFLinux host in Moonlight. Enter the PIN shown by Moonlight on the
+   corresponding pairing request in Settings. For the Moonlight Qt command
+   line, select **Show PIN** in Settings and run `moonlight pair HOST --pin PIN`
+   on the client within 60 seconds.
+2. Select **Desktop** and sign in to a UFLinux account in ReGreet.
+3. Use **Disconnect** to keep the desktop available for five minutes. The same
+   paired client can resume without signing in again. Use **Quit** or log out
+   to end the desktop. The next launch opens ReGreet for account selection.
+
+Moonlight uses the resolution and frame rate requested by the client within the
+server's limits. You can change them before reconnecting. The session count
+limit covers Moonlight, RDP and the browser client.
+
 <UpstreamSource path="docs/settings.md" />
