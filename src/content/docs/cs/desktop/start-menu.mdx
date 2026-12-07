@@ -51,12 +51,16 @@ stejného souboru a nečitelný soubor se vrátí zpět na výchozí hodnoty, m�
 panel.
 
 Položením ukazatele na spuštěnou aplikaci se otevřou miniatury karet s ovládacími prvky pro
-aktivaci a zavření. **Nastavení → Vzhled → Náhledy oken** řídí oba tyto obrazy a nativní
+aktivaci a zavření. Karta se sestavuje a snímá mimo obrazovku během polepu na ikoně a zobrazení
+se až když je první viditelná miniatura vykreslená, takže se nikdy neobjeví ikona, kterou o
+chvíli později nahradí obrázek; po krátkém časovém limitu se karta zobrazí s ikonou náhrady.
+**Nastavení → Vzhled → Náhledy oken** řídí oba tyto obrazy a nativní
 mřížku miniatur Alt+Tab labwc a ve výchozím nastavení je povoleno; s vypnutými náhledy si
-karty s kurzorem ponechávají své názvy a Alt+Tab používá klasický seznam. Snímání probíhá
-pouze v době, kdy jsou karty viditelné: až dva snímky za sekundu na okno a čtyři snímky za
+karty s kurzorem ponechávají své názvy a Alt+Tab používá klasický seznam. Snímání probíhá,
+dokud je karta připravená nebo zobrazená, a okamžitě končí po odjetí ukazatele: až dva snímky
+za sekundu na okno a čtyři snímky za
 sekundu celkem, snímky maximálně 320×180, mezipaměť maximálně 64 snímků pod 16 MiB vyprší po
-30 sekundách. Nepodporované zachycení a příliš velké zdroje se vrátí k ikonám a názvům.
+30 sekundách. Předem se snímají pouze dlaždice viditelné bez posouvání. Nepodporované zachycení a příliš velké zdroje se vrátí k ikonám a názvům.
 
 Hodiny otevírají vyskakovací okno s kalendářem month-navigable a oznamovacím centrem, které
 čte seznam Mako, zatímco je vyskakovací okno otevřené, a zavírá oznámení jednotlivě nebo

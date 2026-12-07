@@ -51,12 +51,16 @@ can be rearranged by dragging one onto another; the new order is written back to
 file, and an unreadable file falls back to the defaults rather than blocking the panel.
 
 Resting the pointer on a running app opens thumbnail cards with activation and close
-controls. **Settings → Appearance → Window previews** governs both these images and
+controls. The card is built and captured offscreen while you hover, and is only mapped once
+its first visible thumbnail is painted, so it never pops in with an icon that a moment later
+becomes an image; after a short timeout it reveals with the icon fallback instead.
+**Settings → Appearance → Window previews** governs both these images and
 labwc's native Alt+Tab thumbnail grid, and it defaults to enabled; with previews off,
-hover cards keep their titles and Alt+Tab uses the classic list. Capture only runs while
-cards are visible: up to two frames per second per window and four per second in total,
-images at most 320×180, a cache of at most 64 images under 16 MiB expiring after 30
-seconds. Unsupported capture and oversized sources fall back to icons and titles.
+hover cards keep their titles and Alt+Tab uses the classic list. Capture runs while a card is
+prepared or visible and stops as soon as you leave the icon: up to two frames per second per
+window and four per second in total, images at most 320×180, a cache of at most 64 images
+under 16 MiB expiring after 30 seconds. Only the tiles that fit without scrolling are captured
+up front. Unsupported capture and oversized sources fall back to icons and titles.
 
 The clock opens a popover with a month-navigable calendar and a notification centre that
 reads Mako's list while the popover is open and dismisses notifications individually or
