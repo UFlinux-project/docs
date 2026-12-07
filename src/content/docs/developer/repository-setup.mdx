@@ -22,12 +22,12 @@ its default-branch restrictions otherwise reject tag builds.
 The distribution repository uses a custom Pages domain:
 
 ```text
-https://repo.uflinux.org/apk/v3.24/uflinux
+https://repo.uflinux.org/apk/v3.25/uflinux
 ```
 
 Point the `repo` DNS record (a `CNAME` to the `github.io` site) at GitHub Pages and set the
 same custom domain in **Settings → Pages**. Forks and other repositories fall back to
-`https://OWNER.github.io/REPO/apk/v3.24/uflinux` inferred from `GITHUB_REPOSITORY` (account-site
+`https://OWNER.github.io/REPO/apk/v3.25/uflinux` inferred from `GITHUB_REPOSITORY` (account-site
 repositories are handled automatically), and an `APK_REPOSITORY_URL` Actions variable
 overrides either default.
 
@@ -49,7 +49,7 @@ Both must hold the EC key above; a previously uploaded RSA pair is rejected by t
 rather than silently accepted. apk v2 has no ECDSA signature type, so the key is carried in
 the SHA-256 signature stream — see [Maintenance](./maintenance.md#signing-keys).
 
-The separate apps repository that publishes `uflinux-files` is signed by its own key,
+The separate apps repository that publishes the desktop applications is signed by its own key,
 `uflinux3.ec384.pub`, pinned in the `apps` section of the source lock.
 
 Back up the private key before publishing a release. Do not commit it or paste it into

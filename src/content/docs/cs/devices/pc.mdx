@@ -17,8 +17,8 @@ které nejsou desky, a jediné, které mají na jednom disku bootovací řetěze
 | --- | --- | --- |
 | Pro | Počítače s pevným diskem nebo SSD | Počítače bootující z flash disku nebo SD karty |
 | Architektura | x86_64 | x86_64 |
-| Kernel | Alpine `linux-lts` | Alpine `linux-lts` |
-| Boot | BIOS `syslinux` + UEFI `systemd-boot` | BIOS `syslinux` + UEFI `systemd-boot` |
+| Kernel | varianta UFLinux `x86_64` | varianta UFLinux `x86_64` |
+| Boot | GRUB, BIOS i UEFI | GRUB, BIOS i UEFI |
 | Kořenový souborový systém | XFS s labelem `UFLINUX_ROOT` | f2fs s lz4 kompresí clusterů |
 | Velikost | 4096 MiB bez komprese | 4096 MiB bez komprese |
 | Stav | Podporováno | Podporováno |
@@ -31,26 +31,24 @@ a ani jeden není pokrytý automatickými boot testy — viz
 ## Jeden disk, dvě kategorie firmwaru
 
 Obraz pro počítač musí nabootovat přes BIOS nebo x86_64 UEFI, proto ESP
-obsahuje dva nezávislé bootovací řetězce:
+obsahuje obě zaváděcí cesty a obě čtou stejný generovaný `boot/grub/grub.cfg` — jedna menu,
+jedno téma a jedna sada záznamů se jádrem, bez ohledu na to, jak stroj startoval.
 
-- **UEFI** používá rozložení pro vyměnitelná média se soubory `EFI/boot/bootx64.efi`,
-  `loader/loader.conf` a
-  `loader/entries/uflinux.conf`. Do startovacích proměnných firmwaru se nic nezapisuje,
-  takže nemusí existovat žádný NVRAM záznam a stejný disk nabootuje bez ohledu na dříve uložené záznamy.
-- **BIOS** používá `syslinux`: `gptmbr.bin` zabírá prvních 440 bajtů disku a řetězově
-  spouští `ldlinux.sys` v ESP, který čte `syslinux.cfg`. Aby to fungovalo, jsou potřeba tři
-  věci a build ověřuje všechny tři: oddíl ESP má GPT atribut `LegacyBIOSBootable`
-  (obyčejné klíčové slovo `bootable` v `sfdisk` nastavuje jen boot indikátor v MBR a
-  `gptmbr.bin` pak vypíše jen holé `Boot failed`), `ldlinux.sys` a `ldlinux.c32` existují a
-  `libcom32.c32` s `libutil.c32` leží vedle nich.
+- **UEFI** spouští `EFI/BOOT/BOOTX64.EFI`, samostatný GRUB obraz, jehož vestavěná raná
+  konfigurace najde ESP podle označovacího souboru a načte `configfile /boot/grub/grub.cfg`.
+  Do startovacích proměnných firmwaru se nic nezapisuje, takže nemusí existovat žádný NVRAM
+  záznam a stejný disk nabootuje bez ohledu na dříve uložené záznamy.
+- **BIOS** spouští core image GRUBu `i386-pc` zapsaný na celý disk pomocí `grub-bios-setup`:
+  `boot.img` v MBR, `core.img` v BIOS boot oddílu o velikosti 1 MiB a moduly v
+  `boot/grub/i386-pc` na ESP. Core image nese rané `search.fs_uuid` ESP, takže si najde vlastní
+  `/boot/grub` místo toho, aby věřil pořadí disků.
 
-Oba obrazy obsahují `amd-ucode` i `intel-ucode` a předávají oba microcode obrazy oběma
-bootloaderům, takže microcode procesoru se nahraje dřív, než začne kernel.
+Oba obrazy obsahují `amd-ucode` i `intel-ucode` a předávají oba microcode obrazy záznamům
+zavaděče, takže microcode procesoru se nahraje dřív, než začne kernel.
 
-Balíček `syslinux` normálně instaluje trigger, který při každé transakci s kernelem spustí
-`update-extlinux` a přepíše konfiguraci bootloaderu, kterou na připojeném ESP najde.
-Profily pro počítače nastavují `disable_trigger=1` v `/etc/update-extlinux.conf`, protože
-obraz `syslinux.cfg` vygeneruje jednou a spravuje ho — jinak by se s ním distro pomocník
+Balíček GRUB normálně instaluje trigger, který při každé transakci s kernelem regeneruje
+konfiguraci bootloaderu. Tyto obrazy nastavují `disable_trigger=1` v `/etc/update-grub.conf`,
+protože build `grub.cfg` vygeneruje jednou a spravuje ho — jinak by se s ním distro pomocník
 přel na každé aktualizaci balíčku.
 
 ## Jak se mezi obrazy rozhodnout
@@ -84,8 +82,11 @@ lze přihlásit i graficky.
 
 ## Co obraz obsahuje
 
-Sada balíčků je desktop meta plus `linux-lts`, `systemd-boot`, `syslinux`, `amd-ucode`,
-`intel-ucode` a Mesa Vulkan ovladače pro grafiky Intel, NVIDIA a virtio.
+Sada balíčků je desktop meta plus kernel UFLinux `x86_64`, `grub-efi`, `grub-bios`,
+`amd-ucode`, `intel-ucode` a Mesa Vulkan ovladače pro grafiky Intel, Nouveau a virtio.
+Počítače s NVIDIA grafikou jsou výjimka: instalace ovladače ze Nastavení přidá variantu jádra
+`nvidia` a vendor ovladač navrch, přesně jako na nainstalovaném systému — viz
+[Nastavení → NVIDIA Graphics](../desktop/settings.md#nvidia-graphics).
 
 Firmware tvoří subbalíčky `linux-firmware` z Alpine **kromě** `linux-firmware-qcom`
 a `linux-firmware-none` — 163 MiB blobů pro Snapdragon desky, které žádný počítač

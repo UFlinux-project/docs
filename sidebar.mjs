@@ -31,6 +31,7 @@ export const sidebar = [
 		items: [
 			page({ label: 'Desktop overview', cs: 'Přehled pracovního prostředí', slug: 'desktop/overview' }),
 			page({ label: 'UFLinux Settings', cs: 'Nastavení UFLinux', slug: 'desktop/settings' }),
+			page({ label: 'Software centre', cs: 'Centrum softwaru', slug: 'desktop/software' }),
 			page({ label: 'Start menu', cs: 'Start menu', slug: 'desktop/start-menu' }),
 			page({ label: 'Appearance and themes', cs: 'Vzhled a motivy', slug: 'desktop/appearance' }),
 			page({ label: 'Remote Desktop', cs: 'Vzdálená plocha', slug: 'desktop/remote-desktop' }),
@@ -57,6 +58,11 @@ export const sidebar = [
 				label: 'Architectures and boot',
 				cs: 'Architektury a bootování',
 				slug: 'reference/architectures',
+			}),
+			page({
+				label: 'Kernel and system tuning',
+				cs: 'Kernel a ladění systému',
+				slug: 'reference/kernel',
 			}),
 			page({
 				label: 'Keyboard shortcuts',

@@ -21,18 +21,28 @@ doas apk upgrade
 The UFLinux repository for the current baseline is:
 
 ```text
-https://repo.uflinux.org/apk/v3.24/uflinux
+https://repo.uflinux.org/apk/v3.25/uflinux
 ```
 
-Alongside it, the apps repository publishes `uflinux-files`, the desktop's file manager:
+Alongside it, the apps repository publishes eighteen packages: UFLinux Files, the desktop's
+file manager, the fifteen `*craft` productivity and media applications, Mission Center and
+HardInfo2:
 
 ```text
-https://apps-repo.uflinux.org/apk/v3.24/uflinux-apps
+https://apps-repo.uflinux.org/apk/v3.25/uflinux-apps
 ```
 
 The apps repository provides packages for every supported architecture. The
 `uflinux-release` package configures the repository and installs its signing key,
 `uflinux3.ec384.pub`.
+
+On the architectures that have a UFLinux kernel flavour, `/etc/apk/repositories` carries one
+more line: a per-architecture index of kernel packages,
+`https://repo.uflinux.org/apk/v3.25/uflinux/<arch>/Packages.adb`. Those packages are built in
+[`UFlinux-project/kernel`](https://github.com/UFlinux-project/kernel) and published with its
+releases rather than compiled in the distribution build, so a kernel update reaches the system
+through `apk upgrade` like any other package, verified against the separate
+`uflinux-kernel.ec.pem.pub` key. See [Kernel and system tuning](./reference/kernel.md).
 
 ## Staying on a supported combination
 
@@ -42,9 +52,22 @@ mixing pulls in libraries it was not validated with. Moving to a newer Alpine br
 means an explicitly tested UFLinux release for that branch, not a manual edit of
 `/etc/apk/repositories`.
 
+The baseline moved from Alpine 3.24 to 3.25 with this release, and the Pages site serves one
+branch tree at a time: once a 3.25 release publishes, `apk/v3.24/uflinux` stops being served.
+A machine installed against 3.24 keeps running and keeps taking Alpine's own `main` updates —
+3.24's `community` reached its end of life on 1 November 2026 — but its UFLinux line answers
+404 and no new UFLinux or apps package reaches it. That is the rule above rather than a state
+to repair by hand: the way onto 3.25 is a reinstall from the current ISO.
+
 After upgrading, review `.apk-new` files if you have edited system defaults. UFLinux
 preserves local edits during upgrades, and `.apk-new` holds the packaged version of a
 file you had changed.
+
+The boot entries are a static file the installer owns, so an upgrade rewrites neither
+`/boot/grub/grub.cfg` nor the policy recorded in `/etc/uflinux/boot.conf`. A machine installed
+before this release therefore keeps showing its boot menu, and Settings → Performance says the
+menu switch is unavailable there, with the reason, rather than recording a choice the existing
+entries cannot act on. A reinstall writes entries that boot straight through.
 
 ## Where configuration lives
 
@@ -53,6 +76,8 @@ file you had changed.
 | `/etc/xdg` | Packaged desktop defaults |
 | `~/.config/labwc/` | Personal compositor overrides |
 | `~/.config/uflinux/` | UFLinux Settings, taskbar and Start menu preferences |
+| `/etc/uflinux/boot.conf` | Boot policy the boot entries are written from: CPU vulnerability workarounds, and whether the boot menu is shown |
+| `/etc/uflinux/rds.json` | Remote Desktop Services configuration |
 | `/etc/tlp.d/` | Power profile drop-ins |
 | `/etc/uflinux/power.json` | Physical power-button policy (root-owned) |
 

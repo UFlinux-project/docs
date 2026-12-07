@@ -1,6 +1,6 @@
 ---
 title: Instalace
-description: Jak nainstalovat UFLinux, včetně požadovaného kořene XFS, samostatného oddílu /boot a příkazového instalátoru.
+description: Instalace UFLinuxu z živé plochy, místního terminálu, sériové konzole nebo příkazem na připojené oddíly.
 sidebar:
   order: 3
 source: docs/installing.md
@@ -8,95 +8,132 @@ source: docs/installing.md
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
-UFLinux se instaluje ze stejného ISO, ze kterého bootujete live systém. Instalátor balíčky
-bere z podepsaného repozitáře na médiu, takže instalace offline funguje; přepínač `--online`
-povolí i oficiální zrcadla Alpine pro balíčky, které na médiu nejsou.
+Spusťte ISO odpovídající architektuře a firmwaru počítače.
+Předinstalované [obrazy pro zařízení](./devices/index.md) se zapisují na celý disk
+a už obsahují nainstalovaný systém.
 
-Live obraz i nainstalovaný systém mají sbírku `linux-firmware` od Alpine kromě
-Snapdragon-only `linux-firmware-qcom` (163 MiB Snapdragon blobů, které žádný PC nepotřebuje),
-která se dodává jen v obraze pro Arrow Dragon Q6A. Seznam nese `config/firmware-packages.txt`.
+## Spuštění instalátoru
 
-Oba obrazy pro PC a obrazy pro desky — Raspberry Pi, Qualcomm, SpacemiT K1 a virtuální stroje
-— tuto stránku přeskočily: zapisují se na celý disk a nainstalované už jsou. Viz
-[Obrazy pro zařízení](./devices/index.md).
+- **Grafické prostředí.** Volba **Standard** spustí živou plochu a instalátor.
+  Tlačítkem **Vyzkoušet UFLinux** instalátor zavřete a zůstanete na ploše.
+  Tlačítkem **Nainstalovat UFLinux** zahájíte nastavení. Instalátor můžete znovu
+  otevřít z nabídky aplikací.
+- **Terminál.** Z bootovací nabídky zvolte **Text-based Installer** (`T`) pro
+  připojený monitor a klávesnici nebo **Serial Installer** (`I`) pro sériovou konzoli.
+  Instalátor se otevře bez přihlášení. Volba **Otevřít živý shell** spustí konzoli
+  pod účtem `live`. Po ukončení shellu nebo instalátoru spuštěného z bootovací nabídky
+  se zobrazí přihlašovací výzva. Přihlaste se jako `live` s heslem `live` a spusťte
+  `uflinux-installer-tui`. Pokud jste instalátor spustili ze shellu, volba
+  **Otevřít živý shell** vás vrátí do původního shellu.
 
-## Co instalátor očekává
+Klávesy Tab a Shift+Tab přepínají mezi ovládacími prvky. Šipkami měníte volbu nebo
+přecházíte mezi kartami disků. Enter vybere disk nebo aktivuje zvýrazněný prvek.
+F2 nebo Ctrl+N pokračuje, F3 nebo Ctrl+P se vrací zpět. Alt+1 až Alt+7 přejde na
+kroky, které jste už otevřeli.
 
-UFLinux je k disku záměrně konzervativní. V režimu „připraveno" nic nemění velikost,
-nesnižuje ani nic nepřebírá, a rozdělení vám nezaloží.
+## Zdroj instalace, časové pásmo a disk
 
-Kořenový systém **musí být XFS** a `/boot` musí být samostatný souborový systém:
+Grafický i terminálový instalátor vyžadují podepsaný repozitář balíčků na médiu.
+Volba **Médium a zrcadla Alpine** v kroku **Zdroj instalace** povolí oficiální zrcadla
+Alpine pro balíčky, které na médiu chybí. Síť nejprve nastavte přes Nastavení → Síť
+nebo příkazem `connmanctl`. Pokud médium nemá vlastní repozitář, použijte
+[příkazový instalátor](#příkazový-instalátor) se síťovým připojením.
 
-| Firmware | Kořen | Souborový systém pro /boot |
-| --- | --- | --- |
-| UEFI | XFS na `/mnt` | FAT32 EFI systémový oddíl na `/mnt/boot` |
-| Legacy BIOS | XFS na `/mnt` | ext4 na `/mnt/boot` |
-| PowerPC | XFS na `/mnt` | ext4 na `/mnt/boot` a navíc PReP oddíl |
+Časové pásmo vyhledejte podle města nebo názvu pásma. V grafickém instalátoru
+můžete místo vybrat také na mapě, která funguje bez připojení k síti.
 
-Praktická velikost `/boot` je 1 GiB, pro kořen aspoň 8 GiB.
+- **Smazání disku** odstraní všechna data na vybraném disku, smaže podpisy starých
+  souborových systémů a vytvoří novou tabulku oddílů. Pro kořen zvolte výchozí **XFS**
+  nebo **F2FS**. Instalátor vytvoří zaváděcí souborový systém o velikosti 1 GiB
+  a další zaváděcí oddíly potřebné pro daný firmware.
+- **Použití připravených oddílů** vyžaduje prázdný kořen XFS nebo F2FS a kompatibilní
+  zaváděcí oddíl na stejném disku. Oba oddíly musí být odpojené. Instalátor zachová
+  tabulku oddílů i souborové systémy. Může přepsat zaváděcí soubory nebo sektory.
 
-U BIOS layoutů musí být oddíl `/boot` označený jako zaváděcí: atribut `LegacyBIOSBootable` na
-GPT, nebo příznak active na primárním oddílu MBR (musí být jediný, který ho má).
+Obě možnosti vyžadují nejméně 8 GiB pro kořenový oddíl. Ponechte místo i pro
+zaváděcí oddíly a dočasnou mezipaměť balíčků. Připojené, používané a jen pro čtení
+určené disky ani disk s živým médiem nelze vybrat. Instalátor nepodporuje DASD ani
+rozložení s U-Boot pro konkrétní desky.
 
-Instalace na ARM a RISC-V vyžadují v této verzi UEFI. Layouty s U-Boot a instalace na
-Raspberry Pi jsou mimo tento instalátor. DASD úložiště se nepodporuje.
-
-## Grafický instalátor
-
-Instalátor se otevírá sám a **Instalovat UFLinux** je i v nabídce aplikací. Zvolte jazyk,
-klávesnici, zdroj, disk, účet a časové pásmo a zkontrolujte navržené změny. Nic se nezapisuje,
-dokud je nepotvrdíte a nevyberete **Instalovat**. Pokud chcete instalaci po síti, nastavte síť
-dřív.
-
-Nabízené jsou dva režimy:
-
-- **Vedený** smaže celý vybraný disk a vytvoří kořen XFS a 1 GiB zaváděcí systém. Na PowerPC
-  vytvoří i PReP oddíl.
-- **Připravený** použije existující prázdný kořen XFS a kompatibilní zaváděcí oddíl na stejném
-  disku. Nepřeformátuje je ani nepřerozdělí, ale soubory pro boot a zaváděcí sektory můžou být
-  nahrazeny.
-
-Seznam disků vylučuje připojené, používané a samotné live médium. Když okno během instalace
-zavřete, jen se skryje — znovu otevřete **Instalovat UFLinux** a uvidíte průběh.
+Před potvrzením ověřte vybraný disk a navržené změny. Instalace začne po stisknutí
+**Instalovat**. Pokud se disk mezitím změnil, vraťte se k výběru disku a obnovte
+seznam. Pokud se chyba zobrazí až na stránce s průběhem instalace, znovu otevřete
+instalátor a disk vyberte znovu. Zavřením grafického okna během instalace se okno
+skryje. Průběh znovu zobrazíte z nabídky aplikací.
 
 ## Příkazový instalátor
 
-Oddíly si připravte a připojte sami. Formátovací příkazy ničí data a příkazový instalátor je
-záměrně nespouští.
+Nejprve připravte a připojte oddíly. Kořenový souborový systém **XFS** připojte pro
+zápis na `/mnt` a zaváděcí souborový systém samostatně na `/mnt/boot`. Kořen musí
+být prázdný kromě `boot` a `lost+found`. Ponechte místo pro nainstalované soubory
+i mezipaměť balíčků.
+
+| Firmware | Souborový systém na `/mnt/boot` | Další požadavky |
+| --- | --- | --- |
+| UEFI na x86_64, aarch64 nebo riscv64 | Systémový oddíl EFI s FAT32 | Nastavte typ systémového oddílu EFI. |
+| Legacy BIOS na x86_64 | Samostatný souborový systém FAT32 | Na GPT vytvořte jeden vyhrazený zaváděcí oddíl BIOS o velikosti nejméně 1 MiB. Na MBR ponechte před prvním oddílem nejméně 1 MiB. |
+| Nativní firmware PowerPC | Samostatný souborový systém ext4 | Vytvořte také zaváděcí oddíl PReP. |
+
+Na BIOSu nebo PowerPC označte přepínačem `--boot-disk` celý zaváděcí disk.
 
 ```sh
 doas uflinux-install --target /mnt --user alice --dry-run
 
-# BIOS nebo PowerPC potřebují navíc celý zaváděcí disk:
+# BIOS nebo PowerPC vyžadují také celý zaváděcí disk
 doas uflinux-install --target /mnt --user alice --boot-disk /dev/sda --dry-run
 ```
 
-Zkontrolujte vypsaná zařízení a spusťte stejný příkaz bez `--dry-run`. Potvrzení napíšete podle
-fráze s UUID kořenového systému a pak nastavíte a zopakujete heslo s alespoň osmi znaky pro
-nového uživatele.
+Zkontrolujte zařízení vypsaná pomocí `--dry-run` a poté příkaz spusťte bez tohoto
+přepínače. Zadejte potvrzovací text s UUID kořenového souborového systému a dvakrát
+zadejte heslo o délce alespoň osmi znaků. Účet `live` může spustit `doas` bez hesla.
 
-Volitelné přepínače:
-
-| Přepínač | Význam |
-| --- | --- |
-| `--hostname NAME` | Nastavit název stroje |
-| `--boot-mode uefi\|bios\|native\|auto` | Přepsat detekci firmwaru; `bios` pro legacy BIOS x86_64, `native` pro PowerPC |
-| `--online` | Povolit zrcadla Alpine pro balíčky chybějící na médiu |
-
-Kořen musí být prázdný kromě `boot` a `lost+found`. Souběžné instalace jsou odmítnuty zámkem a
-`--dry-run` nic nemění.
+Přepínačem `--hostname NAME` nastavíte název počítače. Výchozí
+`--boot-mode auto` zjistí použitý firmware. Režim můžete určit výslovně pomocí
+`--boot-mode bios` pro legacy BIOS na x86_64 nebo `--boot-mode native` pro PowerPC.
+Přepínač `--online` povolí oficiální zrcadla Alpine pro balíčky, které na médiu
+chybí. Pokud médium nemá místní repozitář balíčků, příkazový instalátor použije
+nastavené repozitáře přes síť.
 
 ## Co se zapíše
 
-Systémy s UEFI dostanou **systemd-boot** s jádrem a initramfs přímo na EFI systémovém oddíle,
-takže aktualizace balíčků vymění soubory, které firmware skutečně startuje. UFLinux se
-zaregistruje ve firmware UEFI a nainstaluje i svou záložní cestu.
+Každá třída firmwaru bootuje **GRUB**. Konfiguraci generuje
+`/usr/libexec/uflinux-boot-menu` do `/boot/grub/grub.cfg` motivem UFLinux a obrazy
+mikrokódu CPU, když jsou nainstalované. Jádro a initramfs se odkazují jako soubory pod
+`/boot`, takže aktualizace jádra vymění to, co firmware skutečně načítá.
+
+- **UEFI:** GRUB se instaluje jako `EFI/UFLinux/grub<arch>.efi`, kopíruje se na cestu
+  removable media `EFI/BOOT/BOOT<ARCH>.EFI`, aby stejný disk nabotoval i na stroji bez
+  boot proměnné, a položka pro `EFI/UFLinux/…` se ve firmware zaregistruje přes
+  `efibootmgr`.
+- **Legacy BIOS:** core image GRUBu `i386-pc` se zapíše na celý disk předaný přes
+  `--boot-disk`, jeho moduly jsou v `/boot/grub`.
+- **PowerPC:** GRUB zapisuje instalátor Alpine do PReP oddílu.
+
+Nainstalovaný systém nastaví `disable_trigger=1` v `/etc/update-grub.conf`: obraz vlastní
+`grub.cfg`, takže transakce balíčku jádra vymění jádro a initramfs na místě místo toho, aby
+za zády menu přegenerovala.
+
+Nainstalovaný stroj nezobrazuje žádné boot menu. Jde z firmwaru rovnou na úvodní animaci, bez
+odpočtu a bez toho, aby se na cestě překreslila obrazovka — když je menu skryté, GRUB nenačítá
+žádné písmo, video ovladač ani motiv. Položky pořád existují — Standard, Debug a TTY only a na
+kompatibilních strojích také UEFI Firmware Settings — a
+[Nastavení → Výkon](./desktop/settings.md#výkon) → **Zobrazit boot menu**, nebo
+`doas uflinux-settingsctl boot-menu show`, je na dalším startu vypíše na pět sekund. Memtest86+
+patří do vlastního menu instalačního média, které se zobrazuje vždycky; test paměti se na disk
+nekopíruje, protože stroj, který ještě nebyl nainstalován, je ten, u kterého se ho vyplatí udělat.
+
+Nainstalované jádro je **flavour jádra UFLinux** pro danou architekturu — `uflinux-x86_64`
+nebo `uflinux-aarch64` — a `linux-lts` od Alpine na architekturách, které flavour UFLinux
+nemají. Viz [Kernel a ladění systému](./reference/kernel.md). Položky menu se vytvářejí
+s vypnutými workarounds na zranitelnosti CPU; ta politika je zapsaná v
+`/etc/uflinux/boot.conf` a je nastavitelná v [Nastavení → Výkon](./desktop/settings.md#výkon).
 
 Nainstalovaný systém dostane:
 
 - nový běžný účet s `doas` ověřovaným heslem a **zamčeným účtem root**;
 - úplný seznam stabilních repozitářů — podepsaný repozitář UFLinux, odpovídající Alpine
-  `main` a `community` a na architekturách, které indexuje, také repozitář aplikací UFLinux;
+  `main` a `community` a na architekturách, které indexuje, také repozitář aplikací UFLinux
+  (viz [Aktualizace](./updating.md));
 - ReGreet jako přihlašovací obrazovku s tmavým motivem adw-gtk3, která startuje prostředí
   přímo a bez výběru relace;
 - initramfs s grafickými ovladači, které byly aktivní během instalace, takže raná grafika

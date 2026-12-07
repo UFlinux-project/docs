@@ -18,7 +18,11 @@ applies the locked compression patch, checking the patch checksum and requiring
 `CONFIG_RD_ZSTD=y` and `CONFIG_SQUASHFS_ZSTD=y` in the selected kernel configuration before
 proceeding.
 
-All four supported architectures have both capabilities in Alpine's `linux-lts` kernel APKs.
+Alpine's `linux-lts` kernel APKs provide both capabilities on all four architectures, and the
+UFLinux kernel build refuses a flavour whose final configuration drops `RD_ZSTD` or
+`SQUASHFS_ZSTD`, so an image never discovers late that the kernel cannot unpack its own early
+userspace. The one exception is deliberate: the `qcs6490` image compresses its initramfs with
+gzip, because that board's vendor kernel disables `CONFIG_RD_ZSTD`.
 The architecture set was narrowed after the x86_64 image tests below; their recorded ISO hashes
 and inventories remain historical evidence.
 

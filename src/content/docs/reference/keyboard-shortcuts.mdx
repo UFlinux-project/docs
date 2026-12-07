@@ -13,17 +13,22 @@ These are the packaged defaults. The compositor configuration lives in `/etc/xdg
 
 | Keys | Action |
 | --- | --- |
-| `Super` | Open the Start menu |
-| `Super` (release either key) | Toggle the Start menu |
+| `Super` (released) | Open the Start menu |
 | `Super` + `R` | Toggle the Start menu |
 | `Super` + `Space` | Toggle the Start menu |
 | `Super` + `Enter` | Terminal (Ptyxis) |
 | `Super` + `E` | Files (UFLinux Files) |
-| `Super` + `D` | Show the desktop |
 | `Super` + `I` | UFLinux Settings |
+| `Super` + `D` | Show the desktop |
+| `Super` + `Left` / `Right` | Snap the focused window to that screen edge |
+| `Super` + `Up` | Maximize the focused window |
+| `Super` + `Down` | Restore it |
+| `Alt` + `Tab` | Cycle through windows |
+| `Alt` + `F4` | Close the focused window |
 
-Releasing either `Super` key opens the Start menu, so a lone `Super` tap is a launcher
-gesture. `Super` + `R` and `Super` + `Space` toggle the same menu.
+The Start menu is bound to the **release** of either `Super` key, so a lone `Super` tap is a
+launcher gesture and holding `Super` while pressing another chord does not fight it. `Super` +
+`R` and `Super` + `Space` toggle the same menu.
 
 ## Screenshots and recording
 
@@ -45,9 +50,16 @@ audio source and frame rate are all configured in
 
 ## Audio and brightness
 
-Volume and brightness hotkeys use the same settings backend as the panel menus and the
-Settings application, so a hotkey change and a slider change update the same state. From a
-terminal, the same backend is reachable with:
+| Keys | Action |
+| --- | --- |
+| Volume up / down | `uflinux-settingsctl volume ±5` |
+| Mute | `uflinux-settingsctl mute` |
+| Brightness up / down | `uflinux-settingsctl brightness ±5` |
+
+The multimedia keys are bound in the shipped compositor configuration to the same
+`uflinux-settingsctl` the panels use, so a hotkey change and a slider change reach the same
+PipeWire or backlight state and both views update. Nothing polls for status. From a terminal the
+same backend is reachable with:
 
 ```sh
 uflinux-settingsctl volume -5

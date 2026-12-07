@@ -17,7 +17,7 @@ over a serial console or run headless — plan for that before flashing one.
 | Board id | `spacemit-k1` |
 | Boards | SpacemiT K1 family: Orange Pi RV2, Orange Pi R2S, BananaPi-F3 |
 | Architecture | riscv64 |
-| Kernel | Alpine `linux-lts` |
+| Kernel | UFLinux `orangepi-rv2` flavour (SpacemiT vendor tree) |
 | Boot | U-Boot distro boot via `extlinux/extlinux.conf` |
 | Root filesystem | f2fs, label `UFLINUX_ROOT` |
 | Size | 6144 MiB uncompressed |
@@ -25,9 +25,9 @@ over a serial console or run headless — plan for that before flashing one.
 
 ## Why it is headless-first
 
-The Orange Pi RV2's SpacemiT Ky X1 is a RISC-V SoC of the K1 family, so the image is
-riscv64 and uses Alpine's generic `linux-lts`, which is built with `CONFIG_ARCH_SPACEMIT=y`
-and ships `spacemit/k1-orangepi-rv2.dtb`.
+The Orange Pi RV2's SpacemiT Ky X1 is a RISC-V SoC of the K1 family, so the image is riscv64
+and runs its own kernel flavour, built from the SpacemiT vendor tree and carrying the
+`ky/x1_orangepi-rv2.dtb` device tree.
 
 The mainline K1 device tree has **no display or GPU node**. The desktop does start, but
 there is nothing to draw on — the board is expected to be driven over the serial console
@@ -36,9 +36,12 @@ there is nothing to draw on — the board is expected to be driven over the seri
 ## Booting
 
 The image reuses the board's **own U-Boot** through `extlinux/extlinux.conf` on the ESP,
-alongside the board device tree under `dtbs/`. Nothing is written to the bootloader
-environment, so an existing U-Boot setup keeps working. If you normally flash U-Boot
-separately, that step is unchanged.
+alongside the device trees under `dtbs/`. The menu offers three boards — Orange Pi RV2 with
+`ky/x1_orangepi-rv2.dtb`, Orange Pi R2S with `ky/x1_orangepi-r2s.dtb`, and Banana Pi F3 with no
+`FDT` line at all, which relies on the DTB U-Boot passes and is **not verified** — each in the
+standard, debug and console-only variants, with the RV2 standard entry as the default. Nothing
+is written to the bootloader environment, so an existing U-Boot setup keeps working. If you
+normally flash U-Boot separately, that step is unchanged.
 
 ## Writing it
 

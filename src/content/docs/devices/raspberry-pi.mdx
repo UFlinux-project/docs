@@ -8,7 +8,7 @@ source: docs/device-images.md
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
 The `rpi` image is the most conventional of the UFLinux device images: an aarch64 system on
-Alpine's `linux-rpi` kernel, booted by the board's own VideoCore firmware.
+the UFLinux `rpi` kernel flavour, booted by the board's own VideoCore firmware.
 
 ## What it is
 
@@ -17,7 +17,7 @@ Alpine's `linux-rpi` kernel, booted by the board's own VideoCore firmware.
 | Board id | `rpi` |
 | Models | Raspberry Pi 3, 4 and 5 |
 | Architecture | aarch64 |
-| Kernel | Alpine `linux-rpi` |
+| Kernel | UFLinux `rpi` flavour (Raspberry Pi foundation tree) |
 | Boot | VideoCore firmware with `config.txt` |
 | Root filesystem | f2fs, label `UFLINUX_ROOT` |
 | Size | 6144 MiB uncompressed |
@@ -31,8 +31,12 @@ physical Pi — see [Device images](./index.md#how-solid-is-this).
 
 The ESP carries the Raspberry Pi boot scheme rather than an EFI loader: `config.txt`,
 `cmdline.txt`, `usercfg.txt`, the VideoCore firmware, and the device-tree overlays, all
-unpacked from the bootloader packages. The kernel is at `boot/vmlinuz` and the initramfs at
-`boot/initramfs`.
+unpacked from the bootloader packages. `config.txt` names `kernel=kernel8.img` at the head of
+the partition and `initramfs boot/initramfs followkernel`, so the firmware loads the
+`rpi` flavour's kernel image and the initramfs from those two paths. Alongside `cmdline.txt`
+the image writes `cmdline-debug.txt` (verbose logging, splash off) and `cmdline-tty.txt`
+(splash off, console-only runlevel), so a board can be switched to one of them without
+touching the default.
 
 ## Writing it
 

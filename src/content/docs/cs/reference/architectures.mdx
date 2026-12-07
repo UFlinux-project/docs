@@ -7,7 +7,7 @@ source: docs/architectures.md
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
 UFLinux vytváří balíčky a obrazy ISO pro čtyři architektury Alpine. Důležité upozornění je
-vpředu: **pouze x86_64 ISO je testován při spouštění.** Zbylých pět je vytvořeno a publikováno, ale nikdy
+vpředu: **pouze x86_64 ISO je testován při spouštění.** Zbylé tři jsou vytvořeny a publikovány, ale nikdy
 s nimi není spuštěn žádný virtuální stroj.
 
 ## Přehled obrazů ISO
@@ -24,16 +24,24 @@ full-matrix. Vydání vyžaduje zelené zprávy o sestavení pro všechny čtyř
 zprávy o spouštění pro oba režimy firmwaru x86_64 – brána požaduje pouze testy spouštění,
 které skutečně běží.
 
+Obrazy ISO spouštějí **GRUB** na všech architekturách. UFLinux variantu jádra instalují pouze
+x86_64 a aarch64; ppc64le a riscv64 instalují `linux-lts` od Alpine, protože pro ně žádná
+univerzální UFLinux varianta neexistuje — viz [Kernel a ladění systému](./kernel.md).
+
 ## Cílová zařízení
 
 | ID desky | Sestavení balíčku | Spouštěcí firmware | Stav |
 | --- | --- | --- | --- |
-| `pc-f2fs` | nativní běžec x86_64 | BIOS `syslinux` a UEFI `systemd-boot` | podporováno |
-| `pc-xfs` | nativní běžci x86_64 | BIOS `syslinux` a UEFI `systemd-boot` | podporováno |
-| `rpi` | nativní běžec ARM64 | Firmware VideoCore s `config.txt` | podporováno |
-| `vm` | nativní běžce x86_64 a ARM64 | UEFI s `systemd-boot` | podporováno |
-| `qcs6490` | nativní běžec ARM64 | deska UEFI plus `systemd-boot` | experimentální |
+| `pc-f2fs` | nativní běžec x86_64 | GRUB, BIOS i UEFI na jednom disku | podporováno |
+| `pc-xfs` | nativní běžci x86_64 | GRUB, BIOS i UEFI na jednom disku | podporováno |
+| `rpi` | nativní běžec ARM64 | Firmware VideoCore, který zavádí jádro sám | podporováno |
+| `vm` | nativní běžce x86_64 a ARM64 | UEFI s GRUBem | podporováno |
+| `qcs6490` | nativní běžec ARM64 | UEFI desky plus GRUB postavený pro tento firmware | experimentální |
 | `spacemit-k1` | qemu-riscv64 | Distro boot U-Boot s `extlinux` | experimentální |
+
+Vše, co má vlastního zavaděč, používá **GRUB**; výjimkou jsou dvě desky, u nichž o způsobu
+zavedení rozhoduje firmware: firmware Raspberry Pi zavádí obraz jádra přímo a desky SpacemiT
+K1 se startují přes U-Boot s konfigurací `extlinux`. Viz [Obrazy zařízení](../devices/index.md).
 
 Dva cíle `pc-*` nejsou desky, ale stroje: zapisují na interní disk nebo klíčenku USB,
 spouštějí se přes BIOS nebo x86_64 UEFI a jsou jedinými obrazy, které na stejném disku nesou

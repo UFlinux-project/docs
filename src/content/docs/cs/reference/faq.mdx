@@ -14,17 +14,16 @@ balíčky Alpine fungují jako obvykle.
 
 ## Je už UFLinux vydaný?
 
-Jde o předběžné vydání. Základní je verze `0.1.0` na Alpine 3.24. Pouze x86_64 ISO byl testován při spouštění; šest
+Jde o předběžné vydání. Základní je verze `0.1.0` na Alpine 3.25. Pouze x86_64 ISO byl testován při spouštění; šest
 obrazů zařízení (`pc-f2fs`, `pc-xfs`, `qcs6490`, `rpi`, `spacemit-k1`, `vm`) je náhled.
 Přečtěte si [Stahování a ověřování](./releases.md), než se na to spolehnete.
 
-## Proč jen XFS?
+## Jaké souborové systémy lze použít pro kořen?
 
-Kořenový souborový systém instalace musí být XFS se samostatným `/boot`. Je to záměrná jediná
-volba: jeden souborový systém znamená jednu konfiguraci initramfs, jednu sadu chování pro
-změnu velikosti a obnovy a jednu věc, kterou projekt skutečně testoval. Instalační program
-nikdy nerozděluje nebo neformátuje v "připraveném" režimu, takže souborový systém je spíše
-pevný než vyjednávaný. [Instalace](../installing.md) pokrývá rozložení.
+Grafický i terminálový instalátor používají jako výchozí XFS a nabízejí také F2FS.
+Oba mohou disk smazat nebo použít prázdný kořen a kompatibilní zaváděcí oddíl, které
+jste připravili. Samostatný příkaz `uflinux-install` vyžaduje existující kořen XFS.
+Požadavky na úložiště a firmware najdete na stránce [Instalace](../installing.md).
 
 ## Proč se nepoužívá NetworkManager?
 
@@ -61,7 +60,9 @@ záznam](../developer/validation.md).
 ## Potřebuji GNOME nebo KDE?
 
 Ani. Relace je labwc, prostředí hlavního panelu `uflinux-desktop` a vlastní aplikace GTK4
-UFLinux. Relace nevyžaduje další pracovní prostředí. Nastavení se záměrně vyhýbá libadwaita.
+UFLinux. Relace nevyžaduje další pracovní prostředí. Nastavení i prostředí plochy se libadwaita
+záměrně vyhýbají a řídí se místo toho vaším tématem GTK; jedinou aplikací, která ji používá, jsou
+Soubory UFLinux.
 
 ## Mohu použít vlastní konfiguraci panelu?
 

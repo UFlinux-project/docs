@@ -7,8 +7,8 @@ source: docs/device-images.md
 
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
-Obraz `rpi` je nejkonvenčnější z obrazů zařízení UFLinux: systém aarch64 na jádře `linux-rpi`
-od Alpine, spouštěný vlastním firmwarem VideoCore desky.
+Obraz `rpi` je nejkonvenčnější z obrazů zařízení UFLinux: systém aarch64 na variantě jádra
+UFLinux `rpi`, spouštěný vlastním firmwarem VideoCore desky.
 
 ## Parametry obrazu
 
@@ -17,7 +17,7 @@ od Alpine, spouštěný vlastním firmwarem VideoCore desky.
 | ID desky | `rpi` |
 | Modelky | Raspberry Pi 3, 4 a 5 |
 | Architektura | aarch64 |
-| Jádro | Alpine `linux-rpi` |
+| Jádro | varianta UFLinux `rpi` (strom nadace Raspberry Pi) |
 | Spouštění | Firmware VideoCore s `config.txt` |
 | Kořenový souborový systém | f2fs, štítek `UFLINUX_ROOT` |
 | Velikost | 6144 MiB nekomprimováno |
@@ -31,7 +31,11 @@ fyzickém Pi – viz [Obrazy zařízení](./index.md#jak-číst-stav-zařízení
 
 ESP nese spouštěcí schéma Raspberry Pi spíše než zavaděč EFI: `config.txt`, `cmdline.txt`,
 `usercfg.txt`, firmware VideoCore a překryvy device-tree, vše rozbalené z balíčků bootloaderu.
-Jádro je na `boot/vmlinuz` a initramfs na `boot/initramfs`.
+`config.txt` určuje `kernel=kernel8.img` v kořeni oddílu a `initramfs boot/initramfs
+followkernel`, takže firmware načte obraz jádra varianty `rpi` a initramfs z těchto dvou cest.
+Vedle `cmdline.txt` obraz zapisuje ještě `cmdline-debug.txt` (upovídané logování, vypnutý
+splash) a `cmdline-tty.txt` (vypnutý splash, runlevel pouze pro konzoli), takže desku lze na
+některý z nich přepnout bez sahání na výchozí.
 
 ## Zápis obrazu
 
