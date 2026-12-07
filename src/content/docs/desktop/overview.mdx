@@ -16,23 +16,26 @@ each chosen or written for a specific job. It has no GNOME or KDE dependencies.
 | Compositor | [labwc](https://labwc.github.io/) |
 | Panel / taskbar | `uflinux-desktop`, a resident GTK4 process written for UFLinux |
 | Start menu | the same `uflinux-desktop` process |
-| Settings UI | `uflinux-settings`, plain GTK4 |
-| Session service | `uflinux-settingsd`, headless GLib/GIO |
+| Settings UI | `uflinux-settings`, GTK4 and libadwaita |
+| Session settings | `uflinux-desktop` hosts `org.uflinux.Settings1` |
 | Privileged helper | `uflinux-settings-system`, root D-Bus + polkit |
 | Greeter | ReGreet with the adw-gtk3 dark theme |
 | Terminal | Ptyxis |
 | File manager | UFLinux Files (`uflinux-files`, from the apps repository) |
-| Notifications | Mako |
+| Notifications | `uflinux-desktop` |
+| Desktop portals | `uflinux-desktop`, with the upstream portal frontend and wlr screencasting |
 | Audio | PipeWire and WirePlumber, with `pipewire-pulse` |
 | Networking | ConnMan with iwd |
 | Power | TLP, plus a BusyBox `acpid` power-button hook |
 | Time sync | ConnMan's SNTP client |
 
-Settings and the desktop shell are Rust workspaces using plain GTK4 and the user's GTK
-theme. Neither depends on libadwaita, GNOME Settings, or the GNOME settings daemon. UFLinux
-Files is the exception: it is a libadwaita application, so libadwaita is on the system for
-that one program. The Start menu is compiled into the `uflinux-desktop` binary, so the
-taskbar and the menu are one process.
+The GTK4 desktop shell hosts the panel, Start menu, settings service, and
+notifications in one process. Banners appear above the clock at the bottom
+right. Open the clock to read grouped notification history, dismiss items, or
+turn on Do Not Disturb. Notification history lives for the session. Preferences
+such as Do Not Disturb and muted apps are saved. The full Settings window and
+UFLinux Files use libadwaita. File requests from portals open the picker in
+UFLinux Files.
 
 ## Session start
 
@@ -48,7 +51,7 @@ session environment, opens a private D-Bus session bus and hands over to
 `/usr/libexec/uflinux-compositor`; there is no session selector, `uflinux.desktop` is the only
 entry. The compositor then starts `labwc`, whose autostart hook runs
 `/usr/libexec/uflinux-autostart`: PipeWire and WirePlumber, the theme and printing sync
-helpers, Mako, the `uflinux-settingsd` session service, and `uflinux-desktop --supervise`,
+helpers, and `uflinux-desktop --supervise`,
 which keeps the resident shell running. The Start menu is compiled in but starts hidden, with
 its widgets, layout and application catalog already prepared, so opening it is fast. The live
 image skips the greeter and signs the `live` user in the same way.

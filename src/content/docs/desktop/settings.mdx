@@ -307,7 +307,7 @@ provides copyable system information and tolerates unavailable hardware data.
 
 | Process | Role |
 | --- | --- |
-| `uflinux-settingsd` | Headless session service. A sleeping Wayland worker handles output protocols; libpulse integrates asynchronously with GLib. Publishes the shared snapshot the desktop shell and panels read. |
+| `uflinux-desktop` | Hosts session Settings. A Wayland worker handles display events, and libpulse updates audio through GLib. The quick controls read state in-process. |
 | `uflinux-settings` | The GTK4 UI. The only process that registers a polkit authentication agent. |
 | `uflinux-settings-system` | Root D-Bus helper, authorized per typed operation with polkit. Exits after 45 idle seconds. |
 
