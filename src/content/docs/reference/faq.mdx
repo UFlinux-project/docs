@@ -19,13 +19,12 @@ boot-tested; the six device images (`pc-f2fs`, `pc-xfs`, `qcs6490`, `rpi`, `spac
 `vm`) are a preview. Read
 [Downloads and verification](./releases.md) before relying on it.
 
-## Why XFS only?
+## Which root filesystems can I use?
 
-The installed root must be XFS with a separate `/boot`. It is a deliberate single choice:
-one filesystem means one initramfs configuration, one set of resize and recovery behaviours,
-and one thing the project has actually tested. The installer never partitions or formats in
-"prepared" mode, so the filesystem is fixed rather than negotiated.
-[Installation](../installing.md) covers the layout.
+The graphical and terminal installers default to XFS and also offer F2FS. Both can erase
+a drive or use an empty root and a compatible boot partition you prepared. The separate
+`uflinux-install` command requires an existing XFS root. See [Installation](../installing.md)
+for the storage and firmware requirements.
 
 ## Why no NetworkManager?
 

@@ -92,16 +92,13 @@ every supported architecture. See
 
 ## 5. Install when you are ready
 
-The graphical installer opens automatically in the live desktop; you can also start
-**Install UFLinux** from the application menu.
+Open **Install UFLinux** on the live desktop or choose **Text-based Installer**
+(`T`) or **Serial Installer** (`I`) from the ISO boot menu. The graphical and terminal
+installers can erase the selected drive and create an XFS or F2FS root, or install
+to empty partitions you prepared. Review the selected drive before confirming.
 
-Before you do, check your partitioning plan. UFLinux **never partitions and never
-formats** anything on your behalf in the "prepared" mode, and the guided mode erases a
-whole disk. The installed root must be **XFS** with a separate `/boot`.
-
-[Installation](./installing.md) walks through both modes and the command-line installer. A PC
-that should skip the installer altogether can be flashed with one of the preinstalled device
-images instead — `pc-xfs` for a hard drive or SSD, `pc-f2fs` for a flash drive or SD card,
-alongside `qcs6490`, `rpi`, `spacemit-k1` and `vm`. See [Device images](./devices/index.md).
+[Installation](./installing.md) covers both interfaces, the storage options, and
+the mounted-target command-line installer. You can also use a preinstalled
+[device image](./devices/index.md).
 
 <UpstreamSource path="README.md" />

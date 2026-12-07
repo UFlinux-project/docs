@@ -1,6 +1,6 @@
 ---
 title: Installation
-description: How to install UFLinux, including the required XFS root, separate boot partition, and the command-line installer.
+description: Install UFLinux from the live desktop, a local or serial terminal, or the mounted-target command-line installer.
 sidebar:
   order: 3
 source: docs/installing.md
@@ -8,88 +8,87 @@ source: docs/installing.md
 
 import UpstreamSource from '../../components/UpstreamSource.astro';
 
-UFLinux installs from the same ISO you boot as a live system. The installer writes
-packages from the signed media repository, so an offline install works; pass `--online`
-to allow official Alpine mirrors for packages that are not on the media.
+Boot an ISO that matches your architecture and firmware. Prebuilt
+[device images](./devices/index.md) already contain an installed system and are written
+to the whole drive.
 
-Device images for PCs, Raspberry Pi, Qualcomm, SpacemiT K1 and virtual machines skip this page
-entirely — they are written to the whole disk and are already installed. See
-[Device images](./devices/index.md).
+## Start the installer
 
-The live desktop and its core packages boot from the media without a network. The live image
-and the installed system include Alpine's `linux-firmware` collection except the
-Snapdragon-only `linux-firmware-qcom`, which only ships in the Arrow Dragon Q6A device image;
-the list is `config/firmware-packages.txt` in the repository.
+- **Graphical desktop.** Boot **Standard** to open the live desktop and installer. Choose
+  **Try UFLinux** to close the installer and explore the desktop, or **Install UFLinux**
+  to start setup. Open **Install UFLinux** from the application menu to return.
+- **Terminal.** Choose **Text-based Installer** (`T`) for the attached monitor and keyboard
+  or **Serial Installer** (`I`) for the configured serial console. Both open directly.
+  Choose **Open Live Shell** to use the console as `live`. When launched from the boot menu,
+  exiting that shell or quitting the installer takes you to the live login prompt.
+  Sign in with **live / live** and run `uflinux-installer-tui` to reopen it. If you started
+  the installer from a shell, **Open Live Shell** returns to that shell.
 
-## What the installer expects
+Use Tab or Shift+Tab to move between terminal controls, arrow keys to change a choice or
+focus a drive card, and Enter to select a drive or activate a control. Use F2 or Ctrl+N to
+continue and F3 or Ctrl+P to go back. Alt+1 through Alt+7 jump to steps you have reached.
 
-UFLinux is deliberately conservative about your disk. It does not resize, shrink, or
-reuse anything, and it will not create your layout for you in "prepared" mode.
+## Choose a source, time zone, and drive
 
-The installed root filesystem **must be XFS**, and `/boot` must be a separate filesystem:
+The graphical and terminal installers require the signed package repository on the media.
+In **Installation source**, choose **Media and Alpine mirrors** to allow official Alpine
+mirrors for packages missing from the media. Set up networking first through
+Settings → Network or with `connmanctl` in the live shell. If the media has no local package
+repository, use the [command-line installer](#command-line-installer) with a network connection.
 
-| Firmware | Root | Boot filesystem |
-| --- | --- | --- |
-| UEFI | XFS at `/mnt` | FAT32 EFI system partition at `/mnt/boot` |
-| Legacy BIOS | XFS at `/mnt` | FAT32 at `/mnt/boot`, plus a BIOS boot partition |
-| PowerPC | XFS at `/mnt` | ext4 at `/mnt/boot`, plus a PReP partition |
+Search the time-zone picker by city or zone name. The graphical installer also lets you
+select a location on the offline map.
 
-1 GiB is a practical size for `/boot`; 8 GiB is a practical minimum for the root.
+- **Erase disk and install UFLinux** removes all data on the selected drive, clears old
+  filesystem signatures, and creates a new partition table. Select **XFS**, the default,
+  or **F2FS** for the root filesystem. The guided layout creates a 1 GiB boot filesystem
+  and any additional boot partitions the firmware requires.
+- **Use prepared partitions** uses an existing empty XFS or F2FS root and a compatible
+  boot partition on the same drive. Both must be unmounted. It preserves the partition
+  table and filesystems. It may replace boot files or write bootloader sectors.
 
-BIOS booting uses GRUB, so on GPT the disk needs **one dedicated BIOS boot partition of at
-least 1 MiB** (the `21686148-6449-6E6F-744E-656564454649` type), and on MBR at least 1 MiB of
-space before the first partition for GRUB's core image. `/boot` itself must be FAT32 on both
-firmwares — the installer refuses anything else — because one FAT32 layout serves GRUB on BIOS
-and the EFI system partition on UEFI. BIOS mode is only offered for x86_64.
+Both methods require at least 8 GiB for the root partition. Leave additional space for the
+boot partitions and the temporary package cache. Mounted, in-use, read-only, and live-media
+drives are unavailable. DASD and board-specific U-Boot layouts are outside the ISO installer.
 
-ARM and RISC-V installations require UEFI in this release. Board-specific U-Boot layouts
-and Raspberry Pi installation are outside the ISO installer. DASD storage is not
-supported.
-
-## Graphical installer
-
-The installer opens automatically in the live desktop, and **Install UFLinux** is in the
-application menu. Choose a language, keyboard, source, disk, account and time zone, then
-review the proposed changes. Nothing is written until you acknowledge them and select
-**Install**. Configure networking first if you want an online install.
-
-Two modes are offered:
-
-- **Guided** erases the whole selected disk and creates an XFS root plus a 1 GiB boot
-  filesystem. On PowerPC it also creates the PReP partition.
-- **Prepared** uses an existing empty XFS root and a compatible boot partition on the
-  same disk. It does not format or repartition them, though boot files and bootloader
-  sectors may be replaced.
-
-The disk list excludes mounted, in-use and live-media disks. If you close the window
-during an installation it only hides — reopen **Install UFLinux** to see progress.
+Check the selected drive and proposed changes on the review page before acknowledging them
+and choosing **Install**. If the drive changes after review, return to **Storage** and refresh
+the drive list. If the error appears on the installation progress page, reopen the installer
+and select the drive again. Closing the graphical window during an installation hides it.
+Reopen **Install UFLinux** to see progress.
 
 ## Command-line installer
 
-Prepare and mount the partitions yourself. Formatting commands destroy data, and the CLI
-installer intentionally never runs them.
+Prepare and mount the partitions before running `uflinux-install`. Use a writable **XFS**
+root at `/mnt` and mount the boot filesystem separately at `/mnt/boot`. The root must be
+empty apart from `boot` and `lost+found`. Leave room for the package cache as well as for the
+installed files.
+
+| Firmware | Mount at `/mnt/boot` | Additional requirements |
+| --- | --- | --- |
+| UEFI on x86_64, aarch64, or riscv64 | FAT32 EFI system partition | Set the EFI system partition type. |
+| Legacy BIOS on x86_64 | Separate FAT32 filesystem | On GPT, include one dedicated BIOS boot partition of at least 1 MiB. On MBR, leave at least 1 MiB before the first partition. |
+| Native PowerPC | Separate ext4 filesystem | Include a PReP boot partition. |
+
+On BIOS or PowerPC, use `--boot-disk` to name the whole boot drive.
 
 ```sh
 doas uflinux-install --target /mnt --user alice --dry-run
 
-# BIOS or PowerPC also need the whole boot disk:
+# BIOS or PowerPC also need the whole boot disk
 doas uflinux-install --target /mnt --user alice --boot-disk /dev/sda --dry-run
 ```
 
-Check the devices it prints, then run the same command without `--dry-run`. You confirm
-by typing a phrase containing the root filesystem's UUID, then set and repeat a password
-of at least eight characters for the new user.
+Check the devices listed by `--dry-run` and then rerun the command without that flag.
+Type the confirmation phrase containing the root filesystem UUID, then set and repeat
+a password of at least eight characters. The live `live` account can run `doas` without
+a password.
 
-Optional flags:
-
-| Flag | Meaning |
-| --- | --- |
-| `--hostname NAME` | Set the machine's hostname |
-| `--boot-mode uefi\|bios\|native\|auto` | Override firmware detection; `bios` for x86_64 legacy BIOS, `native` for PowerPC |
-| `--online` | Allow official Alpine mirrors for packages missing from the media |
-
-The root must be empty apart from `boot` and `lost+found`. Concurrent installations are
-rejected with a lock, and `--dry-run` changes nothing.
+Use `--hostname NAME` to set the computer name. The default `--boot-mode auto` detects
+the running firmware. Use `--boot-mode bios` for x86_64 legacy BIOS or
+`--boot-mode native` for PowerPC if selecting a mode explicitly. Add `--online` to allow
+official Alpine mirrors for packages missing from the media. With no local package
+repository on the media, the CLI uses the configured release repositories over the network.
 
 ## What gets written
 

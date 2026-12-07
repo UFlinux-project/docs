@@ -88,16 +88,14 @@ a všechny vazby v [Klávesových zkratkách](./reference/keyboard-shortcuts.md)
 
 ## 5. Instalace, až budete připraveni
 
-Grafický instalátor se v live relaci otevírá sám; spustit ho můžete i jako **Instalovat
-UFLinux** z nabídky aplikací.
+Na živé ploše otevřete **Instalovat UFLinux**. Z bootovací nabídky ISO můžete
+zvolit **Text-based Installer** (`T`) nebo **Serial Installer** (`I`). Grafický
+i terminálový instalátor může smazat vybraný disk a vytvořit kořen XFS nebo F2FS,
+případně použít prázdné oddíly, které jste připravili. Před potvrzením zkontrolujte
+vybraný disk.
 
-Než to uděláte, zkontrolujte si plán rozdělení disku. UFLinux v režimu „připraveno" **nikdy
-neparticionuje ani nformátuje** a vedený režim smaže celý disk. Kořen nainstalovaného systému
-musí být **XFS** s samostatným `/boot`.
-
-Oba režimy i příkazový instalátor popisuje stránka [Instalace](./installing.md). PC, které má
-instalátor přeskočit úplně, se místo toho může zapsat jedním z předinstalovaných obrazů zařízení
-— `pc-xfs` na pevný disk nebo SSD, `pc-f2fs` na flash disk nebo SD kartu, vedle `qcs6490`, `rpi`,
-`spacemit-k1` a `vm`. Viz [Obrazy pro zařízení](./devices/index.md).
+Stránka [Instalace](./installing.md) popisuje obě rozhraní, volby úložiště i
+instalaci příkazem na připojené oddíly. Použít můžete také některý z předinstalovaných
+[obrazů pro zařízení](./devices/index.md).
 
 <UpstreamSource path="README.md" />
