@@ -27,9 +27,12 @@ věci:
 
 Při velikosti do `RAM_SPLIT_MIB` (výchozí 4 GiB) služba nastaví jen zram s prioritou 100 a
 zswap nechá **vypnutý** — komprimovaná cache před komprimovaným zařízením by tu samou
-stránku komprimovala dvakrát. Nad hranicí nastaví zram *a* `/swapfile` s prioritou 10 a zswap
-zapne, takže stránky mířící do souboru se nejdřív zkomprimují a zapisují se až když je cache
-plná.
+stránku komprimovala dvakrát. Nad 4 GiB může služba na pozadí přidat swap na disku s prioritou 10.
+Ponechá volné alespoň 2 GiB nebo 15 % kapacity podle toho, co je větší.
+Na MMC, USB a vyměnitelných médiích je nutné nastavit `DISK_SWAP=yes` v
+`/etc/conf.d/uflinux-zram`. Volba `DISK_SWAP=no` vypíná diskový swap.
+Zswap je globální a může ukládat i stránky mířící do zramu. Nastavením
+`USE_ZSWAP=no` zabráníte jeho zapnutí službou.
 
 ## Který kompresor
 
@@ -58,7 +61,7 @@ další zápisy selžou místo aby systém stáhly ještě hlouběji do tlaku na
 
 ## Swapfile
 
-Stroj s více než 4 GiB dostane `/swapfile`, protože žádný obraz UFLinuxu nevytváří swap
+Na vhodném zařízení lze používat `/swapfile`, protože žádný obraz UFLinuxu nevytváří swap
 oddíl. Služba soubor jednou vytvoří, označí ho `0600`, spustí `mkswap -L uflinux-swap` a
 povolí ho s nižší prioritou, aby se vždy nejdřív zaplnil zram.
 

@@ -95,12 +95,12 @@ the same way.
 
 ## I/O and memory tuning
 
-`uflinux-defaults` installs three vendor drop-ins. They are defaults, not a policy you cannot
-escape.
+`uflinux-defaults` installs three configuration drop-ins.
 
-**`/usr/lib/sysctl.d/60-uflinux.conf`** keeps a larger reserve of free pages
+**`/etc/sysctl.d/60-uflinux.conf`** keeps a larger reserve of free pages
 (`vm.watermark_scale_factor=50`, `vm.watermark_boost_factor=15000`), keeps the dentry and inode
-cache from shrinking too eagerly (`vm.vfs_cache_pressure=75`), and caps the writeback backlog
+cache from shrinking too eagerly (`vm.vfs_cache_pressure=75`), favors compressed swap under
+memory pressure (`vm.swappiness=130`), and caps the writeback backlog
 with **byte** thresholds rather than percentages — `vm.dirty_background_bytes=16 MiB` and
 `vm.dirty_bytes=64 MiB` — because on a large-RAM machine the percentage defaults let hundreds of
 megabytes of dirty pages accumulate, and one flush then blocks a desktop session on a hard drive.
@@ -111,13 +111,11 @@ overriding it here would silently discard that.
 **`/usr/lib/modules-load.d/uflinux-fq-codel.conf`** loads `sch_fq_codel`, which the kernel builds
 as a module, so the line above is not inert.
 
-**`/usr/lib/udev/rules.d/60-uflinux-bfq.rules`** selects **BFQ with low-latency mode** on
-physical disks that offer it (`sd*`, `nvme*`, `mmcblk*`) and raises read-ahead to 128 KiB on
-rotating media. Virtual, loop, dm-crypt and network block devices are left on the kernel default.
+The `60-uflinux-bfq.rules` rule selects low-latency BFQ where available and
+128 KiB read-ahead on rotating disks. SSDs keep their default scheduler.
 
-OpenRC's sysctl service reads the vendor directory before `/etc/sysctl.d` and
-`/etc/sysctl.conf`, so overriding one key is a matter of writing it in `/etc/sysctl.conf`;
-masking the whole file means creating an empty `/etc/sysctl.d/60-uflinux.conf`.
+OpenRC applies `/etc/sysctl.d/60-uflinux.conf` at boot. Set local overrides in a
+later drop-in in `/etc/sysctl.d` or in `/etc/sysctl.conf`.
 
 ## What the initramfs carries
 

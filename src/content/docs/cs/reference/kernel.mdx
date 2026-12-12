@@ -93,12 +93,12 @@ výchozího nastavení, a proto se live systém bez nainstalovaného kernelu cho
 
 ## Ladění I/O a paměti
 
-`uflinux-defaults` instalují tři vendor drop-in soubory. Jsou to výchozí hodnoty, ne strategie,
-ze které se nedá ven.
+`uflinux-defaults` dodává tři konfigurační soubory s výchozím nastavením.
 
-**`/usr/lib/sysctl.d/60-uflinux.conf`** drží větší rezervu volných stránek
+**`/etc/sysctl.d/60-uflinux.conf`** drží větší rezervu volných stránek
 (`vm.watermark_scale_factor=50`, `vm.watermark_boost_factor=15000`), nenechává smršťovat cache
-dentry a inode příliš horlivě (`vm.vfs_cache_pressure=75`) a omezuje frontu writeback
+dentry a inode příliš horlivě (`vm.vfs_cache_pressure=75`), upřednostňuje komprimovaný
+swap při nedostatku paměti (`vm.swappiness=130`) a omezuje frontu writeback
 **prahovými hodnotami v bajtech** místo procent — `vm.dirty_background_bytes=16 MiB` a
 `vm.dirty_bytes=64 MiB` — protože na stroji s velkou RAM výchozí procenta nechají nahromadit
 stovky megabajtů špinavých stránek a jedno spláchnutí pak zablokuje sezení desktopu na pevném
@@ -109,14 +109,11 @@ tady by tiše zahodilo to, co přináší.
 **`/usr/lib/modules-load.d/uflinux-fq-codel.conf`** zavádí `sch_fq_codel`, který kernel sestavuje
 jako modul, takže řádek výše není mrtý.
 
-**`/usr/lib/udev/rules.d/60-uflinux-bfq.rules`** volí **BFQ v režimu nízké latence** na fyzických
-discích, které jej nabízejí (`sd*`, `nvme*`, `mmcblk*`), a na rotačních médiích zvyšuje
-read-ahead na 128 KiB. Virtuální, loop, dm-crypt a síťová bloková zařízení zůstávají na
-výchozím nastavení kernelu.
+Pravidlo `60-uflinux-bfq.rules` vybírá BFQ s nízkou latencí a předčítáním 128 KiB
+jen pro rotační disky, které BFQ nabízejí. SSD si ponechávají výchozí plánovač.
 
-Sysctl služba OpenRC čte vendor adresář dřív než `/etc/sysctl.d` a `/etc/sysctl.conf`, takže
-přepsat jednu hodnotu znamená napsat ji do `/etc/sysctl.conf`; vypnout celý soubor znamená
-vytvořit prázdný `/etc/sysctl.d/60-uflinux.conf`.
+Služba sysctl v OpenRC načítá `/etc/sysctl.d/60-uflinux.conf` při startu. Vlastní
+hodnoty lze nastavit v pozdějším souboru v `/etc/sysctl.d` nebo v `/etc/sysctl.conf`.
 
 ## Co nese initramfs
 
