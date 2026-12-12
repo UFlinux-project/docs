@@ -22,12 +22,11 @@ disk.
 | Kernel | UFLinux `x86_64` flavour | UFLinux `x86_64` flavour |
 | Boot | GRUB, BIOS and UEFI | GRUB, BIOS and UEFI |
 | Root filesystem | XFS, label `UFLINUX_ROOT` | f2fs with lz4 cluster compression |
-| Size | 4096 MiB uncompressed | 4096 MiB uncompressed |
+| Size | 6144 MiB uncompressed | 6144 MiB uncompressed |
 | Status | Supported | Supported |
 
-Both are labelled supported because they are part of the regular release matrix and are not
-marked experimental. Neither has been booted on a physical machine yet, and neither is
-covered by the automated boot tests — see [Device images](./index.md#how-solid-is-this).
+Both profiles are supported targets. QEMU checks each image in BIOS and UEFI. See
+[Device images](./index.md#how-solid-is-this) for the scope of the test coverage.
 
 ## One disk, both firmware classes
 
@@ -72,7 +71,7 @@ zstd -d < $IMG | sudo dd of=/dev/sda bs=8M oflag=direct status=progress
 sync
 ```
 
-The uncompressed image is 4096 MiB, so any larger drive, SSD or stick works. The root
+The uncompressed image is 6144 MiB, so any larger drive, SSD or stick works. The root
 partition expands to fill it on first boot: XFS online through the first-boot service, F2FS
 offline in the initramfs. See
 [First boot](./index.md#first-boot-the-root-partition-grows) for how each one works and what
@@ -107,8 +106,8 @@ a PC image instead when:
 - you want a re-flashable golden image: a known-good disk state you can put back on a
   machine in one `dd` rather than reinstall.
 
-The trade-off is that a device image is a fixed layout — one ESP and one root — and it is
-supplementary: a broken image never blocks a release, and it is not boot-tested.
+Each device image comes with one ESP and one root partition. Its boot checks are separate
+from the ISO publication gate.
 
 ## Secure Boot
 

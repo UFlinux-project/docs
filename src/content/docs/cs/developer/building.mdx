@@ -18,7 +18,7 @@ Architektury Non-native potřebují uživatelskou emulaci QEMU a `binfmt_misc` s
 Na Ubuntu runners:
 
 ```sh
-# qeme-user-binfmt binfmt-support
+# qemu-user-binfmt binfmt-support
 python3 scripts/preflight.py --arch ppc64le
 ```
 
@@ -52,18 +52,14 @@ ISO – viz [Obrazy zařízení](../devices/index.md).
 ## Co uzamyká soubor se závislostmi
 
 Soubor `config/sources.lock.json` připíná kontrolní součty minirootfs a archivů revizí
-převzatých zdrojů (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, backend
-portálu GTK4, motivy labwc a ReGreet). Určuje také volby funkcí a výchozí časové razítko
+převzatých zdrojů (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder,
+motivy labwc a ReGreet). Určuje také volby funkcí a výchozí časové razítko
 zdrojů. Stažené soubory se kontrolují při každém opětovném použití.
 
-Sekce `apps` připíná vlastní úložiště aplikací UFLinux, které publikuje osmnáct balíčků
-včetně `uflinux-files`: jeho
-URL, podpisový klíč, klíč hash a indexované architektury. Samotný index nemá připnutý kontrolní součet, protože
-repozitář se znovu publikuje při každém sestavení balíčků. Stabilním odkazem je jeho URL.
-Stejný postup platí pro repozitář Nura používaný u obrazu QCS6490. `scripts/check.py` ověřuje kolíky
-a shodu `aports/uflinux/uflinux3.ec384.pub` s publikovaným klíčem a
-`scripts/check-packages.py` re-checks aktuální indexy. Architektury, které úložiště aplikací
-neindexuje, je nikdy neuvádí, protože apk selže na řádku nedostupného úložiště.
+Sekce `apps` připíná adresu repozitáře aplikací, indexované architektury a kontrolní
+součty podpisových klíčů pro aplikace a webový prohlížeč. Indexy se mění s vydáváním
+balíčků. Skript `scripts/check.py` ověřuje připnuté hodnoty a přibalené klíče.
+`scripts/check-packages.py` ověřuje dostupnost balíčků v aktuálních indexech.
 
 Oficiální repozitáře Alpine zůstávají na jmenované stabilní větvi, takže si lze vyzvednout
 bezpečnostní revize. Vyřešené verze balíčků a hash jsou zaznamenány, ale připnutý minirootfs
@@ -71,17 +67,15 @@ bezpečnostní revize. Vyřešené verze balíčků a hash jsou zaznamenány, al
 
 ## Fáze sestavení
 
-Sestavuje se padesát dva vlastních souborů APK, v deseti původech:
+Sestavení vytváří 46 vlastních souborů APK na x86_64 a 41 na každé další architektuře.
 
 | Původ | APK |
 | --- | --- |
 | `musl` | knihovna UFLinux C: runtime, dev, debug, utils, libintl (pět) – viz [UFLinux musl](./musl.md) |
 | `connman` | opraveno ConnMan: runtime, OpenRC, dev, docs, debug (sedm) |
 | `uflinux-regreet` | ReGreet (jeden) |
-| `xdg-desktop-portal-gtk4` | backend portálu GTK4 (jeden) |
 | `gpu-screen-recorder` | opravený rekordér: runtime, dev, docs, debug (čtyři) |
-| `uflinux-settings` | GUI, desktop shell, screencapture tool, instalátor UI, daemon/CLI, systémový pomocník, OpenRC, dokumentace, ladicí symboly (devět) |
-| `uflinux-rds` | Vzdálená plocha: runtime, ladění, dokumentace, server, webový klient, systémový pomocník, VAAPI backend (sedm) |
+| `uflinux-settings` | grafické Nastavení, shell plochy, nástroj pro snímání, grafický a textový instalátor, backend instalátoru, démon a CLI, systémový pomocník, OpenRC, dokumentace a ladicí symboly (jedenáct) |
 | `uflinux` | distribuční balíčky (jedenáct) |
 | `simp1e-cursors` | schéma Simp1e a jeho varianta Adwaita-dark (dvě) |
 | `uflinux-nvidia` | userspace pro open kernel moduly NVIDIA: ovladač, knihovny, utility, firmware, OpenCL (pět) |
@@ -110,7 +104,7 @@ sestavení.
 
 ## Sestavení jednoho balíčku
 
-Použijte stejný vstupní bod a opakujte nezávisle pro každý z deseti původů:
+Stejný příkaz spusťte samostatně pro každý zdrojový balíček cílové architektury:
 
 ```sh
 sudo --preserve-env=APK_REPOSITORY_URL bash scripts/build.sh --arch x86_64 \
@@ -136,11 +130,10 @@ nejprve svůj report clean-rebuild. Paralelní sestavení uchovávají soubory A
 vstupy nákladu a zdroje samostatně pod `out/inputs/ARCH/ORIGIN`, s původem v názvu aktiva
 vydání; sekvenční sestavení zachovávají původní formát four-archive.
 
-GitHub kompiluje deset původů nezávisle: pull request nebo push na `main` naplánuje deset
-kompilačních úloh (pouze x86_64) a značka vydání nebo ruční spuštění full-matrix naplánuje
-sedmatřicet – jednu na architekturu a původ, kromě tří architektur, kde `uflinux-nvidia`
-neexistuje – s nejvýše osmi kompilačními úlohami najednou.
-Každý původ má svůj vlastní VM, vývojový podpisový klíč, časový limit a mezipaměť.
+GitHub plánuje osm samostatných úloh pro x86_64 a sedm pro každou další architekturu.
+Celá matice má 29 úloh, z nichž nejvýše osm běží současně. Každá úloha má vlastní VM,
+vývojový podpisový klíč a mezipaměť. Beze změn lze převzít přesnou sadu již vydaných
+balíčků daného zdroje.
 
 ## Výstupy
 
@@ -170,17 +163,12 @@ používají výchozí úroveň debug-info Cargo a Alpine stále rozděluje vše
 ladění do ladicích souborů APK. Neexistuje žádné ladění `target-cpu=native` nebo hostitele
 instruction-set.
 
-Při sestavování označených vydání na nativních strojích x86_64 a aarch64 se pro dva
-náročné zdrojové balíčky v Rustu používají další optimalizace. Nastavení kompilují všech
-sedm spustitelných souborů s `opt-level=3`, plným LTO, PGO a BOLT. Profily vznikají při
-práci se soukromou sběrnicí D-Bus a s kompozitorem labwc bez grafického výstupu. Stejnými
-scénáři se ověřují výsledné soubory. Vzdálená plocha postupuje stejně u svých pěti
-spustitelných souborů. Profil získává spuštěním brokeru, přihlášením přes webovou bránu
-a otevřením relace bez grafického výstupu. Spusťte shard tímto způsobem lokálně pomocí `--settings-pgo` nebo `--rds-pgo` na
-odpovídající architektuře. Profily cestují v artefaktu kompilace jako
-`settings-pgo-profiles.tar.gz` a `rds-pgo-profiles.tar.gz` a nativní čisté přebudování x86_64
-je přehraje s novým cílovým adresářem kompilátoru. Dva optimalizované zdroje nikdy nesdílejí
-fragment, takže úloha přehraje maximálně jednu sadu profilů.
+Při sestavování označených vydání se Nastavení na nativních strojích x86_64 a aarch64
+kompilují s `opt-level=3`, plným LTO, PGO a BOLT. Profily vznikají v soukromé relaci
+D-Bus a v labwc bez grafického výstupu. Stejné scénáře ověřují výsledné binární soubory.
+Pro místní sestavení na odpovídající architektuře přidejte `--settings-pgo` k příkazu
+s `--stage packages --package uflinux-settings`. Čisté sestavení profily znovu načte
+z archivu `settings-pgo-profiles.tar.gz`.
 
 Tyto ovládací prvky napomáhají reprodukovatelnosti, ale **byte-for-byte reprodukovatelnost
 není nárokována**, dokud nebyly porovnány dvě čistá sestavení s identicky vyřešenými balíčky.

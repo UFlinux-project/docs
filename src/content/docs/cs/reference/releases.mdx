@@ -58,7 +58,7 @@ kontrolní součet nemůže.
 ## Jakému artefaktu nejvíc důvěřovat
 
 Vydání v0.3.0 uvádí test startu a instalace ISO x86_64 v BIOS i UEFI, sériovou
-instalaci a restart z XFS pro aarch64 a ppc64le a test nabídky GRUB v UEFI pro riscv64.
+instalaci a restart z XFS pro aarch64, ppc64le a riscv64. Na riscv64 se ověřuje také nabídka GRUB v UEFI.
 Diskové obrazy PC a VM mají nastavené testy QEMU; pokrytí obrazů desek se liší.
 Obrazy zařízení jsou doplňkové a nezdržují vydání ISO. Podrobnosti najdete v
 [architekturách](./architectures.md) a záznamech sestavení.
@@ -70,7 +70,7 @@ nemá žádný tok podpisů ECDSA, takže podpis je přenášen v toku SHA-256 a
 popisuje souhrn spíše než algoritmus. Úložiště aplikací používá samostatný klíč
 `uflinux3.ec384.pub`, který `uflinux-release` nainstaluje a který je také publikován vedle
 indexu aplikací, a balíčky kernelu publikované s vlastními vydáními repozitáře kernelu mají
-třetí klíč, `uflinux-kernel.ec.pem.pub`, který `uflinux-release` nainstaluje na architekturách
+klíč pod názvem `uflinux-kernel.ec.pem.pub`, který `uflinux-release` nainstaluje na architekturách
 s variantou kernelu UFLinux.
 
 Vývojové obrazy a obrazy pre-release jsou podepsány pomocí **efemérní klíč rozvoje**, nikoli

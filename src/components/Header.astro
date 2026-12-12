@@ -3,8 +3,10 @@ import BrandIcon from './BrandIcon.astro';
 import Search from '@astrojs/starlight/components/Search.astro';
 const cs = Astro.locals.starlightRoute.locale === 'cs';
 const home = `https://uflinux.org/${cs ? 'cs/' : ''}`;
-const englishPath = Astro.url.pathname.replace(/^\/cs(?=\/|$)/, '') || '/';
-const czechPath = `/cs${englishPath === '/' ? '/' : englishPath}`;
+const pathWithoutLocale = Astro.url.pathname.replace(/^\/cs(?=\/|$)/, '') || '/';
+const isNotFound = /^\/404(?:\/|\.html)?$/.test(pathWithoutLocale);
+const englishPath = isNotFound ? '/404.html' : pathWithoutLocale;
+const czechPath = isNotFound ? '/cs/404/' : `/cs${pathWithoutLocale}`;
 ---
 <div class="uf-header">
   <div class="uf-global">

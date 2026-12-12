@@ -6,7 +6,7 @@ source: docs/architectures.md
 
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
-UFLinux sestavuje balíčky a ISO pro čtyři architektury Alpine. Vydání v0.3.0 uvádí
+UFLinux sestavuje balíčky a ISO pro čtyři architektury Alpine. Současná konfigurace CI uvádí
 následující ověření v QEMU; kompatibilita fyzického hardwaru se liší.
 
 ## Přehled obrazů ISO
@@ -16,7 +16,7 @@ následující ověření v QEMU; kompatibilita fyzického hardwaru se liší.
 | x86_64 | nativní (stroj q35) | **BIOS a UEFI** |
 | aarch64 | nativní běžec ARM64 | sériová instalace a restart z XFS |
 | ppc64le | qemu-ppc64le | sériová instalace a restart z XFS |
-| riscv64 | qemu-riscv64 | nabídka GRUB v UEFI |
+| riscv64 | qemu-riscv64 | nabídka GRUB v UEFI, sériová instalace a restart systému s XFS |
 
 Testování vydání zahrnuje start x86_64 v BIOS i UEFI a testy dalších architektur.
 Výsledek konkrétního běhu ověřte ve workflow a záznamech sestavení.

@@ -48,9 +48,9 @@ account can log in graphically.
 
 ## Memory
 
-The installed desktop is developed and accepted against **512 MiB of RAM, one display and no
-swap**, so a small guest is realistic rather than marginal. Give it more if you want a
-comfortable browser session.
+The installed ISO acceptance test runs with **512 MiB of RAM, one display and zram swap**.
+The prebuilt VM image has its own UEFI smoke test at **2 GiB**. Allow more RAM for
+applications such as a browser.
 
 ## Secure Boot
 
@@ -60,9 +60,9 @@ are unaffected.
 
 ## Relationship to the ISO
 
-The `vm` image is built from the same signed packages as the ISOs, but it is a separate
-artifact and is **not** covered by the automated BIOS/UEFI boot tests that gate an ISO
-release. If you want the artifact that CI actually boots, install the x86_64 ISO — see
-[Installation](../installing.md).
+The prebuilt `vm` image uses the same signed packages as the ISO. Its UEFI smoke tests
+check the expected kernel, the VirtIO disk, and the XFS root on x86_64 and aarch64. The
+[ISO installer](../installing.md) has separate installation and reboot tests that gate
+publication.
 
 <UpstreamSource path="docs/device-images.md" />

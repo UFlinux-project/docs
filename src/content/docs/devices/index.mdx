@@ -63,7 +63,7 @@ filesystem:
 | BIOS (PC images only) | 1050624 | 1 MiB | none, GRUB BIOS boot partition |
 | ROOT | 1050624, or 1052672 on the PC images | rest of the disk | f2fs on boards and `pc-f2fs`, XFS on `vm` and `pc-xfs`, label `UFLINUX_ROOT` |
 
-The uncompressed image is 6144 MiB — 5120 MiB for `vm`, 4096 MiB for the `pc-*` images — so
+The uncompressed image is 6144 MiB, or 5120 MiB for `vm`, so
 any larger card, eMMC or disk works and the root partition grows to fill it. Disk, partition
 and FAT volume identifiers are derived from the version, board id and architecture, so a
 rebuild produces the same GUIDs.
@@ -152,18 +152,17 @@ A reported reboot failure (`SIT is corrupted`, `Failed to initialize F2FS segmen
 removes the unsafe online operation; it does not repair a damaged card. Preserve your data
 before running an offline `fsck.f2fs` or reflashing.
 
-Device images also enable `uflinux-zram`, which sizes compressed swap from the memory the
-board actually has and picks the compressor from its CPU: an LZ4 zram device, plus a
-`dd`-written `/swapfile` and zswap once the board has more than 4 GiB.
+Device images enable `uflinux-zram`. It sizes compressed swap from installed RAM and
+chooses a compressor for the CPU. Systems above 4 GiB may also get disk swap and zswap.
+MMC, USB and removable roots skip disk swap by default. See
+[Memory compression](../reference/memory-compression.md).
 
 ## Updates on a board
 
-The shipped `/etc/apk/repositories` lists the published UFLinux repository, Alpine, and
-the apps repository on the architectures it indexes, so `apk update` works as soon as the
-release is public. The apps repository carries eighteen packages, of which the desktop meta
-depends on `uflinux-files`; its separate `uflinux3.ec384.pub` key is downloaded, verified against the
-build lock and installed under that exact name during the device build, and
-`uflinux-release` ships the same file in the installed system.
+The shipped `/etc/apk/repositories` lists the distribution, Alpine, apps and kernel
+repositories. Device builds verify the apps and web-browser signing keys against the
+build lock and install them under the same names as `uflinux-release`. See
+[Updates and packages](../updating.md).
 
 The exception is `qcs6490`. Its `dtbloader` EFI driver comes from Nura, the postmarketOS
 distribution, and is **fetched and unpacked** rather than installed — Nura ships its own

@@ -24,6 +24,9 @@ něco nainstaluje.
 Repozitář kernelu podepisuje **vlastní** klíč `uflinux-kernel.ec.pem.pub`, oddělený od klíče
 `uflinux.ec.pub`, který podepisuje balíčky desktopu.
 
+Aktualizace jádra systém získává z `v3 https://kernel.uflinux.org/v3.25`. Viz
+[Aktualizace a balíčky](../updating.md).
+
 ## Varianty
 
 | Varianta | Architektura | Sestaveno ze | Používá ji |
@@ -112,7 +115,8 @@ jako modul, takže řádek výše není mrtý.
 Pravidlo `60-uflinux-bfq.rules` vybírá BFQ s nízkou latencí a předčítáním 128 KiB
 jen pro rotační disky, které BFQ nabízejí. SSD si ponechávají výchozí plánovač.
 
-Služba sysctl v OpenRC načítá `/etc/sysctl.d/60-uflinux.conf` při startu. Vlastní
+Služba sysctl v OpenRC načítá `/etc/sysctl.d/60-uflinux.conf` při startu. TLP pak
+nastaví oba časovače zápisu podle aktivního profilu. Vlastní
 hodnoty lze nastavit v pozdějším souboru v `/etc/sysctl.d` nebo v `/etc/sysctl.conf`.
 
 ## Co nese initramfs

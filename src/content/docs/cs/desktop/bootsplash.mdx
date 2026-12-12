@@ -52,8 +52,10 @@ předání kořenového systému se volá `plymouth update-root-fs`, aby démon 
 
 Pokud init Alpine již nemá očekávanou strukturu, obal jej zavede nezměněný a převezmou ho
 služby OpenRC. `uflinux-splash` běží na úrovni běhu `sysinit` po objevení hardwaru a
-`uflinux-splash-stop` uvolní displej před spuštěním pozdravu. Živé i nainstalované obrazy
-umožňují tyto služby, které také pokrývají případ, kdy byly přeskočeny háčky initramfs.
+`uflinux-splash-stop` uvolní displej před spuštěním přihlašovací obrazovky. Plymouth se
+nejdřív deaktivuje. Přihlašovací obrazovka nebo panel živé plochy oznámí vykreslení prvního
+snímku a Plymouth skončí se zachováním posledního snímku animace. Po 15 sekundách bez oznámení skončí běžným
+způsobem. Služby OpenRC jsou zapnuté v živých obrazech, instalacích i obrazech zařízení.
 
 ## Chování na neobvyklém hardwaru
 
@@ -62,7 +64,8 @@ výstup zůstává dostupný a stroje bez lokálního VT ani grafického zaříz
 
 Spuštění démona a volání klienta jsou omezeny. Selhání rendereru nezastaví spouštění —
 zaznamená krátkou zprávu a pokračuje; podrobnosti jsou v `/run/uflinux-splash/daemon.log`,
-který je soukromý pro uživatele root. Po předání zobrazení nemá zůstat žádný démon Plymouth.
+který je přístupný uživateli root. Pomocný skript zaznamená PID a čas spuštění procesu.
+Předání označí za dokončené až po ukončení démona, i když běžel už v initramfs.
 
 Podpora architektury nezaručuje použitelný lokální GPU, takže náběh na fyzický grafický
 hardware nad rámec testovaného x86_64 VM je stále otevřený. Viz [Ověřovací

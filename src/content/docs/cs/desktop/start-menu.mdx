@@ -16,7 +16,7 @@ okamžitě a GTK a sazeč vykreslí vyrovnávací paměti pouze tehdy, když je 
 Klepněte na list na hlavním panelu nebo uvolněte klávesu `Super`. `Super` + `R` a `Super` +
 `Space` jej také přepínají. Používá ikony Papirus-Dark a vámi vybraný motiv GTK.
 
-Nabídka Start a nabídky Síť, Zvuk a Napájení se navzájem nahrazují, přičemž vedle nich může
+Nabídka Start a nabídky Síť, Bluetooth, Zvuk a Napájení se navzájem nahrazují, přičemž vedle nich může
 zůstat otevřené celé okno Nastavení.
 
 ## Levý sloupec
@@ -50,17 +50,16 @@ tlačítka lze přeskupit přetažením jednoho na druhé; nová objednávka je 
 stejného souboru a nečitelný soubor se vrátí zpět na výchozí hodnoty, místo aby blokoval
 panel.
 
-Položením ukazatele na spuštěnou aplikaci se otevřou miniatury karet s ovládacími prvky pro
-aktivaci a zavření. Karta se sestavuje a snímá mimo obrazovku během polepu na ikoně a zobrazení
-se až když je první viditelná miniatura vykreslená, takže se nikdy neobjeví ikona, kterou o
-chvíli později nahradí obrázek; po krátkém časovém limitu se karta zobrazí s ikonou náhrady.
-**Nastavení → Vzhled → Náhledy oken** řídí oba tyto obrazy a nativní
-mřížku miniatur Alt+Tab labwc a ve výchozím nastavení je povoleno; s vypnutými náhledy si
-karty s kurzorem ponechávají své názvy a Alt+Tab používá klasický seznam. Snímání probíhá,
-dokud je karta připravená nebo zobrazená, a okamžitě končí po odjetí ukazatele: až dva snímky
-za sekundu na okno a čtyři snímky za
-sekundu celkem, snímky maximálně 320×180, mezipaměť maximálně 64 snímků pod 16 MiB vyprší po
-30 sekundách. Předem se snímají pouze dlaždice viditelné bez posouvání. Nepodporované zachycení a příliš velké zdroje se vrátí k ikonám a názvům.
+Najeďte ukazatelem na spuštěnou aplikaci. Karta zobrazí dlaždici pro každé okno. Kliknutím
+okno aktivujete, tlačítkem v rohu ho zavřete. Pokud se všechna okna nevejdou, posouvejte
+se šipkami nebo kolečkem myši. Při každém najetí se pořídí nové snímky viditelných oken.
+Při posunu se pořídí další. Po zavření karty se snímky uvolní.
+
+Karta krátce čeká na první snímky. U oken, která nelze včas zachytit, zobrazí ikony.
+Později načtený snímek velikost dlaždice nezmění. Na všech monitorech dohromady se pořizují
+nejvýše čtyři snímky za sekundu. Každá karta uchovává až 64 náhledů o velikosti nejvýše
+320 × 180 pixelů. **Nastavení → Vzhled → Náhledy oken** ovládá snímky i mřížku Alt+Tab
+v labwc. Po vypnutí zůstanou v kartách názvy oken a Alt+Tab použije seznam.
 
 Hodiny otevírají vyskakovací okno s kalendářem month-navigable a oznamovacím centrem, které
 čte seznam Mako, zatímco je vyskakovací okno otevřené, a zavírá oznámení jednotlivě nebo
@@ -95,7 +94,7 @@ výstupu se nabídka zavře a karta se přizpůsobí menším výstupům a šká
 Nabídky na hlavním panelu lze otevřít přímo:
 
 ```sh
-uflinux-desktop --panel network|sound|power --output NAME
+uflinux-desktop --panel network|bluetooth|sound|power --output NAME
 ```
 
 ## Ovládání procesu na pozadí

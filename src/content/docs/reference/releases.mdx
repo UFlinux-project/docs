@@ -58,8 +58,8 @@ alone cannot.
 ## Which artifact to trust most
 
 The v0.3.0 release reports x86_64 ISO boot and installation tests in BIOS and UEFI,
-aarch64 and ppc64le serial installation and XFS reboot tests, and a riscv64 UEFI GRUB
-menu test. PC and VM disk images have configured QEMU boot tests; board image coverage
+aarch64, ppc64le and riscv64 serial installation and XFS reboot tests. RISC-V also checks
+the UEFI GRUB menu. PC and VM disk images have configured QEMU boot tests; board image coverage
 varies. Device images are supplementary and do not block ISO publication. See
 [Architectures and boot](./architectures.md) and the release build records for details.
 
@@ -70,7 +70,7 @@ no ECDSA signature stream, so the signature is carried in the SHA-256 stream and
 name `RSA256` describes the digest rather than the algorithm. The apps repository uses a
 separate key, `uflinux3.ec384.pub`, which `uflinux-release` installs and which is also
 published next to the apps index, and the kernel packages published with the kernel
-repository's own releases use a third key, `uflinux-kernel.ec.pem.pub`, which
+repository's own site are verified under the key name `uflinux-kernel.ec.pem.pub`, which
 `uflinux-release` installs on the architectures that have a UFLinux kernel flavour.
 
 Development and pre-release images are signed with an **ephemeral development key**, not the

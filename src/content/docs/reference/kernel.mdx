@@ -24,6 +24,9 @@ installs anything.
 The kernel repository is signed with its **own** key, `uflinux-kernel.ec.pem.pub`, separate from
 the `uflinux.ec.pub` key that signs the desktop packages.
 
+Systems obtain kernel updates from `v3 https://kernel.uflinux.org/v3.25`. See
+[Updates and packages](../updating.md).
+
 ## Flavours
 
 | Flavour | Architecture | Built from | Used by |
@@ -114,8 +117,9 @@ as a module, so the line above is not inert.
 The `60-uflinux-bfq.rules` rule selects low-latency BFQ where available and
 128 KiB read-ahead on rotating disks. SSDs keep their default scheduler.
 
-OpenRC applies `/etc/sysctl.d/60-uflinux.conf` at boot. Set local overrides in a
-later drop-in in `/etc/sysctl.d` or in `/etc/sysctl.conf`.
+OpenRC applies `/etc/sysctl.d/60-uflinux.conf` at boot. TLP then sets both writeback
+timers from the active profile. Set other local overrides in a later drop-in in
+`/etc/sysctl.d` or in `/etc/sysctl.conf`.
 
 ## What the initramfs carries
 

@@ -49,7 +49,7 @@ neregistruje. Podpisy APK a modloop používají samostatné mechanismy.
 
 ## Kolik paměti potřebuji?
 
-Nainstalovaný systém je vyvinut a přijat na **512 MiB s jedním displejem a bez swapu**. Živý
+Nainstalovaný systém je vyvinut a přijat na **512 MiB s jedním displejem a swapem v zram**. Živý
 obraz potřebuje alespoň 4 GiB, protože rozbalí plochu a celé téma ikon do kořenového adresáře
 tmpfs. Nainstalované systémy a obrazy zařízení navíc umožňují komprimovaný swap; viz [Komprese
 paměti](./memory-compression.md). Naměřené hodnoty viz [Ověřovací
@@ -77,11 +77,9 @@ toho pomocí pomocníka polkit-authenticated pomocí vašeho vlastního hesla.
 
 ## Je podporovaný Bluetooth?
 
-Ano. BlueZ se dodává v meta ploše a Nastavení a plovoucí nabídka quick-settings mají kartu
-Bluetooth, která se zobrazí, když je přítomen adaptér: napájení adaptéru, skenování, párování,
-důvěřování a připojení. Párování využívá tok BlueZ bez agenta, takže zařízení, která potřebují
-výměnu I/O funkcí, se stále nemusí párovat. Bluetooth je ověřeno pouze na úrovni zařízení,
-nikoli na fyzickém hardwaru.
+Ano. [Stránka a rychlý panel Bluetooth](../desktop/settings.md#bluetooth) umožňují
+vyhledávání, párování s potvrzením, správu uložených zařízení a přenos souborů.
+Kompatibilitu jednotlivých zařízení a funkcí výrobců je potřeba ověřit na hardwaru.
 
 ## Je k dispozici VPN?
 

@@ -20,13 +20,11 @@ které nejsou desky, a jediné, které mají na jednom disku bootovací řetěze
 | Kernel | varianta UFLinux `x86_64` | varianta UFLinux `x86_64` |
 | Boot | GRUB, BIOS i UEFI | GRUB, BIOS i UEFI |
 | Kořenový souborový systém | XFS s labelem `UFLINUX_ROOT` | f2fs s lz4 kompresí clusterů |
-| Velikost | 4096 MiB bez komprese | 4096 MiB bez komprese |
+| Velikost | 6144 MiB bez komprese | 6144 MiB bez komprese |
 | Stav | Podporováno | Podporováno |
 
-Oba jsou označené jako podporované, protože jsou součástí pravidelné release matice a
-nejsou označené jako experimentální. Ani jeden ale zatím nebyl spuštěn na fyzickém stroji
-a ani jeden není pokrytý automatickými boot testy — viz
-[Obrazy pro zařízení](./index.md#jak-číst-stav-zařízení).
+Oba profily jsou podporované. QEMU ověřuje každý obraz v BIOSu i UEFI. Rozsah ověření
+popisují [Obrazy pro zařízení](./index.md#jak-číst-stav-zařízení).
 
 ## Jeden disk, dvě kategorie firmwaru
 
@@ -69,7 +67,7 @@ zstd -d < $IMG | sudo dd of=/dev/sda bs=8M oflag=direct status=progress
 sync
 ```
 
-Nekomprimovaný obraz má 4096 MiB, takže postačí jakýkoli větší disk, SSD nebo flash.
+Nekomprimovaný obraz má 6144 MiB, takže postačí jakýkoli větší disk, SSD nebo flash.
 Kořenový oddíl se při prvním startu roztáhne na celou velikost: XFS online prostřednictvím
 služby prvního startu, F2FS offline v initramfs. Viz
 [První start](./index.md#co-je-při-startu-jinak), jak každá z cest funguje
@@ -106,8 +104,8 @@ zvolte, když:
 - chcete znovu přehratelný zlatý obraz: známý dobrý stav disku, který na stroj vrátíte
   jedním `dd` místo reinstalace.
 
-Nevýhoda je, že obraz pro zařízení má pevné rozložení — jedno ESP a jeden kořen — a je
-doplňkový: rozbitý obraz nikdy nezablokuje release a není testovaný startováním.
+Každý obraz má jeden oddíl ESP a jeden kořenový oddíl. Jeho testy spouštění jsou
+oddělené od kontrol nutných k vydání ISO.
 
 ## Secure Boot
 

@@ -63,7 +63,7 @@ quick-settings pustí svůj rozmazaný stín, aby se snížilo přidělení soft
 
 ## Nainstalované aplikace
 
-Nainstalovaný systém dostane meta balíček `uflinux-desktop` a do něj patří:
+Nainstalovaný systém dostane meta balíček `uflinux-desktop-meta` a do něj patří:
 
 - terminál **Ptyxis**, otevíraný pomocí `Super` + `Enter`
 - prohlížeč obrázků **Loupe** a **htop**
@@ -76,9 +76,8 @@ Nainstalovaný systém dostane meta balíček `uflinux-desktop` a do něj patř�
 - **BlueZ** pro Bluetooth a VPN démon ConnMan pro WireGuard tunely
 - zásobník **CUPS** a **SANE** pro tisk a skenování
 
-Obrazy v0.3.0 obsahují **Firefox ESR** na všech čtyřech architekturách. Ve výchozím
-stavu není nainstalovaný blokátor reklam. Samostatný `uflinux-webbrowser` obsahuje vlastní
-uBlock Origin a je dostupný pouze pro x86_64 a aarch64.
+Aktuální sestavení instalují **webový prohlížeč UFLinux** s uBlock Origin na všech
+čtyřech architekturách. Obrazy vydání v0.3.0 obsahovaly Firefox ESR.
 
 Tisk a skenování jsou **nainstalované, ale nečinné**: `cupsd` a `avahi-daemon` nejsou v žádném
 runlevelu a Dokumentový skener zůstává skrytý, dokud zásobník nezapne přepínač v
@@ -93,7 +92,7 @@ Repozitář aplikací obsahuje kromě předinstalovaných programů také aplika
 ## Paměť
 
 Nainstalovaný desktop je sestaven a přijat proti referenčnímu cíli **512 MiB RAM, jeden
-displej a žádná swap**. Živý obraz je jiný příběh: rozbalí plochu a celé téma ikon
+displej a swap v zram**. Živý obraz je jiný příběh: rozbalí plochu a celé téma ikon
 Papirus-Dark do kořenového adresáře tmpfs, jehož výchozí kapacita je 75 % RAM, takže živé
 relace potřebují alespoň 4 GiB.
 
@@ -103,7 +102,7 @@ nabídka na ≤64 MiB. Naměřená čísla viz [Ověřovací záznam](../develop
 ## Rozložení hlavního panelu
 
 Hlavní panel obsahuje tlačítko Start, připnuté oblíbené položky a skupiny running-window,
-zásobník a samostatná tlačítka **Síť**, **Zvuk** a **Moc** se symbolickými ikonami, které
+zásobník a samostatná tlačítka **Síť**, **Bluetooth**, **Zvuk** a **Napájení** se symbolickými ikonami, které
 sledují stav připojení, výstupní hlasitost a baterii. Stolní stroje zobrazují místo baterie
 šroub. Tlačítka lze připnout, změnit jejich pořadí přetažením a zobrazit náhled při najetí
 myší; hodiny otevřou kalendář s oznamovacím centrem. Ikony StatusNotifier z aplikací na pozadí

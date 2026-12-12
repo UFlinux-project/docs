@@ -17,13 +17,13 @@ mapped.
 Click the leaf on the taskbar, or release either `Super` key. `Super` + `R` and
 `Super` + `Space` also toggle it. It uses Papirus-Dark icons and your selected GTK theme.
 
-The Start menu and the Network, Sound and Power menus replace each other, while a full
+The Start menu and the Network, Bluetooth, Sound and Power menus replace each other, while a full
 Settings window can stay open alongside them.
 
 ## Left column
 
 Shortcuts to Files, Terminal, Settings, and your default web browser when one is
-installed. **All Applications** opens the alphabetical catalog.
+installed. Terminal uses Ptyxis and requests a new window when available. **All Applications** opens the alphabetical catalog.
 
 Typing in **Search** shows indexed applications first, then matching file and folder names
 from the file manager's configured search roots. Local application matches supplement the
@@ -50,17 +50,16 @@ to launch another window, pin or unpin the button, and close all windows. Pinned
 can be rearranged by dragging one onto another; the new order is written back to the same
 file, and an unreadable file falls back to the defaults rather than blocking the panel.
 
-Resting the pointer on a running app opens thumbnail cards with activation and close
-controls. The card is built and captured offscreen while you hover, and is only mapped once
-its first visible thumbnail is painted, so it never pops in with an icon that a moment later
-becomes an image; after a short timeout it reveals with the icon fallback instead.
-**Settings → Appearance → Window previews** governs both these images and
-labwc's native Alt+Tab thumbnail grid, and it defaults to enabled; with previews off,
-hover cards keep their titles and Alt+Tab uses the classic list. Capture runs while a card is
-prepared or visible and stops as soon as you leave the icon: up to two frames per second per
-window and four per second in total, images at most 320×180, a cache of at most 64 images
-under 16 MiB expiring after 30 seconds. Only the tiles that fit without scrolling are captured
-up front. Unsupported capture and oversized sources fall back to icons and titles.
+Hover over a running app for a card with one tile per window. Click a tile to activate its
+window or use the corner button to close it. Side arrows and the mouse wheel scroll groups
+that overflow. Each hover requests fresh images for the visible tiles. Scrolling requests
+images for newly visible tiles. Images are released when the card closes.
+
+The card waits briefly for its first images and shows icons for windows it cannot capture
+in time. A late image keeps the tile size. Across all monitors the shell allows four captures
+per rolling second and holds up to 64 thumbnails per card, each at most 320 × 180 pixels.
+**Settings → Appearance → Window previews** controls these images and labwc’s Alt+Tab grid.
+With previews disabled, hover cards keep their titles and Alt+Tab uses the classic list.
 
 The clock opens a popover with a month-navigable calendar and a notification centre that
 reads Mako's list while the popover is open and dismisses notifications individually or
@@ -97,7 +96,7 @@ an output closes the menu, and the card adapts to smaller outputs and compositor
 Taskbar menus can be opened directly:
 
 ```sh
-uflinux-desktop --panel network|sound|power --output NAME
+uflinux-desktop --panel network|bluetooth|sound|power --output NAME
 ```
 
 ## Controlling the resident process

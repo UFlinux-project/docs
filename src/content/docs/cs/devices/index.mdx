@@ -60,8 +60,7 @@ jsou.
 Každý obraz má GPT s ESP (FAT32, název `UFLINUX`) a kořenem (f2fs na deskách a u `pc-f2fs`,
 XFS u `vm` a `pc-xfs`, název `UFLINUX_ROOT`), který zabývá zbytek disku; oba obrazy `pc-*`
 mají mezi nimi navíc BIOS boot oddíl, protože core image GRUBu pro BIOS potřebuje místo,
-kterým není souborový systém. Nekomprimovaný obraz má 6144 MiB, jen `vm` 5120 MiB a obrazy `pc-*`
-4096 MiB, takže stačí jakákoli větší karta a kořenový oddíl se při prvním startu roztáhne na
+kterým není souborový systém. Nekomprimovaný obraz má 6144 MiB, u obrazu `vm` 5120 MiB, takže stačí jakákoli větší karta a kořenový oddíl se při prvním startu roztáhne na
 celý zbytek.
 
 Příkazový řádek jádra používá `root=UUID=<UUID souborového systému ROOT> rootwait
@@ -117,14 +116,17 @@ passwd
 - **Přenosná konzole.** Getty je zapnuté na rozhraní, které deska používá — u Pi `tty1`, u
   Qualcomm a SpacemiT desek sériová konzole.
 
+Obrazy zařízení spouštějí `uflinux-zram`. Velikost komprimovaného swapu se odvozuje od
+kapacity RAM a kompresor od procesoru. Nad 4 GiB může služba přidat diskový swap a
+zswap. Pro MMC, USB a výměnná média je diskový swap výchozím nastavením vypnutý.
+Podrobnosti najdete v [Komprimaci paměti](../reference/memory-compression.md).
+
 ## Aktualizace na desce
 
-Nainstalovaný `/etc/apk/repositories` obsahuje publikovaný repozitář UFLinux, Alpine a na
-architekturách, které indexuje, také repozitář aplikací, takže `apk update` funguje, jakmile je
-vydání veřejné. Repozitář aplikací nese osmnáct balíčků, z nichž meta balíček pracovního
-prostředí závisí na `uflinux-files`; jeho samostatný klíč `uflinux3.ec384.pub` se při stavbě pro zařízení stáhne,
-ověří proti build locku a nainstaluje pod přesně tímto názvem, a `uflinux-release` nese stejný
-soubor i v nainstalovaném systému.
+Soubor `/etc/apk/repositories` uvádí repozitáře distribuce, Alpine, aplikací a jádra.
+Při sestavení se podpisové klíče aplikací a prohlížeče ověří proti připnutým kontrolním
+součtům a nainstalují se pod stejnými názvy jako v balíčku `uflinux-release`. Viz
+[Aktualizace a balíčky](../updating.md).
 
 Výjimkou je `qcs6490`. Její EFI ovladač `dtbloader` pochází z Nury, distribuce postmarketOS, a
 **stahuje se a rozbaluje** místo instalace — Nura má vlastní náhradu `mkinitfs`,

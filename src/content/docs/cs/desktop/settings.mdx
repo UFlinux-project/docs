@@ -10,24 +10,18 @@ UFLinux Settings je aplikace GTK4 pokrývající systémové ovládací prvky, k
 plochy. Je napsán v Rustu s prostým GTK4 a application-local CSS, používá vaše téma GTK a
 závisí **ne** na libadwaita, GNOME Settings nebo GNOME nastavovacím démonu.
 
-`Super` + `I` otevírá rozhraní třinácti stránek: navigační boční panel zůstává viditelný a záhlaví
-nese pole pro vyhledávání nastavení vedle minimalizace, maximalizace a zavření. Stránky jsou
-vytvářeny na vyžádání a zahazovány, když je opustíte, takže UI zůstává malý; náhledy obrazů
-jsou ohraničené a libovolné vzdálené tapety se nikdy nestahují.
+Klávesy `Super` + `I` otevřou Nastavení. V úzkém okně se postranní panel sbalí.
+Tlačítko Zpět vrátí z podrobností na předchozí obrazovku nebo zobrazí postranní panel.
+Stránky se načítají podle potřeby.
 
-Stránky jsou **Síť**, **Displeje**, **Zvuk**, **Moc**, **Výkon**, **Výchozí aplikace**,
-**Datum a čas**, **Vzhled**, **Snímání obrazovky**, **Vzdálená plocha**, **Tisk**,
-**NVIDIA Graphics** a **O**. Stránka Network je rozdělena
-na karty **Wi-Fi**, **Ethernet**, **Bluetooth** a **VPN** a Sound rozděluje zařízení na karty
-**Výstup** a **Vstup**. Karty sdílejí jeden pevný rámec, takže jejich přepnutím se nikdy
-nezmění velikost okna ani plovoucí nabídky a karta se vytvoří, až když se její hardware objeví
-na snímku.
+Stisknutím **Ctrl+F** vyhledáte stránky i jednotlivá nastavení. Šipkami vyberte výsledek
+a klávesou **Enter** otevřete stránku se zvýrazněným ovládacím prvkem. Například
+„microphone“ otevře Zvuk → Vstup a „sleep“ otevře Napájení → Nečinnost. Klávesa **Escape**
+dotaz vymaže. Psaní nemění otevřenou stránku ani rozpracované úpravy. Některé výsledky
+vyžadují příslušný hardware nebo spuštěnou službu.
 
-Pole pro vyhledávání skočí na první stránku, jejíž název, interní id nebo deklarovaná klíčová
-slova odpovídají tomu, co píšete. Většina stránek klíčová slova deklaruje — `vulnerabilities`
-a `spectre` vedou na Výkon, `driver` a `geforce` na NVIDIA Graphics, `suspend` a `button` na
-Moc — ale stránka bez klíčových slov odpovídá jen svému vlastnímu názvu, takže `printer`
-Tisk nenajde.
+Stránka Síť obsahuje Wi-Fi, Ethernet a VPN. S kompatibilním hardwarem má Bluetooth
+vlastní stránku i rychlý panel. Stránka Zvuk odděluje výstup a vstup.
 
 ## Panely a příkazová řádka
 
@@ -82,15 +76,9 @@ UFLinux opravuje balíček ConnMan 2.0-r4 od Alpine, takže jsou přijímána po
 iwd-managed; samostatný balíček `connman-vpn` vytváří pouze backend WireGuard a spouští jej
 jako `connman-vpnd`.
 
-Karta **Bluetooth** se zobrazí, když je k dispozici adaptér a hovoří s BlueZ přímo přes
-systémovou sběrnici: napájení adaptéru, skenování, párování, zrušení párování, důvěřování a
-připojování zařízení se signálem a baterií tam, kde je zařízení hlásí. Párování využívá
-výchozí tok BlueZ bez agenta, takže zařízení, která vyžadují výměnu I/O funkcí, se stále
-nemusí párovat. Karta **VPN** spravuje tunely `connman-vpnd` WireGuard: import konfigurace
-klienta vytvoří tunel prostřednictvím zadaného požadavku `vpn-import` a každý uvedený tunel
-lze připojit, odpojit nebo odstranit. Soukromé klíče zůstávají v démonu a nikdy se neodrážejí
-ve snímcích nebo předvolbách; karta se zobrazí v rychlém nastavení pouze v případě, že je
-nakonfigurován alespoň jeden tunel.
+Karta **VPN** spravuje tunely WireGuard ve službě `connman-vpnd`. Tunel vytvoříte
+importem konfigurace klienta. Tunely lze připojit, odpojit nebo odstranit. Soukromé klíče
+zůstávají ve službě. Rychlý panel zobrazí kartu VPN, když je nastavený alespoň jeden tunel.
 
 Hotspoty, tethering a virtuální rozhraní zůstávají mimo tento UI.
 
@@ -106,6 +94,22 @@ Nastavení zobrazuje časové servery, na které by se ConnMan skutečně dotazo
 nejprve oznámilo aktivní připojení, poté nakonfigurovaný záložní seznam – a nabízí manuální
 čas pouze při vypnuté automatické synchronizaci. RTC používá UTC. Stav, který vidíte, pochází
 ze skutečného stavu jádra, nikoli z úspěšného vyhledávání DNS.
+
+## Bluetooth
+
+Otevřete **Nastavení → Bluetooth** nebo použijte tlačítko Bluetooth vedle tlačítka Síť.
+Po nové instalaci je Bluetooth vypnuté. Vypnutí platí pro celý počítač a odpojí zařízení.
+
+Volba **Add Device** spustí vyhledávání na 30 sekund. Zvolte **Pair**, zkontrolujte kód
+na obou zařízeních a potvrďte ho. Přes ozubené kolo můžete uložené zařízení přejmenovat,
+označit za důvěryhodné nebo odebrat. Kompatibilní sluchátka mohou nabídnout potlačení
+hluku a hlásit stav baterie.
+
+Ve správci souborů vyberte místní soubory a použijte **Send via Bluetooth** pro spárované
+zařízení s podporou Object Push. Volba **Receive Files** umožní spárovaným zařízením
+posílat soubory po dobu 10 minut. Každý příchozí soubor potvrďte do 30 sekund. Zamknutí
+obrazovky příjem ukončí. Moduly pro konkrétní zařízení jsou experimentální.
+Podrobnosti najdete v [poznámkách k integraci Bluetooth](https://github.com/UFlinux-project/uflinux/blob/main/docs/bluetooth.md).
 
 ## Zvuk
 
@@ -143,6 +147,15 @@ zásada víka zachovává výchozí hodnoty elogind. Instalace jiného démona `
 power-profile je v konfliktu s tímto balíčkem.
 
 Běžné akce pozastavení, restartování a vypnutí v nabídce Start tuto zásadu nemění.
+
+### Nečinnost
+
+V **Napájení → Nečinnost** nastavíte samostatné časovače pro napájení ze sítě a z baterie.
+Nula akci vypne. Při napájení ze sítě se relace zamkne po 10 minutách a displeje se vypnou
+po 15 minutách. Na baterii se displeje ztlumí po 3 minutách, relace se zamkne po 5 a
+displeje se vypnou po 6. Automatické uspání je výchozím nastavením vypnuté. Živá relace
+se automaticky nezamyká ani neuspává. Ručně ji zamknete přes **Start → Zamknout** nebo
+klávesami **Super+L**.
 
 ## Výkon
 
@@ -207,13 +220,16 @@ skenování, protože protokol neposkytuje žádnou událost push.
 
 Konfiguruje `uflinux-screencapture`, nástroj za `Print Screen`: formát a složku snímku
 obrazovky, kopírování do schránky, flash, zachycení kurzoru a zpoždění, plus cíl nahrávání,
-předvolbu kvality, zdroj zvuku a snímkovou frekvenci. Zbývající možnosti nahrávání jsou
+předvolbu kvality, zdroj zvuku a snímkovou frekvenci. Snímky i záznamy mají společné
+umístění pro ukládání. Vyberte složku nebo zadejte absolutní cestu. Vymazáním cesty
+a použitím změny obnovíte složku Screenshots v Obrázcích. Zbývající možnosti nahrávání jsou
 umístěny za rozšířeným expandérem, který zrcadlí vlastní frontend backendu; zda je tento
 expandér otevřený, je samo o sobě prioritou. Stránka hlásí, zda byl detekován backend
 `gpu-screen-recorder`, a může re-run tento testovat.
 
 `Print Screen` otevře překrytí ztlumeného snímání, které nabízí režimy **Obrazovka**, **okno**
-a **Oblast**. Nahrávání podporuje Screen a Area. `Shift` + `Print Screen` nebo `Ctrl` + `Print
+a **Oblast**. Při výběru okna pro nahrávání vás nástroj vyzve k výběru oblasti.
+Příkaz `--record --target window` vrátí chybu. `Shift` + `Print Screen` nebo `Ctrl` + `Print
 Screen` spustí nahrávání obrazovky přímo, když je zde vybraný režim Obrazovka. Během nahrávání
 se na hlavním panelu zobrazuje červený časovač: kliknutím na něj zastavíte nebo right-click
 pozastavíte a obnovíte.

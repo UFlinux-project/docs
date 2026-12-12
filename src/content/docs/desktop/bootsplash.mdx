@@ -54,8 +54,9 @@ survives `switch_root`.
 If Alpine's init no longer has the expected structure, the wrapper boots it unmodified and
 the OpenRC services take over. `uflinux-splash` runs in the `sysinit` runlevel after
 hardware discovery, and `uflinux-splash-stop` releases the display before the greeter
-starts. Both live and installed images enable these services, which also cover the case
-where the initramfs hooks were skipped.
+starts. Plymouth deactivates first. The greeter or live panel signals its first frame so
+Plymouth can quit while retaining its splash. After 15 seconds without a signal it quits
+normally. Live, installed, and device images enable these OpenRC services.
 
 ## What to expect on unusual hardware
 
@@ -65,8 +66,8 @@ splash.
 
 Daemon startup and client calls are bounded. A renderer failure does not stop the boot — it
 records a short message and continues; details are in `/run/uflinux-splash/daemon.log`,
-which is private to root. No Plymouth daemon is intended to remain after the display
-handoff.
+which is private to root. The helper records the daemon’s PID and process start time. It
+marks the handoff complete after that daemon exits, including when it started in initramfs.
 
 Architecture support does not guarantee a usable local GPU, so the splash on physical
 graphics hardware beyond the tested x86_64 VM is still open. See

@@ -6,21 +6,17 @@ source: docs/github.md
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
-The whole distribution is built by GitHub Actions. Pull requests and pushes to `main` build
-x86_64; manual runs and version tags build all four architectures. Only push events for
-valid version tags can publish — a manual run never becomes a release build by supplying a
-private key.
+Pull requests, pushes to `main`, and default manual runs build x86_64. Version tags
+and manual runs with **Build and test all architectures** enabled build all four
+architectures. Publication requires a push of a valid version tag.
 
 ## The pipeline
 
-Compilation runs as ten independent package-origin jobs per architecture — `connman`,
-`gpu-screen-recorder`, `musl`, `simp1e-cursors`, `uflinux`, `uflinux-nvidia`, `uflinux-rds`,
-`uflinux-regreet`, `uflinux-settings` and `xdg-desktop-portal-gtk4` — each with its own VM,
-development signing key,
-timeout and cache. PR and `main` builds schedule ten
-compile jobs; manual and tag runs schedule thirty-seven, one per architecture and origin,
-minus the three architectures where `uflinux-nvidia` is not published, with at
-most eight running at once.
+Seven package origins run independently on each architecture: `connman`,
+`gpu-screen-recorder`, `musl`, `simp1e-cursors`, `uflinux`, `uflinux-regreet` and
+`uflinux-settings`. On x86_64 an eighth job builds `uflinux-nvidia`. The full matrix
+schedules 29 jobs, up to eight at a time. Each job has its own VM, development signing key,
+timeout and cache.
 
 The kernel is not compiled here. The first step of a run resolves the newest release of the
 kernel repository and exports that tag as `UFLINUX_KERNEL_TAG` to every later job, so that a
@@ -68,7 +64,9 @@ apps index.
 
 Publication is serialised and requires package and desktop verification for every
 architecture plus actual ISO installation and reboot reports for every configured firmware
-mode — currently the x86_64 BIOS and UEFI pair. It then:
+mode. This includes x86_64 BIOS and UEFI, aarch64 and riscv64 UEFI, and ppc64le firmware.
+
+The workflow then does the following.
 
 1. prepares a **draft** release,
 2. deploys the complete signed Pages repository,
@@ -103,12 +101,11 @@ published only after every input upload and verification job succeeds.
 
 ## Device images in CI
 
-`device-images` is a matrix job that runs only on version tags, and on manual runs where
-**Build device images** is checked. It reuses the compile artifacts, signs the packages, and
-assembles one image per device target and architecture pair — the six targets in
-`config/devices.json` — at most four at a time. Experimental
-entries use `continue-on-error`, so their logs and artifacts publish without failing the
-release.
+`device-images` runs on version tags and on manual runs with both **Build and test all
+architectures** and **Build device images** enabled. Up to four jobs reuse the compile
+artifacts and assemble the target and architecture pairs in `config/devices.json`.
+QEMU boots the VM images in UEFI and both PC images in BIOS and UEFI. Experimental
+board jobs allow failures and retain diagnostics when available.
 
 `device-assets` runs **after** `publish` and uploads images, checksums and attestations to
 the already-published release. Because it runs last and is marked `continue-on-error`, a

@@ -66,7 +66,7 @@ software-rendering allocations.
 
 ## Installed applications
 
-The `uflinux-desktop` meta package is what an installed system gets, and it pulls in:
+The `uflinux-desktop-meta` package is what an installed system gets, and it pulls in:
 
 - **Ptyxis** terminal, opened with `Super` + `Enter`
 - **Loupe** image viewer and **htop**
@@ -79,9 +79,8 @@ The `uflinux-desktop` meta package is what an installed system gets, and it pull
 - **BlueZ** for Bluetooth and ConnMan's VPN daemon for WireGuard tunnels
 - the **CUPS** and **SANE** stack for printing and scanning
 
-The v0.3.0 images install **Firefox ESR** on all four architectures. No ad blocker is
-installed by default. The separate `uflinux-webbrowser` build includes its own uBlock Origin
-and is available only for x86_64 and aarch64.
+Current builds install the **UFLinux web browser** with uBlock Origin on all four
+architectures. The v0.3.0 release images shipped Firefox ESR.
 
 Printing and scanning are **installed but inert**: `cupsd` and `avahi-daemon` are in no
 runlevel and the Document Scanner stays hidden until the toggle in
@@ -90,13 +89,13 @@ runlevel and the Document Scanner stays hidden until the toggle in
 **Remote Desktop** (RDP) ships in the image too, but **disabled by default**, so nothing listens on any port until you
 turn it on — see [Remote Desktop](./remote-desktop.md).
 
-The apps repository carries more than what is preinstalled: fifteen `*craft` productivity and
+The apps repository carries more than what is preinstalled: `*craft` productivity and
 media applications are available from the same repository as Files.
 
 ## Memory
 
 The installed desktop is built and accepted against a reference target of **512 MiB of
-RAM, one display, and no swap**. The live image is a different story: it unpacks the
+RAM, one display, and zram swap**. The live image is a different story: it unpacks the
 desktop and the full Papirus-Dark icon theme into a tmpfs root whose default capacity is 75%
 of RAM, so live sessions need at least 4 GiB.
 
@@ -107,7 +106,7 @@ numbers.
 ## Taskbar layout
 
 The taskbar carries the Start button, pinned favourites and running-window groups, the
-tray, and separate **Network**, **Sound** and **Power** buttons with symbolic icons that
+tray, and separate **Network**, **Bluetooth**, **Sound** and **Power** buttons with symbolic icons that
 track connection state, output volume and battery. Desktop machines show a bolt instead
 of a battery. Buttons can be pinned, reordered by dragging, and previewed on hover; the
 clock opens a calendar with a notification centre. StatusNotifier icons from background

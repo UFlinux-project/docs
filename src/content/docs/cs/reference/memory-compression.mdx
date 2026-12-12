@@ -11,8 +11,8 @@ UFLinux komprimuje vyměňovanou paměť vlastními mechanismy kernelu: **zram**
 blokové zařízení v RAM používané jako swap a **zswap** je komprimovaná cache před reálným
 swap zařízením. Obojí nastavuje služba OpenRC `uflinux-zram`, která se dodává v balíčku
 `uflinux` a je v installed systémech i obrazech pro zařízení povolená v runlevelu `boot`.
-Live session balíček nainstaluje, ale nepovolí, takže live systém zůstává u referenčního
-případu 512 MiB bez swapu.
+V živé relaci je služba vypnutá. Test referenční instalace s 512 MiB RAM kontroluje
+zram s prioritou 100 a vypnutý diskový swap.
 
 Nic se nečte z tabulky desek. Služba se podívá na stroj, na kterém běží, a autodetekuje tři
 věci:

@@ -58,6 +58,14 @@ soubory APK byly před sestavením ověřeny a podepsány novým vývojovým kl�
 Tato měření **ne** stanoví zlepšení boot-time nebo reprodukovatelnost repeat-build a jiné
 architektury mohou mít jinou velikost trade-offs.
 
+## Experimentální komprimovaný kořen živého systému
+
+Proměnná `UFLINUX_COMPRESSED_LIVE=1` při sestavení obrazu přidá plochu v souborovém
+systému SquashFS se Zstandardem a dočasnou zapisovatelnou vrstvou. Initramfs před
+připojením ověří kontrolní součet. Pokud soubor chybí nebo je poškozený, systém se
+spustí běžnou cestou z podepsaných balíčků APK. Offline instalátor stále používá
+repozitář na médiu. Příkaz `findmnt -no FSTYPE /` při úspěšném testu vypíše `overlay`.
+
 ## Ověření
 
 Zaznamenáno pro vývojový obraz z 8. listopadu 2026, jehož hlavním panelem byl Ironbar –

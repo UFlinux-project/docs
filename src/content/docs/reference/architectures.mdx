@@ -6,8 +6,8 @@ source: docs/architectures.md
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
-UFLinux builds packages and ISO images for four Alpine architectures. The v0.3.0 release
-reports the following QEMU validation; physical hardware compatibility varies.
+UFLinux builds packages and ISO images for four Alpine architectures. The current CI
+configuration runs the QEMU checks below.
 
 ## ISO matrix
 
@@ -16,7 +16,7 @@ reports the following QEMU validation; physical hardware compatibility varies.
 | x86_64 | native (q35 machine) | **BIOS and UEFI** |
 | aarch64 | native ARM64 runner | serial installation and installed XFS reboot |
 | ppc64le | qemu-ppc64le | serial installation and installed XFS reboot |
-| riscv64 | qemu-riscv64 | UEFI GRUB menu |
+| riscv64 | qemu-riscv64 | UEFI GRUB menu, serial installation and installed XFS reboot |
 
 Release testing includes x86_64 BIOS and UEFI boots and architecture-specific smoke tests.
 Consult the release workflow and build records for the outcome of an individual run.

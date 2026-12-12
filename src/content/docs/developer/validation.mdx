@@ -14,21 +14,24 @@ hardware.
 
 | Area | Status |
 | --- | --- |
-| x86_64 ISO, BIOS and UEFI | Booted, installed to XFS, rebooted — on every commit, PR, tag and full-matrix run |
-| Other five architectures | Built and published; **no VM is started** |
-| Device images | Built on tags; **no boot test configured** |
-| Physical GPU, Wi-Fi, suspend, multi-display | Not certified; needs separate hardware tests |
-| Bluetooth and WireGuard VPN | Verified against BlueZ and ConnMan VPN fixtures, not physical hardware |
-| Byte-identical whole-ISO rebuild | Not established |
+| x86_64 ISO, BIOS and UEFI | Live boot, installation and installed reboot on every configured run. BIOS also exercises Wi-Fi through hwsim. |
+| aarch64, ppc64le and riscv64 ISOs | Full-matrix runs check serial installation and installed XFS reboot. RISC-V also checks the UEFI GRUB menu. |
+| Device images | Release tags and opt-in full-matrix runs build device images. QEMU boots the VM and PC profiles. |
+| Physical GPU, Wi-Fi, suspend and multiple displays | Require separate hardware tests |
+| Bluetooth and WireGuard VPN | Automated BlueZ and ConnMan VPN fixtures |
+| Byte-identical whole-ISO rebuild | Still open |
 
-Publication requires green build reports for all four architectures and green boot reports
-for both x86_64 firmware modes. A configured test is not evidence of a successful run — check
-the workflow results and attached build records.
+Publication requires package and ISO reports for all four architectures and boot reports
+for all five firmware jobs. Check the workflow results and attached reports for the outcome
+of a particular build.
 
 ## Measured on the installed reference target
 
-The reference target is an installed x86_64 system with **512 MiB of RAM, one display and no
-swap**. Both firmware paths passed ISO boot, XFS installation, installed-system reboot,
+The current installed x86_64 test uses **512 MiB of RAM, one display and zram swap** with
+priority 100. It checks that there is no disk swap, that TLP applies its writeback timers,
+and that the remaining boot sysctls match the packaged defaults.
+
+The historical measurements below used the same RAM and display count with swap disabled. Both firmware paths passed ISO boot, XFS installation, installed-system reboot,
 partition-table preservation, and a complete hash check of an unrelated partition. Root
 remained locked and the installed account used its new password. Neither run reported OOM.
 

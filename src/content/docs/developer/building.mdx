@@ -18,7 +18,7 @@ Non-native architectures need QEMU user emulation and `binfmt_misc` with the `F`
 Ubuntu runners:
 
 ```sh
-# qeme-user-binfmt binfmt-support
+# qemu-user-binfmt binfmt-support
 python3 scripts/preflight.py --arch ppc64le
 ```
 
@@ -53,19 +53,14 @@ instead of an ISO — see [Device images](../devices/index.md).
 ## What the lockfile pins
 
 `config/sources.lock.json` pins minirootfs hashes, commit archive hashes for the vendored
-sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the GTK4 portal backend, the
+sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the
 labwc themes and ReGreet), feature choices, and the default source epoch. Downloaded files are
 re-checked on every reuse.
 
-The `apps` section pins UFLinux's own apps repository, which publishes eighteen packages
-including `uflinux-files`: its URL, signing key, key hash and indexed architectures. The
-index itself is not pinned by
-hash — the repository is republished whenever its packages are rebuilt, so the URL is the
-pin, the same policy as the Nura suite used by the QCS6490 image. `scripts/check.py`
-verifies the pins and that `aports/uflinux/uflinux3.ec384.pub` matches the published key,
-and `scripts/check-packages.py` re-checks the live indexes. Architectures the apps
-repository does not index never list it, because apk fails on an unreachable repository
-line.
+The `apps` section pins the apps repository URL, indexed architectures and hashes of the
+apps and web-browser signing keys. The indexes follow the current published package set.
+`scripts/check.py` verifies the pins and bundled keys, and `scripts/check-packages.py`
+checks package availability against the live indexes.
 
 Alpine's official repositories remain on the named stable branch so security revisions can be
 picked up. Resolved package versions and hashes are recorded, but a pinned minirootfs does
@@ -73,17 +68,15 @@ picked up. Resolved package versions and hashes are recorded, but a pinned minir
 
 ## The stages
 
-Fifty-two custom APKs are built, in ten origins:
+The build produces 46 custom APKs on x86_64 and 41 on each other architecture.
 
 | Origin | APKs |
 | --- | --- |
 | `musl` | the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see [UFLinux musl](./musl.md) |
 | `connman` | patched ConnMan: runtime, OpenRC, dev, docs, debug (seven) |
 | `uflinux-regreet` | ReGreet (one) |
-| `xdg-desktop-portal-gtk4` | the GTK4 portal backend (one) |
 | `gpu-screen-recorder` | patched recorder: runtime, dev, docs, debug (four) |
-| `uflinux-settings` | GUI, desktop shell, screencapture tool, installer UI, daemon/CLI, system helper, OpenRC, documentation, debug symbols (nine) |
-| `uflinux-rds` | Remote Desktop: runtime, debug, documentation, server, web client, system helper, VAAPI backend (seven) |
+| `uflinux-settings` | GUI, desktop shell, capture tool, graphical installer, text installer, installer backend, daemon/CLI, system helper, OpenRC, documentation and debug symbols (eleven) |
 | `uflinux` | distribution packages (eleven) |
 | `simp1e-cursors` | the Simp1e scheme and its Adwaita-dark variant (two) |
 | `uflinux-nvidia` | userspace for the open NVIDIA kernel modules: driver, libraries, utilities, firmware, OpenCL (five) |
@@ -113,7 +106,7 @@ inputs.
 
 ## Building one package
 
-Use the same entry point, and repeat independently for each of the ten origins:
+Use the same entry point, and repeat independently for each origin on the target architecture:
 
 ```sh
 sudo --preserve-env=APK_REPOSITORY_URL bash scripts/build.sh --arch x86_64 \
@@ -139,11 +132,10 @@ clean-rebuild report first. Parallel builds retain build APKs, Cargo inputs and 
 separately under `out/inputs/ARCH/ORIGIN`, with the origin in the release asset name;
 sequential builds keep the original four-archive format.
 
-GitHub compiles the ten origins independently: a pull request or `main` push schedules
-ten compile jobs (x86_64 only), and a release tag or full-matrix manual run schedules
-thirty-seven — one per architecture and origin, minus the three architectures where
-`uflinux-nvidia` does not exist — with at most eight compile jobs at a time. Each
-origin gets its own VM, development signing key, timeout and cache.
+GitHub schedules eight independent package jobs for x86_64 and seven for each other
+architecture. Full-matrix runs schedule 29 jobs, up to eight concurrently. Each job
+uses its own VM, development signing key and cache. An unchanged origin can reuse
+its exact published package set.
 
 ## Outputs
 
@@ -172,16 +164,11 @@ The Settings origin additionally forces fat LTO in its `APKBUILD`, overriding th
 debug-info level, and Alpine still splits any available debug symbols into the debug APKs.
 There is no `target-cpu=native` or host instruction-set tuning.
 
-On pushed release tags for native x86_64 and aarch64 the two heavy Rust origins are built
-harder: the Settings origin compiles all seven executables with `opt-level=3`, fat LTO, PGO and
-BOLT, trained on private D-Bus and headless labwc, and reuses those workloads to check the final
-executables; the Remote Desktop origin does the same for its five executables, trained by
-starting the broker, logging in through the web gateway and opening a headless session. Run a
-shard that way locally with `--settings-pgo` or `--rds-pgo` on the matching architecture. The
-profiles travel in the compile artifact as `settings-pgo-profiles.tar.gz` and
-`rds-pgo-profiles.tar.gz`, and the native x86_64 clean rebuild replays them with a fresh
-compiler target directory. The two optimized origins never share a shard, so a job replays at
-most one profile set.
+On release tags, native x86_64 and aarch64 Settings builds use `opt-level=3`, fat LTO,
+PGO and BOLT. The training workloads use a private D-Bus session and headless labwc
+and run again against the final executables. To run the same package build locally,
+pass `--settings-pgo` with `--stage packages --package uflinux-settings` on a matching
+native host. The clean rebuild replays the archived `settings-pgo-profiles.tar.gz`.
 
 These controls help reproducibility, but **byte-for-byte reproducibility is not claimed**
 until two clean builds with identical resolved packages have been compared. Clean-build

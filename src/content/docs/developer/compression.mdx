@@ -57,6 +57,15 @@ The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, and t
 barely moved. These measurements do **not** establish a boot-time improvement or repeat-build
 reproducibility, and other architectures may have different size trade-offs.
 
+## Experimental compressed live root
+
+Set `UFLINUX_COMPRESSED_LIVE=1` in the image builder environment to add a Zstandard
+SquashFS desktop with a temporary writable overlay. The initramfs checks the desktop
+digest before mounting it. If the payload is missing or corrupt, the system follows
+the regular signed APK boot path. The offline installer still uses the on-media
+package repository. To verify the candidate boot, run `findmnt -no FSTYPE /` and
+check that it reports `overlay`.
+
 ## Validation
 
 Recorded for the development image of 8 November 2026, whose taskbar was Ironbar — the current

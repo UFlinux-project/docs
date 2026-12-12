@@ -11,23 +11,18 @@ needs. It is written in Rust with plain GTK4 and application-local CSS, uses you
 theme, and does **not** depend on libadwaita, GNOME Settings, or the GNOME settings
 daemon.
 
-`Super` + `I` opens a thirteen-page interface: the navigation sidebar stays visible and the header
-bar carries the settings search field alongside minimize, maximize and close. Pages are built
-on demand and discarded when you leave them, so the UI stays small; image previews are bounded
-and arbitrary remote wallpapers are never downloaded.
+`Super` + `I` opens Settings. On narrow windows the sidebar collapses. Use Back to
+return from a detail page or reveal the sidebar. Pages load on demand and are released
+when you leave them.
 
-The pages are **Network**, **Displays**, **Sound**, **Power**, **Performance**, **Default
-Applications**, **Date & Time**, **Appearance**, **Screen Capture**, **Remote Desktop**,
-**Printing**, **NVIDIA Graphics** and **About**. The Network
-page is split into **Wi-Fi**, **Ethernet**, **Bluetooth** and **VPN** tabs, and Sound splits
-devices into **Output** and **Input** tabs. Tabs share one fixed frame, so switching them
-never resizes the window or the flyout, and a tab is built only once its
-hardware appears in a snapshot.
+Press **Ctrl+F** to search pages and individual settings. Use the arrow keys to select a
+result and press **Enter** to open and highlight the matching control. For example,
+“microphone” opens Sound → Input and “sleep” opens Power → Inactivity. **Escape** clears
+the query. Typing leaves the current page and edits intact. Some results require hardware
+or a running service.
 
-The search field jumps to the first page whose title, internal id, or declared keywords match
-what you type. Most pages declare keywords — `vulnerabilities` and `spectre` reach Performance,
-`driver` and `geforce` reach NVIDIA Graphics, `suspend` and `button` reach Power — but a page
-without keywords matches only its own name, so `printer` does not find Printing.
+Network has Wi-Fi, Ethernet and VPN controls. Bluetooth has its own page and quick panel
+when compatible hardware is present. Sound separates Output and Input.
 
 ## Panels and the command line
 
@@ -82,15 +77,9 @@ its certificate files. UFLinux patches Alpine's ConnMan 2.0-r4 package so iwd-ma
 enterprise connections are accepted; the separate `connman-vpn` package builds only the
 WireGuard backend and runs it as `connman-vpnd`.
 
-The **Bluetooth** tab appears when an adapter is available and talks to BlueZ directly
-over the system bus: adapter power, scanning, pairing, unpairing, trusting and connecting
-devices, with signal and battery where the device reports them. Pairing uses BlueZ's
-default agent-less flow, so devices that require an exchange of I/O capabilities can
-still fail to pair. The **VPN** tab manages `connman-vpnd` WireGuard tunnels: importing a
-client configuration creates the tunnel through the typed `vpn-import` request, and each
-listed tunnel can be connected, disconnected or removed. Private keys stay in the daemon
-and are never echoed into snapshots or preferences; the tab appears in quick settings only
-when at least one tunnel is configured.
+The **VPN** tab manages `connman-vpnd` WireGuard tunnels. Import a client configuration
+to create a tunnel. Listed tunnels can be connected, disconnected or removed. Private keys
+stay in the daemon. The quick panel shows the VPN tab when a tunnel is configured.
 
 Hotspots, tethering and virtual interfaces remain outside this UI.
 
@@ -106,6 +95,21 @@ Settings shows the timeservers ConnMan would actually query — those announced 
 active connection first, then the configured fallback list — and offers manual time only
 while automatic synchronization is off. The RTC uses UTC. The status you see comes from
 the kernel's actual state, not from a successful DNS lookup.
+
+## Bluetooth
+
+Open **Settings → Bluetooth** or use the Bluetooth button beside Network. Bluetooth starts
+off on a fresh install. Turning it off changes the machine-wide preference and disconnects
+devices.
+
+**Add Device** scans for 30 seconds. Select **Pair**, check any code on both devices, and
+confirm. Use the gear beside a saved device to rename, trust, or forget it. Compatible
+headphones can expose sound controls such as noise cancellation and report battery levels.
+
+In Files, select local files and choose **Send via Bluetooth** to a paired recipient that
+supports Object Push. **Receive Files** opens a 10-minute window for paired senders. Approve
+each incoming file within 30 seconds. Locking ends the receive window. Device-specific
+modules are experimental. See the [Bluetooth integration notes](https://github.com/UFlinux-project/uflinux/blob/main/docs/bluetooth.md).
 
 ## Sound and audio
 
@@ -144,6 +148,14 @@ conflicts with this package.
 
 Ordinary suspend, restart and shutdown actions in the Start menu do not change this
 policy.
+
+### Inactivity
+
+Open **Power → Inactivity** to set timers separately for mains and battery. Enter zero to
+disable an action. On mains, the defaults lock the session after 10 minutes and turn off
+displays after 15. On battery, the desktop dims after 3 minutes, locks after 5, and turns
+off displays after 6. Automatic suspend starts disabled. The live desktop skips automatic
+lock and suspend. **Start → Lock** and **Super+L** lock the session manually.
 
 ## Performance
 
@@ -209,13 +221,16 @@ because the protocol supplies no push event.
 
 Configures `uflinux-screencapture`, the tool behind `Print Screen`: screenshot format and
 folder, clipboard copying, flash, cursor capture and delay, plus the recording target,
-quality preset, audio source and frame rate. Remaining recording options sit behind an
+quality preset, audio source and frame rate. Screenshots and recordings share **Save location**.
+Choose a folder or apply an absolute path. Clear and apply to restore Pictures/Screenshots.
+Remaining recording options sit behind an
 Advanced expander, mirroring the backend's own frontend; whether that expander is open is
 itself a preference. The page reports whether the `gpu-screen-recorder` backend was detected
 and can re-run that probe.
 
 `Print Screen` opens the dimmed capture overlay, which offers **Screen**, **Window** and
-**Area** modes. Recording supports Screen and Area. `Shift` + `Print Screen` or `Ctrl` +
+**Area** modes. If Window is selected for recording, the tool prompts for an area. An explicit
+`--record --target window` returns an error. `Shift` + `Print Screen` or `Ctrl` +
 `Print Screen` starts a screen recording directly when Screen is the mode selected here.
 While a recording runs, the taskbar shows a red timer: click it to stop, or right-click to
 pause and resume.

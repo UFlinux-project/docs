@@ -49,9 +49,9 @@ takže se účet může přihlásit graficky.
 
 ## Paměť
 
-Nainstalovaný desktop je vyvinut a přijat proti **512 MiB RAM, jeden displej a žádná výměna**,
-takže malý host je spíše realistický než okrajový. Dejte to víc, pokud chcete pohodlnou relaci
-prohlížeče.
+Při ověření instalace z ISO má virtuální počítač **512 MiB RAM, jeden displej a swap
+v zram**. Předem připravený obraz VM má samostatný základní test UEFI s **2 GiB RAM**.
+Aplikacím, jako je webový prohlížeč, přidělte více paměti.
 
 ## Secure Boot
 
@@ -61,9 +61,8 @@ nejsou ovlivněny.
 
 ## Vztah k obrazu ISO
 
-Obraz `vm` je vytvořen ze stejných podepsaných balíčků jako ISO, ale jedná se o samostatný
-artefakt a je **ne** pokrytý automatizovanými spouštěcími testy BIOS/UEFI, které omezují
-vydání ISO. Pokud chcete artefakt, který CI skutečně spouští, nainstalujte x86_64 ISO – viz
-[Instalace](../installing.md).
+Předem připravený obraz `vm` používá stejné podepsané balíčky jako ISO. Testy UEFI na
+x86_64 a aarch64 ověřují očekávané jádro, disk VirtIO a kořenový souborový systém XFS.
+Vydání ISO podmiňují samostatné testy [instalace](../installing.md) a restartu.
 
 <UpstreamSource path="docs/device-images.md" />

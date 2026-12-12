@@ -13,21 +13,24 @@ místního vývoje x86_64, pokud není uvedeno jinak. Nic zde není tvrzení o v
 
 | Oblast | Stav |
 | --- | --- |
-| x86_64 ISO, BIOS a UEFI | Spuštěno, nainstalováno do XFS, restartováno — při každém potvrzení, spuštění PR, tagu a full-matrix |
-| Dalších pět architektur | Postaveno a zveřejněno; **není spuštěno žádné VM** |
-| Obrazy zařízení | Postaveno na značkách; **není nakonfigurován test spouštění** |
-| Fyzické GPU, Wi-Fi, pozastavení, multi-display | Není certifikováno; vyžaduje samostatné hardwarové testy |
-| Bluetooth a WireGuard VPN | Ověřeno vůči zařízením BlueZ a ConnMan VPN, nikoli fyzickému hardwaru |
-| Byte-identical whole-ISO přestavba | Není zavedeno |
+| ISO x86_64, BIOS a UEFI | Start živého systému, instalace a restart. BIOS navíc ověřuje Wi-Fi přes hwsim. |
+| ISO aarch64, ppc64le a riscv64 | Celá matice ověřuje sériovou instalaci a restart systému s XFS. RISC-V navíc kontroluje nabídku GRUB v UEFI. |
+| Obrazy zařízení | Sestavují se u značek vydání a při ručním spuštění celé matice s příslušnou volbou. QEMU spouští obrazy VM a PC. |
+| Fyzické GPU, Wi-Fi, uspávání a více displejů | Vyžadují samostatné hardwarové testy |
+| Bluetooth a WireGuard VPN | Automatické testy s náhradami služeb BlueZ a ConnMan VPN |
+| Bitově shodné sestavení celého ISO | Zatím neověřeno |
 
-Publikace vyžaduje zelené sestavy sestavení pro všechny čtyři architektury a zelené zaváděcí
-zprávy pro oba režimy firmwaru x86_64. Nakonfigurovaný test není důkazem úspěšného spuštění –
-zkontrolujte výsledky pracovního postupu a připojené záznamy sestavení.
+Publikace vyžaduje výsledky sestavení balíčků a obrazů ISO pro všechny čtyři architektury
+a výsledky všech pěti úloh spouštění. Výsledek konkrétního sestavení najdete v GitHub Actions
+a v přiložených záznamech.
 
 ## Měření na referenční instalaci
 
-Referenčním cílem je nainstalovaný systém x86_64 s **512 MiB RAM, jeden displej a žádná
-výměna**. Obě cesty firmwaru prošly bootováním ISO, instalací XFS, restartem installed-system,
+Současný test instalace x86_64 používá **512 MiB RAM, jeden displej a swap v zram**
+s prioritou 100. Kontroluje, že systém nemá diskový swap, že TLP nastavilo časovače zápisu
+a že ostatní hodnoty sysctl odpovídají výchozí konfiguraci balíčku.
+
+Historická měření níže používají stejnou kapacitu RAM a počet displejů s vypnutým swapem. Obě cesty firmwaru prošly bootováním ISO, instalací XFS, restartem installed-system,
 uchováním partition-table a kompletní kontrolou hash nesouvisejícího oddílu. Root zůstal
 uzamčen a nainstalovaný účet použil své nové heslo. Ani jeden běh nehlásil OOM.
 

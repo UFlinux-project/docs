@@ -50,7 +50,7 @@ enrolled. APK and modloop signatures are separate mechanisms and are unaffected.
 
 ## How much memory do I need?
 
-An installed system is developed and accepted at **512 MiB with one display and no swap**. A
+An installed system is developed and accepted at **512 MiB with one display and zram swap**. A
 live image needs at least 4 GiB, because it unpacks the desktop and the full icon theme into
 a tmpfs root. Installed systems and device images additionally enable compressed swap; see
 [Memory compression](./memory-compression.md). See
@@ -78,11 +78,9 @@ through a polkit-authenticated helper instead, using your own password.
 
 ## Is Bluetooth supported?
 
-Yes. BlueZ ships in the desktop meta, and Settings and the quick-settings flyout have a
-Bluetooth tab that appears when an adapter is present: adapter power, scanning, pairing,
-trusting and connecting. Pairing uses BlueZ's agent-less flow, so devices that need an
-exchange of I/O capabilities can still fail to pair. Bluetooth is verified only at fixture
-level, not on physical hardware.
+Yes. The [Bluetooth page and quick panel](../desktop/settings.md#bluetooth) offer scanning,
+pairing with confirmation, saved devices, and file transfers. Compatibility with individual
+devices and vendor features still needs physical testing.
 
 ## Is there a VPN?
 
