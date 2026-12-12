@@ -17,25 +17,21 @@ each chosen or written for a specific job. It has no GNOME or KDE dependencies.
 | Panel / taskbar | `uflinux-desktop`, a resident GTK4 process written for UFLinux |
 | Start menu | the same `uflinux-desktop` process |
 | Settings UI | `uflinux-settings`, GTK4 and libadwaita |
-| Session settings | `uflinux-desktop` hosts `org.uflinux.Settings1` |
+| Session settings | `uflinux-settingsd` |
 | Privileged helper | `uflinux-settings-system`, root D-Bus + polkit |
 | Greeter | ReGreet with the adw-gtk3 dark theme |
 | Terminal | Ptyxis |
 | File manager | UFLinux Files (`uflinux-files`, from the apps repository) |
-| Notifications | `uflinux-desktop` |
-| Desktop portals | `uflinux-desktop`, with the upstream portal frontend and wlr screencasting |
+| Notifications | Mako |
+| Desktop portals | GTK4 and wlr portals |
 | Audio | PipeWire and WirePlumber, with `pipewire-pulse` |
 | Networking | ConnMan with iwd |
 | Power | TLP, plus a BusyBox `acpid` power-button hook |
 | Time sync | ConnMan's SNTP client |
 
-The GTK4 desktop shell hosts the panel, Start menu, settings service, and
-notifications in one process. Banners appear above the clock at the bottom
-right. Open the clock to read grouped notification history, dismiss items, or
-turn on Do Not Disturb. Notification history lives for the session. Preferences
-such as Do Not Disturb and muted apps are saved. The full Settings window and
-UFLinux Files use libadwaita. File requests from portals open the picker in
-UFLinux Files.
+The desktop shell hosts the panel and Start menu. Mako shows notifications above the
+clock, which opens a calendar and notification centre. Settings and UFLinux Files use
+libadwaita.
 
 ## Session start
 
@@ -51,7 +47,7 @@ session environment, opens a private D-Bus session bus and hands over to
 `/usr/libexec/uflinux-compositor`; there is no session selector, `uflinux.desktop` is the only
 entry. The compositor then starts `labwc`, whose autostart hook runs
 `/usr/libexec/uflinux-autostart`: PipeWire and WirePlumber, the theme and printing sync
-helpers, and `uflinux-desktop --supervise`,
+helpers, Mako, `uflinux-settingsd`, and `uflinux-desktop --supervise`,
 which keeps the resident shell running. The Start menu is compiled in but starts hidden, with
 its widgets, layout and application catalog already prepared, so opening it is fast. The live
 image skips the greeter and signs the `live` user in the same way.
@@ -79,15 +75,13 @@ The `uflinux-desktop` meta package is what an installed system gets, and it pull
 - **GNOME Disks** and **File Roller** for images and archives
 - **gpu-screen-recorder** as the screenshot and screen-recording backend, with a VA-API Mesa
   driver so hardware encoding works
-- **UFLinux Files** (`uflinux-files`), from the apps repository
+- **UFLinux Files**, **UFLinux Software**, **HardInfo2**, and **Mission Center**, from the apps repository
 - **BlueZ** for Bluetooth and ConnMan's VPN daemon for WireGuard tunnels
 - the **CUPS** and **SANE** stack for printing and scanning
 
-The browser is **Firefox ESR**, the one browser Alpine publishes for every architecture UFLinux
-targets, and `uflinux-defaults` ships the desktop's Firefox preferences. The desktop's own
-branded build, `uflinux-webbrowser`, bundles **uBlock Origin** inside it rather than taking it
-as a package, and is being rebuilt against the 3.25 baseline, so it is not in the first 3.25
-apps index; once it is, it becomes the default again.
+The v0.3.0 images install **Firefox ESR** on all four architectures. No ad blocker is
+installed by default. The separate `uflinux-webbrowser` build includes its own uBlock Origin
+and is available only for x86_64 and aarch64.
 
 Printing and scanning are **installed but inert**: `cupsd` and `avahi-daemon` are in no
 runlevel and the Document Scanner stays hidden until the toggle in
@@ -97,8 +91,7 @@ runlevel and the Document Scanner stays hidden until the toggle in
 turn it on — see [Remote Desktop](./remote-desktop.md).
 
 The apps repository carries more than what is preinstalled: fifteen `*craft` productivity and
-media applications, Mission Center and HardInfo2 sit in the same repository as Files, so they
-are an `apk add` away rather than a download and a flatpak.
+media applications are available from the same repository as Files.
 
 ## Memory
 

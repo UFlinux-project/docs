@@ -24,13 +24,13 @@ sha256sum -c SHA256SUMS
 Máte-li [`gh` CLI](https://cli.github.com/), můžete ověřit i atestaci sestavení:
 
 ```sh
-gh attestation verify uflinux-0.1.0-x86_64.iso --repo UFlinux-project/uflinux
+gh attestation verify uflinux-0.3.0-x86_64.iso --repo UFlinux-project/uflinux
 ```
 
 Úplný seznam souborů najdete na stránce [Stahování a ověření](./reference/releases.md).
 
-Většina stolních počítačů chce ISO **x86_64**. Je to jediný obraz, který byl otestován při
-startu, a to na legacy BIOS i UEFI.
+Většina stolních počítačů potřebuje ISO **x86_64**, testované v QEMU s BIOS i UEFI.
+Rozsah testů dalších architektur popisuje stránka [Architektury a spouštění](./reference/architectures.md).
 
 ## 2. Nabootujte live obraz
 
@@ -38,7 +38,7 @@ Zapište ISO na USB — GNOME Disks, `dd` nebo jakýkoli program na zápis obraz
 zkopírovat hybridní ISO:
 
 ```sh
-doas dd if=uflinux-0.1.0-x86_64.iso of=/dev/sdX bs=4M oflag=sync status=progress
+doas dd if=uflinux-0.3.0-x86_64.iso of=/dev/sdX bs=4M oflag=sync status=progress
 ```
 
 Nabootujte z něj. Live prostředí se spustí samo a přihlásí vás jako `live`. Na sériové konzoli
@@ -79,23 +79,15 @@ nastavení a hodiny, které otevírají kalendář s centrem oznámení. Základ
 | `Super` + `D` | Zobrazit plochu |
 | `Print Screen` | Nástroj na snímky a záznam obrazovky |
 
-Nainstalované aplikace zahrnují Ptyxis, UFLinux Files, Loupe, htop, Firefox s uBlock Origin,
-Mako, Transmission, Celluloid, GNOME Disks a File Roller. Repozitář aplikací, který nese Soubory
-— a aplikace `*craft`, Mission Center a HardInfo2 — je publikován pro každou podporovanou
-architekturu. Podrobnosti jsou v
-[Přehledu pracovního prostředí](./desktop/overview.md)
-a všechny vazby v [Klávesových zkratkách](./reference/keyboard-shortcuts.md).
+Mezi nainstalované aplikace patří Firefox ESR, UFLinux Files a Software, HardInfo2, Mission
+Center, Ptyxis a multimediální nástroje. Firefox ESR ve verzi v0.3.0 neobsahuje výchozí
+blokování reklam. Viz [Přehled pracovního prostředí](./desktop/overview.md) a
+[Klávesové zkratky](./reference/keyboard-shortcuts.md).
 
 ## 5. Instalace, až budete připraveni
 
-Na živé ploše otevřete **Instalovat UFLinux**. Z bootovací nabídky ISO můžete
-zvolit **Text-based Installer** (`T`) nebo **Serial Installer** (`I`). Grafický
-i terminálový instalátor může smazat vybraný disk a vytvořit kořen XFS nebo F2FS,
-případně použít prázdné oddíly, které jste připravili. Před potvrzením zkontrolujte
-vybraný disk.
-
-Stránka [Instalace](./installing.md) popisuje obě rozhraní, volby úložiště i
-instalaci příkazem na připojené oddíly. Použít můžete také některý z předinstalovaných
-[obrazů pro zařízení](./devices/index.md).
+Na živé ploše otevřete **Nainstalovat UFLinux**. Grafický instalátor může smazat disk
+a vytvořit kořen XFS nebo použít připravené oddíly. Před potvrzením zkontrolujte vybraný disk.
+Viz [Instalace](./installing.md) a [obrazy pro zařízení](./devices/index.md).
 
 <UpstreamSource path="README.md" />

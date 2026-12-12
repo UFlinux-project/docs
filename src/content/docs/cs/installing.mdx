@@ -1,6 +1,6 @@
 ---
 title: Instalace
-description: Instalace UFLinuxu z živé plochy, místního terminálu, sériové konzole nebo příkazem na připojené oddíly.
+description: Instalace UFLinuxu z živé plochy nebo příkazem na připojené oddíly.
 sidebar:
   order: 3
 source: docs/installing.md
@@ -12,54 +12,21 @@ Spusťte ISO odpovídající architektuře a firmwaru počítače.
 Předinstalované [obrazy pro zařízení](./devices/index.md) se zapisují na celý disk
 a už obsahují nainstalovaný systém.
 
-## Spuštění instalátoru
+## Grafický instalátor
 
-- **Grafické prostředí.** Volba **Standard** spustí živou plochu a instalátor.
-  Tlačítkem **Vyzkoušet UFLinux** instalátor zavřete a zůstanete na ploše.
-  Tlačítkem **Nainstalovat UFLinux** zahájíte nastavení. Instalátor můžete znovu
-  otevřít z nabídky aplikací.
-- **Terminál.** Z bootovací nabídky zvolte **Text-based Installer** (`T`) pro
-  připojený monitor a klávesnici nebo **Serial Installer** (`I`) pro sériovou konzoli.
-  Instalátor se otevře bez přihlášení. Volba **Otevřít živý shell** spustí konzoli
-  pod účtem `live`. Po ukončení shellu nebo instalátoru spuštěného z bootovací nabídky
-  se zobrazí přihlašovací výzva. Přihlaste se jako `live` s heslem `live` a spusťte
-  `uflinux-installer-tui`. Pokud jste instalátor spustili ze shellu, volba
-  **Otevřít živý shell** vás vrátí do původního shellu.
+Volba **Standard** spustí živou plochu a grafický instalátor. Znovu jej otevřete
+položkou **Nainstalovat UFLinux** v nabídce aplikací. Vyberte jazyk, klávesnici,
+zdroj instalace, disk, účet a časové pásmo a poté zkontrolujte a potvrďte změny.
 
-Klávesy Tab a Shift+Tab přepínají mezi ovládacími prvky. Šipkami měníte volbu nebo
-přecházíte mezi kartami disků. Enter vybere disk nebo aktivuje zvýrazněný prvek.
-F2 nebo Ctrl+N pokračuje, F3 nebo Ctrl+P se vrací zpět. Alt+1 až Alt+7 přejde na
-kroky, které jste už otevřeli.
+Průvodce může smazat celý vybraný disk a vytvořit kořen XFS a zaváděcí systém o velikosti
+1 GiB. Druhá možnost použije připravený prázdný kořen XFS a kompatibilní zaváděcí oddíl
+na stejném disku. Oddíly neformátuje, ale může přepsat zaváděcí soubory či sektory.
+Připojené disky a živé médium nelze vybrat. Pro kořen ponechte alespoň 8 GiB a další
+místo pro zaváděcí oddíl a mezipaměť. DASD a rozložení U-Boot pro desky nejsou podporovány.
 
-## Zdroj instalace, časové pásmo a disk
-
-Grafický i terminálový instalátor vyžadují podepsaný repozitář balíčků na médiu.
-Volba **Médium a zrcadla Alpine** v kroku **Zdroj instalace** povolí oficiální zrcadla
-Alpine pro balíčky, které na médiu chybí. Síť nejprve nastavte přes Nastavení → Síť
-nebo příkazem `connmanctl`. Pokud médium nemá vlastní repozitář, použijte
-[příkazový instalátor](#příkazový-instalátor) se síťovým připojením.
-
-Časové pásmo vyhledejte podle města nebo názvu pásma. V grafickém instalátoru
-můžete místo vybrat také na mapě, která funguje bez připojení k síti.
-
-- **Smazání disku** odstraní všechna data na vybraném disku, smaže podpisy starých
-  souborových systémů a vytvoří novou tabulku oddílů. Pro kořen zvolte výchozí **XFS**
-  nebo **F2FS**. Instalátor vytvoří zaváděcí souborový systém o velikosti 1 GiB
-  a další zaváděcí oddíly potřebné pro daný firmware.
-- **Použití připravených oddílů** vyžaduje prázdný kořen XFS nebo F2FS a kompatibilní
-  zaváděcí oddíl na stejném disku. Oba oddíly musí být odpojené. Instalátor zachová
-  tabulku oddílů i souborové systémy. Může přepsat zaváděcí soubory nebo sektory.
-
-Obě možnosti vyžadují nejméně 8 GiB pro kořenový oddíl. Ponechte místo i pro
-zaváděcí oddíly a dočasnou mezipaměť balíčků. Připojené, používané a jen pro čtení
-určené disky ani disk s živým médiem nelze vybrat. Instalátor nepodporuje DASD ani
-rozložení s U-Boot pro konkrétní desky.
-
-Před potvrzením ověřte vybraný disk a navržené změny. Instalace začne po stisknutí
-**Instalovat**. Pokud se disk mezitím změnil, vraťte se k výběru disku a obnovte
-seznam. Pokud se chyba zobrazí až na stránce s průběhem instalace, znovu otevřete
-instalátor a disk vyberte znovu. Zavřením grafického okna během instalace se okno
-skryje. Průběh znovu zobrazíte z nabídky aplikací.
+Instalace používá podepsaný repozitář na médiu. Pro chybějící balíčky můžete povolit
+zrcadla Alpine; nejprve nastavte síť. Zavření okna instalaci jen skryje; pro zobrazení
+průběhu instalátor znovu otevřete.
 
 ## Příkazový instalátor
 

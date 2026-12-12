@@ -43,13 +43,13 @@ sha256sum -c SHA256SUMS
 For device images, the sidecar sits next to the file:
 
 ```sh
-sha256sum -c uflinux-0.1.0-rpi-aarch64.img.zst.sha256
+sha256sum -c uflinux-0.3.0-rpi-aarch64.img.zst.sha256
 ```
 
 Then verify the build attestation with the [`gh` CLI](https://cli.github.com/):
 
 ```sh
-gh attestation verify uflinux-0.1.0-x86_64.iso --repo UFlinux-project/uflinux
+gh attestation verify uflinux-0.3.0-x86_64.iso --repo UFlinux-project/uflinux
 ```
 
 An attestation ties the artifact to the workflow run that produced it, which a checksum
@@ -57,20 +57,11 @@ alone cannot.
 
 ## Which artifact to trust most
 
-Publication requires green build reports for all four architectures and green boot reports
-for **both x86_64 firmware modes**. That means:
-
-- **x86_64** is the only architecture whose ISO has actually been booted — in CI, on BIOS
-  and UEFI, including installation onto XFS and reboot from the installed disk.
-- The other three architectures are built and their packages and ISOs published, but no
-  virtual machine is started with them. Expect rough edges.
-- Device images are supplementary. Six targets are built — `pc-f2fs`, `pc-xfs`, `qcs6490`,
-  `rpi`, `spacemit-k1` and `vm` — attached to the release but unable to block it, and none has
-  an automated boot test.
-
-A configured test is not evidence of a successful run. For anything beyond x86_64, check the
-workflow results and the attached build records rather than assuming a row passed. See
-[Architectures and boot](./architectures.md).
+The v0.3.0 release reports x86_64 ISO boot and installation tests in BIOS and UEFI,
+aarch64 and ppc64le serial installation and XFS reboot tests, and a riscv64 UEFI GRUB
+menu test. PC and VM disk images have configured QEMU boot tests; board image coverage
+varies. Device images are supplementary and do not block ISO publication. See
+[Architectures and boot](./architectures.md) and the release build records for details.
 
 ## Signing
 

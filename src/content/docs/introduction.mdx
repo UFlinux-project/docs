@@ -11,10 +11,9 @@ import UpstreamSource from '../../components/UpstreamSource.astro';
 UFLinux is an independent Linux distribution built on top of **Alpine Linux**. It
 combines Alpine's small, security-minded base with a desktop of UFLinux's own: a
 Wayland session, a custom Settings application, a custom Start menu, and an
-installer that stays out of your partition table.
+installer with guided disk setup or prepared partitions.
 
-The project is currently in **pre-release**. The baseline is version `0.1.0`, built
-against Alpine Linux 3.25. Everything here describes what that baseline does today.
+UFLinux **v0.3.0** is based on Alpine Linux 3.25.0. Hardware support and validation vary by image.
 
 ## What you get
 
@@ -32,7 +31,7 @@ against Alpine Linux 3.25. Everything here describes what that baseline does tod
 - **Kernels built by the project** — its own flavours for x86_64, aarch64 and every board
   image, with cryptographically signed modules and a documented CPU-mitigation policy. See
   [Kernel and system tuning](../reference/kernel/).
-- **Four CPU architectures** of ISO images, and six separate disk images for boards and
+- **Four CPU architectures** of ISO images, and disk images for PCs, boards and
   virtual machines.
 - **Small footprint.** The installed desktop is measured and accepted at 512 MiB of
   RAM with one display and no swap.
@@ -59,8 +58,8 @@ pinned Alpine release and assembles them into images.
 
 UFLinux targets people who want a lightweight, Wayland-first desktop and are comfortable
 with Alpine's package manager and release model. It is not yet a "download and forget"
-distribution: only one of its four architectures has been boot-tested, and device
-support is thin outside Raspberry Pi and the virtual-machine target.
+distribution: test coverage varies across architectures, and physical hardware support
+requires further validation.
 
 ## Where to go next
 

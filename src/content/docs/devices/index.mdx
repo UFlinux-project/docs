@@ -15,8 +15,8 @@ is no squashfs modloop, no `live` user, and no live session.
 
 Device images are **supplementary**. They are built on version tags and attached to the
 same release as the ISOs, but a failing or missing image never blocks publication of the
-ISOs and the signed package repository — and none of them has an automated boot test yet.
-Treat them as a preview.
+ISOs and the signed package repository. PC and VM images have configured QEMU boot tests;
+board-specific images require physical hardware validation.
 
 ## Targets
 
@@ -80,15 +80,15 @@ both are present in the superblock, and the build verifies that it is.
 ## Writing an image
 
 ```sh
-zstd -d < uflinux-0.1.0-rpi-aarch64.img.zst | sudo dd of=/dev/sdX bs=8M oflag=direct status=progress
+zstd -d < uflinux-0.3.0-rpi-aarch64.img.zst | sudo dd of=/dev/sdX bs=8M oflag=direct status=progress
 sync
 ```
 
 Verify the checksum sidecar first:
 
 ```sh
-sha256sum -c uflinux-0.1.0-rpi-aarch64.img.zst.sha256
-gh attestation verify uflinux-0.1.0-rpi-aarch64.img.zst --repo UFlinux-project/uflinux
+sha256sum -c uflinux-0.3.0-rpi-aarch64.img.zst.sha256
+gh attestation verify uflinux-0.3.0-rpi-aarch64.img.zst --repo UFlinux-project/uflinux
 ```
 
 Images are published with Zstandard level 12 compression. See
@@ -185,8 +185,8 @@ with Alpine's `linux-lts` the HDMI output stayed black — which is what prompte
 board its own kernel flavour. That record predates the current boot chain: the image now
 carries the `dragon-q6a` flavour and a GRUB built for this board's firmware, and neither has
 been re-tested on physical hardware. The other images, including both PC images, have not been
-booted on physical hardware either, and none is covered by the QEMU boot tests that the ISOs
-get.
+booted on physical hardware either. PC and VM images have configured QEMU boot tests,
+which do not establish physical hardware compatibility.
 
 That is why two of the six targets are labelled experimental and why release notes describe
 device images as a preview.

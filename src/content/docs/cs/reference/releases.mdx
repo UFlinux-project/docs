@@ -43,13 +43,13 @@ sha256sum -c SHA256SUMS
 U obrazů zařízení je postranní vozík umístěn vedle souboru:
 
 ```sh
-sha256sum -c uflinux-0.1.0-rpi-aarch64.img.zst.sha256
+sha256sum -c uflinux-0.3.0-rpi-aarch64.img.zst.sha256
 ```
 
 Poté ověřte atest sestavení pomocí [`gh` CLI](https://cli.github.com/):
 
 ```sh
-gh attestation verify uflinux-0.1.0-x86_64.iso --repo UFlinux-project/uflinux
+gh attestation verify uflinux-0.3.0-x86_64.iso --repo UFlinux-project/uflinux
 ```
 
 Atestace spojuje artefakt s průběhem pracovního postupu, který jej vytvořil, což samotný
@@ -57,20 +57,11 @@ kontrolní součet nemůže.
 
 ## Jakému artefaktu nejvíc důvěřovat
 
-Publikace vyžaduje zelené sestavy sestavení pro všechny čtyři architektury a zelené spouštěcí
-zprávy pro **oba režimy firmwaru x86_64**. To znamená:
-
-- **x86_64** je jediná architektura, jejíž ISO byl skutečně spuštěn — v CI, na BIOS a UEFI,
-  včetně instalace na XFS a restartu z nainstalovaného disku.
-- Další tři architektury jsou vytvořeny a jejich balíčky a ISO publikovány, ale není s nimi
-  spuštěn žádný virtuální stroj. Očekávejte hrubé hrany.
-- Obrazy zařízení jsou doplňkové. Je postaveno šest cílů – `pc-f2fs`, `pc-xfs`, `qcs6490`,
-  `rpi`, `spacemit-k1` a `vm` – připojených k vydání, ale neschopných jej zablokovat a žádný
-  nemá automatický bootovací test.
-
-Nakonfigurovaný test není důkazem úspěšného běhu. V případě čehokoli mimo x86_64 zkontrolujte
-výsledky pracovního postupu a připojené záznamy sestavení místo toho, abyste předpokládali, že
-řádek prošel. Viz [Architektury a bota](./architectures.md).
+Vydání v0.3.0 uvádí test startu a instalace ISO x86_64 v BIOS i UEFI, sériovou
+instalaci a restart z XFS pro aarch64 a ppc64le a test nabídky GRUB v UEFI pro riscv64.
+Diskové obrazy PC a VM mají nastavené testy QEMU; pokrytí obrazů desek se liší.
+Obrazy zařízení jsou doplňkové a nezdržují vydání ISO. Podrobnosti najdete v
+[architekturách](./architectures.md) a záznamech sestavení.
 
 ## Podepisování
 

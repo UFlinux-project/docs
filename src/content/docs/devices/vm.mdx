@@ -31,11 +31,11 @@ f2fs exists to serve — and because it matches the filesystem of an installed I
 The image is a raw GPT disk, so it can be used directly as a disk image:
 
 ```sh
-zstd -d uflinux-0.1.0-vm-x86_64.img.zst
+zstd -d uflinux-0.3.0-vm-x86_64.img.zst
 qemu-system-x86_64 \
   -machine q35 -cpu max -smp 2 -m 2048 \
   -drive if=pflash,format=raw,readonly=on,file=/usr/share/OVMF/OVMF_CODE.fd \
-  -drive format=raw,file=uflinux-0.1.0-vm-x86_64.img \
+  -drive format=raw,file=uflinux-0.3.0-vm-x86_64.img \
   -netdev user,id=n0 -device virtio-net-pci,netdev=n0
 ```
 

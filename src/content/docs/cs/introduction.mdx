@@ -10,11 +10,10 @@ import UpstreamSource from '../../../components/UpstreamSource.astro';
 
 UFLinux je nezávislá linuxová distribuce postavená na **Alpine Linux**. Spojuje malou a
 bezpečnostně orientovanou základnu Alpine s pracovním prostředím, které je vlastní:
-Waylandová relace, vlastní aplikace Nastavení, vlastní nabídka Start a instalátor, který
-nesahá na vaše rozdělení disku.
+Waylandová relace, vlastní aplikace Nastavení, vlastní nabídka Start a instalátor
+s průvodcem rozdělením disku nebo možností použít připravené oddíly.
 
-Projekt je zatím **před vydáním**. Základnu tvoří verze `0.1.0` postavená na Alpine Linux
-3.25. Vše na těchto stránkách popisuje, co tato základna umí dnes.
+UFLinux **v0.3.0** je postaven na Alpine Linuxu 3.25.0. Podpora hardwaru a rozsah ověření se liší podle obrazu.
 
 ## Co dostanete
 
@@ -32,7 +31,7 @@ Projekt je zatím **před vydáním**. Základnu tvoří verze `0.1.0` postaven�
 - **Kernery, které projekt staví sám** — vlastní varianty pro x86_64, aarch64 a každý
   obraz desky, s kryptograficky podepsanými moduly a zdokumentovanou strategií opatření
   proti zranitelnostem procesoru. Viz [Kernel a ladění systému](../reference/kernel/).
-- **Čtyři architektury CPU** obrazů ISO a šest samostatných diskových obrazů pro desky
+- **Čtyři architektury CPU** obrazů ISO a diskové obrazy pro počítače, desky
   a virtuální stroje.
 - **Malou náročnost.** Nainstalované prostředí je měřeno a přijato při 512 MiB RAM, jednom
   displeji a bez odkládacího prostoru.
@@ -58,9 +57,8 @@ skládá je do obrazů.
 ## Pro koho je
 
 UFLinux cílí na lidi, kteří chtějí lehké, Wayland-first pracovní prostředí a nevadí jim
-správce balíčků a vydávací model Alpine. Zatím to není distribuce „stáhni a zapomeň": jen
-jedna ze čtyř architektur byla otestována při startu a podpora zařízení je kromě Raspberry Pi
-a virtuálního stroje tenká.
+správce balíčků a vydávací model Alpine. Rozsah testů se mezi architekturami liší
+a podpora fyzického hardwaru vyžaduje další ověření.
 
 ## Kam dál
 

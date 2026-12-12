@@ -15,7 +15,7 @@ startu roztáhne na celé úložiště: XFS online, F2FS offline v initramfs. Ne
 squashfs modloop, účet `live` ani live relace.
 
 Obrazy pro zařízení jsou **doplňkové**. Vydání se řídí obrazy ISO; obraz, který se nepodařilo
-sestavit, vydání nezdrží — a žádný z nich zatím nemá automatický test při startu.
+sestavit, vydání nezdrží. Obrazy PC a VM mají nastavené testy spuštění v QEMU.
 Berte je jako náhled.
 
 ## Dostupné obrazy
@@ -73,14 +73,14 @@ nese jen ten jeden modul, který potřebuje.
 ## Zápis obrazu
 
 ```sh
-zstd -d < uflinux-0.1.0-rpi-aarch64.img.zst | doas dd of=/dev/sdX bs=8M oflag=direct status=progress
+zstd -d < uflinux-0.3.0-rpi-aarch64.img.zst | doas dd of=/dev/sdX bs=8M oflag=direct status=progress
 sync
 ```
 
 Nejdřív zkontrolujte přiložený kontrolní součet:
 
 ```sh
-sha256sum -c uflinux-0.1.0-rpi-aarch64.img.zst.sha256
+sha256sum -c uflinux-0.3.0-rpi-aarch64.img.zst.sha256
 ```
 
 Zápis maže všechno na cílovém zařízení. U Raspberry Pi se zapisuje na kartu, u Qualcomm desek
@@ -139,7 +139,7 @@ vendor stromu desky a instalovaná normálně.
 Stavební fáze pro zařízení má testy geometrie disku, identifikátorů, množiny balíčků, zaváděcí
 konfigurace a ověření hotového disku, a každé jméno balíčku se kontroluje proti živému indexu
 Alpine a proti určenému indexu Nura. Dva ze šesti cílů jsou označené jako experimentální a
-žádný z obrazů nekryjí testy startu v QEMU, které ISO dostávají. Viz
+obrazy desek vyžadují ověření na fyzickém hardwaru. Viz
 [Ověření na fyzickém hardwaru](../developer/validation.md).
 
 <UpstreamSource path="docs/device-images.md" />

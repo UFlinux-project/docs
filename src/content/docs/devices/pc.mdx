@@ -67,7 +67,7 @@ the formatter really set them).
 ## Writing it
 
 ```sh
-IMG=uflinux-0.1.0-pc-xfs-x86_64.img.zst
+IMG=uflinux-0.3.0-pc-xfs-x86_64.img.zst
 zstd -d < $IMG | sudo dd of=/dev/sda bs=8M oflag=direct status=progress
 sync
 ```

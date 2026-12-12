@@ -26,13 +26,13 @@ If you have the [`gh` CLI](https://cli.github.com/), you can also verify the bui
 attestation:
 
 ```sh
-gh attestation verify uflinux-0.1.0-x86_64.iso --repo UFlinux-project/uflinux
+gh attestation verify uflinux-0.3.0-x86_64.iso --repo UFlinux-project/uflinux
 ```
 
 See [Downloads and verification](./reference/releases.md) for the full list of files.
 
-Most desktop machines want the **x86_64** ISO. It is the only image that has been
-boot-tested, on both legacy BIOS and UEFI firmware.
+Most desktop machines want the **x86_64** ISO, tested in QEMU with legacy BIOS and UEFI.
+Other architectures have different test coverage; see [Architectures and boot](./reference/architectures.md).
 
 ## 2. Boot the live image
 
@@ -40,7 +40,7 @@ Write the ISO to a USB stick — GNOME Disks, `dd`, or any image writer that can
 hybrid ISO:
 
 ```sh
-doas dd if=uflinux-0.1.0-x86_64.iso of=/dev/sdX bs=4M oflag=sync status=progress
+doas dd if=uflinux-0.3.0-x86_64.iso of=/dev/sdX bs=4M oflag=sync status=progress
 ```
 
 Boot from it. The live desktop starts automatically and logs you in as `live`. On a
@@ -83,22 +83,15 @@ flyout, and the clock, which opens a calendar with a notification centre. The ba
 | `Super` + `D` | Show the desktop |
 | `Print Screen` | Screenshot and recording tool |
 
-Installed applications include Ptyxis, UFLinux Files, Loupe, htop, Firefox with uBlock
-Origin, Mako, Transmission, Celluloid, GNOME Disks and File Roller. The apps repository that
-carries Files — and the `*craft` applications, Mission Center and HardInfo2 — is published for
-every supported architecture. See
-[Desktop overview](./desktop/overview.md) for the full picture and
-[Keyboard shortcuts](./reference/keyboard-shortcuts.md) for every binding.
+Installed applications include Firefox ESR, UFLinux Files and Software, HardInfo2, Mission
+Center, Ptyxis and media tools. Firefox ESR has no ad blocker installed by default in v0.3.0.
+See [Desktop overview](./desktop/overview.md) and [Keyboard shortcuts](./reference/keyboard-shortcuts.md).
 
 ## 5. Install when you are ready
 
-Open **Install UFLinux** on the live desktop or choose **Text-based Installer**
-(`T`) or **Serial Installer** (`I`) from the ISO boot menu. The graphical and terminal
-installers can erase the selected drive and create an XFS or F2FS root, or install
-to empty partitions you prepared. Review the selected drive before confirming.
-
-[Installation](./installing.md) covers both interfaces, the storage options, and
-the mounted-target command-line installer. You can also use a preinstalled
-[device image](./devices/index.md).
+Open **Install UFLinux** on the live desktop. The graphical installer can erase a drive
+and create an XFS root, or use prepared partitions. Review the selected drive before confirming.
+[Installation](./installing.md) covers the graphical and command-line installers. You can
+also use a preinstalled [device image](./devices/index.md).
 
 <UpstreamSource path="README.md" />

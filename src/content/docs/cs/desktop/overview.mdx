@@ -16,7 +16,7 @@ nebo napsána pro konkrétní úlohu. Nemá žádné závislosti GNOME nebo KDE.
 | Skladatel | [labwc](https://labwc.github.io/) |
 | Panel / hlavní panel | `uflinux-desktop`, rezidentní proces GTK4 napsaný pro UFLinux |
 | Nabídka Start | stejný proces `uflinux-desktop` |
-| Nastavení UI | `uflinux-settings`, obyčejný GTK4 |
+| Nastavení UI | `uflinux-settings`, GTK4 a libadwaita |
 | Služba relace | `uflinux-settingsd`, bezhlavý GLib/GIO |
 | Privilegovaný pomocník | `uflinux-settings-system`, kořen D-Bus + polkit |
 | Pozdravit | ReGreet s temným tématem adw-gtk3 |
@@ -28,11 +28,9 @@ nebo napsána pro konkrétní úlohu. Nemá žádné závislosti GNOME nebo KDE.
 | Moc | TLP, plus háček BusyBox `acpid` power-button |
 | Synchronizace času | Klient SNTP ConnMan |
 
-Nastavení a prostředí plochy jsou pracovní plochy Rust používající prostý GTK4 a uživatelské
-téma GTK. Ani jedno nezávisí na libadwaita, GNOME Settings nebo GNOME nastavení démona.
-Výjimkou jsou Soubory UFLinux: jsou aplikací libadwaita, takže libadwaita v systému je kvůli
-tomuto jednomu programu. Nabídka Start je zkompilována do binárního formátu `uflinux-desktop`,
-takže hlavní panel a nabídka jsou jeden proces.
+Nabídka Start a hlavní panel tvoří proces `uflinux-desktop`. Nastavení a Soubory UFLinux
+používají libadwaita. Mako zobrazuje oznámení nad hodinami, které otevírají kalendář
+a centrum oznámení.
 
 ## Spuštění relace
 
@@ -74,15 +72,13 @@ Nainstalovaný systém dostane meta balíček `uflinux-desktop` a do něj patř�
 - **GNOME Disks** a **File Roller** pro obrazy a archivy
 - **gpu-screen-recorder** jako backend snímků obrazovky a nahrávání obrazovky, s ovladačem
   VA-API Mesa, takže hardwarové kódování funguje
-- **Soubory UFLinux** (`uflinux-files`) z úložiště aplikací
+- **UFLinux Files**, **UFLinux Software**, **HardInfo2** a **Mission Center** z repozitáře aplikací
 - **BlueZ** pro Bluetooth a VPN démon ConnMan pro WireGuard tunely
 - zásobník **CUPS** a **SANE** pro tisk a skenování
 
-Prohlížečem je **Firefox ESR**, jediný prohlížeč, který Alpine vydává pro všechny architektury,
-na které UFLinux míří; předvolby Firefoxu pro desktop dodává balíček `uflinux-defaults`. Vlastní
-značková sestava desktopu, `uflinux-webbrowser`, má **uBlock Origin** zabalený u sebe a právě se
-přestavuje proti základně 3.25, proto v prvním 3.25 indexu aplikací není; až v něm bude, stane se
-znovu výchozím prohlížečem.
+Obrazy v0.3.0 obsahují **Firefox ESR** na všech čtyřech architekturách. Ve výchozím
+stavu není nainstalovaný blokátor reklam. Samostatný `uflinux-webbrowser` obsahuje vlastní
+uBlock Origin a je dostupný pouze pro x86_64 a aarch64.
 
 Tisk a skenování jsou **nainstalované, ale nečinné**: `cupsd` a `avahi-daemon` nejsou v žádném
 runlevelu a Dokumentový skener zůstává skrytý, dokud zásobník nezapne přepínač v
@@ -92,9 +88,7 @@ runlevelu a Dokumentový skener zůstává skrytý, dokud zásobník nezapne př
 zakázána**, takže na žádném portu nic neposlouchá, dokud ji nezapnete — viz [Vzdálená
 plocha](./remote-desktop.md).
 
-Úložiště aplikací nese víc, než je předinstalováno: patnáct aplikací `*craft` na produktivitu
-a média, Mission Center a HardInfo2 jsou ve stejném repozitáři jako Soubory, takže jsou na dosah
-`apk add` místo stahování a flatpak.
+Repozitář aplikací obsahuje kromě předinstalovaných programů také aplikace `*craft`.
 
 ## Paměť
 

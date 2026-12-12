@@ -14,17 +14,14 @@ enabled, so ordinary Alpine packages work as usual.
 
 ## Is this released?
 
-Pre-release. The baseline is version `0.1.0` on Alpine 3.25. Only the x86_64 ISO has been
-boot-tested; the six device images (`pc-f2fs`, `pc-xfs`, `qcs6490`, `rpi`, `spacemit-k1`,
-`vm`) are a preview. Read
-[Downloads and verification](./releases.md) before relying on it.
+UFLinux v0.3.0 is based on Alpine 3.25.0. ISO validation varies by architecture;
+QCS6490 and SpacemiT K1 device images are experimental. See
+[Downloads and verification](./releases.md) and [Architectures and boot](./architectures.md).
 
 ## Which root filesystems can I use?
 
-The graphical and terminal installers default to XFS and also offer F2FS. Both can erase
-a drive or use an empty root and a compatible boot partition you prepared. The separate
-`uflinux-install` command requires an existing XFS root. See [Installation](../installing.md)
-for the storage and firmware requirements.
+The v0.3.0 graphical installer offers an XFS root on an erased disk or prepared partitions.
+The command-line installer requires an existing XFS root. See [Installation](../installing.md).
 
 ## Why no NetworkManager?
 
@@ -62,9 +59,7 @@ a tmpfs root. Installed systems and device images additionally enable compressed
 ## Is GNOME or KDE required?
 
 Neither. The session is labwc, the `uflinux-desktop` taskbar shell, and UFLinux's own GTK4
-applications. Nothing pulls in a desktop environment. Settings and the desktop shell
-deliberately avoid libadwaita and follow your GTK theme instead; UFLinux Files is the one
-application that uses it.
+applications. Nothing pulls in a desktop environment. Settings and UFLinux Files use libadwaita; the desktop shell uses GTK4.
 
 ## Can I use my own panel configuration?
 
