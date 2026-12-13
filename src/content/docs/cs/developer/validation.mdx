@@ -60,7 +60,7 @@ in-repo `uflinux-desktop` a čísla jsou zachována tak, jak byla zaznamenána.
 
 ## Co testy skutečně ověřují
 
-- Skutečná bezhlavá správa výstupu labwc: test a aplikace, přesné režimy, odmítnutí
+- Skutečná bezhlavá správa výstupu Pila: test a aplikace, přesné režimy, odmítnutí
   last-display, termín 15-second, vrácení caller-loss, dílčí škálování, rotace, hotplug a
   saved-layout záložní.
 - Předplatné PipeWire přes výstupy, výchozí nastavení, hlasitost, ztlumení, nahrávání a
@@ -124,17 +124,7 @@ ploše, restart poskytovatele a výsledky aplikací, souborů a složek v Start;
 ověřuje převzetí nativního rendereru; a `UFLINUX_TEST_ICON_MEMORY` v kombinaci s integračním
 testem zkontroluje rozpočet 12 MiB rezidentního shellu na 200 ikon bez požadavků na miniatury.
 
-Zabalená relace dodává rozvržení ovládání oken, které poskytuje každé aplikaci všechna tři
-tlačítka. Přepsání gschema `button-layout` plus odpovídající `gtk-decoration-layout` v systému
-`settings.ini` pokrývá dekorace client-side a `<theme><titlebar><layout>` v `labwc-rc.xml`
-pokrývá dekorace server-side. Tento soubor nastavení je nainstalován dvakrát, pod
-`/etc/xdg/gtk-{3,4}.0` a `/etc/gtk-{3,4}.0`: sada nástrojů čte kopii sysconfdir bezpodmínečně,
-zatímco kopie XDG je nalezena pouze tehdy, když `XDG_CONFIG_DIRS` stále ukazuje na `/etc/xdg`;
-pokud se nic nevyřeší, GTK se vrátí ke svému built-in `menu:close` a aplikace zobrazí pouze
-tlačítko pro zavření. per-user `~/.config/gtk-{3,4}.0/settings.ini` vždy vyhraje a aplikace,
-která si nastaví vlastní rozvržení dekorace, toto nastavení ignoruje. Všimněte si, že labwc
-pojmenovává tlačítka `iconify` a `max`, kde GTK používá `minimize` a `maximize`. Toto je
-konfigurace, ne chování prototypu, a bezhlavý postroj je nevyužívá.
+Ověřte pořadí tlačítek oken v GTK i v dekoracích Pila. Pro Pila platí volba `button-layout` v `/etc/xdg/pila/uflinux.toml`.
 
 Tyto údaje pocházejí z jednoho prostředí headless-pixman na jednom jádře a jsou schválením
 vydání **ne**. Kolektor neměří latenci interaktivních snímků, widget nebo nárůst předplatného
@@ -156,9 +146,7 @@ QEMU a bezhlavé testy stanoví chování softwaru. Nemohou nastavit aktivaci pa
 spolehlivost I2C, chování firmwaru notebooku nebo fyzické obnovení. Postup je spustit z
 nainstalovaného desktopu UFLinux na každém referenčním zařízení:
 
-- **Grafika** — zkontrolujte renderer v Displays and About, aktuální GPU a ovladač, normální
-  spuštění a odhlášení, podporované Vulkan a OpenGL plus záložní software. Nakonfigurovaný
-  renderer není důkazem hardwarové akcelerace.
+- **Grafika** — zkontrolujte OpenGL ES v Nastavení, přihlášení a odhlášení.
 - **Snímek obrazovky** — zaznamenejte plochu na desku, jejíž kodérem je zařízení Qualcomm
   Iris/Venus V4L2 (například Arrow Dragon Q6A) a zkontrolujte výsledek, zda na pravém a
   spodním okraji nejsou artefakty výplně. Záchytná vyrovnávací paměť je tam zarovnána na 128 x
@@ -168,8 +156,7 @@ nainstalovaného desktopu UFLinux na každém referenčním zařízení:
   připojte, abyste potvrdili, že se použitelný displej obnoví a vrátí se uložené rozvržení.
 - **VRR** — ověřte pomocí indikátoru obnovení na panelu nebo pohybujícího se testovacího
   vzoru. Samotná podpora protokolu není fyzickým průchodem VRR.
-- **HDR** — použijte globální volbu HDR labwc s kompatibilním hardwarem Vulkan a zaznamenejte
-  pozorování. Aplikace si nenárokuje hlásit aktivaci per-monitor.
+- **HDR** — ověřte, že ovládací prvek není dostupný.
 - **Jas** — otestujte vnitřní podsvícení v Nastavení a plovoucí nabídce a poté pomocí
   hardwarového klíče; test monitor-specific DDC/CI, během požadavku se odpojte a znovu
   připojte. Fyzické změny monitor-button vyžadují opětovné naskenování.

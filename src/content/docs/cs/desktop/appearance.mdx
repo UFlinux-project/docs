@@ -15,11 +15,11 @@ UFLinux](https://github.com/UFlinux-project/main): Papirus a GNOME *Tmavý bře�
 | ikony | Papirus-Dark | Alpine podepsal `papirus-icon-theme` |
 | Ukazatel | `simp1e-cursors-adw-dark` | `simp1e-cursors`, postavený z připojeného upstream zdroje |
 | GTK3 a GTK4 | `adw-gtk3-dark` | Alpine podepsal `adw-gtk3` |
-| Okenní dekorace | `labAdwaita-dark` | labwc |
+| Okenní dekorace | GTK3 | Pila |
 | Tapeta | Tmavý břečťan | GNOME 3.38 umělecké dílo |
 | Záložní ikony | Adwaita | alpský |
 
-GTK3, GTK4, labwc, ReGreet a Mako všechny vyberou Papirus-Dark; prostředí plochy přebírá ikony
+GTK3, GTK4, ReGreet a Mako všechny vyberou Papirus-Dark; prostředí plochy přebírá ikony
 aplikací z nakonfigurovaného motivu ikon GTK.
 
 Ukazatel používá tmavé schéma Adwaita motivu `simp1e-cursors`, vytvořené z připojeného zdroje
@@ -28,8 +28,7 @@ oříznutou kopií Alpine `testing/simp1e-cursors`: balíček není v hlavním a
 repozitáři připnutého vydání a 49 dílčích balíčků schématu Alpine by bylo plýtváním místem.
 Varianta se dodává jako vlastní balíček `simp1e-cursors-adw-dark`, který závisí na základním
 balíčku `simp1e-cursors`, takže výběr varianty také vytáhne schéma, které rozšiřuje. GTK a
-GSettings to vyberou z drop-ins níže, ReGreet z možnosti `cursor_theme_name` a labwc – který
-nemá možnost kurzoru v `rc.xml` – z `XCURSOR_THEME` v `/etc/xdg/labwc/environment`.
+GTK a GSettings používají systémové nastavení a ReGreet volbu `cursor_theme_name`. Pila používá sekci `[cursor]` v souboru `/etc/xdg/pila/uflinux.toml`.
 
 Není nastaveno žádné globální přepsání `GTK_THEME`, takže přednost mohou mít osobní témata a
 preference usnadnění.
@@ -37,7 +36,7 @@ preference usnadnění.
 ## Změna motivu
 
 V **Nastavení → Vzhled** si můžete prohlédnout tmavý a světlý režim s tapetou nebo jednobarevným
-pozadím. Výchozí motiv GTK, dekorace labwc a hlavní panel se řídí vybraným režimem.
+pozadím. Výchozí motiv GTK, dekorace Pila a hlavní panel se řídí vybraným režimem.
 Pozadí nastavené pro konkrétní displej má přednost před společným pozadím.
 
 Výběr tapety začíná v přibalené kolekci a **Obnovit výchozí
@@ -50,14 +49,7 @@ Osobní preference vždy vítězí nad výchozím nastavením balíčku:
   `settings.ini`; přepsání sbaleného schématu je to, co udržuje motiv, ikony, kurzor a písmo
   konzistentní a vybírá tmavé barevné schéma. Vaše vlastní předvolby GSettings pro GTK3 a vaše
   osobní `settings.ini` pro GTK4 mají stále přednost.
-- Dekorace a menu labwc pocházejí z `labAdwaita-dark`. Pomocník relace přečte pojmenované
-  barvy záhlaví vybraného motivu GTK3 jednou při spuštění a použije je na labwc, tedy **změny
-  motivu se projeví při příštím přihlášení**.
-
-Chcete-li převzít ruční ovládání dekorací labwc, upravte první řádek
-`~/.config/labwc/themerc-override` (nebo svůj vlastní `rc.xml`) — osobní soubor zůstane pod
-kontrolou. Motivy bez jednoduchých pojmenovaných barev záhlaví a aplikace GTK4 s vlastním
-přepsáním motivu mohou stále vypadat jinak.
+- Barvy záhlaví oken sledují motiv GTK3. Vlastní barvy nastavte v souboru `~/.config/pila/config.toml`.
 
 ## Tapety
 

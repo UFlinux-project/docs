@@ -200,7 +200,7 @@ log-level defaults from being edited out of existence by hand.
 
 Display settings use the compositor's output-management protocol for advertised
 resolution and refresh modes, fractional scale, transforms, placement and enablement.
-labwc tests a configuration before applying it: the session service requires confirmation
+Pila tests a configuration before applying it: the session service requires confirmation
 within 15 seconds and restores the previous layout on timeout, caller loss, or output
 loss. Disabling the final display is rejected.
 
@@ -208,9 +208,7 @@ Confirmed layouts are saved by display identity and restored at login and on hot
 Missing outputs, duplicate identities, unavailable modes and invalid saved layouts recover
 to a usable preferred-mode display.
 
-Two honest limitations: VRR controls need protocol support *and* compatible hardware, and
-HDR is labwc's global "use HDR where supported" request rather than a per-monitor
-activation report. Mirroring is not simulated by overlapping displays.
+VRR requires protocol and hardware support. Pila 0.15 supports SDR only. HDR and mirroring controls are unavailable.
 
 Backlight values and device hotplug refresh through filtered eudev events. DDC/CI brightness
 uses bounded asynchronous `ddcutil` operations against a connected DRM/EDID identity;
@@ -246,7 +244,7 @@ what that device requires and what keeps recording edges clean at any resolution
 The Remote Desktop page administers `uflinux-rds`, the IronRDP-based server that ships
 **disabled**. It turns the service on and off, sets the native RDP port and the web-client
 port, restricts logins to a user or group list, and caps concurrent sessions. Each connected
-user gets a private headless `labwc` session — its own compositor, session bus and autostart —
+user gets a private headless `pila` session — its own compositor, session bus and autostart —
 so the machine behaves like a terminal server rather than sharing one desktop. The codec
 section chooses H.264 (`auto`, `force`, `software` or `off`), RemoteFX, and the frame-rate cap;
 `auto` prefers the out-of-process `ffmpeg -c:v h264_vaapi` encoder, which needs the optional
@@ -342,7 +340,7 @@ commands, no arbitrary paths. Wheel administrators authenticate with their own p
 root stays locked. Authorization without an active local session can be denied — use
 `doas` on the console in that case.
 
-User preferences live under `~/.config/uflinux` plus your personal labwc, GTK and XDG
+User preferences live under `~/.config/uflinux` plus your personal Pila, GTK and XDG
 files. Package upgrades preserve them.
 
 <UpstreamSource path="docs/settings.md" />

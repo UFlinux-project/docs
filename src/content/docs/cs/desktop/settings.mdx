@@ -198,7 +198,7 @@ ruční úpravou zcela odstranit.
 ## Obrazovky
 
 Nastavení zobrazení používá protokol output-management sazbu pro inzerované rozlišení a režimy
-obnovy, zlomkové měřítko, transformace, umístění a povolení. labwc testuje konfiguraci před
+obnovy, zlomkové měřítko, transformace, umístění a povolení. Pila testuje konfiguraci před
 jejím použitím: služba relace vyžaduje potvrzení do 15 sekund a obnoví předchozí rozložení při
 vypršení časového limitu, ztrátě volajícího nebo ztrátě výstupu. Deaktivace konečného
 zobrazení je odmítnuta.
@@ -207,9 +207,7 @@ Potvrzené rozvržení jsou uloženy podle identity displeje a obnoveny při př
 hotplug. Chybějící výstupy, duplicitní identity, nedostupné režimy a neplatná uložená
 rozvržení se obnoví na použitelný displej preferred-mode.
 
-Dvě poctivá omezení: Ovládací prvky VRR potřebují podporu protokolu *a* kompatibilní hardware
-a HDR je globální požadavek labwc „použij HDR tam, kde je podporován“, spíše než zpráva o
-aktivaci per-monitor. Zrcadlení není simulováno překrývajícími se displeji.
+VRR vyžaduje podporu protokolu i monitoru. Pila 0.15 podporuje jen SDR. Volby HDR a zrcadlení jsou nedostupné.
 
 Hodnoty podsvícení a aktualizace zařízení hotplug prostřednictvím filtrovaných událostí eudev.
 Jas DDC/CI používá ohraničené asynchronní operace `ddcutil` proti připojené identitě DRM/EDID;
@@ -245,7 +243,7 @@ toto zařízení vyžaduje a co udržuje okraje záznamu čisté při jakémkoli
 Stránka Vzdálená plocha spravuje `uflinux-rds`, server IronRDP-based, který dodává
 **zakázáno**. Zapíná a vypíná službu, nastavuje nativní port RDP a port web-client, omezuje
 přihlášení na seznam uživatelů nebo skupin a omezuje souběžné relace. Každý připojený uživatel
-získá soukromou bezhlavou relaci `labwc` — vlastní kompozitor, relační sběrnici a autostart —
+získá soukromou bezhlavou relaci `pila` — vlastní kompozitor, relační sběrnici a autostart —
 takže se stroj chová jako terminálový server, nikoli sdílení jedné plochy. Sekce kodeků vybírá
 H.264 (`auto`, `force`, `software` nebo `off`), RemoteFX a strop snímkové frekvence; `auto`
 preferuje kodér out-of-process `ffmpeg -c:v h264_vaapi`,
@@ -335,7 +333,7 @@ ovladače NVIDIA (`nvidia`). Žádné příkazy shellu, žádné libovolné cest
 ověřují vlastním heslem; root zůstane uzamčen. Autorizaci bez
 aktivní lokální relace lze odepřít — v takovém případě použijte `doas` na konzole.
 
-Uživatelské předvolby žijí pod `~/.config/uflinux` plus vaše osobní soubory labwc, GTK a XDG.
+Uživatelské předvolby žijí pod `~/.config/uflinux` plus vaše osobní soubory Pila, GTK a XDG.
 Upgrady balíčků je zachovají.
 
 <UpstreamSource path="docs/settings.md" />

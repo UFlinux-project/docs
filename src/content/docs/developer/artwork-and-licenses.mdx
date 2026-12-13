@@ -26,7 +26,7 @@ The GNOME archive is verified against GNOME's published checksum file as well, a
 package builder retains the archive with other rebuild inputs and verifies it during
 extraction. No wallpaper is fetched at login.
 
-GTK3, GTK4, labwc, ReGreet and Mako select **Papirus-Dark**; Adwaita stays available for
+GTK3, GTK4, ReGreet and Mako select **Papirus-Dark**; Adwaita stays available for
 fallback icons, and personal preferences override the packaged defaults. The pointer uses the
 Adwaita dark scheme of the `simp1e-cursors` theme, which ships as its own
 `simp1e-cursors-adw-dark` package depending on the base `simp1e-cursors` package, so selecting
@@ -34,8 +34,7 @@ the variant pulls the scheme it extends. Only the base theme and that variant ar
 the recipe is a trimmed copy of Alpine's `testing/simp1e-cursors`, because the package is not in
 the pinned release's main and community repositories and Alpine's 49 scheme subpackages would be
 wasted space. GTK and GSettings pick the theme up from packaged drop-ins, ReGreet from its
-`cursor_theme_name` option, and labwc — which has no cursor option in `rc.xml` — from
-`XCURSOR_THEME` in `/etc/xdg/labwc/environment`.
+`cursor_theme_name` option. Pila uses the `[cursor]` section of `/etc/xdg/pila/uflinux.toml`.
 
 The simplified leaf logo is copied unchanged from the
 [UFLinux website](https://uflinux.org/assets/logo.svg) as of 17 November 2026. It appears on the

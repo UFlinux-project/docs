@@ -26,7 +26,7 @@ Archiv GNOME je také ověřen proti publikovanému souboru kontrolního součtu
 balíčků archiv uchovává s dalšími vstupy pro obnovu a ověřuje jej během extrakce. Při
 přihlášení se nenačte žádná tapeta.
 
-GTK3, GTK4, labwc, ReGreet a Mako vyberte **Papirus-Dark**; Adwaita zůstává k dispozici pro
+GTK3, GTK4, ReGreet a Mako vyberte **Papirus-Dark**; Adwaita zůstává k dispozici pro
 záložní ikony a osobní preference přepíší sbalené výchozí hodnoty. Ukazatel používá tmavé
 schéma Adwaita motivu `simp1e-cursors`, které se dodává jako vlastní balíček
 `simp1e-cursors-adw-dark` v závislosti na základním balíčku `simp1e-cursors`, takže výběr
@@ -34,8 +34,7 @@ varianty natáhne schéma, které rozšiřuje. Sestavuje se pouze základní mot
 Recept vychází ze zjednodušené verze balíčku Alpine `testing/simp1e-cursors`. Balíček
 chybí v repozitářích main a community pro připnuté vydání a dalších 49 podbalíčků
 s alternativními schématy by zbytečně zabíralo místo. GTK a GSettings vybírají motiv ze zabaleného drop-ins, ReGreet z jeho
-možnosti `cursor_theme_name` a labwc – který nemá možnost kurzoru v `rc.xml` – z
-`XCURSOR_THEME` v `/etc/xdg/labwc/environment`.
+možnosti `cursor_theme_name`. Pila používá sekci `[cursor]` v souboru `/etc/xdg/pila/uflinux.toml`.
 
 Zjednodušené logo listu je zkopírováno beze změny z [Web
 UFLinux](https://uflinux.org/assets/logo.svg) od 17. listopadu 2026. Zobrazuje se na tlačítku

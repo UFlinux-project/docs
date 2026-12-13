@@ -54,7 +54,7 @@ instead of an ISO — see [Device images](../devices/index.md).
 
 `config/sources.lock.json` pins minirootfs hashes, commit archive hashes for the vendored
 sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the
-labwc themes and ReGreet), feature choices, and the default source epoch. Downloaded files are
+Pila and ReGreet), feature choices, and the default source epoch. Downloaded files are
 re-checked on every reuse.
 
 The `apps` section pins the apps repository URL, indexed architectures and hashes of the
@@ -132,8 +132,8 @@ clean-rebuild report first. Parallel builds retain build APKs, Cargo inputs and 
 separately under `out/inputs/ARCH/ORIGIN`, with the origin in the release asset name;
 sequential builds keep the original four-archive format.
 
-GitHub schedules eight independent package jobs for x86_64 and seven for each other
-architecture. Full-matrix runs schedule 29 jobs, up to eight concurrently. Each job
+GitHub schedules nine independent package jobs for x86_64 and eight for each other
+architecture. Full-matrix runs schedule 33 jobs, up to eight concurrently. Each job
 uses its own VM, development signing key and cache. An unchanged origin can reuse
 its exact published package set.
 
@@ -165,7 +165,7 @@ debug-info level, and Alpine still splits any available debug symbols into the d
 There is no `target-cpu=native` or host instruction-set tuning.
 
 On release tags, native x86_64 and aarch64 Settings builds use `opt-level=3`, fat LTO,
-PGO and BOLT. The training workloads use a private D-Bus session and headless labwc
+PGO and BOLT. The training workloads use a private D-Bus session and headless Pila
 and run again against the final executables. To run the same package build locally,
 pass `--settings-pgo` with `--stage packages --package uflinux-settings` on a matching
 native host. The clean rebuild replays the archived `settings-pgo-profiles.tar.gz`.
@@ -219,3 +219,9 @@ preparation removes only project-crate compiler artifacts, so normalised source 
 not stale the Cargo fingerprint and dependency caches survive.
 
 <UpstreamSource path="docs/building.md" />
+
+## Building Pila
+
+The `pila` package uses optimization level 3, full LTO, PGO and LLVM BOLT on
+x86_64 and aarch64. The training session runs on two private virtual outputs.
+The ppc64le and riscv64 builds use ThinLTO.

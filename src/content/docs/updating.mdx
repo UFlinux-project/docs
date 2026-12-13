@@ -77,7 +77,7 @@ entries cannot act on. A reinstall writes entries that boot straight through.
 | Location | Contents |
 | --- | --- |
 | `/etc/xdg` | Packaged desktop defaults |
-| `~/.config/labwc/` | Personal compositor overrides |
+| `~/.config/pila/config.toml` | Personal compositor overrides |
 | `~/.config/uflinux/` | UFLinux Settings, taskbar and Start menu preferences |
 | `/etc/uflinux/boot.conf` | Boot policy the boot entries are written from: CPU vulnerability workarounds, and whether the boot menu is shown |
 | `/etc/uflinux/rds.json` | Remote Desktop Services configuration |
@@ -112,3 +112,10 @@ algorithm. The apps repository is signed by a separate key, `uflinux3.ec384.pub`
 maintain your own fork, see [Maintenance](./developer/maintenance.md#signing-keys).
 
 <UpstreamSource path="docs/installing.md" />
+
+## Moving from labwc to Pila
+
+On first login the session copies supported shortcuts, window rules and keyboard
+settings to `~/.config/pila/uflinux-migrated.toml`. It preserves the originals.
+Review imported and skipped entries in `~/.local/state/uflinux/pila-migration.txt`.
+Personal settings in `~/.config/pila/config.toml` take precedence.

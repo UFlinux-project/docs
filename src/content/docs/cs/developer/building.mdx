@@ -53,7 +53,7 @@ ISO – viz [Obrazy zařízení](../devices/index.md).
 
 Soubor `config/sources.lock.json` připíná kontrolní součty minirootfs a archivů revizí
 převzatých zdrojů (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder,
-motivy labwc a ReGreet). Určuje také volby funkcí a výchozí časové razítko
+Pila a ReGreet). Určuje také volby funkcí a výchozí časové razítko
 zdrojů. Stažené soubory se kontrolují při každém opětovném použití.
 
 Sekce `apps` připíná adresu repozitáře aplikací, indexované architektury a kontrolní
@@ -130,8 +130,8 @@ nejprve svůj report clean-rebuild. Paralelní sestavení uchovávají soubory A
 vstupy nákladu a zdroje samostatně pod `out/inputs/ARCH/ORIGIN`, s původem v názvu aktiva
 vydání; sekvenční sestavení zachovávají původní formát four-archive.
 
-GitHub plánuje osm samostatných úloh pro x86_64 a sedm pro každou další architekturu.
-Celá matice má 29 úloh, z nichž nejvýše osm běží současně. Každá úloha má vlastní VM,
+GitHub plánuje devět samostatných úloh pro x86_64 a osm pro každou další architekturu.
+Celá matice má 33 úloh, z nichž nejvýše osm běží současně. Každá úloha má vlastní VM,
 vývojový podpisový klíč a mezipaměť. Beze změn lze převzít přesnou sadu již vydaných
 balíčků daného zdroje.
 
@@ -165,7 +165,7 @@ instruction-set.
 
 Při sestavování označených vydání se Nastavení na nativních strojích x86_64 a aarch64
 kompilují s `opt-level=3`, plným LTO, PGO a BOLT. Profily vznikají v soukromé relaci
-D-Bus a v labwc bez grafického výstupu. Stejné scénáře ověřují výsledné binární soubory.
+D-Bus a v Pila bez grafického výstupu. Stejné scénáře ověřují výsledné binární soubory.
 Pro místní sestavení na odpovídající architektuře přidejte `--settings-pgo` k příkazu
 s `--stage packages --package uflinux-settings`. Čisté sestavení profily znovu načte
 z archivu `settings-pgo-profiles.tar.gz`.
@@ -219,3 +219,9 @@ sestavení odstraňuje pouze artefakty kompilátoru project-crate, takže normal
 razítka zdroje neznečišťují otisk prstu Cargo a mezipaměti závislostí přežívají.
 
 <UpstreamSource path="docs/building.md" />
+
+## Sestavení kompozitoru Pila
+
+Balíček `pila` používá na x86_64 a aarch64 optimalizaci na úrovni 3, úplné LTO,
+PGO a LLVM BOLT. Trénink probíhá v samostatné relaci se dvěma virtuálními
+výstupy. Na ppc64le a riscv64 používá sestavení ThinLTO.

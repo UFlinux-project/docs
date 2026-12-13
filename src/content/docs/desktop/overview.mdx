@@ -1,6 +1,6 @@
 ---
 title: Desktop overview
-description: What the UFLinux session is made of — labwc, the uflinux-desktop shell, the session service, and the applications that ship.
+description: What the UFLinux session is made of — Pila, the uflinux-desktop shell, the session service, and the applications that ship.
 source: README.md
 ---
 
@@ -13,7 +13,7 @@ each chosen or written for a specific job. It has no GNOME or KDE dependencies.
 
 | Layer | Component |
 | --- | --- |
-| Compositor | [labwc](https://labwc.github.io/) |
+| Compositor | [Pila](https://github.com/igalmarino/pila) |
 | Panel / taskbar | `uflinux-desktop`, a resident GTK4 process written for UFLinux |
 | Start menu | the same `uflinux-desktop` process |
 | Settings UI | `uflinux-settings`, GTK4 and libadwaita |
@@ -44,25 +44,22 @@ upgrades.
 The greeter is ReGreet, running inside `cage` — a single-window compositor used only for the
 login screen, not for the desktop. Signing in runs `/usr/bin/uflinux-session`, which sets the
 session environment, opens a private D-Bus session bus and hands over to
-`/usr/libexec/uflinux-compositor`; there is no session selector, `uflinux.desktop` is the only
-entry. The compositor then starts `labwc`, whose autostart hook runs
-`/usr/libexec/uflinux-autostart`: PipeWire and WirePlumber, the theme and printing sync
-helpers, Mako, `uflinux-settingsd`, and `uflinux-desktop --supervise`,
-which keeps the resident shell running. The Start menu is compiled in but starts hidden, with
+`/usr/libexec/uflinux-compositor`. This launcher checks the configuration and starts
+Pila. Pila runs `/usr/libexec/uflinux-autostart`, which starts the audio services,
+the printing helper and `uflinux-desktop --supervise`. The supervisor keeps the
+shell and its session services running. The Start menu is compiled in but starts hidden, with
 its widgets, layout and application catalog already prepared, so opening it is fast. The live
 image skips the greeter and signs the `live` user in the same way.
 
 ## Renderer selection
 
-The session wrapper probes hardware Vulkan, then hardware OpenGL, then pixman. It skips
-Vulkan on Sandy Bridge, Ivy Bridge and Bay Trail Intel graphics, where Vulkan support is
-incomplete, and it skips software Vulkan entirely. Explicit renderer overrides are
-respected, and startup fallback attempts are limited.
+Pila uses DRM/KMS for the local desktop. On supported GPUs, Mesa Zink runs
+its OpenGL ES renderer over Vulkan. Direct OpenGL ES is the fallback. Animations, shadows,
+blur and tearing are off by default. Pila 0.15 supports SDR output.
+Touchscreens and drawing tablets are unsupported in this version.
 
-A normal logout — or a crash after the desktop has started — does **not** restart the
-session with a different renderer. On software rendering, GTK uses Cairo unless you
-override it, and the quick-settings cards drop their blurred shadow to reduce
-software-rendering allocations.
+In RDP sessions, log out to end the session. Pila blocks input from the virtual
+keyboard on a locked screen, so Lock is unavailable over RDP.
 
 ## Installed applications
 

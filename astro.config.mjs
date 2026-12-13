@@ -40,7 +40,7 @@ export default defineConfig({
 				cs: 'Dokumentace UFLinux',
 			},
 			description:
-				'Official documentation for UFLinux: a minimal Alpine Linux desktop with labwc.',
+				'Official documentation for UFLinux: a minimal Alpine Linux desktop with Pila.',
 			defaultLocale: 'root',
 			locales: {
 				root: { label: 'English', lang: 'en' },

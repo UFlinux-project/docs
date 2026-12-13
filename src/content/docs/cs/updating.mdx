@@ -76,7 +76,7 @@ vykonat. Nová instalace už napíše položky, které startují rovnou.
 | Umístění | Obsah |
 | --- | --- |
 | `/etc/xdg` | Výchozí nastavení zabalené plochy |
-| `~/.config/labwc/` | Osobní přepisy kompozitoru |
+| `~/.config/pila/config.toml` | Osobní přepisy kompozitoru |
 | `~/.config/uflinux/` | UFLinux Nastavení, hlavní panel a předvolby nabídky Start |
 | `/etc/uflinux/boot.conf` | Politika startu, ze které se zapisují položky menu: workarounds na zranitelnosti CPU a zda se boot menu zobrazuje |
 | `/etc/uflinux/rds.json` | Konfigurace Remote Desktop Services |
@@ -110,3 +110,11 @@ podepsáno samostatným klíčem `uflinux3.ec384.pub`. Pokud si udržujete vlast
 [Údržba](./developer/maintenance.md#podpisové-klíče).
 
 <UpstreamSource path="docs/installing.md" />
+
+## Přechod z labwc na Pila
+
+Při prvním přihlášení se podporované klávesové zkratky, pravidla oken a rozložení
+klávesnice zkopírují do `~/.config/pila/uflinux-migrated.toml`. Původní soubory
+zůstanou zachované. Přehled přenesených a vynechaných položek najdete v
+`~/.local/state/uflinux/pila-migration.txt`. Osobní nastavení patří do
+`~/.config/pila/config.toml` a má přednost.

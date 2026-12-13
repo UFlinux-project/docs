@@ -1,6 +1,6 @@
 ---
 title: "Přehled pracovního prostředí"
-description: "Součásti relace UFLinuxu, od kompozitoru labwc a prostředí uflinux-desktop po služby a dodávané aplikace."
+description: "Součásti relace UFLinuxu, od kompozitoru Pila a prostředí uflinux-desktop po služby a dodávané aplikace."
 source: README.md
 ---
 
@@ -13,7 +13,7 @@ nebo napsána pro konkrétní úlohu. Nemá žádné závislosti GNOME nebo KDE.
 
 | Vrstva | Komponenta |
 | --- | --- |
-| Skladatel | [labwc](https://labwc.github.io/) |
+| Kompozitor | [Pila](https://github.com/igalmarino/pila) |
 | Panel / hlavní panel | `uflinux-desktop`, rezidentní proces GTK4 napsaný pro UFLinux |
 | Nabídka Start | stejný proces `uflinux-desktop` |
 | Nastavení UI | `uflinux-settings`, GTK4 a libadwaita |
@@ -42,24 +42,23 @@ změna se projeví při příštím spuštění a přežije upgrady.
 Přihlašovací obrazovkou je ReGreet, běžící uvnitř `cage` — jednodoknový kompozitor použitý jen
 na přihlašovací obrazovku, ne na plochu. Přihlášení spustí `/usr/bin/uflinux-session`, který
 nastaví prostředí relace, otevře soukromou relační sběrnici D-Bus a předá řízení
-`/usr/libexec/uflinux-compositor`; selektor relace neexistuje, `uflinux.desktop` je jediná
-položka. Kompozitor pak spustí `labwc` a jeho autostart spustí `/usr/libexec/uflinux-autostart`:
-PipeWire a WirePlumber, pomocníky pro synchronizaci motivu a tisku, Mako, službu relace
-`uflinux-settingsd` a `uflinux-desktop --supervise`, která udržuje rezidentní prostředí
-spuštěné. Nabídka Start je zkompilována, ale začíná skrytě, s již připravenými widgety,
+`/usr/libexec/uflinux-compositor`. Tento skript ověří konfiguraci a spustí
+kompozitor Pila. Ten pomocí skriptu `/usr/libexec/uflinux-autostart` spustí zvukové
+služby, pomocný program pro tisk a `uflinux-desktop --supervise`, který dohlíží
+na běh prostředí a služeb relace. Nabídka Start je zkompilována, ale začíná skrytě, s již připravenými widgety,
 rozložením a katalogem aplikací, takže její otevření je rychlé. Živý obraz přihlašovací
 obrazovku přeskočí a přihlásí uživatele `live` stejným způsobem.
 
 ## Výběr vykreslovacího modulu
 
-Obal relace testuje hardware Vulkan, poté hardware OpenGL a poté pixman. Přeskočí Vulkan na
-grafice Sandy Bridge, Ivy Bridge a Bay Trail Intel, kde je podpora Vulkan neúplná, a zcela
-vynechá software Vulkan. Explicitní přepsání vykreslovacího modulu jsou respektována a pokusy
-o záložní spuštění jsou omezeny.
+Pila používá pro místní relaci DRM/KMS. Na podporovaných grafických kartách
+překládá Mesa Zink volání OpenGL ES do Vulkanu. Pokud to není možné,
+použije se přímo OpenGL ES. Animace, stíny, rozostření a
+trhání obrazu jsou ve výchozím nastavení vypnuté. Relace podporuje SDR.
+Dotykové obrazovky a grafické tablety zatím Pila 0.15 nepodporuje.
 
-Normální odhlášení – nebo pád po spuštění plochy – **ne** restartuje relaci s jiným
-rendererem. Při softwarovém vykreslování používá GTK Cairo, pokud jej nepřepíšete, a karty
-quick-settings pustí svůj rozmazaný stín, aby se snížilo přidělení software-rendering.
+Relaci RDP ukončíte odhlášením. Pila na zamčené obrazovce blokuje vstup
+z virtuální klávesnice, proto není zamykání přes RDP dostupné.
 
 ## Nainstalované aplikace
 
