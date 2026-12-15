@@ -6,9 +6,8 @@ source: docs/settings.md
 
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
-UFLinux Settings je aplikace GTK4 pokrývající systémové ovládací prvky, které potřebuje relace
-plochy. Je napsán v Rustu s prostým GTK4 a application-local CSS, používá vaše téma GTK a
-závisí **ne** na libadwaita, GNOME Settings nebo GNOME nastavovacím démonu.
+Okno Nastavení UFLinuxu používá GTK4 a libadwaita. Logiku stránek sdílí s
+rychlými panely, které v prostředí plochy používají přímo GTK4.
 
 Klávesy `Super` + `I` otevřou Nastavení. V úzkém okně se postranní panel sbalí.
 Tlačítko Zpět vrátí z podrobností na předchozí obrazovku nebo zobrazí postranní panel.
@@ -20,8 +19,8 @@ a klávesou **Enter** otevřete stránku se zvýrazněným ovládacím prvkem. N
 dotaz vymaže. Psaní nemění otevřenou stránku ani rozpracované úpravy. Některé výsledky
 vyžadují příslušný hardware nebo spuštěnou službu.
 
-Stránka Síť obsahuje Wi-Fi, Ethernet a VPN. S kompatibilním hardwarem má Bluetooth
-vlastní stránku i rychlý panel. Stránka Zvuk odděluje výstup a vstup.
+Na stránce [Jazyk a oblast](./language-and-region.md) lze změnit jazyk prostředí,
+regionální formáty a rozložení klávesnice.
 
 ## Panely a příkazová řádka
 
@@ -32,6 +31,7 @@ Hlavní panel nakreslí plovoucí nabídku na monitor, který ji vlastní.
 ```sh
 uflinux-settings --page network        # full window on one page
 uflinux-settings --panel network --output DP-1
+uflinux-settings --panel bluetooth --output DP-1
 uflinux-settings --panel sound --output DP-1
 uflinux-settings --panel power --output DP-1
 uflinux-settingsctl status
@@ -41,8 +41,8 @@ uflinux-settingsctl brightness 5
 uflinux-settingsctl mute
 uflinux-settingsctl power-profile balanced
 uflinux-settingsctl mitigations status   # nebo: on | off
-uflinux-settingsctl network on | off
-uflinux-settingsctl wifi on | off
+uflinux-settingsctl network on
+uflinux-settingsctl wifi off
 uflinux-settingsctl scan
 uflinux-settingsctl system-request < request.json
 ```
@@ -50,9 +50,19 @@ uflinux-settingsctl system-request < request.json
 `--quick-settings` je alias pro síťový panel. GUI znovu použije svůj proces a ukončí se po
 zavření posledního okna – žádné procesy shellu nevyžadují dotaz na stav.
 
-Ovládací prvky pro hardware, který nemáte, jsou skryty, nikoli zobrazeny jako nedostupné.
-Pomocí šipky vedle posuvníku hlasitosti vstupu nebo výstupu vyberte, které zvukové zařízení
-ovládá. Každý panel odkazuje na celou stránku pro pokročilé možnosti.
+Ozubené kolo otevře odpovídající stránku v Nastavení. Krátké seznamy se vejdou
+do panelu, delší lze posouvat. Při přepínání karet se velikost panelu nemění.
+
+- **Síť** zobrazuje karty Wi-Fi, Ethernet a VPN podle dostupných typů připojení.
+  Přepínač na kartě Wi-Fi ovládá Wi-Fi. Vyhledávání obnoví seznam sítí a další
+  možnosti umožní připojení ke skrytým a podnikovým sítím.
+- **Bluetooth** má přepínač u názvu panelu. Volba pro přidání zařízení spustí
+  vyhledávání. V dalších možnostech lze přijímat soubory.
+- **Zvuk** má karty Výstup a Vstup. Kliknutím na název změníte výchozí zařízení,
+  ikonou reproduktoru nebo mikrofonu ztlumíte zařízení či aplikaci.
+- **Napájení** ukazuje stav baterie a jas ovladatelných displejů. Pokud jsou
+  dostupné režimy napájení, list znamená úsporu, váhy vyvážený režim a
+  rychloměr výkon.
 
 ## Síť
 
@@ -72,7 +82,7 @@ očekávanou doménu serveru a odpovídající identitu/heslo nebo klientský ce
 Ověřování probíhá v chráněném profilu iwd, zatímco ConnMan zůstává řadičem připojení. Profily
 a importované certifikáty jsou machine-wide a root-readable; tajemství jsou držena mimo
 sdílené snímky a předvolby. Zapomenutím připojení se odstraní soubory jeho certifikátů.
-UFLinux opravuje balíček ConnMan 2.0-r4 od Alpine, takže jsou přijímána podniková připojení
+UFLinux upravuje ConnMan, takže jsou přijímána podniková připojení
 iwd-managed; samostatný balíček `connman-vpn` vytváří pouze backend WireGuard a spouští jej
 jako `connman-vpnd`.
 
@@ -117,8 +127,8 @@ Ovládací prvky zvuku hovoří z klientského protokolu PulseAudio s **pipewire
 a WirePlumber jsou audio zásobník; neexistuje žádný PulseAudio server. Zařízení, profily,
 porty, výchozí hodnoty, hlasitost, vyvážení, ztlumení a streamy per-application sdílejí stav
 mezi plovoucí nabídkou panelu a celou stránkou a předplatná se znovu připojí po restartu
-serveru. Vstupní a výstupní zařízení jsou na samostatných kartách; šipka vedle posuvníku
-hlasitosti vybere zařízení.
+serveru. Vstupní a výstupní zařízení jsou na samostatných kartách. Kliknutím
+na název zařízení vyberete jiné.
 
 ## Napájení
 
@@ -195,7 +205,26 @@ uflinux-settingsctl boot-menu status     # nebo: show | hide
 pomocník přegenerovává položky menu, a proto se výchozí hodnoty splashu a úrovně logování nedají
 ruční úpravou zcela odstranit.
 
+## Dlaždicové uspořádání oken
+
+Přetáhněte okno s měnitelnou velikostí k indikátoru uprostřed horní části
+obrazovky. Najeďte na dlaždici a pusťte okno. Přetažením až k hornímu okraji
+okno maximalizujete. S klávesnicí stiskněte **Super+Z**, vyberte dlaždici
+šipkami nebo klávesou **Tab** a potvrďte klávesou **Enter** nebo mezerníkem.
+**Escape** výběr zruší a **Super+Down** obnoví velikost okna.
+
+Na příslušnou stránku Nastavení přejdete příkazem `uflinux-settings --page tiling`.
+Můžete vybrat rozložení, upravit citlivost aktivace a mezery nebo vypnout
+indikátor, náhled či klávesovou zkratku. Předvolbu upravíte vytvořením kopie.
+Dlaždice lze rozdělit a posouvat jejich dělicí čáry. Z nejvýše 24 rozložení
+musí zůstat alespoň jedno zobrazené. Každé má 2 až 12 dlaždic. Obnovení
+výchozího nastavení po potvrzení odstraní vlastní rozložení.
+
 ## Obrazovky
+
+Displej vyberte v náhledu nebo na kartě. Přetáhněte jej nebo zadejte souřadnice
+v části **Poloha**. Posuvník měřítka má rozsah 50 až 400 % po 25 procentních
+bodech a zahrnuje i stávající vlastní hodnotu.
 
 Nastavení zobrazení používá protokol output-management sazbu pro inzerované rozlišení a režimy
 obnovy, zlomkové měřítko, transformace, umístění a povolení. Pila testuje konfiguraci před
@@ -207,7 +236,8 @@ Potvrzené rozvržení jsou uloženy podle identity displeje a obnoveny při př
 hotplug. Chybějící výstupy, duplicitní identity, nedostupné režimy a neplatná uložená
 rozvržení se obnoví na použitelný displej preferred-mode.
 
-VRR vyžaduje podporu protokolu i monitoru. Pila 0.15 podporuje jen SDR. Volby HDR a zrcadlení jsou nedostupné.
+Přepínač proměnlivé obnovovací frekvence se zobrazí u displejů, které hlásí
+podporu adaptivní synchronizace. Pila 0.15 podporuje SDR.
 
 Hodnoty podsvícení a aktualizace zařízení hotplug prostřednictvím filtrovaných událostí eudev.
 Jas DDC/CI používá ohraničené asynchronní operace `ddcutil` proti připojené identitě DRM/EDID;
@@ -285,25 +315,17 @@ objeví bez restartu.
 
 ## NVIDIA Graphics
 
-Ovladač NVIDIA je **volitelný**: obraz neobsahuje kernelový modul. Jeho instalací z této stránky
-se nainstaluje `uflinux-nvidia` spolu s flavourem jádra UFLinux, proti kterému byl ovladač
-sestaven, a stroj se přepne na toto jádro, takže změna žádá **restart**.
+Aktuální instalátor pro x86_64 stáhne ovladač NVIDIA, pokud je připojen k
+internetu a všechny nalezené karty NVIDIA jsou generace Turing (GTX 16 nebo
+RTX 20) či novější. Po instalaci bez připojení můžete ovladač doplnit na
+stránce **NVIDIA Graphics**. U nepodporovaných karet se použije základní
+grafická sada. Na stránce je seznam zjištěných karet a jejich stav podpory.
 
-Stránka odděluje tři věci, které se snadno pletou: jestli je karta NVIDIA vůbec přítomná, jestli
-ji open kernel module podporuje, a jestli nainstalovaný balíček odpovídá běžícímu jádru. Seznam
-karet a přepínač instalace zůstávají viditelné kdyby karta mohla ovladač někdy použít; pravidlo
-**open kernel module podporuje Turing a novější** znamená, že starším kartám se otevřeně řekne,
-že přepínač pro ně není dostupný, a ty dál používají open source ovladač `nouveau` z Mesa.
-Když je balíček nainstalován, nabízí se i odebrání — i poté, co byla karta vytažena nebo detekce
-selhala — protože odstranit jen polovinu by nechalo na haku buď ovladač, nebo jeho jádro.
-
-Co balíček poskytuje: open kernel module, userspace ovladač pod `/opt/nvidia` (knihovny GLVND
-OpenGL, Vulkan ICD, EGL, libcuda, NVML a nástroje NVIDIA), uzly udev a háček pro uspání, takže
-funguje suspend i hibernace. V obrazu není žádný X server; ovladač běží na Waylandu. Podepisování
-modulů následuje jádro: ovladač se staví proti pinned balíčku jádra a jeho moduly jsou podepsané
-klíčem modulů UFLinux, takže se načtou bez toho, že by jádro označilo za tainted.
-
-Stejná věc z terminálu: `apk add uflinux-nvidia` (nebo `apk del uflinux-nvidia`) a pak restart.
+Nastavení nainstaluje balíček, zkopíruje odpovídající jádro a initramfs na
+zaváděcí oddíl a přidá položku do GRUB. Po restartu se použije jádro pro
+NVIDIA. Původní jádro zůstává dostupné. K němu se vrátíte odebráním ovladače
+na stejné stránce a restartem. Příkaz `apk add uflinux-nvidia` provede pouze
+instalaci balíčku a položku v GRUB nepřidá.
 
 ## Výchozí aplikace a informace o systému
 

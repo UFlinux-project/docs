@@ -7,10 +7,10 @@ source: docs/artwork.md
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
 The desktop restores the icon theme and default wallpaper selected by the
-[original UFLinux configuration](https://github.com/UFlinux-project/main): Papirus — as
-**Papirus-Dark** in every current default — and GNOME's *Dark Ivy*. Those assets are third-party
-artwork used by the original distribution, not artwork authored by UFLinux. For the user-facing
-side, see [Appearance and themes](../desktop/appearance.md).
+[original UFLinux configuration](https://github.com/UFlinux-project/main).
+The defaults are **Papirus-Dark** on x86_64, aarch64 and riscv64, **Adwaita**
+on ppc64le, and GNOME's *Dark Ivy* wallpaper. See
+[Appearance and themes](../desktop/appearance.md).
 
 ## Where each asset comes from
 
@@ -26,8 +26,8 @@ The GNOME archive is verified against GNOME's published checksum file as well, a
 package builder retains the archive with other rebuild inputs and verifies it during
 extraction. No wallpaper is fetched at login.
 
-GTK3, GTK4, ReGreet and Mako select **Papirus-Dark**; Adwaita stays available for
-fallback icons, and personal preferences override the packaged defaults. The pointer uses the
+GTK3, GTK4, ReGreet and Mako select the packaged theme for the architecture.
+Adwaita supplies fallback icons, and personal preferences override defaults. The pointer uses the
 Adwaita dark scheme of the `simp1e-cursors` theme, which ships as its own
 `simp1e-cursors-adw-dark` package depending on the base `simp1e-cursors` package, so selecting
 the variant pulls the scheme it extends. Only the base theme and that variant are generated:
@@ -56,8 +56,8 @@ selects it again. No GNOME desktop or settings daemon is needed.
 
 - UFLinux scripts, Settings and configuration: **GPL-3.0-only**, matching the repository
   licence.
-- The simplified leaf logo: the website SVG carries **no licence notice**; its source is
-  recorded in the artwork notice rather than restated as a licence.
+- The simplified leaf logo has an attribution in the installed artwork notice.
+  The website distributes its SVG with the [GPL-3.0 licence text](https://uflinux.org/assets/LOGO-LICENSE.txt).
 - Dark Ivy by Garrett LeSage; Endless Shapes and the Symbolics images by Jakub Steiner —
   **CC BY-SA 3.0**.
 - Cold Warm by invisiblepower and Road by Joshua Welch — **CC0**.

@@ -7,9 +7,9 @@ source: docs/device-images.md
 
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
-Obraz `qcs6490` cílí na Arrow Dragon Q6A a podobné desky QCS6490. Je to jediný obraz
-zařízení UFLinux, který potřebuje jádro z jiné distribuce, a důvod, proč je označen jako
-experimentální, je specifický a stojí za to mu porozumět, než si jeden flashnete.
+Obraz `qcs6490` je určen pro Arrow Dragon Q6A a podobné desky QCS6490.
+Používá jádro UFLinux `dragon-q6a`. Současný postup zavádění ještě vyžaduje
+ověření na skutečném hardwaru, proto je obraz experimentální.
 
 ## Parametry obrazu
 
@@ -39,10 +39,10 @@ ještě před existencí kořenového souborového systému.
 
 Zavaděč je GRUB postavený pro tuto desku, nikoli balíček: firmware potřebuje opravu, kterou
 balíčková verze neobsahuje, takže build sestaví GRUB se malou záplatou a zapíše samostatný
-obraz na `EFI/BOOT/BOOTAA64.EFI`. Jeho vestavěná konfigurace nejprve načte ovladač
-`dtbloader` z `EFI/uflinux/dtbloader.efi`, který nainstaluje strom zařízení desky dřív, než se
-spustí menu – což pokrývá desky, jejichž firmware žádný neposkytuje – a teprve pak čte
-`boot/grub/grub.cfg`.
+obraz na `EFI/BOOT/BOOTAA64.EFI`. Vestavěná konfigurace spustí ovladač Nura
+`dtbloader` z `EFI/uflinux/dtbloader.efi` před načtením `boot/grub/grub.cfg`.
+Záznam GRUB načte strom zařízení Q6A z balíčku jádra UFLinux a použije dostupné
+opravy stromu zařízení z EFI.
 
 ## K čemu slouží Nura
 
@@ -62,8 +62,9 @@ Dva důsledky:
 
 - Rozbalený balíček nemá žádné spouštěče a **nelze jej upgradovat pomocí `apk`**. Jde o
   firmware, takže to tolik nestojí; nahradí jej novější obraz.
-- Kernel je naopak běžně nainstalovaný balíček: `update-kernel` a `mkinitfs` Alpine spravují
-  jeho spouštěcí soubory a aktualizace jádra se na desku dostane stejně jako na počítač.
+- Jádro je nainstalováno jako balíček APK a jeho verze je v obraze připnutá.
+  Při aktualizaci je třeba na zaváděcím oddílu společně vyměnit jádro, initramfs
+  i odpovídající stromy zařízení.
 
 ## Počáteční fáze spouštění na této desce
 

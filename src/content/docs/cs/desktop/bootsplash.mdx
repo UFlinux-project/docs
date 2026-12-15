@@ -6,14 +6,10 @@ source: docs/bootsplash.md
 
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
-UFLinux zobrazuje na každém počítači stejnou kompozici: vlastní zaváděcí logo firmwaru udržuje
-střed obrazovky, rotující UFLinux se otáčí pod ním a logo UFLinux je umístěno pod spinnerem.
-
-Rozvržení odpovídá tomu, co stroje UEFI hlásí prostřednictvím tabulky ACPI **BGRT**, takže
-logo dodavatele se nikdy nepřemísťuje, neškáluje ani nepřebarvuje – dodává je firmware. Na
-počítačích bez BGRT – starší BIOS, většina desek ARM, virtuální stroje – zabírá zjednodušené
-logo listu webu přesně stejný slot, takže se nic nemění. List a logotyp používají upstream
-kresbu.
+Na systémech s dostupným displejem Plymouth zobrazí animaci a nápis UFLinux
+pod logem firmwaru, pokud jsou k dispozici údaje z tabulky ACPI **BGRT**.
+V ostatních případech je na tomto místě zjednodušený list UFLinux.
+List i nápis pocházejí z připnutých souborů s grafikou.
 
 ## Vypnutí animace
 

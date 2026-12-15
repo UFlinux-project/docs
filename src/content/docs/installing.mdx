@@ -12,34 +12,69 @@ Boot an ISO that matches your architecture and firmware. Prebuilt
 [device images](./devices/index.md) already contain an installed system and are written
 to the whole drive.
 
+These steps describe the current installer. See [Downloads and verification](./reference/releases.md#release-and-development-builds)
+for differences between tagged images and current builds.
+
 ## Graphical installer
 
 Boot **Standard** to open the live desktop and graphical installer. You can reopen
-**Install UFLinux** from the application menu. Select the language, keyboard, installation
-source, disk, account and time zone, then review and confirm the proposed changes.
+**Install UFLinux** from the application menu. Select the language, keyboard, time zone,
+disk, account and optional software suites, then review and confirm the proposed changes.
 
-The guided option erases the selected disk and creates an XFS root and a 1 GiB boot
-filesystem. The prepared option uses an existing empty XFS root and compatible boot
+The guided option erases the selected disk and creates an XFS or F2FS root and a 1 GiB boot
+filesystem. XFS is the default where the kernel supports it. Select F2FS on the generic
+riscv64 ISO. The prepared option uses an existing empty XFS or F2FS root and compatible boot
 partition on the same disk; it does not format them but may replace boot files or
 bootloader sectors. Mounted and live-media disks cannot be selected. Allow at least 8 GiB
 for the root and additional space for boot and package cache. DASD and board-specific
 U-Boot layouts are outside the ISO installer.
 
-Installation uses the signed media repository. Enable the online option to allow Alpine
-mirrors for packages missing from the media; configure networking first. Closing the window
-during installation hides it; reopen the installer to see progress.
+The base system always installs from the signed media repository. You can
+continue offline or connect and choose **Check again** on the welcome page.
+
+After creating your account, select any combination of Office (LibreOffice),
+Graphics (GIMP and Inkscape), Development (GNOME Builder, Git and build tools), HTPC (Kodi)
+and Virtualization (Virtual Machine Manager and QEMU/KVM). Gaming adds Steam
+and Discord from Flathub on x86_64. All suites start unchecked and require
+internet access. The other five suites use Alpine packages on every architecture.
+Virtualization enables libvirt and gives your account access to it. KVM acceleration
+depends on the hardware and kernel.
+
+On x86_64 the installer automatically downloads the UFlinux NVIDIA driver if
+online and all NVIDIA graphics cards are GTX 16, RTX 20 or newer generations.
+Review shows this choice. The matching kernel boots by default and GRUB keeps
+the stock kernel as a fallback. Offline users can add the driver in Settings.
+
+The progress bar shows the current installation stage. You can retry or skip
+failed optional downloads. Closing the window hides it. Reopen the installer
+to see progress.
+
+## Text-based installer
+
+Choose **Text-based Installer** (`T`) in the ISO boot menu. It opens on the
+local display and the configured serial console. Choose **Open Live Shell**
+on its welcome screen to use a shell, or run `uflinux-installer-tui` from an
+interactive live console.
+
+The wizard offers the same disk choices and software suites as the graphical
+installer. Use Up and Down to move between controls, Left and Right to
+change a choice, and Enter or Space to activate it. F3 goes back and F2
+advances. During installation, Up and Down scroll the log. When a download
+fails, press R to retry or S to skip it.
 
 ## Command-line installer
 
-Prepare and mount the partitions before running `uflinux-install`. Use a writable **XFS**
-root at `/mnt` and mount the boot filesystem separately at `/mnt/boot`. The root must be
-empty apart from `boot` and `lost+found`. Leave room for the package cache as well as for the
-installed files.
+Prepare and mount the partitions before running `uflinux-install`. Mount a writable
+**XFS** or **F2FS** root at `/mnt` and the boot filesystem separately at `/mnt/boot`.
+Run `uflinux-install --print-root-filesystem` to see the default before formatting.
+Pass `--filesystem xfs` or `--filesystem f2fs` to match a prepared root. On the
+generic riscv64 ISO use F2FS. The root must be empty apart from `boot` and
+`lost+found`. Leave space for the installed files and package cache.
 
 | Firmware | Mount at `/mnt/boot` | Additional requirements |
 | --- | --- | --- |
 | UEFI on x86_64, aarch64, or riscv64 | FAT32 EFI system partition | Set the EFI system partition type. |
-| Legacy BIOS on x86_64 | Separate FAT32 filesystem | On GPT, include one dedicated BIOS boot partition of at least 1 MiB. On MBR, leave at least 1 MiB before the first partition. |
+| Legacy BIOS on x86_64 | Separate FAT32 filesystem | On GPT, include a dedicated BIOS boot partition of at least 1 MiB and set `LegacyBIOSBootable` on the FAT32 partition. On MBR, leave at least 1 MiB before the first partition and mark only the primary FAT32 boot partition active. |
 | Native PowerPC | Separate ext4 filesystem | Include a PReP boot partition. |
 
 On BIOS or PowerPC, use `--boot-disk` to name the whole boot drive.
@@ -58,9 +93,10 @@ a password.
 
 Use `--hostname NAME` to set the computer name. The default `--boot-mode auto` detects
 the running firmware. Use `--boot-mode bios` for x86_64 legacy BIOS or
-`--boot-mode native` for PowerPC if selecting a mode explicitly. Add `--online` to allow
-official Alpine mirrors for packages missing from the media. With no local package
-repository on the media, the CLI uses the configured release repositories over the network.
+`--boot-mode native` for PowerPC if selecting a mode explicitly. Repeat `--suite` to add
+optional downloads, for example `--suite office --suite htpc`. The suite names
+are `office`, `graphics`, `development`, `htpc`, `virtualization` and, on x86_64,
+`gaming`.
 
 ## What gets written
 
@@ -74,7 +110,7 @@ microcode images when they are installed. The kernel and initramfs are reference
   an entry for `EFI/UFLinux/…` is registered in the firmware with `efibootmgr`.
 - **Legacy BIOS:** GRUB's `i386-pc` core image goes to the whole disk passed with
   `--boot-disk`, with its modules in `/boot/grub`.
-- **PowerPC:** the Alpine installer writes GRUB to the PReP partition.
+- **PowerPC:** the UFLinux installer writes the GRUB core image to the PReP partition.
 
 The installed system sets `disable_trigger=1` in `/etc/update-grub.conf`: the image owns
 `grub.cfg`, so a kernel package transaction replaces the kernel and initramfs in place instead
@@ -86,9 +122,8 @@ loads no font, video driver or theme when its menu is hidden. The entries are st
 Standard, Debug and TTY only, plus UEFI Firmware Settings on compatible machines — and
 [Settings → Performance](./desktop/settings.md#performance) → **Show the boot menu**, or
 `doas uflinux-settingsctl boot-menu show`, lists them for five seconds on the next restart.
-Memtest86+ belongs to the installation media's own menu, which is always shown: the tester is
-not copied to the disk, because a machine that has not been installed yet is the one worth
-testing its memory on.
+The live ISO always shows its own menu for 30 seconds. It offers Standard, Debug,
+and Text-based Installer, plus Memtest86+ on x86_64 and aarch64 media.
 
 The installed kernel is the **UFLinux kernel flavour** for the architecture — `uflinux-x86_64`
 or `uflinux-aarch64` — and Alpine's `linux-lts` on the architectures that have no UFLinux

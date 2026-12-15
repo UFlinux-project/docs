@@ -23,8 +23,7 @@ run the desktop in a VM, and the only device image that is built for both x86_64
 | Root filesystem | XFS, label `UFLINUX_ROOT` |
 | Size | 5120 MiB uncompressed |
 
-It uses XFS rather than f2fs because a virtual disk has none of the SD-card constraints that
-f2fs exists to serve — and because it matches the filesystem of an installed ISO system.
+It uses XFS, the default for ISO installs on x86_64 and aarch64.
 
 ## Writing it
 

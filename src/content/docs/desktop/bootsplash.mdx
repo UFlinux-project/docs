@@ -6,15 +6,10 @@ source: docs/bootsplash.md
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
-UFLinux shows the same composition on every machine: the firmware's own boot logo keeps
-the centre of the screen, the UFLinux spinner rotates below it, and the UFLinux logotype
-sits below the spinner.
-
-The layout follows what UEFI machines report through the ACPI **BGRT** table, so the
-vendor logo is never moved, scaled or overpainted — the firmware supplies it. On machines
-without BGRT — legacy BIOS, most ARM boards, virtual machines — the simplified website leaf
-logo occupies exactly the same slot, so nothing shifts. The leaf and logotype use pinned
-upstream artwork.
+On systems with a usable display, Plymouth places the UFLinux spinner and
+logotype below the firmware logo when the ACPI **BGRT** data is available.
+When it is unavailable, the simplified UFLinux leaf takes that position.
+The leaf and logotype use pinned artwork.
 
 ## Turning it off
 

@@ -11,6 +11,18 @@ Obrazy UFLinux jsou publikovány jako vydání
 Každý artefakt vytváří GitHub Actions ze značky verze a pracovní postup připojuje atestace
 sestavení k tomu, co publikuje.
 
+## Vydání a vývojová sestavení
+
+Stránka [Stahování](https://uflinux.org/cs/downloads/) nabízí zveřejněné obrazy,
+ke kterým má údaje o vydání. Obrazy v0.3.0 používají labwc a Firefox ESR z Alpine.
+[Zdrojová verze v0.3.1](https://github.com/UFlinux-project/uflinux/tree/v0.3.1)
+stále používá labwc a obsahuje konfiguraci pro webový prohlížeč UFLinux.
+
+Tyto příručky popisují aktuální vývojovou větev založenou na Alpine Linuxu
+3.25.0. Pila, novější postup instalace a aplikace jako poštovní klient Hylki
+jsou dostupné v sestaveních, která tyto změny obsahují. Podrobnosti ke staženému
+obrazu najdete v poznámkách k jeho vydání.
+
 ## Obsah vydání
 
 | Artefakt | Pojmenování | Poznámky |
@@ -34,13 +46,17 @@ podepsáno vlastním klíčem `uflinux3.ec384.pub`.
 
 ## Ověření staženého souboru
 
-Nejprve kontrolní součty:
+Stáhněte soubor s kontrolními součty ze stejného vydání. Pro jedno ISO
+vyberte ze souboru `SHA256SUMS` odpovídající řádek. Příkazy spusťte ve složce
+se staženým obrazem a dosaďte jeho název:
 
 ```sh
-sha256sum -c SHA256SUMS
+iso=uflinux-0.3.0-x86_64.iso
+awk -v file="$iso" '$2 == file || $2 == "*" file' SHA256SUMS | sha256sum -c -
 ```
 
-U obrazů zařízení je postranní vozík umístěn vedle souboru:
+Pokračujte, pokud kontrola označí váš soubor jako `OK`. Pro obraz zařízení
+použijte jeho samostatný soubor `.sha256`:
 
 ```sh
 sha256sum -c uflinux-0.3.0-rpi-aarch64.img.zst.sha256
@@ -57,11 +73,13 @@ kontrolní součet nemůže.
 
 ## Jakému artefaktu nejvíc důvěřovat
 
-Vydání v0.3.0 uvádí test startu a instalace ISO x86_64 v BIOS i UEFI, sériovou
-instalaci a restart z XFS pro aarch64, ppc64le a riscv64. Na riscv64 se ověřuje také nabídka GRUB v UEFI.
-Diskové obrazy PC a VM mají nastavené testy QEMU; pokrytí obrazů desek se liší.
-Obrazy zařízení jsou doplňkové a nezdržují vydání ISO. Podrobnosti najdete v
-[architekturách](./architectures.md) a záznamech sestavení.
+Aktuální postup vydání vyžaduje kontrolu startu a instalace ISO x86_64 v režimech
+BIOS a UEFI. Na aarch64, ppc64le a riscv64 kontroluje instalaci přes sériovou
+konzoli a následný start. Test riscv64 používá F2FS a ověřuje také nabídku GRUB
+v režimu UEFI. Obrazy PC a virtuálních strojů mají samostatné testy v QEMU.
+Obrazy zařízení jsou doplňkové. Přehled nastavených testů najdete v části
+[Architektury a spouštění](./architectures.md), výsledky konkrétního obrazu
+v záznamech jeho sestavení.
 
 ## Podepisování
 

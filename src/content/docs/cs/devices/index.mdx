@@ -45,8 +45,8 @@ Stav podpory jednotlivých zařízení je na jejich stránkách:
 
 f2fs se používá na jednodeskových cílích i na `pc-f2fs`, protože je stavěný na rovnoměrné
 opotřebení a chování při malých zápisech na kartách SD, eMMC a USB flash discích. Obrazy
-`vm` a `pc-xfs` používají XFS, tedy stejný souborový systém jako nainstalovaný systém
-z ISO — pevný disk, SSD ani virtuální disk žádná z těch omezení nemá.
+`vm` a `pc-xfs` používají XFS. Tento souborový systém je výchozí také při
+instalaci z ISO na architekturách, kde jej jádro podporuje.
 
 Každý obraz nese sbírku `linux-firmware` od Alpine, tedy všechny její podsady kromě
 `linux-firmware-qcom` a `linux-firmware-none` (`config/firmware-packages.txt`). Žádný z těchto
@@ -128,7 +128,11 @@ Při sestavení se podpisové klíče aplikací a prohlížeče ověří proti p
 součtům a nainstalují se pod stejnými názvy jako v balíčku `uflinux-release`. Viz
 [Aktualizace a balíčky](../updating.md).
 
-Výjimkou je `qcs6490`. Její EFI ovladač `dtbloader` pochází z Nury, distribuce postmarketOS, a
+Verze jádra je v obrazu připnutá. Při aktualizaci je třeba na zaváděcím
+oddílu společně vyměnit jádro, odpovídající initramfs a případné stromy
+zařízení. Novější obraz už obsahuje odpovídající zaváděcí soubory.
+
+U desky `qcs6490` pochází EFI ovladač `dtbloader` z Nury, distribuce postmarketOS, a
 **stahuje se a rozbaluje** místo instalace — Nura má vlastní náhradu `mkinitfs`,
 která je v konfliktu s alpine verzí, takže apk nesmí řešit závislosti přes oba repozitáře
 naráz. Nura se v `/etc/apk/repositories` nikdy neobjeví. Cenou za to je, že rozbalený balíček

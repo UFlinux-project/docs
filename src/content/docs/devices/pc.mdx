@@ -8,10 +8,9 @@ source: docs/device-images.md
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
-The two `pc-*` images are UFLinux written straight onto a PC's storage: no live session and
-no installer — you flash the image, boot it, and log in. They are the only device targets
-that are not boards, and the only ones that carry a BIOS and a UEFI boot chain on the same
-disk.
+The two `pc-*` images install directly onto a PC's storage. Write the image,
+boot it and log in. These images carry both BIOS and UEFI boot chains on the
+same disk.
 
 ## What they are
 
@@ -55,8 +54,7 @@ the board cannot boot.
 
 ## Choosing between the two
 
-`pc-xfs` uses XFS, the same filesystem as an installed ISO system: a hard drive or SSD has
-none of the constraints f2fs exists to serve.
+`pc-xfs` uses XFS, the default filesystem for an ISO installation on x86_64.
 
 `pc-f2fs` is for the USB stick or SD card that has to survive thousands of small writes, and
 asks the kernel for F2FS's lz4 cluster compression (`compress_algorithm=lz4,compress_mode=fs`
@@ -85,9 +83,10 @@ administrative commands. The greeter is enabled, so the account can log in graph
 
 The package set is the desktop meta plus the UFLinux `x86_64` kernel, `grub-efi`, `grub-bios`,
 `amd-ucode`, `intel-ucode`, and the Mesa Vulkan drivers for Intel, Nouveau and virtio GPUs.
-NVIDIA machines are the exception: installing the driver from Settings adds the `nvidia` kernel
-flavour and the vendor driver on top of this image, exactly as it does on an installed system —
-see [Settings → NVIDIA Graphics](../desktop/settings.md#nvidia-graphics).
+Current PC builds include the NVIDIA driver packages and the corresponding
+kernel. The image boots the stock kernel by default. On supported hardware,
+use [Settings → NVIDIA Graphics](../desktop/settings.md#nvidia-graphics) to
+set up the NVIDIA boot entry.
 
 Firmware is Alpine's `linux-firmware` subpackages **except** `linux-firmware-qcom` and
 `linux-firmware-none` — the 163 MiB of Snapdragon board blobs no PC needs. Qualcomm M.2
@@ -106,8 +105,8 @@ a PC image instead when:
 - you want a re-flashable golden image: a known-good disk state you can put back on a
   machine in one `dd` rather than reinstall.
 
-Each device image comes with one ESP and one root partition. Its boot checks are separate
-from the ISO publication gate.
+Each PC image has an ESP, a dedicated BIOS boot partition and a root partition.
+QEMU tests these images separately from the ISO publication gate.
 
 ## Secure Boot
 

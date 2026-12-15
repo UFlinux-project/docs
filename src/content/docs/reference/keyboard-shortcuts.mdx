@@ -15,8 +15,8 @@ These are the packaged defaults. The compositor configuration lives in `/etc/xdg
 | --- | --- |
 | `Super` (released) | Open the Start menu |
 | `Super` + `L` | Lock the screen |
-| `Super` + `R` | Toggle the Start menu |
-| `Super` + `Space` | Toggle the Start menu |
+| `Super` + `R`, `Space`, or `S` | Open the Start menu |
+| Search key | Open the Start menu |
 | `Super` + `Enter` | Terminal (Ptyxis) |
 | `Super` + `E` | Files (UFLinux Files) |
 | `Super` + `I` | UFLinux Settings |
@@ -24,12 +24,18 @@ These are the packaged defaults. The compositor configuration lives in `/etc/xdg
 | `Super` + `Left` / `Right` | Snap the focused window to that screen edge |
 | `Super` + `Up` | Maximize the focused window |
 | `Super` + `Down` | Restore it |
+| `Super` + `M` | Minimize the focused window |
+| `Super` + `Z` | Open the [tiling layout picker](../desktop/settings.md#window-tiling) |
+| `Super` + `P` or Display key | Open Displays |
+| `Super` + `Shift` + `Left` / `Right` | Move the window to an adjacent display |
+| `Super` + `Ctrl` + `Left` / `Right` | Switch workspace |
+| `Super` + `Ctrl` + `Shift` + `Left` / `Right` | Move the window to an adjacent workspace and follow it |
 | `Alt` + `Tab` | Cycle through windows |
 | `Alt` + `F4` | Close the focused window |
 
 The Start menu is bound to the **release** of either `Super` key, so a lone `Super` tap is a
-launcher gesture and holding `Super` while pressing another chord does not fight it. `Super` +
-`R` and `Super` + `Space` toggle the same menu.
+launcher gesture. The WLAN key opens Network Settings and the screen-lock key
+locks the session where those keys are available.
 
 ## Screenshots and recording
 
@@ -41,9 +47,8 @@ launcher gesture and holding `Super` while pressing another chord does not fight
 
 The overlay is `uflinux-screencapture`, launched on demand. Screenshots are saved as WebP
 in your Pictures folder and copied to the clipboard. Recording goes through a patched
-`gpu-screen-recorder`; hardware encoding needs a VA-API driver, and the desktop ships the
-Mesa gallium driver plus both Intel VA-API drivers so recording works out of the box on AMD
-and Intel GPUs.
+`gpu-screen-recorder`; hardware encoding requires a supported GPU and driver. The desktop includes
+Mesa VA-API support, with additional Intel VA-API drivers on x86_64.
 
 Format, folder, clipboard, flash, cursor capture, delay, recording target, quality preset,
 audio source and frame rate are all configured in
@@ -55,6 +60,8 @@ audio source and frame rate are all configured in
 | --- | --- |
 | Volume up / down | `uflinux-settingsctl volume ±5` |
 | Mute | `uflinux-settingsctl mute` |
+| Microphone mute | `uflinux-settingsctl mic-mute` while unlocked |
+| Playback controls | Control a running MPRIS-compatible player |
 | Brightness up / down | `uflinux-settingsctl brightness ±5` |
 
 The multimedia keys are bound in the shipped compositor configuration to the same

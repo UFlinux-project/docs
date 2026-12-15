@@ -25,7 +25,8 @@ https://repo.uflinux.org/apk/v3.25/uflinux
 ```
 
 The apps repository carries Files, Software, the UFLinux web browser, Remote Desktop,
-Mission Center, HardInfo2, and other apps and companion packages.
+Mission Center and System Information (HardInfo2). The current apps checkout
+also contains the Hylki mail package.
 
 ```text
 https://apps-repo.uflinux.org/apk/v3.25/uflinux-apps
@@ -45,7 +46,8 @@ v3 https://kernel.uflinux.org/v3.25
 The kernel site serves `Packages.adb` per architecture and signs the packages with
 `uflinux-kernel.ec.pem.pub`. `apk upgrade` uses that repository for kernel updates.
 Existing installations can add the line and install the matching signing key.
-See [Kernel and system tuning](./reference/kernel.md).
+See [Kernel and system tuning](./reference/kernel.md). Prebuilt device images
+[pin their kernel](./devices/index.md#updates-on-a-board).
 
 ## Staying on a supported combination
 
@@ -55,22 +57,18 @@ mixing pulls in libraries it was not validated with. Moving to a newer Alpine br
 means an explicitly tested UFLinux release for that branch, not a manual edit of
 `/etc/apk/repositories`.
 
-The baseline moved from Alpine 3.24 to 3.25 with this release, and the Pages site serves one
-branch tree at a time: once a 3.25 release publishes, `apk/v3.24/uflinux` stops being served.
-A machine installed against 3.24 keeps running and keeps taking Alpine's own `main` updates —
-3.24's `community` reached its end of life on 1 November 2026 — but its UFLinux line answers
-404 and no new UFLinux or apps package reaches it. That is the rule above rather than a state
-to repair by hand: the way onto 3.25 is a reinstall from the current ISO.
+UFLinux moved from Alpine 3.24 to 3.25 with v0.3.0. The publishing workflow
+serves one Alpine branch tree at a time. Reinstall from a matching current ISO
+to move a 3.24 installation to UFLinux on 3.25.
 
 After upgrading, review `.apk-new` files if you have edited system defaults. UFLinux
 preserves local edits during upgrades, and `.apk-new` holds the packaged version of a
 file you had changed.
 
-The boot entries are a static file the installer owns, so an upgrade rewrites neither
-`/boot/grub/grub.cfg` nor the policy recorded in `/etc/uflinux/boot.conf`. A machine installed
-before this release therefore keeps showing its boot menu, and Settings → Performance says the
-menu switch is unavailable there, with the reason, rather than recording a choice the existing
-entries cannot act on. A reinstall writes entries that boot straight through.
+The installer owns `/boot/grub/grub.cfg` and upgrade transactions retain
+`/etc/uflinux/boot.conf`. The boot menu preference requires a generated GRUB
+configuration with the visibility setting. Settings reports when an older
+configuration or a different bootloader lacks that setting.
 
 ## Where configuration lives
 

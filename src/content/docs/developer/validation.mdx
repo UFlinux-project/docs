@@ -15,7 +15,7 @@ hardware.
 | Area | Status |
 | --- | --- |
 | x86_64 ISO, BIOS and UEFI | Live boot, installation and installed reboot on every configured run. BIOS also exercises Wi-Fi through hwsim. |
-| aarch64, ppc64le and riscv64 ISOs | Full-matrix runs check serial installation and installed XFS reboot. RISC-V also checks the UEFI GRUB menu. |
+| aarch64, ppc64le and riscv64 ISOs | Full-matrix runs check serial installation and reboot. aarch64 and ppc64le use XFS. riscv64 uses F2FS and checks the UEFI GRUB menu. |
 | Device images | Release tags and opt-in full-matrix runs build device images. QEMU boots the VM and PC profiles. |
 | Physical GPU, Wi-Fi, suspend and multiple displays | Require separate hardware tests |
 | Bluetooth and WireGuard VPN | Automated BlueZ and ConnMan VPN fixtures |
@@ -90,10 +90,11 @@ facilities fail the gate rather than silently claiming coverage.
 
 ## Live image memory
 
-The live root unpacks the desktop and the full Papirus icon theme into tmpfs, whose default
-capacity is 75% of RAM. The current Papirus, artwork and theme package set uses about 993 MiB
-in the live root. A 2 GiB live guest exhausted its root filesystem during boot, so live tests
-allocate 4 GiB. The runner rejects boot-time
+The live root unpacks the desktop into tmpfs, whose default capacity is 75% of
+RAM. A historical 2 GiB guest exhausted its root filesystem using the Papirus
+icon theme. Current x86_64 live tests allocate 4 GiB. The ppc64le live test uses
+8 GiB with Adwaita icons because the architecture's 64 KiB memory pages increase
+the cost of unpacking many small files. The runner rejects boot-time
 APK database and kernel memory failures explicitly and logs byte and inode capacity.
 
 ## The unified desktop
@@ -109,9 +110,9 @@ reduction against a 10% requirement.
 No replacement session retained more than 0.4 MiB across 100 cycles, none grew its descriptor
 count, and desktop idle CPU peaked at 0.067%.
 
-The quick-settings tabs and notification surfaces are checked by a protocol test that asserts
-the Wi-Fi, Ethernet, Bluetooth and VPN tab labels, the Output and Input audio tabs, and
-identical window extents across tab switches. A separate fixture test drives the daemon against
+The GTK quick-panel test feeds synthetic snapshots into Network, Bluetooth,
+Sound and Power. The taskbar AT-SPI checks exercise panel navigation and
+the Settings protocol test drives the full window. A separate fixture test drives the daemon against
 BlueZ and ConnMan VPN fixtures, covering adapter power, scanning, pairing, trust, connect and
 disconnect plus a WireGuard import, connect and removal, and checks that an imported private
 key is never echoed back. A taskbar phase seeds `taskbar.json`, restarts the daemon and requires

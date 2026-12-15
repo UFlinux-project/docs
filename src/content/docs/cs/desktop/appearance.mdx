@@ -12,15 +12,15 @@ UFLinux](https://github.com/UFlinux-project/main): Papirus a GNOME *Tmavý bře�
 
 | Aspekt | Výchozí | Zdroj |
 | --- | --- | --- |
-| ikony | Papirus-Dark | Alpine podepsal `papirus-icon-theme` |
+| Ikony | Papirus-Dark na x86_64, aarch64 a riscv64. Adwaita na ppc64le. | Balíčky motivů ikon z Alpine |
 | Ukazatel | `simp1e-cursors-adw-dark` | `simp1e-cursors`, postavený z připojeného upstream zdroje |
 | GTK3 a GTK4 | `adw-gtk3-dark` | Alpine podepsal `adw-gtk3` |
 | Okenní dekorace | GTK3 | Pila |
 | Tapeta | Tmavý břečťan | GNOME 3.38 umělecké dílo |
 | Záložní ikony | Adwaita | alpský |
 
-GTK3, GTK4, ReGreet a Mako všechny vyberou Papirus-Dark; prostředí plochy přebírá ikony
-aplikací z nakonfigurovaného motivu ikon GTK.
+GTK3, GTK4, ReGreet a Mako používají výchozí motiv pro danou architekturu.
+Prostředí plochy přebírá ikony aplikací z nastaveného motivu GTK.
 
 Ukazatel používá tmavé schéma Adwaita motivu `simp1e-cursors`, vytvořené z připojeného zdroje
 v `aports/simp1e-cursors`. Generuje se pouze základní téma a tato varianta, takže recept je

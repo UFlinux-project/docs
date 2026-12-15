@@ -14,7 +14,7 @@ místního vývoje x86_64, pokud není uvedeno jinak. Nic zde není tvrzení o v
 | Oblast | Stav |
 | --- | --- |
 | ISO x86_64, BIOS a UEFI | Start živého systému, instalace a restart. BIOS navíc ověřuje Wi-Fi přes hwsim. |
-| ISO aarch64, ppc64le a riscv64 | Celá matice ověřuje sériovou instalaci a restart systému s XFS. RISC-V navíc kontroluje nabídku GRUB v UEFI. |
+| ISO aarch64, ppc64le a riscv64 | Celá matice ověřuje sériovou instalaci a následný start. aarch64 a ppc64le používají XFS, riscv64 používá F2FS a ověřuje nabídku GRUB v UEFI. |
 | Obrazy zařízení | Sestavují se u značek vydání a při ručním spuštění celé matice s příslušnou volbou. QEMU spouští obrazy VM a PC. |
 | Fyzické GPU, Wi-Fi, uspávání a více displejů | Vyžadují samostatné hardwarové testy |
 | Bluetooth a WireGuard VPN | Automatické testy s náhradami služeb BlueZ a ConnMan VPN |
@@ -89,11 +89,12 @@ testovací zařízení spíše selhávají, než aby si tiše nárokovali pokryt
 
 ## Spotřeba paměti živého obrazu
 
-Živý root rozbalí plochu a celé téma ikon Papirus do souborů tmpf, jejichž výchozí kapacita je
-75 % RAM. Současná sada balíčků Papirus, umělecká díla a téma využívá asi 993 MiB v živém
-kořenu. Živý host o velikosti 2 GiB vyčerpal svůj kořenový souborový systém během spouštění,
-takže živé testy přidělují 4 GB. Runner explicitně odmítá boot-time APK selhání databáze a
-paměti jádra a zaznamenává kapacitu bajtů a inodů.
+Živé prostředí se rozbaluje do tmpfs s výchozí kapacitou 75 % RAM.
+Při starším testu vyčerpal host s 2 GiB kořenový souborový systém při použití
+motivu ikon Papirus. Aktuální test živého obrazu x86_64 používá 4 GiB. Test
+ppc64le používá 8 GiB a ikony Adwaita, protože 64KiB stránky zvyšují spotřebu
+paměti při rozbalování malých souborů. Test zaznamenává volné místo i počet
+inodů a zachytává chyby databáze APK a paměti jádra.
 
 ## Jednotné pracovní prostředí
 

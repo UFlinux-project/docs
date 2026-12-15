@@ -6,9 +6,8 @@ source: docs/building.md
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
-UFLinux builds its own kernels rather than using Alpine's, and ships a small set of boot and
-I/O defaults with them. This page is what a user or administrator can actually observe and
-change.
+UFLinux uses project kernel flavours for x86_64 and aarch64 ISOs and device
+images. The generic ppc64le and riscv64 ISOs use Alpine's `linux-lts`.
 
 ## Where the kernel comes from
 
@@ -32,7 +31,7 @@ Systems obtain kernel updates from `v3 https://kernel.uflinux.org/v3.25`. See
 | Flavour | Architecture | Built from | Used by |
 | --- | --- | --- | --- |
 | `x86_64` | x86_64 | latest stable kernel.org release, Alpine's stable generic config | ISO installs, `pc-xfs`, `pc-f2fs` |
-| `nvidia` | x86_64 | the same, plus the latest NVIDIA open GPU kernel modules as a third package | installed with the NVIDIA driver from Settings |
+| `nvidia` | x86_64 | the same, plus the latest NVIDIA open GPU kernel modules as a third package | NVIDIA-enabled x86_64 installations |
 | `virt-x86_64` | x86_64 | the same source, Alpine's stable VirtIO guest config | `vm` image |
 | `aarch64` | aarch64 | latest stable kernel.org release, Alpine's stable generic config | aarch64 ISO installs |
 | `virt-aarch64` | aarch64 | the same source, Alpine's stable VirtIO guest config | `vm` image |

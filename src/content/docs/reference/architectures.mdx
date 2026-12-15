@@ -16,10 +16,11 @@ configuration runs the QEMU checks below.
 | x86_64 | native (q35 machine) | **BIOS and UEFI** |
 | aarch64 | native ARM64 runner | serial installation and installed XFS reboot |
 | ppc64le | qemu-ppc64le | serial installation and installed XFS reboot |
-| riscv64 | qemu-riscv64 | UEFI GRUB menu, serial installation and installed XFS reboot |
+| riscv64 | qemu-riscv64 | UEFI GRUB menu, serial installation and installed F2FS reboot |
 
-Release testing includes x86_64 BIOS and UEFI boots and architecture-specific smoke tests.
-Consult the release workflow and build records for the outcome of an individual run.
+Ordinary pull requests and main pushes exercise x86_64. Version tags and manual
+full-matrix runs exercise all four architectures. Consult the release workflow
+and build records for the outcome of an individual run.
 
 ISOs boot **GRUB** on every architecture. Only x86_64 and aarch64 install a UFLinux kernel
 flavour; ppc64le and riscv64 install Alpine's `linux-lts`, since those architectures have no

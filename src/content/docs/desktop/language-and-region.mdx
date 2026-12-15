@@ -1,0 +1,34 @@
+---
+title: Language & Region
+description: Choose a display language, regional formats and keyboard layout in UFLinux.
+---
+
+Open **Settings → Language & Region**, or run `uflinux-settings --page language`.
+Search by a native or translated name, or by a code such as `cs_CZ` or
+`cz:qwerty`.
+
+## Personal settings
+
+- **Display language** selects the language for applications with an available
+  translation.
+- **Regional formats** controls how supported applications display dates and
+  numbers. The automatic setting follows the display language.
+- **Keyboard layout** selects the layout and variant. Personal Pila
+  configuration takes precedence over the managed keyboard preferences.
+
+Choose **Apply**, then sign out and back in to apply the saved choices to the
+desktop and new applications. To go back to the installation defaults,
+choose **Restore system defaults** and apply the change. Settings saves personal overrides in
+`$XDG_CONFIG_HOME/uflinux/localization.json`, normally under `~/.config`.
+Empty overrides inherit the machine defaults.
+
+## Installation defaults
+
+The graphical and text installers offer the same language and keyboard
+choices. If the wizard has no translation for your selection, it displays
+English and saves your chosen language for the installed system.
+The installer records machine defaults in `/etc/uflinux-locale`,
+`/etc/uflinux-region` and `/etc/uflinux-keyboard`.
+
+See [Installation](../installing.md) and the project’s
+[locale implementation notes](https://github.com/UFlinux-project/uflinux/tree/main/settings#language--region).

@@ -7,9 +7,9 @@ source: docs/device-images.md
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
-The `qcs6490` image targets the Arrow Dragon Q6A and similar QCS6490 boards. It is the one
-UFLinux device image that needs a kernel from another distribution, and the reason it is
-labelled experimental is specific and worth understanding before you flash one.
+The `qcs6490` image targets the Arrow Dragon Q6A and similar QCS6490 boards.
+It uses the UFLinux `dragon-q6a` kernel and is experimental pending physical
+validation of the current boot chain.
 
 ## What it is
 
@@ -39,10 +39,10 @@ need before the root filesystem exists.
 
 The bootloader is a GRUB built for this board rather than the packaged one: the firmware needs
 a fixup that the packaged build does not carry, so the build compiles GRUB with a small patch
-and writes a standalone image to `EFI/BOOT/BOOTAA64.EFI`. Its embedded configuration loads the
-`dtbloader` driver from `EFI/uflinux/dtbloader.efi` first, which installs a board device tree
-before the menu runs — covering boards whose firmware provides none — and only then reads
-`boot/grub/grub.cfg`.
+and writes a standalone image to `EFI/BOOT/BOOTAA64.EFI`. Its embedded
+configuration starts Nura's `dtbloader` EFI driver from `EFI/uflinux/dtbloader.efi`
+before reading `boot/grub/grub.cfg`. The GRUB entry loads the Q6A device tree
+from the UFLinux kernel package and applies any advertised EFI device-tree fixups.
 
 ## What Nura is — and is not — used for
 
@@ -62,9 +62,9 @@ Two consequences follow:
 
 - An unpacked package gets no triggers and **cannot be upgraded with `apk`**. It is a
   firmware blob, so that costs little; it is replaced by flashing a newer image.
-- The kernel, by contrast, is an ordinary installed package: `update-kernel` and Alpine's
-  `mkinitfs` manage its boot files, and a kernel update reaches the board the same way it
-  reaches a PC.
+- The kernel is installed from an APK and its version is pinned on the device image.
+  An in-place kernel update must update the kernel, initramfs and device trees
+  together on the boot partition.
 
 ## Early-boot details specific to this board
 

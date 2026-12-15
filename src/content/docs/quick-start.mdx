@@ -14,30 +14,19 @@ written to your disk until you run the installer.
 
 ## 1. Download and verify
 
-Grab the ISO for your machine from the
-[latest release](https://github.com/UFlinux-project/uflinux/releases) together with its
-`SHA256SUMS` file, then check it:
-
-```sh
-sha256sum -c SHA256SUMS
-```
-
-If you have the [`gh` CLI](https://cli.github.com/), you can also verify the build
-attestation:
-
-```sh
-gh attestation verify uflinux-0.3.0-x86_64.iso --repo UFlinux-project/uflinux
-```
-
-See [Downloads and verification](./reference/releases.md) for the full list of files.
+Get the ISO for your machine and its `SHA256SUMS` from the same
+[release](https://uflinux.org/downloads/). Follow
+[Downloads and verification](./reference/releases.md#verifying-a-download)
+to check the ISO and its build attestation.
 
 Most desktop machines want the **x86_64** ISO, tested in QEMU with legacy BIOS and UEFI.
 Other architectures have different test coverage; see [Architectures and boot](./reference/architectures.md).
 
 ## 2. Boot the live image
 
-Write the ISO to a USB stick — GNOME Disks, `dd`, or any image writer that can copy a
-hybrid ISO:
+Write the ISO to a USB stick with GNOME Disks, `dd`, or another tool that
+can copy a hybrid ISO. Replace the example filename and double-check the
+target device before writing:
 
 ```sh
 doas dd if=uflinux-0.3.0-x86_64.iso of=/dev/sdX bs=4M oflag=sync status=progress
@@ -56,7 +45,8 @@ reach the desktop. Two things to know:
 The live image loads its root filesystem into RAM and carries Alpine's `linux-firmware`
 collection except the Snapdragon-only `linux-firmware-qcom`, which only ships in the Arrow
 Dragon Q6A image, so it needs noticeably more memory than an installed system. Plan for at
-least 4 GiB.
+least 4 GiB for x86_64. The configured PowerPC live test uses 8 GiB because
+its larger memory pages increase the cost of unpacking the live filesystem.
 
 ## 3. Get online
 
@@ -83,15 +73,17 @@ flyout, and the clock, which opens a calendar with a notification centre. The ba
 | `Super` + `D` | Show the desktop |
 | `Print Screen` | Screenshot and recording tool |
 
-Installed applications include the UFLinux web browser, Files and Software, HardInfo2,
-Mission Center, Ptyxis, and media tools. The v0.3.0 images shipped Firefox ESR.
+The desktop includes Files, Software, System Information, Mission Center, Ptyxis,
+and media tools. The v0.3.0 images use Firefox ESR. The current build selects
+the Firefox ESR-based UFLinux Web Browser.
 See [Desktop overview](./desktop/overview.md) and [Keyboard shortcuts](./reference/keyboard-shortcuts.md).
 
 ## 5. Install when you are ready
 
-Open **Install UFLinux** on the live desktop. The graphical installer can erase a drive
-and create an XFS root, or use prepared partitions. Review the selected drive before confirming.
-[Installation](./installing.md) covers the graphical and command-line installers. You can
+Open **Install UFLinux** on the live desktop or choose **Text-based Installer** in the
+current ISO boot menu. The installer can create or use existing XFS or F2FS partitions.
+The generic riscv64 ISO uses F2FS. Review the selected drive before confirming.
+[Installation](./installing.md) covers all three installer entry points. You can
 also use a preinstalled [device image](./devices/index.md).
 
 <UpstreamSource path="README.md" />

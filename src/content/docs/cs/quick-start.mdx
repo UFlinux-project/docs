@@ -14,28 +14,19 @@ nic nezapíše, dokud nespustíte instalátor.
 
 ## 1. Stažení a ověření
 
-Stáhněte ISO pro svůj stroj z [posledního vydání](https://github.com/UFlinux-project/uflinux/releases)
-spolu se souborem `SHA256SUMS` a zkontrolujte ho:
-
-```sh
-sha256sum -c SHA256SUMS
-```
-
-Máte-li [`gh` CLI](https://cli.github.com/), můžete ověřit i atestaci sestavení:
-
-```sh
-gh attestation verify uflinux-0.3.0-x86_64.iso --repo UFlinux-project/uflinux
-```
-
-Úplný seznam souborů najdete na stránce [Stahování a ověření](./reference/releases.md).
+Stáhněte ISO pro svůj stroj a soubor `SHA256SUMS` ze stejného
+[vydání](https://uflinux.org/cs/downloads/). Podle návodu
+[Stahování a ověření](./reference/releases.md#ověření-staženého-souboru)
+ověřte kontrolní součet i atestaci sestavení.
 
 Většina stolních počítačů potřebuje ISO **x86_64**, testované v QEMU s BIOS i UEFI.
 Rozsah testů dalších architektur popisuje stránka [Architektury a spouštění](./reference/architectures.md).
 
 ## 2. Nabootujte live obraz
 
-Zapište ISO na USB — GNOME Disks, `dd` nebo jakýkoli program na zápis obrazů, který umí
-zkopírovat hybridní ISO:
+Zapište ISO na USB pomocí GNOME Disks, `dd` nebo jiného nástroje, který umí
+zkopírovat hybridní ISO. V příkladu nahraďte název souboru a před zápisem
+zkontrolujte cílové zařízení:
 
 ```sh
 doas dd if=uflinux-0.3.0-x86_64.iso of=/dev/sdX bs=4M oflag=sync status=progress
@@ -53,7 +44,9 @@ Live relace běží celá z média a k přístupu k ploše nepotřebuje síť. D
 Live obraz načítá kořenový systém do RAM a obsahuje i sbírku `linux-firmware` od Alpine,
 jen bez Snapdragon-only `linux-firmware-qcom`, která se dodává jen v obraze pro Arrow Dragon Q6A,
 takže potřebuje výrazně více paměti než
-nainstalovaný systém. Počítejte nejméně s 4 GiB.
+nainstalovaný systém. Pro x86_64 počítejte nejméně se 4 GiB. Nakonfigurovaný test
+živého obrazu na PowerPC používá 8 GiB, protože rozbalení souborového systému
+s většími paměťovými stránkami zabírá více místa.
 
 ## 3. Připojte se k síti
 
@@ -79,15 +72,18 @@ nastavení a hodiny, které otevírají kalendář s centrem oznámení. Základ
 | `Super` + `D` | Zobrazit plochu |
 | `Print Screen` | Nástroj na snímky a záznam obrazovky |
 
-Mezi nainstalované aplikace patří webový prohlížeč UFLinux, správce souborů a aplikací,
-HardInfo2, Mission Center, Ptyxis a multimediální nástroje. Obrazy vydání v0.3.0
-obsahovaly Firefox ESR. Viz [Přehled pracovního prostředí](./desktop/overview.md) a
+Pracovní prostředí obsahuje Soubory, Software, Informace o systému, Mission Center,
+Ptyxis a multimediální nástroje. Obrazy v0.3.0 používají Firefox ESR.
+Aktuální sestavení vybírá webový prohlížeč UFLinux založený na Firefoxu ESR.
+Viz [Přehled pracovního prostředí](./desktop/overview.md) a
 [Klávesové zkratky](./reference/keyboard-shortcuts.md).
 
 ## 5. Instalace, až budete připraveni
 
-Na živé ploše otevřete **Nainstalovat UFLinux**. Grafický instalátor může smazat disk
-a vytvořit kořen XFS nebo použít připravené oddíly. Před potvrzením zkontrolujte vybraný disk.
+Na živé ploše otevřete **Nainstalovat UFLinux** nebo v nabídce aktuálního ISO
+vyberte **Text-based Installer**. Instalátor vytvoří nové nebo použije připravené
+oddíly XFS či F2FS. Obecné ISO pro riscv64 používá F2FS. Před potvrzením
+zkontrolujte vybraný disk.
 Viz [Instalace](./installing.md) a [obrazy pro zařízení](./devices/index.md).
 
 <UpstreamSource path="README.md" />

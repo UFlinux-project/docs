@@ -1,0 +1,32 @@
+---
+title: Jazyk a oblast
+description: Nastavení jazyka prostředí, regionálních formátů a rozložení klávesnice v UFLinuxu.
+---
+
+Otevřete **Nastavení → Jazyk a oblast** nebo spusťte `uflinux-settings --page language`.
+Vyhledávejte podle původního či přeloženého názvu nebo podle kódu, například
+`cs_CZ` či `cz:qwerty`.
+
+## Osobní nastavení
+
+- **Jazyk prostředí** vybírá jazyk v aplikacích, pro které je překlad k dispozici.
+- **Regionální formáty** určují, jak podporované aplikace zobrazují datum a čísla.
+  Automatická volba se řídí jazykem prostředí.
+- **Rozložení klávesnice** vybírá rozložení i jeho variantu. Osobní konfigurace
+  kompozitoru Pila má před touto volbou přednost.
+
+Změny použijte a poté se odhlaste a znovu přihlaste, aby platily v prostředí
+i v nově spuštěných aplikacích. Pro návrat k výchozím volbám instalace
+obnovte výchozí nastavení systému a změnu použijte. Nastavení ukládá osobní volby do souboru
+`$XDG_CONFIG_HOME/uflinux/localization.json`, obvykle v adresáři `~/.config`.
+Prázdné položky přebírají výchozí hodnoty systému.
+
+## Výchozí volby při instalaci
+
+Grafický a textový instalátor nabízejí stejné jazyky a rozložení klávesnice.
+Pokud průvodce nemá překlad do vybraného jazyka, zobrazí se anglicky
+a uloží vybraný jazyk pro nainstalovaný systém. Výchozí hodnoty zapisuje do
+`/etc/uflinux-locale`, `/etc/uflinux-region` a `/etc/uflinux-keyboard`.
+
+Viz [Instalace](../installing.md) a
+[poznámky k implementaci lokalizace](https://github.com/UFlinux-project/uflinux/tree/main/settings#language--region).

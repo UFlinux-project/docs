@@ -6,10 +6,8 @@ source: docs/settings.md
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
-UFLinux Settings is a GTK4 application covering the system controls a desktop session
-needs. It is written in Rust with plain GTK4 and application-local CSS, uses your GTK
-theme, and does **not** depend on libadwaita, GNOME Settings, or the GNOME settings
-daemon.
+The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic
+with the taskbar panels, which use plain GTK4 inside the desktop shell.
 
 `Super` + `I` opens Settings. On narrow windows the sidebar collapses. Use Back to
 return from a detail page or reveal the sidebar. Pages load on demand and are released
@@ -21,8 +19,8 @@ result and press **Enter** to open and highlight the matching control. For examp
 the query. Typing leaves the current page and edits intact. Some results require hardware
 or a running service.
 
-Network has Wi-Fi, Ethernet and VPN controls. Bluetooth has its own page and quick panel
-when compatible hardware is present. Sound separates Output and Input.
+Use [Language & Region](./language-and-region.md) to change the display language,
+regional formats or keyboard layout.
 
 ## Panels and the command line
 
@@ -33,6 +31,7 @@ the flyout on the monitor that owns it.
 ```sh
 uflinux-settings --page network        # full window on one page
 uflinux-settings --panel network --output DP-1
+uflinux-settings --panel bluetooth --output DP-1
 uflinux-settings --panel sound --output DP-1
 uflinux-settings --panel power --output DP-1
 uflinux-settingsctl status
@@ -42,8 +41,8 @@ uflinux-settingsctl brightness 5
 uflinux-settingsctl mute
 uflinux-settingsctl power-profile balanced
 uflinux-settingsctl mitigations status   # or: on | off
-uflinux-settingsctl network on | off
-uflinux-settingsctl wifi on | off
+uflinux-settingsctl network on
+uflinux-settingsctl wifi off
 uflinux-settingsctl scan
 uflinux-settingsctl system-request < request.json
 ```
@@ -51,9 +50,19 @@ uflinux-settingsctl system-request < request.json
 `--quick-settings` is an alias for the Network panel. The GUI reuses its process and
 exits after its last window closes — no shell processes poll for status.
 
-Controls for hardware you do not have are hidden rather than shown as unavailable. Use
-the arrow beside an input or output volume slider to pick which audio device it controls.
-Each panel links to the full page for advanced options.
+Each panel has a gear that opens its full Settings page. Short lists fit their
+contents and long lists scroll. The tabs keep the panel size stable.
+
+- **Network** shows Wi-Fi, Ethernet and VPN tabs when multiple connection types
+  are available. The switch in the Wi-Fi tab controls that radio. **Scan** refreshes
+  the list and **More options** opens hidden and enterprise Wi-Fi setup.
+- **Bluetooth** puts the radio switch next to the title. Choose **Add Device**
+  to scan, **More options** to receive files, or a device name for its controls.
+- **Sound** has Output and Input tabs. Select a device name to change the default.
+  Select a speaker or microphone icon to mute that device or application.
+- **Power** shows battery status and brightness for controllable displays.
+  Where power modes are available, the leaf selects Power saver, the scales
+  select Balanced, and the speedometer selects Performance.
 
 ## Network
 
@@ -73,7 +82,7 @@ expected server domain, and the matching identity/password or client certificate
 Authentication happens in a protected iwd profile while ConnMan stays the connection
 controller. Profiles and imported certificates are machine-wide and root-readable;
 secrets are kept out of shared snapshots and preferences. Forgetting a connection removes
-its certificate files. UFLinux patches Alpine's ConnMan 2.0-r4 package so iwd-managed
+its certificate files. UFLinux patches ConnMan so iwd-managed
 enterprise connections are accepted; the separate `connman-vpn` package builds only the
 WireGuard backend and runs it as `connman-vpnd`.
 
@@ -117,7 +126,7 @@ Audio controls speak the PulseAudio client protocol to **pipewire-pulse**. PipeW
 WirePlumber are the audio stack; there is no PulseAudio server. Devices, profiles, ports,
 defaults, volume, balance, mute and per-application streams share state between the panel
 flyout and the full page, and subscriptions reconnect after a server restart. Input and
-output devices are on separate tabs; the arrow beside a volume slider picks the device.
+output devices are on separate tabs. Select the device name to pick another device.
 
 ## Power
 
@@ -196,7 +205,28 @@ uflinux-settingsctl boot-menu status     # or: show | hide
 too. The same helper regenerates the boot entries, which is also what keeps the splash and
 log-level defaults from being edited out of existence by hand.
 
+## Window tiling
+
+Drag a resizable window toward the indicator at the top centre of a display.
+Point at a tile for a preview and release to snap. The very top edge maximizes
+the window. For keyboard placement press **Super+Z**, move with the arrow keys
+or **Tab**, and press **Enter** or **Space**. **Escape** cancels and **Super+Down**
+restores a snapped window.
+
+Open **Settings → Window Tiling** or run `uflinux-settings --page tiling` to
+choose layouts, adjust activation sensitivity and window gaps, or turn off
+the indicator, preview or shortcut. Duplicate a preset to edit it or choose
+**New Layout**. Split a tile, drag a divider or enter its position, then name
+and save the layout. Keep at least one of the maximum 24 layouts visible.
+Layouts have 2–12 tiles. **Restore Defaults** removes custom layouts after
+confirmation.
+
 ## Displays
+
+Select a display in the preview or its matching tab. Drag it into place or
+expand **Position** to enter coordinates. The **Scale** slider steps from 50%
+to 400% in increments of 25 percentage points and includes the display's
+current custom scale.
 
 Display settings use the compositor's output-management protocol for advertised
 resolution and refresh modes, fractional scale, transforms, placement and enablement.
@@ -208,7 +238,8 @@ Confirmed layouts are saved by display identity and restored at login and on hot
 Missing outputs, duplicate identities, unavailable modes and invalid saved layouts recover
 to a usable preferred-mode display.
 
-VRR requires protocol and hardware support. Pila 0.15 supports SDR only. HDR and mirroring controls are unavailable.
+The **Variable refresh rate** switch appears on displays that report adaptive
+sync support. Pila 0.15 supports SDR.
 
 Backlight values and device hotplug refresh through filtered eudev events. DDC/CI brightness
 uses bounded asynchronous `ddcutil` operations against a connected DRM/EDID identity;
@@ -288,28 +319,17 @@ scanner plugged in later appears without a reboot.
 
 ## NVIDIA Graphics
 
-The NVIDIA driver is **opt-in**: the image carries no kernel module. Installing it from this
-page installs `uflinux-nvidia` together with the UFLinux kernel flavour that the driver was
-built against, and switches the machine onto that kernel, so a change asks for a **restart**.
+The current x86_64 installer downloads the NVIDIA driver when online and all
+detected NVIDIA GPUs are Turing (GTX 16 or RTX 20) or newer. After an offline
+install, use **Settings → NVIDIA Graphics** to install it. Systems with
+unsupported NVIDIA cards use the stock graphics stack. The page lists
+detected cards and their support status.
 
-The page separates three things that are easy to conflate: whether an NVIDIA card is present at
-all, whether the open kernel module supports it, and whether the installed package matches the
-running kernel. The card list and the install switch stay visible whenever a card could
-eventually use the driver; the **open kernel module supports Turing and newer** rule means older
-cards are told plainly that the switch is unavailable for them, and they keep using the open
-source `nouveau` driver from Mesa. A removal control is offered whenever the package is
-installed — even after the card was pulled or detection failed — because removing only half of
-it would strand either the driver or its kernel.
-
-What the package provides: the open kernel module, the userspace driver under `/opt/nvidia`
-(the GLVND OpenGL libraries, Vulkan ICD, EGL, libcuda, NVML and the NVIDIA utilities), udev
-nodes and a sleep hook so suspend and hibernation work. There is no X server in the image; the
-driver runs on Wayland. Module signing follows the kernel: the driver is built against the
-pinned kernel package and its modules are signed with the UFLinux module key, so they load
-without tainting the kernel.
-
-To do the same from a terminal: `apk add uflinux-nvidia` (or `apk del uflinux-nvidia`), then
-restart.
+Settings installs the package, copies the compatible kernel and initramfs to
+the boot partition, and adds a GRUB entry. Restart to use the NVIDIA kernel.
+The stock kernel remains available. To return to it, remove the driver from
+the same page and restart. A manual `apk add uflinux-nvidia` only performs the
+package transaction and leaves the boot configuration unchanged.
 
 ## Default apps and About
 

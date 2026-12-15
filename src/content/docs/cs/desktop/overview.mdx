@@ -21,8 +21,9 @@ nebo napsána pro konkrétní úlohu. Nemá žádné závislosti GNOME nebo KDE.
 | Privilegovaný pomocník | `uflinux-settings-system`, kořen D-Bus + polkit |
 | Pozdravit | ReGreet s temným tématem adw-gtk3 |
 | Terminál | Ptyxis |
-| Správce souborů | Soubory UFLinux (`uflinux-files`, z úložiště aplikací) |
+| Správce souborů | [Soubory UFLinux](./files.md) (`uflinux-files`, z repozitáře aplikací) |
 | Oznámení | Mako |
+| Portály plochy | Pila zajišťuje ScreenCast, Screenshot a GlobalShortcuts. Ostatní portály zajišťuje UFLinux. |
 | Zvuk | PipeWire a WirePlumber, s `pipewire-pulse` |
 | vytváření sítí | ConnMan s iwd |
 | Moc | TLP, plus háček BusyBox `acpid` power-button |
@@ -51,10 +52,11 @@ obrazovku přeskočí a přihlásí uživatele `live` stejným způsobem.
 
 ## Výběr vykreslovacího modulu
 
-Pila používá pro místní relaci DRM/KMS. Na podporovaných grafických kartách
-překládá Mesa Zink volání OpenGL ES do Vulkanu. Pokud to není možné,
-použije se přímo OpenGL ES. Animace, stíny, rozostření a
-trhání obrazu jsou ve výchozím nastavení vypnuté. Relace podporuje SDR.
+Pila používá pro místní relaci DRM/KMS. Nejprve zkouší hardwarové OpenGL ES,
+poté hardwarový Mesa Zink nad Vulkanem a nakonec softwarové vykreslování.
+Při softwarovém vykreslování používá GTK ve výchozím nastavení Cairo.
+Animace, stíny, rozostření a trhání obrazu jsou ve výchozím nastavení vypnuté.
+Pila 0.15 podporuje SDR.
 Dotykové obrazovky a grafické tablety zatím Pila 0.15 nepodporuje.
 
 Relaci RDP ukončíte odhlášením. Pila na zamčené obrazovce blokuje vstup
@@ -69,14 +71,18 @@ Nainstalovaný systém dostane meta balíček `uflinux-desktop-meta` a do něj p
 - přehrávač médií **Celuloid** a BitTorrent klient **Transmission**
 - upozornění **Mako**
 - **GNOME Disks** a **File Roller** pro obrazy a archivy
-- **gpu-screen-recorder** jako backend snímků obrazovky a nahrávání obrazovky, s ovladačem
-  VA-API Mesa, takže hardwarové kódování funguje
-- **UFLinux Files**, **UFLinux Software**, **HardInfo2** a **Mission Center** z repozitáře aplikací
+- **Snímání obrazovky UFLinux** pro snímky a **gpu-screen-recorder** pro záznam videa
+  na podporovaných kodérech
+- **Soubory UFLinux**, **Software UFLinux**, **Informace o systému** (HardInfo2),
+  **Mission Center** a poštovní klient **Hylki** z repozitáře aplikací
+- **Textový editor GNOME**, **Amberol** a **GNOME Papers**
 - **BlueZ** pro Bluetooth a VPN démon ConnMan pro WireGuard tunely
 - zásobník **CUPS** a **SANE** pro tisk a skenování
 
-Aktuální sestavení instalují **webový prohlížeč UFLinux** s uBlock Origin na všech
-čtyřech architekturách. Obrazy vydání v0.3.0 obsahovaly Firefox ESR.
+Aktuální sestavení vybírají **webový prohlížeč UFLinux** z repozitáře aplikací na
+všech čtyřech architekturách. Vychází z Firefoxu ESR a obsahuje uBlock Origin a
+filtr podle hardwarové podpory kodeků. Obrazy v0.3.0 používaly Firefox ESR z Alpine.
+Viz [Vydání a vývojová sestavení](../reference/releases.md#vydání-a-vývojová-sestavení).
 
 Tisk a skenování jsou **nainstalované, ale nečinné**: `cupsd` a `avahi-daemon` nejsou v žádném
 runlevelu a Dokumentový skener zůstává skrytý, dokud zásobník nezapne přepínač v
@@ -86,14 +92,15 @@ runlevelu a Dokumentový skener zůstává skrytý, dokud zásobník nezapne př
 zakázána**, takže na žádném portu nic neposlouchá, dokud ji nezapnete — viz [Vzdálená
 plocha](./remote-desktop.md).
 
-Repozitář aplikací obsahuje kromě předinstalovaných programů také aplikace `*craft`.
+Repozitář aplikací obsahuje také doplňkové balíčky. Viz
+[Aktualizace a balíčky](../updating.md).
 
 ## Paměť
 
-Nainstalovaný desktop je sestaven a přijat proti referenčnímu cíli **512 MiB RAM, jeden
-displej a swap v zram**. Živý obraz je jiný příběh: rozbalí plochu a celé téma ikon
-Papirus-Dark do kořenového adresáře tmpfs, jehož výchozí kapacita je 75 % RAM, takže živé
-relace potřebují alespoň 4 GiB.
+Test nainstalovaného prostředí na x86_64 používá **512 MiB RAM, jeden displej
+a swap v zram**. Živý obraz se rozbaluje do tmpfs s výchozí kapacitou 75 % RAM.
+Pro živé médium x86_64 počítejte se 4 GiB. Test živého obrazu pro PowerPC
+používá 8 GiB a výchozím motivem ikon na této architektuře je Adwaita.
 
 Součásti pozadí jsou rozpočteny na ≤16 MiB PSS, úplné nastavení UI na ≤80 MiB a rozbalovací
 nabídka na ≤64 MiB. Naměřená čísla viz [Ověřovací záznam](../developer/validation.md).

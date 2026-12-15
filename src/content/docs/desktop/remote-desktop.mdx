@@ -12,10 +12,9 @@ Services: one broker, one private session per logged-in user, and no shared desk
 connected user gets their own headless `pila` compositor, so two people on one machine
 neither see nor drive each other's desktop.
 
-**It is disabled by default.** Until you enable it nothing listens on any port, and while
-enabled and idle the broker is a single small process with no listeners and no children.
-Encoder initialisation, the per-user compositor and the web gateway's session state all
-appear on the first connection and are torn down again when the last client leaves.
+**It is disabled by default.** Once enabled and started, the service opens the
+configured RDP listener and, if enabled, the web gateway listener. A user's
+compositor and encoder start on connection and are cleaned up when the session ends.
 
 ## Enabling it
 
@@ -26,10 +25,11 @@ it turns the service on and off, and every change it makes goes through the
 From a terminal, `uflinux-rdsctl` does the same:
 
 ```sh
-uflinux-rdsctl enable      # sets the enabled key and adds the service to boot
+doas uflinux-rdsctl enable # adds the service to the default runlevel
+doas uflinux-rdsctl start  # starts the service if needed
 uflinux-rdsctl status      # listeners and session roster
 uflinux-rdsctl sessions    # who is connected
-uflinux-rdsctl disconnect SESSION_ID
+doas uflinux-rdsctl disconnect SESSION_ID
 ```
 
 `start` and `stop` ask a running broker to open or close its listeners and therefore work
@@ -124,8 +124,8 @@ enables Remote Desktop can drop it.
 
 ## Moonlight streaming
 
-Turn on **Moonlight (GameStream)** in **Settings → Remote Desktop**. The switch
-works independently of RDP and the browser client.
+With `uflinux-rds-moonlight` installed, turn on **Moonlight (GameStream)** in
+**Settings → Remote Desktop**. It works independently of RDP and the browser client.
 
 1. Add the UFLinux host in Moonlight. Enter the PIN shown by Moonlight on the
    corresponding pairing request in Settings. For the Moonlight Qt command

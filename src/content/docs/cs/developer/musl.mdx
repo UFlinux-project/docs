@@ -26,6 +26,10 @@ cílích**. Builder stáhne připnutý commit mimallocu zaznamenaný v
 pro rebuild bez sítě. Sdílená knihovna se navíc přepíše **BOLTem na x86_64, aarch64 a
 riscv64**.
 
+Aktuální dynamický zavaděč na x86_64 také vyhrazuje statické úložiště vláken
+pro dynamicky načítanou knihovnu NVIDIA OpenGL. Zapíná je parametr
+`LIBC_NVIDIA_BUILD` v receptu pro x86_64.
+
 ## Nahrát BOLT profil a znovu ho přehrát
 
 Na buildovacím stroji s Ubuntu 26.04 nainstalujte `bolt-22` a `linux-tools-generic`.

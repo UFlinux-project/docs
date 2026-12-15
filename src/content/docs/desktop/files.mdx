@@ -1,0 +1,50 @@
+---
+title: UFLinux Files
+description: Navigate folders, use tabs and split views, and connect drives and network shares in UFLinux Files.
+---
+
+Open **Files** from the taskbar or press **Super+E**. **Computer** shows
+preferred folders and local volumes. This guide describes the current
+UFLinux Files source. Installed versions may have a different layout.
+
+## Browse and find files
+
+- Choose an icon grid, a list, or Miller columns from the view menu. Columns
+  show adjacent levels of the folder hierarchy.
+- Press **Ctrl+L** to enter a path or URI and **Alt+Up** to go to the
+  parent folder. **Ctrl+D** adds or removes the current folder's sidebar bookmark.
+- Use **Ctrl+F** to filter the current folder or **Ctrl+Shift+F** to search
+  the index. Press **Esc** to close the filter or search.
+- Press **Ctrl+T** to open the current location in a new tab, **Ctrl+W**
+  to close it and **Ctrl+Shift+T** to reopen a closed tab. Press **F3**
+  to show two tabs side by side or separate them. **F6** moves focus between panes.
+- ZIP, TAR and 7z archives open as read-only folders. **Ctrl+E** extracts
+  an archive into a folder.
+
+## Drives and network shares
+
+Select a drive in **Computer** or the sidebar to open it. Files can
+automatically mount supported, unencrypted USB volumes while it is running.
+Use **Unmount** to detach a volume or **Eject** to unmount a drive's volumes
+before removing it. If a volume is busy, close the files or applications using it
+before trying again. Eligible blank or removable volumes can open the GNOME Disks
+format dialog.
+
+Open **Network** and choose **Connect to Server** for SMB, NFS, SFTP, WebDAV
+or FTP. Manual SMB and NFS mounts ask for your local account password.
+SMB server credentials are entered separately. **Disconnect** keeps the saved
+connection available for **Reconnect**. **Forget** removes the saved entry
+and its saved credentials. A connection that requires authorization has to
+be reopened from Network after login.
+
+## Trash and Bluetooth
+
+Use **Trash** to restore deleted files from the home trash and supported mounted
+volumes. **Ctrl+Z** can undo the most recent supported file operation.
+
+With Bluetooth enabled, select up to 64 local files and choose **Send via Bluetooth**.
+Select a paired device that supports Object Push. See
+[Bluetooth in Settings](./settings.md#bluetooth) to pair a device or receive files.
+
+See the [UFLinux Files repository](https://github.com/UFlinux-project/uflinux-files)
+for the complete shortcut and mount reference.

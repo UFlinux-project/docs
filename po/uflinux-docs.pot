@@ -12,19 +12,6 @@ msgstr ""
 
 msgid ""
 "\n"
-"(the GLVND OpenGL libraries, Vulkan ICD, EGL, libcuda, NVML and the NVIDIA "
-"utilities), udev\n"
-"nodes and a sleep hook so suspend and hibernation work. There is no X "
-"server in the image; the\n"
-"driver runs on Wayland. Module signing follows the kernel: the driver is "
-"built against the\n"
-"pinned kernel package and its modules are signed with the UFLinux module "
-"key, so they load\n"
-"without tainting the kernel."
-msgstr ""
-
-msgid ""
-"\n"
 "account with password-authenticated "
 msgstr ""
 
@@ -50,6 +37,11 @@ msgstr ""
 
 msgid ""
 "\n"
+"before reading "
+msgstr ""
+
+msgid ""
+"\n"
 "checks package availability against the live indexes."
 msgstr ""
 
@@ -65,6 +57,11 @@ msgstr ""
 
 msgid ""
 "\n"
+"for differences between tagged images and current builds."
+msgstr ""
+
+msgid ""
+"\n"
 "for musl 1.2.6), so apk selects it during normal installs and upgrades "
 "instead of Alpine's lower\n"
 "version. The loader still reports the original musl version. Start a new "
@@ -72,6 +69,25 @@ msgid ""
 "whenever an input or a profile changes — the repository rejects changes to "
 "a package with an\n"
 "already published version."
+msgstr ""
+
+msgid ""
+"\n"
+"for the complete shortcut and mount reference."
+msgstr ""
+
+msgid ""
+"\n"
+"for the differences between release images and development builds. Hardware\n"
+"support and validation vary by image."
+msgstr ""
+
+msgid ""
+"\n"
+"in the three-dot menu or open it from Files. An APK whose signature cannot "
+"be\n"
+"verified requires separate confirmation and fresh administrator "
+"authorization."
 msgstr ""
 
 msgid ""
@@ -92,6 +108,16 @@ msgstr ""
 msgid ""
 "\n"
 "module — another reason the dependency index is regenerated."
+msgstr ""
+
+msgid ""
+"\n"
+"on its welcome screen to use a shell, or run "
+msgstr ""
+
+msgid ""
+"\n"
+"on ppc64le, and GNOME's "
 msgstr ""
 
 msgid ""
@@ -149,12 +175,17 @@ msgstr ""
 
 msgid ""
 "\n"
-"root at "
+"restores a snapped window."
 msgstr ""
 
 msgid ""
 "\n"
 "selects it again. No GNOME desktop or settings daemon is needed."
+msgstr ""
+
+msgid ""
+"\n"
+"still uses labwc and selects the UFLinux Web Browser."
 msgstr ""
 
 msgid ""
@@ -172,6 +203,38 @@ msgstr ""
 msgid ""
 "\n"
 "the image writes "
+msgstr ""
+
+msgid ""
+"\n"
+"to change the default source order. A source chosen for an application on "
+"its\n"
+"own page is remembered for that application."
+msgstr ""
+
+msgid ""
+"\n"
+"to check the ISO and its build attestation."
+msgstr ""
+
+msgid ""
+"\n"
+"to close it and "
+msgstr ""
+
+msgid ""
+"\n"
+"to follow the progress of a transaction."
+msgstr ""
+
+msgid ""
+"\n"
+"to scan, "
+msgstr ""
+
+msgid ""
+"\n"
+"to show two tabs side by side or separate them. "
 msgstr ""
 
 msgid ""
@@ -428,6 +491,9 @@ msgstr ""
 msgid " (default "
 msgstr ""
 
+msgid " (HardInfo2),\n"
+msgstr ""
+
 msgid " (or "
 msgstr ""
 
@@ -503,6 +569,9 @@ msgid ""
 "overrides either default."
 msgstr ""
 
+msgid " adds or removes the current folder's sidebar bookmark."
+msgstr ""
+
 msgid " affected packages rather than merely re-signing unknown binaries."
 msgstr ""
 
@@ -543,9 +612,6 @@ msgid ""
 "what the Settings switch promises — while any other field is adopted "
 "without disturbing a\n"
 "running service."
-msgstr ""
-
-msgid " also toggle it. It uses Papirus-Dark icons and your selected GTK theme."
 msgstr ""
 
 msgid ""
@@ -611,10 +677,10 @@ msgid ""
 "root-owned policy in "
 msgstr ""
 
-msgid " and Alpine's\n"
+msgid " and an example update URL."
 msgstr ""
 
-msgid " and an example update URL."
+msgid " and apply the change. Settings saves personal overrides in\n"
 msgstr ""
 
 msgid " and are compiled into "
@@ -626,6 +692,9 @@ msgstr ""
 msgid ""
 " and cannot create missing directories on a read-only filesystem, and\n"
 "without them OpenRC loses its device nodes and kernel interfaces."
+msgstr ""
+
+msgid " and choose "
 msgstr ""
 
 msgid " and enables MTU probing, and it deliberately does\n"
@@ -662,9 +731,6 @@ msgid ""
 msgstr ""
 
 msgid " and manual dispatch build development images "
-msgstr ""
-
-msgid " and mount the boot filesystem separately at "
 msgstr ""
 
 msgid ""
@@ -718,6 +784,13 @@ msgid ""
 msgstr ""
 
 msgid ""
+" and search. App classification uses metadata\n"
+"including AppStream and installed desktop entries, plus the alias table "
+"used\n"
+"to map APK packages to applications."
+msgstr ""
+
+msgid ""
 " and selected device nodes but not host sysfs — it is a build environment, "
 "not a\n"
 "security boundary for hostile source."
@@ -729,10 +802,13 @@ msgstr ""
 msgid " and the board's "
 msgstr ""
 
+msgid " and the boot filesystem separately at "
+msgstr ""
+
 msgid " and the profile writes them into the initramfs."
 msgstr ""
 
-msgid " and the release build records for details."
+msgid " and the project’s\n"
 msgstr ""
 
 msgid ""
@@ -747,6 +823,9 @@ msgid ""
 "on the "
 msgstr ""
 
+msgid " and upgrade transactions retain\n"
+msgstr ""
+
 msgid ""
 " and uploads images, checksums and attestations to\n"
 "the already-published release. Because it runs last and is marked "
@@ -757,6 +836,9 @@ msgid ""
 "the generated boot entries when you change it, so applying it needs "
 "administrator authorization\n"
 "and "
+msgstr ""
+
+msgid " and, on x86_64,\n"
 msgstr ""
 
 msgid " and, when available, "
@@ -802,11 +884,6 @@ msgid ""
 msgstr ""
 
 msgid " as the Pages source."
-msgstr ""
-
-msgid ""
-" as the screenshot and screen-recording backend, with a VA-API Mesa\n"
-"driver so hardware encoding works"
 msgstr ""
 
 msgid ""
@@ -939,7 +1016,10 @@ msgid ""
 "panel."
 msgstr ""
 
-msgid " by browsing."
+msgid " can undo the most recent supported file operation."
+msgstr ""
+
+msgid " cancels and "
 msgstr ""
 
 msgid " certify wireless association."
@@ -979,6 +1059,14 @@ msgstr ""
 msgid " configuration. See\n"
 msgstr ""
 
+msgid " contains "
+msgstr ""
+
+msgid ""
+" controls how supported applications display dates and\n"
+"numbers. The automatic setting follows the display language."
+msgstr ""
+
 msgid ""
 " controls these images and Pila’s Alt+Tab grid.\n"
 "With previews disabled, hover cards keep their titles and Alt+Tab uses the "
@@ -995,7 +1083,7 @@ msgid " covering Pi 3, 4 and 5"
 msgstr ""
 
 msgid ""
-" covers the graphical and command-line installers. You can\n"
+" covers all three installer entry points. You can\n"
 "also use a preinstalled "
 msgstr ""
 
@@ -1005,8 +1093,9 @@ msgid ""
 msgstr ""
 
 msgid ""
-" depend on libadwaita, GNOME Settings, or the GNOME settings\n"
-"daemon."
+" data is available.\n"
+"When it is unavailable, the simplified UFLinux leaf takes that position.\n"
+"The leaf and logotype use pinned artwork."
 msgstr ""
 
 msgid " describes that digest, not the algorithm. "
@@ -1032,6 +1121,11 @@ msgid ""
 "Document Scanner. Group membership and the scanner shortcut take effect "
 msgstr ""
 
+msgid ""
+" device image uses a gzip initramfs because its vendor kernel\n"
+"disables "
+msgstr ""
+
 msgid " device tree."
 msgstr ""
 
@@ -1047,16 +1141,6 @@ msgstr ""
 msgid " driver claims — so the board lists them in\n"
 msgstr ""
 
-msgid " driver from "
-msgstr ""
-
-msgid ""
-" driver from Mesa. A removal control is offered whenever the package is\n"
-"installed — even after the card was pulled or detection failed — because "
-"removing only half of\n"
-"it would strand either the driver or its kernel."
-msgstr ""
-
 msgid ""
 " drop-in prevents double handling;\n"
 "lid policy keeps elogind defaults. Installing another "
@@ -1070,6 +1154,9 @@ msgstr ""
 msgid ""
 " EFI driver comes from Nura, the postmarketOS\n"
 "distribution, and is "
+msgstr ""
+
+msgid " EFI driver from "
 msgstr ""
 
 msgid ""
@@ -1120,6 +1207,11 @@ msgid ""
 msgstr ""
 
 msgid ""
+" extracts\n"
+"an archive into a folder."
+msgstr ""
+
+msgid ""
 " fallback on machines without a firmware logo; only\n"
 "the logotype box is cut from the upstream bootloader splash for the "
 "watermark, without\n"
@@ -1136,7 +1228,7 @@ msgstr ""
 msgid " feature verifies native renderer takeover; and\n"
 msgstr ""
 
-msgid " file, then check it:"
+msgid " file:"
 msgstr ""
 
 msgid ""
@@ -1153,20 +1245,6 @@ msgstr ""
 msgid ""
 " files it copies in, so firmware wanted by a driver that is built into\n"
 "the kernel has no "
-msgstr ""
-
-msgid ""
-" finds the application, not the nine packages whose names\n"
-"contain those four letters. The filtering is deliberate and it is described "
-"below,\n"
-"because a list that hides things has to say what it hides and on what "
-"grounds."
-msgstr ""
-
-msgid ""
-" first, which installs a board device tree\n"
-"before the menu runs — covering boards whose firmware provides none — and "
-"only then reads\n"
 msgstr ""
 
 msgid ""
@@ -1199,6 +1277,11 @@ msgid " flavour, built from the board vendor's tree and installed normally."
 msgstr ""
 
 msgid " flavour's kernel image and the initramfs from those two paths. Alongside "
+msgstr ""
+
+msgid ""
+" for\n"
+"video recording on supported encoders"
 msgstr ""
 
 msgid " for allocation failures."
@@ -1239,7 +1322,19 @@ msgid ""
 "version change, and update the exact desktop dependency at the same time."
 msgstr ""
 
-msgid " for PowerPC if selecting a mode explicitly. Add "
+msgid " for PowerPC if selecting a mode explicitly. Repeat "
+msgstr ""
+
+msgid " for screenshots and "
+msgstr ""
+
+msgid ""
+" for SMB, NFS, SFTP, WebDAV\n"
+"or FTP. Manual SMB and NFS mounts ask for your local account password.\n"
+"SMB server credentials are entered separately. "
+msgstr ""
+
+msgid " for system package management."
 msgstr ""
 
 msgid " for that "
@@ -1253,16 +1348,15 @@ msgstr ""
 msgid " for the architecture — "
 msgstr ""
 
-msgid ""
-" for the browser and Flathub for the chat client is a normal thing\n"
-"to want. The choice is remembered against the application, not against the "
-"package\n"
-"name, and it does not change the order for anything else. Clearing it "
-"returns the\n"
-"application to the list above."
+msgid " for the configured coverage."
 msgstr ""
 
-msgid " for the full list of files."
+msgid ""
+" for the configured matrix and\n"
+"the release build records for results on a particular image."
+msgstr ""
+
+msgid " for the repository configuration."
 msgstr ""
 
 msgid " for the scope of the test coverage."
@@ -1304,12 +1398,30 @@ msgid ""
 msgstr ""
 
 msgid ""
-" from the application menu. Select the language, keyboard, installation\n"
-"source, disk, account and time zone, then review and confirm the proposed "
-"changes."
+" from an\n"
+"interactive live console."
+msgstr ""
+
+msgid ""
+" from the application menu. Select the language, keyboard, time zone,\n"
+"disk, account and optional software suites, then review and confirm the "
+"proposed changes."
+msgstr ""
+
+msgid ""
+" from the apps repository on all\n"
+"four architectures. It is based on Firefox ESR and includes uBlock Origin "
+"and a\n"
+"hardware codec filter. The v0.3.0 release images used Alpine's Firefox ESR."
 msgstr ""
 
 msgid " from the matching stable "
+msgstr ""
+
+msgid " from the same\n"
+msgstr ""
+
+msgid " from the taskbar or press "
 msgstr ""
 
 msgid ""
@@ -1354,17 +1466,17 @@ msgstr ""
 msgid " GRUB's "
 msgstr ""
 
+msgid ""
+" has Output and Input tabs. Select a device name to change the default.\n"
+"Select a speaker or microphone icon to mute that device or application."
+msgstr ""
+
 msgid " has passwordless local "
 msgstr ""
 
 msgid ""
 " has separate installation and reboot tests that gate\n"
 "publication."
-msgstr ""
-
-msgid ""
-" holds applications: things with a name, an icon and a description that\n"
-"you would choose. "
 msgstr ""
 
 msgid ""
@@ -1379,18 +1491,6 @@ msgid ""
 "file you had changed."
 msgstr ""
 
-msgid ""
-" holds what has a newer version\n"
-"somewhere. Search covers all of it and answers as you type, from the copy "
-"on disk\n"
-"rather than from a request per keystroke."
-msgstr ""
-
-msgid ""
-" holds what is on the machine, including the parts\n"
-"of the system you never chose. "
-msgstr ""
-
 msgid " identifying device, method and observation. Then run:"
 msgstr ""
 
@@ -1398,11 +1498,6 @@ msgid " if you like, and use "
 msgstr ""
 
 msgid " image"
-msgstr ""
-
-msgid ""
-" image compresses its initramfs with\n"
-"gzip, because that board's vendor kernel disables "
 msgstr ""
 
 msgid ""
@@ -1438,12 +1533,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-" image targets the Arrow Dragon Q6A and similar QCS6490 boards. It is the "
-"one\n"
-"UFLinux device image that needs a kernel from another distribution, and the "
-"reason it is\n"
-"labelled experimental is specific and worth understanding before you flash "
-"one."
+" image targets the Arrow Dragon Q6A and similar QCS6490 boards.\n"
+"It uses the UFLinux "
 msgstr ""
 
 msgid ""
@@ -1461,28 +1552,21 @@ msgid ""
 msgstr ""
 
 msgid ""
-" images are UFLinux written straight onto a PC's storage: no live session "
-"and\n"
-"no installer — you flash the image, boot it, and log in. They are the only "
-"device targets\n"
-"that are not boards, and the only ones that carry a BIOS and a UEFI boot "
-"chain on the same\n"
-"disk."
+" images install directly onto a PC's storage. Write the image,\n"
+"boot it and log in. These images carry both BIOS and UEFI boot chains on "
+"the\n"
+"same disk."
 msgstr ""
 
 msgid ""
-" images use XFS, the same filesystem as an installed ISO system, since a "
-"hard\n"
-"drive, SSD or virtual disk has none of those constraints."
+" images use XFS, the default for ISO installations on kernels\n"
+"that support it."
 msgstr ""
 
 msgid " in\n"
 msgstr ""
 
 msgid " in "
-msgstr ""
-
-msgid " in every current default — and GNOME's "
 msgstr ""
 
 msgid " in Settings → Power: choose "
@@ -1496,6 +1580,14 @@ msgid ""
 "diagnosing a boot problem — the change takes effect on the next boot and "
 "survives\n"
 "upgrades."
+msgstr ""
+
+msgid ""
+" in the\n"
+"current ISO boot menu. The installer can create or use existing XFS or F2FS "
+"partitions.\n"
+"The generic riscv64 ISO uses F2FS. Review the selected drive before "
+"confirming.\n"
 msgstr ""
 
 msgid " in the 1 MiB BIOS boot partition, and its modules in\n"
@@ -1530,6 +1622,11 @@ msgid " in the taskbar, or open "
 msgstr ""
 
 msgid ""
+" in the three-dot menu to\n"
+"include them in "
+msgstr ""
+
+msgid ""
 " independently for AC and battery. Changes need administrator "
 "authorization, and\n"
 "Suspend is rejected where unavailable. The default short-press action is "
@@ -1545,6 +1642,9 @@ msgid ""
 "hook; release, repeat and unrelated events are ignored. The installed VM "
 "verifies real TLP\n"
 "transitions and physical-key Do nothing and Shut down behaviour."
+msgstr ""
+
+msgid " installed, turn on "
 msgstr ""
 
 msgid ""
@@ -1605,23 +1705,6 @@ msgid " is "
 msgstr ""
 
 msgid ""
-" is a library, a font, a data file, a shell completion. It is what\n"
-"an application pulled in, and it has no icon or description of its own to "
-"show."
-msgstr ""
-
-msgid ""
-" is a program that is furniture: a shell, a daemon, a driver\n"
-"helper, the tool a service runs. It is on the Installed page, it has its "
-"own filter\n"
-"in the search field, and it can be installed from there — the filter is "
-"what makes\n"
-"it findable, not what makes it possible — but it is not in Explore, because "
-"nobody\n"
-"chooses "
-msgstr ""
-
-msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
 "exits after its last window closes — no shell processes poll for status."
 msgstr ""
@@ -1631,11 +1714,6 @@ msgid ""
 "instead, so a release does not fail on a size that was already visible in "
 "the previous run; each\n"
 "image record also stores the ISO's exact length as "
-msgstr ""
-
-msgid ""
-" is based on Alpine Linux 3.25.0. Hardware support and validation vary by "
-"image."
 msgstr ""
 
 msgid ""
@@ -1720,15 +1798,13 @@ msgid ""
 msgstr ""
 
 msgid ""
-" kernel\n"
-"flavour and the vendor driver on top of this image, exactly as it does on "
-"an installed system —\n"
-"see "
+" keeps the saved\n"
+"connection available for "
 msgstr ""
 
 msgid ""
-" kernel APKs provide both capabilities on all four architectures, and the\n"
-"UFLinux kernel build refuses a flavour whose final configuration drops "
+" kernel and is experimental pending physical\n"
+"validation of the current boot chain."
 msgstr ""
 
 msgid " kernel flavour, booted by the board's own VideoCore firmware."
@@ -1783,6 +1859,15 @@ msgid " line in the boot log rather than a failed service."
 msgstr ""
 
 msgid ""
+" lists published images.\n"
+"The current development tree is based on Alpine 3.25.0. ISO validation "
+"varies\n"
+"by architecture, and QCS6490 and SpacemiT K1 device images are "
+"experimental.\n"
+"See "
+msgstr ""
+
+msgid ""
 " lists the distribution, Alpine, apps and kernel\n"
 "repositories. Device builds verify the apps and web-browser signing keys "
 "against the\n"
@@ -1790,14 +1875,10 @@ msgid ""
 msgstr ""
 
 msgid ""
-" lists what has a newer version, from which source, and how much it\n"
-"will download and occupy. Nothing is installed by reading that page. "
-"Installing,\n"
-"removing and updating ask you for your password once per session; changing "
-"the list\n"
-"of repositories asks every time, because a new repository is a statement "
-"about\n"
-"software nobody has looked at yet."
+" lists the published assets it\n"
+"has release metadata for. The v0.3.0 images use labwc and Alpine's Firefox "
+"ESR.\n"
+"The "
 msgstr ""
 
 msgid " load the required modules first."
@@ -1809,10 +1890,7 @@ msgstr ""
 msgid " lock the session manually."
 msgstr ""
 
-msgid ""
-" manage its boot files, and a kernel update reaches the board the same way "
-"it\n"
-"reaches a PC."
+msgid " mail from the apps repository"
 msgstr ""
 
 msgid ""
@@ -1865,15 +1943,15 @@ msgstr ""
 msgid " module with "
 msgstr ""
 
+msgid " moves focus between panes."
+msgstr ""
+
 msgid " names "
 msgstr ""
 
 msgid ""
 " names the\n"
 "repository, the targets each architecture may use, and the "
-msgstr ""
-
-msgid " nor the policy recorded in "
 msgstr ""
 
 msgid " notifications"
@@ -1969,13 +2047,15 @@ msgstr ""
 msgid " on the ESP. The core image carries an early\n"
 msgstr ""
 
+msgid ""
+" on the FAT32 partition. On MBR, leave at least 1 MiB before the first "
+"partition and mark only the primary FAT32 boot partition active."
+msgstr ""
+
 msgid " on the generic and Dragon Q6A flavours ("
 msgstr ""
 
-msgid ""
-" on the live desktop. The graphical installer can erase a drive\n"
-"and create an XFS root, or use prepared partitions. Review the selected "
-"drive before confirming.\n"
+msgid " on the live desktop or choose "
 msgstr ""
 
 msgid ""
@@ -1989,9 +2069,27 @@ msgstr ""
 msgid " on the root partition, then "
 msgstr ""
 
+msgid " on the welcome page."
+msgstr ""
+
+msgid " on x86_64, aarch64 and riscv64, "
+msgstr ""
+
 msgid ""
 " once and owns it — otherwise the distro helper would rewrite the\n"
 "menu on every package update, and on a "
+msgstr ""
+
+msgid ""
+" Once enabled and started, the service opens the\n"
+"configured RDP listener and, if enabled, the web gateway listener. A user's\n"
+"compositor and encoder start on connection and are cleaned up when the "
+"session ends."
+msgstr ""
+
+msgid ""
+" only performs the\n"
+"package transaction and leaves the boot configuration unchanged."
 msgstr ""
 
 msgid " OpenRC service — from the\n"
@@ -2005,6 +2103,12 @@ msgid ""
 "each incoming file within 30 seconds. Locking ends the receive window. "
 "Device-specific\n"
 "modules are experimental. See the "
+msgstr ""
+
+msgid " opens hidden and enterprise Wi-Fi setup."
+msgstr ""
+
+msgid " opens on "
 msgstr ""
 
 msgid ""
@@ -2046,6 +2150,9 @@ msgid ""
 "resolver alongside it."
 msgstr ""
 
+msgid " or Display key"
+msgstr ""
+
 msgid " or host instruction-set tuning."
 msgstr ""
 
@@ -2078,7 +2185,16 @@ msgstr ""
 msgid " or reflashing."
 msgstr ""
 
+msgid " or run "
+msgstr ""
+
 msgid " or the "
+msgstr ""
+
+msgid ""
+" or the sidebar to open it. Files can\n"
+"automatically mount supported, unencrypted USB volumes while it is running.\n"
+"Use "
 msgstr ""
 
 msgid ""
@@ -2183,11 +2299,6 @@ msgstr ""
 msgid " packages eligible again."
 msgstr ""
 
-msgid ""
-" page lists the sources in the order they are used, and you can\n"
-"move one up or down. The store writes one file of its own,\n"
-msgstr ""
-
 msgid " page."
 msgstr ""
 
@@ -2283,12 +2394,10 @@ msgid ""
 "mapped."
 msgstr ""
 
-msgid ""
-" productivity and\n"
-"media applications are available from the same repository as Files."
+msgid " prompts"
 msgstr ""
 
-msgid " prompts"
+msgid " puts the radio switch next to the title. Choose "
 msgstr ""
 
 msgid ""
@@ -2316,13 +2425,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-" reached its end of life on 1 November 2026 — but its UFLinux line answers\n"
-"404 and no new UFLinux or apps package reaches it. That is the rule above "
-"rather than a state\n"
-"to repair by hand: the way onto 3.25 is a reinstall from the current ISO."
-msgstr ""
-
-msgid ""
 " reads its request from standard\n"
 "input; "
 msgstr ""
@@ -2334,6 +2436,11 @@ msgid ""
 " records\n"
 "dependency data. The Start menu is not a separate crate: its sources live "
 "in\n"
+msgstr ""
+
+msgid ""
+" refreshes\n"
+"the list and "
 msgstr ""
 
 msgid ""
@@ -2357,6 +2464,17 @@ msgid ""
 "Plymouth can quit while retaining its splash. After 15 seconds without a "
 "signal it quits\n"
 "normally. Live, installed, and device images enable these OpenRC services."
+msgstr ""
+
+msgid ""
+" removes custom layouts after\n"
+"confirmation."
+msgstr ""
+
+msgid ""
+" removes the saved entry\n"
+"and its saved credentials. A connection that requires authorization has to\n"
+"be reopened from Network after login."
 msgstr ""
 
 msgid ""
@@ -2413,11 +2531,7 @@ msgid ""
 "root is guaranteed to be unmounted, so it runs\n"
 msgstr ""
 
-msgid ""
-" rule means older\n"
-"cards are told plainly that the switch is unavailable for them, and they "
-"keep using the open\n"
-"source "
+msgid " root at "
 msgstr ""
 
 msgid ""
@@ -2488,6 +2602,16 @@ msgstr ""
 msgid " selects Dark Ivy again."
 msgstr ""
 
+msgid ""
+" selects the language for applications with an available\n"
+"translation."
+msgstr ""
+
+msgid ""
+" selects the layout and variant. Personal Pila\n"
+"configuration takes precedence over the managed keyboard preferences."
+msgstr ""
+
 msgid " serial console at 115200 8n1, and use "
 msgstr ""
 
@@ -2541,6 +2665,21 @@ msgid " ships without either, under the same tag."
 msgstr ""
 
 msgid ""
+" shows\n"
+"preferred folders and local volumes. This guide describes the current\n"
+"UFLinux Files source. Installed versions may have a different layout."
+msgstr ""
+
+msgid " shows available versions and download sizes. Use "
+msgstr ""
+
+msgid ""
+" shows battery status and brightness for controllable displays.\n"
+"Where power modes are available, the leaf selects Power saver, the scales\n"
+"select Balanced, and the speedometer selects Performance."
+msgstr ""
+
+msgid ""
 " shows indexed applications first, then matching file and folder names\n"
 "from the file manager's configured search roots. Local application matches "
 "supplement the\n"
@@ -2556,6 +2695,11 @@ msgid ""
 msgstr ""
 
 msgid ""
+" shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\n"
+"are available. The switch in the Wi-Fi tab controls that radio. "
+msgstr ""
+
+msgid ""
 " sidecar.\n"
 "Download the assets named in "
 msgstr ""
@@ -2568,6 +2712,12 @@ msgstr ""
 msgid ""
 " site) at GitHub Pages and set the\n"
 "same custom domain in "
+msgstr ""
+
+msgid ""
+" slider steps from 50%\n"
+"to 400% in increments of 25 percentage points and includes the display's\n"
+"current custom scale."
 msgstr ""
 
 msgid ""
@@ -2591,12 +2741,6 @@ msgstr ""
 msgid ""
 " still selects firmware for initramfs\n"
 "drivers, and the live root includes the "
-msgstr ""
-
-msgid ""
-" stops being served.\n"
-"A machine installed against 3.24 keeps running and keeps taking Alpine's "
-"own "
 msgstr ""
 
 msgid " subpackages "
@@ -2628,8 +2772,7 @@ msgid ""
 "root-readable;\n"
 "secrets are kept out of shared snapshots and preferences. Forgetting a "
 "connection removes\n"
-"its certificate files. UFLinux patches Alpine's ConnMan 2.0-r4 package so "
-"iwd-managed\n"
+"its certificate files. UFLinux patches ConnMan so iwd-managed\n"
 "enterprise connections are accepted; the separate "
 msgstr ""
 
@@ -2643,14 +2786,12 @@ msgid ""
 "restart does not leak a device."
 msgstr ""
 
-msgid " switch does four things at once: starts "
+msgid ""
+" switch appears on displays that report adaptive\n"
+"sync support. Pila 0.15 supports SDR."
 msgstr ""
 
-msgid ""
-" switch turns the rest on, and an entry says which rule\n"
-"put it in the category it is in — which is the difference between a filter "
-"that\n"
-"works and a filter that surprises you."
+msgid " switch does four things at once: starts "
 msgstr ""
 
 msgid ""
@@ -2661,17 +2802,6 @@ msgid ""
 msgstr ""
 
 msgid " tab manages "
-msgstr ""
-
-msgid ""
-" table, so the\n"
-"vendor logo is never moved, scaled or overpainted — the firmware supplies "
-"it. On machines\n"
-"without BGRT — legacy BIOS, most ARM boards, virtual machines — the "
-"simplified website leaf\n"
-"logo occupies exactly the same slot, so nothing shifts. The leaf and "
-"logotype use pinned\n"
-"upstream artwork."
 msgstr ""
 
 msgid ""
@@ -2686,7 +2816,9 @@ msgstr ""
 
 msgid ""
 " tap is a\n"
-"launcher gesture and holding "
+"launcher gesture. The WLAN key opens Network Settings and the screen-lock "
+"key\n"
+"locks the session where those keys are available."
 msgstr ""
 
 msgid ""
@@ -2731,9 +2863,6 @@ msgid ""
 "well, so "
 msgstr ""
 
-msgid " the Alpine installer writes GRUB to the PReP partition."
-msgstr ""
-
 msgid ""
 " the HDMI output stayed black — which is what prompted giving the\n"
 "board its own kernel flavour. That record predates the current boot chain: "
@@ -2759,6 +2888,9 @@ msgid ""
 msgstr ""
 
 msgid " The profile always runs\n"
+msgstr ""
+
+msgid " the UFLinux installer writes the GRUB core image to the PReP partition."
 msgstr ""
 
 msgid " The UFLinux kernel flavours are built in\n"
@@ -2790,21 +2922,51 @@ msgid " through "
 msgstr ""
 
 msgid ""
+" to\n"
+"choose layouts, adjust activation sensitivity and window gaps, or turn off\n"
+"the indicator, preview or shortcut. Duplicate a preset to edit it or choose\n"
+msgstr ""
+
+msgid ""
+" to\n"
+"request another check."
+msgstr ""
+
+msgid ""
+" to\n"
+"set up the NVIDIA boot entry."
+msgstr ""
+
+msgid ""
 " to a paired recipient that\n"
 "supports Object Push. "
 msgstr ""
 
 msgid ""
-" to allow\n"
-"official Alpine mirrors for packages missing from the media. With no local "
-"package\n"
-"repository on the media, the CLI uses the configured release repositories "
-"over the network."
+" to add\n"
+"optional downloads, for example "
+msgstr ""
+
+msgid ""
+" to change the display language,\n"
+"regional formats or keyboard layout."
+msgstr ""
+
+msgid " to close the filter or search."
 msgstr ""
 
 msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
 "("
+msgstr ""
+
+msgid " to detach a volume or "
+msgstr ""
+
+msgid " to enter a path or URI and "
+msgstr ""
+
+msgid " to enter coordinates. The "
 msgstr ""
 
 msgid ""
@@ -2813,7 +2975,21 @@ msgid ""
 "kernel than another."
 msgstr ""
 
+msgid " to filter the current folder or "
+msgstr ""
+
+msgid ""
+" to go to the\n"
+"parent folder. "
+msgstr ""
+
 msgid " to hold every step of one job on the same kernel release. See\n"
+msgstr ""
+
+msgid ""
+" to install it. Systems with\n"
+"unsupported NVIDIA cards use the stock graphics stack. The page lists\n"
+"detected cards and their support status."
 msgstr ""
 
 msgid ""
@@ -2824,6 +3000,11 @@ msgstr ""
 msgid ""
 " to make it the default for subsequent builds —\n"
 "without that archive, the package job records a fresh profile."
+msgstr ""
+
+msgid ""
+" to match a prepared root. On the\n"
+"generic riscv64 ISO use F2FS. The root must be empty apart from "
 msgstr ""
 
 msgid ""
@@ -2839,7 +3020,13 @@ msgid ""
 "“microphone” opens Sound → Input and “sleep” opens Power → Inactivity. "
 msgstr ""
 
+msgid " to open the current location in a new tab, "
+msgstr ""
+
 msgid " to open the live desktop and graphical installer. You can reopen\n"
+msgstr ""
+
+msgid " to pair a device or receive files."
 msgstr ""
 
 msgid ""
@@ -2849,14 +3036,35 @@ msgid ""
 "A display-specific background takes precedence over the shared one."
 msgstr ""
 
+msgid " to receive files, or a device name for its controls."
+msgstr ""
+
+msgid " to reopen a closed tab. Press "
+msgstr ""
+
 msgid ""
 " to reproduce the rewrite on an identical input ELF and BOLT version,\n"
 "or add it at "
 msgstr ""
 
 msgid ""
+" to restore deleted files from the home trash and supported mounted\n"
+"volumes. "
+msgstr ""
+
+msgid ""
+" to search\n"
+"the index. Press "
+msgstr ""
+
+msgid ""
 " to search pages and individual settings. Use the arrow keys to select a\n"
 "result and press "
+msgstr ""
+
+msgid ""
+" to see the default before formatting.\n"
+"Pass "
 msgstr ""
 
 msgid " to set the computer name. The default "
@@ -2884,37 +3092,24 @@ msgstr ""
 msgid " to those flags, and "
 msgstr ""
 
-msgid " together with its\n"
+msgid ""
+" to unmount a drive's volumes\n"
+"before removing it. If a volume is busy, close the files or applications "
+"using it\n"
+"before trying again. Eligible blank or removable volumes can open the GNOME "
+"Disks\n"
+"format dialog."
 msgstr ""
 
 msgid ""
-" together with the UFLinux kernel flavour that the driver was\n"
-"built against, and switches the machine onto that kernel, so a change asks "
-"for a "
-msgstr ""
-
-msgid " toggle the same menu."
+" to view the system's repositories and Flatpak\n"
+"remotes or add a source. The store puts its own APK entries in\n"
 msgstr ""
 
 msgid " turns the stack on."
 msgstr ""
 
 msgid " UFLinux boots with them "
-msgstr ""
-
-msgid ""
-" Until you enable it nothing listens on any port, and while\n"
-"enabled and idle the broker is a single small process with no listeners and "
-"no children.\n"
-"Encoder initialisation, the per-user compositor and the web gateway's "
-"session state all\n"
-"appear on the first connection and are torn down again when the last client "
-"leaves."
-msgstr ""
-
-msgid ""
-" updates —\n"
-"3.24's "
 msgstr ""
 
 msgid " use "
@@ -2933,10 +3128,7 @@ msgid ""
 "See "
 msgstr ""
 
-msgid ""
-" uses XFS, the same filesystem as an installed ISO system: a hard drive or "
-"SSD has\n"
-"none of the constraints f2fs exists to serve."
+msgid " uses XFS, the default filesystem for an ISO installation on x86_64."
 msgstr ""
 
 msgid ""
@@ -2957,6 +3149,9 @@ msgid " verifies the pins and bundled keys, and "
 msgstr ""
 
 msgid " version prefix"
+msgstr ""
+
+msgid " wallpaper. See\n"
 msgstr ""
 
 msgid ""
@@ -2996,7 +3191,7 @@ msgid ""
 "it; on generic "
 msgstr ""
 
-msgid " while pressing another chord does not fight it. "
+msgid " while unlocked"
 msgstr ""
 
 msgid ""
@@ -3053,6 +3248,9 @@ msgid ""
 "centre."
 msgstr ""
 
+msgid " with featured apps, categories and "
+msgstr ""
+
 msgid ""
 " with mirrored slugs, so an\n"
 "untranslated page falls back to English rather than 404ing."
@@ -3087,11 +3285,6 @@ msgid ""
 " with the UFLinux theme and the CPU\n"
 "microcode images when they are installed. The kernel and initramfs are "
 "referenced as files under\n"
-msgstr ""
-
-msgid ""
-" with uBlock Origin on all four\n"
-"architectures. The v0.3.0 release images shipped Firefox ESR."
 msgstr ""
 
 msgid ""
@@ -3179,9 +3372,10 @@ msgid ""
 ", a GTK4 application covering network, Bluetooth, displays,\n"
 "sound, power, performance, default applications, date and time, appearance, "
 "screen\n"
-"capture, remote desktop, printing, NVIDIA graphics and About, with a "
-"quick-settings\n"
-"flyout on the taskbar."
+"capture, remote desktop, printing, NVIDIA graphics, language and region, "
+"and window\n"
+"tiling. The taskbar provides separate Network, Bluetooth, Sound and Power "
+"panels."
 msgstr ""
 
 msgid ", a resident GTK4 process written for UFLinux"
@@ -3234,13 +3428,6 @@ msgid ""
 "and manual runs with "
 msgstr ""
 
-msgid ""
-", and edits only the lines inside\n"
-"it. A repository that came with the system is listed there and can be moved "
-"in the\n"
-"order, but switching it off would be an edit to "
-msgstr ""
-
 msgid ", and its packaged configuration is\n"
 msgstr ""
 
@@ -3266,6 +3453,9 @@ msgid ", and other repositories derive\n"
 msgstr ""
 
 msgid ", and pinned taskbar favourites in "
+msgstr ""
+
+msgid ", and press "
 msgstr ""
 
 msgid ", and regenerate the BOLT profiles."
@@ -3307,8 +3497,9 @@ msgstr ""
 
 msgid ""
 ", and the Mesa Vulkan drivers for Intel, Nouveau and virtio GPUs.\n"
-"NVIDIA machines are the exception: installing the driver from Settings adds "
-"the "
+"Current PC builds include the NVIDIA driver packages and the corresponding\n"
+"kernel. The image boots the stock kernel by default. On supported hardware,\n"
+"use "
 msgstr ""
 
 msgid ""
@@ -3398,6 +3589,9 @@ msgid ""
 "asks elogind to act. Elogind's "
 msgstr ""
 
+msgid ", choose "
+msgstr ""
+
 msgid ""
 ", combined with the integration test, checks the resident shell's\n"
 "12 MiB budget for 200 icons without thumbnail requests."
@@ -3432,9 +3626,6 @@ msgid ""
 "pass "
 msgstr ""
 
-msgid ", from the apps repository"
-msgstr ""
-
 msgid ", from the apps repository)"
 msgstr ""
 
@@ -3455,11 +3646,9 @@ msgstr ""
 
 msgid ""
 ", lists them for five seconds on the next restart.\n"
-"Memtest86+ belongs to the installation media's own menu, which is always "
-"shown: the tester is\n"
-"not copied to the disk, because a machine that has not been installed yet "
-"is the one worth\n"
-"testing its memory on."
+"The live ISO always shows its own menu for 30 seconds. It offers Standard, "
+"Debug,\n"
+"and Text-based Installer, plus Memtest86+ on x86_64 and aarch64 media."
 msgstr ""
 
 msgid ""
@@ -3474,7 +3663,15 @@ msgid ""
 "under the same licence."
 msgstr ""
 
+msgid ""
+", move with the arrow keys\n"
+"or "
+msgstr ""
+
 msgid ", no NetworkManager, and no "
+msgstr ""
+
+msgid ", normally under "
 msgstr ""
 
 msgid ""
@@ -3484,39 +3681,30 @@ msgid ""
 "validate public updates."
 msgstr ""
 
-msgid ""
-", on Flathub\n"
-"and on FlatPark at the same time. Those are four ways of getting one "
-"browser, not\n"
-"four browsers, so the store shows one entry with four offerings and names "
-"the one\n"
-"it would use."
-msgstr ""
-
-msgid ""
-", one line per package, maintained in the\n"
-"apps repository. A package that table does not name is filed as a system "
-"tool —\n"
-"still searchable, still installable, just not presented as something to "
-"browse for\n"
-"— and the update that adds its line moves it into Explore. That is why the "
-"table is\n"
-"data rather than code: a missing line is fixed by an update, not by a "
-"rebuild."
-msgstr ""
-
 msgid ", OpenRC service, PAM and D-Bus/polkit data"
 msgstr ""
 
 msgid ", or\n"
 msgstr ""
 
+msgid ", or "
+msgstr ""
+
 msgid ", or another resolver alongside ConnMan."
 msgstr ""
 
 msgid ""
-", or any image writer that can copy a\n"
-"hybrid ISO:"
+", or another tool that\n"
+"can copy a hybrid ISO. Replace the example filename and double-check the\n"
+"target device before writing:"
+msgstr ""
+
+msgid ", or run "
+msgstr ""
+
+msgid ""
+", or the keyboard's Search key, also opens it. The menu uses\n"
+"the configured icon and GTK themes."
 msgstr ""
 
 msgid ", or:"
@@ -3634,12 +3822,6 @@ msgid ""
 "two flavours are installed side by side."
 msgstr ""
 
-msgid ""
-", so an image never discovers late that the kernel cannot unpack its own "
-"early\n"
-"userspace. The one exception is deliberate: the "
-msgstr ""
-
 msgid ", so from a serial console you can log in as "
 msgstr ""
 
@@ -3701,6 +3883,12 @@ msgstr ""
 msgid ", then "
 msgstr ""
 
+msgid ""
+", then sign out and back in to apply the saved choices to the\n"
+"desktop and new applications. To go back to the installation defaults,\n"
+"choose "
+msgstr ""
+
 msgid ", then use the full manual build matrix."
 msgstr ""
 
@@ -3745,16 +3933,6 @@ msgstr ""
 
 msgid ""
 ", which\n"
-"belongs to the system; asking for that gets you the name of the file that "
-"owns the\n"
-"line, rather than a switch that does nothing and says nothing. Taking the "
-"store away\n"
-"again deletes one file and leaves the system's own lines exactly as they "
-"were."
-msgstr ""
-
-msgid ""
-", which\n"
 "does need root. "
 msgstr ""
 
@@ -3776,7 +3954,8 @@ msgid ""
 ", which only ships in the Arrow\n"
 "Dragon Q6A image, so it needs noticeably more memory than an installed "
 "system. Plan for at\n"
-"least 4 GiB."
+"least 4 GiB for x86_64. The configured PowerPC live test uses 8 GiB because\n"
+"its larger memory pages increase the cost of unpacking the live filesystem."
 msgstr ""
 
 msgid ", which resolves filesystem "
@@ -3842,18 +4021,6 @@ msgid ", XFS on "
 msgstr ""
 
 msgid ""
-", you can also verify the build\n"
-"attestation:"
-msgstr ""
-
-msgid ""
-"; Adwaita stays available for\n"
-"fallback icons, and personal preferences override the packaged defaults. "
-"The pointer uses the\n"
-"Adwaita dark scheme of the "
-msgstr ""
-
-msgid ""
 "; apk resolves trusted keys by\n"
 "filename, so rotating it means replacing that file on every installed "
 "system\n"
@@ -3864,18 +4031,12 @@ msgid "; each has its own "
 msgstr ""
 
 msgid ""
-"; hardware encoding needs a VA-API driver, and the desktop ships the\n"
-"Mesa gallium driver plus both Intel VA-API drivers so recording works out "
-"of the box on AMD\n"
-"and Intel GPUs."
+"; hardware encoding requires a supported GPU and driver. The desktop "
+"includes\n"
+"Mesa VA-API support, with additional Intel VA-API drivers on x86_64."
 msgstr ""
 
 msgid "; install it under that name in\n"
-msgstr ""
-
-msgid ""
-"; its source is\n"
-"recorded in the artwork notice rather than restated as a licence."
 msgstr ""
 
 msgid ""
@@ -3965,9 +4126,6 @@ msgid ""
 "before compression."
 msgstr ""
 
-msgid ": Papirus — as\n"
-msgstr ""
-
 msgid ""
 ": Papirus and\n"
 "GNOME's "
@@ -3979,11 +4137,6 @@ msgid ""
 "recording target,\n"
 "quality preset, audio source and frame rate. Screenshots and recordings "
 "share "
-msgstr ""
-
-msgid ""
-": the image carries no kernel module. Installing it from this\n"
-"page installs "
 msgstr ""
 
 msgid ": the image owns\n"
@@ -4031,7 +4184,21 @@ msgstr ""
 
 msgid ""
 ".\n"
+"Dark Ivy is by Garrett LeSage, and Endless Shapes and the Symbolics images "
+"are by\n"
+"Jakub Steiner, under CC BY-SA 3.0. Cold Warm is by invisiblepower and Road "
+"by\n"
+"Joshua Welch, under CC0."
+msgstr ""
+
+msgid ""
+".\n"
 "Do not reuse results after changing inputs."
+msgstr ""
+
+msgid ""
+".\n"
+"Empty overrides inherit the machine defaults."
 msgstr ""
 
 msgid ""
@@ -4065,6 +4232,21 @@ msgstr ""
 
 msgid ""
 ".\n"
+"Run "
+msgstr ""
+
+msgid ""
+".\n"
+"Search by a native or translated name, or by a code such as "
+msgstr ""
+
+msgid ""
+".\n"
+"Select a paired device that supports Object Push. See\n"
+msgstr ""
+
+msgid ""
+".\n"
 "Stages share "
 msgstr ""
 
@@ -4077,31 +4259,26 @@ msgstr ""
 
 msgid ""
 ".\n"
+"The defaults are "
+msgstr ""
+
+msgid ""
+".\n"
 "The prebuilt VM image has its own UEFI smoke test at "
 msgstr ""
 
 msgid ""
 ". A\n"
-"live image needs at least 4 GiB, because it unpacks the desktop and the "
-"full icon theme into\n"
-"a tmpfs root. Installed systems and device images additionally enable "
-"compressed swap; see\n"
+"live image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The "
+"PowerPC\n"
+"live boot test uses 8 GiB. Installed systems and device images enable "
+"compressed swap. See\n"
 msgstr ""
 
 msgid ""
 ". A later manual partition change is therefore not\n"
 "undone, and a reboot does not repeat the work. Failures are warnings, not "
 "boot failures."
-msgstr ""
-
-msgid ""
-". A machine installed\n"
-"before this release therefore keeps showing its boot menu, and Settings → "
-"Performance says the\n"
-"menu switch is unavailable there, with the reason, rather than recording a "
-"choice the existing\n"
-"entries cannot act on. A reinstall writes entries that boot straight "
-"through."
 msgstr ""
 
 msgid ". A swap file must not contain holes, and F2FS reports a hole as a hard\n"
@@ -4159,6 +4336,14 @@ msgid ""
 msgstr ""
 
 msgid ". Everything runs from one entry point, "
+msgstr ""
+
+msgid ". Follow\n"
+msgstr ""
+
+msgid ""
+". For a device image, use\n"
+"its own "
 msgstr ""
 
 msgid ". Forks and other repositories fall back to\n"
@@ -4239,10 +4424,15 @@ msgid ""
 "user gets a private headless "
 msgstr ""
 
+msgid ". It works independently of RDP and the browser client."
+msgstr ""
+
 msgid ". Its "
 msgstr ""
 
-msgid ". Its embedded configuration loads the\n"
+msgid ""
+". Its embedded\n"
+"configuration starts Nura's "
 msgstr ""
 
 msgid ""
@@ -4252,9 +4442,17 @@ msgid ""
 "by toggling synchronization directly. ConnMan adjusts the clock with "
 msgstr ""
 
+msgid ". Leave space for the installed files and package cache."
+msgstr ""
+
 msgid ""
-". Leave room for the package cache as well as for the\n"
-"installed files."
+". Live images unpack into a tmpfs root whose default capacity is 75% of "
+"RAM.\n"
+"Plan for 4 GiB for x86_64 live media. The PowerPC live test uses 8 GiB and\n"
+"the image defaults to Adwaita icons."
+msgstr ""
+
+msgid ". Mount a writable\n"
 msgstr ""
 
 msgid ""
@@ -4286,6 +4484,9 @@ msgid ""
 "generated, so the recipe is a trimmed copy of Alpine's "
 msgstr ""
 
+msgid ". Open "
+msgstr ""
+
 msgid ""
 ". Pages that\n"
 "come from there link back to the exact upstream file at the bottom."
@@ -4302,8 +4503,11 @@ msgid ""
 "between the panel\n"
 "flyout and the full page, and subscriptions reconnect after a server "
 "restart. Input and\n"
-"output devices are on separate tabs; the arrow beside a volume slider picks "
-"the device."
+"output devices are on separate tabs. Select the device name to pick another "
+"device."
+msgstr ""
+
+msgid ". Prebuilt device images\n"
 msgstr ""
 
 msgid ""
@@ -4319,14 +4523,10 @@ msgid ""
 "opens the menu. Scrolling over an icon sends its "
 msgstr ""
 
-msgid ". See\n"
+msgid ". Search remembers its query for each section."
 msgstr ""
 
-msgid ""
-". Select the UFLinux session at\n"
-"the graphical greeter, or use this account on the text/serial console. The "
-"account belongs\n"
-"to "
+msgid ". See\n"
 msgstr ""
 
 msgid ""
@@ -4337,6 +4537,17 @@ msgstr ""
 msgid ""
 ". Some Settings operations go\n"
 "through a polkit-authenticated helper instead, using your own password."
+msgstr ""
+
+msgid ""
+". Split a tile, drag a divider or enter its position, then name\n"
+"and save the layout. Keep at least one of the maximum 24 layouts visible.\n"
+"Layouts have 2–12 tiles. "
+msgstr ""
+
+msgid ""
+". Substitute your downloaded filename and run these\n"
+"commands in the download directory:"
 msgstr ""
 
 msgid ""
@@ -4358,14 +4569,16 @@ msgid ". The "
 msgstr ""
 
 msgid ""
+". The boot menu preference requires a generated GRUB\n"
+"configuration with the visibility setting. Settings reports when an older\n"
+"configuration or a different bootloader lacks that setting."
+msgstr ""
+
+msgid ""
 ". The bundled artwork keeps its own\n"
-"terms: the website SVG carries no licence notice and its source is recorded "
-"in the artwork\n"
-"notice; Dark Ivy is by Garrett LeSage, Endless Shapes and the Symbolics "
-"images by Jakub\n"
-"Steiner, under CC BY-SA 3.0; Cold Warm is by invisiblepower and Road by "
-"Joshua Welch, under\n"
-"CC0."
+"terms. The SVG has an attribution in the installed artwork notice and the "
+"website\n"
+"provides a "
 msgstr ""
 
 msgid ". The configuration is generated by\n"
@@ -4396,14 +4609,13 @@ msgid ""
 "timeout and cache."
 msgstr ""
 
-msgid ". The live image also provides a "
+msgid ""
+". The GRUB entry loads the Q6A device tree\n"
+"from the UFLinux kernel package and applies any advertised EFI device-tree "
+"fixups."
 msgstr ""
 
-msgid ""
-". The live image is a different story: it unpacks the\n"
-"desktop and the full Papirus-Dark icon theme into a tmpfs root whose "
-"default capacity is 75%\n"
-"of RAM, so live sessions need at least 4 GiB."
+msgid ". The live image also provides a "
 msgstr ""
 
 msgid ". The menu offers three boards — Orange Pi RV2 with\n"
@@ -4437,8 +4649,8 @@ msgid ". The root account is locked."
 msgstr ""
 
 msgid ""
-". The root must be\n"
-"empty apart from "
+". The suite names\n"
+"are "
 msgstr ""
 
 msgid ""
@@ -4451,11 +4663,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-". The switch\n"
-"works independently of RDP and the browser client."
-msgstr ""
-
-msgid ""
 ". The trade-off is that\n"
 "unpacked packages get no triggers and "
 msgstr ""
@@ -4463,13 +4670,6 @@ msgstr ""
 msgid ""
 ". Their\n"
 "UIs link GTK4; the session service and privileged helper do not. "
-msgstr ""
-
-msgid ""
-". There is no\n"
-"\"derived from a file in the main repository\" line here, because that is "
-"not where\n"
-"this one comes from."
 msgstr ""
 
 msgid ". There is no "
@@ -4502,13 +4702,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-". Those assets are third-party\n"
-"artwork used by the original distribution, not artwork authored by UFLinux. "
-"For the user-facing\n"
-"side, see "
-msgstr ""
-
-msgid ""
 ". Uncommenting a value\n"
 "replaces the autodetected one, including the compressor. A change is "
 "applied with:"
@@ -4517,7 +4710,10 @@ msgstr ""
 msgid ". Use "
 msgstr ""
 
-msgid ". Use a writable "
+msgid ""
+". Use it at the\n"
+"graphical greeter or the text or serial console. The account belongs\n"
+"to "
 msgstr ""
 
 msgid ""
@@ -4557,6 +4753,11 @@ msgid ""
 msgstr ""
 
 msgid ") had "
+msgstr ""
+
+msgid ""
+") in the ISO boot menu. It opens on the\n"
+"local display and the configured serial console. Choose "
 msgstr ""
 
 msgid ""
@@ -4637,11 +4838,6 @@ msgid "), the CPU-mitigation boot policy ("
 msgstr ""
 
 msgid "), the power profile ("
-msgstr ""
-
-msgid ""
-"), then\n"
-"restart."
 msgstr ""
 
 msgid ""
@@ -4728,12 +4924,12 @@ msgstr ""
 msgid "512 MiB"
 msgstr ""
 
-msgid ""
-"512 MiB of\n"
-"RAM, one display, and zram swap"
+msgid "512 MiB of RAM, one display and zram swap"
 msgstr ""
 
-msgid "512 MiB of RAM, one display and zram swap"
+msgid ""
+"512 MiB of RAM, one display, and zram\n"
+"swap"
 msgstr ""
 
 msgid "512 MiB with one display and zram swap"
@@ -4761,9 +4957,6 @@ msgid "942.00 MiB"
 msgstr ""
 
 msgid "945.00 MiB"
-msgstr ""
-
-msgid "A "
 msgstr ""
 
 msgid ""
@@ -4820,9 +5013,6 @@ msgid "A resident taskbar"
 msgstr ""
 
 msgid "a restart"
-msgstr ""
-
-msgid "A search for "
 msgstr ""
 
 msgid ""
@@ -4904,6 +5094,21 @@ msgstr ""
 msgid "after"
 msgstr ""
 
+msgid ""
+"After creating your account, select any combination of Office "
+"(LibreOffice),\n"
+"Graphics (GIMP and Inkscape), Development (GNOME Builder, Git and build "
+"tools), HTPC (Kodi)\n"
+"and Virtualization (Virtual Machine Manager and QEMU/KVM). Gaming adds "
+"Steam\n"
+"and Discord from Flathub on x86_64. All suites start unchecked and require\n"
+"internet access. The other five suites use Alpine packages on every "
+"architecture.\n"
+"Virtualization enables libvirt and gives your account access to it. KVM "
+"acceleration\n"
+"depends on the hardware and kernel."
+msgstr ""
+
 msgid "After editing Settings"
 msgstr ""
 
@@ -4923,6 +5128,9 @@ msgstr ""
 msgid "All Applications"
 msgstr ""
 
+msgid "All Apps"
+msgstr ""
+
 msgid "Alpine"
 msgstr ""
 
@@ -4938,13 +5146,13 @@ msgid ""
 "those choices for you and maintains the result:"
 msgstr ""
 
+msgid "Alpine icon theme packages"
+msgstr ""
+
 msgid "Alpine Linux"
 msgstr ""
 
 msgid "Alpine packages"
-msgstr ""
-
-msgid "Alpine's "
 msgstr ""
 
 msgid ""
@@ -4957,10 +5165,10 @@ msgstr ""
 msgid "Alpine's signed "
 msgstr ""
 
-msgid ""
-"An application you have not installed yet has no metadata on disk to speak "
-"for it,\n"
-"so it is recognised only from the table the distribution publishes:\n"
+msgid "Alt+Up"
+msgstr ""
+
+msgid "Amberol"
 msgstr ""
 
 msgid ""
@@ -5035,6 +5243,9 @@ msgid "APKs"
 msgstr ""
 
 msgid "Appearance and themes"
+msgstr ""
+
+msgid "Apply"
 msgstr ""
 
 msgid "Apply a change without restarting, which keeps existing sessions alive:"
@@ -5199,6 +5410,9 @@ msgstr ""
 msgid "Bluetooth and WireGuard VPN"
 msgstr ""
 
+msgid "Bluetooth in Settings"
+msgstr ""
+
 msgid "Bluetooth integration notes"
 msgstr ""
 
@@ -5278,18 +5492,6 @@ msgstr ""
 msgid "both "
 msgstr ""
 
-msgid ""
-"Both are hidden because Alpine publishes no statement beside its package "
-"indexes\n"
-"about what is an application, so the store decides with a rule it can "
-"explain: a\n"
-"package that is somebody else's subpackage, or part of the base system, or "
-"that\n"
-"installs no program and no application metadata, is not a thing you are "
-"choosing.\n"
-"The "
-msgstr ""
-
 msgid "Both images ship "
 msgstr ""
 
@@ -5313,6 +5515,9 @@ msgid "Brightness up / down"
 msgstr ""
 
 msgid "Broker, "
+msgstr ""
+
+msgid "Browse and find files"
 msgstr ""
 
 msgid ""
@@ -5390,6 +5595,9 @@ msgstr ""
 msgid "Changing the theme"
 msgstr ""
 
+msgid "Check again"
+msgstr ""
+
 msgid "Check GTK and compositor window buttons against the "
 msgstr ""
 
@@ -5399,7 +5607,15 @@ msgstr ""
 msgid "Checksums"
 msgstr ""
 
-msgid "Checksums first:"
+msgid "Choose "
+msgstr ""
+
+msgid "Choose a display language, regional formats and keyboard layout in UFLinux."
+msgstr ""
+
+msgid ""
+"Choose an icon grid, a list, or Miller columns from the view menu. Columns\n"
+"show adjacent levels of the folder hierarchy."
 msgstr ""
 
 msgid "Choosing between the two"
@@ -5416,7 +5632,7 @@ msgstr ""
 msgid "Clamp"
 msgstr ""
 
-msgid "Click the leaf on the taskbar, or release either "
+msgid "Click the leaf on the taskbar or tap either "
 msgstr ""
 
 msgid ""
@@ -5467,6 +5683,9 @@ msgstr ""
 msgid "commit archive hash in the source lock"
 msgstr ""
 
+msgid "companion licence"
+msgstr ""
+
 msgid ""
 "Compare like with like: the same source commit, source epoch, rootfs, "
 "source archives, Cargo\n"
@@ -5484,9 +5703,6 @@ msgstr ""
 msgid "Complete PEM contents of "
 msgstr ""
 
-msgid "component"
-msgstr ""
-
 msgid "Component"
 msgstr ""
 
@@ -5494,6 +5710,9 @@ msgid "Compositor"
 msgstr ""
 
 msgid "Compressed package, source and Cargo inputs for rebuilding"
+msgstr ""
+
+msgid "Computer"
 msgstr ""
 
 msgid "Configurable "
@@ -5527,6 +5746,9 @@ msgid ""
 "Missing outputs, duplicate identities, unavailable modes and invalid saved "
 "layouts recover\n"
 "to a usable preferred-mode display."
+msgstr ""
+
+msgid "Connect to Server"
 msgstr ""
 
 msgid "ConnMan"
@@ -5573,18 +5795,16 @@ msgstr ""
 msgid "Contents"
 msgstr ""
 
+msgid "Continue when the command reports your file as "
+msgstr ""
+
 msgid "Contributing"
 msgstr ""
 
-msgid "Controlling the resident process"
+msgid "Control a running MPRIS-compatible player"
 msgstr ""
 
-msgid ""
-"Controls for hardware you do not have are hidden rather than shown as "
-"unavailable. Use\n"
-"the arrow beside an input or output volume slider to pick which audio "
-"device it controls.\n"
-"Each panel links to the full page for advanced options."
+msgid "Controlling the resident process"
 msgstr ""
 
 msgid "Covers the ISOs"
@@ -5596,13 +5816,37 @@ msgstr ""
 msgid "CPU vulnerability workarounds"
 msgstr ""
 
+msgid "Ctrl+D"
+msgstr ""
+
+msgid "Ctrl+E"
+msgstr ""
+
 msgid "Ctrl+F"
+msgstr ""
+
+msgid "Ctrl+L"
+msgstr ""
+
+msgid "Ctrl+Shift+F"
+msgstr ""
+
+msgid "Ctrl+Shift+T"
+msgstr ""
+
+msgid "Ctrl+T"
+msgstr ""
+
+msgid "Ctrl+W"
+msgstr ""
+
+msgid "Ctrl+Z"
 msgstr ""
 
 msgid "CUPS"
 msgstr ""
 
-msgid "Current builds install the "
+msgid "Current builds select the "
 msgstr ""
 
 msgid "Cycle through windows"
@@ -5732,6 +5976,12 @@ msgstr ""
 msgid "Device images in CI"
 msgstr ""
 
+msgid ""
+"Device images pin the kernel version. For an in-place kernel update, update\n"
+"the kernel, its matching initramfs, and any device trees together on the\n"
+"boot partition. A newer image already contains matching boot files."
+msgstr ""
+
 msgid "Device targets"
 msgstr ""
 
@@ -5750,10 +6000,16 @@ msgstr ""
 msgid "Disconnect"
 msgstr ""
 
+msgid "Discover"
+msgstr ""
+
 msgid "Disk layout"
 msgstr ""
 
 msgid "Dismiss the menu"
+msgstr ""
+
+msgid "Display language"
 msgstr ""
 
 msgid "Display manager"
@@ -5810,6 +6066,15 @@ msgstr ""
 msgid "Does UFLinux use systemd?"
 msgstr ""
 
+msgid "download page"
+msgstr ""
+
+msgid ""
+"Download the checksum file from the same release. For a single ISO, select "
+"its\n"
+"entry in "
+msgstr ""
+
 msgid "Download UFLinux"
 msgstr ""
 
@@ -5822,18 +6087,35 @@ msgstr ""
 msgid "draft"
 msgstr ""
 
+msgid ""
+"Drag a resizable window toward the indicator at the top centre of a "
+"display.\n"
+"Point at a tile for a preview and release to snap. The very top edge "
+"maximizes\n"
+"the window. For keyboard placement press "
+msgstr ""
+
 msgid "Dragon Q6A-class boards"
 msgstr ""
 
+msgid "Drives and network shares"
+msgstr ""
+
 msgid ""
-"Each device image comes with one ESP and one root partition. Its boot "
-"checks are separate\n"
-"from the ISO publication gate."
+"Each panel has a gear that opens its full Settings page. Short lists fit "
+"their\n"
+"contents and long lists scroll. The tabs keep the panel size stable."
 msgstr ""
 
 msgid ""
 "Each panel is a compact flyout version of its page, shown above the taskbar "
 "button.\n"
+msgstr ""
+
+msgid ""
+"Each PC image has an ESP, a dedicated BIOS boot partition and a root "
+"partition.\n"
+"QEMU tests these images separately from the ISO publication gate."
 msgstr ""
 
 msgid "Early-boot details specific to this board"
@@ -5854,6 +6136,9 @@ msgstr ""
 msgid "Eight package origins run independently on each architecture: "
 msgstr ""
 
+msgid "Eject"
+msgstr ""
+
 msgid "Enable printing"
 msgstr ""
 
@@ -5872,13 +6157,16 @@ msgstr ""
 msgid "ephemeral development key"
 msgstr ""
 
+msgid "Esc"
+msgstr ""
+
 msgid "Escape"
 msgstr ""
 
 msgid "ESP"
 msgstr ""
 
-msgid "Every device image ships a regular account: "
+msgid "Every device image ships the regular account "
 msgstr ""
 
 msgid "Every firmware class boots "
@@ -5939,9 +6227,6 @@ msgstr ""
 msgid "Experimental compressed live root"
 msgstr ""
 
-msgid "Explore"
-msgstr ""
-
 msgid "Explore the live session"
 msgstr ""
 
@@ -5976,6 +6261,12 @@ msgstr ""
 msgid "f2fs, label "
 msgstr ""
 
+msgid "F3"
+msgstr ""
+
+msgid "F6"
+msgstr ""
+
 msgid "Fallback icons"
 msgstr ""
 
@@ -6002,6 +6293,9 @@ msgstr ""
 msgid "filename"
 msgstr ""
 
+msgid "Files"
+msgstr ""
+
 msgid "Files (UFLinux Files)"
 msgstr ""
 
@@ -6015,9 +6309,6 @@ msgid "Final signed APKs and "
 msgstr ""
 
 msgid "FIND YOUR WAY"
-msgstr ""
-
-msgid "Firefox can be in the UFLinux apps repository, in Alpine's "
 msgstr ""
 
 msgid "Firmware"
@@ -6072,6 +6363,14 @@ msgid "For"
 msgstr ""
 
 msgid ""
+"For a hardware issue, include the image version, architecture, firmware "
+"mode,\n"
+"and whether you used a live ISO or device image. Include any available boot "
+"log.\n"
+"See "
+msgstr ""
+
+msgid ""
 "For a planned rotation, distribute the replacement public key to installed "
 "systems through an\n"
 "independently authenticated channel "
@@ -6086,7 +6385,7 @@ msgstr ""
 msgid "For contributors"
 msgstr ""
 
-msgid "For device images, the sidecar sits next to the file:"
+msgid "Forget"
 msgstr ""
 
 msgid ""
@@ -6125,8 +6424,8 @@ msgid "Full UI PSS"
 msgstr ""
 
 msgid ""
-"Full-matrix runs check serial installation and installed XFS reboot. RISC-V "
-"also checks the UEFI GRUB menu."
+"Full-matrix runs check serial installation and reboot. aarch64 and ppc64le "
+"use XFS. riscv64 uses F2FS and checks the UEFI GRUB menu."
 msgstr ""
 
 msgid "Generating a persistent key (P-256 or P-384), in a directory of its own — "
@@ -6138,6 +6437,9 @@ msgstr ""
 msgid ""
 "Get started with UFLinux. Explore installation, the desktop, supported "
 "devices, and contributor guides."
+msgstr ""
+
+msgid "Get the ISO for your machine and its "
 msgstr ""
 
 msgid "GitHub Actions"
@@ -6162,13 +6464,19 @@ msgstr ""
 msgid "GNOME Disks"
 msgstr ""
 
+msgid "GNOME Papers"
+msgstr ""
+
+msgid "GNOME Text Editor"
+msgstr ""
+
+msgid "GPL-3.0 licence text"
+msgstr ""
+
 msgid "GPL-3.0-only"
 msgstr ""
 
 msgid "gpu-screen-recorder"
-msgstr ""
-
-msgid "Grab the ISO for your machine from the\n"
 msgstr ""
 
 msgid "Graphical installer"
@@ -6205,15 +6513,17 @@ msgid "GTK3 and GTK4 read XDG "
 msgstr ""
 
 msgid ""
-"GTK3, GTK4, ReGreet and Mako all select Papirus-Dark; the desktop shell "
-"takes its\n"
-"application icons from the configured GTK icon theme."
+"GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.\n"
+"The desktop shell takes its application icons from the configured GTK icon "
+"theme."
 msgstr ""
 
-msgid "GTK3, GTK4, ReGreet and Mako select "
-msgstr ""
-
-msgid "GTK4 and wlr portals"
+msgid ""
+"GTK3, GTK4, ReGreet and Mako select the packaged theme for the "
+"architecture.\n"
+"Adwaita supplies fallback icons, and personal preferences override "
+"defaults. The pointer uses the\n"
+"Adwaita dark scheme of the "
 msgstr ""
 
 msgid ""
@@ -6223,9 +6533,6 @@ msgid ""
 msgstr ""
 
 msgid "H.264 is for native clients such as mstsc, FreeRDP and Remmina. "
-msgstr ""
-
-msgid "HardInfo2"
 msgstr ""
 
 msgid ""
@@ -6345,6 +6652,9 @@ msgstr ""
 msgid "https://store.uflinux.org/"
 msgstr ""
 
+msgid "Hylki"
+msgstr ""
+
 msgid "Hypervisors"
 msgstr ""
 
@@ -6389,9 +6699,6 @@ msgid ""
 "framebuffer during early boot. Updating "
 msgstr ""
 
-msgid "If you have the "
-msgstr ""
-
 msgid "Images are published with Zstandard level 12 compression. See\n"
 msgstr ""
 
@@ -6434,6 +6741,9 @@ msgstr ""
 msgid "Inspect what is available before choosing:"
 msgstr ""
 
+msgid "Install from File…"
+msgstr ""
+
 msgid "Install UFLinux"
 msgstr ""
 
@@ -6445,12 +6755,7 @@ msgstr ""
 msgid "Installation"
 msgstr ""
 
-msgid ""
-"Installation uses the signed media repository. Enable the online option to "
-"allow Alpine\n"
-"mirrors for packages missing from the media; configure networking first. "
-"Closing the window\n"
-"during installation hides it; reopen the installer to see progress."
+msgid "Installation defaults"
 msgstr ""
 
 msgid "installed"
@@ -6460,14 +6765,6 @@ msgid "Installed"
 msgstr ""
 
 msgid "Installed applications"
-msgstr ""
-
-msgid ""
-"Installed applications include the UFLinux web browser, Files and Software, "
-"HardInfo2,\n"
-"Mission Center, Ptyxis, and media tools. The v0.3.0 images shipped Firefox "
-"ESR.\n"
-"See "
 msgstr ""
 
 msgid "installed but inert"
@@ -6484,20 +6781,7 @@ msgstr ""
 msgid "Installed RAM"
 msgstr ""
 
-msgid "installed with the NVIDIA driver from Settings"
-msgstr ""
-
 msgid "Installed XFS roots have "
-msgstr ""
-
-msgid ""
-"Installing an application is not the same operation as installing an update "
-"to it:\n"
-"an update replaces what is there, an installation brings in the "
-"dependencies that\n"
-"were not, and the page tells you which one it is about to do and how big it "
-"is\n"
-"before it starts."
 msgstr ""
 
 msgid ""
@@ -6556,22 +6840,10 @@ msgstr ""
 msgid "It is disabled by default."
 msgstr ""
 
-msgid ""
-"It is installed with the desktop and needs no configuration to be useful: "
-"it reads\n"
-"the repositories the system already has and the flatpak remotes already "
-"added, and\n"
-"it shows what they contain."
-msgstr ""
-
 msgid "It uses "
 msgstr ""
 
-msgid ""
-"It uses XFS rather than f2fs because a virtual disk has none of the SD-card "
-"constraints that\n"
-"f2fs exists to serve — and because it matches the filesystem of an "
-"installed ISO system."
+msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
 msgstr ""
 
 msgid ""
@@ -6625,10 +6897,16 @@ msgstr ""
 msgid "Keyboard behaviour"
 msgstr ""
 
+msgid "Keyboard layout"
+msgstr ""
+
 msgid "Keyboard shortcuts"
 msgstr ""
 
 msgid "Keys"
+msgstr ""
+
+msgid "Language & Region"
 msgstr ""
 
 msgid ""
@@ -6637,9 +6915,6 @@ msgid ""
 "with their own hashes and sizes. Each describes its own artifact; "
 "historical ISO checksums in\n"
 "those documents are not measurements of the current build."
-msgstr ""
-
-msgid "latest release"
 msgstr ""
 
 msgid "latest stable kernel.org release, Alpine's stable generic config"
@@ -6698,6 +6973,9 @@ msgstr ""
 msgid "Live session credentials"
 msgstr ""
 
+msgid "locale implementation notes"
+msgstr ""
+
 msgid "Location"
 msgstr ""
 
@@ -6745,6 +7023,18 @@ msgstr ""
 msgid "Mako"
 msgstr ""
 
+msgid "Manage"
+msgstr ""
+
+msgid "Manage → Preferences"
+msgstr ""
+
+msgid "Manage → Repositories"
+msgstr ""
+
+msgid "Manage → Updates"
+msgstr ""
+
 msgid "Maximize the focused window"
 msgstr ""
 
@@ -6757,7 +7047,13 @@ msgstr ""
 msgid "Memory compression"
 msgstr ""
 
+msgid "Microphone mute"
+msgstr ""
+
 msgid "mimalloc 3.7.0 with "
+msgstr ""
+
+msgid "Minimize the focused window"
 msgstr ""
 
 msgid "Mission Center"
@@ -6785,13 +7081,19 @@ msgid ""
 "limit covers Moonlight, RDP and the browser client."
 msgstr ""
 
-msgid "More about packages in general on the "
+msgid "More options"
 msgstr ""
 
 msgid "Most desktop machines want the "
 msgstr ""
 
 msgid "Mount at "
+msgstr ""
+
+msgid "Move the window to an adjacent display"
+msgstr ""
+
+msgid "Move the window to an adjacent workspace and follow it"
 msgstr ""
 
 msgid "Moving from labwc to Pila"
@@ -6845,16 +7147,15 @@ msgstr ""
 msgid "native x86_64 runners"
 msgstr ""
 
+msgid ""
+"Navigate folders, use tabs and split views, and connect drives and network "
+"shares in UFLinux Files."
+msgstr ""
+
 msgid "Neither. The session is Pila, the "
 msgstr ""
 
 msgid "Network"
-msgstr ""
-
-msgid ""
-"Network has Wi-Fi, Ethernet and VPN controls. Bluetooth has its own page "
-"and quick panel\n"
-"when compatible hardware is present. Sound separates Output and Input."
 msgstr ""
 
 msgid "Networking"
@@ -6882,6 +7183,9 @@ msgstr ""
 msgid "never pass credentials as command arguments"
 msgstr ""
 
+msgid "New Layout"
+msgstr ""
+
 msgid "No artificial delay is added to a normal boot either way."
 msgstr ""
 
@@ -6892,9 +7196,6 @@ msgid "no display or GPU node"
 msgstr ""
 
 msgid "No global "
-msgstr ""
-
-msgid "no licence notice"
 msgstr ""
 
 msgid "no matching driver"
@@ -6961,13 +7262,10 @@ msgstr ""
 msgid "NVIDIA Graphics"
 msgstr ""
 
-msgid "off"
+msgid "NVIDIA-enabled x86_64 installations"
 msgstr ""
 
-msgid ""
-"On an application's own page you can go further and pick a source for just "
-"that\n"
-"one: "
+msgid "off"
 msgstr ""
 
 msgid "On an Ubuntu 26.04 build host, install "
@@ -6985,9 +7283,7 @@ msgid ""
 "settings to "
 msgstr ""
 
-msgid ""
-"On GPT, include one dedicated BIOS boot partition of at least 1 MiB. On "
-"MBR, leave at least 1 MiB before the first partition."
+msgid "On GPT, include a dedicated BIOS boot partition of at least 1 MiB and set "
 msgstr ""
 
 msgid "On real hardware, the evidence is thinner. The "
@@ -6996,23 +7292,29 @@ msgstr ""
 msgid "On release tags, native x86_64 and aarch64 Settings builds use "
 msgstr ""
 
+msgid ""
+"On systems with a usable display, Plymouth places the UFLinux spinner and\n"
+"logotype below the firmware logo when the ACPI "
+msgstr ""
+
 msgid "On the live image, the desktop logs in automatically as "
+msgstr ""
+
+msgid ""
+"On x86_64 the installer automatically downloads the UFlinux NVIDIA driver "
+"if\n"
+"online and all NVIDIA graphics cards are GTX 16, RTX 20 or newer "
+"generations.\n"
+"Review shows this choice. The matching kernel boots by default and GRUB "
+"keeps\n"
+"the stock kernel as a fallback. Offline users can add the driver in "
+"Settings."
 msgstr ""
 
 msgid "once"
 msgstr ""
 
 msgid "One application, four places"
-msgstr ""
-
-msgid ""
-"One cost is worth knowing before you switch a flatpak over to an apk "
-"package or the\n"
-"other way: the two are updated on different schedules by different people, "
-"so a\n"
-"pinned application stops following whatever the system would have chosen "
-"and starts\n"
-"following the source you named."
 msgstr ""
 
 msgid "One disk, both firmware classes"
@@ -7037,10 +7339,16 @@ msgstr ""
 msgid "Open "
 msgstr ""
 
+msgid "Open Displays"
+msgstr ""
+
 msgid "Open Document Scanner"
 msgstr ""
 
-msgid "open kernel module supports Turing and newer"
+msgid "Open Live Shell"
+msgstr ""
+
+msgid "Open the "
 msgstr ""
 
 msgid "Open the Start menu"
@@ -7057,13 +7365,18 @@ msgid ""
 "systems.\n"
 msgstr ""
 
-msgid "opt-in"
-msgstr ""
-
 msgid "Orange Pi RV2, Orange Pi R2S, BananaPi-F3"
 msgstr ""
 
 msgid "Orange Pi's current RV2 vendor recipe, carrying "
+msgstr ""
+
+msgid ""
+"Ordinary pull requests and main pushes exercise x86_64. Version tags and "
+"manual\n"
+"full-matrix runs exercise all four architectures. Consult the release "
+"workflow\n"
+"and build records for the outcome of an individual run."
 msgstr ""
 
 msgid ""
@@ -7166,6 +7479,9 @@ msgstr ""
 msgid "Papirus-Dark icons"
 msgstr ""
 
+msgid "Papirus-Dark on x86_64, aarch64 and riscv64. Adwaita on ppc64le."
+msgstr ""
+
 msgid "Partition"
 msgstr ""
 
@@ -7205,6 +7521,9 @@ msgstr ""
 msgid "Personal preferences always win over the packaged defaults:"
 msgstr ""
 
+msgid "Personal settings"
+msgstr ""
+
 msgid "PGO"
 msgstr ""
 
@@ -7238,11 +7557,20 @@ msgid "Pila"
 msgstr ""
 
 msgid ""
-"Pila uses DRM/KMS for the local desktop. On supported GPUs, Mesa Zink runs\n"
-"its OpenGL ES renderer over Vulkan. Direct OpenGL ES is the fallback. "
-"Animations, shadows,\n"
-"blur and tearing are off by default. Pila 0.15 supports SDR output.\n"
+"Pila for ScreenCast, Screenshot and GlobalShortcuts. UFLinux supplies the "
+"other portals."
+msgstr ""
+
+msgid ""
+"Pila uses DRM/KMS for the local desktop. It tries hardware OpenGL ES first,\n"
+"then hardware Mesa Zink over Vulkan, then software rendering. Software GL\n"
+"sessions default to GTK Cairo. Animations, shadows, blur and tearing are "
+"off\n"
+"by default. Pila 0.15 supports SDR output.\n"
 "Touchscreens and drawing tablets are unsupported in this version."
+msgstr ""
+
+msgid "pin their kernel"
 msgstr ""
 
 msgid "PipeWire and WirePlumber, with "
@@ -7257,6 +7585,9 @@ msgstr ""
 msgid "pipewire-pulse"
 msgstr ""
 
+msgid "Playback controls"
+msgstr ""
+
 msgid "Point the "
 msgstr ""
 
@@ -7264,6 +7595,9 @@ msgid "Pointer"
 msgstr ""
 
 msgid "Pointer theme"
+msgstr ""
+
+msgid "Position"
 msgstr ""
 
 msgid "Power"
@@ -7291,6 +7625,9 @@ msgid "ppc64le"
 msgstr ""
 
 msgid "ppc64le and riscv64 have no UFLinux flavour for the generic ISO"
+msgstr ""
+
+msgid "Preferences"
 msgstr ""
 
 msgid ""
@@ -7461,6 +7798,9 @@ msgstr ""
 msgid "Receive Files"
 msgstr ""
 
+msgid "Reconnect"
+msgstr ""
+
 msgid "Record results as JSON with optional keys "
 msgstr ""
 
@@ -7482,6 +7822,12 @@ msgid "Recording and replaying a BOLT profile"
 msgstr ""
 
 msgid "Reference"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+msgid "Regional formats"
 msgstr ""
 
 msgid "ReGreet (one)"
@@ -7508,6 +7854,9 @@ msgstr ""
 msgid "release"
 msgstr ""
 
+msgid "Release and development builds"
+msgstr ""
+
 msgid ""
 "Release keys are passed only to the signing, assembly and repository-index "
 "steps, and private\n"
@@ -7523,11 +7872,7 @@ msgid ""
 "the VM and PC profiles."
 msgstr ""
 
-msgid ""
-"Release testing includes x86_64 BIOS and UEFI boots and "
-"architecture-specific smoke tests.\n"
-"Consult the release workflow and build records for the outcome of an "
-"individual run."
+msgid "remainder minus one alignment gap"
 msgstr ""
 
 msgid "Remote Desktop"
@@ -7560,6 +7905,9 @@ msgstr ""
 msgid "Report readiness and visibility"
 msgstr ""
 
+msgid "Repositories"
+msgstr ""
+
 msgid "Repository"
 msgstr ""
 
@@ -7578,16 +7926,16 @@ msgstr ""
 msgid "resolved-package inventory"
 msgstr ""
 
-msgid "rest of the disk"
-msgstr ""
-
-msgid "restart"
-msgstr ""
-
 msgid "Restore default wallpaper"
 msgstr ""
 
+msgid "Restore Defaults"
+msgstr ""
+
 msgid "Restore it"
+msgstr ""
+
+msgid "Restore system defaults"
 msgstr ""
 
 msgid "Resume"
@@ -7674,6 +8022,12 @@ msgstr ""
 msgid "Save location"
 msgstr ""
 
+msgid "Scale"
+msgstr ""
+
+msgid "Scan"
+msgstr ""
+
 msgid "Screen"
 msgstr ""
 
@@ -7690,6 +8044,9 @@ msgid "Screenshots and recording"
 msgstr ""
 
 msgid "Search"
+msgstr ""
+
+msgid "Search key"
 msgstr ""
 
 msgid ""
@@ -7711,7 +8068,18 @@ msgstr ""
 msgid "See "
 msgstr ""
 
+msgid "See the "
+msgstr ""
+
 msgid "Select "
+msgstr ""
+
+msgid ""
+"Select a display in the preview or its matching tab. Drag it into place or\n"
+"expand "
+msgstr ""
+
+msgid "Select a drive in "
 msgstr ""
 
 msgid ""
@@ -7768,6 +8136,9 @@ msgstr ""
 msgid "Settings → Bluetooth"
 msgstr ""
 
+msgid "Settings → Language & Region"
+msgstr ""
+
 msgid "Settings → Network"
 msgstr ""
 
@@ -7792,7 +8163,19 @@ msgstr ""
 msgid "Settings → Secrets and variables → Actions"
 msgstr ""
 
+msgid "Settings → Window Tiling"
+msgstr ""
+
 msgid "Settings changes require "
+msgstr ""
+
+msgid ""
+"Settings installs the package, copies the compatible kernel and initramfs "
+"to\n"
+"the boot partition, and adds a GRUB entry. Restart to use the NVIDIA "
+"kernel.\n"
+"The stock kernel remains available. To return to it, remove the driver from\n"
+"the same page and restart. A manual "
 msgstr ""
 
 msgid ""
@@ -7822,7 +8205,7 @@ msgid ""
 "installed. Terminal uses Ptyxis and requests a new window when available. "
 msgstr ""
 
-msgid "Show all packages"
+msgid "Show Packages"
 msgstr ""
 
 msgid "Show PIN"
@@ -7908,7 +8291,14 @@ msgstr ""
 msgid "Source and build records, hashes, package lists, SPDX inventory"
 msgstr ""
 
-msgid "Sources"
+msgid ""
+"Sources that offer the same AppStream component ID share one page. The\n"
+"catalogue also groups packages mapped to the same component by its alias\n"
+"table. Select an installed copy or a source on the app page. The initial\n"
+"selection favours installed copies, then saved choices, then source order."
+msgstr ""
+
+msgid "Space"
 msgstr ""
 
 msgid "SpacemiT K1 boards"
@@ -7995,7 +8385,16 @@ msgstr ""
 msgid "Stripped executables: "
 msgstr ""
 
+msgid "Super+Down"
+msgstr ""
+
+msgid "Super+E"
+msgstr ""
+
 msgid "Super+L"
+msgstr ""
+
+msgid "Super+Z"
 msgstr ""
 
 msgid "supplementary"
@@ -8013,13 +8412,19 @@ msgstr ""
 msgid "Suspend"
 msgstr ""
 
-msgid "system tool"
+msgid "Switch workspace"
+msgstr ""
+
+msgid "System Information"
 msgstr ""
 
 msgid "System tools and components"
 msgstr ""
 
 msgid "Systems obtain kernel updates from "
+msgstr ""
+
+msgid "Tab"
 msgstr ""
 
 msgid "Targets"
@@ -8034,6 +8439,9 @@ msgstr ""
 msgid "Taskbar menus can be opened directly:"
 msgstr ""
 
+msgid "Tasks"
+msgstr ""
+
 msgid "Terminal"
 msgstr ""
 
@@ -8046,6 +8454,12 @@ msgid ""
 "Python interpreter is a harness dependency, not an installed-desktop "
 "dependency. Missing test\n"
 "facilities fail the gate rather than silently claiming coverage."
+msgstr ""
+
+msgid "Text-based installer"
+msgstr ""
+
+msgid "Text-based Installer"
 msgstr ""
 
 msgid "That driver is "
@@ -8080,13 +8494,15 @@ msgstr ""
 msgid "The APK URL"
 msgstr ""
 
+msgid "The apps repository also carries companion packages. See\n"
+msgstr ""
+
 msgid ""
 "The apps repository carries Files, Software, the UFLinux web browser, "
 "Remote Desktop,\n"
-"Mission Center, HardInfo2, and other apps and companion packages."
-msgstr ""
-
-msgid "The apps repository carries more than what is preinstalled: "
+"Mission Center and System Information (HardInfo2). The current apps "
+"checkout\n"
+"also contains the Hylki mail package."
 msgstr ""
 
 msgid "The apps repository provides packages for every supported architecture. The\n"
@@ -8096,17 +8512,11 @@ msgid "The apps repository that publishes the desktop applications is signed by 
 msgstr ""
 
 msgid ""
-"The baseline moved from Alpine 3.24 to 3.25 with this release, and the "
-"Pages site serves one\n"
-"branch tree at a time: once a 3.25 release publishes, "
+"The base system always installs from the signed media repository. You can\n"
+"continue offline or connect and choose "
 msgstr ""
 
 msgid "The basic command"
-msgstr ""
-
-msgid ""
-"The boot entries are a static file the installer owns, so an upgrade "
-"rewrites neither\n"
 msgstr ""
 
 msgid ""
@@ -8156,7 +8566,53 @@ msgstr ""
 msgid "the compressor"
 msgstr ""
 
+msgid ""
+"The current development tree uses Alpine Linux 3.25.0. The sections below "
+"describe\n"
+"that tree. See "
+msgstr ""
+
+msgid ""
+"The current guided installers can create or use an existing XFS or F2FS "
+"root.\n"
+"The command-line installer uses prepared partitions. F2FS is required on "
+"the\n"
+"generic riscv64 ISO. See "
+msgstr ""
+
 msgid "The current installed x86_64 test uses "
+msgstr ""
+
+msgid ""
+"The current release workflow requires x86_64 ISO boot and installation "
+"checks\n"
+"under BIOS and UEFI. It also checks serial installation and reboot on "
+"aarch64,\n"
+"ppc64le and riscv64. The riscv64 test uses F2FS and checks the UEFI GRUB "
+"menu.\n"
+"PC and VM disk images have separate QEMU checks. Device images are "
+"supplementary.\n"
+"See "
+msgstr ""
+
+msgid ""
+"The current UFLinux desktop is a standalone Wayland session. It uses some "
+"GNOME\n"
+"applications and libraries. For older images, see\n"
+msgstr ""
+
+msgid ""
+"The current x86_64 installer downloads the NVIDIA driver when online and "
+"all\n"
+"detected NVIDIA GPUs are Turing (GTX 16 or RTX 20) or newer. After an "
+"offline\n"
+"install, use "
+msgstr ""
+
+msgid ""
+"The current x86_64 loader also reserves static thread-local storage for\n"
+"the dynamically loaded NVIDIA OpenGL library. This is enabled in the x86_64\n"
+"recipe with "
 msgstr ""
 
 msgid "The default is a position in an ordered list of sources:"
@@ -8172,6 +8628,15 @@ msgid ""
 "The desktop expects a local display; the serial console is configured at "
 "115200 8n1 on\n"
 "the board's default UART."
+msgstr ""
+
+msgid ""
+"The desktop includes Files, Software, System Information, Mission Center, "
+"Ptyxis,\n"
+"and media tools. The v0.3.0 images use Firefox ESR. The current build "
+"selects\n"
+"the Firefox ESR-based UFLinux Web Browser.\n"
+"See "
 msgstr ""
 
 msgid "The desktop meta package pulls in "
@@ -8270,6 +8735,13 @@ msgid ""
 msgstr ""
 
 msgid ""
+"The graphical and text installers offer the same language and keyboard\n"
+"choices. If the wizard has no translation for your selection, it displays\n"
+"English and saves your chosen language for the installed system.\n"
+"The installer records machine defaults in "
+msgstr ""
+
+msgid ""
 "The graphical stack uses packaged Mesa and Alpine kernels and firmware. "
 "Physical GPU,\n"
 "Wi-Fi, suspend, multiple displays, Bluetooth and proprietary drivers all "
@@ -8289,6 +8761,18 @@ msgid ""
 msgstr ""
 
 msgid ""
+"The GTK quick-panel test feeds synthetic snapshots into Network, Bluetooth,\n"
+"Sound and Power. The taskbar AT-SPI checks exercise panel navigation and\n"
+"the Settings protocol test drives the full window. A separate fixture test "
+"drives the daemon against\n"
+"BlueZ and ConnMan VPN fixtures, covering adapter power, scanning, pairing, "
+"trust, connect and\n"
+"disconnect plus a WireGuard import, connect and removal, and checks that an "
+"imported private\n"
+"key is never echoed back. A taskbar phase seeds "
+msgstr ""
+
+msgid ""
 "The GTK4 Settings application — its pages, panels, command line, services, "
 "and what each panel can and cannot do."
 msgstr ""
@@ -8297,10 +8781,12 @@ msgid "The GTK4 UI. The only process that registers a polkit authentication agen
 msgstr ""
 
 msgid ""
-"The guided option erases the selected disk and creates an XFS root and a 1 "
-"GiB boot\n"
-"filesystem. The prepared option uses an existing empty XFS root and "
-"compatible boot\n"
+"The guided option erases the selected disk and creates an XFS or F2FS root "
+"and a 1 GiB boot\n"
+"filesystem. XFS is the default where the kernel supports it. Select F2FS on "
+"the generic\n"
+"riscv64 ISO. The prepared option uses an existing empty XFS or F2FS root "
+"and compatible boot\n"
 "partition on the same disk; it does not format them but may replace boot "
 "files or\n"
 "bootloader sectors. Mounted and live-media disks cannot be selected. Allow "
@@ -8371,9 +8857,6 @@ msgid ""
 "a PC image instead when:"
 msgstr ""
 
-msgid "The installed desktop is built and accepted against a reference target of "
-msgstr ""
-
 msgid "The installed ISO acceptance test runs with "
 msgstr ""
 
@@ -8386,12 +8869,29 @@ msgstr ""
 msgid "The installed system sets "
 msgstr ""
 
+msgid "The installed x86_64 desktop test uses "
+msgstr ""
+
+msgid "The installer owns "
+msgstr ""
+
 msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
 "browser client, codecs, and how to enable it."
 msgstr ""
 
+msgid "The ISO build checks these capabilities on the kernel it selects. The\n"
+msgstr ""
+
 msgid "The kernel command line uses "
+msgstr ""
+
+msgid ""
+"The kernel is installed from an APK and its version is pinned on the device "
+"image.\n"
+"An in-place kernel update must update the kernel, initramfs and device "
+"trees\n"
+"together on the boot partition."
 msgstr ""
 
 msgid ""
@@ -8406,13 +8906,7 @@ msgstr ""
 msgid "The kernel site serves "
 msgstr ""
 
-msgid "The kernel, by contrast, is an ordinary installed package: "
-msgstr ""
-
 msgid "The key uses the stable filename "
-msgstr ""
-
-msgid "The layout follows what UEFI machines report through the ACPI "
 msgstr ""
 
 msgid "the layout, and every size"
@@ -8428,13 +8922,15 @@ msgid "The live image loads its root filesystem into RAM and carries Alpine's "
 msgstr ""
 
 msgid ""
-"The live root unpacks the desktop and the full Papirus icon theme into "
-"tmpfs, whose default\n"
-"capacity is 75% of RAM. The current Papirus, artwork and theme package set "
-"uses about 993 MiB\n"
-"in the live root. A 2 GiB live guest exhausted its root filesystem during "
-"boot, so live tests\n"
-"allocate 4 GiB. The runner rejects boot-time\n"
+"The live root unpacks the desktop into tmpfs, whose default capacity is 75% "
+"of\n"
+"RAM. A historical 2 GiB guest exhausted its root filesystem using the "
+"Papirus\n"
+"icon theme. Current x86_64 live tests allocate 4 GiB. The ppc64le live test "
+"uses\n"
+"8 GiB with Adwaita icons because the architecture's 64 KiB memory pages "
+"increase\n"
+"the cost of unpacking many small files. The runner rejects boot-time\n"
 "APK database and kernel memory failures explicitly and logs byte and inode "
 "capacity."
 msgstr ""
@@ -8475,9 +8971,6 @@ msgid ""
 "barely moved. These measurements do "
 msgstr ""
 
-msgid "The NVIDIA driver is "
-msgstr ""
-
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr ""
 
@@ -8512,16 +9005,6 @@ msgid "the package project URL, which should point at your actual repository."
 msgstr ""
 
 msgid "The package set is the desktop meta plus the UFLinux "
-msgstr ""
-
-msgid ""
-"The page separates three things that are easy to conflate: whether an "
-"NVIDIA card is present at\n"
-"all, whether the open kernel module supports it, and whether the installed "
-"package matches the\n"
-"running kernel. The card list and the install switch stay visible whenever "
-"a card could\n"
-"eventually use the driver; the "
 msgstr ""
 
 msgid "The page's "
@@ -8570,17 +9053,11 @@ msgid ""
 msgstr ""
 
 msgid ""
-"The quick-settings tabs and notification surfaces are checked by a protocol "
-"test that asserts\n"
-"the Wi-Fi, Ethernet, Bluetooth and VPN tab labels, the Output and Input "
-"audio tabs, and\n"
-"identical window extents across tab switches. A separate fixture test "
-"drives the daemon against\n"
-"BlueZ and ConnMan VPN fixtures, covering adapter power, scanning, pairing, "
-"trust, connect and\n"
-"disconnect plus a WireGuard import, connect and removal, and checks that an "
-"imported private\n"
-"key is never echoed back. A taskbar phase seeds "
+"The progress bar shows the current installation stage. You can retry or "
+"skip\n"
+"failed optional downloads. Closing the window hides it. Reopen the "
+"installer\n"
+"to see progress."
 msgstr ""
 
 msgid "The real BusyBox "
@@ -8671,10 +9148,13 @@ msgstr ""
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
 msgstr ""
 
-msgid "The simplified leaf logo is copied unchanged from the\n"
+msgid ""
+"The simplified leaf logo has an attribution in the installed artwork "
+"notice.\n"
+"The website distributes its SVG with the "
 msgstr ""
 
-msgid "The simplified leaf logo: the website SVG carries "
+msgid "The simplified leaf logo is copied unchanged from the\n"
 msgstr ""
 
 msgid "The site is "
@@ -8710,13 +9190,8 @@ msgid "The Start menu runs in the resident GTK4 "
 msgstr ""
 
 msgid ""
-"The store refreshes its own copy of the repository indexes in the "
-"background, and\n"
-"the badge on its icon is raised from that run rather than from the last "
-"time you\n"
-"had the window open. The repository page shows when each source was last "
-"asked and\n"
-"what it said."
+"The store hides system tools, libraries and other components from app\n"
+"browsing by default. Choose "
 msgstr ""
 
 msgid "The store's source is "
@@ -8763,13 +9238,6 @@ msgid "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see
 msgstr ""
 
 msgid ""
-"The UFLinux desktop is a Wayland session assembled from a small number of "
-"components,\n"
-"each chosen or written for a specific job. It has no GNOME or KDE "
-"dependencies."
-msgstr ""
-
-msgid ""
 "The UFLinux documentation. A clear path from your first boot to making the "
 "desktop your own."
 msgstr ""
@@ -8780,6 +9248,11 @@ msgid ""
 msgstr ""
 
 msgid "The UFLinux repository for the current baseline is:"
+msgstr ""
+
+msgid ""
+"The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\n"
+"with the taskbar panels, which use plain GTK4 inside the desktop shell."
 msgstr ""
 
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
@@ -8805,24 +9278,16 @@ msgstr ""
 msgid "The USB RTL8153 Ethernet device ("
 msgstr ""
 
-msgid ""
-"The v0.3.0 graphical installer offers an XFS root on an erased disk or "
-"prepared partitions.\n"
-"The command-line installer requires an existing XFS root. See "
-msgstr ""
-
-msgid ""
-"The v0.3.0 release reports x86_64 ISO boot and installation tests in BIOS "
-"and UEFI,\n"
-"aarch64, ppc64le and riscv64 serial installation and XFS reboot tests. "
-"RISC-V also checks\n"
-"the UEFI GRUB menu. PC and VM disk images have configured QEMU boot tests; "
-"board image coverage\n"
-"varies. Device images are supplementary and do not block ISO publication. "
-"See\n"
-msgstr ""
-
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
+msgstr ""
+
+msgid ""
+"The wizard offers the same disk choices and software suites as the "
+"graphical\n"
+"installer. Use Up and Down to move between controls, Left and Right to\n"
+"change a choice, and Enter or Space to activate it. F3 goes back and F2\n"
+"advances. During installation, Up and Down scroll the log. When a download\n"
+"fails, press R to retry or S to skip it."
 msgstr ""
 
 msgid "The workflow then does the following."
@@ -8867,7 +9332,18 @@ msgstr ""
 msgid "These controls help reproducibility, but "
 msgstr ""
 
+msgid ""
+"These guides describe the current development tree on Alpine Linux 3.25.0.\n"
+"Pila, the latest installer workflow, and additions such as Hylki mail "
+"describe\n"
+"builds containing those changes. Check the notes for the release you "
+"download."
+msgstr ""
+
 msgid "These pages are a reader-facing rewrite of the developer notes in "
+msgstr ""
+
+msgid "These steps describe the current installer. See "
 msgstr ""
 
 msgid "This documentation site is derived from the developer notes in\n"
@@ -8913,6 +9389,9 @@ msgstr ""
 msgid "Three profiles — "
 msgstr ""
 
+msgid "tiling layout picker"
+msgstr ""
+
 msgid "Time sync"
 msgstr ""
 
@@ -8920,9 +9399,6 @@ msgid "TLP with three profiles and a power-button policy"
 msgstr ""
 
 msgid "TLP, plus a BusyBox "
-msgstr ""
-
-msgid "To do the same from a terminal: "
 msgstr ""
 
 msgid "To preserve an older development ISO, choose a separate "
@@ -8945,16 +9421,19 @@ msgid ""
 "use "
 msgstr ""
 
-msgid "Toggle the Start menu"
+msgid "To review a downloaded "
 msgstr ""
 
 msgid "Transmission"
 msgstr ""
 
-msgid "Tray icons"
+msgid "Trash"
 msgstr ""
 
-msgid "Turn on "
+msgid "Trash and Bluetooth"
+msgstr ""
+
+msgid "Tray icons"
 msgstr ""
 
 msgid "Turning it off"
@@ -8964,9 +9443,6 @@ msgid "Two consequences follow:"
 msgstr ""
 
 msgid "Two decisions, both about what happens before the desktop appears."
-msgstr ""
-
-msgid "Two kinds of package are in the catalogue and not in Explore."
 msgstr ""
 
 msgid "Two placeholders need replacing before a public release:"
@@ -9017,7 +9493,7 @@ msgid ""
 "are unaffected."
 msgstr ""
 
-msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
+msgid "UEFI GRUB menu, serial installation and installed F2FS reboot"
 msgstr ""
 
 msgid "UEFI on x86_64, aarch64, or riscv64"
@@ -9045,14 +9521,6 @@ msgid "UFLinux boots with "
 msgstr ""
 
 msgid ""
-"UFLinux builds its own kernels rather than using Alpine's, and ships a "
-"small set of boot and\n"
-"I/O defaults with them. This page is what a user or administrator can "
-"actually observe and\n"
-"change."
-msgstr ""
-
-msgid ""
 "UFLinux builds packages and ISO images for four Alpine architectures. The "
 "current CI\n"
 "configuration runs the QEMU checks below."
@@ -9074,7 +9542,7 @@ msgstr ""
 msgid "UFLinux Files"
 msgstr ""
 
-msgid "UFLinux Files ("
+msgid "UFLinux Files repository"
 msgstr ""
 
 msgid "UFLinux images are published as GitHub Releases of\n"
@@ -9100,6 +9568,13 @@ msgstr ""
 msgid "UFLinux kernel flavour"
 msgstr ""
 
+msgid ""
+"UFLinux moved from Alpine 3.24 to 3.25 with v0.3.0. The publishing workflow\n"
+"serves one Alpine branch tree at a time. Reinstall from a matching current "
+"ISO\n"
+"to move a 3.24 installation to UFLinux on 3.25."
+msgstr ""
+
 msgid "UFLinux musl"
 msgstr ""
 
@@ -9109,6 +9584,9 @@ msgid ""
 msgstr ""
 
 msgid "UFLinux pins one Alpine release. "
+msgstr ""
+
+msgid "UFLinux Screen Capture"
 msgstr ""
 
 msgid "UFLinux scripts, Settings and configuration are "
@@ -9121,14 +9599,6 @@ msgid "UFLinux Settings"
 msgstr ""
 
 msgid "UFLinux Settings and a session service"
-msgstr ""
-
-msgid ""
-"UFLinux Settings is a GTK4 application covering the system controls a "
-"desktop session\n"
-"needs. It is written in Rust with plain GTK4 and application-local CSS, "
-"uses your GTK\n"
-"theme, and does "
 msgstr ""
 
 msgid "UFLinux Settings, taskbar and Start menu preferences"
@@ -9146,14 +9616,6 @@ msgstr ""
 msgid "UFLinux ships its own musl build as the "
 msgstr ""
 
-msgid ""
-"UFLinux shows the same composition on every machine: the firmware's own "
-"boot logo keeps\n"
-"the centre of the screen, the UFLinux spinner rotates below it, and the "
-"UFLinux logotype\n"
-"sits below the spinner."
-msgstr ""
-
 msgid "UFLinux signs packages with an "
 msgstr ""
 
@@ -9164,10 +9626,15 @@ msgid "UFLinux Software"
 msgstr ""
 
 msgid ""
-"UFLinux Software is the application you open to put something on the "
-"machine and\n"
-"to take it off again. It shows one list, whatever the package format or the\n"
-"repository, and one entry per application even when four sources offer it."
+"UFLinux Software installs, removes and updates applications and packages "
+"from\n"
+"configured APK repositories and Flatpak remotes."
+msgstr ""
+
+msgid ""
+"UFLinux starts a catalogue refresh after the panel appears and the network\n"
+"is ready, if enabled in Store preferences. It reuses a successful login\n"
+"refresh for six hours while the catalogue exists. Use "
 msgstr ""
 
 msgid "UFLinux system"
@@ -9184,12 +9651,11 @@ msgid ""
 msgstr ""
 
 msgid ""
-"UFLinux v0.3.0 is based on Alpine 3.25.0. ISO validation varies by "
-"architecture;\n"
-"QCS6490 and SpacemiT K1 device images are experimental. See\n"
+"UFLinux uses project kernel flavours for x86_64 and aarch64 ISOs and device\n"
+"images. The generic ppc64le and riscv64 ISOs use Alpine's "
 msgstr ""
 
-msgid "UFLinux web browser"
+msgid "UFLinux Web Browser"
 msgstr ""
 
 msgid "UFLinux website"
@@ -9211,6 +9677,9 @@ msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls "
 "the stock\n"
 "command-line tools ("
+msgstr ""
+
+msgid "Unmount"
 msgstr ""
 
 msgid ""
@@ -9279,7 +9748,7 @@ msgid ""
 "firmware, OpenCL (five)"
 msgstr ""
 
-msgid "v0.3.0"
+msgid "v0.3.1 source tag"
 msgstr ""
 
 msgid "Validation"
@@ -9289,6 +9758,9 @@ msgid "Validation record"
 msgstr ""
 
 msgid "Value"
+msgstr ""
+
+msgid "Variable refresh rate"
 msgstr ""
 
 msgid ""
@@ -9329,11 +9801,6 @@ msgid "VPN"
 msgstr ""
 
 msgid "VRR"
-msgstr ""
-
-msgid ""
-"VRR requires protocol and hardware support. Pila 0.15 supports SDR only. "
-"HDR and mirroring controls are unavailable."
 msgstr ""
 
 msgid "Wallpaper"
@@ -9413,11 +9880,6 @@ msgstr ""
 msgid "What the lockfile pins"
 msgstr ""
 
-msgid ""
-"What the package provides: the open kernel module, the userspace driver "
-"under "
-msgstr ""
-
 msgid "What the test suite checks"
 msgstr ""
 
@@ -9465,14 +9927,6 @@ msgid ""
 "APKBUILD and the\n"
 "overlay generator together with the lockfile and publishing path. Recheck "
 "the pinned\n"
-msgstr ""
-
-msgid ""
-"When reporting a hardware problem, say which architecture and firmware mode "
-"you used, and\n"
-"whether you were on an ISO or a device image. \"Does not boot\" on riscv64 "
-"is expected and not\n"
-"the same as \"does not boot\" on x86_64 — see\n"
 msgstr ""
 
 msgid "When something fails"
@@ -9566,6 +10020,9 @@ msgstr ""
 msgid "Window decorations"
 msgstr ""
 
+msgid "Window tiling"
+msgstr ""
+
 msgid "Window title colours follow the GTK3 theme. Override them in "
 msgstr ""
 
@@ -9573,6 +10030,9 @@ msgid "WireGuard, through ConnMan's VPN daemon ("
 msgstr ""
 
 msgid "With "
+msgstr ""
+
+msgid "With Bluetooth enabled, select up to 64 local files and choose "
 msgstr ""
 
 msgid "With no "
@@ -9593,7 +10053,7 @@ msgstr ""
 msgid "Workarounds for CPU vulnerabilities."
 msgstr ""
 
-msgid "Write the ISO to a USB stick — GNOME Disks, "
+msgid "Write the ISO to a USB stick with GNOME Disks, "
 msgstr ""
 
 msgid "Writing an image"
@@ -9660,6 +10120,9 @@ msgid "your preferences, including the source order and per-application choices"
 msgstr ""
 
 msgid "Your system.<br />Your next step."
+msgstr ""
+
+msgid "ZIP, TAR and 7z archives open as read-only folders. "
 msgstr ""
 
 msgid "zram"

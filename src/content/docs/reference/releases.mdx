@@ -11,6 +11,17 @@ UFLinux images are published as GitHub Releases of
 artifact is built by GitHub Actions from a version tag, and the workflow attaches build
 attestations to what it publishes.
 
+## Release and development builds
+
+The [download page](https://uflinux.org/downloads/) lists the published assets it
+has release metadata for. The v0.3.0 images use labwc and Alpine's Firefox ESR.
+The [v0.3.1 source tag](https://github.com/UFlinux-project/uflinux/tree/v0.3.1)
+still uses labwc and selects the UFLinux Web Browser.
+
+These guides describe the current development tree on Alpine Linux 3.25.0.
+Pila, the latest installer workflow, and additions such as Hylki mail describe
+builds containing those changes. Check the notes for the release you download.
+
 ## What a release contains
 
 | Artifact | Naming | Notes |
@@ -34,13 +45,17 @@ including UFLinux Files, lives at
 
 ## Verifying a download
 
-Checksums first:
+Download the checksum file from the same release. For a single ISO, select its
+entry in `SHA256SUMS`. Substitute your downloaded filename and run these
+commands in the download directory:
 
 ```sh
-sha256sum -c SHA256SUMS
+iso=uflinux-0.3.0-x86_64.iso
+awk -v file="$iso" '$2 == file || $2 == "*" file' SHA256SUMS | sha256sum -c -
 ```
 
-For device images, the sidecar sits next to the file:
+Continue when the command reports your file as `OK`. For a device image, use
+its own `.sha256` file:
 
 ```sh
 sha256sum -c uflinux-0.3.0-rpi-aarch64.img.zst.sha256
@@ -57,11 +72,12 @@ alone cannot.
 
 ## Which artifact to trust most
 
-The v0.3.0 release reports x86_64 ISO boot and installation tests in BIOS and UEFI,
-aarch64, ppc64le and riscv64 serial installation and XFS reboot tests. RISC-V also checks
-the UEFI GRUB menu. PC and VM disk images have configured QEMU boot tests; board image coverage
-varies. Device images are supplementary and do not block ISO publication. See
-[Architectures and boot](./architectures.md) and the release build records for details.
+The current release workflow requires x86_64 ISO boot and installation checks
+under BIOS and UEFI. It also checks serial installation and reboot on aarch64,
+ppc64le and riscv64. The riscv64 test uses F2FS and checks the UEFI GRUB menu.
+PC and VM disk images have separate QEMU checks. Device images are supplementary.
+See [Architectures and boot](./architectures.md) for the configured matrix and
+the release build records for results on a particular image.
 
 ## Signing
 

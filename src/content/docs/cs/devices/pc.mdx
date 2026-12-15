@@ -51,8 +51,7 @@ přel na každé aktualizaci balíčku.
 
 ## Jak se mezi obrazy rozhodnout
 
-`pc-xfs` používá XFS, stejný souborový systém jako nainstalovaný systém z ISO: pevný disk
-nebo SSD nemá žádné z omezení, kterým f2fs slouží.
+`pc-xfs` používá XFS, výchozí souborový systém při instalaci z ISO na x86_64.
 
 `pc-f2fs` je pro USB flash nebo SD kartu, které musí vydržet tisíce drobných zápisů, a
 žádá kernel o lz4 kompresi clusterů ve F2FS (`compress_algorithm=lz4,compress_mode=fs`
@@ -82,9 +81,9 @@ lze přihlásit i graficky.
 
 Sada balíčků je desktop meta plus kernel UFLinux `x86_64`, `grub-efi`, `grub-bios`,
 `amd-ucode`, `intel-ucode` a Mesa Vulkan ovladače pro grafiky Intel, Nouveau a virtio.
-Počítače s NVIDIA grafikou jsou výjimka: instalace ovladače ze Nastavení přidá variantu jádra
-`nvidia` a vendor ovladač navrch, přesně jako na nainstalovaném systému — viz
-[Nastavení → NVIDIA Graphics](../desktop/settings.md#nvidia-graphics).
+Aktuální obrazy pro PC obsahují balíčky ovladače NVIDIA a odpovídající jádro.
+Výchozí je běžné jádro. Na podporovaném hardwaru nastavíte položku pro spuštění
+jádra NVIDIA v [Nastavení → NVIDIA Graphics](../desktop/settings.md#nvidia-graphics).
 
 Firmware tvoří subbalíčky `linux-firmware` z Alpine **kromě** `linux-firmware-qcom`
 a `linux-firmware-none` — 163 MiB blobů pro Snapdragon desky, které žádný počítač
@@ -104,8 +103,8 @@ zvolte, když:
 - chcete znovu přehratelný zlatý obraz: známý dobrý stav disku, který na stroj vrátíte
   jedním `dd` místo reinstalace.
 
-Každý obraz má jeden oddíl ESP a jeden kořenový oddíl. Jeho testy spouštění jsou
-oddělené od kontrol nutných k vydání ISO.
+Každý obraz pro PC má oddíl ESP, vyhrazený zaváděcí oddíl BIOS a kořenový
+oddíl. Testy těchto obrazů probíhají odděleně od kontrol nutných k vydání ISO.
 
 ## Secure Boot
 

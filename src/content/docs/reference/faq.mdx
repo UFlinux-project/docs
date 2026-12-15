@@ -14,14 +14,16 @@ enabled, so ordinary Alpine packages work as usual.
 
 ## Is this released?
 
-UFLinux v0.3.0 is based on Alpine 3.25.0. ISO validation varies by architecture;
-QCS6490 and SpacemiT K1 device images are experimental. See
-[Downloads and verification](./releases.md) and [Architectures and boot](./architectures.md).
+Yes. The [download page](https://uflinux.org/downloads/) lists published images.
+The current development tree is based on Alpine 3.25.0. ISO validation varies
+by architecture, and QCS6490 and SpacemiT K1 device images are experimental.
+See [Downloads and verification](./releases.md) and [Architectures and boot](./architectures.md).
 
 ## Which root filesystems can I use?
 
-The v0.3.0 graphical installer offers an XFS root on an erased disk or prepared partitions.
-The command-line installer requires an existing XFS root. See [Installation](../installing.md).
+The current guided installers can create or use an existing XFS or F2FS root.
+The command-line installer uses prepared partitions. F2FS is required on the
+generic riscv64 ISO. See [Installation](../installing.md).
 
 ## Why no NetworkManager?
 
@@ -51,8 +53,8 @@ enrolled. APK and modloop signatures are separate mechanisms and are unaffected.
 ## How much memory do I need?
 
 An installed system is developed and accepted at **512 MiB with one display and zram swap**. A
-live image needs at least 4 GiB, because it unpacks the desktop and the full icon theme into
-a tmpfs root. Installed systems and device images additionally enable compressed swap; see
+live image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The PowerPC
+live boot test uses 8 GiB. Installed systems and device images enable compressed swap. See
 [Memory compression](./memory-compression.md). See
 [Validation record](../developer/validation.md) for measured figures.
 

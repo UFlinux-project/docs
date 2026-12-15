@@ -14,14 +14,16 @@ balíčky Alpine fungují jako obvykle.
 
 ## Je už UFLinux vydaný?
 
-UFLinux v0.3.0 je založen na Alpine 3.25.0. Ověření ISO se liší podle architektury;
+Ano. Vydané obrazy najdete na stránce [Stahování](https://uflinux.org/cs/downloads/).
+Aktuální vývojová větev vychází z Alpine 3.25.0. Ověření ISO se liší podle architektury.
 obrazy QCS6490 a SpacemiT K1 jsou experimentální. Viz
 [Stahování a ověření](./releases.md) a [Architektury a spouštění](./architectures.md).
 
 ## Jaké souborové systémy lze použít pro kořen?
 
-Grafický instalátor v0.3.0 používá kořen XFS na smazaném disku nebo připravených oddílech.
-Příkazový instalátor vyžaduje existující kořen XFS. Viz [Instalace](../installing.md).
+Aktuální průvodci mohou vytvořit nový nebo použít existující kořen XFS či F2FS.
+Příkazový instalátor používá připravené oddíly. Obecné ISO pro riscv64 vyžaduje
+F2FS. Viz [Instalace](../installing.md).
 
 ## Proč se nepoužívá NetworkManager?
 
@@ -49,9 +51,10 @@ neregistruje. Podpisy APK a modloop používají samostatné mechanismy.
 
 ## Kolik paměti potřebuji?
 
-Nainstalovaný systém je vyvinut a přijat na **512 MiB s jedním displejem a swapem v zram**. Živý
-obraz potřebuje alespoň 4 GiB, protože rozbalí plochu a celé téma ikon do kořenového adresáře
-tmpfs. Nainstalované systémy a obrazy zařízení navíc umožňují komprimovaný swap; viz [Komprese
+Test instalace x86_64 používá **512 MiB s jedním displejem a swapem v zram**.
+Živý obraz rozbaluje pracovní prostředí do RAM. Pro x86_64 počítejte se 4 GiB,
+test živého obrazu PowerPC používá 8 GiB. Nainstalované systémy a obrazy zařízení
+povolují komprimovaný swap. Viz [Komprese
 paměti](./memory-compression.md). Naměřené hodnoty viz [Ověřovací
 záznam](../developer/validation.md).
 

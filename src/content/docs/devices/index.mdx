@@ -42,8 +42,8 @@ UEFI boot chain on the same disk. See [PCs](./pc.md).
 
 f2fs is used on the single-board targets and on `pc-f2fs` because it is built for the
 wear-levelling and small-write behaviour of SD cards, eMMC and USB flash drives. The `vm`
-and `pc-xfs` images use XFS, the same filesystem as an installed ISO system, since a hard
-drive, SSD or virtual disk has none of those constraints.
+and `pc-xfs` images use XFS, the default for ISO installations on kernels
+that support it.
 
 Every image carries Alpine's `linux-firmware` subpackages **except** `linux-firmware-qcom`
 and `linux-firmware-none` (`config/firmware-packages.txt`). The 163 MiB of Qualcomm board
@@ -61,7 +61,7 @@ filesystem:
 | --- | --- | --- | --- |
 | ESP | 2048 | 512 MiB | FAT32, label `UFLINUX` |
 | BIOS (PC images only) | 1050624 | 1 MiB | none, GRUB BIOS boot partition |
-| ROOT | 1050624, or 1052672 on the PC images | rest of the disk | f2fs on boards and `pc-f2fs`, XFS on `vm` and `pc-xfs`, label `UFLINUX_ROOT` |
+| ROOT | 1050624, or 1052672 on the PC images | remainder minus one alignment gap | f2fs on boards and `pc-f2fs`, XFS on `vm` and `pc-xfs`, label `UFLINUX_ROOT` |
 
 The uncompressed image is 6144 MiB, or 5120 MiB for `vm`, so
 any larger card, eMMC or disk works and the root partition grows to fill it. Disk, partition
@@ -96,8 +96,8 @@ Images are published with Zstandard level 12 compression. See
 
 ## First login
 
-Every device image ships a regular account: **user / user**. Select the UFLinux session at
-the graphical greeter, or use this account on the text/serial console. The account belongs
+Every device image ships the regular account **user / user**. Use it at the
+graphical greeter or the text or serial console. The account belongs
 to `wheel`, `audio`, `video`, `input`, `netdev` and, when available, `render`, and both
 `sudo` and `doas` allow administrative commands with its password. To change it after
 login:
@@ -163,6 +163,10 @@ The shipped `/etc/apk/repositories` lists the distribution, Alpine, apps and ker
 repositories. Device builds verify the apps and web-browser signing keys against the
 build lock and install them under the same names as `uflinux-release`. See
 [Updates and packages](../updating.md).
+
+Device images pin the kernel version. For an in-place kernel update, update
+the kernel, its matching initramfs, and any device trees together on the
+boot partition. A newer image already contains matching boot files.
 
 The exception is `qcs6490`. Its `dtbloader` EFI driver comes from Nura, the postmarketOS
 distribution, and is **fetched and unpacked** rather than installed — Nura ships its own

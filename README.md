@@ -4,9 +4,8 @@ Public user documentation for the [UFLinux](https://github.com/UFlinux-project) 
 with [Astro Starlight](https://starlight.astro.build).
 
 - Live site: <https://docs.uflinux.org>
-- Content is derived from the developer notes in
-  [`UFlinux-project/uflinux`](https://github.com/UFlinux-project/uflinux). Every derived page
-  links to the exact upstream file it was rewritten from.
+- Much of the content follows the developer notes in
+  [`UFlinux-project/uflinux`](https://github.com/UFlinux-project/uflinux). Derived pages link to the current source, and historical records can link to a specific revision.
 - Languages: English at the root and all 155 GNOME team locales under their language tags.
   Pages without a complete translation show the English source with Starlight’s fallback notice.
 
@@ -14,7 +13,7 @@ with [Astro Starlight](https://starlight.astro.build).
 
 ```
 astro.config.mjs        site, branding, i18n, Starlight plugins
-sidebar.mjs             explicit navigation for both locales
+sidebar.mjs             explicit navigation for all language routes
 src/content.config.ts   frontmatter schema (adds `source` and `status`)
 src/docs-links.js       Markdown processor plugin: resolves relative `.md` links to routes
 src/content/docs/       English pages
@@ -75,7 +74,7 @@ GPL-3.0-only, matching the distribution.
 
 The documentation follows the dark design of https://uflinux.org/, using Ubuntu typography
 and the live logo and favicons hosted at https://uflinux.org/. Fonts load from Google
-Fonts with system-font fallbacks. Header and footer links follow the selected locale.
+Fonts with system-font fallbacks. Navigation and footers use the selected language where a translation is available.
 The navbar mirrors the main website’s dimensions, responsive navigation, and language menu, and
 the storefront and the package browser use the same header down to their breakpoints. Its last
 item is the storefront at `store.uflinux.org`, in the language of the page. The two sites offer

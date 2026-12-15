@@ -6,9 +6,8 @@ source: docs/building.md
 
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
-UFLinux si staví vlastní kernery místo toho, aby používal ty od Alpine, a dodává s nimi malou
-sadu výchozích nastavení spouštění a I/O. Tahle stránka popisuje to, co uživatel nebo správce
-skutečně vidí a může změnit.
+UFLinux používá vlastní varianty jádra pro ISO x86_64 a aarch64 a pro obrazy
+zařízení. Obecná ISO pro ppc64le a riscv64 používají `linux-lts` z Alpine.
 
 ## Odkud kernel pochází
 
@@ -32,7 +31,7 @@ Aktualizace jádra systém získává z `v3 https://kernel.uflinux.org/v3.25`. V
 | Varianta | Architektura | Sestaveno ze | Používá ji |
 | --- | --- | --- | --- |
 | `x86_64` | x86_64 | nejnovější stabilní vydání kernel.org, stabilní obecná konfigurace Alpine | instalace z ISO, `pc-xfs`, `pc-f2fs` |
-| `nvidia` | x86_64 | totéž plus nejnovější open GPU kernel moduly NVIDIA jako třetí balíček | instaluje se s ovladačem NVIDIA ze Nastavení |
+| `nvidia` | x86_64 | totéž plus nejnovější open GPU kernel moduly NVIDIA jako třetí balíček | instalace x86_64 se zapnutým ovladačem NVIDIA |
 | `virt-x86_64` | x86_64 | týž zdroj, stabilní konfigurace VirtIO hosta od Alpine | obraz `vm` |
 | `aarch64` | aarch64 | nejnovější stabilní vydání kernel.org, stabilní obecná konfigurace Alpine | instalace z ISO na aarch64 |
 | `virt-aarch64` | aarch64 | týž zdroj, stabilní konfigurace VirtIO hosta od Alpine | obraz `vm` |

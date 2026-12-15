@@ -12,10 +12,9 @@ Services: jeden broker, jedna soukromá relace na přihlášeného uživatele a 
 plocha. Každý připojený uživatel dostane vlastní headless kompozitor `pila`, takže dva
 lidé na jednom stroji se navzájem do plochy nevidí ani si ji neovládají.
 
-**Ve výchozím stavu je vypnutý.** Než ho zapnete, nic neposlouchá na žádném portu, a když
-je zapnutý a nečinný, broker je jeden malý proces bez listenerů a bez podřízených procesů.
-Inicializace kodéru, kompozitor uživatele i stav relací webové brány vznikají až s prvním
-spojením a poslední odpojený klient je zase zničí.
+**Ve výchozím stavu je vypnutý.** Po zapnutí a spuštění služba naslouchá na
+nastaveném portu RDP a také na portu webové brány, pokud je povolená.
+Kompozitor a kodér uživatele se spustí při připojení a skončí s relací.
 
 ## Zapnutí
 
@@ -26,10 +25,11 @@ službu zapne i vypne a každá změna v ní jde přes polkit akci
 Z terminálu dělá totéž `uflinux-rdsctl`:
 
 ```sh
-uflinux-rdsctl enable      # nastaví údaj enabled a přidá služinu do runlevelu boot
+doas uflinux-rdsctl enable # povolí službu ve výchozí úrovni běhu
+doas uflinux-rdsctl start  # spustí službu podle potřeby
 uflinux-rdsctl status      # listenery a seznam relací
 uflinux-rdsctl sessions    # kdo je připojený
-uflinux-rdsctl disconnect SESSION_ID
+doas uflinux-rdsctl disconnect SESSION_ID
 ```
 
 `start` a `stop` žádají běžícího brokera, aby otevřel nebo zavřel listenery, a fungují i bez

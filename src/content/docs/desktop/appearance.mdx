@@ -13,15 +13,15 @@ GNOME's *Dark Ivy*.
 
 | Aspect | Default | Source |
 | --- | --- | --- |
-| Icons | Papirus-Dark | Alpine's signed `papirus-icon-theme` |
+| Icons | Papirus-Dark on x86_64, aarch64 and riscv64. Adwaita on ppc64le. | Alpine icon theme packages |
 | Pointer | `simp1e-cursors-adw-dark` | `simp1e-cursors`, built from pinned upstream source |
 | GTK3 and GTK4 | `adw-gtk3-dark` | Alpine's signed `adw-gtk3` |
 | Window decorations | GTK3 | Pila |
 | Wallpaper | Dark Ivy | GNOME 3.38 artwork |
 | Fallback icons | Adwaita | Alpine |
 
-GTK3, GTK4, ReGreet and Mako all select Papirus-Dark; the desktop shell takes its
-application icons from the configured GTK icon theme.
+GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.
+The desktop shell takes its application icons from the configured GTK icon theme.
 
 The pointer uses the Adwaita dark scheme of the `simp1e-cursors` theme, built from the
 pinned upstream source in `aports/simp1e-cursors`. Only the base theme and that variant are
@@ -76,10 +76,11 @@ follows your icon theme.
 ## Licences
 
 UFLinux's own code and packages are `GPL-3.0-only`. The bundled artwork keeps its own
-terms: the website SVG carries no licence notice and its source is recorded in the artwork
-notice; Dark Ivy is by Garrett LeSage, Endless Shapes and the Symbolics images by Jakub
-Steiner, under CC BY-SA 3.0; Cold Warm is by invisiblepower and Road by Joshua Welch, under
-CC0.
+terms. The SVG has an attribution in the installed artwork notice and the website
+provides a [companion licence](https://uflinux.org/assets/LOGO-LICENSE.txt).
+Dark Ivy is by Garrett LeSage, and Endless Shapes and the Symbolics images are by
+Jakub Steiner, under CC BY-SA 3.0. Cold Warm is by invisiblepower and Road by
+Joshua Welch, under CC0.
 
 The full attribution, GPL text and artwork notice are installed under
 `/usr/share/licenses/uflinux-defaults/`. Images also ship an SPDX inventory of what is

@@ -54,22 +54,18 @@ smíšené tahy v knihovnách, se kterými nebyl ověřen. Přechod na novějš�
 výslovně otestované vydání UFLinux pro tuto pobočku, nikoli ruční úpravu
 `/etc/apk/repositories`.
 
-Základna se s tímto vydáním přesunula z Alpine 3.24 na 3.25 a stránky Pages obsluhují vždy
-jen jeden strom větve: jakmile se publikuje vydání 3.25, `apk/v3.24/uflinux` přestane být
-dostupný. Stroj nainstalovaný proti 3.24 dál běží a dál bere vlastní aktualizace Alpine z
-`main` — `community` pro 3.24 došlo 1. listopadu 2026 — ale jeho řádek UFLinux odpovídá 404
-a žádný nový balíček UFLinux ani apps se na něj nedostane. To je pravidlo uvedené výše, ne
-stav, který by šel opravit ručně: cesta na 3.25 je přeinstalování z aktuálního ISO.
+UFLinux přešel z Alpine 3.24 na 3.25 ve vydání v0.3.0. Publikační postup
+zpřístupňuje vždy jen větev odpovídající jedné verzi Alpine. Při přechodu
+z instalace 3.24 na UFLinux s Alpine 3.25 použijte aktuální odpovídající ISO
+a systém přeinstalujte.
 
 Po upgradu zkontrolujte soubory `.apk-new`, pokud jste upravili výchozí nastavení systému.
 UFLinux zachovává místní úpravy během upgradů a `.apk-new` uchovává zabalenou verzi souboru,
 který jste změnili.
 
-Položky menu jsou statický soubor, který vlastní instalátor, takže upgrade nepřepíše
-`/boot/grub/grub.cfg` ani politiku zapsanou v `/etc/uflinux/boot.conf`. Stroj nainstalovaný
-před touto verzí si tedy svoje boot menu pořád zobrazuje a Nastavení → Výkon tam u přepínače
-řekne, že není dostupný, i proč — místo aby zapsal volbu, kterou stávající položky neumí
-vykonat. Nová instalace už napíše položky, které startují rovnou.
+Instalátor vytváří `/boot/grub/grub.cfg` a aktualizace balíčků zachovávají
+`/etc/uflinux/boot.conf`. Přepínač zobrazení nabídky vyžaduje konfiguraci GRUB
+s podporou této volby. Na starší konfiguraci či jiný zavaděč Nastavení upozorní.
 
 ## Umístění konfigurace
 

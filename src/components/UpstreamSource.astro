@@ -6,14 +6,15 @@ interface Props {
 	commit?: string;
 }
 
-const { path, commit = '95cd76c' } = Astro.props;
-const url = `https://github.com/UFlinux-project/uflinux/blob/${commit}/${path}`;
+const { path, commit } = Astro.props;
+const ref = commit ?? 'main';
+const url = `https://github.com/UFlinux-project/uflinux/blob/${ref}/${path}`;
 ---
 
 <p class="upstream-source">
 	Derived from <a href={url}><code>{path}</code></a> in
 	<a href="https://github.com/UFlinux-project/uflinux">UFlinux-project/uflinux</a>
-	<code class="commit">({commit})</code>. Report documentation problems in
+	<code class="commit">({ref})</code>. Report documentation problems in
 	<a href="https://github.com/UFlinux-project/docs/issues">UFlinux-project/docs</a>.
 </p>
 

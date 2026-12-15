@@ -13,18 +13,28 @@ ji přepíše – viz [Vzhled a témata](../desktop/appearance.md).
 
 | Klíče | Akce |
 | --- | --- |
-| `Super` | Otevřete nabídku Start |
-| `Super` (uvolněte kterýkoli klíč) | Přepněte nabídku Start |
+| `Super` (uvolnění klávesy) | Otevře nabídku Start |
 | `Super` + `L` | Zamknout obrazovku |
-| `Super` + `R` | Přepněte nabídku Start |
-| `Super` + `Space` | Přepněte nabídku Start |
+| `Super` + `R`, `Space` nebo `S` | Otevře nabídku Start |
+| Klávesa hledání | Otevře nabídku Start |
 | `Super` + `Enter` | Terminál (Ptyxis) |
 | `Super` + `E` | Soubory (UFLinux soubory) |
 | `Super` + `D` | Zobrazit plochu |
 | `Super` + `I` | Nastavení UFLinux |
+| `Super` + `Left` / `Right` | Přichytí okno k levému či pravému okraji |
+| `Super` + `Up` / `Down` | Maximalizuje okno nebo obnoví jeho velikost |
+| `Super` + `M` | Minimalizuje okno |
+| `Super` + `Z` | Otevře [výběr dlaždic](../desktop/settings.md#dlaždicové-uspořádání-oken) |
+| `Super` + `P` nebo klávesa displeje | Otevře nastavení obrazovek |
+| `Super` + `Shift` + `Left` / `Right` | Přesune okno na sousední displej |
+| `Super` + `Ctrl` + `Left` / `Right` | Přepne pracovní plochu |
+| `Super` + `Ctrl` + `Shift` + `Left` / `Right` | Přesune okno a přepne na jeho plochu |
+| `Alt` + `Tab` | Přepne mezi okny |
+| `Alt` + `F4` | Zavře vybrané okno |
 
 Uvolněním kterékoli klávesy `Super` se otevře nabídka Start, takže jediné klepnutí na `Super`
-je spouštěcím gestem. `Super` + `R` a `Super` + `Space` přepínají stejnou nabídku.
+otevře nabídku. Pokud klávesnice nabízí klávesu WLAN nebo zámku, otevře nastavení
+sítě nebo zamkne relaci.
 
 ## Snímky obrazovky a nahrávání
 
@@ -36,9 +46,8 @@ je spouštěcím gestem. `Super` + `R` a `Super` + `Space` přepínají stejnou 
 
 Překryvná vrstva je `uflinux-screencapture`, uvedená na trh na vyžádání. Snímky obrazovky se
 uloží jako WebP do složky Obrazy a zkopírují se do schránky. Záznam probíhá přes patchovaný
-`gpu-screen-recorder`; hardwarové kódování vyžaduje ovladač VA-API a stolní počítač dodává
-ovladač Mesa gallium plus oba ovladače Intel VA-API, takže nahrávání funguje hned po vybalení
-na AMD a Intel GPU.
+`gpu-screen-recorder`; hardwarové kódování vyžaduje podporovanou grafickou kartu a ovladač.
+Součástí prostředí je podpora Mesa VA-API a na x86_64 další ovladače Intel VA-API.
 
 Formát, složka, schránka, blesk, zachycení kurzoru, zpoždění, cíl nahrávání, předvolba
 kvality, zdroj zvuku a snímková frekvence jsou všechny konfigurovány v [Nastavení → Snímek
