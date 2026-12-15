@@ -86,12 +86,10 @@ as a key. The EC signature is therefore carried in the SHA-256 stream, and the s
 `RSA256` describes that digest, not the algorithm. `abuild-sign` supports this directly — it
 accepts any OpenSSL-capable private key under `-t RSA256`.
 
-The key uses the stable filename `uflinux.ec.pub`, because apk v2 signatures refer to that
-filename. Keep the same key across routine releases. The apps repository is signed by a
-separate key of the same role, published as `uflinux3.ec384.pub`; apk resolves trusted keys by
-filename, so rotating it means replacing that file on every installed system
-(`uflinux-release` ships the bundled copy) and updating the pins in the `apps` section of
-`config/sources.lock.json`.
+UFLinux publishes the same EC public key under three names so existing APK
+signatures resolve by filename. Preserve `uflinux.ec.pub`, `uflinux3.ec384.pub`
+and `uflinux-kernel.ec.pem.pub`. The browser retains its own key,
+`uflinux-webbrowser.ec384.pub`. Verify keys through an independent trusted channel.
 
 ### Rotating a key
 

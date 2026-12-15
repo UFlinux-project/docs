@@ -1,35 +1,29 @@
 ---
 title: Repository setup
-description: Configuring a UFLinux fork or the upstream repository for Actions, Pages and signing.
+description: Configuring a UFLinux fork or the upstream repository for Actions, SFTP and signing.
 source: docs/github-setup.md
 ---
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
-This page is the concrete checklist for the upstream repository. A fork follows the same
-steps with its own names.
-
-## Repository
-
-Push to a **public** GitHub repository with `main` as the default branch, enable Actions, and
-choose **GitHub Actions** as the Pages source.
-
-Configure the `github-pages` environment to allow deployment from version tags such as `v*` —
-its default-branch restrictions otherwise reject tag builds.
-
-## The APK URL
-
-The distribution repository uses a custom Pages domain:
+UFLinux publishes applications, system packages, GPU drivers and kernels together.
+Keep the Alpine 3.25 main and community entries. On an existing 3.25 system,
+replace all previous UFLinux entries in `/etc/apk/repositories` and
+`/etc/apk/repositories.d/*.list` with this single line.
 
 ```text
-https://repo.uflinux.org/apk/v3.25/uflinux
+v3 https://repo.uflinux.org/apk/v3.25/uflinux
 ```
 
-Point the `repo` DNS record (a `CNAME` to the `github.io` site) at GitHub Pages and set the
-same custom domain in **Settings → Pages**. Forks and other repositories fall back to
-`https://OWNER.github.io/REPO/apk/v3.25/uflinux` inferred from `GITHUB_REPOSITORY` (account-site
-repositories are handled automatically), and an `APK_REPOSITORY_URL` Actions variable
-overrides either default.
+Check the signing keys in `/etc/apk/keys` against the distribution source before
+running `doas apk update` and `doas apk upgrade`. The signed index for each
+architecture is `Packages.adb`. Old repository addresses have no redirects.
+
+The shared `publish-apk.yml` workflow merges signed packages from `uflinux`, `apps`
+and `kernel`. Each project has its own `REPO_SFTP_PRIVATE_KEY` secret. Configure
+`REPO_SFTP_HOST`, `REPO_SFTP_PORT`, `REPO_SFTP_USER` and `REPO_SFTP_KNOWN_HOSTS`
+as repository variables. The origin verifies each snapshot before activating it.
+System images remain on GitHub Releases.
 
 ## Signing secrets
 
@@ -49,40 +43,12 @@ Both must hold the EC key above; a previously uploaded RSA pair is rejected by t
 rather than silently accepted. apk v2 has no ECDSA signature type, so the key is carried in
 the SHA-256 signature stream — see [Maintenance](./maintenance.md#signing-keys).
 
-The separate apps repository that publishes the desktop applications is signed by its own key,
-`uflinux3.ec384.pub`, pinned in the `apps` section of the source lock.
+UFLinux publishes the same EC public key under three names so existing APK
+signatures resolve by filename. Preserve `uflinux.ec.pub`, `uflinux3.ec384.pub`
+and `uflinux-kernel.ec.pem.pub`. The browser retains its own key,
+`uflinux-webbrowser.ec384.pub`. Verify keys through an independent trusted channel.
 
 Back up the private key before publishing a release. Do not commit it or paste it into
 issues, logs or chat.
-
-## What each run does
-
-- Pushes to `main` and manual dispatch build development images **without** release secrets.
-- A version tag builds the release package set and exposes the key only to trusted signing,
-  assembly and publication jobs.
-- Publication is gated on all four architecture checks plus native integration and
-  reproducibility records.
-- Pages keeps three release generations and checks the complete bundle's size before
-  deploying.
-
-## First run
-
-```sh
-python3 scripts/check.py          # run before pushing
-git tag v0.1.0
-git push origin v0.1.0
-```
-
-Run the workflow manually first to inspect development artifacts, then tag.
-
-## Adopting a fork
-
-Two placeholders need replacing before a public release:
-
-- the reserved `noreply@example.invalid` packager identity, which is a syntactically valid
-  default and not a monitored support address;
-- the package project URL, which should point at your actual repository.
-
-See [Maintenance](./maintenance.md) for what else changes when you take over a fork.
 
 <UpstreamSource path="docs/github-setup.md" />

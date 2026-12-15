@@ -8,48 +8,18 @@ source: docs/installing.md
 
 import UpstreamSource from '../../components/UpstreamSource.astro';
 
-An installed UFLinux system is an Alpine system. Updates are ordinary `apk` operations
-against the configured repositories. These include the signed **UFLinux** repository carrying the custom
-packages, the matching Alpine stable **`main`** and **`community`** branches, and
-UFLinux's smaller **apps** repository.
-
-```sh
-doas apk update
-doas apk upgrade
-```
-
-The UFLinux repository for the current baseline is:
+UFLinux publishes applications, system packages, GPU drivers and kernels together.
+Keep the Alpine 3.25 main and community entries. On an existing 3.25 system,
+replace all previous UFLinux entries in `/etc/apk/repositories` and
+`/etc/apk/repositories.d/*.list` with this single line.
 
 ```text
-https://repo.uflinux.org/apk/v3.25/uflinux
+v3 https://repo.uflinux.org/apk/v3.25/uflinux
 ```
 
-The apps repository carries Files, Software, the UFLinux web browser, Remote Desktop,
-Mission Center and System Information (HardInfo2). The current apps checkout
-also contains the Hylki mail package.
-
-```text
-https://apps-repo.uflinux.org/apk/v3.25/uflinux-apps
-```
-
-The apps repository provides packages for every supported architecture. The
-`uflinux-release` package configures the repository and installs `uflinux3.ec384.pub` and
-`uflinux-webbrowser.ec384.pub`.
-
-On architectures with a UFLinux kernel, new installs include this line in
-`/etc/apk/repositories`.
-
-```text
-v3 https://kernel.uflinux.org/v3.25
-```
-
-The kernel site serves `Packages.adb` per architecture and signs the packages with
-`uflinux-kernel.ec.pem.pub`. `apk upgrade` uses that repository for kernel updates.
-Existing installations can add the line and install the matching signing key.
-See [Kernel and system tuning](./reference/kernel.md). Prebuilt device images
-[pin their kernel](./devices/index.md#updates-on-a-board).
-
-Browse the [published system and application packages](https://pkgs.uflinux.org/) by repository and architecture.
+Check the signing keys in `/etc/apk/keys` against the distribution source before
+running `doas apk update` and `doas apk upgrade`. The signed index for each
+architecture is `Packages.adb`. Old repository addresses have no redirects.
 
 ## Staying on a supported combination
 

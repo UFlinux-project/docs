@@ -56,48 +56,23 @@ Přidejte **Obsah souboru PEM** – ne cesty, ne base64 – jako tajemství akc�
 P-384 – například nahraný pár RSA – je spíše odmítnuto než tiše přijato. Viz [Nastavení
 úložiště](./repository-setup.md).
 
-Úložiště aplikací, které publikuje aplikace pracovního prostředí, je podepsáno
-**samostatným** klíčem
-`uflinux3.ec384.pub`, který `uflinux-release` instaluje a který je také publikován vedle
-indexu aplikací.
+UFLinux zveřejňuje tentýž veřejný klíč EC pod třemi názvy, protože apk ověřuje
+podpisy podle názvu souboru. Zachovejte `uflinux.ec.pub`, `uflinux3.ec384.pub`
+a `uflinux-kernel.ec.pem.pub`. Prohlížeč má vlastní klíč `uflinux-webbrowser.ec384.pub`.
+Ověřte klíče z nezávislého důvěryhodného zdroje.
 
 ## Podmínky publikování
 
-Publikace vyžaduje ověření balíčků a plochy na všech čtyřech architekturách a záznamy
-o instalaci z ISO a restartu pro všechny režimy firmwaru. Ověřují se BIOS a UEFI na
-x86_64, UEFI na aarch64 a riscv64 a firmware platformy ppc64le. Poté pracovní postup
-provede tři kroky.
-
-1. připravuje vydání **návrh**,
-2. nasadí kompletní podepsané úložiště Pages,
-3. publikuje koncept až po úspěšném nasazení.
-
-Pokud se nasazení nezdaří, vydání zůstane konceptem a lze jej zkusit znovu. Čerstvý klient
-ověří podepsané rozvržení stránek před nasazením – včetně upgradu defaults-package z nejstarší
-zachované verze, pokud taková existuje – a stejné kontroly se znovu spustí proti veřejnému
-úložišti HTTPS, než se koncept stane veřejným. První vydání zaznamená, že neexistuje žádná
-dřívější verze, a počáteční veřejný klíč je připnut k ověřenému klíči obrazu, nikoli
-důvěryhodný ze samotné sítě.
-
-Stránky a vydání jsou samostatné služby, takže se nejedná o atomickou transakci cross-service.
+Sestavení systému musí projít testy všech architektur a spouštění z instalačních obrazů.
+GitHub Actions ověří balíčky, podepíše společné indexy a odešle změny přes SFTP.
+Server zkontroluje podpisy, obsah a výchozí verzi před přepnutím na nový obsah.
+Pokud mezitím publikoval jiný projekt, sestavení zopakuje sloučení s aktuální verzí.
+Po ověření repozitáře přes HTTPS lze zveřejnit obrazy na GitHub Releases.
 
 ## Uchovávání výstupů a limity
 
-Úložiště uchovává aktuální generaci a **dvě předchozí generace** vlastních souborů APK. Další
-publikace načte svou historii ze stávajícího úložiště Pages. Upstream balíčky a ISO nejsou
-hostovány na Pages.
-
-Publikování odmítá užitečné zatížení stránek přes 900 MiB a jednotlivé aktivum vydání o
-velikosti 2 GiB nebo vyšší a pojmenuje problematický soubor. ISO na **1900 MiB** nebo vyšší je
-místo toho označeno jako varování, takže vydání neselže na velikosti, která již byla viditelná
-v předchozím spuštění; každý obrazový záznam také ukládá přesnou délku ISO jako `iso_bytes`.
-Archivy vstupů a mezipaměti kompilátoru multi-architecture zabírají značné úložiště artefaktů,
-proto zkontrolujte využití úložiště a nastavení uchovávání svého účtu. Klíče mezipaměti
-kompilátoru Per-run umožňují ukládání postupu po neúspěšném nebo přerušeném sestavení.
-
-Vstupy pro opětovné sestavení zůstávají dostupné jako artefakty pracovního postupu během
-nakonfigurované doby uchování; inventáře balíčků a záznamy testů zůstávají v obraze a
-artefaktech VM. ISO jsou publikovány pouze po úspěšném odeslání každého vstupu a ověření.
+Server uchovává tři poslední snímky. Repozitář obsahuje balíčky ze tří vydání systému,
+aktuální aplikace a aktuální jádra. Jednotlivé soubory na GitHub Releases musí být menší než 2 GiB.
 
 ## Obrazy pro zařízení v CI
 
@@ -121,11 +96,5 @@ gh attestation verify uflinux-0.1.0-rpi-aarch64.img.zst --repo OWNER/REPO
 
 Obrazy zařízení nejsou uvedeny v `SHA256SUMS`; každý má svůj vlastní postranní vozík
 `.img.zst.sha256`. Před kontrolou aktiva pojmenovaná v `SHA256SUMS` stáhněte.
-
-Úložiště Pages poskytuje `uflinux.ec.pub`; nainstalujte jej pod tímto názvem v `/etc/apk/keys`
-při ruční konfiguraci klienta. Úložiště aplikací je podepsáno samostatným klíčem
-`uflinux3.ec384.pub`, který `uflinux-release` nainstaluje a který je také publikován vedle
-indexu aplikací. Získejte a ověřte počáteční klíče prostřednictvím nezávisle důvěryhodného
-kanálu – kontrolní součet stažený vedle souboru není nezávislé ověření.
 
 <UpstreamSource path="docs/github.md" />
