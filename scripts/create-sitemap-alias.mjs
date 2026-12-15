@@ -29,7 +29,11 @@ for (const name of (await readdir(dist)).filter(name => /^sitemap-\d+\.xml$/.tes
 				return slugs.has(withoutLocale(alternate)) && fallback(alternate) ? '' : link;
 			});
 	});
+	const size = Buffer.byteLength(filtered, 'utf8');
+	if (size > 25 * 1024 * 1024) {
+		throw new Error(`${name} is ${size} bytes and exceeds the Cloudflare Pages 25 MiB asset limit. Lower sitemap.entryLimit in astro.config.mjs.`);
+	}
 	if (filtered !== sitemap) await writeFile(file, filtered);
 }
-// Reuse Starlight's generated index so all locale links and future chunks stay current.
+// Reuse Astro's generated index so all locale links and future chunks stay current.
 await copyFile(new URL('sitemap-index.xml', dist), new URL('sitemap.xml', dist));

@@ -1,6 +1,7 @@
 import path from 'node:path';
 import { defineConfig } from 'astro/config';
 import { satteri } from '@astrojs/markdown-satteri';
+import sitemap from '@astrojs/sitemap';
 import starlight from '@astrojs/starlight';
 
 import { docsLinks } from './src/docs-links.js';
@@ -56,6 +57,16 @@ export default defineConfig({
 		}),
 	},
 	integrations: [
+		// Locale alternates make each entry large. Keep chunks below the Pages asset limit.
+		sitemap({
+			entryLimit: 1000,
+			i18n: {
+				defaultLocale: 'root',
+				locales: Object.fromEntries(
+					Object.entries(localeConfig).map(([route, locale]) => [route, locale.lang]),
+				),
+			},
+		}),
 		// Starlight registers astro-expressive-code, which must be set up before MDX.
 		starlight({
 			title: {

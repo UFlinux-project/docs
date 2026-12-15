@@ -92,7 +92,8 @@ Screenshot.astro. When a screenshot also appears on the main website, use the sa
 encoded files there. Keep development previews labelled and use the packaged
 dark theme for new captures.
 
-Starlight generates the multilingual sitemap index and numbered sitemap files.
+Astro generates the multilingual sitemap index and limits each numbered sitemap
+to 1,000 entries so locale alternates fit under the Cloudflare Pages asset limit.
 `npm run build` also runs `postbuild`, copying the generated index to `/sitemap.xml`.
 Both the HTML sitemap link and `robots.txt` advertise this URL. The numbered files and
 `/sitemap-index.xml` remain available; the alias updates on every build.
