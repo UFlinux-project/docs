@@ -1,9 +1,14 @@
 import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
+import { illustratedGuides } from '../sidebar.mjs';
 
 export const onRequest = defineRouteMiddleware(({ locals, site }) => {
 	const route = locals.starlightRoute;
 	// The configured icon links replace Starlight's default shortcut icon.
 	route.head = route.head.filter(({ tag, attrs }) => !(tag === 'link' && attrs?.rel === 'shortcut icon'));
+	if (route.isFallback && illustratedGuides.some(({ slug }) => slug === route.entry.id)) {
+		route.head.push({ tag: 'meta', attrs: { name: 'robots', content: 'noindex,follow' } });
+		return;
+	}
 
 	const canonical = route.head.find(({ tag, attrs }) => tag === 'link' && attrs?.rel === 'canonical')?.attrs?.href;
 	if (!site || typeof canonical !== 'string' || /(?:^|\/)404$/.test(route.id)) return;

@@ -3,14 +3,20 @@ title: Software centre
 description: What UFLinux Software shows, where each package comes from, how the source is chosen, and what an update does.
 ---
 
+import Screenshot from '../../../components/Screenshot.astro';
+
 UFLinux Software installs, removes and updates applications and packages from
 configured APK repositories and Flatpak remotes.
+
+Browse the [web Store](https://store.uflinux.org/) or inspect published APKs in the [Packages catalog](https://pkgs.uflinux.org/).
 
 ## What you see
 
 **Store** opens on **Discover** with featured apps, categories and **All Apps**.
 **Manage** contains **Installed**, **Updates**, **Repositories** and
 **Preferences**. Search remembers its query for each section.
+
+<Screenshot name="software-discover" />
 
 ## One application, four places
 
@@ -56,6 +62,8 @@ UFLinux starts a catalogue refresh after the panel appears and the network
 is ready, if enabled in Store preferences. It reuses a successful login
 refresh for six hours while the catalogue exists. Use **Refresh** to
 request another check.
+
+<Screenshot name="software-updates" />
 
 **Manage → Updates** shows available versions and download sizes. Use **Tasks**
 to follow the progress of a transaction.

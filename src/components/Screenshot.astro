@@ -1,0 +1,107 @@
+---
+import { codeForRoute, translated } from '../localization';
+import dimensions from '../screenshots.json';
+
+interface Props {
+	name: keyof typeof dimensions;
+}
+
+const { name } = Astro.props;
+const code = codeForRoute(Astro.locals.starlightRoute.locale ?? '');
+const translate = (english: string, czech: string) => translated(code, english, czech);
+const descriptions = {
+	'start-menu': [
+		translate('The Start menu and taskbar on the UFLinux desktop', 'Nabídka Start a hlavní panel na ploše UFLinux'),
+		translate('The Start menu opens above the pinned apps on the taskbar.', 'Nabídka Start se otevře nad připnutými aplikacemi na hlavním panelu.'),
+	],
+	'window-tiling': [
+		translate('The Pila tiling chooser with a highlighted window position', 'Nabídka dlaždic Pila se zvýrazněnou pozicí okna'),
+		translate('Hover over a tile to preview where the window will snap.', 'Najeďte na dlaždici a zobrazí se náhled místa, kam se okno přichytí.'),
+	],
+	'quick-network': [
+		translate('The UFLinux taskbar with the Network menu open', 'Hlavní panel UFLinux s otevřenou nabídkou Síť'),
+		translate('Use the Network icon on the taskbar to open connection controls.', 'Ovládání připojení otevřete ikonou sítě na hlavním panelu.'),
+	],
+	'settings-appearance': [
+		translate('Appearance settings with Dark selected and the Dark Ivy wallpaper', 'Nastavení vzhledu s vybraným tmavým stylem a tapetou Dark Ivy'),
+		translate('Choose the style and wallpaper in Settings → Appearance.', 'Styl i tapetu vyberete v Nastavení → Vzhled.'),
+	],
+	'files-home': [
+		translate('UFLinux Files showing the Home folder, sidebar, and view controls', 'Soubory UFLinux s domovskou složkou, postranním panelem a ovládáním zobrazení'),
+		translate('Use the sidebar to open folders and drives.', 'Složky a jednotky otevřete z postranního panelu.'),
+	],
+	'files-context': [
+		translate('The rounded Files context menu with actions for a selected folder', 'Zaoblená místní nabídka Souborů s akcemi pro vybranou složku'),
+		translate('Right-click a folder for actions such as opening it in a new tab or pane.', 'Kliknutím pravým tlačítkem na složku zobrazíte akce včetně otevření na nové kartě nebo v druhém panelu.'),
+	],
+	'files-connect': [
+		translate('The Connect to Server dialog with SMB address and login fields', 'Dialog Připojit k serveru s poli pro adresu SMB a přihlášení'),
+		translate('Choose a server type before entering the address and any credentials.', 'Před zadáním adresy a případných přihlašovacích údajů vyberte typ serveru.'),
+	],
+	'software-discover': [
+		translate('UFLinux Software showing the Discover page and application categories', 'Centrum softwaru UFLinux se stránkou Objevovat a kategoriemi aplikací'),
+		translate('Discover shows featured software. The catalog depends on your sources and architecture.', 'Stránka Objevovat ukazuje vybrané aplikace. Katalog závisí na zdrojích a architektuře.'),
+	],
+	'software-updates': [
+		translate('UFLinux Software showing two example application updates', 'Centrum softwaru UFLinux se dvěma ukázkovými aktualizacemi'),
+		translate('Manage → Updates lists installed and available versions and download sizes.', 'Správa → Aktualizace uvádí nainstalované a dostupné verze i velikosti ke stažení.'),
+	],
+	'web-browser': [
+		translate('The UFLinux Web Browser in its dark appearance', 'Webový prohlížeč UFLinux v tmavém vzhledu'),
+		translate('UFLinux Web Browser uses horizontal tabs and a streamlined toolbar.', 'Webový prohlížeč UFLinux používá vodorovné karty a zjednodušenou lištu.'),
+	],
+	'capture-overlay': [
+		translate('UFLinux Screen Capture overlay with screen, window, and area controls', 'Překryv snímání UFLinux s volbami pro obrazovku, okno a oblast'),
+		translate('Press Print Screen to choose the part of the desktop to capture.', 'Klávesou Print Screen vyberete část plochy, kterou chcete zachytit.'),
+	],
+	'remote-settings': [
+		translate('Remote Desktop configuration in UFLinux Settings', 'Konfigurace vzdálené plochy v Nastavení UFLinux'),
+		translate('Remote Desktop is off on a fresh install. Open this page to configure it.', 'Po nové instalaci je vzdálená plocha vypnutá. Nastavíte ji na této stránce.'),
+	],
+	'system-information': [
+		translate('UFLinux System Information showing the hardware overview', 'Nástroj Informace o systému UFLinux s přehledem hardwaru'),
+		translate('The overview shows the hardware and operating system detected on this machine.', 'Přehled ukazuje zjištěný hardware a operační systém počítače.'),
+	],
+	'installer-welcome': [
+		translate('The UFLinux graphical installer welcome screen', 'Úvodní obrazovka grafického instalátoru UFLinux'),
+		translate('Choose the installer language from the welcome screen.', 'Jazyk instalátoru vyberte na úvodní obrazovce.'),
+	],
+	'installer-storage': [
+		translate('The installer storage page listing example disks and partition options', 'Stránka úložiště instalátoru s ukázkovými disky a možnostmi rozdělení'),
+		translate('Inspect the model and capacity before selecting a disk. These drives are examples.', 'Před výběrem disku zkontrolujte model a kapacitu. Na snímku jsou ukázkové jednotky.'),
+	],
+	'installer-review': [
+		translate('The installer review page with a summary of the planned changes', 'Stránka kontroly instalátoru se shrnutím plánovaných změn'),
+		translate('Review the target disk and planned changes before starting installation.', 'Před spuštěním instalace zkontrolujte cílový disk a plánované změny.'),
+	],
+} satisfies Record<keyof typeof dimensions, [string, string]>;
+const [alt, caption] = descriptions[name];
+const [width, height] = dimensions[name];
+const base = '/screenshots/' + name;
+---
+<figure class="doc-screenshot">
+	<a href={base + '.avif'}><img
+		src={base + '.avif'}
+		srcset={base + '-640.avif 640w, ' + base + '.avif ' + width + 'w'}
+		sizes="(max-width: 50rem) calc(100vw - 3rem), (max-width: 72rem) calc(100vw - 22rem), min(64vw, 70rem)"
+		width={width}
+		height={height}
+		alt={alt}
+		loading="lazy"
+		decoding="async"
+	/></a>
+	<figcaption>{caption} <span>{translate('Development preview.', 'Ukázka vývojového sestavení.')}</span></figcaption>
+</figure>
+<style>
+	.doc-screenshot { margin: 1.5rem 0 2rem; }
+	.doc-screenshot a { display: block; width: fit-content; border-radius: 12px; }
+	.doc-screenshot img {
+		display: block;
+		max-width: 100%;
+		height: auto;
+		border: 1px solid var(--sl-color-hairline);
+		border-radius: 12px;
+		background: var(--sl-color-gray-6);
+	}
+	.doc-screenshot figcaption { margin-top: .65rem; color: var(--sl-color-gray-3); font-size: .875rem; }
+</style>

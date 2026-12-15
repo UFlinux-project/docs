@@ -1,0 +1,32 @@
+---
+title: Screen capture
+description: Take screenshots or record part of your UFLinux desktop using the Print Screen overlay and its capture settings.
+---
+
+import Screenshot from '../../../components/Screenshot.astro';
+
+Press **Print Screen** to open the UFLinux capture overlay. Choose **Screen**,
+**Window**, or **Area**, then use the capture button. For **Area**, drag the selection
+around what you want to show. The tool can save the image as WebP and copy it to
+the clipboard according to your preferences.
+
+<Screenshot name="capture-overlay" />
+
+## Save or copy a screenshot
+
+In **Settings → Screen Capture**, choose the image format and **Save location**.
+The default folder is **Pictures/Screenshots**. The same page controls clipboard
+copying, cursor visibility, flash, and capture delay. Use a delay when you need
+time to open another menu before the screenshot.
+
+## Record the desktop
+
+1. Open the overlay and select recording mode.
+2. Select a screen or area and start recording. If **Window** was selected for
+   screenshots, the recorder asks you to choose an area.
+3. Click the red timer in the taskbar to stop. Right-click it to pause or resume.
+
+Recording requires the recording backend and a supported hardware encoder.
+Open **Settings → Screen Capture** to check the backend status and choose an
+audio source, frame rate, and quality. See
+[Screen capture settings](./settings.md#screen-capture) for backend and hardware details.

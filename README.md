@@ -85,6 +85,13 @@ the documentation sidebar (available through the menu on mobile).
 The English and Czech homepages are documentation hubs; the full original introductions
 live at `/introduction/` and `/cs/introduction/`.
 
+The illustrated guides use 10-bit SDR AVIF screenshots from the actual desktop and
+apps. Put the full-size and 640-pixel files in public/screenshots/, record the
+native dimensions in src/screenshots.json, and add the localized descriptions to
+Screenshot.astro. When a screenshot also appears on the main website, use the same
+encoded files there. Keep development previews labelled and use the packaged
+dark theme for new captures.
+
 Starlight generates the multilingual sitemap index and numbered sitemap files.
 `npm run build` also runs `postbuild`, copying the generated index to `/sitemap.xml`.
 Both the HTML sitemap link and `robots.txt` advertise this URL. The numbered files and

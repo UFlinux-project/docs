@@ -3,6 +3,8 @@ title: UFLinux Files
 description: Navigate folders, use tabs and split views, and connect drives and network shares in UFLinux Files.
 ---
 
+import Screenshot from '../../../components/Screenshot.astro';
+
 Open **Files** from the taskbar or press **Super+E**. **Computer** shows
 preferred folders and local volumes. This guide describes the current
 UFLinux Files source. Installed versions may have a different layout.
@@ -21,6 +23,12 @@ UFLinux Files source. Installed versions may have a different layout.
 - ZIP, TAR and 7z archives open as read-only folders. **Ctrl+E** extracts
   an archive into a folder.
 
+<Screenshot name="files-home" />
+
+### Folder actions
+
+<Screenshot name="files-context" />
+
 ## Drives and network shares
 
 Select a drive in **Computer** or the sidebar to open it. Files can
@@ -36,6 +44,8 @@ SMB server credentials are entered separately. **Disconnect** keeps the saved
 connection available for **Reconnect**. **Forget** removes the saved entry
 and its saved credentials. A connection that requires authorization has to
 be reopened from Network after login.
+
+<Screenshot name="files-connect" />
 
 ## Trash and Bluetooth
 

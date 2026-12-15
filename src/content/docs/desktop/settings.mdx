@@ -4,6 +4,8 @@ description: The GTK4 Settings application — its pages, panels, command line, 
 source: docs/settings.md
 ---
 
+import Screenshot from '../../../components/Screenshot.astro';
+
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
 The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic
@@ -213,6 +215,8 @@ the window. For keyboard placement press **Super+Z**, move with the arrow keys
 or **Tab**, and press **Enter** or **Space**. **Escape** cancels and **Super+Down**
 restores a snapped window.
 
+<Screenshot name="window-tiling" />
+
 Open **Settings → Window Tiling** or run `uflinux-settings --page tiling` to
 choose layouts, adjust activation sensitivity and window gaps, or turn off
 the indicator, preview or shortcut. Duplicate a preset to edit it or choose
@@ -247,6 +251,8 @@ unsupported monitors show an unavailable state, and hardware-button changes need
 because the protocol supplies no push event.
 
 ## Screen capture
+
+See the [Screen capture guide](./screen-capture.md) to take a screenshot or start a recording.
 
 Configures `uflinux-screencapture`, the tool behind `Print Screen`: screenshot format and
 folder, clipboard copying, flash, cursor capture and delay, plus the recording target,
@@ -283,6 +289,8 @@ section chooses H.264 (`auto`, `force`, `software` or `off`), RemoteFX, and the 
 client on port 3390 can be
 disabled entirely, switched from HTTPS to HTTP, and given a custom certificate instead of the
 generated self-signed one.
+
+<Screenshot name="remote-settings" />
 
 Changes are written to `/etc/uflinux/rds.json` and pushed to the running broker, so applying
 them does not drop live sessions. Enabling the service, starting it and disconnecting a

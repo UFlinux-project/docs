@@ -13,6 +13,13 @@ function page({ label, cs: czech, slug }) {
 	return { label, translations: cs(czech), slug };
 }
 
+export const illustratedGuides = [
+	page({ label: 'Quick settings', cs: 'Rychlé nastavení', slug: 'desktop/quick-settings' }),
+	page({ label: 'Screen capture', cs: 'Snímání obrazovky', slug: 'desktop/screen-capture' }),
+	page({ label: 'UFLinux Web Browser', cs: 'Webový prohlížeč UFLinux', slug: 'desktop/web-browser' }),
+	page({ label: 'System Information', cs: 'Informace o systému', slug: 'desktop/system-information' }),
+];
+
 export const sidebar = [
 	{
 		label: 'Start here',
@@ -37,6 +44,7 @@ export const sidebar = [
 			page({ label: 'Start menu', cs: 'Start menu', slug: 'desktop/start-menu' }),
 			page({ label: 'Appearance and themes', cs: 'Vzhled a motivy', slug: 'desktop/appearance' }),
 			page({ label: 'Remote Desktop', cs: 'Vzdálená plocha', slug: 'desktop/remote-desktop' }),
+			...illustratedGuides,
 			page({ label: 'Startup animation', cs: 'Úvodní animace', slug: 'desktop/bootsplash' }),
 		],
 	},

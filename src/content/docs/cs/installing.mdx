@@ -6,6 +6,8 @@ sidebar:
 source: docs/installing.md
 ---
 
+import Screenshot from '../../../components/Screenshot.astro';
+
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
 Spusťte ISO odpovídající architektuře a firmwaru počítače.
@@ -21,6 +23,8 @@ Volba **Standard** spustí živou plochu a grafický instalátor. Znovu jej otev
 položkou **Nainstalovat UFLinux** v nabídce aplikací. Vyberte jazyk, klávesnici,
 časové pásmo, disk, účet a volitelné sady softwaru a poté zkontrolujte a potvrďte změny.
 
+<Screenshot name="installer-welcome" />
+
 Průvodce může smazat celý vybraný disk a vytvořit kořen XFS nebo F2FS a zaváděcí oddíl
 o velikosti 1 GiB. Výchozí volbou je XFS, pokud jej jádro podporuje. Na obecném ISO
 pro riscv64 zvolte F2FS. Druhá možnost použije připravený prázdný kořen XFS nebo F2FS
@@ -28,6 +32,8 @@ a kompatibilní zaváděcí oddíl
 na stejném disku. Oddíly neformátuje, ale může přepsat zaváděcí soubory či sektory.
 Připojené disky a živé médium nelze vybrat. Pro kořen ponechte alespoň 8 GiB a další
 místo pro zaváděcí oddíl a mezipaměť. DASD a rozložení U-Boot pro desky nejsou podporovány.
+
+<Screenshot name="installer-storage" />
 
 Základní systém se vždy instaluje z podepsaného repozitáře na médiu.
 Můžete pokračovat bez internetu nebo se připojit a na úvodní obrazovce
@@ -46,6 +52,8 @@ NVIDIA pro UFlinux, pokud jsou všechny grafické karty NVIDIA řady GTX 16,
 RTX 20 nebo novější. Tuto informaci uvidíte v závěrečném přehledu. Ve výchozím
 nastavení se spustí odpovídající jádro a původní jádro zůstane v nabídce GRUB.
 Po instalaci bez připojení lze ovladač doplnit v Nastavení.
+
+<Screenshot name="installer-review" />
 
 Ukazatel průběhu zobrazuje aktuální fázi instalace. Neúspěšné stahování
 volitelného softwaru můžete zopakovat nebo přeskočit. Zavřením okna instalátor

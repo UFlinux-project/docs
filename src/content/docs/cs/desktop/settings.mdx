@@ -4,6 +4,8 @@ description: "Panely aplikace Nastavení v GTK4, jejich možnosti, příkazová 
 source: docs/settings.md
 ---
 
+import Screenshot from '../../../../components/Screenshot.astro';
+
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
 Okno Nastavení UFLinuxu používá GTK4 a libadwaita. Logiku stránek sdílí s
@@ -213,6 +215,8 @@ okno maximalizujete. S klávesnicí stiskněte **Super+Z**, vyberte dlaždici
 šipkami nebo klávesou **Tab** a potvrďte klávesou **Enter** nebo mezerníkem.
 **Escape** výběr zruší a **Super+Down** obnoví velikost okna.
 
+<Screenshot name="window-tiling" />
+
 Na příslušnou stránku Nastavení přejdete příkazem `uflinux-settings --page tiling`.
 Můžete vybrat rozložení, upravit citlivost aktivace a mezery nebo vypnout
 indikátor, náhled či klávesovou zkratku. Předvolbu upravíte vytvořením kopie.
@@ -245,6 +249,8 @@ nepodporované monitory vykazují nedostupný stav a změny hardware-button vyž
 skenování, protože protokol neposkytuje žádnou událost push.
 
 ## Snímání obrazovky
+
+Postup pořízení snímku nebo spuštění záznamu najdete v [průvodci snímáním obrazovky](./screen-capture.md).
 
 Konfiguruje `uflinux-screencapture`, nástroj za `Print Screen`: formát a složku snímku
 obrazovky, kopírování do schránky, flash, zachycení kurzoru a zpoždění, plus cíl nahrávání,
@@ -280,6 +286,8 @@ preferuje kodér out-of-process `ffmpeg -c:v h264_vaapi`,
 který potřebuje volitelný balíček `uflinux-rds-vaapi`, a vrací se zpět k softwaru OpenH264 a
 poté RemoteFX. Webového klienta na portu 3390 lze úplně deaktivovat, přepnout z HTTPS na HTTP
 a dát mu vlastní certifikát namísto vygenerovaného self-signed.
+
+<Screenshot name="remote-settings" />
 
 Změny jsou zapsány do `/etc/uflinux/rds.json` a odeslány běžícímu brokerovi, takže jejich
 použití nezastaví živé relace. Povolení služby, její spuštění a odpojení relace proveďte přes

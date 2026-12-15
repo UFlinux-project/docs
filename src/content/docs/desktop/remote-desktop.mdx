@@ -4,6 +4,8 @@ description: The IronRDP-based remote desktop server — per-user private sessio
 source: docs/settings.md
 ---
 
+import Screenshot from '../../../components/Screenshot.astro';
+
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
 UFLinux ships a remote desktop server, `uflinux-rds`, built on
@@ -21,6 +23,8 @@ compositor and encoder start on connection and are cleaned up when the session e
 The [Remote Desktop page in Settings](./settings.md#remote-desktop) is the normal way in:
 it turns the service on and off, and every change it makes goes through the
 `org.uflinux.rds.configure` polkit action, so an ordinary desktop user can administer it.
+
+<Screenshot name="remote-settings" />
 
 From a terminal, `uflinux-rdsctl` does the same:
 

@@ -4,6 +4,8 @@ description: What the UFLinux session is made of — Pila, the uflinux-desktop s
 source: README.md
 ---
 
+import Screenshot from '../../../components/Screenshot.astro';
+
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
 The current UFLinux desktop is a standalone Wayland session. It uses some GNOME
@@ -105,6 +107,8 @@ Background components are budgeted at ≤16 MiB PSS, the full Settings UI at ≤
 the flyout at ≤64 MiB. See [Validation record](../developer/validation.md) for measured
 numbers.
 
+See [Quick settings](./quick-settings.md), [Screen capture](./screen-capture.md), [UFLinux Web Browser](./web-browser.md), and [System Information](./system-information.md) for step-by-step guides. [Explore UFLinux features](https://uflinux.org/features/).
+
 ## Taskbar layout
 
 The taskbar carries the Start button, pinned favourites and running-window groups, the
@@ -113,6 +117,8 @@ track connection state, output volume and battery. Desktop machines show a bolt 
 of a battery. Buttons can be pinned, reordered by dragging, and previewed on hover; the
 clock opens a calendar with a notification centre. StatusNotifier icons from background
 apps sit behind a single chevron so they cannot push the clock off a narrow panel.
+
+<Screenshot name="start-menu" />
 
 Details in [Start menu](./start-menu.md) and [UFLinux Settings](./settings.md).
 

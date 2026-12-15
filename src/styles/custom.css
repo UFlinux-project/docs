@@ -169,3 +169,14 @@ a[aria-current='page'] { border-radius: 6px; }
 .uf-action-download::after { content: '\f35d' / '';  }
 
 .uf-language-switcher details div { width: min(18rem, 75vw); max-height: 65vh; overflow-y: auto; inset-inline-end: 0; right: auto; }
+
+:root, :root[data-theme='dark'] {
+ --sl-color-accent-low: #18395c;
+ --sl-color-accent: #88b8f3;
+ --sl-color-accent-high: #c4deff;
+}
+a:focus-visible, button:focus-visible, select:focus-visible, .uf-global a:focus-visible {
+ outline-color: var(--sl-color-accent);
+}
+.uf-language-switcher details div { border-radius: 12px; padding: 6px; }
+.uf-feature-link { margin: .85rem 0 0; }

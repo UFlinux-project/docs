@@ -1,5 +1,5 @@
-import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { dirname, join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import gettext from 'gettext-parser';
 import Slugger from 'github-slugger';
@@ -8,6 +8,7 @@ import gfm from 'remark-gfm';
 import mdx from 'remark-mdx';
 import parse from 'remark-parse';
 import { unified } from 'unified';
+import { isScalar, parseDocument, visit as visitYaml } from 'yaml';
 import { sidebar } from '../sidebar.mjs';
 import { locales, messages, routeLocale } from './locales.mjs';
 
@@ -37,20 +38,30 @@ function segments(text) {
     for (const child of node.children ?? []) visit(child, heading);
   }
   visit(tree);
-  const yaml = tree.children[0];
-  if (yaml?.type === 'yaml') {
-    for (const match of yaml.value.matchAll(/^\s*(?:- )?(?:title|description|tagline|text): (.+)$/gm)) {
-      const from = yaml.position.start.offset + text.indexOf('\n') + 1 + match.index
-        + match[0].length - match[1].length;
-      const value = match[1].replace(/^(['"])(.*)\1$/, '$2');
-      if (/\p{L}/u.test(value)) items.push({ from, to: from + match[1].length, text: value, yaml: true });
-    }
+  const frontmatter = tree.children[0];
+  if (frontmatter?.type === 'yaml') {
+    const start = text.indexOf('\n', frontmatter.position.start.offset) + 1;
+    const end = text.lastIndexOf('\n', frontmatter.position.end.offset - 1) + 1;
+    const document = parseDocument(text.slice(start, end));
+    if (document.errors.length) throw document.errors[0];
+    const translatableKeys = new Set(['title', 'description', 'tagline', 'text']);
+    visitYaml(document, {
+      Pair(_, { key, value }) {
+        if (!isScalar(key) || !translatableKeys.has(key.value) || !isScalar(value)
+          || typeof value.value !== 'string' || !/\p{L}/u.test(value.value)) return;
+        const from = start + value.range[0];
+        const to = start + value.range[1];
+        const lineBreak = text.slice(from, to).match(/\r?\n$/)?.[0] ?? '';
+        items.push({ from, to, text: value.value, yaml: true, lineBreak });
+      },
+    });
   }
   return items;
 }
 
-const sources = files(root).filter(path => /\.mdx?$/.test(path) && !path.includes('/cs/')
-  && !readFileSync(path, 'utf8').includes(marker)).map(path => {
+const localeFolders = new Set(Object.keys(locales).map(routeLocale));
+const sources = files(root).filter(path => /\.mdx?$/.test(path)
+  && !localeFolders.has(relative(root, path).split(sep)[0])).map(path => {
   const content = readFileSync(path, 'utf8');
   return { path, content, items: segments(content) };
 });
@@ -70,9 +81,9 @@ export function generateDocs() {
     const catalog = messages[code] ?? {};
     for (const { path, content, items } of sources) {
       if (!items.length || items.some(item => !Object.hasOwn(catalog, item.text))) continue;
-      const edits = items.map(item => ({
+      const edits = items.filter(item => item.text !== catalog[item.text]).map(item => ({
         ...item,
-        value: item.yaml ? JSON.stringify(catalog[item.text])
+        value: item.yaml ? JSON.stringify(catalog[item.text]) + item.lineBreak
           : catalog[item.text].replace(/[\\`*_{}<>[\]#|!]/g, '\\$&').replace(/\r?\n/g, ' '),
       }));
       for (const heading of new Set(items.flatMap(item =>
@@ -86,6 +97,7 @@ export function generateDocs() {
       // A generated page lives one directory deeper while using the original imports.
       output = output.replace(/^(import .+? from ['"])(\.\.?\/)/gm, '$1../$2');
       const target = join(directory, relative(root, path));
+      if (existsSync(target)) continue;
       mkdirSync(dirname(target), { recursive: true });
       writeFileSync(join(directory, '.gitignore'), '*\n');
       // Keep the marker after YAML frontmatter so Astro still reads page metadata.
@@ -105,7 +117,7 @@ function extract() {
     }
   }
   navigation(sidebar);
-  for (const component of ['Header', 'Footer', 'DocsHub', 'PageTitle', 'ThemeSelect']) {
+  for (const component of ['Header', 'Footer', 'DocsHub', 'PageTitle', 'ThemeSelect', 'Screenshot']) {
     const source = readFileSync(new URL(`../src/components/${component}.astro`, import.meta.url), 'utf8');
     for (const match of source.matchAll(/(?:cs\s*\?\s*'([^']*)'\s*:\s*'([^']*)'|translate\('([^']*)',\s*'([^']*)'\))/g)) {
       const english = match[2] ?? match[3];

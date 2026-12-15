@@ -4,6 +4,8 @@ description: Server vzdálené plochy postavený na IronRDP — soukromé relace
 source: docs/settings.md
 ---
 
+import Screenshot from '../../../../components/Screenshot.astro';
+
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
 UFLinux dodává server vzdálené plochy `uflinux-rds` postavený na
@@ -21,6 +23,8 @@ Kompozitor a kodér uživatele se spustí při připojení a skončí s relací.
 Běžná cesta je stránka **Vzdálená plocha** v [Nastavení](./settings.md#vzdálená-plocha):
 službu zapne i vypne a každá změna v ní jde přes polkit akci
 `org.uflinux.rds.configure`, takže ji může spravovat běžný uživatel pracovního prostředí.
+
+<Screenshot name="remote-settings" />
 
 Z terminálu dělá totéž `uflinux-rdsctl`:
 

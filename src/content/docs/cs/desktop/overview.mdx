@@ -4,6 +4,8 @@ description: "Součásti relace UFLinuxu, od kompozitoru Pila a prostředí ufli
 source: README.md
 ---
 
+import Screenshot from '../../../../components/Screenshot.astro';
+
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
 Desktop UFLinux je relace Wayland sestavená z malého počtu komponent, z nichž každá je vybrána
@@ -105,6 +107,8 @@ používá 8 GiB a výchozím motivem ikon na této architektuře je Adwaita.
 Součásti pozadí jsou rozpočteny na ≤16 MiB PSS, úplné nastavení UI na ≤80 MiB a rozbalovací
 nabídka na ≤64 MiB. Naměřená čísla viz [Ověřovací záznam](../developer/validation.md).
 
+Postupy najdete v průvodcích [Rychlé nastavení](./quick-settings.md), [Snímání obrazovky](./screen-capture.md), [Webový prohlížeč UFLinux](./web-browser.md) a [Informace o systému](./system-information.md). [Prozkoumejte funkce UFLinux](https://uflinux.org/cs/features/).
+
 ## Rozložení hlavního panelu
 
 Hlavní panel obsahuje tlačítko Start, připnuté oblíbené položky a skupiny running-window,
@@ -113,6 +117,8 @@ sledují stav připojení, výstupní hlasitost a baterii. Stolní stroje zobraz
 šroub. Tlačítka lze připnout, změnit jejich pořadí přetažením a zobrazit náhled při najetí
 myší; hodiny otevřou kalendář s oznamovacím centrem. Ikony StatusNotifier z aplikací na pozadí
 jsou umístěny za jedinou šipkou, takže nemohou posunout hodiny z úzkého panelu.
+
+<Screenshot name="start-menu" />
 
 Podrobnosti v [Nabídka Start](./start-menu.md) a [Nastavení UFLinux](./settings.md).
 
