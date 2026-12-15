@@ -8,45 +8,18 @@ source: docs/installing.md
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
-Nainstalovaný systém UFLinux je systém Alpine. Aktualizace jsou běžné operace `apk` proti třem
-druhům úložiště: podepsanému repozitáři **UFLinux** nesoucímu vlastní balíčky, odpovídajícím
-větvím Alpine stable **`main`** a **`community`** a menšímu repozitáři **aplikace** UFLinux.
-
-```sh
-doas apk update
-doas apk upgrade
-```
-
-Úložiště UFLinux pro aktuální základní linii je:
+UFLinux vydává aplikace, systémové balíčky, ovladače grafických karet i jádra
+ve společném repozitáři. Ponechte položky main a community pro Alpine 3.25.
+Ve stávající instalaci pro Alpine 3.25 nahraďte všechny původní položky UFLinuxu
+v `/etc/apk/repositories` a `/etc/apk/repositories.d/*.list` tímto jediným řádkem.
 
 ```text
-https://repo.uflinux.org/apk/v3.25/uflinux
+v3 https://repo.uflinux.org/apk/v3.25/uflinux
 ```
 
-Repozitář aplikací obsahuje správce souborů, správce aplikací, webový prohlížeč UFLinux,
-vzdálenou plochu, Mission Center, HardInfo2 a další aplikace a doprovodné balíčky.
-
-```text
-https://apps-repo.uflinux.org/apk/v3.25/uflinux-apps
-```
-
-Úložiště aplikací poskytuje balíčky pro každou podporovanou architekturu. Balíček
-`uflinux-release` nastaví repozitář a nainstaluje klíče `uflinux3.ec384.pub` a
-`uflinux-webbrowser.ec384.pub`.
-
-Na architekturách s jádrem UFLinux přidává nová instalace do `/etc/apk/repositories`
-následující řádek.
-
-```text
-v3 https://kernel.uflinux.org/v3.25
-```
-
-Repozitář jádra poskytuje index `Packages.adb` pro každou podporovanou architekturu.
-Balíčky ověřuje klíč `uflinux-kernel.ec.pem.pub`. Jádro se aktualizuje příkazem
-`apk upgrade`. Na stávajícím systému lze řádek přidat ručně a nainstalovat příslušný
-podpisový klíč. Viz [Jádro a ladění systému](./reference/kernel.md).
-
-Procházejte [vydané systémové a aplikační balíčky](https://pkgs.uflinux.org/cs/) podle repozitáře a architektury.
+Než spustíte `doas apk update` a `doas apk upgrade`, ověřte klíče v
+`/etc/apk/keys` podle zdrojů distribuce. Každá architektura má podepsaný
+index `Packages.adb`. Staré adresy se nepřesměrovávají.
 
 ## Používání podporované kombinace
 

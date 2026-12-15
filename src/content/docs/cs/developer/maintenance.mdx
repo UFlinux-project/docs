@@ -87,12 +87,10 @@ Certifikát X.509 proto jako klíč nepřijme. Signatura EC je proto přenášen
 `RSA256` popisuje tento výtah, nikoli algoritmus. `abuild-sign` to podporuje přímo — přijímá
 jakýkoli soukromý klíč OpenSSL-capable pod `-t RSA256`.
 
-Klíč používá stabilní název souboru `uflinux.ec.pub`, protože signatury apk v2 odkazují na
-tento název souboru. Udržujte stejný klíč ve všech rutinních verzích. Úložiště aplikací je
-podepsáno samostatným klíčem stejné role, publikovaným jako `uflinux3.ec384.pub`; apk řeší
-důvěryhodné klíče podle názvu souboru, takže jeho otočení znamená nahrazení tohoto souboru na
-každém nainstalovaném systému (`uflinux-release` dodává přibalenou kopii) a aktualizaci pinů v
-sekci `apps` `config/sources.lock.json`.
+UFLinux zveřejňuje tentýž veřejný klíč EC pod třemi názvy, protože apk ověřuje
+podpisy podle názvu souboru. Zachovejte `uflinux.ec.pub`, `uflinux3.ec384.pub`
+a `uflinux-kernel.ec.pem.pub`. Prohlížeč má vlastní klíč `uflinux-webbrowser.ec384.pub`.
+Ověřte klíče z nezávislého důvěryhodného zdroje.
 
 ### Výměna klíče
 

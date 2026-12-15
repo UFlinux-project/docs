@@ -30,18 +30,20 @@ Available apps, compositor features, and installer options vary by image. Check 
 | Checksums | `SHA256SUMS` | Covers the ISOs |
 | Device images | `uflinux-VERSION-DEVICE-ARCH.img.zst` | Zstandard level 12 |
 | Device checksums | `…img.zst.sha256` | One sidecar per image |
-| Package repository | `apk/v3.25/uflinux` | Signed APKs plus `APKINDEX` |
+| Package repository | `apk/v3.25/uflinux` | Signed APKs plus `Packages.adb` |
 
-The repository URL for the current baseline is:
+UFLinux publishes applications, system packages, GPU drivers and kernels together.
+Keep the Alpine 3.25 main and community entries. On an existing 3.25 system,
+replace all previous UFLinux entries in `/etc/apk/repositories` and
+`/etc/apk/repositories.d/*.list` with this single line.
 
 ```text
-https://repo.uflinux.org/apk/v3.25/uflinux
+v3 https://repo.uflinux.org/apk/v3.25/uflinux
 ```
 
-That is a custom Pages domain — a `CNAME` record pointing at the repository's
-`github.io` site. The separate apps repository, which carries the desktop applications
-including UFLinux Files, lives at
-`https://apps-repo.uflinux.org/` and is signed by its own `uflinux3.ec384.pub` key.
+Check the signing keys in `/etc/apk/keys` against the distribution source before
+running `doas apk update` and `doas apk upgrade`. The signed index for each
+architecture is `Packages.adb`. Old repository addresses have no redirects.
 
 ## Verifying a download
 
