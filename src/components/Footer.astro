@@ -1,16 +1,19 @@
 ---
 import BrandIcon from './BrandIcon.astro';
 import DefaultFooter from '@astrojs/starlight/components/Footer.astro';
-const cs = Astro.locals.starlightRoute.locale === 'cs';
-const home = `https://uflinux.org/${cs ? 'cs/' : ''}`;
+import { codeForRoute, translated } from '../localization';
+const route = Astro.locals.starlightRoute.locale ?? '';
+const code = codeForRoute(route);
+const home = 'https://uflinux.org/' + (route ? route + '/' : '');
+const translate = (english: string, czech: string) => translated(code, english, czech);
 ---
 <DefaultFooter><slot /></DefaultFooter>
 <div class="uf-footer">
-  <div><a class="uf-brand" href={home} translate="no">UFlinux.</a><p>{cs ? 'Malý systém. Prostor pro vaše nápady.' : 'A small system. Room for your ideas.'}</p></div>
-  <nav aria-label={cs ? 'Odkazy v zápatí' : 'Footer links'}>
+  <div><a class="uf-brand" href={home} translate="no">UFlinux.</a><p>{translate('A small system. Room for your ideas.', 'Malý systém. Prostor pro vaše nápady.')}</p></div>
+  <nav aria-label={translate('Footer links', 'Odkazy v zápatí')}>
     <a href="https://github.com/UFlinux-project/uflinux">GitHub <BrandIcon name="arrow-up-right-from-square" /></a>
-    <a href="https://github.com/UFlinux-project/docs/issues">{cs ? 'Nahlásit chybu' : 'Report an issue'} <BrandIcon name="arrow-up-right-from-square" /></a>
-    <a href={`${home}credits/`}>{cs ? 'Autoři a licence' : 'Artwork & licenses'}</a>
+    <a href="https://github.com/UFlinux-project/docs/issues">{translate('Report an issue', 'Nahlásit chybu')} <BrandIcon name="arrow-up-right-from-square" /></a>
+    <a href={`${home}credits/`}>{translate('Artwork & licenses', 'Autoři a licence')}</a>
   </nav>
-  <small>{cs ? '© Přispěvatelé UFlinux · Vyvíjeno otevřeně.' : '© UFlinux contributors · Built in the open.'}</small>
+  <small>{translate('© UFlinux contributors · Built in the open.', '© Přispěvatelé UFlinux · Vyvíjeno otevřeně.')}</small>
 </div>

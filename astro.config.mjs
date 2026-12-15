@@ -5,6 +5,29 @@ import starlight from '@astrojs/starlight';
 
 import { docsLinks } from './src/docs-links.js';
 import { sidebar } from './sidebar.mjs';
+import { generateDocs } from './scripts/localize.mjs';
+import { locales, messages, routeLocale } from './scripts/locales.mjs';
+
+generateDocs();
+
+const localeConfig = Object.fromEntries(Object.entries(locales).map(([code, locale]) => [
+	code === 'en' ? 'root' : routeLocale(code),
+	{ label: locale.name, lang: locale.tag, dir: locale.dir },
+]));
+
+function localizeSidebar(items) {
+	return items.map(item => ({
+		...item,
+		translations: {
+			...item.translations,
+			...Object.fromEntries(Object.keys(messages).flatMap(code => {
+				const label = messages[code][item.label];
+				return label && code !== 'cs' ? [[routeLocale(code), label]] : [];
+			})),
+		},
+		...(item.items ? { items: localizeSidebar(item.items) } : {}),
+	}));
+}
 
 const fontAwesome = [
 	['fontawesome', 'sha384-m8DKa0MtZAZlyNgF18TSkQRYTPDY0sEELpwK2YijfYnVFH8kxiaO6hvopM168nue'],
@@ -42,11 +65,8 @@ export default defineConfig({
 			description:
 				'Official documentation for UFLinux: a minimal Alpine Linux desktop with Pila.',
 			defaultLocale: 'root',
-			locales: {
-				root: { label: 'English', lang: 'en' },
-				cs: { label: 'Čeština', lang: 'cs' },
-			},
-			sidebar,
+			locales: localeConfig,
+			sidebar: localizeSidebar(sidebar),
 			// Starlight appends the entry path relative to the repo root, e.g.
 			// `src/content/docs/desktop/overview.mdx`.
 			editLink: {

@@ -7,8 +7,8 @@ with [Astro Starlight](https://starlight.astro.build).
 - Content is derived from the developer notes in
   [`UFlinux-project/uflinux`](https://github.com/UFlinux-project/uflinux). Every derived page
   links to the exact upstream file it was rewritten from.
-- Languages: English (default) and Czech (`/cs/`). Untranslated Czech pages fall back to
-  English instead of 404ing.
+- Languages: English at the root and all 155 GNOME team locales under their language tags.
+  Pages without a complete translation show the English source with Starlight’s fallback notice.
 
 ## Layout
 
@@ -43,8 +43,11 @@ npm run build    # static site into dist/
 npm run preview  # serve the built site
 ```
 
-Adding a page means adding a matching entry in `sidebar.mjs` (including its Czech label),
-otherwise it will not appear in the navigation.
+Add new pages to `sidebar.mjs`, then run `node scripts/localize.mjs --extract` to update
+`po/uflinux-docs.pot`. Merge the updated template into the locale catalogs with
+`msgmerge -U --backup=none LOCALE.po uflinux-docs.pot` from `po/`. Translate prose and
+labels in the catalog. The Astro build generates complete translated pages from the
+catalogs and retains the authored Czech pages.
 
 ## Deployment
 

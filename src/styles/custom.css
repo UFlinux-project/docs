@@ -167,3 +167,5 @@ a[aria-current='page'] { border-radius: 6px; }
 }
 .uf-action-start::after { content: '\f35d' / '';  }
 .uf-action-download::after { content: '\f35d' / '';  }
+
+.uf-language-switcher details div { width: min(18rem, 75vw); max-height: 65vh; overflow-y: auto; inset-inline-end: 0; right: auto; }

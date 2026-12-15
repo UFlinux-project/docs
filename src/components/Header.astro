@@ -1,34 +1,45 @@
 ---
 import BrandIcon from './BrandIcon.astro';
 import Search from '@astrojs/starlight/components/Search.astro';
-const cs = Astro.locals.starlightRoute.locale === 'cs';
-const home = `https://uflinux.org/${cs ? 'cs/' : ''}`;
-const pathWithoutLocale = Astro.url.pathname.replace(/^\/cs(?=\/|$)/, '') || '/';
+import { codeForRoute, locales, routeLocale, translated } from '../localization';
+const route = Astro.locals.starlightRoute.locale ?? '';
+const code = codeForRoute(route);
+const cs = code === 'cs';
+const prefix = route ? '/' + route : '';
+const home = 'https://uflinux.org' + prefix + '/';
+const pathWithoutLocale = prefix && Astro.url.pathname.startsWith(prefix)
+  ? Astro.url.pathname.slice(prefix.length) || '/' : Astro.url.pathname;
 const isNotFound = /^\/404(?:\/|\.html)?$/.test(pathWithoutLocale);
-const englishPath = isNotFound ? '/404.html' : pathWithoutLocale;
-const czechPath = isNotFound ? '/cs/404/' : `/cs${pathWithoutLocale}`;
+const routes = Object.entries(locales).sort(([a, first], [b, second]) =>
+  Number(b === code) - Number(a === code) || first.name.localeCompare(second.name));
+const translate = (english: string, czech: string) => translated(code, english, czech);
+
 ---
 <div class="uf-header">
   <div class="uf-global">
     <a class="uf-brand" href={home}><img src="https://uflinux.org/assets/logo.svg" width="35" height="35" alt="" /><span class="uf-wordmark" translate="no">UFlinux.</span></a>
-    <nav aria-label={cs ? 'Hlavní navigace' : 'Main navigation'}>
-      <a href={home}>{cs ? 'Přehled' : 'Overview'}</a>
-      <a href={`${home}downloads/`}>{cs ? 'Ke stažení' : 'Downloads'}</a>
-      <a href={`${home}guide/`}>{cs ? 'Začínáme' : 'Get started'}</a>
-      <a href={cs ? '/cs/' : '/'} aria-current="page">{cs ? 'Dokumentace' : 'Documentation'}</a>
-      <a href={cs ? 'https://store.uflinux.org/cs/' : 'https://store.uflinux.org/'}>{cs ? 'Obchod' : 'Store'}</a>
+    <nav aria-label={translate('Main navigation', 'Hlavní navigace')}>
+      <a href={home}>{translate('Overview', 'Přehled')}</a>
+      <a href={`${home}downloads/`}>{translate('Downloads', 'Ke stažení')}</a>
+      <a href={`${home}guide/`}>{translate('Get started', 'Začínáme')}</a>
+      <a href={prefix + '/'} aria-current="page">{translate('Documentation', 'Dokumentace')}</a>
+      <a href={cs ? 'https://store.uflinux.org/cs/' : 'https://store.uflinux.org/'}>{translate('Store', 'Obchod')}</a>
     </nav>
     <div class="uf-language-switcher">
       <details>
-        <summary aria-label={cs ? 'Vybrat jazyk' : 'Select language'}>
-          <BrandIcon name="language" />{cs ? 'Čeština' : 'English'}<BrandIcon name="chevron-down" />
+        <summary aria-label={translate('Select language', 'Vybrat jazyk')}>
+          <BrandIcon name="language" />{locales[code].name}<BrandIcon name="chevron-down" />
         </summary>
         <div>
-          <a href={cs ? czechPath : englishPath} lang={cs ? 'cs' : 'en'} aria-current="true">{cs ? 'Čeština' : 'English'}</a>
-          <a href={cs ? englishPath : czechPath} lang={cs ? 'en' : 'cs'}>{cs ? 'English' : 'Čeština'}</a>
+          {routes.map(([id, locale]) => {
+            const slug = routeLocale(id);
+            const href = isNotFound ? (slug ? '/' + slug + '/404/' : '/404.html')
+              : (slug ? '/' + slug + pathWithoutLocale : pathWithoutLocale);
+            return <a href={href} lang={locale.tag} aria-current={id === code ? 'true' : undefined}>{locale.name}</a>;
+          })}
         </div>
       </details>
     </div>
   </div>
-  <div class="uf-toolbar"><a href={cs ? '/cs/' : '/'}>{cs ? 'DOKUMENTACE' : 'DOCUMENTATION'}</a><Search /></div>
+  <div class="uf-toolbar"><a href={prefix + '/'}>{translate('DOCUMENTATION', 'DOKUMENTACE')}</a><Search /></div>
 </div>

@@ -1,8 +1,11 @@
 ---
 import BrandIcon from './BrandIcon.astro';
-const { locale = 'en' } = Astro.props;
-const cs = locale === 'cs';
-const base = cs ? '/cs/' : '/';
+import { codeForRoute, translated } from '../localization';
+const route = Astro.locals.starlightRoute.locale ?? '';
+const code = codeForRoute(route);
+const cs = code === 'cs';
+const base = route ? '/' + route + '/' : '/';
+const translate = (english: string, czech: string) => translated(code, english, czech);
 const cards = cs ? [
  ['01', 'Rychlý start', 'Spusťte live obraz a připojte se k síti.', 'quick-start/'],
  ['02', 'Instalace', 'Připravte disk a nainstalujte UFLinux.', 'installing/'],
@@ -20,7 +23,7 @@ const cards = cs ? [
 ];
 ---
 <div class="uf-hub">
- <div class="uf-hub-heading"><p class="uf-eyebrow">{cs ? 'NAJDĚTE SVOU CESTU' : 'FIND YOUR WAY'}</p><h2>{cs ? 'Co chcete udělat?' : 'What would you like to do?'}</h2><p>{cs ? 'Od prvního spuštění po vlastní sestavení.' : 'From your first boot to your own build.'}</p></div>
- <div class="uf-cards">{cards.map(([number, title, description, slug]) => <a class="uf-card" href={`${base}${slug}`}><span class="uf-card-number">{number} / <BrandIcon name="arrow-up-right-from-square" /></span><h3>{title}</h3><p>{description}</p></a>)}</div>
- <div class="uf-about"><div><p class="uf-eyebrow">{cs ? 'MALÝ ZÁKLAD. VLASTNÍ CESTA.' : 'SMALL AT THE CORE. YOURS TO EXPLORE.'}</p><h2>{cs ? 'Začněte od základů.' : 'Start with the essentials.'}</h2><p>{cs ? 'Zjistěte, co je UFLinux, na čem staví a pro koho je určen.' : 'Learn what UFLinux is, what it builds on, and who it is for.'}</p><a href={`${base}introduction/`}>{cs ? 'Co je UFLinux?' : 'What is UFLinux?'} <BrandIcon name="arrow-up-right-from-square" /></a></div><div class="uf-stack"><span>ALPINE LINUX</span><span>PILA / WAYLAND</span><span>{cs ? 'PROSTOR PRO VAŠE NÁPADY' : 'ROOM FOR YOUR IDEAS'}</span></div></div>
+ <div class="uf-hub-heading"><p class="uf-eyebrow">{translate('FIND YOUR WAY', 'NAJDĚTE SVOU CESTU')}</p><h2>{translate('What would you like to do?', 'Co chcete udělat?')}</h2><p>{translate('From your first boot to your own build.', 'Od prvního spuštění po vlastní sestavení.')}</p></div>
+ <div class="uf-cards">{cards.map(([number, title, description, slug]) => <a class="uf-card" href={`${base}${slug}`}><span class="uf-card-number">{number} / <BrandIcon name="arrow-up-right-from-square" /></span><h3>{translated(code, title)}</h3><p>{translated(code, description)}</p></a>)}</div>
+ <div class="uf-about"><div><p class="uf-eyebrow">{translate('SMALL AT THE CORE. YOURS TO EXPLORE.', 'MALÝ ZÁKLAD. VLASTNÍ CESTA.')}</p><h2>{translate('Start with the essentials.', 'Začněte od základů.')}</h2><p>{translate('Learn what UFLinux is, what it builds on, and who it is for.', 'Zjistěte, co je UFLinux, na čem staví a pro koho je určen.')}</p><a href={`${base}introduction/`}>{translate('What is UFLinux?', 'Co je UFLinux?')} <BrandIcon name="arrow-up-right-from-square" /></a></div><div class="uf-stack"><span>ALPINE LINUX</span><span>PILA / WAYLAND</span><span>{translate('ROOM FOR YOUR IDEAS', 'PROSTOR PRO VAŠE NÁPADY')}</span></div></div>
 </div>
