@@ -8024,6 +8024,7 @@ msgid ""
 "Release tags and opt-in full-matrix runs build device images. QEMU boots the"
 " VM and PC profiles."
 msgstr ""
+"릴리스 태그를 해제하고 옵트인 전체 매트릭스 실행으로 빌드 장치 이미지를 생성합니다. QEMU가 VM 및 PC 프로필을 부팅합니다."
 
 msgid ""
 "Release testing includes x86_64 BIOS and UEFI boots and architecture-specific smoke tests.\n"
@@ -8034,16 +8035,16 @@ msgid "Remote Desktop"
 msgstr "원격 데스크톱"
 
 msgid "Remote Desktop page in Settings"
-msgstr ""
+msgstr "설정의 원격 데스크톱 페이지"
 
 msgid "Remote Desktop Services configuration"
-msgstr ""
+msgstr "원격 데스크톱 서비스 구성"
 
 msgid "Remove"
 msgstr "제거"
 
 msgid "Renderer selection"
-msgstr ""
+msgstr "렌더러 선택"
 
 msgid ""
 "Repeat build: all custom APK control and data payloads matched after a fresh compiler rebuild,\n"
@@ -8053,31 +8054,31 @@ msgstr ""
 "서명 제외."
 
 msgid "Replace the reserved "
-msgstr ""
+msgstr "예약된 것을 교체하십시오 "
 
 msgid "Report an issue"
 msgstr "문제 신고"
 
 msgid "Report readiness and visibility"
-msgstr ""
+msgstr "준비 상태 및 가시성 보고"
 
 msgid "Repository"
-msgstr ""
+msgstr "리포지토리"
 
 msgid "Repository setup"
-msgstr ""
+msgstr "리포지토리 설정"
 
 msgid "Reproducibility"
-msgstr ""
+msgstr "재현 가능성"
 
 msgid "Reproducibility and regression review"
-msgstr ""
+msgstr "재현 가능성 및 회귀 검토"
 
 msgid "Require separate hardware tests"
-msgstr ""
+msgstr "별도의 하드웨어 테스트를 요구하십시오"
 
 msgid "resolved-package inventory"
-msgstr ""
+msgstr "resolved-package 인벤토리"
 
 msgid "rest of the disk"
 msgstr ""
@@ -8089,7 +8090,7 @@ msgid "Restore default wallpaper"
 msgstr "기본 배경 화면 복원"
 
 msgid "Restore it"
-msgstr ""
+msgstr "복원하십시오"
 
 msgid "Resume"
 msgstr "다시 시작"
@@ -8100,16 +8101,20 @@ msgid ""
 "fails if those signatures no longer match rather than silently trusting an old snapshot's\n"
 "bundled key, so keep the prior key and snapshot available during the migration."
 msgstr ""
+"보존된 구세대 APK도 새 저장소에 통합하기 전에 구 키로 검증하고 \n"
+"교체 키로 다시 서명해야 합니다. 출판자는 오래된 스냅샷의 \n"
+"번들 키를 조용히 신뢰하기보다, 해당 서명이 더 이상 일치하지 않을 경우 의도적으로 \n"
+"실패하므로 마이그레이션 중에 이전 키와 스냅샷을 계속 사용할 수 있게 유지하십시오."
 
 msgid "Retention and limits"
-msgstr ""
+msgstr "보존 및 제한"
 
 msgid ""
 "Review package, boot and desktop reports before creating the version tag."
-msgstr ""
+msgstr "버전 태그를 생성하기 전에 패키지, 부팅 및 데스크톱 보고서를 검토하십시오."
 
 msgid "Right column"
-msgstr ""
+msgstr "오른쪽 열"
 
 msgid "riscv64"
 msgstr "riscv64"
@@ -8119,13 +8124,13 @@ msgid "Role"
 msgstr "역할"
 
 msgid "Rolling a package back"
-msgstr ""
+msgstr "패키지 롤백"
 
 msgid "Rolling back"
-msgstr ""
+msgstr "롤백"
 
 msgid "ROOM FOR YOUR IDEAS"
-msgstr ""
+msgstr "여러분의 아이디어를 위한 공간"
 
 msgid "ROOT"
 msgstr "ROOT"
@@ -8134,6 +8139,7 @@ msgid ""
 "Root D-Bus helper, authorized per typed operation with polkit. Exits after "
 "45 idle seconds."
 msgstr ""
+"Root D-Bus 헬퍼로, polkit을 통해 입력된 작업별로 권한이 부여됩니다. 45초 동안 비활성 상태가 지나면 종료됩니다."
 
 msgid "Root filesystem"
 msgstr "루트 파일시스템"
@@ -8156,17 +8162,17 @@ msgid ""
 msgstr ""
 
 msgid "Run the repository checks first:"
-msgstr ""
+msgstr "먼저 저장소 검사를 실행하십시오:"
 
 msgid ""
 "Run the workflow manually first to inspect development artifacts, then tag."
-msgstr ""
+msgstr "먼저 수동으로 워크플로를 실행하여 개발 아티팩트를 확인한 다음 태그를 지정하십시오."
 
 msgid "Running the UFLinux device image on Raspberry Pi 3, 4 and 5."
-msgstr ""
+msgstr "UFLinux 디바이스 이미지를 Raspberry Pi 3, 4 및 5에서 실행합니다."
 
 msgid "Same procedure as every other device image — see "
-msgstr ""
+msgstr "다른 모든 디바이스 이미지와 동일한 절차 — 참조하십시오 "
 
 msgid "SANE"
 msgstr "SANE"
@@ -8178,16 +8184,16 @@ msgid "Screen"
 msgstr "화면"
 
 msgid "Screen capture"
-msgstr ""
+msgstr "화면 캡처"
 
 msgid "Screenshot and recording overlay"
-msgstr ""
+msgstr "스크린샷 및 녹화 오버레이"
 
 msgid "Screenshot and recording tool"
-msgstr ""
+msgstr "스크린샷 및 녹화 도구"
 
 msgid "Screenshots and recording"
-msgstr ""
+msgstr "스크린샷 및 녹화"
 
 msgid "Search"
 msgstr "검색"
@@ -8218,6 +8224,8 @@ msgid ""
 "Select and review an Alpine stable release and aports commit. Obtain each architecture's\n"
 "official minirootfs and verify its published signatures and hashes."
 msgstr ""
+"알파 안정 릴리스와 aports 커밋을 선택하여 검토하십시오. 각 아키텍처의\n"
+"공식 minirootfs를 획득하고, 그 공개된 서명과 해시를 확인하십시오."
 
 msgid "Select language"
 msgstr "언어를 선택하세요"
@@ -8226,16 +8234,16 @@ msgid "Send via Bluetooth"
 msgstr "Bluetooth(으)로 보내기"
 
 msgid "separate"
-msgstr ""
+msgstr "분리"
 
 msgid "Separate ext4 filesystem"
-msgstr ""
+msgstr "ext4 파일 시스템 분리"
 
 msgid "Separate FAT32 filesystem"
-msgstr ""
+msgstr "FAT32 파일 시스템 분리"
 
 msgid "serial installation and installed XFS reboot"
-msgstr ""
+msgstr "직렬 설치 및 설치된 XFS 재부팅"
 
 msgid "Service"
 msgstr "서비스"
@@ -8244,55 +8252,55 @@ msgid "Session"
 msgstr "세션"
 
 msgid "Session settings"
-msgstr ""
+msgstr "세션 설정"
 
 msgid "Session start"
-msgstr ""
+msgstr "세션 시작"
 
 msgid "Set "
-msgstr ""
+msgstr "설정 "
 
 msgid "Set the EFI system partition type."
-msgstr ""
+msgstr "EFI 시스템 파티션 유형을 설정합니다."
 
 msgid "Settings"
 msgstr "설정"
 
 msgid "Settings → Appearance"
-msgstr ""
+msgstr "설정 → 모양"
 
 msgid "Settings → Appearance → Window previews"
-msgstr ""
+msgstr "설정 → 모양 → 창 미리보기"
 
 msgid "Settings → Bluetooth"
-msgstr ""
+msgstr "설정 → Bluetooth"
 
 msgid "Settings → Network"
-msgstr ""
+msgstr "설정 → 네트워크"
 
 msgid "Settings → NVIDIA Graphics"
-msgstr ""
+msgstr "설정 → NVIDIA 그래픽"
 
 msgid "Settings → Pages"
-msgstr ""
+msgstr "설정 → 페이지"
 
 msgid "Settings → Performance"
-msgstr ""
+msgstr "설정 → 성능"
 
 msgid "Settings → Printing"
-msgstr ""
+msgstr "설정 → 인쇄"
 
 msgid "Settings → Remote Desktop"
-msgstr ""
+msgstr "설정 → 원격 데스크톱"
 
 msgid "Settings → Screen capture"
-msgstr ""
+msgstr "설정 → 화면 캡처"
 
 msgid "Settings → Secrets and variables → Actions"
-msgstr ""
+msgstr "설정 → 비밀 및 변수 → 작업"
 
 msgid "Settings changes require "
-msgstr ""
+msgstr "설정 변경에는 "
 
 msgid ""
 "Settings shows the timeservers ConnMan would actually query — those announced by the\n"
@@ -8300,22 +8308,28 @@ msgid ""
 "while automatic synchronization is off. The RTC uses UTC. The status you see comes from\n"
 "the kernel's actual state, not from a successful DNS lookup."
 msgstr ""
+"설정에서는 ConnMan이 실제로 쿼리할 시간 서버들을 표시합니다 — 먼저\n"
+"활성 연결에서 알린 서버들, 그다음 구성된 백업 목록 — 이며, 자동 동기화가 꺼져 있을 때만 수동 시간\n"
+"을 제공합니다. RTC는 UTC를 사용합니다. 표시되는 상태는 성공적인 DNS 조회에서 오는 것이 아니라\n"
+"커널의 실제 상태에서 나옵니다."
 
 msgid "Settings UI"
-msgstr ""
+msgstr "설정 UI"
 
 msgid "Settings, the desktop shell and the screencapture tool share "
-msgstr ""
+msgstr "설정, 데스크톱 셸 및 화면 캡처 도구는 공유합니다 "
 
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
 "and release status."
-msgstr ""
+msgstr "Alpine 베이스, 네트워킹, systemd, Secure Boot, 메모리 및 릴리스 상태에 관한 간단한 답변."
 
 msgid ""
 "Shortcuts to Files, Terminal, Settings, and your default web browser when one is\n"
 "installed. Terminal uses Ptyxis and requests a new window when available. "
 msgstr ""
+"파일, 터미널, 설정 및 기본 웹 브라우저(설치된 경우)로 이동하는 단축키\n"
+". 터미널은 Ptyxis를 사용하며, 사용 가능할 때 새 창을 요청합니다. "
 
 msgid "Show all packages"
 msgstr ""
@@ -8324,28 +8338,28 @@ msgid "Show PIN"
 msgstr "PIN 표시"
 
 msgid "Show the boot menu"
-msgstr ""
+msgstr "부트 메뉴 표시"
 
 msgid "Show the boot menu."
-msgstr ""
+msgstr "부트 메뉴를 표시합니다."
 
 msgid "Show the desktop"
-msgstr ""
+msgstr "데스크톱 표시"
 
 msgid "Shut down"
 msgstr "종료"
 
 msgid "Signed APKs plus "
-msgstr ""
+msgstr "서명된 APK 및 "
 
 msgid "Signing"
-msgstr ""
+msgstr "서명"
 
 msgid "Signing keys"
-msgstr ""
+msgstr "서명 키"
 
 msgid "Signing secrets"
-msgstr ""
+msgstr "서명 비밀"
 
 msgid ""
 "Signing: resigning preserved payloads; damaged archives and mismatched keys were rejected;\n"
@@ -8353,10 +8367,10 @@ msgid ""
 msgstr ""
 
 msgid "Simplified SVG from the UFLinux website"
-msgstr ""
+msgstr "UFLinux 웹사이트의 단순화된 SVG"
 
 msgid "Six original GNOME 3.38 wallpapers are installed unmodified in "
-msgstr ""
+msgstr "원본 GNOME 3.38 배경 화면 6개가 수정 없이 설치됨 "
 
 msgid ""
 "Six original GNOME 3.38 wallpapers are installed without image modifications"
@@ -8364,76 +8378,76 @@ msgid ""
 msgstr ""
 
 msgid "Six wallpapers"
-msgstr ""
+msgstr "월페이퍼 6개"
 
 msgid "Size"
 msgstr "크기"
 
 msgid "Sizes"
-msgstr ""
+msgstr "크기"
 
 msgid "SMALL AT THE CORE. YOURS TO EXPLORE."
-msgstr ""
+msgstr "핵심은 작음. 탐색은 당신의 몫."
 
 msgid "Small footprint."
-msgstr ""
+msgstr "작은 공간 차지."
 
 msgid "Snap the focused window to that screen edge"
-msgstr ""
+msgstr "집중한 창을 해당 화면 가장자리로 끌어서 고정하세요"
 
 msgid "Software centre"
-msgstr ""
+msgstr "소프트웨어 센터"
 
 msgid ""
 "Some QCS6490 boards have no firmware-provided device tree, and Alpine's "
-msgstr ""
+msgstr "일부 QCS6490 보드에는 펌웨어에서 제공하는 디바이스 트리가 없으며, Alpine의 "
 
 msgid "Something wrong or missing on these pages"
-msgstr ""
+msgstr "이 페이지들에 오류가 있거나 누락된 항목이 있습니다"
 
 msgid "Sound"
 msgstr "소리"
 
 msgid "Sound and audio"
-msgstr ""
+msgstr "사운드 및 오디오"
 
 msgid "Source"
 msgstr "소스"
 
 msgid "Source and build records, hashes, package lists, SPDX inventory"
-msgstr ""
+msgstr "소스 및 빌드 기록, 해시, 패키지 목록, SPDX 인벤토리"
 
 msgid "Sources"
 msgstr ""
 
 msgid "SpacemiT K1 boards"
-msgstr ""
+msgstr "SpacemiT K1 보드"
 
 msgid "SpacemiT K1 family: Orange Pi RV2, Orange Pi R2S, BananaPi-F3"
-msgstr ""
+msgstr "SpacemiT K1 제품군: Orange Pi RV2, Orange Pi R2S, BananaPi-F3"
 
 msgid ""
 "SSH is not enabled, so the machine is not reachable from the network by "
 "default."
-msgstr ""
+msgstr "SSH가 활성화되어 있지 않으므로 기본적으로 네트워크에서 이 장치에 접근할 수 없습니다."
 
 msgid "Stage"
-msgstr ""
+msgstr "단계"
 
 msgid "Standard"
-msgstr ""
+msgstr "표준"
 
 msgid "Start (512 B sectors)"
-msgstr ""
+msgstr "시작 (512 B 섹터)"
 
 msgid "Start → Lock"
-msgstr ""
+msgstr "시작 → 잠금"
 
 msgid "Start a recording immediately"
-msgstr ""
+msgstr "즉시 녹화 시작"
 
 msgid "Start here"
-msgstr ""
+msgstr "여기에서 시작"
 
 msgid "Start menu"
 msgstr "시작 메뉴"
@@ -8442,22 +8456,22 @@ msgid "Start menu and taskbar"
 msgstr "시작 메뉴 및 작업 표시줄"
 
 msgid "Start menu navigation"
-msgstr ""
+msgstr "시작 메뉴 탐색"
 
 msgid "Start or ensure the hidden resident process"
-msgstr ""
+msgstr "숨겨진 레지던트 프로세스를 시작하거나 확보"
 
 msgid "Start service"
 msgstr "서비스 시작"
 
 msgid "Start with the essentials."
-msgstr ""
+msgstr "필수 사항부터 시작합니다."
 
 msgid "startup animation"
-msgstr ""
+msgstr "시작 애니메이션"
 
 msgid "Startup animation"
-msgstr ""
+msgstr "시작 애니메이션"
 
 msgid "Status"
 msgstr "상태"
@@ -8470,13 +8484,13 @@ msgid ""
 msgstr ""
 
 msgid "Staying on a supported base"
-msgstr ""
+msgstr "지원되는 기반에 머무르기"
 
 msgid "Staying on a supported combination"
-msgstr ""
+msgstr "지원되는 조합에 머무르기"
 
 msgid "Still open"
-msgstr ""
+msgstr "아직 열려 있음"
 
 msgid "Stop service"
 msgstr "서비스 중지"
@@ -8485,19 +8499,19 @@ msgid "Store"
 msgstr "스토어"
 
 msgid "Stripped executables: "
-msgstr ""
+msgstr "추출된 실행 파일: "
 
 msgid "Super+L"
 msgstr "Super+L"
 
 msgid "supplementary"
-msgstr ""
+msgstr "보조"
 
 msgid "Support depends on which interface you use:"
-msgstr ""
+msgstr "지원 여부는 사용하는 인터페이스에 따라 달라집니다:"
 
 msgid "supported"
-msgstr ""
+msgstr "지원됨"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Supported"
@@ -8510,45 +8524,50 @@ msgid "system tool"
 msgstr ""
 
 msgid "System tools and components"
-msgstr ""
+msgstr "시스템 도구 및 구성 요소"
 
 msgid "Systems obtain kernel updates from "
-msgstr ""
+msgstr "시스템은 다음으로부터 커널 업데이트를 받습니다 "
 
 msgid "Targets"
-msgstr ""
+msgstr "대상"
 
 msgid "Taskbar buttons, pinning and previews"
-msgstr ""
+msgstr "작업 표시줄 버튼, 고정 및 미리 보기"
 
 msgid "Taskbar layout"
-msgstr ""
+msgstr "작업 표시줄 레이아웃"
 
 msgid "Taskbar menus can be opened directly:"
-msgstr ""
+msgstr "작업 표시줄 메뉴는 직접 열 수 있습니다:"
 
 msgid "Terminal"
 msgstr "터미널"
 
 msgid "Terminal (Ptyxis)"
-msgstr ""
+msgstr "터미널(Ptyxis)"
 
 msgid ""
 "Test-only hostapd and dnsmasq packages are not desktop dependencies, and the installed test's\n"
 "Python interpreter is a harness dependency, not an installed-desktop dependency. Missing test\n"
 "facilities fail the gate rather than silently claiming coverage."
 msgstr ""
+"테스트 전용 hostapd 및 dnsmasq 패키지는 데스크톱 종속성이 아니며, 설치된 테스트의\n"
+"Python 인터프리터는 하네스 종속성이지 설치된 데스크톱 종속성이 아닙니다. 누락된 테스트\n"
+"시설은 침투를 조용히 주장하는 대신 게이트에서 실패합니다."
 
 msgid "That driver is "
-msgstr ""
+msgstr "그 드라이버는 "
 
 msgid "That is a custom Pages domain — a "
-msgstr ""
+msgstr "그것은 사용자 지정 Pages 도메인입니다 — "
 
 msgid ""
 "That is why two of the six targets are labelled experimental and why release notes describe\n"
 "device images as a preview."
 msgstr ""
+"그래서 6개 대상 중 두 개가 실험용으로 표시되어 있고, 릴리스 노트에서\n"
+"디바이스 이미지를 미리보기로 설명하는 것입니다."
 
 msgid "the "
 msgstr ""
@@ -8561,9 +8580,12 @@ msgid ""
 "runner list can lag GitHub's releases. It does not provision self-hosted runners; the workflow\n"
 "continues to request GitHub-hosted runners."
 msgstr ""
+"actionlint 구성은 문서화된 Ubuntu 러너 레이블을 인식합니다. 이는 내장\n"
+"러너 목록이 GitHub의 릴리스에 뒤처질 수 있기 때문입니다. 이는 자체 호스팅된 러너를 프로비저닝하지 않으며, 워크플로우\n"
+"는 계속해서 GitHub에서 호스팅하는 러너를 요청합니다."
 
 msgid "The Adreno GPU firmware is in the initramfs too."
-msgstr ""
+msgstr "Adreno GPU 펌웨어도 initramfs에 있습니다."
 
 msgid "The APK URL"
 msgstr ""
@@ -8579,11 +8601,11 @@ msgstr ""
 msgid ""
 "The apps repository provides packages for every supported architecture. "
 "The\n"
-msgstr ""
+msgstr "앱 저장소는 지원되는 모든 아키텍처에 대한 패키지를 제공합니다.\n"
 
 msgid ""
 "The apps repository that publishes the desktop applications is signed by a "
-msgstr ""
+msgstr "데스크톱 애플리케이션을 게시하는 앱 저장소는 다음에 의해 서명됩니다 "
 
 msgid ""
 "The baseline moved from Alpine 3.24 to 3.25 with this release, and the Pages site serves one\n"
@@ -8591,7 +8613,7 @@ msgid ""
 msgstr ""
 
 msgid "The basic command"
-msgstr ""
+msgstr "기본 명령"
 
 msgid ""
 "The boot entries are a static file the installer owns, so an upgrade "
@@ -8603,9 +8625,12 @@ msgid ""
 "a fixup that the packaged build does not carry, so the build compiles GRUB with a small patch\n"
 "and writes a standalone image to "
 msgstr ""
+"부트로더는 패키지화된 것이 아니라 이 보드를 위해 빌드된 GRUB입니다. 펌웨어는\n"
+"패키지화된 빌드에는 포함되지 않은 수정이 필요하므로, 해당 빌드는 작은 패치\n"
+"를 적용해 GRUB를 컴파일하고 독립형 이미지를 작성합니다. "
 
 msgid "The browser client"
-msgstr ""
+msgstr "브라우저 클라이언트"
 
 msgid ""
 "The build produces 46 custom APKs on x86_64 and 41 on each other "
@@ -8613,10 +8638,10 @@ msgid ""
 msgstr ""
 
 msgid "The build sets "
-msgstr ""
+msgstr "빌드는 설정합니다 "
 
 msgid "The build uses Clang, ThinLTO where supported, and "
-msgstr ""
+msgstr "빌드는 지원되는 경우 Clang과 ThinLTO를 사용하며, "
 
 msgid ""
 "The card waits briefly for its first images and shows icons for windows it cannot capture\n"
@@ -8625,7 +8650,7 @@ msgid ""
 msgstr ""
 
 msgid "the catalogue, the search index, the downloaded indexes and the icons"
-msgstr ""
+msgstr "카탈로그, 검색 인덱스, 다운로드된 인덱스 및 아이콘"
 
 msgid ""
 "The clock opens a popover with a month-navigable calendar and a notification centre that\n"
@@ -8633,20 +8658,26 @@ msgid ""
 "together. Mako itself is styled as dark rounded cards grouped by summary, anchored\n"
 "bottom-right above the taskbar."
 msgstr ""
+"시계는 월을 탐색할 수 있는 달력과 알림 센터가 포함된 팝오버를 열며, 이 팝오버가 열려 있는 동안\n"
+"Mako의 목록을 읽고 알림을 개별적으로 또는\n"
+"일괄로 닫습니다. Mako 자체는 요약별로 그룹화된 어두운 둥근 카드 형태로 스타일링되며, 작업 표시줄 위 오른쪽 하단에 고정\n"
+"됩니다."
 
 msgid "the compressor"
-msgstr ""
+msgstr "압축기"
 
 msgid "The current installed x86_64 test uses "
-msgstr ""
+msgstr "현재 설치된 x86_64 테스트는 "
 
 msgid "The default is a position in an ordered list of sources:"
-msgstr ""
+msgstr "기본값은 소스의 정렬된 목록 내 위치입니다:"
 
 msgid ""
 "The desktop connects to the Settings state service and provides the session polkit agent.\n"
 "Settings shortcuts start "
 msgstr ""
+"데스크톱은 설정 상태 서비스에 연결하고 세션 Polkit 에이전트를 제공합니다.\n"
+"설정 단축키가 시작됩니다 "
 
 msgid ""
 "The desktop expects a local display; the serial console is configured at 115200 8n1 on\n"
@@ -8654,10 +8685,10 @@ msgid ""
 msgstr ""
 
 msgid "The desktop meta package pulls in "
-msgstr ""
+msgstr "데스크톱 메타 패키지가 가져옵니다 "
 
 msgid "The desktop package also installs "
-msgstr ""
+msgstr "데스크톱 패키지도 설치합니다 "
 
 msgid ""
 "The desktop restores the icon theme and default wallpaper selected by the\n"
@@ -8674,22 +8705,28 @@ msgid ""
 "config replaces the packaged panel layout rather than extending it. Pinned taskbar\n"
 "favourites live in "
 msgstr ""
+"데스크톱 셸은 사용자 파일이 없을 때 포장된 기본 설정을 사용하므로, 개인\n"
+"구성은 포장된 패널 레이아웃을 확장하는 것이 아니라 이를 대체합니다. 고정된 작업 표시줄\n"
+"즐겨찾기는  에 존재합니다 "
 
 msgid ""
 "The device build stage has tests for disk geometry, identifiers, package set, boot\n"
 "configuration and post-build disk verification, and every package name is checked against\n"
 "the live Alpine and pinned Nura indexes."
 msgstr ""
+"디바이스 빌드 단계에는 디스크 기하학, 식별자, 패키지 세트, 부트\n"
+"구성 및 빌드 후 디스크 검증에 대한 테스트가 있으며, 모든 패키지 이름은\n"
+"라이브 Alpine 및 고정된 Nura 인덱스와 대조하여 확인됩니다."
 
 msgid "The distribution repository uses a custom Pages domain:"
-msgstr ""
+msgstr "배포 저장소는 사용자 지정 Pages 도메인을 사용합니다:"
 
 msgid "The ESP carries both boot chains, and both read the same generated "
-msgstr ""
+msgstr "ESP는 두 부트 체인 모두를 포함하며, 둘 다 동일하게 생성된 "
 
 msgid ""
 "The ESP carries the Raspberry Pi boot scheme rather than an EFI loader: "
-msgstr ""
+msgstr "ESP는 EFI 로더가 아닌 Raspberry Pi 부트 스킴을 포함합니다: "
 
 msgid ""
 "The exact GNOME attribution and licence notice, GPL text and artwork notice "
@@ -8697,23 +8734,26 @@ msgid ""
 msgstr ""
 
 msgid "The exception is "
-msgstr ""
+msgstr "예외는 "
 
 msgid ""
 "The experimental qcs6490 image for Arrow Dragon Q6A and similar QCS6490 "
 "boards."
-msgstr ""
+msgstr "Arrow Dragon Q6A 및 유사한 QCS6490 보드용 실험적 qcs6490 이미지입니다."
 
 msgid ""
 "The experimental riscv64 image for SpacemiT K1 boards such as the Orange Pi "
 "RV2."
-msgstr ""
+msgstr "Orange Pi RV2와 같은 SpacemiT K1 보드용 실험적 riscv64 이미지입니다."
 
 msgid ""
 "The flyout is a grid of square icons above the panel, four to eight columns wide depending\n"
 "on the output, and scrolls when it grows taller than the flyout allows. Left click\n"
 "activates an item, or opens its menu when it declares "
 msgstr ""
+"플라이아웃은 패널 위에 있는 정사각형 아이콘 그리드로, 출력에 따라\n"
+"4~8열 너비이며, 플라이아웃이 허용하는 높이보다 길어지면 스크롤됩니다. 왼쪽 클릭\n"
+"으로 항목을 활성화하거나, 해당 항목이 선언할 때 그 메뉴를 엽니다. "
 
 msgid "The full attribution, GPL text and artwork notice are installed under\n"
 msgstr ""
@@ -8722,6 +8762,8 @@ msgid ""
 "the full stable update repository list — the signed UFLinux repository, the matching\n"
 "Alpine "
 msgstr ""
+"전체 스테이블 업데이트 저장소 목록 — 서명된 UFLinux 저장소, 일치하는\n"
+"Alpine "
 
 msgid ""
 "The gateway does not dial the public RDP port. It relays each WebSocket into a private unix\n"
@@ -8729,6 +8771,10 @@ msgid ""
 "skipped — otherwise the browser, which believes the connection is secure, would find a second\n"
 "TLS handshake inside it."
 msgstr ""
+"게이트웨이는 공개 RDP 포트로 접속하지 않습니다. 각 WebSocket을 브로커의 비공개 유닉스\n"
+"소켓으로 중계하며, 그 홉이 이미 암호화되어 있기 때문에 내부 TLS 핸드셰이크는\n"
+"생략됩니다. 그렇지 않으면 연결이 안전하다고 믿는 브라우저가 그 안에서 두 번째\n"
+"TLS 핸드셰이크를 발견하게 될 것입니다."
 
 msgid ""
 "The GNOME archive is verified against GNOME's published checksum file as well, and the\n"
@@ -8742,23 +8788,29 @@ msgid ""
 "hardware testing. Bluetooth (BlueZ) and ConnMan's WireGuard VPN service ship in the\n"
 "desktop meta but have only fixture-level verification."
 msgstr ""
+"그래픽 스택은 패키징된 Mesa와 Alpine 커널 및 펌웨어를 사용한다. 물리 GPU,\n"
+"Wi-Fi, 절전, 멀티 디스플레이, Bluetooth 및 독점 드라이버는 모두 별도의\n"
+"하드웨어 테스트가 필요하다. Bluetooth(BlueZ)와 ConnMan의 WireGuard VPN 서비스는\n"
+"데스크톱 메타에 포함되지만 픽스처 수준의 검증만 이루어져 있다."
 
 msgid "The greeter is ReGreet, running inside "
-msgstr ""
+msgstr "리셉션 담당자는 ReGreet이며 내부에서 운영 중입니다 "
 
 msgid ""
 "The GRUB package installs a trigger that regenerates the bootloader configuration on every\n"
 "kernel transaction. These images set "
 msgstr ""
+"GRUB 패키지는 매\n"
+"커널 트랜잭션마다 부트로더 구성을 재생성하는 트리거를 설치합니다. 이 이미지들은 "
 
 msgid ""
 "The GTK4 Settings application — its pages, panels, command line, services, "
 "and what each panel can and cannot do."
-msgstr ""
+msgstr "GTK4 설정 애플리케이션 — 그 페이지, 패널, 명령줄, 서비스 및 각 패널이 할 수 있는 것과 할 수 없는 것."
 
 msgid ""
 "The GTK4 UI. The only process that registers a polkit authentication agent."
-msgstr ""
+msgstr "GTK4 UI. polkit 인증 에이전트를 등록하는 유일한 프로세스."
 
 msgid ""
 "The guided option erases the selected disk and creates an XFS root and a 1 GiB boot\n"
@@ -8770,13 +8822,16 @@ msgid ""
 msgstr ""
 
 msgid "The headless harness also runs Files integration phases: "
-msgstr ""
+msgstr "헤드리스 하네스는 또한 파일 통합 단계를 실행합니다: "
 
 msgid ""
 "The historical measurements below used the same RAM and display count with swap disabled. Both firmware paths passed ISO boot, XFS installation, installed-system reboot,\n"
 "partition-table preservation, and a complete hash check of an unrelated partition. Root\n"
 "remained locked and the installed account used its new password. Neither run reported OOM."
 msgstr ""
+"아래의 역사적 측정값은 스와프를 비활성화한 상태에서 동일한 RAM과 디스플레이 개수를 사용했습니다. 두 펌웨어 경로 모두 ISO 부팅, XFS 설치, 설치된 시스템 재부팅,\n"
+"파티션 테이블 보존, 그리고 관련 없는 파티션에 대한 전체 해시 검사를 통과했습니다. root\n"
+"는 계속 잠겨 있었고, 설치된 계정은 새 비밀번호를 사용했습니다. 두 실행 모두 OOM을 보고하지 않았습니다."
 
 msgid ""
 "The image builder installs the Zstandard compressor in its build root, without adding it as a\n"
@@ -8785,21 +8840,23 @@ msgstr ""
 
 msgid ""
 "The image is a raw GPT disk, so it can be used directly as a disk image:"
-msgstr ""
+msgstr "이 이미지는 원시 GPT 디스크이므로 디스크 이미지로 바로 사용할 수 있습니다:"
 
 msgid "The image requires aarch64 firmware."
-msgstr ""
+msgstr "이 이미지에는 aarch64 펌웨어가 필요합니다."
 
 msgid "The image reuses the board's "
-msgstr ""
+msgstr "이 이미지는 보드의 "
 
 msgid "The image therefore runs its own kernel "
-msgstr ""
+msgstr "따라서 이 이미지는 자체 커널을 실행합니다 "
 
 msgid ""
 "The image-only helper removes device firmware from the modloop before signing; the wireless\n"
 "regulatory database stays there. Alpine's "
 msgstr ""
+"이미지 전용 헬퍼는 서명 전에 모드루프에서 디바이스 펌웨어를 제거합니다. 무선\n"
+"규제 데이터베이스는 그대로 남아 있습니다. Alpine의 "
 
 msgid ""
 "The initial development build was checked on 8 November 2026: 24 repository tests, 30 Ironbar\n"
@@ -8809,40 +8866,43 @@ msgid ""
 msgstr ""
 
 msgid "The initramfs gets a deliberately small module list: the "
-msgstr ""
+msgstr "initramfs는 의도적으로 작은 모듈 목록을 갖게 됩니다: "
 
 msgid "The initramfs must be gzip-compressed."
-msgstr ""
+msgstr "initramfs는 gzip으로 압축되어야 합니다."
 
 msgid ""
 "The installable ISO is the tested artifact: the x86_64 ISO is the one CI boots, on every\n"
 "commit, and its installer lets you choose the layout and set up your own account. Reach for\n"
 "a PC image instead when:"
 msgstr ""
+"설치 가능한 ISO는 테스트된 아티팩트입니다: x86_64 ISO는 모든\n"
+"커밋에서 CI가 부팅하는 ISO이며, 이 ISO의 설치 프로그램을 사용하면 레이아웃을 선택하고 자신만의 계정을 설정할 수 있습니다. 다음과 같은 경우에는 대신\n"
+"PC 이미지를 사용하세요:"
 
 msgid ""
 "The installed desktop is built and accepted against a reference target of "
 msgstr ""
 
 msgid "The installed ISO acceptance test runs with "
-msgstr ""
+msgstr "설치된 ISO 수락 테스트는 다음과 함께 실행됩니다 "
 
 msgid "The installed kernel is the "
-msgstr ""
+msgstr "설치된 커널은 다음입니다 "
 
 msgid "The installed system receives:"
-msgstr ""
+msgstr "설치된 시스템은 다음을 받습니다:"
 
 msgid "The installed system sets "
-msgstr ""
+msgstr "설치된 시스템은 다음을 설정합니다 "
 
 msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
 "browser client, codecs, and how to enable it."
-msgstr ""
+msgstr "IronRDP 기반 원격 데스크톱 서버 — 사용자별 개인 세션, 브라우저 클라이언트, 코덱 및 활성화 방법."
 
 msgid "The kernel command line uses "
-msgstr ""
+msgstr "커널 명령줄은 다음을 사용합니다 "
 
 msgid ""
 "The kernel is not compiled here. The first step of a run resolves the newest release of the\n"
@@ -8850,32 +8910,32 @@ msgid ""
 msgstr ""
 
 msgid "The kernel repository is signed with its "
-msgstr ""
+msgstr "커널 저장소는 그것의 "
 
 msgid "The kernel site serves "
-msgstr ""
+msgstr "커널 사이트는 제공한다 "
 
 msgid "The kernel, by contrast, is an ordinary installed package: "
 msgstr ""
 
 msgid "The key uses the stable filename "
-msgstr ""
+msgstr "키는 안정적인 파일명을 사용한다 "
 
 msgid "The layout follows what UEFI machines report through the ACPI "
 msgstr ""
 
 msgid "the layout, and every size"
-msgstr ""
+msgstr "레이아웃, 그리고 모든 크기"
 
 msgid "The leaf is the simplified logo copied unchanged from the\n"
 msgstr ""
 
 msgid "The leaf logo"
-msgstr ""
+msgstr "리프 로고"
 
 msgid ""
 "The live image loads its root filesystem into RAM and carries Alpine's "
-msgstr ""
+msgstr "라이브 이미지는 루트 파일시스템을 RAM에 로드하고 Alpine의 "
 
 msgid ""
 "The live root unpacks the desktop and the full Papirus icon theme into tmpfs, whose default\n"
@@ -8889,6 +8949,8 @@ msgid ""
 "The live session runs entirely from the media and does not need a network connection to\n"
 "reach the desktop. Two things to know:"
 msgstr ""
+"라이브 세션은 전적으로 미디어에서 실행되며, 데스크톱에\n"
+"접근하기 위해 네트워크 연결이 필요하지 않습니다. 알아두어야 할 두 가지:"
 
 msgid ""
 "The login form posts to the gateway, which authenticates through the same PAM service, mints\n"
@@ -8896,15 +8958,19 @@ msgid ""
 "WebSocket and drives the same IronRDP client a native connection uses, so the browser speaks\n"
 "real RDP. Nothing about the session is stored server-side beyond the token."
 msgstr ""
+"로그인 양식은 게이트웨이로 전송되고, 게이트웨이는 동일한 PAM 서비스를 통해 인증한 뒤\n"
+"단기간 유효한 일회용 토큰을 생성하여 브라우저에 콘솔 페이지를 전달한다. 그 페이지는\n"
+"WebSocket을 열고 네이티브 연결이 사용하는 것과 동일한 IronRDP 클라이언트를 구동하므로, 브라우저는\n"
+"실제 RDP를 통신한다. 토큰을 제외하고는 세션에 관한 어떤 것도 서버 측에 저장되지 않는다."
 
 msgid "The mainline K1 device tree has "
-msgstr ""
+msgstr "메인라인 K1 디바이스 트리는 "
 
 msgid "The mapping is handled by "
-msgstr ""
+msgstr "매핑은 에 의해 처리됩니다 "
 
 msgid "The module index is regenerated for the installed kernel."
-msgstr ""
+msgstr "모듈 인덱스는 설치된 커널에 대해 재생성됩니다."
 
 msgid ""
 "The multimedia keys are bound in the shipped compositor configuration to the"
@@ -8915,12 +8981,14 @@ msgid ""
 "The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, and the total\n"
 "barely moved. These measurements do "
 msgstr ""
+"순 ISO 감소량은 3.00 MiB입니다: initramfs는 축소되었고, modloop는 커졌으며, 총\n"
+"은 거의 변하지 않았습니다. 이 측정값들은 "
 
 msgid "The NVIDIA driver is "
 msgstr ""
 
 msgid "The onboard AIC USB Wi-Fi device ("
-msgstr ""
+msgstr "온보드 AIC USB Wi-Fi 장치 ("
 
 msgid ""
 "The optional Nura repository is a separate distribution. When the Alpine branch is raised, its\n"
@@ -8934,7 +9002,7 @@ msgid ""
 msgstr ""
 
 msgid "The overlay is "
-msgstr ""
+msgstr "오버레이는 "
 
 msgid ""
 "The package and desktop verification suite checks Papirus-Dark and branded icon lookup, SVG\n"
@@ -8943,10 +9011,10 @@ msgid ""
 msgstr ""
 
 msgid "the package project URL, which should point at your actual repository."
-msgstr ""
+msgstr "실제 저장소를 가리키는 패키지 프로젝트 URL입니다."
 
 msgid "The package set is the desktop meta plus the UFLinux "
-msgstr ""
+msgstr "패키지 세트는 데스크톱 메타와 UFLinux 입니다. "
 
 msgid ""
 "The page separates three things that are easy to conflate: whether an NVIDIA card is present at\n"
@@ -8956,10 +9024,10 @@ msgid ""
 msgstr ""
 
 msgid "The page's "
-msgstr ""
+msgstr "페이지의 "
 
 msgid "The Pages repository provides "
-msgstr ""
+msgstr "Pages 저장소는 제공합니다 "
 
 msgid ""
 "The panel offers scans, radio-block status, personal and hidden networks, saved\n"
@@ -8971,26 +9039,26 @@ msgid ""
 msgstr ""
 
 msgid "The physical power button"
-msgstr ""
+msgstr "물리적 전원 버튼"
 
 msgid "The pipeline"
-msgstr ""
+msgstr "파이프라인"
 
 msgid "The pointer uses the Adwaita dark scheme of the "
-msgstr ""
+msgstr "포인터는 Adwaita 다크 스킴을 사용합니다 "
 
 msgid "The policy is checked by "
-msgstr ""
+msgstr "정책은 에 의해 확인됩니다 "
 
 msgid "The policy lives in "
-msgstr ""
+msgstr "정책은 에 존재합니다 "
 
 msgid "The prebuilt "
-msgstr ""
+msgstr "사전 빌드된 "
 
 msgid ""
 "The preinstalled UFLinux disk image for QEMU, KVM and other hypervisors."
-msgstr ""
+msgstr "QEMU, KVM 및 기타 하이퍼바이저용 사전 설치된 UFLinux 디스크 이미지."
 
 msgid ""
 "The preinstalled UFLinux disk images for x86_64 machines, with BIOS and UEFI"
@@ -9007,88 +9075,97 @@ msgid ""
 msgstr ""
 
 msgid "The real BusyBox "
-msgstr ""
+msgstr "진짜 BusyBox "
 
 msgid ""
 "The recorder reads state and metadata; it does not change hardware settings or include Wi-Fi\n"
 "credentials. Its report distinguishes observed configuration from operator-supplied evidence\n"
 "and rejects physical passes on known QEMU or VM hardware."
 msgstr ""
+"레코더는 상태와 메타데이터를 읽을 뿐, 하드웨어 설정을 변경하거나 Wi-Fi\n"
+"자격 증명을 포함하지 않습니다. 이의 보고서는 관찰된 구성과 운영자가 제공한 증거\n"
+"를 구별하며, 알려진 QEMU 또는 VM 하드웨어에 대해서는 물리적 패스를 거부합니다."
 
 msgid "The Remote Desktop page administers "
-msgstr ""
+msgstr "원격 데스크톱 페이지는 관리합니다 "
 
 msgid ""
 "The renderer uses the local virtual terminal and the DRM framebuffer device. Serial output\n"
 "stays available, and machines with neither a local VT nor a graphics device simply skip the\n"
 "splash."
 msgstr ""
+"렌더러는 로컬 가상 터미널과 DRM 프레임버퍼 장치를 사용합니다. 시리얼 출력\n"
+"은 계속 사용 가능하며, 로컬 VT도 그래픽 장치도 없는 머신은 단순히\n"
+"스플래시를 건너뜁니다."
 
 msgid ""
 "The replacement C library — why it is versioned 99., how mimalloc and BOLT "
 "are wired in, and how to roll back."
 msgstr ""
+"대체 C 라이브러리 — 왜 버전 99로 지정되었는지, mimalloc와 BOLT가 어떻게 연결되어 있는지, 그리고 어떻게 롤백하는지."
 
 msgid "the repositories themselves, which stay the system's"
-msgstr ""
+msgstr "저장소 자체는 시스템의"
 
 msgid "The repository keeps the current generation and "
-msgstr ""
+msgstr "저장소는 현재 세대를 유지하며 "
 
 msgid "The repository URL for the current baseline is:"
-msgstr ""
+msgstr "현재 베이스라인에 대한 저장소 URL은:"
 
 msgid "the reserved "
-msgstr ""
+msgstr "예약된 "
 
 msgid ""
 "The resident UFLinux desktop shell — Start menu, pinned taskbar buttons, "
 "window previews, clock popover, and tray."
-msgstr ""
+msgstr "상주 UFLinux 데스크톱 셸 — 시작 메뉴, 고정된 작업 표시줄 버튼, 창 미리보기, 시계 팝오버, 트레이."
 
 msgid ""
 "The root partition grows to fill the virtual disk on first boot, so enlarging the image\n"
 "before booting gives you the extra space."
 msgstr ""
+"루트 파티션은 첫 부팅 시 가상 디스크를 채울 만큼 커지므로, 부팅 전에 이미지\n"
+"를 확장하면 추가 공간을 확보할 수 있습니다."
 
 msgid "the same "
-msgstr ""
+msgstr "동일함 "
 
 msgid "The same menu, for keyboards with only one Super key"
-msgstr ""
+msgstr "단 하나의 Super 키만 있는 키보드용 동일한 메뉴"
 
 msgid "the same source, Alpine's stable VirtIO guest config"
-msgstr ""
+msgstr "동일한 소스, Alpine의 안정 버전 VirtIO 게스트 구성"
 
 msgid ""
 "the same, plus the latest NVIDIA open GPU kernel modules as a third package"
-msgstr ""
+msgstr "동일하며, 최신 NVIDIA 오픈 GPU 커널 모듈을 세 번째 패키지로 추가함"
 
 msgid ""
 "The separate apps repository that publishes the desktop applications is "
 "signed by its own key,\n"
-msgstr ""
+msgstr "데스크톱 애플리케이션을 게시하는 별도의 앱 저장소는 자체 키로 서명됩니다,\n"
 
 msgid "The session D-Bus interface is "
-msgstr ""
+msgstr "세션 D-Bus 인터페이스는 "
 
 msgid "The Settings workspace"
-msgstr ""
+msgstr "설정 작업공간"
 
 msgid "The shared and static libraries use "
-msgstr ""
+msgstr "공유 및 정적 라이브러리는 사용 "
 
 msgid "The shipped "
-msgstr ""
+msgstr "배포된 "
 
 msgid "The sidebar is defined explicitly in "
-msgstr ""
+msgstr "사이드바는 명시적으로 정의되어 있음 "
 
 msgid "The signed repository publishes the package set with a "
-msgstr ""
+msgstr "서명된 저장소는 패키지 집합을 다음과 함께 게시함 "
 
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
-msgstr ""
+msgstr "Simp1e 스킴 및 그 Adwaita-dark 변형(두 개)"
 
 msgid "The simplified leaf logo is copied unchanged from the\n"
 msgstr ""
@@ -9097,33 +9174,38 @@ msgid "The simplified leaf logo: the website SVG carries "
 msgstr ""
 
 msgid "The site is "
-msgstr ""
+msgstr "이 사이트는 "
 
 msgid ""
 "The SPDX file inventories APKs physically bundled in the ISO, including packages available\n"
 "for installation but not installed at live boot. It is not a claim that every cached package\n"
 "is running. Publication requires every custom package that is not a "
 msgstr ""
+"SPDX 파일은 ISO에 물리적으로 번들된 APK를 목록화하며, 여기에는 설치 가능\n"
+"하지만 라이브 부팅 시 설치되지 않은 패키지도 포함됩니다. 이는 캐시된 모든 패키지\n"
+"가 실행 중이라는 주장이 아닙니다. 게시에는 다음이 아닌 모든 사용자 정의 패키지가 필요합니다 "
 
 msgid "The SPDX inventory"
-msgstr ""
+msgstr "SPDX 인벤토리"
 
 msgid "The stack"
-msgstr ""
+msgstr "스택"
 
 msgid "The stages"
-msgstr ""
+msgstr "단계들"
 
 msgid ""
 "The Start menu and the Network, Bluetooth, Sound and Power menus replace each other, while a full\n"
 "Settings window can stay open alongside them."
 msgstr ""
+"시작 메뉴와 네트워크, Bluetooth, 사운드 및 전원 메뉴는 서로를 대체하며, 전체\n"
+"설정 창은 이들과 함께 열려 있을 수 있습니다."
 
 msgid "The Start menu is bound to the "
-msgstr ""
+msgstr "시작 메뉴는 다음에 바인딩됩니다 "
 
 msgid "The Start menu runs in the resident GTK4 "
-msgstr ""
+msgstr "시작 메뉴는 레지던트 GTK4에서 실행됩니다 "
 
 msgid ""
 "The store refreshes its own copy of the repository indexes in the background, and\n"
@@ -9133,44 +9215,50 @@ msgid ""
 msgstr ""
 
 msgid "The store's source is "
-msgstr ""
+msgstr "상점의 소스는 "
 
 msgid "The swapfile"
-msgstr ""
+msgstr "스와프파일"
 
 msgid ""
 "The system helper accepts only a fixed set of typed operations, each with its own polkit\n"
 "action: clocks, timezones and time synchronization ("
 msgstr ""
+"시스템 헬퍼는 각각 고유한 polkit\n"
+"액션을 가진 고정된 집합의 유형화된 작업만을 받아들입니다: 시계, 시간대 및 시간 동기화 ("
 
 msgid "the system lives on a flash drive or SD card, where "
-msgstr ""
+msgstr "이 시스템은 플래시 드라이브 또는 SD 카드에 존재하며, 그곳에서 "
 
 msgid ""
 "The taskbar carries the Start button, pinned favourites and running-window groups, the\n"
 "tray, and separate "
 msgstr ""
+"작업 표시줄에는 시작 버튼, 고정된 즐겨찾기와 실행 중인 창 그룹, \n"
+"트레이, 그리고 별도의 "
 
 msgid ""
 "The taskbar holds the Start menu, the pinned and running-window buttons, the quick-settings\n"
 "flyout, and the clock, which opens a calendar with a notification centre. The basics:"
 msgstr ""
+"작업 표시줄에는 시작 메뉴, 고정 및 실행 중인 창 버튼, 빠른 설정\n"
+" 팝업, 그리고 알림 센터가 포함된 달력을 여는 시계가 있습니다. 기본 사항:"
 
 msgid "The theme uses Plymouth's "
-msgstr ""
+msgstr "이 테마는 Plymouth의 "
 
 msgid "the tree Radxa's latest stable Q6A "
-msgstr ""
+msgstr "Radxa 트리의 최신 안정 버전 Q6A "
 
 msgid "the tree the latest stable Raspberry Pi firmware release references, "
-msgstr ""
+msgstr "트리의 최신 안정 Raspberry Pi 펌웨어 릴리스를 참조하며, "
 
 msgid "The two "
-msgstr ""
+msgstr "두 개 "
 
 msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
-msgstr ""
+msgstr "UFLinux C 라이브러리: 런타임, dev, debug, utils, libintl(다섯 개) — 참조 "
 
 msgid ""
 "The UFLinux desktop is a Wayland session assembled from a small number of components,\n"
@@ -9180,18 +9268,19 @@ msgstr ""
 msgid ""
 "The UFLinux documentation. A clear path from your first boot to making the "
 "desktop your own."
-msgstr ""
+msgstr "UFLinux 문서. 첫 부팅부터 데스크톱을 자신만의 것으로 만들기까지 명확한 경로."
 
 msgid ""
 "The UFLinux kernel flavours, how they are built and signed, the default CPU-"
 "mitigation policy, and the I/O and memory tuning the system applies."
 msgstr ""
+"UFLinux 커널 변형, 이들이 어떻게 빌드되고 서명되는지, 기본 CPU 완화 정책, 그리고 시스템이 적용하는 I/O 및 메모리 튜닝."
 
 msgid "The UFLinux repository for the current baseline is:"
-msgstr ""
+msgstr "현재 베이스라인을 위한 UFLinux 저장소는:"
 
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
-msgstr ""
+msgstr "압축되지 않은 이미지는 6144 MiB이며, 또는 5120 MiB는 "
 
 msgid ""
 "The uncompressed image is 6144 MiB, so any larger drive, SSD or stick works. The root\n"
@@ -9200,16 +9289,16 @@ msgid ""
 msgstr ""
 
 msgid "The unified desktop"
-msgstr ""
+msgstr "통합 데스크톱"
 
 msgid "The unified desktop is the default session: "
-msgstr ""
+msgstr "통합 데스크톱은 기본 세션입니다: "
 
 msgid "The upstream bootloader splash is kept unaltered as "
-msgstr ""
+msgstr "업스트림 부트로더 스플래시는 변경 없이 유지됩니다 "
 
 msgid "The USB RTL8153 Ethernet device ("
-msgstr ""
+msgstr "USB RTL8153 이더넷 장치 ("
 
 msgid ""
 "The v0.3.0 graphical installer offers an XFS root on an erased disk or prepared partitions.\n"
@@ -9224,16 +9313,19 @@ msgid ""
 msgstr ""
 
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
-msgstr ""
+msgstr "월페이퍼 선택기는 포함된 컬렉션에서 시작하며,\n"
 
 msgid "The workflow then does the following."
-msgstr ""
+msgstr "그런 다음 워크플로우는 다음을 수행합니다."
 
 msgid ""
 "The x86_64 VM tests exercise real OpenRC boot, networking for package access, installer\n"
 "validation, XFS mounting, user and password setup, preservation of an unrelated partition,\n"
 "and installed boot."
 msgstr ""
+"x86_64 VM 테스트는 실제 OpenRC 부팅, 패키지 접근을 위한 네트워킹, 설치기\n"
+" 검증, XFS 마운트, 사용자 및 비밀번호 설정, 관련 없는 파티션의 보존\n"
+", 그리고 설치된 부팅을 수행합니다."
 
 msgid ""
 "Then install the matching older version explicitly, including its dependencies. For a\n"
@@ -9242,54 +9334,64 @@ msgid ""
 msgstr ""
 
 msgid "Then read "
-msgstr ""
+msgstr "그런 다음 읽으세요 "
 
 msgid "Then verify the build attestation with the "
-msgstr ""
+msgstr "그런 다음 빌드 증명을 다음과 함께 검증하세요 "
 
 msgid "There is no "
-msgstr ""
+msgstr "없습니다 "
 
 msgid ""
 "These are QEMU software-rendering measurements. Background figures include the session service\n"
 "and the temporarily active privileged helper, not the entire desktop. Live boot timing uses a\n"
 "separate 2 GiB live-image test, not the installed 512 MiB test."
 msgstr ""
+"이것들은 QEMU 소프트웨어 렌더링 측정값입니다. 배경 수치에는 세션 서비스\n"
+"와 일시적으로 활성화된 권한 있는 헬퍼가 포함되며, 전체 데스크톱은 포함되지 않습니다. 라이브 부팅 시간은 설치된 512MiB 테스트가 아니라\n"
+"별도의 2GiB 라이브 이미지 테스트를 사용합니다."
 
 msgid ""
 "These are the packaged defaults. The compositor configuration lives in "
-msgstr ""
+msgstr "이것들은 패키징된 기본값입니다. 컴포저 구성은 "
 
 msgid "These controls help reproducibility, but "
-msgstr ""
+msgstr "이러한 제어 항목은 재현성에 도움이 되지만, "
 
 msgid "These pages are a reader-facing rewrite of the developer notes in "
-msgstr ""
+msgstr "이 페이지들은 개발자 노트를 독자를 위해 다시 작성한 것으로 "
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr ""
 
 msgid "This is not a runtime toggle. The choice is stored in "
-msgstr ""
+msgstr "이것은 런타임 토글이 아닙니다. 선택 사항은 다음에 저장됩니다 "
 
 msgid ""
 "This matrix describes the configured build and test setup, not physical hardware\n"
 "certification."
 msgstr ""
+"이 매트릭스는 물리적 하드웨어\n"
+"인증이 아니라 구성된 빌드 및 테스트 설정을 설명합니다."
 
 msgid "This page does not exist. Check the address, or use the search box."
-msgstr ""
+msgstr "이 페이지는 존재하지 않습니다. 주소를 확인하거나 검색 상자를 사용하세요."
 
 msgid ""
 "This page is the concrete checklist for the upstream repository. A fork follows the same\n"
 "steps with its own names."
 msgstr ""
+"이 페이지는 업스트림 저장소를 위한 구체적인 체크리스트입니다. 포크는 자체 명칭을 사용하면서 동일한\n"
+"단계를 따릅니다."
 
 msgid ""
 "This page is the honest answer to \"how well does this work?\". Everything below is a local\n"
 "x86_64 development result unless stated otherwise. Nothing here is a claim about your\n"
 "hardware."
 msgstr ""
+"이 페이지는 \"이것이 얼마나 잘 작동하나요?\"에 대한 솔직한 답변입니다. 별도로 명시하지 않는 한 아래의 모든 내용은 로컬\n"
+"x86_64 개발 결과입니다. 여기에 있는 어떤 내용도 귀하의\n"
+"하드웨어에 관한 주장이 아닙니다."
 
 msgid ""
 "This page takes you from a downloaded ISO to a running desktop. If you only want to try\n"
@@ -9299,25 +9401,25 @@ msgstr ""
 msgid ""
 "Those figures come from one headless-pixman environment on one kernel and "
 "are "
-msgstr ""
+msgstr "그 수치들은 하나의 커널에서 하나의 headless-pixman 환경에서 나온 것이며 "
 
 msgid "Three profiles — "
-msgstr ""
+msgstr "세 가지 프로필 — "
 
 msgid "Time sync"
-msgstr ""
+msgstr "시간 동기화"
 
 msgid "TLP with three profiles and a power-button policy"
-msgstr ""
+msgstr "세 가지 프로필과 전원 버튼 정책을 갖춘 TLP"
 
 msgid "TLP, plus a BusyBox "
-msgstr ""
+msgstr "TLP, BusyBox 추가 "
 
 msgid "To do the same from a terminal: "
 msgstr ""
 
 msgid "To preserve an older development ISO, choose a separate "
-msgstr ""
+msgstr "이전 개발 ISO를 보존하려면 별도의 "
 
 msgid ""
 "To reconstruct an older build, use its source commit and recorded epoch, unpack the input\n"
@@ -9330,7 +9432,7 @@ msgstr ""
 msgid ""
 "To return to Alpine musl, disable the UFLinux repository temporarily and use"
 " "
-msgstr ""
+msgstr "Alpine musl로 돌아가려면 UFLinux 저장소를 일시적으로 비활성화한 다음 사용하십시오 "
 
 msgid "Toggle the Start menu"
 msgstr ""
@@ -9339,46 +9441,49 @@ msgid "Transmission"
 msgstr "Transmission"
 
 msgid "Tray icons"
-msgstr ""
+msgstr "트레이 아이콘"
 
 msgid "Turn on "
 msgstr ""
 
 msgid "Turning it off"
-msgstr ""
+msgstr "끄기"
 
 msgid "Two consequences follow:"
-msgstr ""
+msgstr "두 가지 결과가 따릅니다:"
 
 msgid "Two decisions, both about what happens before the desktop appears."
-msgstr ""
+msgstr "두 가지 결정으로, 둘 다 데스크톱이 나타나기 전에 무슨 일이 일어나는지에 관한 것입니다."
 
 msgid "Two kinds of package are in the catalogue and not in Explore."
 msgstr ""
 
 msgid "Two placeholders need replacing before a public release:"
-msgstr ""
+msgstr "공개 릴리스 전에 두 개의 자리 표시자를 교체해야 합니다:"
 
 msgid "two previous generations"
-msgstr ""
+msgstr "이전 두 세대"
 
 msgid ""
 "Two x86_64 development images with identical desktop packages and artwork, before and after\n"
 "the change, built on 8 November 2026. No application recompilation was needed — existing custom\n"
 "APKs were verified and signed with a new development key before assembly."
 msgstr ""
+"데스크톱 패키지와 아트워크가 동일한 두 개의 x86_64 개발 이미지로, 변경 전후\n"
+"를 나타내며 2026년 11월 8일에 빌드되었습니다. 애플리케이션 재컴파일은 필요하지 않았습니다 — 기존 사용자 지정\n"
+" APK는 어셈블리 전에 새로운 개발 키로 검증되고 서명되었습니다."
 
 msgid "Typing in "
-msgstr ""
+msgstr "입력하기 "
 
 msgid "U-Boot distro boot"
-msgstr ""
+msgstr "U-Boot 디스트로 부팅"
 
 msgid "U-Boot distro boot via "
-msgstr ""
+msgstr "⟦1⟧을 통한 U-Boot 디스트로 부팅 "
 
 msgid "U-Boot distro boot with "
-msgstr ""
+msgstr "⟦1⟧과 함께하는 U-Boot 디스트로 부팅 "
 
 msgid "UEFI"
 msgstr "UEFI"
@@ -9391,24 +9496,30 @@ msgid ""
 "with Secure Boot disabled. APK and modloop signatures are separate mechanisms and are\n"
 "unaffected."
 msgstr ""
+"UEFI 부트는 작동하지만, 이 이미지들은 등록된 UEFI Secure Boot 서명을 제공하지 않습니다. Secure Boot를 비활성화한 상태로 부팅\n"
+"하십시오. APK 및 modloop 서명은 별개의 메커니즘이며, \n"
+"영향을 받지 않습니다."
 
 msgid ""
 "UEFI boot works, but these images do not provide enrolled UEFI Secure Boot signatures. Run\n"
 "the guest with Secure Boot disabled. APK and modloop signatures are separate mechanisms and\n"
 "are unaffected."
 msgstr ""
+"UEFI 부트는 작동하지만, 이 이미지들은 등록된 UEFI Secure Boot 서명을 제공하지 않습니다. Secure Boot를 비활성화한 상태에서 게스트를\n"
+" 실행하십시오. APK 및 modloop 서명은 별개의 메커니즘이며\n"
+"영향을 받지 않습니다."
 
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr ""
 
 msgid "UEFI on x86_64, aarch64, or riscv64"
-msgstr ""
+msgstr "UEFI 상의 x86_64, aarch64 또는 riscv64"
 
 msgid "UEFI tests run with Secure Boot "
-msgstr ""
+msgstr "UEFI 테스트는 Secure Boot로 실행됨 "
 
 msgid "UEFI with GRUB"
-msgstr ""
+msgstr "UEFI GRUB와 함께"
 
 msgid "UEFI:"
 msgstr "UEFI:"
@@ -9420,10 +9531,10 @@ msgid "UFLinux "
 msgstr "UFLinux "
 
 msgid "UFLinux apps"
-msgstr ""
+msgstr "UFLinux 앱"
 
 msgid "UFLinux boots with "
-msgstr ""
+msgstr "UFLinux 로 부팅함 "
 
 msgid ""
 "UFLinux builds its own kernels rather than using Alpine's, and ships a small set of boot and\n"
@@ -9448,7 +9559,7 @@ msgstr ""
 msgid ""
 "UFLinux defaults for icons, pointer, GTK themes, window decorations and "
 "wallpapers, and how to override them."
-msgstr ""
+msgstr "UFLinux 아이콘, 포인터, GTK 테마, 창 장식 및 배경 화면의 기본 설정과 이를 재정의하는 방법."
 
 msgid "UFLinux Files"
 msgstr "UFLinux 파일"
@@ -9473,10 +9584,10 @@ msgid ""
 msgstr ""
 
 msgid "UFLinux ISO initramfs and signed modloop images use "
-msgstr ""
+msgstr "UFLinux ISO initramfs 및 서명된 modloop 이미지는 "
 
 msgid "UFLinux kernel flavour"
-msgstr ""
+msgstr "UFLinux 커널 플레이버"
 
 msgid "UFLinux musl"
 msgstr ""
@@ -9484,22 +9595,22 @@ msgstr ""
 msgid ""
 "UFLinux pins one Alpine release, and keeping that pin healthy is the core of"
 " maintenance."
-msgstr ""
+msgstr "UFLinux 하나의 Alpine 릴리스를 핀으로 고정하며, 해당 핀을 건강하게 유지하는 것이 유지보수의 핵심입니다."
 
 msgid "UFLinux pins one Alpine release. "
-msgstr ""
+msgstr "UFLinux 하나의 Alpine 릴리스를 핀으로 고정합니다. "
 
 msgid "UFLinux scripts, Settings and configuration are "
-msgstr ""
+msgstr "UFLinux 스크립트, 설정 및 구성은 "
 
 msgid "UFLinux scripts, Settings and configuration: "
-msgstr ""
+msgstr "UFLinux 스크립트, 설정 및 구성: "
 
 msgid "UFLinux Settings"
-msgstr ""
+msgstr "UFLinux 설정"
 
 msgid "UFLinux Settings and a session service"
-msgstr ""
+msgstr "UFLinux 설정 및 세션 서비스"
 
 msgid ""
 "UFLinux Settings is a GTK4 application covering the system controls a desktop session\n"
@@ -9508,7 +9619,7 @@ msgid ""
 msgstr ""
 
 msgid "UFLinux Settings, taskbar and Start menu preferences"
-msgstr ""
+msgstr "UFLinux 설정, 작업 표시줄 및 시작 메뉴 기본 설정"
 
 msgid ""
 "UFLinux ships a dark desktop assembled from upstream themes rather than bespoke ones. The\n"
@@ -9516,10 +9627,10 @@ msgid ""
 msgstr ""
 
 msgid "UFLinux ships a remote desktop server, "
-msgstr ""
+msgstr "UFLinux 리모트 데스크톱 서버를 제공하고, "
 
 msgid "UFLinux ships its own musl build as the "
-msgstr ""
+msgstr "UFLinux 자체 musl 빌드를 ...로서 제공하며 "
 
 msgid ""
 "UFLinux shows the same composition on every machine: the firmware's own boot logo keeps\n"
@@ -9528,10 +9639,10 @@ msgid ""
 msgstr ""
 
 msgid "UFLinux signs packages with an "
-msgstr ""
+msgstr "UFLinux 패키지에 ...로 서명하고 "
 
 msgid "UFLinux signs with an "
-msgstr ""
+msgstr "UFLinux ...로 서명하고 "
 
 msgid "UFLinux Software"
 msgstr "UFLinux 소프트웨어"
@@ -9543,7 +9654,7 @@ msgid ""
 msgstr ""
 
 msgid "UFLinux system"
-msgstr ""
+msgstr "UFLinux 시스템"
 
 msgid ""
 "UFLinux targets people who want a lightweight, Wayland-first desktop and are comfortable\n"
@@ -9561,7 +9672,7 @@ msgid "UFLinux web browser"
 msgstr ""
 
 msgid "UFLinux website"
-msgstr ""
+msgstr "UFLinux 웹사이트"
 
 msgid "UFlinux-project/apps"
 msgstr "UFlinux-project/apps"
@@ -9573,52 +9684,56 @@ msgid "UFlinux-project/store"
 msgstr "UFlinux-project/store"
 
 msgid "UFLinux's own code and packages are "
-msgstr ""
+msgstr "UFLinux 자체 코드와 패키지는 "
 
 msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls the stock\n"
 "command-line tools ("
 msgstr ""
+"아래에서 세션 서비스는 libcups도 libsane도 연결하지 않으며, 기본\n"
+"명령줄 도구들을 호출한다("
 
 msgid ""
 "Unmount the target filesystems and remove the media before booting the "
 "installed system."
-msgstr ""
+msgstr "설치된 시스템을 부팅하기 전에 대상 파일시스템을 마운트 해제하고 미디어를 제거하십시오."
 
 msgid "Update the "
-msgstr ""
+msgstr "업데이트하십시오 "
 
 msgid "Update the Settings APKBUILD version, source checksum and "
-msgstr ""
+msgstr "설정 APKBUILD 버전, 소스 체크섬 및 "
 
 msgid ""
 "Update the versions, archive URLs, SHA-256/SHA-512 values, aports commit and source epoch\n"
 "in "
 msgstr ""
+"버전, 아카이브 URL, SHA-256/SHA-512 값, aports 커밋 및 소스 에포크\n"
+"를 업데이트하십시오 "
 
 msgid "Updates"
 msgstr "업데이트"
 
 msgid "Updates and packages"
-msgstr ""
+msgstr "업데이트 및 패키지"
 
 msgid "Updates on a board"
-msgstr ""
+msgstr "보드의 업데이트"
 
 msgid "Updating"
-msgstr ""
+msgstr "업데이트"
 
 msgid "Updating a pinned source"
-msgstr ""
+msgstr "고정된 소스 업데이트"
 
 msgid "URL and SHA-512 pinned in the source lock"
-msgstr ""
+msgstr "소스 잠금에 고정된 URL 및 SHA-512"
 
 msgid "Use "
-msgstr ""
+msgstr "사용 "
 
 msgid "Use the "
-msgstr ""
+msgstr "을 사용하십시오 "
 
 msgid ""
 "Use the native runner for aarch64 and the x86_64 runner for riscv64. The profiling command needs\n"
@@ -9628,30 +9743,31 @@ msgstr ""
 msgid ""
 "Use the same entry point, and repeat independently for each origin on the "
 "target architecture:"
-msgstr ""
+msgstr "동일한 진입점을 사용하고, 대상 아키텍처의 각 원본에 대해 독립적으로 반복합니다:"
 
 msgid "Used by"
-msgstr ""
+msgstr "사용됨"
 
 msgid "user / user"
 msgstr "user / user"
 
 msgid "User preferences live under "
-msgstr ""
+msgstr "사용자 기본 설정은 "
 
 msgid ""
 "userspace for the open NVIDIA kernel modules: driver, libraries, utilities, "
 "firmware, OpenCL (five)"
 msgstr ""
+"사용자 공간 아래에 있으며, 열린 NVIDIA 커널 모듈: 드라이버, 라이브러리, 유틸리티, 펌웨어, OpenCL(다섯 개)에 해당합니다"
 
 msgid "v0.3.0"
 msgstr ""
 
 msgid "Validation"
-msgstr ""
+msgstr "검증"
 
 msgid "Validation record"
-msgstr ""
+msgstr "검증 기록"
 
 msgid "Value"
 msgstr "값"
@@ -9659,36 +9775,36 @@ msgstr "값"
 msgid ""
 "Vendored files and distributed packages retain their upstream licences and "
 "attribution."
-msgstr ""
+msgstr "벤도어 파일 및 배포된 패키지는 상위 라이선스와 출처 표기를 유지합니다."
 
 msgid ""
 "Verifies incoming development signatures, replaces only the APK v2 signature"
 " stream, signs indexes, and verifies the results."
-msgstr ""
+msgstr "들어오는 개발 서명을 검증하고, APK v2 서명 스트림만 교체하며, 인덱스에 서명하고, 결과를 검증합니다."
 
 msgid "Verify the checksum sidecar first:"
-msgstr ""
+msgstr "먼저 체크섬 사이드카를 검증하십시오:"
 
 msgid "Verifying a download"
-msgstr ""
+msgstr "다운로드 검증"
 
 msgid "Verifying published artifacts"
-msgstr ""
+msgstr "게시된 아티팩트 검증"
 
 msgid "VideoCore firmware"
-msgstr ""
+msgstr "VideoCore 펌웨어"
 
 msgid "VideoCore firmware with "
-msgstr ""
+msgstr "다음을 포함하는 VideoCore 펌웨어 "
 
 msgid "VideoCore firmware, which loads the kernel directly"
-msgstr ""
+msgstr "커널을 직접 로드하는 VideoCore 펌웨어"
 
 msgid "Virtual machines"
-msgstr ""
+msgstr "가상 머신"
 
 msgid "Volume up / down"
-msgstr ""
+msgstr "볼륨 올리기 / 내리기"
 
 msgid "VPN"
 msgstr "VPN"
@@ -9702,80 +9818,83 @@ msgid ""
 msgstr ""
 
 msgid "Wallpaper"
-msgstr ""
+msgstr "배경 화면"
 
 msgid ""
 "Wallpaper settings accept local files up to 32 MiB and 16 megapixels, with fit, colour and\n"
 "per-output preferences. The resident desktop shell draws them itself on background\n"
 "surfaces — there is no separate wallpaper daemon."
 msgstr ""
+"배경 화면 설정은 최대 32MiB 및 16메가픽셀의 로컬 파일을 허용하며, 맞춤, 색상 및\n"
+"출력당 옵션을 지원합니다. 상주 데스크톱 셸이 배경\n"
+"표면에 직접 그립니다 — 별도의 배경 화면 데몬은 없습니다."
 
 msgid "Wallpapers"
-msgstr ""
+msgstr "배경 화면"
 
 msgid "Web"
-msgstr ""
+msgstr "웹"
 
 msgid "Web gateway with the compiled wasm client embedded"
-msgstr ""
+msgstr "컴파일된 wasm 클라이언트가 내장된 웹 게이트웨이"
 
 msgid "What \"supported architecture\" does not mean"
-msgstr ""
+msgstr "\"지원되는 아키텍처\"가 의미하지 않는 것"
 
 msgid "What a release contains"
-msgstr ""
+msgstr "릴리스에 포함되는 것"
 
 msgid "What a session costs"
-msgstr ""
+msgstr "세션에 드는 비용"
 
 msgid "What about Secure Boot?"
-msgstr ""
+msgstr "Secure Boot는 어떻게 되나요?"
 
 msgid "What each run does"
-msgstr ""
+msgstr "각 실행이 수행하는 것"
 
 msgid "What every target does get checked"
-msgstr ""
+msgstr "모든 대상에서 확인되는 것"
 
 msgid "What gets written"
-msgstr ""
+msgstr "무엇이 기록되는가"
 
 msgid ""
 "What has actually been tested, with the measured numbers — and what has not."
-msgstr ""
+msgstr "실제로 테스트된 것과 측정된 수치 — 그리고 테스트되지 않은 것."
 
 msgid "What is covered"
-msgstr ""
+msgstr "무엇이 포함되는가"
 
 msgid "What is in the image"
-msgstr ""
+msgstr "이미지에 무엇이 있는가"
 
 msgid "What is in the library"
-msgstr ""
+msgstr "라이브러리에 무엇이 있는가"
 
 msgid "What is UFLinux?"
 msgstr ""
 
 msgid "What it does"
-msgstr ""
+msgstr "그것이 하는 일"
 
 msgid "What it is"
-msgstr ""
+msgstr "그것이 무엇인가"
 
 msgid "What it measured"
-msgstr ""
+msgstr "그것이 측정한 것"
 
 msgid "What lives there"
-msgstr ""
+msgstr "그곳에 무엇이 존재하는가"
 
 msgid "What Nura is — and is not — used for"
-msgstr ""
+msgstr "Nura가 — 그리고 사용되지 않는 — 용도"
 
 msgid "What the initramfs carries"
-msgstr ""
+msgstr "initramfs가 담고 있는 것"
 
 msgid "What the lockfile pins"
-msgstr ""
+msgstr "lockfile이 고정하는 내용"
 
 msgid ""
 "What the package provides: the open kernel module, the userspace driver "
@@ -9783,41 +9902,42 @@ msgid ""
 msgstr ""
 
 msgid "What the test suite checks"
-msgstr ""
+msgstr "테스트 스위트가 확인하는 내용"
 
 msgid "What the tests actually exercise"
-msgstr ""
+msgstr "테스트가 실제로 실행하는 내용"
 
 msgid ""
 "What the UFLinux session is made of — Pila, the uflinux-desktop shell, the "
 "session service, and the applications that ship."
-msgstr ""
+msgstr "UFLinux 세션의 구성 요소 — Pila, uflinux-desktop 셸, 세션 서비스 및 배포되는 애플리케이션."
 
 msgid "What they are"
-msgstr ""
+msgstr "그것들이 무엇인지"
 
 msgid "What to expect on unusual hardware"
-msgstr ""
+msgstr "이상한 하드웨어에서 예상할 수 있는 점"
 
 msgid ""
 "What UFLinux Software shows, where each package comes from, how the source "
 "is chosen, and what an update does."
 msgstr ""
+"UFLinux Software가 표시하는 내용, 각 패키지가 어디서 오는지, 소스가 어떻게 선택되는지, 업데이트가 무엇을 하는지."
 
 msgid "What would you like to do?"
-msgstr ""
+msgstr "무엇을 하고 싶으신가요?"
 
 msgid "What you get"
-msgstr ""
+msgstr "얻게 되는 것"
 
 msgid "What you need"
-msgstr ""
+msgstr "필요한 것"
 
 msgid "What you see"
-msgstr ""
+msgstr "보게 되는 것"
 
 msgid "When a repository does not answer"
-msgstr ""
+msgstr "저장소가 응답하지 않을 때"
 
 msgid ""
 "When Alpine updates musl, refresh the pinned recipe and patches, update the "
@@ -9836,39 +9956,39 @@ msgid ""
 msgstr ""
 
 msgid "When something fails"
-msgstr ""
+msgstr "무언가 실패할 때"
 
 msgid "When to use a PC image instead of the ISO"
-msgstr ""
+msgstr "ISO 대신 PC 이미지를 사용할 때"
 
 msgid "Where"
-msgstr ""
+msgstr "어디에"
 
 msgid "Where configuration lives"
-msgstr ""
+msgstr "구성이 저장되는 위치"
 
 msgid "Where each asset comes from"
-msgstr ""
+msgstr "각 자산이 어디서 오는지"
 
 msgid "Where is "
-msgstr ""
+msgstr "어디에 있습니까 "
 
 msgid "Where the files are"
-msgstr ""
+msgstr "파일들이 있는 위치"
 
 msgid "Where the kernel comes from"
-msgstr ""
+msgstr "커널이 어디서 오는지"
 
 msgid "Where to file things"
-msgstr ""
+msgstr "항목을 어디에 저장할지"
 
 msgid "Where to go next"
-msgstr ""
+msgstr "다음으로 어디로 가야 할지"
 
 msgid ""
 "Where UFLinux images come from, what files a release carries, and how to "
 "check them."
-msgstr ""
+msgstr "UFLinux 이미지가 어디서 오는지, 릴리스에 어떤 파일이 포함되는지, 그리고 이를 확인하는 방법."
 
 msgid ""
 "Where UFLinux's icons, wallpapers and logo come from, and what licences "
@@ -9878,13 +9998,13 @@ msgstr ""
 msgid ""
 "which apk package is which application, for the ones not installed yet; "
 "published by the apps repository"
-msgstr ""
+msgstr "아직 설치되지 않은 항목에 대해, 어떤 APK 패키지가 어떤 애플리케이션인지; 앱 저장소에서 게시됨"
 
 msgid "Which artifact to trust most"
-msgstr ""
+msgstr "어떤 아티팩트를 가장 신뢰할 것인가"
 
 msgid "Which compressor"
-msgstr ""
+msgstr "어떤 압축기"
 
 msgid ""
 "Which CPU architectures UFLinux builds ISOs for, and how much of that is "
@@ -9892,84 +10012,88 @@ msgid ""
 msgstr ""
 
 msgid "Which layout"
-msgstr ""
+msgstr "어떤 레이아웃"
 
 msgid "Which root filesystems can I use?"
-msgstr ""
+msgstr "어떤 루트 파일시스템을 사용할 수 있는가?"
 
 msgid "Who it is for"
-msgstr ""
+msgstr "누구를 위한 것인가"
 
 msgid "Why is the root account locked?"
-msgstr ""
+msgstr "왜 루트 계정이 잠겨 있는가?"
 
 msgid "Why it is headless-first"
-msgstr ""
+msgstr "왜 헤드리스 우선인가"
 
 msgid "Why no NetworkManager?"
-msgstr ""
+msgstr "왜 NetworkManager가 없는가?"
 
 msgid "Why the kernel is board-specific"
-msgstr ""
+msgstr "왜 커널이 보드별인가?"
 
 msgid "Why the version starts with 99."
-msgstr ""
+msgstr "버전이 왜 99로 시작하는지."
 
 msgid ""
 "Why UFLinux ISOs use Zstandard for the initramfs and modloop, and what that "
 "changed about image sizes."
 msgstr ""
+"왜 UFLinux ISO들이 initramfs와 modloop에 Zstandard를 사용하는지, 그리고 그것이 이미지 크기에 어떤 변화를"
+" 가져왔는지."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Window"
 msgstr "창"
 
 msgid "Window decorations"
-msgstr ""
+msgstr "창 장식"
 
 msgid "Window title colours follow the GTK3 theme. Override them in "
-msgstr ""
+msgstr "창 제목 색상은 GTK3 테마를 따릅니다. 다음에서 이를 재정의하십시오 "
 
 msgid "WireGuard, through ConnMan's VPN daemon ("
-msgstr ""
+msgstr "WireGuard, ConnMan의 VPN 데몬을 통해 ("
 
 msgid "With "
-msgstr ""
+msgstr "다음과 함께 "
 
 msgid "With no "
-msgstr ""
+msgstr "없이 "
 
 msgid ""
 "With printing on, the page is the printer administration: each configured queue shows its state\n"
 "with "
 msgstr ""
+"인쇄가 활성화된 상태에서 페이지는 프린터 관리입니다. 각 구성된 대기열은 그 상태\n"
+"를 다음과 함께 표시합니다 "
 
 msgid "without"
-msgstr ""
+msgstr "없이"
 
 msgid "without a password"
-msgstr ""
+msgstr "비밀번호 없이"
 
 msgid "Workarounds for CPU vulnerabilities."
-msgstr ""
+msgstr "CPU 취약점에 대한 우회 방법."
 
 msgid "Write the ISO to a USB stick — GNOME Disks, "
 msgstr ""
 
 msgid "Writing an image"
-msgstr ""
+msgstr "이미지 쓰기"
 
 msgid "Writing it"
-msgstr ""
+msgstr "그것을 쓰기"
 
 msgid "x86_64"
 msgstr "x86_64"
 
 msgid "x86_64 and aarch64"
-msgstr ""
+msgstr "x86_64 및 aarch64"
 
 msgid "x86_64 ISO, BIOS and UEFI"
-msgstr ""
+msgstr "x86_64 ISO, BIOS 및 UEFI"
 
 msgid "x86_64, aarch64"
 msgstr "x86_64, aarch64"
@@ -9978,10 +10102,10 @@ msgid "XFS"
 msgstr "XFS"
 
 msgid "XFS and ext4 roots grow online."
-msgstr ""
+msgstr "XFS와 ext4 루트는 온라인에서 확장됩니다."
 
 msgid "XFS, label "
-msgstr ""
+msgstr "XFS, 레이블 "
 
 msgid ""
 "Yes — put a file in the right place and it replaces the packaged default rather than\n"
@@ -9989,12 +10113,14 @@ msgid ""
 msgstr ""
 
 msgid "Yes. The "
-msgstr ""
+msgstr "네. "
 
 msgid ""
 "you want a re-flashable golden image: a known-good disk state you can put back on a\n"
 "machine in one "
 msgstr ""
+"다시 플래시할 수 있는 골든 이미지를 원하신다면: 한 대의\n"
+"머신에 다시 적용할 수 있는, 정상인 것으로 확인된 디스크 상태를 하나 "
 
 msgid ""
 "you want to provision a machine from a script or a bench station rather than answer\n"
@@ -10005,19 +10131,21 @@ msgid ""
 "Your account name, Home, your configured XDG folders, Settings and Terminal. Folders that\n"
 "are unavailable show an explanation. "
 msgstr ""
+"계정 이름, 홈, 설정한 XDG 폴더, 설정 및 터미널입니다. \n"
+"사용할 수 없는 폴더에는 설명이 표시됩니다. "
 
 msgid "your choice"
-msgstr ""
+msgstr "사용자 선택"
 
 msgid "Your installed system is unaffected"
-msgstr ""
+msgstr "설치된 시스템은 영향을 받지 않습니다"
 
 msgid ""
 "your preferences, including the source order and per-application choices"
-msgstr ""
+msgstr "소스 순서 및 애플리케이션별 선택 사항을 포함한 사용자 기본 설정"
 
 msgid "Your system.<br />Your next step."
-msgstr ""
+msgstr "사용자 시스템.<br />다음 단계."
 
 msgid "zram"
 msgstr "zram"
@@ -10026,13 +10154,13 @@ msgid "zram "
 msgstr ""
 
 msgid "Zstandard image"
-msgstr ""
+msgstr "Zstandard 이미지"
 
 msgid "Zstandard level 12"
-msgstr ""
+msgstr "Zstandard 레벨 12"
 
 msgid "Zstandard level 19"
-msgstr ""
+msgstr "Zstandard 레벨 19"
 
 msgid "zswap"
 msgstr "zswap"
@@ -11574,13 +11702,13 @@ msgid "Regional formats"
 msgstr "지역 형식"
 
 msgid "remainder minus one alignment gap"
-msgstr ""
+msgstr "나머지에서 1을 뺀 정렬 갭"
 
 msgid "Remote Desktop configuration in UFLinux Settings"
 msgstr "UFLinux 설정에서 원격 데스크톱 구성"
 
 msgid "Remote Desktop is off on a fresh install. Open this page to configure it."
-msgstr ""
+msgstr "새 설치 시 원격 데스크톱이 꺼져 있습니다. 이 페이지를 열어 구성하십시오."
 
 msgid "Repositories"
 msgstr "리포지토리"
@@ -11595,16 +11723,16 @@ msgid "Retry"
 msgstr "다시 시도"
 
 msgid "Review and finish"
-msgstr ""
+msgstr "검토 및 완료"
 
 msgid "Review the storage layout"
-msgstr ""
+msgstr "스토리지 레이아웃을 검토하십시오."
 
 msgid "Review the target disk and planned changes before starting installation."
-msgstr ""
+msgstr "설치를 시작하기 전에 대상 디스크와 계획된 변경 사항을 검토하십시오."
 
 msgid "Right-click a folder for actions such as opening it in a new tab or pane."
-msgstr ""
+msgstr "새 탭이나 창에서 폴더를 열기와 같은 작업을 수행하려면 폴더를 마우스 오른쪽 버튼으로 클릭하십시오."
 
 msgid "Run Benchmark"
 msgstr "벤치마크 실행"
@@ -11613,7 +11741,7 @@ msgid "S"
 msgstr "S"
 
 msgid "Save or copy a screenshot"
-msgstr ""
+msgstr "스크린샷을 저장하거나 복사하십시오"
 
 msgid "Scale"
 msgstr "크기 조정"
@@ -11625,13 +11753,13 @@ msgid "Scan for networks"
 msgstr "네트워크 검색"
 
 msgid "Screen capture guide"
-msgstr ""
+msgstr "화면 캡처 안내"
 
 msgid "Screen capture settings"
-msgstr ""
+msgstr "화면 캡처 설정"
 
 msgid "Search key"
-msgstr ""
+msgstr "검색 키"
 
 msgid "See the "
 msgstr "~을 보기 "
@@ -11651,43 +11779,45 @@ msgid "Select a row to change a setting. When the summary is correct, select\n"
 msgstr ""
 
 msgid "Select a row to change your choice before finishing."
-msgstr ""
+msgstr "완료하기 전에 선택을 변경하려면 행을 선택하십시오."
 
 msgid "Select a screen or area and start recording. If "
-msgstr ""
+msgstr "화면 또는 영역을 선택하고 녹화를 시작하십시오. 만약 "
 
 msgid "Select any software suites you want to download. Each card lists the included\napps. If you have just connected, choose "
 msgstr ""
+"다운로드하려는 소프트웨어 스위트를 선택하세요. 각 카드에는 포함된\n"
+"앱이 나열되어 있습니다. 방금 연결했다면 선택하세요 "
 
 msgid "Set up a preinstalled UFLinux computer, create your account and choose apps using the display or a serial console."
-msgstr ""
+msgstr "사전 설치된 UFLinux 컴퓨터를 설정하고, 계정을 만든 후 디스플레이 또는 직렬 콘솔을 사용하여 앱을 선택하세요."
 
 msgid "Set up from a console"
-msgstr ""
+msgstr "콘솔에서 설정"
 
 msgid "Settings → Default Applications"
-msgstr ""
+msgstr "설정 → 기본 애플리케이션"
 
 msgid "Settings → Language & Region"
-msgstr ""
+msgstr "설정 → 언어 및 지역"
 
 msgid "Settings → Power"
-msgstr ""
+msgstr "설정 → 전원"
 
 msgid "Settings → Screen Capture"
-msgstr ""
+msgstr "설정 → 화면 캡처"
 
 msgid "Settings → Window Tiling"
-msgstr ""
+msgstr "설정 → 창 배치"
 
 msgid "Settings installs the package, copies the compatible kernel and initramfs to\nthe boot partition, and adds a GRUB entry. Restart to use the NVIDIA kernel.\nThe stock kernel remains available. To return to it, remove the driver from\nthe same page and restart. A manual "
 msgstr ""
 
 msgid "Setup summary with editable region, keyboard, account and software choices"
-msgstr ""
+msgstr "편집 가능한 영역, 키보드, 계정 및 소프트웨어 선택 항목이 포함된 설정 요약"
 
 msgid "Show Beside Current Tab"
-msgstr ""
+msgstr "현재 탭 옆에 표시"
 
 msgid "Show Packages"
 msgstr "패키지 표시"
@@ -11699,25 +11829,29 @@ msgid "Skip"
 msgstr "건너뛰기"
 
 msgid "Software suites with downloads unavailable offline"
-msgstr ""
+msgstr "오프라인에서 다운로드를 이용할 수 없는 소프트웨어 스위트"
 
 msgid "Sort and preview a set of files"
-msgstr ""
+msgstr "파일 집합을 정렬하고 미리 보기"
 
 msgid "Sources that offer the same AppStream component ID share one page. The\ncatalogue also groups packages mapped to the same component by its alias\ntable. Select an installed copy or a source on the app page. The initial\nselection favours installed copies, then saved choices, then source order."
 msgstr ""
+"동일한 AppStream 컴포넌트 ID를 제공하는 소스는 하나의 페이지를 공유합니다.\n"
+"카탈로그도 동일한 컴포넌트에 매핑된 패키지를 별칭\n"
+"표에 따라 그룹화합니다. 앱 페이지에서 설치된 사본 또는 소스를 선택하십시오. 초기\n"
+"선택은 설치된 사본을 우선하고, 그다음 저장된 선택 항목을 우선하며, 그다음 소스 순서를 따릅니다."
 
 msgid "Space"
-msgstr ""
+msgstr "공간"
 
 msgid "Starred"
-msgstr ""
+msgstr "별표 표시"
 
 msgid "Start in "
-msgstr ""
+msgstr "에서 시작 "
 
 msgid "Store → Discover"
-msgstr ""
+msgstr "저장 → 발견"
 
 msgid "Super+Down"
 msgstr "Super+Down"
@@ -11729,43 +11863,46 @@ msgid "Super+Z"
 msgstr "Super+Z"
 
 msgid "Switch to "
-msgstr ""
+msgstr "로 전환 "
 
 msgid "Switch workspace"
-msgstr ""
+msgstr "작업 공간 전환"
 
 msgid "System Information"
-msgstr ""
+msgstr "시스템 정보"
 
 msgid "Tab"
 msgstr "Tab"
 
 msgid "Take screenshots or record part of your UFLinux desktop using the Print Screen overlay and its capture settings."
-msgstr ""
+msgstr "프린트 스크린 오버레이와 그 캡처 설정을 사용하여 스크린샷을 찍거나 UFLinux 데스크톱의 일부를 녹화하십시오."
 
 msgid "Tasks"
 msgstr "작업"
 
 msgid "text setup wizard"
-msgstr ""
+msgstr "텍스트 설정 마법사"
 
 msgid "Text-based installer"
-msgstr ""
+msgstr "텍스트 기반 설치 프로그램"
 
 msgid "Text-based Installer"
-msgstr ""
+msgstr "텍스트 기반 설치 프로그램"
 
 msgid "The apps repository also carries companion packages. See\n"
 msgstr ""
 
 msgid "The apps repository carries Files, Software, the UFLinux web browser, Remote Desktop,\nMission Center and System Information (HardInfo2). The current apps checkout\nalso contains the Hylki mail package."
 msgstr ""
+"앱 저장소에는 파일, 소프트웨어, UFLinux 웹 브라우저, 리모트 데스크톱,\n"
+" 미션 센터 및 시스템 정보(HardInfo2)가 포함되어 있습니다. 현재 앱 체크아웃\n"
+"에는 Hylki 메일 패키지도 포함되어 있습니다."
 
 msgid "The base system always installs from the signed media repository. You can\ncontinue offline or connect and choose "
 msgstr ""
 
 msgid "The Connect to Server dialog with SMB address and login fields"
-msgstr ""
+msgstr "SMB 주소 및 로그인 필드가 포함된 서버 연결 대화 상자"
 
 msgid "The current guided installers can create or use an existing XFS or F2FS root.\nThe command-line installer uses prepared partitions. F2FS is required on the\ngeneric riscv64 ISO. See "
 msgstr ""
@@ -11778,15 +11915,26 @@ msgstr ""
 
 msgid "The current x86_64 installer downloads the NVIDIA driver when online and all\ndetected NVIDIA GPUs are Turing (GTX 16 or RTX 20) or newer. After an offline\ninstall, use "
 msgstr ""
+"현재 x86_64 설치 프로그램은 온라인 상태일 때 NVIDIA 드라이버를 다운로드하며, 감지된 모든\n"
+" NVIDIA GPU가 튜링(GTX 16 또는 RTX 20) 이상인 경우에만 다운로드합니다. 오프라인\n"
+" 설치 후에는 사용하십시오 "
 
 msgid "The current x86_64 loader also reserves static thread-local storage for\nthe dynamically loaded NVIDIA OpenGL library. This is enabled in the x86_64\nrecipe with "
 msgstr ""
 
 msgid "The desktop includes Files, Software, System Information, Mission Center, Ptyxis,\nand media tools. The v0.3.0 images use Firefox ESR. The current build selects\nthe Firefox ESR-based UFLinux Web Browser.\nSee "
 msgstr ""
+"데스크톱에는 파일, 소프트웨어, 시스템 정보, 미션 센터, Ptyxis,\n"
+" 및 미디어 도구가 포함됩니다. v0.3.0 이미지는 Firefox ESR을 사용합니다. 현재 빌드는\n"
+"Firefox ESR 기반의 UFLinux 웹 브라우저를 선택합니다.\n"
+"참조 "
 
 msgid "The graphical and text installers offer the same language and keyboard\nchoices. If the wizard has no translation for your selection, it displays\nEnglish and saves your chosen language for the installed system.\nThe installer records machine defaults in "
 msgstr ""
+"그래픽 및 텍스트 설치 프로그램은 동일한 언어 및 키보드\n"
+"옵션을 제공합니다. 마법사에 선택한 항목에 대한 번역이 없으면 영어\n"
+"를 표시하고, 설치된 시스템용으로 선택한 언어를 저장합니다\n"
+". 설치 프로그램은 컴퓨터 기본 설정을 다음에 기록합니다 "
 
 msgid "The GTK quick-panel test feeds synthetic snapshots into Network, Bluetooth,\nSound and Power. The taskbar AT-SPI checks exercise panel navigation and\nthe Settings protocol test drives the full window. A separate fixture test drives the daemon against\nBlueZ and ConnMan VPN fixtures, covering adapter power, scanning, pairing, trust, connect and\ndisconnect plus a WireGuard import, connect and removal, and checks that an imported private\nkey is never echoed back. A taskbar phase seeds "
 msgstr ""
@@ -11795,34 +11943,39 @@ msgid "The guided option erases the selected disk and creates an XFS or F2FS roo
 msgstr ""
 
 msgid "The installed x86_64 desktop test uses "
-msgstr ""
+msgstr "설치된 x86_64 데스크톱 테스트는 다음을 사용합니다 "
 
 msgid "The installer owns "
-msgstr ""
+msgstr "설치 프로그램은 다음을 소유합니다 "
 
 msgid "The installer review page with a summary of the planned changes"
-msgstr ""
+msgstr "예정된 변경 사항 요약이 포함된 설치 프로그램 검토 페이지"
 
 msgid "The installer storage page listing example disks and partition options"
-msgstr ""
+msgstr "예제 디스크와 파티션 옵션이 나열된 설치 프로그램 저장소 페이지"
 
 msgid "The ISO build checks these capabilities on the kernel it selects. The\n"
-msgstr ""
+msgstr "ISO 빌드는 자신이 선택한 커널에서 이러한 기능들을 확인합니다.\n"
 
 msgid "The kernel is installed from an APK and its version is pinned on the device image.\nAn in-place kernel update must update the kernel, initramfs and device trees\ntogether on the boot partition."
 msgstr ""
+"커널은 APK에서 설치되며 그 버전은 디바이스 이미지에 고정됩니다\n"
+". 인플레이스 커널 업데이트는 부팅 파티션에서 커널, initramfs 및 디바이스 트리\n"
+"를 함께 업데이트해야 합니다."
 
 msgid "The live root unpacks the desktop into tmpfs, whose default capacity is 75% of\nRAM. A historical 2 GiB guest exhausted its root filesystem using the Papirus\nicon theme. Current x86_64 live tests allocate 4 GiB. The ppc64le live test uses\n8 GiB with Adwaita icons because the architecture's 64 KiB memory pages increase\nthe cost of unpacking many small files. The runner rejects boot-time\nAPK database and kernel memory failures explicitly and logs byte and inode capacity."
 msgstr ""
 
 msgid "The mounted-target installer accepts "
-msgstr ""
+msgstr "마운트된 대상 설치기는 수락합니다 "
 
 msgid "The overview shows the hardware and operating system detected on this machine."
-msgstr ""
+msgstr "개요는 이 머신에서 감지된 하드웨어와 운영 체제를 보여 줍니다."
 
 msgid "The owner creates an account and chooses software on first boot.\nFollow "
 msgstr ""
+"소유자는 계정을 생성하고 첫 부팅 시 소프트웨어를 선택합니다.\n"
+"따르기 "
 
 msgid "The Pila tiling chooser with a highlighted window position"
 msgstr "강조 표시된 창 위치를 갖춘 Pila 타일러 선택기"
@@ -11834,70 +11987,81 @@ msgid "The progress bar shows the current installation stage. You can retry or s
 msgstr ""
 
 msgid "The rounded Files context menu with actions for a selected folder"
-msgstr ""
+msgstr "선택한 폴더에 대한 작업이 있는 둥근 Files 상황 메뉴"
 
 msgid "The simplified leaf logo has an attribution in the installed artwork notice.\nThe website distributes its SVG with the "
 msgstr ""
+"단순화된 잎 로고는 설치된 아트워크 안내에 출처 표기가 있습니다.\n"
+"이 웹사이트는 자사의 SVG를 다음과 함께 배포합니다 "
 
 msgid "The Start menu and taskbar on the UFLinux desktop"
 msgstr "UFLinux 데스크톱의 시작 메뉴와 작업 표시줄"
 
 msgid "The Start menu opens above the pinned apps on the taskbar."
-msgstr ""
+msgstr "시작 메뉴는 작업 표시줄의 고정된 앱 위에 열립니다."
 
 msgid "The store hides system tools, libraries and other components from app\nbrowsing by default. Choose "
 msgstr ""
+"이 스토어는 기본적으로 앱\n"
+"탐색에서 시스템 도구, 라이브러리 및 기타 구성 요소를 숨깁니다. 선택 "
 
 msgid "The UFLinux graphical installer welcome screen"
 msgstr "그래픽 설치 프로그램의 환영 화면 UFLinux"
 
 msgid "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\nwith the taskbar panels, which use plain GTK4 inside the desktop shell."
 msgstr ""
+"UFLinux 설정 창은 GTK4와 libadwaita를 사용합니다. 이 창은 작업 표시줄 패널과 페이지 로직\n"
+"을 공유하며, 해당 패널들은 데스크톱 셸 내부에서 일반 GTK4를 사용합니다."
 
 msgid "The UFLinux taskbar with the Network menu open"
 msgstr "네트워크 메뉴가 열린 상태의 작업 표시줄 UFLinux"
 
 msgid "The UFLinux Web Browser in its dark appearance"
-msgstr ""
+msgstr "다크 모양의 UFLinux 웹 브라우저"
 
 msgid "The wizard offers the same disk choices and software suites as the graphical\ninstaller. Use Up and Down to move between controls, Left and Right to\nchange a choice, and Enter or Space to activate it. F3 goes back and F2\nadvances. During installation, Up and Down scroll the log. When a download\nfails, press R to retry or S to skip it."
 msgstr ""
+"마법사는 그래픽\n"
+"설치 프로그램과 동일한 디스크 선택 항목과 소프트웨어 제품군을 제공합니다. 위쪽 및 아래쪽 키로 컨트롤 간을 이동하고, 왼쪽 및 오른쪽 키로\n"
+"선택 항목을 변경하며, Enter 또는 Space 키로 선택 항목을 활성화하십시오. F3은 이전으로, F2\n"
+"는 다음으로 이동합니다. 설치 중에는 위쪽 및 아래쪽 키로 로그를 스크롤하십시오. 다운로드\n"
+"가 실패하면 R 키를 눌러 다시 시도하거나 S 키를 눌러 건너뛰십시오."
 
 msgid "These steps describe the current installer. See "
-msgstr ""
+msgstr "이 단계들은 현재 설치 프로그램을 설명합니다. 참조 "
 
 msgid "tiling layout picker"
-msgstr ""
+msgstr "타일링 레이아웃 피커"
 
 msgid "To remove an app, open it from "
-msgstr ""
+msgstr "앱을 제거하려면 해당 앱을 열고 "
 
 msgid "To review a downloaded "
-msgstr ""
+msgstr "다운로드한 것을 검토하려면 "
 
 msgid "Trash"
-msgstr ""
+msgstr "휴지통"
 
 msgid "Trash and Bluetooth"
-msgstr ""
+msgstr "휴지통 및 Bluetooth"
 
 msgid "uBlock Origin"
 msgstr "uBlock Origin"
 
 msgid "UEFI GRUB menu, serial installation and installed F2FS reboot"
-msgstr ""
+msgstr "UEFI GRUB 메뉴, 시리얼 설치 및 설치된 F2FS 재부팅"
 
 msgid "UFLinux Files repository"
-msgstr ""
+msgstr "UFLinux 파일 저장소"
 
 msgid "UFLinux Files showing the Home folder, sidebar, and view controls"
-msgstr ""
+msgstr "UFLinux 홈 폴더, 사이드바 및 보기 제어를 표시하는 파일"
 
 msgid "UFLinux moved from Alpine 3.24 to 3.25 with v0.3.0. The publishing workflow\nserves one Alpine branch tree at a time. Reinstall from a matching current ISO\nto move a 3.24 installation to UFLinux on 3.25."
 msgstr ""
 
 msgid "UFLinux Screen Capture"
-msgstr ""
+msgstr "UFLinux 화면 캡처"
 
 msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
 msgstr "UFLinux 화면 캡처 오버레이로 화면, 창 및 영역 컨트롤을 제공"
@@ -11906,7 +12070,7 @@ msgid "UFlinux Setup"
 msgstr "UFlinux 설정"
 
 msgid "UFlinux Setup showing the display language selector"
-msgstr ""
+msgstr "UFlinux 디스플레이 언어 선택기를 보여주는 설치"
 
 msgid "UFLinux Software installs, removes and updates applications and packages from\nconfigured APK repositories and Flatpak remotes."
 msgstr ""
@@ -11930,67 +12094,72 @@ msgid "UFLinux Web Browser"
 msgstr "UFLinux 웹 브라우저"
 
 msgid "UFLinux Web Browser uses horizontal tabs and a streamlined toolbar."
-msgstr ""
+msgstr "UFLinux 웹 브라우저는 가로 탭과 간소화된 도구 모음을 사용합니다."
 
 msgid "Unmount"
 msgstr "마운트 해제"
 
 msgid "Use the address bar to open a site or search. Press "
-msgstr ""
+msgstr "주소 표시줄을 사용하여 사이트를 열거나 검색하십시오. 누르십시오 "
 
 msgid "Use the Network icon on the taskbar to open connection controls."
-msgstr ""
+msgstr "작업 표시줄의 네트워크 아이콘을 사용하여 연결 제어를 엽니다."
 
 msgid "Use the published release key to verify public updates. A key supplied only with a specific image is unsuitable for verifying updates from the public repositories."
 msgstr ""
+"게시된 릴리스 키를 사용하여 공개 업데이트를 확인합니다. 특정 이미지와 함께만 제공되는 키는 공개 저장소의 업데이트를 확인하는 데 "
+"적합하지 않습니다."
 
 msgid "Use the sidebar to open folders and drives."
-msgstr ""
+msgstr "사이드바를 사용하여 폴더와 드라이브를 엽니다."
 
 msgid "Use the UFLinux taskbar to manage Wi-Fi, Bluetooth, sound, and power without opening the full Settings window."
-msgstr ""
+msgstr "전체 설정 창을 열지 않고 UFLinux 작업 표시줄을 사용하여 Wi-Fi, Bluetooth, 소리 및 전원을 관리합니다."
 
 msgid "v0.3.1 source tag"
-msgstr ""
+msgstr "v0.3.1 소스 태그"
 
 msgid "Variable refresh rate"
 msgstr "가변 주사율"
 
 msgid "Web Browser"
-msgstr ""
+msgstr "웹 브라우저"
 
 msgid "web Store"
-msgstr ""
+msgstr "웹 스토어"
 
 msgid "Welcome"
 msgstr "환영합니다"
 
 msgid "Window tiling"
-msgstr ""
+msgstr "창 타일링"
 
 msgid "With Bluetooth enabled, select up to 64 local files and choose "
 msgstr ""
 
 msgid "Work with archives"
-msgstr ""
+msgstr "아카이브 작업"
 
 msgid "Write the ISO to a USB stick with GNOME Disks, "
-msgstr ""
+msgstr "GNOME Disks로 ISO를 USB 스틱에 쓰기, "
 
 msgid "You can change these preferences later in "
-msgstr ""
+msgstr "이러한 기본 설정은 나중에 "
 
 msgid "You can complete setup offline. Choose your language, regional formats, keyboard and\ntime zone, set a password and select optional apps. Use tty2 or the board's serial\nconsole for text setup. Only one console can proceed beyond Welcome at a time.\n"
 msgstr ""
+"오프라인에서 설정을 완료할 수 있습니다. 언어, 지역 형식, 키보드 및\n"
+"시간대를 선택하고, 비밀번호를 설정한 다음 선택적 앱을 고르세요. 텍스트 설정에는 tty2 또는 보드의 직렬\n"
+"콘솔을 사용하세요. 한 번에 환영 화면을 넘어갈 수 있는 콘솔은 하나뿐입니다.\n"
 
 msgid "You can finish setup without a network connection."
-msgstr ""
+msgstr "네트워크 연결 없이도 설정을 완료할 수 있습니다."
 
 msgid "Your username is also your console login."
-msgstr ""
+msgstr "사용자 이름은 콘솔 로그인 이름과도 동일합니다."
 
 msgid "ZIP, TAR and 7z archives open as read-only folders. "
-msgstr ""
+msgstr "ZIP, TAR 및 7z 아카이브는 읽기 전용 폴더로 열립니다. "
 
 msgid " (twelve)"
 msgstr ""
@@ -12020,7 +12189,7 @@ msgid "The build produces 51 custom APKs on x86_64 and 46 on each other architec
 msgstr ""
 
 msgid "Wayland compositor and related packages (three)"
-msgstr ""
+msgstr "Wayland 컴포지터 및 관련 패키지(세 개)"
 
 msgid "\nto skip this step. The network button in the toolbar lets you reconnect later.\nOn the live desktop, use the taskbar network menu."
 msgstr ""
@@ -12111,21 +12280,27 @@ msgstr "지금 다시 시작"
 
 msgid "The base system installs from the signed media repository. After connecting,\nchoose "
 msgstr ""
+"기본 시스템은 서명된 미디어 저장소에서 설치됩니다. 연결한 후,\n"
+"선택 "
 
 msgid "The Network step of the live installer with the offline option"
-msgstr ""
+msgstr "오프라인 옵션을 갖춘 라이브 설치 프로그램의 네트워크 단계"
 
 msgid "The progress bar shows the current installation stage. You can retry or skip\nfailed optional downloads. The installer keeps progress visible and disables\nits power menu while installing. In the desktop version, you can close the window\nand reopen it to see progress."
 msgstr ""
+"진행률 표시줄은 현재 설치 단계를 보여 줍니다. 실패한 선택적 다운로드는\n"
+"다시 시도하거나 건너뛸 수 있습니다. 설치 프로그램은 설치 중에 진행 상황을 계속 표시하고 전원 메뉴를\n"
+"비활성화합니다. 데스크톱 버전에서는 창을\n"
+"닫았다가 다시 열어 진행 상황을 볼 수 있습니다."
 
 msgid "Try UFlinux"
 msgstr "UFlinux 사용해 보기"
 
 msgid "When installation finishes, choose "
-msgstr ""
+msgstr "설치가 완료되면 선택하십시오 "
 
 msgid "You can connect later using the network button in the toolbar."
-msgstr ""
+msgstr "도구 모음의 네트워크 버튼을 사용하여 나중에 연결할 수 있습니다."
 
 msgid " (eleven)"
 msgstr " (열한)"
@@ -12207,7 +12382,7 @@ msgid "Live installer"
 msgstr "라이브 설치 프로그램"
 
 msgid "Ten package origins run independently on each architecture. They include "
-msgstr ""
+msgstr "10개의 패키지 출처가 각 아키텍처에서 독립적으로 실행됩니다. 여기에는 다음이 포함됩니다 "
 
 msgid ""
 "The build produces 48 custom APKs on x86_64 and 43 on each other "
@@ -12215,4 +12390,4 @@ msgid ""
 msgstr ""
 
 msgid "The live image includes the "
-msgstr ""
+msgstr "라이브 이미지는 다음을 포함합니다 "
