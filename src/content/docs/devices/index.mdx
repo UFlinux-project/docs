@@ -96,15 +96,13 @@ Images are published with Zstandard level 12 compression. See
 
 ## First login
 
-Every device image ships the regular account **user / user**. Use it at the
-graphical greeter or the text or serial console. The account belongs
-to `wheel`, `audio`, `video`, `input`, `netdev` and, when available, `render`, and both
-`sudo` and `doas` allow administrative commands with its password. To change it after
-login:
+On first boot, create your account in [UFlinux Setup](../first-boot.md) on the display or serial console.
+Use your password for `sudo` and `doas`.
 
-```sh
-passwd
-```
+You can complete setup offline. Choose your language, regional formats, keyboard and
+time zone, set a password and select optional apps. Use tty2 or the board's serial
+console for text setup. Only one console can proceed beyond Welcome at a time.
+**Get Started** opens your first session. Use your new password on later boots.
 
 `greetd` with the UFLinux greeter is enabled by default, so the account can log in
 graphically. Serial gettys are configured per board (`ttyMSM0`, `ttyAMA0` or `ttyS0` at
@@ -112,7 +110,7 @@ graphically. Serial gettys are configured per board (`ttyMSM0`, `ttyAMA0` or `tt
 
 The desktop package also installs `util-linux-login`, whose PAM-enabled `/bin/login`
 replaces the BusyBox login applet. A fresh local TTY login therefore gets an elogind
-session and `XDG_RUNTIME_DIR`, so from a serial console you can log in as `user`, stop
+session and `XDG_RUNTIME_DIR`, so from a serial console you can log in with your account, stop
 greetd if needed, and run `uflinux-session` without sudo. Installing the package while
 already logged in means logging out and back in — it does not retrofit the current shell's
 session. Don't replace this with a shared runtime directory or a hand-exported `/tmp` path.

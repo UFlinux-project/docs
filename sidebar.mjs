@@ -29,6 +29,7 @@ export const sidebar = [
 			{ label: 'What is UFLinux?', translations: cs('Co je UFLinux?'), slug: 'introduction' },
 			page({ label: 'Quick start', cs: 'Rychlý start', slug: 'quick-start' }),
 			page({ label: 'Installation', cs: 'Instalace', slug: 'installing' }),
+			page({ label: 'First boot and system setup', cs: 'První spuštění a nastavení systému', slug: 'first-boot' }),
 			page({ label: 'Updates and packages', cs: 'Aktualizace a balíčky', slug: 'updating' }),
 		],
 	},

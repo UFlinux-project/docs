@@ -1,6 +1,6 @@
 ---
 title: Instalace
-description: Instalace UFLinuxu z živé plochy nebo příkazem na připojené oddíly.
+description: Instalace UFlinuxu přímo z ISO, vyzkoušení živého prostředí a instalace z konzole.
 sidebar:
   order: 3
 source: docs/installing.md
@@ -17,13 +17,40 @@ a už obsahují nainstalovaný systém.
 Tento postup popisuje aktuální instalátor. Rozdíly mezi označenými verzemi
 a aktuálním sestavením najdete na stránce [Stahování a ověření](./reference/releases.md#kompatibilita-obrazů).
 
+Živý obraz obsahuje balíček `uflinux-install` s grafickým a textovým instalátorem
+a příkazem `uflinux-install`. Tyto nástroje se do nového systému neinstalují.
+
+## Instalace OEM a první spuštění
+
+Pokud připravujete počítač pro někoho jiného, zvolte v grafickém nebo textovém
+instalátoru **Instalace OEM**. Vyberte disk, zkontrolujte změny a potvrďte
+instalaci. Poté zvolte **Vypnout** a vyjměte instalační médium. V příkazové
+řádce použijte `--oem` místo `--user` a vynechte `--hostname` a `--suite`.
+
+Při prvním spuštění si majitel vytvoří účet a vybere aplikace. Postup na obrazovce
+i přes sériovou konzoli popisuje průvodce [První spuštění a nastavení systému](./first-boot.md).
+
 ## Grafický instalátor
 
-Volba **Standard** spustí živou plochu a grafický instalátor. Znovu jej otevřete
-položkou **Nainstalovat UFLinux** v nabídce aplikací. Vyberte jazyk, klávesnici,
-časové pásmo, disk, účet a volitelné sady softwaru a poté zkontrolujte a potvrďte změny.
+Volba **Standard** spustí grafický instalátor. Vyberte jazyk a rozložení
+klávesnice. Při změně rozložení obrazovka na okamžik zhasne.
+
+- **Nainstalovat UFlinux** spustí průvodce bez načítání pracovní plochy.
+  Zvolte místní formáty, vyzkoušejte klávesnici a nastavte časové pásmo.
+- **Vyzkoušet UFlinux** otevře celou pracovní plochu beze změn na disku.
+  Do této dočasné relace se přenese zvolený jazyk i rozložení klávesnice.
+  Volbou **Nainstalovat UFlinux** v nabídce aplikací otevřete instalátor
+  v okně. Ostatní aplikace zůstanou spuštěné.
+- **Instalace OEM** připraví počítač pro někoho jiného. Nový majitel si
+  systém nastaví při prvním spuštění.
 
 <Screenshot name="installer-welcome" />
+
+V kroku **Síť** se připojte k Wi-Fi nebo použijte ethernet. Připojení můžete
+přeskočit volbou **Pokračovat offline**. Později se můžete připojit tlačítkem
+sítě v horní liště. Na živé ploše využijte nabídku sítě na hlavním panelu.
+
+<Screenshot name="installer-network" />
 
 Průvodce může smazat celý vybraný disk a vytvořit kořen XFS nebo F2FS a zaváděcí oddíl
 o velikosti 1 GiB. Výchozí volbou je XFS, pokud jej jádro podporuje. Na obecném ISO
@@ -36,8 +63,7 @@ místo pro zaváděcí oddíl a mezipaměť. DASD a rozložení U-Boot pro desky
 <Screenshot name="installer-storage" />
 
 Základní systém se vždy instaluje z podepsaného repozitáře na médiu.
-Můžete pokračovat bez internetu nebo se připojit a na úvodní obrazovce
-zvolit **Zkontrolovat znovu**.
+Po připojení obnovíte nabídku softwaru volbou **Zkontrolovat znovu**.
 
 Po vytvoření účtu můžete vybrat libovolnou kombinaci sad Kancelář (LibreOffice),
 Grafika (GIMP a Inkscape), Vývoj (GNOME Builder, Git a nástroje pro sestavování), HTPC (Kodi)
@@ -56,8 +82,13 @@ Po instalaci bez připojení lze ovladač doplnit v Nastavení.
 <Screenshot name="installer-review" />
 
 Ukazatel průběhu zobrazuje aktuální fázi instalace. Neúspěšné stahování
-volitelného softwaru můžete zopakovat nebo přeskočit. Zavřením okna instalátor
-pouze skryjete. Průběh znovu zobrazíte otevřením instalátoru.
+volitelného softwaru můžete zopakovat nebo přeskočit. Během instalace zůstane
+průběh viditelný a nabídka napájení bude nedostupná. Na živé ploše můžete
+okno skrýt a později instalátor znovu otevřít.
+
+Po dokončení zvolte **Restartovat** pro spuštění nainstalovaného systému
+nebo **Pokračovat v živém prostředí** pro návrat na dočasnou plochu. Před spuštěním
+z disku odpojte instalační médium.
 
 ## Textový instalátor
 

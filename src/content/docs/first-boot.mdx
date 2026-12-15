@@ -1,0 +1,102 @@
+---
+title: First boot and system setup
+description: Set up a preinstalled UFLinux computer, create your account and choose apps using the display or a serial console.
+source: docs/first-boot.md
+---
+
+import Screenshot from '../../components/Screenshot.astro';
+import UpstreamSource from '../../components/UpstreamSource.astro';
+
+**UFlinux Setup** opens when you first start a new [device image](./devices/index.md)
+or a computer prepared with **OEM installation**. UFlinux is already installed.
+You can complete setup without internet access.
+
+<Screenshot name="oobe-welcome" />
+
+## Preparing a computer for someone else
+
+If you are the owner, go straight to the language selection below.
+
+On the live ISO, choose **OEM installation** in the graphical or text installer.
+[Review the storage layout](./installing.md) carefully before confirming. The
+erase option deletes the contents of the selected disk. When installation
+finishes, choose **Shut Down** and remove the installation media. The next
+person to start the computer creates the administrator account.
+
+The mounted-target installer accepts `--oem` in place of `--user`. Leave out
+`--hostname` and `--suite`. A regular installation creates the account during
+installation and goes straight to sign-in on the next boot.
+
+## Language, keyboard and time
+
+1. Open **Display language** and search for your language. The wizard changes
+   language immediately. Missing translations appear in English.
+2. Choose **Regional formats**. Check the sample dates, numbers and times.
+   You can keep the interface in English and use another region for formatting.
+3. Choose a keyboard layout and type a few characters in the test field.
+   Check punctuation and any symbols you plan to use in your password.
+4. Choose your time zone using the map or search for a nearby city.
+
+You can change these preferences later in [Language & Region](./desktop/language-and-region.md).
+
+## Connect to a network
+
+Plug in an Ethernet cable or turn on Wi-Fi, select a network and enter its
+password if requested. If the network does not appear, choose **Scan for networks**.
+Select **Continue offline** to skip downloads and set up networking later.
+
+<Screenshot name="oobe-network" />
+
+## Create your account
+
+Enter your name, check the suggested username and choose a computer name.
+Use at least eight characters for your password and enter it again to confirm.
+The username identifies your account at a console. Your password also authorizes
+administrative commands with `doas` and `sudo`.
+
+<Screenshot name="oobe-account" />
+
+## Choose software
+
+Select any software suites you want to download. Each card lists the included
+apps. If you have just connected, choose **Check again** to refresh availability.
+You can leave every suite unselected and install apps later in the
+[Software centre](./desktop/software.md).
+
+<Screenshot name="oobe-software" />
+
+## Review and finish
+
+Select a row to change a setting. When the summary is correct, select
+**Finish setup** and keep the computer powered on. If a download fails, choose
+**Retry** or **Skip** to continue without that suite.
+
+<Screenshot name="oobe-review" />
+
+Select **Get Started** to open your desktop. This happens once. Use your new
+password the next time you sign in.
+
+<Screenshot name="oobe-complete" />
+
+## Set up from a console
+
+Switch to `tty2` with **Ctrl+Alt+F2** or connect to your
+[device’s serial console](./devices/index.md) at 115200 baud, 8N1.
+The text wizard appears before login. You do not need a default password.
+
+- Use **Tab** or the arrow keys to move and **Enter** to edit or select.
+- Press **F2** or **Ctrl+N** to advance and **F3** to go back.
+- For a failed download, press **R** to retry or **S** to skip.
+- **Get Started** opens a shell as your new user. Later logins require the password.
+
+## If setup is interrupted
+
+Only one screen can control setup at a time. To switch screens, return to
+**Welcome** on the active screen before continuing on another console.
+
+If the computer loses power before setup finishes, start it again and re-enter
+your choices. Use the same username if account creation had started.
+Previously installed suites are kept. If the sign-in
+screen appears, use the account you created.
+
+<UpstreamSource path="docs/first-boot.md" />

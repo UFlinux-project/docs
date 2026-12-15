@@ -1,6 +1,6 @@
 ---
 title: Installation
-description: Install UFLinux from the live desktop or with the mounted-target command-line installer.
+description: Install UFlinux directly from the ISO, try the live desktop or install from a console.
 sidebar:
   order: 3
 source: docs/installing.md
@@ -17,13 +17,42 @@ to the whole drive.
 These steps describe the current installer. See [Downloads and verification](./reference/releases.md#image-compatibility)
 for differences between tagged images and current builds.
 
+The live image includes the `uflinux-install` package. It provides the graphical
+installer, the text installer and the `uflinux-install` command. These tools stay on the live image
+when you install UFlinux.
+
+## OEM installation and first boot
+
+Choose **OEM installation** on the graphical or text welcome screen to prepare a
+computer for another person. Select the storage layout, review the disk changes
+and confirm installation. Choose **Shut Down** and remove the installation
+media before handing over the computer. The mounted-target CLI accepts `--oem`
+in place of `--user`. Leave out `--hostname` and `--suite`.
+
+The owner creates an account and chooses software on first boot.
+Follow [First boot and system setup](./first-boot.md) for illustrated instructions,
+including setup from a serial console.
+
 ## Graphical installer
 
-Boot **Standard** to open the live desktop and graphical installer. You can reopen
-**Install UFLinux** from the application menu. Select the language, keyboard, time zone,
-disk, account and optional software suites, then review and confirm the proposed changes.
+Boot **Standard** to open the graphical installer. Choose your language and
+keyboard layout. Changing the keyboard briefly restarts the display.
+
+- **Install UFlinux** starts installation without loading the desktop. Choose
+  your regional formats, test the keyboard and select a time zone.
+- **Try UFlinux** opens the full desktop without changing your disks. Your
+  language and keyboard choices follow you into this temporary session.
+  Open **Install UFlinux** from the application menu to install in a window
+  while your other apps stay open.
+- **OEM installation** prepares a computer for someone else to set up on first boot.
 
 <Screenshot name="installer-welcome" />
+
+On **Network**, connect to Wi-Fi or use Ethernet. Choose **Continue offline**
+to skip this step. The network button in the toolbar lets you reconnect later.
+On the live desktop, use the taskbar network menu.
+
+<Screenshot name="installer-network" />
 
 The guided option erases the selected disk and creates an XFS or F2FS root and a 1 GiB boot
 filesystem. XFS is the default where the kernel supports it. Select F2FS on the generic
@@ -35,8 +64,8 @@ U-Boot layouts are outside the ISO installer.
 
 <Screenshot name="installer-storage" />
 
-The base system always installs from the signed media repository. You can
-continue offline or connect and choose **Check again** on the welcome page.
+The base system installs from the signed media repository. After connecting,
+choose **Check again** to refresh the available software.
 
 After creating your account, select any combination of Office (LibreOffice),
 Graphics (GIMP and Inkscape), Development (GNOME Builder, Git and build tools), HTPC (Kodi)
@@ -54,8 +83,13 @@ the stock kernel as a fallback. Offline users can add the driver in Settings.
 <Screenshot name="installer-review" />
 
 The progress bar shows the current installation stage. You can retry or skip
-failed optional downloads. Closing the window hides it. Reopen the installer
-to see progress.
+failed optional downloads. The installer keeps progress visible and disables
+its power menu while installing. In the desktop version, you can close the window
+and reopen it to see progress.
+
+When installation finishes, choose **Restart now** to boot the installed system
+or **Continue live session** to open the temporary desktop. Remove the ISO or USB
+drive before booting from the installed disk.
 
 ## Text-based installer
 

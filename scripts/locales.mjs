@@ -15,7 +15,7 @@ const catalogs = Object.fromEntries(
 );
 
 // Keep script variants separate and use the same parent catalogs as the coverage audit.
-const scriptVariants = new Set(['az_IR', 'be@latin', 'en@shaw', 'kk@latin', 'sr@latin', 'uz@cyrillic', 'zh_CN', 'zh_TW']);
+const scriptVariants = new Set(['be@latin', 'sr@latin', 'uz@cyrillic', 'zh_CN', 'zh_TW']);
 const overrides = new Map([['ca@valencia', 'ca'], ['sr@ije', 'sr'], ['zh_HK', 'zh_TW']]);
 
 export const messages = Object.fromEntries(Object.entries(catalogs).map(([code, catalog]) => {

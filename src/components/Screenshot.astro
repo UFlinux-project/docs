@@ -64,7 +64,11 @@ const descriptions = {
 	],
 	'installer-welcome': [
 		translate('The UFLinux graphical installer welcome screen', 'Úvodní obrazovka grafického instalátoru UFLinux'),
-		translate('Choose the installer language from the welcome screen.', 'Jazyk instalátoru vyberte na úvodní obrazovce.'),
+		translate('Choose your language and keyboard, then install UFlinux or try the desktop.', 'Vyberte jazyk a klávesnici a poté UFlinux nainstalujte nebo vyzkoušejte.'),
+	],
+	'installer-network': [
+		translate('The Network step of the live installer with the offline option', 'Krok Síť v instalátoru s možností pokračovat offline'),
+		translate('You can connect later using the network button in the toolbar.', 'Později se můžete připojit tlačítkem sítě v horní liště.'),
 	],
 	'installer-storage': [
 		translate('The installer storage page listing example disks and partition options', 'Stránka úložiště instalátoru s ukázkovými disky a možnostmi rozdělení'),
@@ -74,10 +78,35 @@ const descriptions = {
 		translate('The installer review page with a summary of the planned changes', 'Stránka kontroly instalátoru se shrnutím plánovaných změn'),
 		translate('Review the target disk and planned changes before starting installation.', 'Před spuštěním instalace zkontrolujte cílový disk a plánované změny.'),
 	],
+	'oobe-welcome': [
+		translate('UFlinux Setup showing the display language selector', 'Výběr jazyka v průvodci Nastavení UFlinuxu'),
+		translate('Choose the language you want to use on the desktop.', 'Vyberte jazyk, který chcete používat na ploše.'),
+	],
+	'oobe-network': [
+		translate('Network setup with Ethernet disconnected and the option to continue offline', 'Nastavení sítě s odpojeným ethernetem a možností pokračovat offline'),
+		translate('You can finish setup without a network connection.', 'Průvodce můžete dokončit i bez připojení k síti.'),
+	],
+	'oobe-account': [
+		translate('Account form with fields for your name, username, computer name and password', 'Formulář se jménem, uživatelským jménem, názvem počítače a heslem'),
+		translate('Your username is also your console login.', 'Uživatelským jménem se přihlašujete také na konzoli.'),
+	],
+	'oobe-software': [
+		translate('Software suites with downloads unavailable offline', 'Sady softwaru s nedostupným stahováním v režimu offline'),
+		translate('A lock means the suite needs a connection to download.', 'Zámek označuje sadu, ke které je potřeba připojení k internetu.'),
+	],
+	'oobe-review': [
+		translate('Setup summary with editable region, keyboard, account and software choices', 'Přehled nastavení oblasti, klávesnice, účtu a softwaru'),
+		translate('Select a row to change your choice before finishing.', 'Před dokončením můžete kliknutím na řádek změnit svou volbu.'),
+	],
+	'oobe-complete': [
+		translate('Completed setup with the Get Started button', 'Dokončené nastavení s tlačítkem Začít'),
+		translate('Get Started opens the new desktop.', 'Tlačítkem Začít otevřete novou plochu.'),
+	],
 } satisfies Record<keyof typeof dimensions, [string, string]>;
 const [alt, caption] = descriptions[name];
 const [width, height] = dimensions[name];
-const base = '/screenshots/' + name;
+const image = code === 'cs' ? name.replace(/^(oobe|installer)-/, '$1-cs-') : name;
+const base = '/screenshots/' + image;
 ---
 <figure class="doc-screenshot">
 	<a href={base + '.avif'}><img

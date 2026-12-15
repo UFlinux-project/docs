@@ -1,0 +1,104 @@
+---
+title: První spuštění a nastavení systému
+description: Nastavte předinstalovaný UFLinux, vytvořte si účet a vyberte aplikace na obrazovce nebo přes sériovou konzoli.
+source: docs/first-boot.md
+---
+
+import Screenshot from '../../../components/Screenshot.astro';
+import UpstreamSource from '../../../components/UpstreamSource.astro';
+
+Průvodce **Nastavení UFlinuxu** se otevře při prvním spuštění nového
+[obrazu pro zařízení](./devices/index.md) nebo počítače připraveného pomocí
+volby **Instalace OEM**. Systém už je nainstalovaný. Nastavení můžete dokončit
+i bez připojení k internetu.
+
+<Screenshot name="oobe-welcome" />
+
+## Příprava počítače pro někoho jiného
+
+Pokud budete počítač používat sami a už vidíte průvodce, pokračujte výběrem jazyka.
+
+V grafickém nebo textovém instalátoru na živém ISO vyberte **Instalace OEM**.
+Před potvrzením pečlivě [zkontrolujte rozdělení disku](./installing.md).
+Při vymazání disku přijdete o všechna data na vybraném disku. Po dokončení
+instalace zvolte **Vypnout** a vyjměte instalační médium. Účet správce si
+vytvoří ten, kdo počítač příště zapne.
+
+V instalátoru pro připojené oddíly použijte `--oem` místo `--user`. Vynechte
+`--hostname` a `--suite`. Při běžné instalaci vytvoříte účet už v instalátoru
+a po restartu se rovnou přihlásíte.
+
+## Jazyk, klávesnice a čas
+
+1. Otevřete nabídku jazyků a vyhledejte svůj jazyk. Průvodce se hned přepne.
+   Nepřeložené texty se zobrazí anglicky.
+2. Vyberte místní formáty a zkontrolujte náhled data, čísel a času. Můžete
+   například používat anglické rozhraní a český formát data.
+3. Vyberte rozložení klávesnice a do zkušebního pole napište několik znaků.
+   Vyzkoušejte i interpunkci a symboly, které chcete použít v hesle.
+4. Zvolte časové pásmo na mapě nebo vyhledejte blízké město.
+
+Jazyk a klávesnici můžete později změnit v části
+[Jazyk a oblast](./desktop/language-and-region.md).
+
+## Připojení k síti
+
+Připojte ethernetový kabel nebo zapněte Wi-Fi, vyberte síť a případně zadejte
+heslo. Pokud svou síť nevidíte, zvolte **Vyhledat sítě**. Volbou
+**Pokračovat offline** přeskočíte stahování a síť můžete nastavit později.
+
+<Screenshot name="oobe-network" />
+
+## Vytvoření účtu
+
+Zadejte své jméno, zkontrolujte navržené uživatelské jméno a pojmenujte
+počítač. Zvolte heslo s alespoň osmi znaky a pro kontrolu ho zadejte znovu.
+Uživatelské jméno použijete při přihlášení na konzoli. Heslem také potvrzujete
+spouštění příkazů s oprávněním správce přes `doas` a `sudo`.
+
+<Screenshot name="oobe-account" />
+
+## Výběr softwaru
+
+Vyberte sady softwaru, které chcete stáhnout. Na každé kartě najdete seznam
+aplikací. Pokud jste se právě připojili k internetu, zvolte **Zkontrolovat znovu**.
+Výběr můžete přeskočit a aplikace později nainstalovat v
+[Centru softwaru](./desktop/software.md).
+
+<Screenshot name="oobe-software" />
+
+## Kontrola a dokončení
+
+Kliknutím na řádek se vrátíte k příslušné volbě. Pokud je vše v pořádku,
+vyberte **Dokončit nastavení** a nechte počítač zapnutý. Když stahování selže,
+zvolte **Zkusit znovu** nebo **Přeskočit** a pokračujte bez dané sady.
+
+<Screenshot name="oobe-review" />
+
+Volbou **Začít** otevřete plochu. Automatické přihlášení je jednorázové.
+Při dalším přihlášení použijte své nové heslo.
+
+<Screenshot name="oobe-complete" />
+
+## Nastavení přes konzoli
+
+Stisknutím **Ctrl+Alt+F2** přepněte na `tty2` nebo se připojte k
+[sériové konzoli zařízení](./devices/index.md) rychlostí 115200 Bd v režimu 8N1.
+Textový průvodce se zobrazí před přihlášením. Žádné výchozí heslo nepotřebujete.
+
+- Mezi položkami se pohybujete tabulátorem nebo šipkami. Klávesou **Enter** položku vyberete nebo upravíte.
+- Klávesou **F2** nebo **Ctrl+N** pokračujete dál, klávesou **F3** se vrátíte.
+- Při selhání stahování ho klávesou **R** zopakujete a klávesou **S** přeskočíte.
+- Volba **Začít** otevře příkazový řádek pod vaším účtem. Příště už zadáte heslo.
+
+## Přerušené nastavení
+
+Průvodce lze ovládat vždy jen z jedné obrazovky. Pokud chcete pokračovat na jiné
+konzoli, vraťte se nejprve na aktivní obrazovce na úvodní stránku.
+
+Po výpadku napájení počítač znovu zapněte a zopakujte své volby. Pokud se
+už začal vytvářet účet, použijte stejné uživatelské jméno. Nainstalované sady
+softwaru zůstanou v systému. Pokud se zobrazí přihlašovací obrazovka, přihlaste
+se vytvořeným účtem.
+
+<UpstreamSource path="docs/first-boot.md" />

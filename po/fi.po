@@ -16,6 +16,9 @@ msgid ""
 "(splash off, console-only runlevel), so a board can be switched to one of them without\n"
 "touching the default."
 msgstr ""
+"\n"
+"(splash off, vain konsoleille tarkoitettu käyttötaso), joten levy voidaan vaihtaa yhteen niistä ilman\n"
+"oletusasetuksen koskemista."
 
 msgid ""
 "\n"
@@ -30,41 +33,57 @@ msgid ""
 "\n"
 "account with password-authenticated "
 msgstr ""
+"\n"
+"tili salasanalla vahvistetulla tunnistautumisella "
 
 msgid ""
 "\n"
 "and "
 msgstr ""
+"\n"
+"ja "
 
 msgid ""
 "\n"
 "and is a setting in "
 msgstr ""
+"\n"
+"ja on asetus "
 
 msgid ""
 "\n"
 "and rebuilding the initramfs restores early loading for the new driver."
 msgstr ""
+"\n"
+"Ja initramfsin uudelleenrakentaminen palauttaa uuden ajurin varhaislatauksen."
 
 msgid ""
 "\n"
 "and the recipe that builds it is "
 msgstr ""
+"\n"
+"ja resepti, joka rakentaa sen, on "
 
 msgid ""
 "\n"
 "checks package availability against the live indexes."
 msgstr ""
+"\n"
+"tarkistaa paketin saatavuuden reaaliaikaisiin indekseihin nähden."
 
 msgid ""
 "\n"
 "collection except the Snapdragon-only "
 msgstr ""
+"\n"
+"kokoelma lukuun ottamatta ainoastaan Snapdragonia "
 
 msgid ""
 "\n"
 "for anything wrong or missing on these pages, and\n"
 msgstr ""
+"\n"
+"mitä tahansa väärää tai puuttuvaa näillä sivuilla, ja\n"
 
 msgid ""
 "\n"
@@ -78,69 +97,98 @@ msgid ""
 "\n"
 "is given "
 msgstr ""
+"\n"
+"annetaan "
 
 msgid ""
 "\n"
 "is the desktop's user-preference directory:"
 msgstr ""
+"\n"
+"on työpöydän käyttäjämieltymysten hakemisto:"
 
 msgid ""
 "\n"
 "launches the selection. "
 msgstr ""
+"\n"
+"käynnistää valinnan. "
 
 msgid ""
 "\n"
 "module — another reason the dependency index is regenerated."
 msgstr ""
+"\n"
+"moduuli – toinen syy, miksi riippuvuusindeksi regeneroidaan."
 
 msgid ""
 "\n"
 "on the client within 60 seconds."
 msgstr ""
+"\n"
+"asiakkaaseen 60 sekunnin kuluessa."
 
 msgid ""
 "\n"
 "on the mount line, with the matching feature bits in the superblock — the build checks that\n"
 "the formatter really set them)."
 msgstr ""
+"\n"
+"mount-reiällä, kun vastaavat feature-bittit ovat superblokissa – build tarkistaa, että\n"
+"formatter on todella asettanut ne)."
 
 msgid ""
 "\n"
 "opens the selection. "
 msgstr ""
+"\n"
+"avaa valinnan. "
 
 msgid ""
 "\n"
 "or "
 msgstr ""
+"\n"
+"tai "
 
 msgid ""
 "\n"
 "package and is enabled in the "
 msgstr ""
+"\n"
+"paketti ja on käytössä "
 
 msgid ""
 "\n"
 "package, which depends on the base "
 msgstr ""
+"\n"
+"paketti, joka riippuu perustasta "
 
 msgid ""
 "\n"
 "package). Import a client configuration in Settings → Network → VPN to create a tunnel, then\n"
 "connect, disconnect or remove it. Private keys stay in the daemon and are never echoed back."
 msgstr ""
+"\n"
+"paketti). Importoi asiakaskonfiguraation Asetukset → Verkko → VPN -välilehdeltä tunnelin luomiseksi, minkä jälkeen\n"
+"liitä, irrota tai poista se. Yksityiset avaimet pysyvät deemonissa eivätkä ne koskaan palauteta takaisin."
 
 msgid ""
 "\n"
 "provides copyable system information and tolerates unavailable hardware data."
 msgstr ""
+"\n"
+"tarjoaa kopioitavaa järjestelmätietoa ja sietää saatavilla olemattomia laitteistotietoja."
 
 msgid ""
 "\n"
 "replaces the BusyBox login applet. A fresh local TTY login therefore gets an elogind\n"
 "session and "
 msgstr ""
+"\n"
+"korvaa BusyBoxin kirjautumisappletin. Uusi paikallinen TTY-kirjautuminen saa siten elogind\n"
+"-sessioon ja "
 
 msgid ""
 "\n"
@@ -151,27 +199,38 @@ msgid ""
 "\n"
 "selects it again. No GNOME desktop or settings daemon is needed."
 msgstr ""
+"\n"
+"valitsee sen uudelleen. Ei tarvita GNOME-tietokonetyöpöytää eikä asetusten deemonia."
 
 msgid ""
 "\n"
 "subpackage to appear in that inventory with the same checksum as the published APK. The\n"
 "exception is the device-only set in "
 msgstr ""
+"\n"
+"aliryhmä, joka tulee näkyviin siihen inventaarioon samalla checksumilla kuin julkaistussa APK:ssa. \n"
+"poikkeus on laitteeseen rajoittuva asetus "
 
 msgid ""
 "\n"
 "support"
 msgstr ""
+"\n"
+"tuki"
 
 msgid ""
 "\n"
 "the image writes "
 msgstr ""
+"\n"
+"kuva kirjoittaa "
 
 msgid ""
 "\n"
 "to skip enabling it. Check "
 msgstr ""
+"\n"
+"ohita sen käyttöön ottaminen. Tarkista "
 
 msgid ""
 "\n"
@@ -181,6 +240,12 @@ msgid ""
 "control and data streams excluding signatures; publication requires that report to match the\n"
 "exact native package set being published."
 msgstr ""
+"\n"
+"kunnes kaksi puhtaata buildiä identtisillä ratkaistuilla paketeilla on verrattu. Puhtaan buildin\n"
+"vertailut kattavat allekirjoittamattomat APK:n hallintapaketit ja datapaketit, eivät kokonaisia ISO-levyjä. Natiiviset CI-tehtävät\n"
+"rakentavat jokaisen lähteen uudelleen uudella kääntäjän kohdaskansion kanssa ja vertaavat jokaisen räätälöidyn APK:n\n"
+"hallinta- ja datavirtoja ilman allekirjoituksia; julkaistavaksi hyväksymiseksi raportin on vastattava\n"
+"tarkalleen julkaistavaa natiivipakettisarjaa."
 
 msgid ""
 "\n"
@@ -199,6 +264,8 @@ msgid ""
 " —\n"
 "its default-branch restrictions otherwise reject tag builds."
 msgstr ""
+" —\n"
+"Sen oletushaaran rajoitukset hylkäävät muuten tag-kokoonpanot."
 
 msgid ""
 " — a compressed cache in front of a compressed device would compress\n"
@@ -206,43 +273,61 @@ msgid ""
 "It reserves at least 2 GiB or 15% of the filesystem, whichever is larger.\n"
 "MMC, USB and removable roots use zram alone unless "
 msgstr ""
+" — pakattu välimuisti pakatun laitteen edessä pakottaisi\n"
+"saman sivun kahdesti. Yli 4 GiB:n kohdalla palvelu voi lisätä levyvaihdon prioriteetilla 10 taustalla.\n"
+"Se varaa vähintään 2 GiB tai 15% of-tiedostojärjestelmästä, sen mukaan kumpi on suurempi.\n"
+"MMC-, USB- ja irrotettavat juurit käyttävät vain zramia, ellei "
 
 msgid ""
 " — a single-window compositor used only for the\n"
 "login screen, not for the desktop. Signing in runs "
 msgstr ""
+" — yksiosainen ikkunakompositori, jota käytetään vain \n"
+"kirjautumisnäytöllä, ei työpöydällä. Kirjautuminen suoritetaan "
 
 msgid " — Alpine's collection minus the Snapdragon-only\n"
-msgstr ""
+msgstr " — Alpine'n kokoelma ilman vain Snapdragonia\n"
 
 msgid " — and Alpine's "
-msgstr ""
+msgstr " — ja Alpine'n "
 
 msgid ""
 " — apply exact advertised refresh modes, scaling, rotation and arrangement; leave\n"
 "a change unconfirmed to check the 15-second rollback; unplug and reconnect to confirm a usable\n"
 "display recovers and the saved layout returns."
 msgstr ""
+" — sovella tarkasti mainostetut päivitystavat, skaalauksen, kääntämisen ja järjestelyn; jätä\n"
+"muutos vahvistamatta 15 sekunnin peruutuksen tarkistamiseksi; irrota pistorasiasta ja liitä uudelleen varmistaaksesi, että käytettävä\n"
+"näyttö palautuu ja tallennettu asettelu palaa."
 
 msgid " — as well as on any filesystem it cannot identify from\n"
 msgstr ""
+" — sekä minkä tahansa tiedostojärjestelmän osalta, jonka se ei pysty "
+"tunnistamaan\n"
 
 msgid ""
 " — because on a large-RAM machine the percentage defaults let hundreds of\n"
 "megabytes of dirty pages accumulate, and one flush then blocks a desktop session on a hard drive.\n"
 "It sets "
 msgstr ""
+" — koska suuren RAM-määrän koneella oletusprosentit voivat antaa sadoille\n"
+"megatavulle likaisia sivuja kertyä, ja yksi puhdistus estää silloin tietokoneen työpöytäsession kiintolevyllä.\n"
+"Se asettaa "
 
 msgid " — boot a live image and get online in a few minutes."
-msgstr ""
+msgstr " — käynnistä elävä kuva ja ole verkossa muutamassa minuutissa."
 
 msgid " — check the OpenGL ES renderer in Settings and test login and logout."
 msgstr ""
+" — tarkista OpenGL ES-renderöintiyksikkö Asetuksista ja testaa kirjautumista"
+" sekä kirjautumisen purkamista."
 
 msgid ""
 " — ConnMan's own SNTP client\n"
 "keeps the clock."
 msgstr ""
+" — ConnManin oma SNTP-asiakas\n"
+"pitää kellon ajan oikeana."
 
 msgid ""
 " — dependency validation, locked Cargo fetch, frozen release build and "
@@ -250,6 +335,11 @@ msgid ""
 "including after a failure. This avoids target setuid helpers, which cannot "
 "elevate under QEMU user emulation."
 msgstr ""
+" — riippuvuuksien validointi, lukittu Cargo-haku, jäädytetty release-"
+"kokoonpano ja -testit, kehityskirjoitus. Root poistaa sen jälkeen "
+"väliaikaiset riippuvuudet, mukaan lukien epäonnistumisen jälkeen. Tämä "
+"välttää target-setuid-apuvälineet, joita ei voida nostaa oikeuksia QEMU:n "
+"käyttäjäemulaation alla."
 
 msgid ""
 " — each in the\n"
@@ -259,7 +349,7 @@ msgid ""
 msgstr ""
 
 msgid " — how the images are built."
-msgstr ""
+msgstr " – miten kuvat rakennetaan."
 
 msgid ""
 " — its own flavours for x86_64, aarch64 and every board\n"
@@ -271,14 +361,19 @@ msgid ""
 "commands. Alpine 3.25 ships TLP 1.11.0; Balanced is the default. The selection persists\n"
 "across reboots and charger changes through "
 msgstr ""
+" — kartoita TLP:n profiili\n"
+"komentoihin. Alpine 3.25 toimittaa TLP 1.11.0; Balanced on oletusarvo. Valinta säilyy\n"
+"uudelleenkäynnistyksistä ja laturinvaihdoksista huolimatta kautta "
 
 msgid " — not paths, not base64 — as the "
-msgstr ""
+msgstr " — ei polkuja, ei base64 — kuten "
 
 msgid ""
 " — nothing is\n"
 "written to your disk until you run the installer."
 msgstr ""
+" — mitään ei\n"
+"kirjoiteta levyillesi ennen kuin käynnistät asentajan."
 
 msgid ""
 " — on the\n"
@@ -292,12 +387,14 @@ msgid ""
 " — or it will not appear in the\n"
 "navigation."
 msgstr ""
+" — tai se ei näy\n"
+"navigaatiossa."
 
 msgid " — put UFLinux on a disk."
-msgstr ""
+msgstr " — aseta UFLinux levylle."
 
 msgid " — Raspberry Pi, Qualcomm and RISC-V boards."
-msgstr ""
+msgstr " — Raspberry Pi-, Qualcomm- ja RISC-V-kortit."
 
 msgid ""
 " — record the desktop on a board whose encoder is the Qualcomm Iris/Venus\n"
@@ -307,27 +404,35 @@ msgid ""
 msgstr ""
 
 msgid " — sandboxed applications, in that order."
-msgstr ""
+msgstr " – sandboxoidut sovellukset, tässä järjestyksessä."
 
 msgid ""
 " — switch all three TLP modes and reboot to check the selected default; test charger\n"
 "transitions and each physical power-button action on AC and battery; check inhibitors,\n"
 "suspend, resume, and networking and audio after resume."
 msgstr ""
+" — Kytke kaikki kolme TLP-tilaa päälle ja käynnistä tietokone uudelleen valitun oletusasetuksen tarkistamiseksi; testaa laturin\n"
+"siirtymiä sekä jokaista fyysistä virtapainikkeen toimintaa vaihtovirrassa ja akulla; tarkista estimet,\n"
+"keskeytä, jatka sekä verkkoyhteys ja ääni jatkamisen jälkeen."
 
 msgid ""
 " — test the internal backlight in Settings and the flyout, then with a hardware\n"
 "key; test monitor-specific DDC/CI, disconnect during a request and reconnect. Physical\n"
 "monitor-button changes need a rescan."
 msgstr ""
+" — Testaa sisäinen taustavalo Asetuksissa ja flyoutissa, sitten laitteistopainikkeella\n"
+"; testaa näyttökohtainen DDC/CI, irrota pyynnön aikana ja liitä uudelleen. Fyysisten\n"
+"näyttöpainikkeiden muutokset vaativat uudelleen skannauksen."
 
 msgid ""
 " — the 163 MiB of Snapdragon board blobs no PC needs. Qualcomm M.2\n"
 "Wi-Fi and Bluetooth still work: their firmware is in the "
 msgstr ""
+" — 163 MiB Snapdragon-kortin blobpeja, joita mikään tietokone ei tarvitse. Qualcomm M.2\n"
+"Wi-Fi ja Bluetooth toimivat edelleen: niiden firmware on "
 
 msgid " — the applications this project builds and signs."
-msgstr ""
+msgstr " — sovellukset, jotka tämä hanke rakentaa ja allekirjoittaa."
 
 msgid ""
 " — the desktop stack is built and tested against one branch, and\n"
@@ -336,20 +441,24 @@ msgid ""
 msgstr ""
 
 msgid " — the distribution underneath."
-msgstr ""
+msgstr " – jakautuma alapuolella."
 
 msgid ""
 " — the only\n"
 "Plymouth plugin that reads "
 msgstr ""
+" — ainoa\n"
+"Plymouth-laajennus, joka lukee "
 
 msgid " — the repository the desktop itself comes from."
-msgstr ""
+msgstr " – arkisto, josta työpöytä itse tulee."
 
 msgid ""
 " — the root filesystem of the\n"
 "board images and of "
 msgstr ""
+" —\n"
+"-levykuvien juuritiedostojärjestelmä ja "
 
 msgid " — the same account every device image ships — and use "
 msgstr ""
@@ -365,64 +474,76 @@ msgid ""
 msgstr ""
 
 msgid " — verify that the control is unavailable."
-msgstr ""
+msgstr " – varmista, että ohjaus ei ole käytettävissä."
 
 msgid ""
 " — verify with the panel's refresh indicator or a moving test pattern. Protocol support\n"
 "alone is not a physical VRR pass."
 msgstr ""
+" — Tarkista paneelin päivittämisindikaattorilla tai liikkuvalla testikuvioilla. Pelkkä protokollatuki\n"
+" ei ole fyysinen VRR-testin läpäisy."
 
 msgid " — what the session is made of."
-msgstr ""
+msgstr " – mistä sessio koostuu."
 
 msgid ""
 " — with both visible, apk refuses to select any package set that\n"
 "pulls in a kernel. So the file is unpacked at its package path and becomes ordinary rootfs\n"
 "content, with no Nura entry in the installed database."
 msgstr ""
+" — kun molemmat ovat näkyvissä, apk kieltäytyy valitsemasta mitään pakettisettiä, joka\n"
+"vetää mukaan ytimen. Niinpä tiedosto purkaa paketin polkullaan ja tulee tavallisesta rootfs\n"
+"sisällöstä, ilman Nura-merkintää asennetussa tietokannassa."
 
 msgid ""
 " (4 GiB by default) the service sets up zram only, at priority 100,\n"
 "and leaves zswap "
 msgstr ""
+" (4 GiB oletuksena) palvelu asentaa vain zramin, prioriteetilla 100,\n"
+"ja jättää zswapin "
 
 msgid ""
 " (account-site\n"
 "repositories are handled automatically), and an "
 msgstr ""
+" (tili-sivuston\n"
+"repositoriot käsitellään automaattisesti), ja yksi "
 
 msgid " (default "
-msgstr ""
+msgstr " (oletus "
 
 msgid " (or "
-msgstr ""
+msgstr " (tai "
 
 msgid " (RDP) ships in the image too, but "
-msgstr ""
+msgstr " (RDP) alukset kuvassa myös, mutta "
 
 msgid " (released)"
-msgstr ""
+msgstr " (julkaistu)"
 
 msgid " (verbose logging, splash off) and "
-msgstr ""
+msgstr " (yksityiskohtainen lokitus, splash off) ja "
 
 msgid " + Pila with UFLinux configuration"
-msgstr ""
+msgstr " + Pila UFLinux-kokoonpanolla"
 
 msgid " 1,370,184 B, "
-msgstr ""
+msgstr " 1 370 184 B, "
 
 msgid " 735,328 B,\n"
-msgstr ""
+msgstr " 735 328 B,\n"
 
 msgid ""
 " 775,912 B, Ironbar 6,703,128 B.\n"
 "Those artifacts shipped Ironbar as their taskbar; the current tree replaces it with the\n"
 "in-repo "
 msgstr ""
+" 775,912 B, Ironbar 6,703,128 B.\n"
+"Nämä artefaktit lähettivät Ironbarin tehtäväpalkakseen; nykyinen puu korvaa sen\n"
+"repositoriossa "
 
 msgid " 989,176 B, "
-msgstr ""
+msgstr " 989 176 B, "
 
 msgid ""
 " a release\n"
@@ -431,57 +552,73 @@ msgid ""
 msgstr ""
 
 msgid " accepts "
-msgstr ""
+msgstr " hyväksyy "
 
 msgid " account can run "
-msgstr ""
+msgstr " tili voi toimia "
 
 msgid " account has passwordless local "
-msgstr ""
+msgstr " tilillä on salasanattomasti paikallinen "
 
 msgid ""
 " account with\n"
 "password-authenticated "
 msgstr ""
+" tili, jossa\n"
+"salasanalla vahvistettu tunnistautuminen "
 
 msgid " account with password-authenticated "
-msgstr ""
+msgstr " tili, jossa on salasanalla vahvistettu tunnistautuminen "
 
 msgid " account;"
-msgstr ""
+msgstr " tili;"
 
 msgid ""
 " action. Scanner discovery runs against a\n"
 "mirror of "
 msgstr ""
+" toiminto. Skannerin löytäminen suoritetaan \n"
+"peilin varassa "
 
 msgid ""
 " Actions secrets. Anything that is not an EC P-256 or P-384 key — an\n"
 "uploaded RSA pair, for example — is rejected rather than silently accepted. See\n"
 msgstr ""
+" Salaiset toimet. Kaikki, mikä ei ole EC P-256- tai P-384-avain – esimerkiksi\n"
+"lataettu RSA-pari – hylätään sen sijaan, että se hyväksyttäisiin hiljaa. Katso\n"
 
 msgid ""
 " Actions variable\n"
 "overrides either default."
 msgstr ""
+" Actions-muuttuja\n"
+"korvaa kumpi tahansa oletusarvon."
 
 msgid " affected packages rather than merely re-signing unknown binaries."
 msgstr ""
+" vaikutettuja paketteja eikä pelkästään tuntemattomien binääritiedostojen "
+"uudelleenallekirjoittamista."
 
 msgid ""
 " after changing local package assets, inspect the\n"
 "diff, run "
 msgstr ""
+" Kun paikalliset pakettiresurssit on muutettu, tarkista \n"
+"diff, käynnistä "
 
 msgid ""
 " after the storage devices have been located and\n"
 "before the root is mounted: "
 msgstr ""
+" kun tallennuslaitteet on paikallistettu ja\n"
+"ennen juuren kiinnittämistä: "
 
 msgid ""
 " against a\n"
 "fake "
 msgstr ""
+" vastaan\n"
+"väärennös "
 
 msgid ""
 " allow administrative commands with its password. To change it after\n"
@@ -492,17 +629,24 @@ msgid ""
 " alone does not supply a missing driver, so onboard Wi-Fi should be assumed unsupported;\n"
 "the board's own kernel flavour has not been re-checked for it. Use an external adapter."
 msgstr ""
+" yksinään ei tarjoa puuttuvaa ohjainta, joten laitteessa olevan Wi-Fi katsotaan siten olevan tukematon;\n"
+"laitteen oma kernel-flavori ei ole tarkistettu uudelleen sen osalta. Käytä ulkoista adapteria."
 
 msgid ""
 " already contain an installed system and are written\n"
 "to the whole drive."
 msgstr ""
+" sisältävät jo asennetun järjestelmän ja kirjoitetaan\n"
+"koko asemaan."
 
 msgid ""
 " also starts or stops the listeners — that is\n"
 "what the Settings switch promises — while any other field is adopted without disturbing a\n"
 "running service."
 msgstr ""
+" myös käynnistää tai pysäyttää kuuntelijat – se\n"
+"on se, mitä Asetukset-painike lupaa – kun taas mikä tahansa muu kenttä otetaan käyttöön häiritsemättä\n"
+"käynnissä olevaa palvelua."
 
 msgid ""
 " also toggle it. It uses Papirus-Dark icons and your selected GTK theme."
@@ -512,6 +656,8 @@ msgid ""
 " always need root, because they move both halves of\n"
 "the master switch — the default runlevel and the "
 msgstr ""
+" tarvitsee aina oikeudet, koska ne liikuttavat molempia puolia\n"
+"pääkytkimestä — oletuskäyttötaso ja "
 
 msgid ""
 " An installed machine draws no menu at all: the firmware's own picture\n"
@@ -526,33 +672,41 @@ msgid ""
 msgstr ""
 
 msgid " and\n"
-msgstr ""
+msgstr " ja\n"
 
 msgid ""
 " and\n"
 "check that it reports "
 msgstr ""
+" ja\n"
+"tarkista, että se raportoi "
 
 msgid ""
 " and\n"
 "therefore boot Alpine's kernel. Device images always carry their board's flavour."
 msgstr ""
+" ja\n"
+"siis käynnistä Alpine'n ydin. Laitekuvat sisältävät aina omansa laitteen erityispiirteet."
 
 msgid " and "
-msgstr ""
+msgstr " ja "
 
 msgid ""
 " and a discovery section for devices that have not been configured yet. The\n"
 "scanner section lists detected scanners with an "
 msgstr ""
+" ja löytöosio laitteille, joita ei ole vielä konfiguroitu. \n"
+"Skanneriosio luettelee havaitut skannerit, joissa on "
 
 msgid ""
 " and a fake sysfs: a small board with a weak CPU gets LZ4 zram only, a large board\n"
 "gets Zstandard zram plus a swapfile plus zswap, an F2FS root gets a "
 msgstr ""
+" ja väärennetyt sysfs:t: pieni kortti heikkolla CPU:lla saa vain LZ4 zramin, suuri kortti\n"
+"saaa Zstandard zramin lisäksi swapfilen ja zswapin, F2FS root saa "
 
 msgid " and a fresh "
-msgstr ""
+msgstr " ja tuore "
 
 msgid ""
 " and accepts\n"
@@ -564,26 +718,30 @@ msgid " and Alpine's\n"
 msgstr ""
 
 msgid " and an example update URL."
-msgstr ""
+msgstr " ja esimerkkipäivitys-URL."
 
 msgid " and are compiled into "
-msgstr ""
+msgstr " ja kootaan "
 
 msgid " and BFQ available on every queue."
-msgstr ""
+msgstr " ja BFQ saatavilla jokaisessa jonossa."
 
 msgid ""
 " and cannot create missing directories on a read-only filesystem, and\n"
 "without them OpenRC loses its device nodes and kernel interfaces."
 msgstr ""
+" eikä voi luoda puuttuvia hakemistoja vain lukukelpoiselle tiedostojärjestelmälle, ja\n"
+"ilman niitä OpenRC menettää laitteen solmut ja ytimen rajapinnat."
 
 msgid " and enables MTU probing, and it deliberately does\n"
-msgstr ""
+msgstr " ja mahdollistaa MTU-tutkinnan, ja se tekee tarkoituksellisesti\n"
 
 msgid ""
 " and frozen workspace tests. The build calculates the\n"
 "local source checksum; update the Settings version with "
 msgstr ""
+" ja jäädytetyt työtilatestit. Build laskee\n"
+"lokalin lähtekoodin tarkistussumman; päivitä Asetukset-versio seuraavasti "
 
 msgid ""
 " and hostapd tests for WPA2 personal, WPA3 SAE, hidden networks,\n"
@@ -595,9 +753,11 @@ msgid ""
 " and is published beside the\n"
 "release as "
 msgstr ""
+" ja julkaistaan \n"
+"-julkaisun rinnalla seuraavasti "
 
 msgid " and is signed by its own "
-msgstr ""
+msgstr " ja on allekirjoitettu omalla "
 
 msgid ""
 " and is written into the generated boot entries, so\n"
@@ -607,7 +767,7 @@ msgid ""
 msgstr ""
 
 msgid " and manual dispatch build development images "
-msgstr ""
+msgstr " ja manuaalisen lähetyksen rakennuskehityskuvat "
 
 msgid " and mount the boot filesystem separately at "
 msgstr ""
@@ -616,33 +776,47 @@ msgid ""
 " and never receive release\n"
 "keys."
 msgstr ""
+" eivätkä koskaan saa vapautus\n"
+"avaimia."
 
 msgid ""
 " and no\n"
 "NetworkManager in the desktop dependency set, and no separate resolver manager — do not\n"
 "enable "
 msgstr ""
+" eikä\n"
+"NetworkManager-tietokoneen työpöydän riippuvuuksien joukossa, eikä erillistä resolvaattorinhallintaa — älä\n"
+"aktivoi "
 
 msgid ""
 " and no resident policy script. TLP's OpenRC startup\n"
 "and udev hooks apply the chosen policy."
 msgstr ""
+" ja ei asukaspoliittista skriptiä. TLP:n OpenRC-käynnistys\n"
+" ja udev-hookit soveltavat valitun politiikan."
 
 msgid ""
 " and pass both microcode images to the boot\n"
 "entries, so the CPU microcode is loaded before the kernel starts on either firmware."
 msgstr ""
+" ja välitä molemmat mikrokoodikuvat boot\n"
+"-kirjauksiin, jotta CPU:n mikrokoodi ladataan ennen kuin ydin käynnistyy kummassakin firmwaressa."
 
 msgid ""
 " and published as GitHub\n"
 "Release assets — "
 msgstr ""
+" ja julkaistu GitHub\n"
+"Release-ressursseina — "
 
 msgid ""
 " and published with its\n"
 "releases; this build downloads the signed packages for the flavours it needs, checks each\n"
 "asset against the digest GitHub publishes, and stages them as a per-architecture index. Set\n"
 msgstr ""
+" ja julkaistu sen\n"
+"julkaisujen mukana; tämä build lataa allekirjoitetut paketit tarvitsemillean flavor-eille, tarkistaa kunkin\n"
+"assetin GitHubin julkaisemaan digestiin nähden ja asettaa ne arkitehtuurikohtaisena indeksinä. Aseta\n"
 
 msgid ""
 " and pushed to the running broker, so applying\n"
@@ -655,20 +829,25 @@ msgid ""
 "exist when the initramfs mounts the root read-only: Alpine moves its runtime mounts there\n"
 "before "
 msgstr ""
+" ja luo ne hakemistot tyhjiksi tilassa 0755. Niiden on\n"
+"olettava olemassa, kun initramfs kiinnittää juuren vain lukukelvollisena: Alpine siirtää käyttöaikaiset kiinnityksensä sinne\n"
+"ennen "
 
 msgid ""
 " and selected device nodes but not host sysfs — it is a build environment, not a\n"
 "security boundary for hostile source."
 msgstr ""
+" ja valitut laiteknotit mutta ei hostin sysfsiä — se on kokoiluympäristö, ei\n"
+"turvavyöhyke vihamieliselle lähteelle."
 
 msgid " and sign in to a UFLinux account in ReGreet."
-msgstr ""
+msgstr " ja kirjaudu UFLinux-tiliin ReGreetissä."
 
 msgid " and the board's "
-msgstr ""
+msgstr " ja hallituksen "
 
 msgid " and the profile writes them into the initramfs."
-msgstr ""
+msgstr " ja profiili kirjoittaa ne initramfsiin."
 
 msgid " and the release build records for details."
 msgstr ""
@@ -678,6 +857,9 @@ msgid ""
 "Type the confirmation phrase containing the root filesystem UUID, then set and repeat\n"
 "a password of at least eight characters. The live "
 msgstr ""
+" ja suorita sitten komento uudelleen ilman sitä lipua.\n"
+"Kirjoita vahvistuslause, joka sisältää juuritiedostojärjestelmän UUID, aseta ja toista\n"
+"sitten vähintään kahdeksan merkin salasana. Live "
 
 msgid ""
 " and therefore through polkit. Full details are\n"
@@ -688,55 +870,70 @@ msgid ""
 " and uploads images, checksums and attestations to\n"
 "the already-published release. Because it runs last and is marked "
 msgstr ""
+" ja lataa kuvat, tarkistussummat ja todistukset\n"
+"jo julkaistuun versioon. Koska se suoritetaan viimeisenä ja on merkitty "
 
 msgid ""
 " and written into\n"
 "the generated boot entries when you change it, so applying it needs administrator authorization\n"
 "and "
 msgstr ""
+" ja kirjoitetaan\n"
+"luotuihin käynnistysmerkintöihin, kun muutat sitä, joten sen soveltaminen edellyttää hallintajärjestelmän käyttäjän valtuutusta\n"
+"ja "
 
 msgid " and, when available, "
 msgstr ""
 
 msgid " appears beside Network."
-msgstr ""
+msgstr " näkyy Verkon vieressä."
 
 msgid ""
 " are in no\n"
 "runlevel and the Document Scanner stays hidden until the toggle in\n"
 msgstr ""
+" eivät ole missään\n"
+"runtasolla, ja Asiakirjaskanneri pysyy piilossa, kunnes kytkin\n"
 
 msgid ""
 " are in no runlevel, and the Document\n"
 "Scanner is hidden. Nothing listens on a port and no scheduler runs until you say so."
 msgstr ""
+" eivät ole missään runlevelissa, ja Document\n"
+"Scanner on piilotettu. Mikään ei kuuntele porttia, eikä mikään ajojärjestelmä käy ennen kuin sinä niin sanot."
 
 msgid " are in the image, "
-msgstr ""
+msgstr " ovat kuvassa, "
 
 msgid ""
 " are on\n"
 "the same list, carried as Zstandard-compressed files. Without them the kernel can report\n"
 msgstr ""
+" ovat\n"
+"samassa luettelossa, kuljetettuina Zstandard-pakattuina tiedostoina. Ilman niitä ydin voi raportoida\n"
 
 msgid " as a separate process."
-msgstr ""
+msgstr " erillisenä prosessina."
 
 msgid " as its Wi-Fi backend. There is no\n"
-msgstr ""
+msgstr " sen Wi-Fi taustajärjestelmänä. Ei ole\n"
 
 msgid ""
 " as of 17 November 2026. It appears on the\n"
 "taskbar's Start button and, rendered at its native size, as the\n"
 msgstr ""
+" 17. marraskuuta 2026 alkaen. Se näkyy \n"
+"tehtäväpalkin Aloita-painikkeella ja renderoidussa muodossaan alkuperäisellä koollaan se on\n"
 
 msgid ""
 " as the default branch, enable Actions, and\n"
 "choose "
 msgstr ""
+" oletushaarana, käytä Toiminnot päälle ja\n"
+"valitse "
 
 msgid " as the Pages source."
-msgstr ""
+msgstr " Pages-lähteenä."
 
 msgid ""
 " as the screenshot and screen-recording backend, with a VA-API Mesa\n"
@@ -747,19 +944,25 @@ msgid ""
 " ask a running broker to open or close its listeners and therefore work\n"
 "without root; with no broker answering they fall back to "
 msgstr ""
+" pyytää käynnissä olevaa brokeria avaamaan tai sulkemaan kuuntelijansa ja siten toimimaan\n"
+"ilman root-oikeuksia; kun mikään broker ei vastaa, siirrytään "
 
 msgid ""
 " asks\n"
 "for lz4 — adds "
 msgstr ""
+" pyytää\n"
+"lz4 — lisää "
 
 msgid ""
 " at\n"
 "115200 8n1) in addition to "
 msgstr ""
+" at\n"
+"115200 8n1) lisäksi "
 
 msgid " at "
-msgstr ""
+msgstr " olla "
 
 msgid ""
 " at boot. TLP then sets both writeback\n"
@@ -770,19 +973,25 @@ msgid ""
 " at each root handoff so the daemon\n"
 "survives "
 msgstr ""
+" jokaisessa juurisiirrossa, jotta deemon\n"
+"elää jatkossakin "
 
 msgid ""
 " at the head of\n"
 "the partition and "
 msgstr ""
+" jaon\n"
+"alkupäässä ja "
 
 msgid " automatically uses "
-msgstr ""
+msgstr " käyttää automaattisesti "
 
 msgid ""
 " backend was detected\n"
 "and can re-run that probe."
 msgstr ""
+" back-end havaittiin\n"
+", ja se voi suorittaa sen testin uudelleen."
 
 msgid ""
 " because it is built for the\n"
@@ -795,7 +1004,7 @@ msgid ""
 msgstr ""
 
 msgid " before checking it."
-msgstr ""
+msgstr " ennen sen tarkistamista."
 
 msgid " before first boot; log in as "
 msgstr ""
@@ -804,11 +1013,15 @@ msgid ""
 " before kernel options are read, starts the splash as soon as boot-driver module\n"
 "probes finish — right after "
 msgstr ""
+" ennen kuin ydinkohtaiset vaihtoehdot luetaan, käynnistää splashin heti, kun boot-driver-moduulin\n"
+"tutkimukset valmistuvat — heti sen jälkeen "
 
 msgid ""
 " before the root filesystem mounts — without it the I2C bus\n"
 "feeding the HDMI bridge never appears. Boards list such files in "
 msgstr ""
+" ennen juuritiedostojärjestelmän kiinnittämistä — ilman sitä HDMI-sillalle syöttävä I2C-bussi\n"
+" ei koskaan näy. Laatat luettelevat tällaiset tiedostot "
 
 msgid ""
 " before the root mounts, and rendering\n"
@@ -817,20 +1030,27 @@ msgid ""
 "initramfs was inspected and all four early firmware files were present and intact, but\n"
 "that is archive-level evidence, not a board test."
 msgstr ""
+" ennen juuren asennusta, ja rendering\n"
+"startup voi epäonnistua vaikka tekstikonsoli toimii. Se poistaa tunnetun epäonnistumisen;\n"
+"nopeutettu graafinen sessio tarvitsee silti laitteistotarkistuksen. Rekonstruoitu\n"
+"initramfs tarkastettiin, ja kaikki neljä varhaista firmware-tiedostoa olivat läsnä ja ehjiä, mutta\n"
+"se on arkistotasoinen näyttö, ei kortin testi."
 
 msgid " BitTorrent client"
-msgstr ""
+msgstr " BitTorrent-asiakas"
 
 msgid " boots "
-msgstr ""
+msgstr " käynnistyy "
 
 msgid " boots a GRUB "
-msgstr ""
+msgstr " käynnistää GRUBin "
 
 msgid ""
 " branches, and\n"
 "UFLinux's smaller "
 msgstr ""
+" haarat, ja\n"
+"UFLinux'n pienempi "
 
 msgid ""
 " branches, plus a\n"
@@ -838,19 +1058,22 @@ msgid ""
 msgstr ""
 
 msgid " but disables "
-msgstr ""
+msgstr " mutta estää "
 
 msgid " but not "
-msgstr ""
+msgstr " mutta ei "
 
 msgid " button."
-msgstr ""
+msgstr " painiketta."
 
 msgid ""
 " buttons control the scheduler without changing the\n"
 "boot-time setting, and the headline states the truth in words: printing is off and no port is\n"
 "open, printing is enabled at boot but not running now, or printing is on with "
 msgstr ""
+" Napit ohjaavat ajoitinta ilman, että\n"
+"käynnistysaikaisen asetuksen muutetaan, ja otsikko sanoo totuuden sanoin: tulostus on pois päältä eikä yhtään porttia ole\n"
+"avoinna, tulostus on käytössä käynnistyessä mutta ei ole nyt käynnissä, tai tulostus on päällä ja "
 
 msgid ""
 " buttons with symbolic icons that\n"
@@ -859,33 +1082,44 @@ msgid ""
 "clock opens a calendar with a notification centre. StatusNotifier icons from background\n"
 "apps sit behind a single chevron so they cannot push the clock off a narrow panel."
 msgstr ""
+" painikkeet symbolisilla kuvakkeilla, jotka\n"
+"seuraavat yhteyden tilaa, lähdön äänenvoimakkuutta ja akkua. Työpöytäkoneet näyttävät pultin akun sijaan\n"
+". Painikkeita voidaan kiinnittää paikalleen, järjestää uudelleen vetämällä ja esikatsella hiiren ohi liikutettaessa;\n"
+"kello avaa kalenterin ilmoituskeskuksineen. Taustalla olevien\n"
+"sovellusten StatusNotifier-kuvakkeet sijaitsevat yhden nuolen takana, joten ne eivät voi työntää kelloa kapealta paneelilta pois."
 
 msgid " by browsing."
 msgstr ""
 
 msgid " certify wireless association."
-msgstr ""
+msgstr " vahvista langaton assosiaatio."
 
 msgid ""
 " clears\n"
 "the query. Typing leaves the current page and edits intact. Some results require hardware\n"
 "or a running service."
 msgstr ""
+" poistaa\n"
+"kyselyn. Kirjoittaminen jättää nykyisen sivun ennallaan ja muokkaukset muuttumattomiksi. Joissakin tuloksissa tarvitaan laitteisto\n"
+"tai käynnissä oleva palvelu."
 
 msgid " CLI"
-msgstr ""
+msgstr " CLI"
 
 msgid " clock synchronizer — no "
-msgstr ""
+msgstr " kellosynchronisaattori — ei "
 
 msgid ""
 " compares APK control and payload archives with signature streams\n"
 "excluded — it still includes control metadata and timestamps, and matching only the executable\n"
 "is a weaker check."
 msgstr ""
+" vertaa APK-kontrolli- ja payload-arkistoja allekirjoitusvirtoihin\n"
+"poissuljettu — se sisältää edelleen kontrollimetatiedot ja aikaleimat, ja vain suoritettavan tiedoston\n"
+"vastaaminen on heikompi tarkistus."
 
 msgid " compatibility patch against the new source."
-msgstr ""
+msgstr " yhteensopivuuspäivitys uutta lähdettä vastaan."
 
 msgid " compositor with the\n"
 msgstr ""
@@ -894,23 +1128,27 @@ msgid ""
 " compositor, so two people on one machine\n"
 "neither see nor drive each other's desktop."
 msgstr ""
+" kompositori, eli kaksi henkilöä yhdellä koneella\n"
+"eivät näe eivätkä käytä toistensa työpöytää."
 
 msgid " configuration. See\n"
-msgstr ""
+msgstr " konfiguraatio. Katso\n"
 
 msgid ""
 " controls these images and Pila’s Alt+Tab grid.\n"
 "With previews disabled, hover cards keep their titles and Alt+Tab uses the classic list."
 msgstr ""
+" hallitsee näitä kuvia ja Pilan Alt+Tab-ruutukkoa.\n"
+"Kun esikatselut on poistettu käytöstä, hiiren yli viemällä kartat säilyttävät otsikkonsa, ja Alt+Tab käyttää klassista luetteloa."
 
 msgid " core image goes to the whole disk passed with\n"
 msgstr ""
 
 msgid " core image written to the whole disk with "
-msgstr ""
+msgstr " ydinkuva kirjoitetaan koko levylle "
 
 msgid " covering Pi 3, 4 and 5"
-msgstr ""
+msgstr " peittäen Pi 3, 4 ja 5"
 
 msgid ""
 " covers the graphical and command-line installers. You can\n"
@@ -921,6 +1159,8 @@ msgid ""
 " creates the standard folders at login\n"
 "and respects existing configuration."
 msgstr ""
+" luo standardikansiot kirjautumisen yhteydessä\n"
+"ja kunnioittaa olemassa olevaa kokoonpanoa."
 
 msgid ""
 " depend on libadwaita, GNOME Settings, or the GNOME settings\n"
@@ -928,42 +1168,50 @@ msgid ""
 msgstr ""
 
 msgid " describes that digest, not the algorithm. "
-msgstr ""
+msgstr " kuvaa sen digestin, ei algoritmia. "
 
 msgid ""
 " describes the digest rather than the algorithm. The apps repository uses a\n"
 "separate key, "
 msgstr ""
+" kuvailee digestin eikä algoritmia. Sovellusten repositorio käyttää\n"
+"erillistä avainta, "
 
 msgid ""
 " describes the digest, not the\n"
 "algorithm. The apps repository is signed by a separate key, "
 msgstr ""
+" kuvailee digestin, ei\n"
+"algoritmia. Sovellusten repositorio on allekirjoitettu erillisellä avaimella, "
 
 msgid ""
 " detects\n"
 "the running firmware. Use "
 msgstr ""
+" tunnistaa\n"
+"käynnissä olevan firmwaren. Käytä "
 
 msgid ""
 " device groups, and reveals the\n"
 "Document Scanner. Group membership and the scanner shortcut take effect "
 msgstr ""
+" laiteryhmät ja paljastaa \n"
+"Dokumenttiskannerin. Ryhmäkuuluvuus ja skannerin pikakuvake tulevat voimaan "
 
 msgid " device tree."
-msgstr ""
+msgstr " laitetyöpuu."
 
 msgid " disables H.264 entirely. The frame rate is capped by "
-msgstr ""
+msgstr " estää H.264:n kokonaan. Kuvataajuus rajoitetaan "
 
 msgid " DNS record (a "
-msgstr ""
+msgstr " DNS-merkintä (a "
 
 msgid " does the same:"
-msgstr ""
+msgstr " tekee samoin:"
 
 msgid " driver claims — so the board lists them in\n"
-msgstr ""
+msgstr " ajajan väitteet – joten hallitus listaa ne\n"
 
 msgid " driver from "
 msgstr ""
@@ -978,6 +1226,8 @@ msgid ""
 " drop-in prevents double handling;\n"
 "lid policy keeps elogind defaults. Installing another "
 msgstr ""
+" drop-in estää kaksinkertaisen käsittelyn;\n"
+"lid-politiikka säilyttää elogindin oletusarvot. Asentaminen toinen "
 
 msgid ""
 " edges against Alpine's own sysinit and\n"
@@ -988,6 +1238,8 @@ msgid ""
 " EFI driver comes from Nura, the postmarketOS\n"
 "distribution, and is "
 msgstr ""
+" EFI-driverti tulee Nuralta, postmarketOS\n"
+"-jakelusta, ja on "
 
 msgid ""
 " EFI driver: an\n"
@@ -998,28 +1250,34 @@ msgid ""
 msgstr ""
 
 msgid " elsewhere — "
-msgstr ""
+msgstr " muualla — "
 
 msgid ""
 " enabled build all four\n"
 "architectures. Publication requires a push of a valid version tag."
 msgstr ""
+" mahdollisti kaikkien neljän\n"
+"arkkitehtuurin rakentamisen. Julkaiseminen edellyttää pätevän versionmerkin pushausta."
 
 msgid ""
 " enabled. Up to four jobs reuse the compile\n"
 "artifacts and assemble the target and architecture pairs in "
 msgstr ""
+" aktivoitu. Jopa neljä työtä käyttää uudelleen compile\n"
+"-artefakteja ja kokoaa kohde- ja arkkitehtuuriparit "
 
 msgid " encoder, which needs the optional\n"
-msgstr ""
+msgstr " koodauslaite, joka tarvitsee valinnaisen\n"
 
 msgid " environment to allow deployment from version tags such as "
-msgstr ""
+msgstr " ympäristö, joka mahdollistaa levityksen versiotageista kuten "
 
 msgid ""
 " establish a boot-time improvement or repeat-build\n"
 "reproducibility, and other architectures may have different size trade-offs."
 msgstr ""
+" Perustaa käynnistysaikaisen parannuksen tai toistokoonpanon\n"
+"toistettavuuden, ja muilla arkkitehtuureilla voi olla erilaisia koko-ompeluita."
 
 msgid ""
 " event. Only one tray menu is\n"
@@ -1031,21 +1289,30 @@ msgid ""
 "writes with the board id — so it is inert on an ordinary installed system. When armed, it\n"
 "runs "
 msgstr ""
+" on olemassa — jonka laitekuva\n"
+"kirjoittaa kortin tunnisteella — joten se on inertti tavallisessa asennetussa järjestelmässä. Kun se aktivoidaan, se\n"
+"suorittaa "
 
 msgid ""
 " fallback on machines without a firmware logo; only\n"
 "the logotype box is cut from the upstream bootloader splash for the watermark, without\n"
 "resampling. Settings uses the icon theme's "
 msgstr ""
+" varajärjestely koneille ilman firmwaralogoa; vain\n"
+"logotyyppikenttä leikataan ylävirtaan suuntautuvasta bootloaderin splashista vesimerkkiä varten, ilman\n"
+"uudelleenotantaa. Asetukset käyttää ikoniteeman "
 
 msgid ""
 " fallback. The imported\n"
 "SVG is checked against the exact upstream bytes recorded in the build's artwork lock. Settings\n"
 "uses the icon theme's "
 msgstr ""
+" varavaihtoehto. Importoitu\n"
+"SVG tarkistetaan verrattuna rakentamisen artwork-lockissa tallennettuihin täsmällisiin ylävirtaan kuuluviin biteihin. Settings\n"
+"käyttää ikoniteeman "
 
 msgid " feature verifies native renderer takeover; and\n"
-msgstr ""
+msgstr " ominaisuus varmistaa natiivin renderöijän ottamisen haltuun; ja\n"
 
 msgid " file, then check it:"
 msgstr ""
@@ -1054,16 +1321,22 @@ msgid ""
 " files and matching GSettings schema defaults.\n"
 "GTK3 on Wayland reads the desktop schemas when installed, which take precedence over\n"
 msgstr ""
+" tiedostot ja vastaavat GSettings-scheman oletusarvot.\n"
+"GTK3:lla Wayland luetaan työpöytäschemat asennuksen yhteydessä, ja niillä on etusija\n"
 
 msgid ""
 " files if you have edited system defaults. UFLinux\n"
 "preserves local edits during upgrades, and "
 msgstr ""
+" tiedostot, jos olet muokannut järjestelmän oletuksia. UFLinux\n"
+"säilyttää paikalliset muutokset päivitysten aikana, ja "
 
 msgid ""
 " files it copies in, so firmware wanted by a driver that is built into\n"
 "the kernel has no "
 msgstr ""
+" tiedostoja, jotka se kopioi sisään, joten laitteisto-ohjelmisto, jota ohjain tarvitsee, joka on rakennettu\n"
+"ytimeen, ei ole "
 
 msgid ""
 " finds the application, not the nine packages whose names\n"
@@ -1082,13 +1355,13 @@ msgid ""
 msgstr ""
 
 msgid " flavour"
-msgstr ""
+msgstr " maku"
 
 msgid " flavour (Raspberry Pi foundation tree)"
-msgstr ""
+msgstr " maku (Raspberry Pi -perustustri)"
 
 msgid " flavour (SpacemiT vendor tree)"
-msgstr ""
+msgstr " maku (SpacemiT -toimittajatri)"
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
@@ -1096,68 +1369,83 @@ msgid ""
 "booted on physical hardware either. PC and VM images have configured QEMU boot tests,\n"
 "which do not establish physical hardware compatibility."
 msgstr ""
+" maku ja GRUB, joka on rakennettu tämän kortin firmwarelle, eikä kumpaakaan\n"
+"ole testattu uudelleen fyysisellä laitteistolla. Muut kuvat, mukaan lukien molemmat PC-kuvat, eivät ole myöskään\n"
+"käynnistyneet fyysisellä laitteistolla. PC- ja VM-kuvissa on konfiguroitu QEMU:n käynnistystestit\n"
+", jotka eivät todista fyysisen laitteiston yhteensopivuutta."
 
 msgid " flavour on those architectures and Alpine's\n"
-msgstr ""
+msgstr " maku niissä arkkitehtuureissa ja Alpine'n\n"
 
 msgid " flavour, built from the board vendor's tree and installed normally."
 msgstr ""
+" maku, joka rakennetaan board-vendornin puusta ja asennetaan normaalisti."
 
 msgid ""
 " flavour's kernel image and the initramfs from those two paths. Alongside "
-msgstr ""
+msgstr " maun ydinimage ja initramfs näistä kahdesta polusta. Rinnalla "
 
 msgid " for allocation failures."
-msgstr ""
+msgstr " jakotappioiden varalta."
 
 msgid ""
 " for an F2FS root so the check is not\n"
 "repeated."
 msgstr ""
+" F2FS-juurelle, jotta tarkistus ei\n"
+"toistu."
 
 msgid " for Bluetooth and ConnMan's VPN daemon for WireGuard tunnels"
-msgstr ""
+msgstr " Bluetooth:n sekä ConnManin WireGuard-solmujen VPN-palvelimen osalta"
 
 msgid " for GTK4 still take precedence over it."
-msgstr ""
+msgstr " GTK4:n osalta sillä on edelleen etusija."
 
 msgid " for hardware H.264"
-msgstr ""
+msgstr " laitteistopohjaisen H.264:n osalta"
 
 msgid ""
 " for how each one works and what\n"
 "a failure looks like."
 msgstr ""
+" siitä, miten kukin toimii ja miltä\n"
+"vika näyttää."
 
 msgid " for images and archives"
-msgstr ""
+msgstr " kuvien ja arkistojen vuoksi"
 
 msgid ""
 " for measured\n"
 "numbers."
 msgstr ""
+" mittausten\n"
+"lukujen osalta."
 
 msgid " for measured figures."
-msgstr ""
+msgstr " mittaustuloksille."
 
 msgid ""
 " for packaging, flag or patch changes without an upstream\n"
 "version change, and update the exact desktop dependency at the same time."
 msgstr ""
+" pakkausta, lipun tai nauhan muutoksia ilman ylemmän tason\n"
+"versiomuutosta sekä päivitä samaan aikaan tarkka työpöytäriippuvuus."
 
 msgid " for PowerPC if selecting a mode explicitly. Add "
 msgstr ""
 
 msgid " for that "
-msgstr ""
+msgstr " sille "
 
 msgid ""
 " for the\n"
 "distribution itself. See "
 msgstr ""
+" itse\n"
+"jakauman osalta. Katso "
 
 msgid " for the architecture — "
-msgstr ""
+msgstr " arkkitehtuurin osalta — "
 
 msgid ""
 " for the browser and Flathub for the chat client is a normal thing\n"
@@ -1170,30 +1458,35 @@ msgid " for the full list of files."
 msgstr ""
 
 msgid " for the scope of the test coverage."
-msgstr ""
+msgstr " testikattavuuden laajuutta varten."
 
 msgid " for the stages and work-directory rules, and\n"
-msgstr ""
+msgstr " vaiheiden ja työ-kansion sääntöjen osalta, ja\n"
 
 msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
 "which bounds per-block decompression memory, and XZ-specific BCJ filters are removed."
 msgstr ""
+" koko raakalle GPT-kuvalle. SquashFS pitää 128 KiB:n lohkot,\n"
+"joka rajoittaa lohkon kohdan purkamisen muistia, ja XZ:lle ominaiset BCJ-suodattimet poistetaan."
 
 msgid ""
 " for what a change to a pinned input implies. A change to\n"
 "ConnMan, the desktop shell, runner images, QEMU, firmware or Alpine's kernel means the relevant\n"
 "tests have to pass again — failed targets are not marked optional to make a release happen."
 msgstr ""
+" siihen, mitä kiinnitetyn syötteen muuttaminen tarkoittaa. Muutos\n"
+"ConnManiin, työpöytäkuoriin, runner-kuvioihin, QEMU:han, firmwareen tai Alpine'n ytimessä tarkoittaa, että asiaankuuluvat\n"
+"testit on hyväksyttävä uudelleen – epäonnistuneet kohdejärjestelmät ei merkitä valinnaisiksi, jotta julkaisu toteutuu."
 
 msgid " for what else changes when you take over a fork."
-msgstr ""
+msgstr " mihin muuhun muutoksia tapahtuu, kun otat haaran haltuusi?"
 
 msgid " for x86_64 legacy BIOS or\n"
 msgstr ""
 
 msgid " freeze those repositories."
-msgstr ""
+msgstr " jäädytä ne repositorioit."
 
 msgid " from "
 msgstr ""
@@ -1202,6 +1495,8 @@ msgid ""
 " from a plain public-key PEM, so an X.509 certificate is not accepted\n"
 "as a key. The EC signature is therefore carried in the SHA-256 stream, and the stream name\n"
 msgstr ""
+" tavallisesta julkisen avaimen PEM-muodosta, joten X.509-päteväisyys ei hyväksytä\n"
+"avaimena. EC-allauskirjoitus siirretään siksi SHA-256-virrassa, ja virran nimi\n"
 
 msgid ""
 " from the application menu. Select the language, keyboard, installation\n"
@@ -1209,18 +1504,23 @@ msgid ""
 msgstr ""
 
 msgid " from the matching stable "
-msgstr ""
+msgstr " sovitetusta tallista "
 
 msgid ""
 " from the tree each board\n"
 "needs: the stable LTS tree for x86_64 and the virtual-machine images, the Raspberry Pi\n"
 "foundation's tree for "
 msgstr ""
+" puusta kunkin levyn\n"
+"tarvitsema: vakaat LTS-puut x86_64 ja virtuaalikonekuvat, Raspberry Pi\n"
+"-foundaation puu "
 
 msgid ""
 " frontmatter field and a link to the exact upstream\n"
 "file at the bottom. If you change one, keep both in place."
 msgstr ""
+" frontmatter-kenttä ja linkki tarkkaan ylävirtaan\n"
+"olevaan tiedostoon alareunassa. Jos muutat yhtä, pidä molemmat paikallaan."
 
 msgid ""
 " gear icon instead of branded\n"
@@ -1231,9 +1531,11 @@ msgid ""
 " gear icon instead of branded artwork, so its icon\n"
 "follows your icon theme."
 msgstr ""
+" Vaihtoehtoisesti brändätyn taiteen sijaan vaihdelaatikon kuvake, joten sen kuvake\n"
+"seuraa kuvakemalliasi."
 
 msgid " GitHub repository with "
-msgstr ""
+msgstr " GitHub-repositoorio, jossa on "
 
 msgid ""
 " GPT disk images for specific\n"
@@ -1244,18 +1546,20 @@ msgid ""
 msgstr ""
 
 msgid " GRUB is installed as "
-msgstr ""
+msgstr " GRUB on asennettu seuraavasti "
 
 msgid " GRUB's "
-msgstr ""
+msgstr " GRUBin "
 
 msgid " has passwordless local "
-msgstr ""
+msgstr " on salasanattomasti paikallinen "
 
 msgid ""
 " has separate installation and reboot tests that gate\n"
 "publication."
 msgstr ""
+" sisältää erilliset asennus- ja uudelleenkäynnistystestit, jotka estävät\n"
+"julkaisun."
 
 msgid ""
 " holds applications: things with a name, an icon and a description that\n"
@@ -1272,6 +1576,8 @@ msgid ""
 " holds the packaged version of a\n"
 "file you had changed."
 msgstr ""
+" sisältää pakatun version \n"
+"-tiedostosta, jonka olit muuttanut."
 
 msgid ""
 " holds what has a newer version\n"
@@ -1285,13 +1591,13 @@ msgid ""
 msgstr ""
 
 msgid " identifying device, method and observation. Then run:"
-msgstr ""
+msgstr " tunnistuslaite, menetelmä ja havainto. Suorita sitten:"
 
 msgid " if you like, and use "
 msgstr ""
 
 msgid " image"
-msgstr ""
+msgstr " kuva"
 
 msgid ""
 " image compresses its initramfs with\n"
@@ -1303,6 +1609,9 @@ msgid ""
 "Dragon Q6A from a USB stick: the firmware reached the bootloader and the entry loaded, but\n"
 "with Alpine's "
 msgstr ""
+" Kuva on käynnistetty Arrow\n"
+"Dragon Q6A -laitteessa USB-muistikortilta: firmware pääsi bootloaderiin ja kirjaus latautui, mutta\n"
+"Alpine'n "
 
 msgid ""
 " image is a preinstalled UFLinux system for hypervisors. Unlike the ISO, it has no\n"
@@ -1314,16 +1623,22 @@ msgid ""
 " image is the most conventional of the UFLinux device images: an aarch64 system on\n"
 "the UFLinux "
 msgstr ""
+" kuva on UFLinux-laitekuvista perinteisin: aarch64-järjestelmä \n"
+":llä UFLinux "
 
 msgid ""
 " image is UFLinux's only RISC-V device target. It is intended to be driven\n"
 "over a serial console or run headless — plan for that before flashing one."
 msgstr ""
+" Kuva on UFLinux:n ainoa RISC-V-laitetavoite. Sitä tarkoitus on ohjata\n"
+"sarjakonsolin kautta tai käyttää ilman käyttöjärjestelmää — suunnittele se ennen yhden flashaamista."
 
 msgid ""
 " image it would rebuild an entry around a kernel\n"
 "the board cannot boot."
 msgstr ""
+" Kuvittele, että se rakentaisi kirjauksen ytimen ympärille\n"
+"laite ei käynnisty."
 
 msgid ""
 " image targets the Arrow Dragon Q6A and similar QCS6490 boards. It is the one\n"
@@ -1335,14 +1650,18 @@ msgid ""
 " image uses the same signed packages as the ISO. Its UEFI smoke tests\n"
 "check the expected kernel, the VirtIO disk, and the XFS root on x86_64 and aarch64. The\n"
 msgstr ""
+" Kuvake käyttää samoja merkittyjä paketteja kuin ISO. Sen UEFI smoke-testit\n"
+" tarkistavat odotetun ytimen, VirtIO-kovalevyn ja XFS-juuren x86_64 ja aarch64:ssa.\n"
 
 msgid " image viewer and "
-msgstr ""
+msgstr " kuvankatselija ja "
 
 msgid ""
 " image, which names the package itself. Qualcomm M.2 Wi-Fi\n"
 "and Bluetooth are unaffected — their firmware is in the "
 msgstr ""
+" kuva, joka nimittää paketin itsensä. Qualcomm M.2 Wi-Fi\n"
+" ja Bluetooth eivät vaikuta — niiden ohjelmisto on "
 
 msgid ""
 " images are UFLinux written straight onto a PC's storage: no live session and\n"
@@ -1360,25 +1679,28 @@ msgid " in\n"
 msgstr ""
 
 msgid " in "
-msgstr ""
+msgstr " sisään "
 
 msgid " in every current default — and GNOME's "
 msgstr ""
 
 msgid " in Settings → Power: choose "
-msgstr ""
+msgstr " Asetukset → Virta: valitse "
 
 msgid " in Settings and run "
-msgstr ""
+msgstr " Asetuksissa ja käynnistä "
 
 msgid ""
 " in that file when\n"
 "diagnosing a boot problem — the change takes effect on the next boot and survives\n"
 "upgrades."
 msgstr ""
+" siinä tiedostossa, kun\n"
+"diagnoosia tehdään käynnistysongelmasta — muutos tulee voimaan seuraavassa käynnistyksessä ja säilyy\n"
+"päivitysten jälkeen."
 
 msgid " in the 1 MiB BIOS boot partition, and its modules in\n"
-msgstr ""
+msgstr " 1 MiB:n BIOS käynnistysosastossa, ja sen moduulit\n"
 
 msgid ""
 " in the image builder environment to add a Zstandard\n"
@@ -1389,29 +1711,36 @@ msgid ""
 msgstr ""
 
 msgid " in the MBR, "
-msgstr ""
+msgstr " MBR:ssä, "
 
 msgid ""
 " in the Nura\n"
 "7.0.8 module package that was inspected when this image was first assembled. Firmware or\n"
 msgstr ""
+" Nura\n"
+"7.0.8-moduulipaketissa, joka tarkastettiin, kun tämä kuvake koottiin ensimmäisen kerran. Firmware tai\n"
 
 msgid ""
 " in the selected kernel configuration before\n"
 "proceeding."
 msgstr ""
+" valitussa ydinkonfiguraatiossa ennen\n"
+"jatkamista."
 
 msgid " in the taskbar, or open "
-msgstr ""
+msgstr " tehtäväpalkissa tai avaa "
 
 msgid ""
 " independently for AC and battery. Changes need administrator authorization, and\n"
 "Suspend is rejected where unavailable. The default short-press action is Shut down.\n"
 "Firmware-controlled long presses cannot be changed here."
 msgstr ""
+" erikseen vaihtovirralle ja akulle. Muutokset edellyttävät hallinnon käyttäjän valtuutusta, ja\n"
+"Pysäytys hylätään, kun se ei ole saatavilla. Oletuslyhyen painalluksen toiminto on Sammuta.\n"
+"Laiteohjelmalla ohjattuja pitkiä painalluksia ei voida muuttaa täällä."
 
 msgid " inferred from "
-msgstr ""
+msgstr " johtuu "
 
 msgid ""
 " input parser in a private chroot: only power-key presses invoke the\n"
@@ -1424,6 +1753,9 @@ msgid ""
 "published next to the apps index, and the kernel packages published with the kernel\n"
 "repository's own site are verified under the key name "
 msgstr ""
+" asennetaan ja joka myös\n"
+"julkaistaan sovellusten indeksin viereen, sekä ytimen paketit, jotka julkaistaan ytimen\n"
+"tallennuspaikan omalla sivustolla, varmennetaan avaimen nimellä "
 
 msgid ""
 " installs and which is also\n"
@@ -1431,25 +1763,33 @@ msgid ""
 "independently trusted channel — a checksum downloaded beside a file is not independent\n"
 "authentication."
 msgstr ""
+" asennetaan ja joka myös\n"
+"julkaistaan sovellusten indeksin viereen. Hanki ja varmista alkuavaimet\n"
+"itsenäisesti luotettavan kanavan kautta — tiedoston viereen ladataksi tarkoitettu tarkistussumma ei ole itsenäistä\n"
+"todentamista."
 
 msgid ""
 " installs and which is also published next to the\n"
 "apps index."
 msgstr ""
+" asennetaan ja joka julkaistaan myös \n"
+"sovellusindeksin viereen."
 
 msgid " installs on the architectures that have a UFLinux kernel flavour."
-msgstr ""
+msgstr " asennetaan arkkitehtuureille, joilla on UFLinux ytimen maku."
 
 msgid " installs three configuration drop-ins."
-msgstr ""
+msgstr " asentaa kolme konfiguraatiodrop-inia."
 
 msgid " into "
-msgstr ""
+msgstr " sisään "
 
 msgid ""
 " into an image-only tools directory and\n"
 "applies the locked compression patch, checking the patch checksum and requiring\n"
 msgstr ""
+" kuvien ainoastaan käsittelyyn tarkoitettuun työkalukansioon ja\n"
+"soveltaa lukitun pakkauspatchin, tarkistaa patchin checksumin ja edellyttää\n"
 
 msgid ""
 " into the\n"
@@ -1464,9 +1804,13 @@ msgid ""
 "observed on real hardware: the board's firmware reached the bootloader and the entry loaded,\n"
 "but nothing appeared on the screen."
 msgstr ""
+" ei\n"
+"ole konfiguroitu eikä patchattu alustan näyttöä varten – joten HDMI pysyy mustana. Tämä\n"
+"huomattiin todellisella laitteistolla: piirilevyn firmware pääsi bootloaderiin ja entry latautui,\n"
+"mutta ruudulle ei ilmestynyt mitään."
 
 msgid " is "
-msgstr ""
+msgstr " on "
 
 msgid ""
 " is a library, a font, a data file, a shell completion. It is what\n"
@@ -1485,12 +1829,17 @@ msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
 "exits after its last window closes — no shell processes poll for status."
 msgstr ""
+" on Network-paneelin alias. GUI käyttää uudelleen sen prosessia ja\n"
+"poistuu sen viimeisen ikkunan sulkemisen jälkeen – mikään shell-prosessi ei tarkista tilaa."
 
 msgid ""
 " is annotated as a warning\n"
 "instead, so a release does not fail on a size that was already visible in the previous run; each\n"
 "image record also stores the ISO's exact length as "
 msgstr ""
+" merkitään sen sijaan varoituksena\n"
+", joten julkaistu versio ei epäonnistu koossa, joka oli jo näkyvissä edellisessä suorituksessa; kukin\n"
+"kuvatietue tallentaa myös ISO:n tarkan pituuden "
 
 msgid ""
 " is based on Alpine Linux 3.25.0. Hardware support and validation vary by "
@@ -1502,77 +1851,103 @@ msgid ""
 "published for that architecture only; the matrix, the merge step and the repository all skip\n"
 "it elsewhere."
 msgstr ""
+" on rakennettu vain x86_64:lle, koska avoimet ydinkirjastomoduulit, joihin se vastaa, on\n"
+"julkistettu vain sille arkkitehtuurille; matriisi, yhdistämisvaihe ja repositorio kaikki ohittavat\n"
+"sen muualla."
 
 msgid " is dropped."
-msgstr ""
+msgstr " jätetään pois."
 
 msgid ""
 " is for the USB stick or SD card that has to survive thousands of small writes, and\n"
 "asks the kernel for F2FS's lz4 cluster compression ("
 msgstr ""
+" on USB-muistikortille tai SD-kortille, joka on kestettävä tuhansia pieniä kirjoituksia, ja\n"
+"pyytää ydintä F2FS:n lz4-klusteripakkausta ("
 
 msgid ""
 " is needed only at build time. The spinner is 24 frames\n"
 "at a 15-degree step, animated by the "
 msgstr ""
+" tarvitaan vain kokoamisvaiheessa. Spinner on 24 kehystä\n"
+"15 asteen askeleella, animoituna "
 
 msgid " is optional: builds from the distribution repository default to\n"
-msgstr ""
+msgstr " on valinnainen: rakentaa jakelurepositoriosta oletuksena\n"
 
 msgid " is registered in the firmware with "
-msgstr ""
+msgstr " on rekisteröity firmwareen "
 
 msgid ""
 " is root-owned, so editing it by hand is an administrator operation\n"
 "too. The same helper regenerates the boot entries, which is also what keeps the splash and\n"
 "log-level defaults from being edited out of existence by hand."
 msgstr ""
+" on rootin omistuksessa, joten sen manuaalinen muokkaaminen on myös hallintatoimenpide\n"
+". Sama apuohjelma regeneroi käynnistysmerkinnät, ja se on myös syy siihen, ettei splash- ja\n"
+"log-tason oletusarvoja muokata manuaalisesti pois olemasta."
 
 msgid ""
 " is separate so a machine that never\n"
 "enables Remote Desktop can drop it."
 msgstr ""
+" on erillinen, joten kone, joka ei koskaan\n"
+"mahdollista Remote Desktopia, voi poistaa sen."
 
 msgid " is set in\n"
-msgstr ""
+msgstr " sijoittuu\n"
 
 msgid " is the better filesystem;"
-msgstr ""
+msgstr " on parempi tiedostojärjestelmä;"
 
 msgid ""
 " is the desktop's own preference\n"
 "directory. Follow the commands in "
 msgstr ""
+" on työpöydän oma mieltymys\n"
+"kansio. Noudata komentoja "
 
 msgid ""
 " is the normal way in:\n"
 "it turns the service on and off, and every change it makes goes through the\n"
 msgstr ""
+" on normaali tapa sisään:\n"
+"se käyttää palvelun päälle ja pois, ja jokainen sen tekemä muutos menee läpi\n"
 
 msgid ""
 " is the only configuration file, and it is what the Settings page\n"
 "edits. A few common values can also be set in shell syntax in "
 msgstr ""
+" on ainoa konfiguraatiotiedosto, ja se on se, mitä Asetukset-sivu\n"
+"muokkaa. Muutamia yleisiä arvoja voidaan myös määrittää shell-syntaksilla "
 
 msgid ""
 " is what bounds the RAM zram actually consumes: once it is reached, further writes\n"
 "fail instead of pushing the system deeper into memory pressure. "
 msgstr ""
+" se on se raja, joka määrittää sen, kuinka paljon RAM-zram todella kuluttaa: kun siihen päästään, myöhemmät kirjoitukset\n"
+" epäonnistuvat sen sijaan, että ne työntäisivät järjestelmää syvemmälle muistipaineeseen. "
 
 msgid ""
 " ISO, tested in QEMU with legacy BIOS and UEFI.\n"
 "Other architectures have different test coverage; see "
 msgstr ""
+" ISO, testattu QEMU:ssa legacy BIOS ja UEFI:llä.\n"
+"Muilla arkkitehtuureilla on erilainen testauskattavuus; katso "
 
 msgid ""
 " keeps a larger reserve of free pages\n"
 "("
 msgstr ""
+" pitää suurempaa vapaat sivut -varastoa\n"
+"("
 
 msgid ""
 " keeps H.264 but leaves the GPU out\n"
 "of it, and "
 msgstr ""
+" pitää H.264:n mutta jättää GPU:n sen ulkopuolelle\n"
+", ja "
 
 msgid ""
 " kernel\n"
@@ -1586,19 +1961,23 @@ msgid ""
 msgstr ""
 
 msgid " kernel flavour, booted by the board's own VideoCore firmware."
-msgstr ""
+msgstr " ydinmaku, joka käynnistetään piirin omalla VideoCore-ohjelmistolla."
 
 msgid ""
 " kernel package inspected when this board was first brought up shipped a\n"
 msgstr ""
+" ydinpaketti tarkastettu, kun tämä levy tuotiin ensimmäisen kerran käyttöön,"
+" toimitettiin a\n"
 
 msgid " kernel, "
-msgstr ""
+msgstr " ydin, "
 
 msgid ""
 " key of the configuration file.\n"
 "Starting a disabled service is refused: enable it first."
 msgstr ""
+" konfiguraatiotiedoston avain.\n"
+"Estetty palvelun käynnistäminen evätään: käytä se ensin päälle."
 
 msgid ""
 " key published under the stable\n"
@@ -1606,42 +1985,47 @@ msgid ""
 msgstr ""
 
 msgid " key that signs the desktop packages."
-msgstr ""
+msgstr " avain, joka allekirjoittaa työpöytäpaketit."
 
 msgid " key,\n"
-msgstr ""
+msgstr " avain,\n"
 
 msgid " key, "
-msgstr ""
+msgstr " avain, "
 
 msgid " key, so a lone "
-msgstr ""
+msgstr " avain, joten yksinäinen "
 
 msgid " key, which "
-msgstr ""
+msgstr " avain, joka "
 
 msgid " key."
-msgstr ""
+msgstr " avain."
 
 msgid " key. "
-msgstr ""
+msgstr " avain. "
 
 msgid ""
 " key. apk v2 has no ECDSA signature: apk-tools 3.0.9\n"
 "recognises only the stream names "
 msgstr ""
+" key. apk v2:lla ei ole ECDSA-allakirjoitusta: apk-tools 3.0.9\n"
+" tunnistaa vain virtanimet "
 
 msgid " line at all, which relies on the DTB U-Boot passes and is "
-msgstr ""
+msgstr " rivi lainkaan, joka perustuu DTB U-Boot -testien läpäisyyn ja on "
 
 msgid " line in the boot log rather than a failed service."
-msgstr ""
+msgstr " rivi käynnistyslogissa eikä epäonnistunut palvelu."
 
 msgid ""
 " lists the distribution, Alpine, apps and kernel\n"
 "repositories. Device builds verify the apps and web-browser signing keys against the\n"
 "build lock and install them under the same names as "
 msgstr ""
+" luettelee distributionin, Alpine-, sovellus- ja ydin\n"
+"repositoriot. Laitekompilaatiot varmistavat sovellusten ja verkkoselaimen allekirjoitusavaimet\n"
+"kompilaation lukituksen vastaan ja asentavat ne samoilla nimillä kuin "
 
 msgid ""
 " lists what has a newer version, from which source, and how much it\n"
@@ -1652,13 +2036,13 @@ msgid ""
 msgstr ""
 
 msgid " load the required modules first."
-msgstr ""
+msgstr " lataa ensin tarvittavat moduulit."
 
 msgid " loads "
-msgstr ""
+msgstr " lataa "
 
 msgid " lock the session manually."
-msgstr ""
+msgstr " lukitse sessio manuaalisesti."
 
 msgid ""
 " manage its boot files, and a kernel update reaches the board the same way it\n"
@@ -1669,6 +2053,8 @@ msgid ""
 " may control\n"
 "ConnMan but may not mutate "
 msgstr ""
+" voi hallita\n"
+"ConnMania, mutta ei saa muuttaa "
 
 msgid ""
 " mean the image has been booted on a\n"
@@ -1676,17 +2062,21 @@ msgid ""
 msgstr ""
 
 msgid " media player and "
-msgstr ""
+msgstr " mediapelaaja ja "
 
 msgid ""
 " mkinitfs collects firmware by\n"
 "scanning the "
 msgstr ""
+" mkinitfs kerää firmwareä\n"
+"skannattaen "
 
 msgid ""
 " mkinitfs feature, which the device profile enables\n"
 "for F2FS roots and which carries "
 msgstr ""
+" mkinitfs-ominaisuus, jonka laiteprofiili mahdollistaa\n"
+"F2FS juurille ja joka sisältää "
 
 msgid ""
 " mkinitfs features are\n"
@@ -1694,16 +2084,24 @@ msgid ""
 "firmware and driver collection loads after the root filesystem is mounted. Per-target initramfs\n"
 "compression is Zstandard except on "
 msgstr ""
+" mkinitfsin ominaisuudet\n"
+"korvataan vain käynnistykseen tarkoitetuilla listoilla, joten varhaiset grafiikka- ja tallennusajurit ladataan, kun taas loput\n"
+"firmwaresta ja ajurikokonaisuudesta ladataan juuritiedostojärjestelmän kiinnitettyä. Kohdekohtainen initramfs\n"
+"pakkaus on Zstandard, paitsi "
 
 msgid ""
 " modes. If Window is selected for recording, the tool prompts for an area. "
 "An explicit\n"
 msgstr ""
+" tilat. Jos tallentamiseen on valittu Window, työkalu pyytää aluetta. "
+"Selkeä\n"
 
 msgid ""
 " module\n"
 "declarations, so the taskbar, its panels and the Start menu are one process."
 msgstr ""
+" moduuli\n"
+"deklaraatiot, joten tehtäväpalkki, sen paneelit ja Aloitus-valikko muodostavat yhden prosessin."
 
 msgid ""
 " module itself. Separate images cover the\n"
@@ -1711,21 +2109,23 @@ msgid ""
 msgstr ""
 
 msgid " module with "
-msgstr ""
+msgstr " moduuli, jossa "
 
 msgid " names "
-msgstr ""
+msgstr " nimet "
 
 msgid ""
 " names the\n"
 "repository, the targets each architecture may use, and the "
 msgstr ""
+" nimittää\n"
+"repositorion, kunkin arkkitehtuurin voimat käyttää kohdekohteet sekä "
 
 msgid " nor the policy recorded in "
 msgstr ""
 
 msgid " notifications"
-msgstr ""
+msgstr " ilmoitukset"
 
 msgid " of "
 msgstr ""
@@ -1735,39 +2135,51 @@ msgid ""
 "The next publication retrieves its history from the existing Pages repository. Upstream\n"
 "packages and ISOs are not hosted on Pages."
 msgstr ""
+" räätälöityjen APK-kohteiden.\n"
+"Seuraava julkaisu hakee historiansa olemassa olevasta Pages-tallennustilasta. Ylävirtaan\n"
+"suuntautuvia paketteja ja ISO-kohteita ei sijoiteta Pagesiin."
 
 msgid " of either "
-msgstr ""
+msgstr " kummastakin "
 
 msgid ""
 " of ISO images, and disk images for PCs, boards and\n"
 "virtual machines."
 msgstr ""
+" ISO-kuvista sekä levykuvuista PC:ille, laitteistoille ja\n"
+"virtuaalikoneille."
 
 msgid " of the ESP, so it finds its own "
-msgstr ""
+msgstr " ESP:n, joten se löytää oman "
 
 msgid ""
 " offer scanning,\n"
 "pairing with confirmation, saved devices, and file transfers. Compatibility with individual\n"
 "devices and vendor features still needs physical testing."
 msgstr ""
+" Tarjoaa skannaamisen,\n"
+"parittelun vahvistuksella, tallennetut laitteet ja tiedostensiirrot. Yhteensopivuus yksittäisten\n"
+"laitteiden ja valmistajan ominaisuuksien kanssa edellyttää edelleen fyysistä testausta."
 
 msgid " on "
-msgstr ""
+msgstr " päällä "
 
 msgid ""
 " on 17 November 2026. It appears on the\n"
 "taskbar Start button and as the "
 msgstr ""
+" 17. marraskuuta 2026. Se näkyy \n"
+"tehtäväpalkin Käynnistä-painikkeessa ja seuraavana "
 
 msgid ""
 " on a matching\n"
 "native host. The clean rebuild replays the archived "
 msgstr ""
+" yhteensopivalle\n"
+"alkuperäiselle isäntälle. Puhdas uudelleenrakentaminen toistaa arkistoidun "
 
 msgid " on all four targets"
-msgstr ""
+msgstr " kaikkiin neljään kohteeseen"
 
 msgid ""
 " on every architecture and target, including the live image\n"
@@ -1776,6 +2188,11 @@ msgid ""
 "workload. A machine that runs other people's code directly wants them on, so the choice is a\n"
 "setting rather than an opinion: see\n"
 msgstr ""
+" kaikilla arkkitehtuureilla ja kohdeympäristöillä, mukaan lukien live-kuvasto\n"
+" ja laitekuvastot. Perustelu on, että tämä on yhden käyttäjän työpöytä, ja spekulatiivisen suorituksen\n"
+" kiertotavat maksavat vanhemmilla prosessoreilla muutaman prosentin ja noin kolmanneksen välillä riippuen\n"
+" kuormituksesta. Koneluokka, joka suorittaa muiden ihmisten koodia suoraan, haluaa sen päällä, joten valinta on\n"
+" asetus eikä mielipide: katso\n"
 
 msgid ""
 " on every architecture. Only x86_64 and aarch64 install a UFLinux kernel\n"
@@ -1783,10 +2200,10 @@ msgid ""
 msgstr ""
 
 msgid " on ext4, XFS and btrfs, and "
-msgstr ""
+msgstr " ext4-, XFS- ja btrfs-järjestelmissä, ja "
 
 msgid " on it rather than trusting the shipped "
-msgstr ""
+msgstr " siihen sen sijaan, että luotetaan mukana toimitettuun "
 
 msgid ""
 " on the\n"
@@ -1794,26 +2211,30 @@ msgid ""
 msgstr ""
 
 msgid " on the "
-msgstr ""
+msgstr " päälle "
 
 msgid ""
 " on the architectures that have no UFLinux\n"
 "flavour. See "
 msgstr ""
+" arkkitehtuureista, joilla ei ole UFLinux\n"
+"makuja. Katso "
 
 msgid " on the console in that case."
-msgstr ""
+msgstr " konsolilla siinä tapauksessa."
 
 msgid ""
 " on the ESP,\n"
 "alongside the device trees under "
 msgstr ""
+" ESP:llä,\n"
+"laitetarhojen rinnalla "
 
 msgid " on the ESP. The core image carries an early\n"
-msgstr ""
+msgstr " ESP:llä. Ydinkuva kantaa varhaista\n"
 
 msgid " on the generic and Dragon Q6A flavours ("
-msgstr ""
+msgstr " yleisillä ja Dragon Q6A -versioilla ("
 
 msgid ""
 " on the live desktop. The graphical installer can erase a drive\n"
@@ -1824,80 +2245,99 @@ msgid ""
 " on the Raspberry Pi and Orange Pi ones), and the TCP stack is\n"
 "built with "
 msgstr ""
+" Raspberry Pi- ja Orange Pi-malleissa), ja TCP-pino on\n"
+"rakennettu "
 
 msgid " on the root partition "
-msgstr ""
+msgstr " juuriosastolla "
 
 msgid " on the root partition, then "
-msgstr ""
+msgstr " juuriosastolla, sitten "
 
 msgid ""
 " once and owns it — otherwise the distro helper would rewrite the\n"
 "menu on every package update, and on a "
 msgstr ""
+" kerran ja omistaa sen — muuten distribuution apuohjelma kirjoittaisi uudelleen\n"
+"valikon jokaisen paketin päivityksen yhteydessä, ja "
 
 msgid " OpenRC service — from the\n"
-msgstr ""
+msgstr " OpenRC-palvelu — lähtien\n"
 
 msgid " OpenRC service, which ships in the "
-msgstr ""
+msgstr " OpenRC-palvelu, joka tulee mukana "
 
 msgid ""
 " opens a 10-minute window for paired senders. Approve\n"
 "each incoming file within 30 seconds. Locking ends the receive window. Device-specific\n"
 "modules are experimental. See the "
 msgstr ""
+" avaa 10 minuutin ikkunan parittuneille lähettäjille. Hyväksy\n"
+"kukin saapuva tiedosto 30 sekunnin kuluessa. Lukitus päättää vastaanottoikkunan. Laitekohtaiset\n"
+"moduulit ovat kokeellisia. Katso "
 
 msgid ""
 " opens Settings. On narrow windows the sidebar collapses. Use Back to\n"
 "return from a detail page or reveal the sidebar. Pages load on demand and are released\n"
 "when you leave them."
 msgstr ""
+" Avaa Asetukset. Kapeilla ikkunoilla sivupalkki taittuu sisään. Käytä Takaisin-painiketta\n"
+"palaaksesi yksityiskohtasivulta tai näyttääksesi sivupalkin. Sivut ladataan tarpeen mukaan, ja ne vapautetaan\n"
+"kun lähdet niiltä."
 
 msgid " opens the alphabetical catalog."
-msgstr ""
+msgstr " avaa aakkosjärjestelyn katalogin."
 
 msgid " opens the dimmed capture overlay, which offers "
-msgstr ""
+msgstr " avaa himmentetyn tallennuspeitteen, joka tarjoaa "
 
 msgid ""
 " operations\n"
 "against the configured repositories. These include the signed "
 msgstr ""
+" toiminnot\n"
+"konfiguroituihin repositorioihin vastaan. Nämä sisältävät allekirjoitetut "
 
 msgid ""
 " operations against a connected DRM/EDID identity;\n"
 "unsupported monitors show an unavailable state, and hardware-button changes need a rescan\n"
 "because the protocol supplies no push event."
 msgstr ""
+" Toiminnot liitetyn DRM/EDID-identiteetin vastaan;\n"
+"tukemattomat näytöt näyttävät saatavilla -tilan, ja laitteenpainikkeiden muutokset vaativat uudelleen skannauksen\n"
+", koska protokolla ei toimita push-tapahtumaa."
 
 msgid " option. Pila uses the "
-msgstr ""
+msgstr " vaihtoehto. Pila käyttää "
 
 msgid " or\n"
-msgstr ""
+msgstr " tai\n"
 
 msgid " or "
-msgstr ""
+msgstr " tai "
 
 msgid ""
 " or another\n"
 "resolver alongside it."
 msgstr ""
+" tai toinen \n"
+"resolvaattori sen rinnalla."
 
 msgid " or host instruction-set tuning."
-msgstr ""
+msgstr " tai isäntän ohjelmakokonaisuuden säätö."
 
 msgid " or in "
-msgstr ""
+msgstr " tai sisällä "
 
 msgid ""
 " or log out\n"
 "to end the desktop. The next launch opens ReGreet for account selection."
 msgstr ""
+" tai kirjaudu ulos\n"
+"pöydän päättämiseksi. Seuraava käynnistys avaa ReGreetin tilivalintaan."
 
 msgid " or NetworkManager"
-msgstr ""
+msgstr " tai NetworkManager"
 
 msgid ""
 " or on any CPU with two\n"
@@ -1905,57 +2345,70 @@ msgid ""
 "far less work per page; Zstandard gives a better ratio where there are cores to spare. Both\n"
 "backends are built into the kernels UFLinux ships, so the choice is always available, and\n"
 msgstr ""
+" tai minkä tahansa kahden\n"
+"ytimen tai vähemmän ytimen omaavan CPU:n päällä. Zstandard muualla. LZ4 voittaa tilanteissa, joissa ytimiä on vähän, koska se tarvitsee\n"
+"huomattavasti vähemmän työtä sivua kohden; Zstandard antaa paremman suhteen, kun ytimiä on varaa. Molemmat\n"
+"taustajärjestelmät on rakennettu ytimiin UFLinux, jotka toimitetaan, joten valinta on aina saatavilla, ja\n"
 
 msgid ""
 " or power-profile daemon\n"
 "conflicts with this package."
 msgstr ""
+" tai power-profile-deemon\n"
+" on ristiriidassa tämän paketin kanssa."
 
 msgid " or reflashing."
-msgstr ""
+msgstr " tai uudelleenvilkkuva."
 
 msgid " or the "
-msgstr ""
+msgstr " tai "
 
 msgid ""
 " or use the Bluetooth button beside Network. Bluetooth starts\n"
 "off on a fresh install. Turning it off changes the machine-wide preference and disconnects\n"
 "devices."
 msgstr ""
+" tai käytä Bluetooth-painiketta Verkon vieressä. Bluetooth kytkkee \n"
+" pois päältä uudessa asennuksessa. Kun se kytketään pois päältä, koneenlaajuinen asetus muuttuu ja laitteet irrotetaan yhteydestä\n"
+"."
 
 msgid " origin. "
-msgstr ""
+msgstr " alkuperä. "
 
 msgid " over HDMI on "
-msgstr ""
+msgstr " HDMI:n kautta "
 
 msgid ""
 " override is set, so personal themes and accessibility preferences\n"
 "can take precedence."
 msgstr ""
+" override on asetettu, joten henkilökohtaiset teemat ja esteettömyysasetukset\n"
+"voivat olla etusijalla."
 
 msgid " override it outright."
-msgstr ""
+msgstr " korvaa se suoraan."
 
 msgid " overrides it — see "
-msgstr ""
+msgstr " korvaa sen — katso "
 
 msgid ""
 " package builds only the\n"
 "WireGuard backend and runs it as "
 msgstr ""
+" Paketti rakentaa vain \n"
+"WireGuard-taustapalvelimen ja käyttää sitä "
 
 msgid " package configures the repository and installs "
-msgstr ""
+msgstr " paketti konfiguroi repositorion ja asentaa "
 
 msgid " package depending on the base "
-msgstr ""
+msgstr " paketti riippuen perustasta "
 
 msgid " package is ever installed."
-msgstr ""
+msgstr " paketti asennetaan aina."
 
 msgid " package is what an installed system gets, and it pulls in:"
-msgstr ""
+msgstr " paketti on se, mitä asennettu järjestelmä saa, ja se hakee sisään:"
 
 msgid ""
 " package so that selecting the variant\n"
@@ -1973,6 +2426,8 @@ msgid ""
 " package version and the distribution default version. Bump the\n"
 "affected origins' "
 msgstr ""
+" paketin versio ja jakelun oletusversio. Nosta\n"
+"vaikutettujen originien "
 
 msgid ""
 " package, and falls back to software OpenH264 and then RemoteFX. The web\n"
@@ -1980,38 +2435,53 @@ msgid ""
 "disabled entirely, switched from HTTPS to HTTP, and given a custom certificate instead of the\n"
 "generated self-signed one."
 msgstr ""
+" paketti, ja siirtyy takaisin ohjelmistoihin OpenH264 ja sen jälkeen RemoteFX. Verkkoklientti\n"
+"portilla 3390 voidaan\n"
+"käytöstä poistaa kokonaan, vaihtaa HTTPS:stä HTTP:een sekä antaa sille räätälöity todistus sen sijaan, että käytettäisiin\n"
+"generoitua itsealle allekirjoitettua todistusta."
 
 msgid ""
 " package, published in the release repository but not bundled in the live\n"
 "ISO — runs early in the "
 msgstr ""
+" paketti, joka on julkaistu releen repositorioissa mutta ei ole mukana live\n"
+"ISO:ssa — suoritetaan varhain "
 
 msgid ""
 " package, so selecting\n"
 "the variant pulls the scheme it extends. Only the base theme and that variant are generated:\n"
 "the recipe is a trimmed copy of Alpine's "
 msgstr ""
+" paketti, joten\n"
+"variantin valitseminen vetää mukaan skeeman, jota se laajentaa. Luodaan vain perustema ja tuo variantti:\n"
+"resepti on Alpine'n leikattu kopio "
 
 msgid " package. "
-msgstr ""
+msgstr " paketti. "
 
 msgid ""
 " package. The\n"
 "distribution repository does not track a moving branch: "
 msgstr ""
+" paketti.\n"
+"Distribution-repositoriota ei seuraa liikkuvaa haaraa: "
 
 msgid ""
 " packager identity with a real maintainer\n"
 "identity before public releases, and set the package project URL to your actual repository."
 msgstr ""
+" Pakkaajan tunnisteen yhdistäminen todellisen ylläpitäjän\n"
+"tunnisteeseen ennen julkisia julkaisuja sekä pakettiprojektin URL:n asettaminen oikeaan repositorioosi."
 
 msgid ""
 " packager identity, which is a syntactically valid\n"
 "default and not a monitored support address;"
 msgstr ""
+" pakkaajan tunnus, joka on syntaktisesti pätevä\n"
+"oletus eikä valvottu tukiasunto;"
 
 msgid " packages eligible again."
-msgstr ""
+msgstr " paketit ovat taas oikeutettuja."
 
 msgid ""
 " page lists the sources in the order they are used, and you can\n"
@@ -2019,25 +2489,31 @@ msgid ""
 msgstr ""
 
 msgid " page."
-msgstr ""
+msgstr " sivu."
 
 msgid " path."
-msgstr ""
+msgstr " polku."
 
 msgid " per architecture and signs the packages with\n"
-msgstr ""
+msgstr " arkkitehtuurikohtaisesti ja allekirjoittaa paketit\n"
 
 msgid ""
 " pinned by hash: postmarketOS\n"
 "rebuilds a release branch's index regularly, so the branch is the pin and the packages are\n"
 "checked against the branch's live index."
 msgstr ""
+" Pinattu hasheilla: postmarketOS\n"
+"rakentaa säännöllisesti julkaisusahan indeksin uudelleen, joten haara on pin ja paketit\n"
+"vertaillaan haaran ajantasaiseen indeksiin."
 
 msgid ""
 " pins it).\n"
 "Checksums come from the release asset digests, so a build knows what it downloaded before it\n"
 "installs anything."
 msgstr ""
+" naulaa sen kiinni).\n"
+"Tarkistussummat tulevat julkaisun asset-digesteistä, joten build tietää, mitä se on lataanut ennen kuin se\n"
+"asentaa mitään."
 
 msgid ""
 " pins minirootfs hashes, commit archive hashes for the vendored\n"
@@ -2045,11 +2521,17 @@ msgid ""
 "Pila and ReGreet), feature choices, and the default source epoch. Downloaded files are\n"
 "re-checked on every reuse."
 msgstr ""
+" Pinnoi minirootfs-haashit, kommitoi arkistohaashit mukana toimitetuille\n"
+"lähteille (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the\n"
+"Pila ja ReGreet), ominaisuusvalinnoille sekä oletuslähteen ajalle. Lataamatut tiedostot tarkistetaan\n"
+"uudelleen jokaisessa uudelleenkäytössä."
 
 msgid ""
 " plays the\n"
 "same role for zswap."
 msgstr ""
+" toimii\n"
+"samalla tavalla zswapille."
 
 msgid " plus "
 msgstr ""
@@ -2072,12 +2554,14 @@ msgid ""
 " plus your personal Pila, GTK and XDG\n"
 "files. Package upgrades preserve them."
 msgstr ""
+" lisäksi henkilökohtaiset Pila-, GTK- ja XDG\n"
+"-tiedostosi. Pakettien päivittämiset säilyttävät ne."
 
 msgid " polkit action, so an ordinary desktop user can administer it."
-msgstr ""
+msgstr " polkit-toiminto, joten tavallinen työpöytäkäyttäjä voi hallita sitä."
 
 msgid " power-button hook"
-msgstr ""
+msgstr " virtapainikkeen hook"
 
 msgid ""
 " prefers a hardware encoder and falls back to software OpenH264, then to\n"
@@ -2086,13 +2570,13 @@ msgid ""
 msgstr ""
 
 msgid " prefers the out-of-process "
-msgstr ""
+msgstr " suosii prosessin ulkopuolista "
 
 msgid " printers and\n"
-msgstr ""
+msgstr " painokoneet ja\n"
 
 msgid " process"
-msgstr ""
+msgstr " prosessi"
 
 msgid ""
 " process — the same process that\n"
@@ -2101,6 +2585,11 @@ msgid ""
 "appears immediately, and GTK and the compositor draw buffers only when the window is\n"
 "mapped."
 msgstr ""
+" prosessi — sama prosessi, joka\n"
+"piirtää tehtäväpalkin. Kirjautuminen käynnistää sen piilossa oletuswidgeteineen, -asetteluineen ja\n"
+"sovelluskataloginsa jo valmiina, ja se pitää ne avauksien välillä — joten valikko\n"
+"näkyy heti, ja GTK sekä kompositori piirtävät buffereita vain silloin, kun ikkuna on\n"
+"kartattu."
 
 msgid ""
 " productivity and\n"
@@ -2108,31 +2597,37 @@ msgid ""
 msgstr ""
 
 msgid " prompts"
-msgstr ""
+msgstr " ohjeet"
 
 msgid ""
 " rather than\n"
 "silently disappearing from the matrix."
 msgstr ""
+" sen sijaan, että\n"
+"katoaisi hiljaa matriisista."
 
 msgid ""
 " rather than autogenerated, so a new page also\n"
 "needs an entry there — with its Czech label in "
 msgstr ""
+" ei automaattisesti generoituna, joten uudelle sivulle tarvitaan myös\n"
+"kirjaus sinne – sen tšekinkielisellä otsikolla "
 
 msgid " rather than installed — Nura ships its own\n"
-msgstr ""
+msgstr " ei asennettu – Nura toimittaa omansa\n"
 
 msgid " rather than installed. Nura ships its own\n"
-msgstr ""
+msgstr " ei asennettu, vaan. Nura toimittaa oman\n"
 
 msgid " rather than reinstall."
-msgstr ""
+msgstr " sen sijaan, että asentaisi uudelleen."
 
 msgid ""
 " rather than trusting a disk\n"
 "order."
 msgstr ""
+" sen sijaan, että luottaisi levy\n"
+"järjestykseen."
 
 msgid ""
 " reached its end of life on 1 November 2026 — but its UFLinux line answers\n"
@@ -2144,14 +2639,18 @@ msgid ""
 " reads its request from standard\n"
 "input; "
 msgstr ""
+" lukee pyyntönsä standard\n"
+"tulostulosta; "
 
 msgid " record pointing at the repository's\n"
-msgstr ""
+msgstr " rekisteri, joka osoittaa repositorion\n"
 
 msgid ""
 " records\n"
 "dependency data. The Start menu is not a separate crate: its sources live in\n"
 msgstr ""
+" tallentaa\n"
+"riippuvuustietoja. Aloitusvalikko ei ole erillinen crate: sen lähteet sijaitsevat\n"
 
 msgid ""
 " refreshes that view at login so a\n"
@@ -2159,13 +2658,13 @@ msgid ""
 msgstr ""
 
 msgid " release references"
-msgstr ""
+msgstr " vapauta viitteet"
 
 msgid " release secrets."
-msgstr ""
+msgstr " vapauta salaisuudet."
 
 msgid " release,"
-msgstr ""
+msgstr " vapauta,"
 
 msgid ""
 " releases the display before the greeter\n"
@@ -2173,49 +2672,66 @@ msgid ""
 "Plymouth can quit while retaining its splash. After 15 seconds without a signal it quits\n"
 "normally. Live, installed, and device images enable these OpenRC services."
 msgstr ""
+" vapauttaa näytön ennen kuin tervehdyssivu\n"
+"alkaa. Plymouth deaktivoituu ensin. Tervehdyssivu tai live-paneeli lähettää ensimmäisen kehyksensä, jotta\n"
+"Plymouth voi lopettaa toimintansa säilyttäen splash-näytöksensä. Kun 15 sekuntia on kulunut ilman signaalia, se lopettaa\n"
+"normaalisti. Live-, asennetut ja laitekuvat aktivoivat nämä OpenRC-palvelut."
 
 msgid ""
 " renders the\n"
 "simplified website SVG into the fallback image at its native 220 × 220 size, keeping the white\n"
 "circle and black leaf. "
 msgstr ""
+" muuntaa\n"
+"yksinkertaistetun verkkosivuston SVG:n varakuvaksi sen alkuperäisessä 220 × 220 -kokoisessa muodossa säilyttäen valkoisen\n"
+"pyörän ja mustan lehden. "
 
 msgid ""
 " replacement that conflicts with Alpine's, and apk solves against everything"
 " in\n"
 msgstr ""
+" korvaus, joka on ristiriidassa Alpine'n kanssa, ja apk ratkaisee kaikkea "
+"vastaan\n"
 
 msgid ""
 " replacement that conflicts with Alpine's, so apk must never solve across both\n"
 "repositories at once. Nura is never listed in "
 msgstr ""
+" korvaus, joka on ristiriidassa Alpine'n kanssa, joten apk ei saa koskaan ratkaista molempien\n"
+"repositorioiden yli kerralla. Nuraa ei koskaan listata "
 
 msgid ""
 " repositories stay\n"
 "enabled, so ordinary Alpine packages work as usual."
 msgstr ""
+" repositoriot pysyvät\n"
+"aktivoituneina, joten tavalliset Alpine-paketit toimivat normaalisti."
 
 msgid ""
 " repository carrying the custom\n"
 "packages, the matching Alpine stable "
 msgstr ""
+" repositorio, joka sisältää custom\n"
+"-paketteja, vastaava Alpine stable "
 
 msgid " repository."
-msgstr ""
+msgstr " repositorio."
 
 msgid " requests and "
-msgstr ""
+msgstr " pyynnöt ja "
 
 msgid ""
 " requires\n"
 "AVC support and an encoder on native connections, "
 msgstr ""
+" vaatii\n"
+"AVC-tukea ja kooderin natiiviliitännöissä, "
 
 msgid " restart."
-msgstr ""
+msgstr " uudelleen käynnistä."
 
 msgid " returns an error. "
-msgstr ""
+msgstr " palauttaa virheen. "
 
 msgid ""
 " rewrites on-disk metadata\n"
@@ -2239,6 +2755,8 @@ msgid ""
 " runlevel after\n"
 "hardware discovery, and "
 msgstr ""
+" run-taso\n"
+"laitteiden löytämisen jälkeen, ja "
 
 msgid ""
 " runlevel of installed systems and device images. The live\n"
@@ -2250,38 +2768,45 @@ msgid ""
 " runlevel, after filesystem checks and before the root remount\n"
 "and "
 msgstr ""
+" run-taso, tiedostojärjestelmätarkistusten jälkeen ja ennen juurin uudelleenkiinnitystä\n"
+"ja "
 
 msgid " runs "
-msgstr ""
+msgstr " toimii "
 
 msgid " runs Alpine's own init with three injected hooks: it prepares\n"
 msgstr ""
+" suorittaa Alpineen omat init-komentot kolmella injektoitulla hookilla: se "
+"valmistautuu\n"
 
 msgid " runs in the "
-msgstr ""
+msgstr " suoritetaan "
 
 msgid " runs on version tags and on manual runs with both "
 msgstr ""
+" suoritetaan versiotageilla ja manuaalisissa suorituksissa molemmilla "
 
 msgid " scanners."
-msgstr ""
+msgstr " skannereilla."
 
 msgid " scans for 30 seconds. Select "
-msgstr ""
+msgstr " skannaa 30 sekuntia. Valitse "
 
 msgid " section of\n"
-msgstr ""
+msgstr " -osio\n"
 
 msgid " section of "
-msgstr ""
+msgstr " osa "
 
 msgid " section of the source lock."
-msgstr ""
+msgstr " lähtölukon osa."
 
 msgid ""
 " section pins the apps repository URL, indexed architectures and hashes of the\n"
 "apps and web-browser signing keys. The indexes follow the current published package set.\n"
 msgstr ""
+" Osio kiinnittää sovellusten repositorio-URL:n, indeksoidut arkkitehtuurit ja \n"
+"sovellusten hashit sekä verkkoselaimen allekirjoitusavaimet. Indeksit seuraavat nykyistä julkaistua pakettisarjaa.\n"
 
 msgid ""
 " selected by default.\n"
@@ -2289,36 +2814,43 @@ msgid ""
 "authorization errors appear inside the menu. The physical power-button policy lives in\n"
 "Settings, not here."
 msgstr ""
+" valittu oletuksena.\n"
+"Pysäytys tapahtuu välittömästi. Toimet, joita elogind raportoi saatavilla olemattomina, estetään, ja\n"
+"valtuutusvirheet näkyvät valikossa. Fyysisen virtapainikkeen käytäntö sijaitsee\n"
+"Asetuksissa, ei täällä."
 
 msgid " selects Dark Ivy again."
-msgstr ""
+msgstr " valitsee Dark Ivy:n uudelleen."
 
 msgid " serial console at 115200 8n1, and use "
 msgstr ""
 
 msgid " serial console."
-msgstr ""
+msgstr " sarjakonsoli."
 
 msgid " serves a login page and the wasm client on port "
-msgstr ""
+msgstr " tarjoaa kirjautumissivun ja wasm-clientin portilla "
 
 msgid ""
 " session — its own compositor, session bus and autostart —\n"
 "so the machine behaves like a terminal server rather than sharing one desktop. The codec\n"
 "section chooses H.264 ("
 msgstr ""
+" sessio — omat kompositoijansa, sessiobussinsa ja automaattisen käynnistyksensä —\n"
+"niin että kone toimii terminaaliserverina eikä jakaa yhtä työpöytää. Kooderi\n"
+"-osio valitsee H.264 ("
 
 msgid " set "
-msgstr ""
+msgstr " joukko "
 
 msgid " sets "
-msgstr ""
+msgstr " joukot "
 
 msgid " setting in "
-msgstr ""
+msgstr " alkaa vallita "
 
 msgid " settings are unchanged."
-msgstr ""
+msgstr " asetukset pysyvät muuttumattomina."
 
 msgid ""
 " shell — a taskbar written in plain GTK4 and maintained in the\n"
@@ -2326,7 +2858,7 @@ msgid ""
 msgstr ""
 
 msgid " shell, and the numbers are kept as recorded."
-msgstr ""
+msgstr " kuori, ja numerot pidetään kirjatulla tavalla."
 
 msgid ""
 " shell. The x86_64 image passed\n"
@@ -2337,10 +2869,10 @@ msgid ""
 msgstr ""
 
 msgid " ships the bundled copy) and updating the pins in the "
-msgstr ""
+msgstr " lähettää paketoidun kopion) ja päivittää pinit "
 
 msgid " ships without either, under the same tag."
-msgstr ""
+msgstr " lähettää ilman kumpaakaan, saman tagin alle."
 
 msgid ""
 " shows indexed applications first, then matching file and folder names\n"
@@ -2356,38 +2888,51 @@ msgid ""
 " sidecar.\n"
 "Download the assets named in "
 msgstr ""
+" sivukärry.\n"
+"Lataa nimellä mainitut resurssit "
 
 msgid ""
 " site. The separate apps repository, which carries the desktop applications\n"
 "including UFLinux Files, lives at\n"
 msgstr ""
+" sivusto. Erillinen sovellusten repositorio, joka sisältää työpöytäsovellukset\n"
+"mukaan lukien UFLinux Files, sijaitsee\n"
 
 msgid ""
 " site) at GitHub Pages and set the\n"
 "same custom domain in "
 msgstr ""
+" sivusto) GitHub Pagesissä ja aseta\n"
+"sama räätälöity domeeni "
 
 msgid ""
 " so the same disk boots on a machine with no boot variable, and\n"
 "an entry for "
 msgstr ""
+" niin sama levy käynnistyy koneessa, jossa ei ole käynnistysmuuttujaa, ja\n"
+"kirjaus "
 
 msgid " stack for printing and scanning"
-msgstr ""
+msgstr " painamista ja skannaamista varten tarkoitettu keräys"
 
 msgid " starts\n"
-msgstr ""
+msgstr " alkaa\n"
 
 msgid ""
 " starts a screen recording directly when Screen is the mode selected here.\n"
 "While a recording runs, the taskbar shows a red timer: click it to stop, or right-click to\n"
 "pause and resume."
 msgstr ""
+" Aloittaa näytön tallennuksen suoraan, kun Näyttö on täällä valittu tila.\n"
+"Tallennuksen aikana tehtäväpalkki näyttää punaista ajastinta: napsauta sitä pysäyttämiseksi tai oikein napsauta\n"
+"pysäyttämiseen ja jatkamiseen."
 
 msgid ""
 " still selects firmware for initramfs\n"
 "drivers, and the live root includes the "
 msgstr ""
+" valitsee edelleen firmware-ohjelmiston initramfs\n"
+"-ajureille, ja live-root sisältää "
 
 msgid ""
 " stops being served.\n"
@@ -2395,22 +2940,25 @@ msgid ""
 msgstr ""
 
 msgid " subpackages "
-msgstr ""
+msgstr " alipaketit "
 
 msgid " subpackages listed in\n"
-msgstr ""
+msgstr " -luettelossa mainitut alipaketit\n"
 
 msgid " subpackages, which are all included."
-msgstr ""
+msgstr " alipaketit, jotka kaikki on mukana."
 
 msgid " subpackages, which are included."
-msgstr ""
+msgstr " alipaketit, jotka on mukana."
 
 msgid ""
 " subscriptions. Unknown fields and\n"
 "requests larger than 256 KiB are rejected — this is a project interface, not a general\n"
 "command-forwarding API. "
 msgstr ""
+" tilaukset. Tuntemattomat kentät ja \n"
+"pyynnöt, jotka ovat suurempia kuin 256 KiB, hylätään — tämä on projektin käyttöliittymä, ei yleistä \n"
+"komennon välitys-API:ta. "
 
 msgid ""
 " supports EAP-TLS, PEAP/MSCHAPv2 and TTLS/PAP. Supply a valid CA, the\n"
@@ -2426,6 +2974,8 @@ msgid ""
 " supports this directly — it\n"
 "accepts any OpenSSL-capable private key under "
 msgstr ""
+" tukee tätä suoraan — se\n"
+"hyväksyy minkä tahansa OpenSSL-kykenevän yksityisen avaimen alla "
 
 msgid ""
 " swap off the devices the service created and reset the zram device, so a\n"
@@ -2433,7 +2983,7 @@ msgid ""
 msgstr ""
 
 msgid " switch does four things at once: starts "
-msgstr ""
+msgstr " kytkin tekee neljä asiaa yhtä aikaa: aloittaa "
 
 msgid ""
 " switch turns the rest on, and an entry says which rule\n"
@@ -2446,9 +2996,12 @@ msgid ""
 "already trusted key is an administrator operation; this version does not implement unattended\n"
 "key rollover or dual-signature migration."
 msgstr ""
+" Allekirjoitussalaisuuden vaihtaminen. Jo luotetun\n"
+"avaimen korvaaminen on hallintatoimenpide; tässä versiossa ei toteuteta valvomatonta\n"
+"avaimen siirtymistä tai kaksiallekirjoitusmigraatiota."
 
 msgid " tab manages "
-msgstr ""
+msgstr " välilehti hallinnoi "
 
 msgid ""
 " table, so the\n"
@@ -2463,9 +3016,12 @@ msgid ""
 "precedence over the drop-in and may override the saved boot selection; the UI then shows\n"
 "the profile actually in effect."
 msgstr ""
+" on\n"
+"edellä drop-in -vaihtoehdon suhteen ja voi korvata tallennetun käynnistysvalinnan; käyttöliittymä näyttää\n"
+"sitten todella voimassa olevan profiilin."
 
 msgid " take precedence."
-msgstr ""
+msgstr " on etusija."
 
 msgid ""
 " tap is a\n"
@@ -2479,6 +3035,11 @@ msgid ""
 "but not part of the ISO publication gate. PC and VM images have configured QEMU boot tests;\n"
 "board-specific images need physical hardware validation."
 msgstr ""
+" Kohdejärjestelmät eivät ole laitteita vaan koneita: ne kirjoittavat sisäiselle levylle tai USB\n"
+"-muistikortille, käynnistyvät BIOS tai x86_64 UEFI -kautta ja ovat ainoat kuvat, joissa on BIOS ja UEFI -käynnistysketju\n"
+" samalla levyllä. Laittekuvat ovat täydentäviä: ne rakennetaan taggeihin ja liitetään julkaisuun\n"
+", mutta eivät kuulu ISO-julkaisun porttiin. PC- ja VM-kuvilla on konfiguroituja QEMU-käynnistystestejä;\n"
+" laittekohtaiset kuvat vaativat fyysisen laitteiston validoinnin."
 
 msgid ""
 " targets are not boards but machines: they write to an internal disk or to a\n"
@@ -2490,22 +3051,28 @@ msgid ""
 " taskbar shell, and UFLinux's own GTK4\n"
 "applications. Nothing pulls in a desktop environment. Settings and UFLinux Files use libadwaita; the desktop shell uses GTK4."
 msgstr ""
+" tehtäväpalkin kuori sekä UFLinux:n omat GTK4\n"
+"-sovellukset. Mikään ei tuo mukaan työpöytäympäristöä. Asetukset ja UFLinux-tiedostot käyttävät libadwaitaa; työpöytäkuori käyttää GTK4:ää."
 
 msgid " terminal, opened with "
-msgstr ""
+msgstr " terminaali, avattu "
 
 msgid ""
 " that signs\n"
 "those packages, and a build resolves one exact release tag ("
 msgstr ""
+" jotka allekirjoittavat\n"
+"nämä paketit, ja build ratkaisee yhden tarkan release-tagin ("
 
 msgid " The "
-msgstr ""
+msgstr " Se "
 
 msgid ""
 " The Adreno driver is built in as\n"
 "well, so "
 msgstr ""
+" Adreno-draiveri on sisäänrakennettu\n"
+"myös, joten "
 
 msgid " the Alpine installer writes GRUB to the PReP partition."
 msgstr ""
@@ -2520,11 +3087,15 @@ msgid ""
 " The installed desktop is measured and accepted at 512 MiB of\n"
 "RAM with one display and zram swap."
 msgstr ""
+" Asennettu työpöytä mitataan ja hyväksytään 512 MiB\n"
+"RAM-muistilla yhdellä näytöllä ja zram-vaihtomuistilla."
 
 msgid ""
 " the kernel stays at Kbuild's own optimization level because its module\n"
 "link failed a fortified-read check at "
 msgstr ""
+" ydin pysyy Kbuildin omalla optimointitasolla, koska sen moduulin\n"
+"link epäonnistui vahvistetussa-luku-tarkistuksessa "
 
 msgid ""
 " the panels use, so a hotkey change and a slider change reach the same\n"
@@ -2533,40 +3104,46 @@ msgid ""
 msgstr ""
 
 msgid " The profile always runs\n"
-msgstr ""
+msgstr " Profiili suoritetaan aina\n"
 
 msgid " The UFLinux kernel flavours are built in\n"
-msgstr ""
+msgstr " UFLinux-ydinsuuttimet on rakennettu sisään\n"
 
 msgid " The vendor kernel this board boots enables\n"
-msgstr ""
+msgstr " Tämän kortin käynnistämä myyjän ydin mahdollistaa\n"
 
 msgid ""
 " The whole HDMI chain is loadable\n"
 "modules — the Dragon Q6A's bridge is described in the device tree as "
 msgstr ""
+" Koko HDMI-ketju on latauskykyisiä\n"
+"moduuleja — Dragon Q6A:n silta kuvataan laitetrivessä seuraavasti "
 
 msgid ""
 " theme, built from the\n"
 "pinned upstream source in "
 msgstr ""
+" teema, rakennettu \n"
+"pinnoitetusta ylävirtaan olevasta lähteestä "
 
 msgid " theme, which ships as its own\n"
-msgstr ""
+msgstr " teema, joka toimitetaan omana\n"
 
 msgid " therefore sets\n"
-msgstr ""
+msgstr " siksi asettaa\n"
 
 msgid " thresholds rather than percentages — "
-msgstr ""
+msgstr " rajat kuin prosentit — "
 
 msgid " through "
-msgstr ""
+msgstr " kautta "
 
 msgid ""
 " to a paired recipient that\n"
 "supports Object Push. "
 msgstr ""
+" parilliseen vastaanottajaan, joka\n"
+"tukee Object Push -toimintoa. "
 
 msgid ""
 " to allow\n"
@@ -2578,6 +3155,8 @@ msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
 "("
 msgstr ""
+" ilmoittaa sen ja jäisi pois. QUP I2C-ohjain\n"
+"("
 
 msgid ""
 " to every later job, so that a\n"
@@ -4429,7 +5008,7 @@ msgid ""
 msgstr ""
 
 msgid "A small system. Room for your ideas."
-msgstr ""
+msgstr "Pieni järjestelmä. Tilaa ideillesi."
 
 msgid ""
 "A version tag builds the release package set and exposes the key only to trusted signing,\n"
@@ -4440,7 +5019,7 @@ msgid "A Wayland desktop"
 msgstr ""
 
 msgid "aarch64"
-msgstr ""
+msgstr "aarch64"
 
 msgid "aarch64 ISO installs"
 msgstr ""
@@ -4468,7 +5047,7 @@ msgid "Add Device"
 msgstr ""
 
 msgid "Add printer…"
-msgstr ""
+msgstr "Lisää tulostin…"
 
 msgid "Add the "
 msgstr ""
@@ -4489,7 +5068,7 @@ msgid "Adopting a fork"
 msgstr ""
 
 msgid "Adwaita"
-msgstr ""
+msgstr "Adwaita"
 
 msgid "Adwaita dark scheme of "
 msgstr ""
@@ -4512,10 +5091,10 @@ msgid "After upgrading, review "
 msgstr ""
 
 msgid "All Applications"
-msgstr ""
+msgstr "Kaikki sovellukset"
 
 msgid "Alpine"
-msgstr ""
+msgstr "Alpine"
 
 msgid "Alpine "
 msgstr ""
@@ -4529,7 +5108,7 @@ msgid ""
 msgstr ""
 
 msgid "Alpine Linux"
-msgstr ""
+msgstr "Alpine Linux"
 
 msgid "Alpine packages"
 msgstr ""
@@ -4623,7 +5202,7 @@ msgid "apps"
 msgstr ""
 
 msgid "Architecture"
-msgstr ""
+msgstr "Arkkitehtuuri"
 
 msgid ""
 "Architecture support does not guarantee a usable local GPU, so the splash on physical\n"
@@ -4634,7 +5213,7 @@ msgid "Architectures and boot"
 msgstr ""
 
 msgid "Area"
-msgstr ""
+msgstr "Alue"
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr ""
@@ -4646,13 +5225,13 @@ msgid "Artifact"
 msgstr ""
 
 msgid "Artwork & licenses"
-msgstr ""
+msgstr "Kuvitukset ja luvat"
 
 msgid "Artwork and licences"
 msgstr ""
 
 msgid "Artwork and licenses"
-msgstr ""
+msgstr "Kuvitukset ja luvat"
 
 msgid "Aspect"
 msgstr ""
@@ -4661,7 +5240,7 @@ msgid "Asset"
 msgstr ""
 
 msgid "Astro Starlight"
-msgstr ""
+msgstr "Astro Starlight"
 
 msgid "At or below "
 msgstr ""
@@ -4713,7 +5292,7 @@ msgid ""
 msgstr ""
 
 msgid "Balanced"
-msgstr ""
+msgstr "Tasapaino"
 
 msgid "BBRv3 as the default congestion control"
 msgstr ""
@@ -4759,7 +5338,7 @@ msgid "BIOS and UEFI"
 msgstr ""
 
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 msgid "Bluetooth and WireGuard VPN"
 msgstr ""
@@ -4774,7 +5353,7 @@ msgid "Bluetooth panel"
 msgstr ""
 
 msgid "BlueZ"
-msgstr ""
+msgstr "BlueZ"
 
 msgid "Board id"
 msgstr ""
@@ -4937,7 +5516,7 @@ msgid "CC0"
 msgstr "CC0"
 
 msgid "Celluloid"
-msgstr ""
+msgstr "Celluloid"
 
 msgid "Changes are written to "
 msgstr ""
@@ -5048,7 +5627,7 @@ msgid "Configurable "
 msgstr ""
 
 msgid "Configuration"
-msgstr ""
+msgstr "Käyttöasetukset"
 
 msgid ""
 "Configuration preservation: modified system defaults survived package reinstallation, and a\n"
@@ -5074,7 +5653,7 @@ msgid ""
 msgstr ""
 
 msgid "ConnMan"
-msgstr ""
+msgstr "ConnMan"
 
 msgid "ConnMan + iwd, managed from Settings"
 msgstr ""
@@ -5135,7 +5714,7 @@ msgid "CPU vulnerability workarounds"
 msgstr ""
 
 msgid "Ctrl+F"
-msgstr ""
+msgstr "Ctrl+F"
 
 msgid "CUPS"
 msgstr "CUPS"
@@ -5152,7 +5731,7 @@ msgid ""
 msgstr ""
 
 msgid "Dark Ivy"
-msgstr ""
+msgstr "Dark Ivy"
 
 msgid ""
 "Dark Ivy by Garrett LeSage; Endless Shapes and the Symbolics images by Jakub"
@@ -5271,7 +5850,7 @@ msgid "Directory"
 msgstr ""
 
 msgid "disabled"
-msgstr ""
+msgstr "pois käytöstä"
 
 msgid "disabled by default"
 msgstr ""
@@ -5324,10 +5903,10 @@ msgid ""
 msgstr ""
 
 msgid "Documentation"
-msgstr ""
+msgstr "Dokumentaatio"
 
 msgid "DOCUMENTATION"
-msgstr ""
+msgstr "DOCUMENTATION"
 
 msgid "Documentation contributions"
 msgstr ""
@@ -5339,7 +5918,7 @@ msgid "Download UFLinux"
 msgstr ""
 
 msgid "Downloads"
-msgstr ""
+msgstr "Lataukset"
 
 msgid "Downloads and verification"
 msgstr ""
@@ -5388,16 +5967,16 @@ msgid "End the process explicitly"
 msgstr ""
 
 msgid "Enter"
-msgstr ""
+msgstr "Enter"
 
 msgid "Enterprise Wi-Fi"
-msgstr ""
+msgstr "Yritys Wi-Fi"
 
 msgid "ephemeral development key"
 msgstr ""
 
 msgid "Escape"
-msgstr ""
+msgstr "Escape"
 
 msgid "ESP"
 msgstr "ESP"
@@ -5451,7 +6030,7 @@ msgid "experimental"
 msgstr ""
 
 msgid "Experimental"
-msgstr ""
+msgstr "Kokeellinen"
 
 msgid "Experimental compressed live root"
 msgstr ""
@@ -5463,7 +6042,7 @@ msgid "Explore the live session"
 msgstr ""
 
 msgid "f2fs"
-msgstr ""
+msgstr "f2fs"
 
 msgid "F2FS"
 msgstr "F2FS"
@@ -5509,10 +6088,10 @@ msgid "fetched and unpacked"
 msgstr ""
 
 msgid "File manager"
-msgstr ""
+msgstr "Tiedostonhallinta"
 
 msgid "File Roller"
-msgstr ""
+msgstr "File Roller"
 
 msgid "filename"
 msgstr ""
@@ -5521,7 +6100,7 @@ msgid "Files (UFLinux Files)"
 msgstr ""
 
 msgid "Filesystem"
-msgstr ""
+msgstr "Tietosysteemi"
 
 msgid "Filesystem under "
 msgstr ""
@@ -5536,7 +6115,7 @@ msgid "Firefox can be in the UFLinux apps repository, in Alpine's "
 msgstr ""
 
 msgid "Firmware"
-msgstr ""
+msgstr "Laiteohjelmisto"
 
 msgid "Firmware for built-in drivers is listed explicitly."
 msgstr ""
@@ -5560,10 +6139,10 @@ msgid "fixed"
 msgstr ""
 
 msgid "Flathub"
-msgstr ""
+msgstr "Flathub"
 
 msgid "FlatPark"
-msgstr ""
+msgstr "FlatPark"
 
 msgid "flavour"
 msgstr ""
@@ -5646,7 +6225,7 @@ msgid ""
 msgstr ""
 
 msgid "Get started"
-msgstr ""
+msgstr "Aloita"
 
 msgid ""
 "Get started with UFLinux. Explore installation, the desktop, supported "
@@ -5654,7 +6233,7 @@ msgid ""
 msgstr ""
 
 msgid "GitHub Actions"
-msgstr ""
+msgstr "GitHub Actions"
 
 msgid ""
 "GitHub schedules nine independent package jobs for x86_64 and eight for each other\n"
@@ -5673,10 +6252,10 @@ msgid "GNOME Disks"
 msgstr ""
 
 msgid "GPL-3.0-only"
-msgstr ""
+msgstr "GPL-3.0-only"
 
 msgid "gpu-screen-recorder"
-msgstr ""
+msgstr "gpu-screen-recorder"
 
 msgid "Grab the ISO for your machine from the\n"
 msgstr ""
@@ -5697,7 +6276,7 @@ msgid "GRUB"
 msgstr "GRUB"
 
 msgid "GRUB, BIOS + UEFI"
-msgstr ""
+msgstr "GRUB, BIOS + UEFI"
 
 msgid "GRUB, BIOS and UEFI"
 msgstr ""
@@ -5838,10 +6417,10 @@ msgid ""
 msgstr ""
 
 msgid "htop"
-msgstr ""
+msgstr "htop"
 
 msgid "https://store.uflinux.org/"
-msgstr ""
+msgstr "https://store.uflinux.org/"
 
 msgid "Hypervisors"
 msgstr ""
@@ -5905,7 +6484,7 @@ msgid ""
 msgstr ""
 
 msgid "Inactivity"
-msgstr ""
+msgstr "Toimettomuus"
 
 msgid "Include a PReP boot partition."
 msgstr ""
@@ -5941,7 +6520,7 @@ msgid "installed"
 msgstr ""
 
 msgid "Installed"
-msgstr ""
+msgstr "Asennetut"
 
 msgid "Installed applications"
 msgstr ""
@@ -5988,7 +6567,7 @@ msgid ""
 msgstr ""
 
 msgid "IronRDP"
-msgstr ""
+msgstr "IronRDP"
 
 msgid "Is Bluetooth supported?"
 msgstr ""
@@ -6064,7 +6643,7 @@ msgid ""
 msgstr ""
 
 msgid "iwd"
-msgstr ""
+msgstr "iwd"
 
 msgid "Keep the Alpine branch on a currently supported release with "
 msgstr ""
@@ -6075,7 +6654,7 @@ msgid ""
 msgstr ""
 
 msgid "Kernel"
-msgstr ""
+msgstr "Kerneli"
 
 msgid "Kernel and system tuning"
 msgstr ""
@@ -6096,7 +6675,7 @@ msgid "Keyboard behaviour"
 msgstr ""
 
 msgid "Keyboard shortcuts"
-msgstr ""
+msgstr "Näppäimistön pikanäppäimet"
 
 msgid "Keys"
 msgstr ""
@@ -6141,7 +6720,7 @@ msgid "Licensing your contribution"
 msgstr ""
 
 msgid "live / live"
-msgstr ""
+msgstr "live / live"
 
 msgid ""
 "Live boot, installation and installed reboot on every configured run. BIOS "
@@ -6181,7 +6760,7 @@ msgid "Log out, Restart and Shut down ask for confirmation with "
 msgstr ""
 
 msgid "Loupe"
-msgstr ""
+msgstr "Loupe"
 
 msgid "LZ4 on "
 msgstr ""
@@ -6193,7 +6772,7 @@ msgid "Machines and boards"
 msgstr ""
 
 msgid "Main navigation"
-msgstr ""
+msgstr "Päänavigointi"
 
 msgid ""
 "Mainframes commonly lack a local display. UFLinux provides a serial console, and the\n"
@@ -6205,10 +6784,10 @@ msgid "Maintenance"
 msgstr ""
 
 msgid "Make default"
-msgstr ""
+msgstr "Tee oletukseksi"
 
 msgid "Mako"
-msgstr ""
+msgstr "Mako"
 
 msgid "Maximize the focused window"
 msgstr ""
@@ -6226,19 +6805,19 @@ msgid "mimalloc 3.7.0 with "
 msgstr ""
 
 msgid "Mission Center"
-msgstr ""
+msgstr "Mission Center"
 
 msgid "Models"
 msgstr ""
 
 msgid "Modloop"
-msgstr ""
+msgstr "Modloop"
 
 msgid "Module signing"
 msgstr ""
 
 msgid "Moonlight (GameStream)"
-msgstr ""
+msgstr "Moonlight (GameStream)"
 
 msgid "Moonlight streaming"
 msgstr ""
@@ -6409,10 +6988,10 @@ msgid "Nura, the postmarketOS distribution, is now used "
 msgstr ""
 
 msgid "NVIDIA Graphics"
-msgstr ""
+msgstr "NVIDIA-grafiikka"
 
 msgid "off"
-msgstr ""
+msgstr "pois"
 
 msgid ""
 "On an application's own page you can go further and pick a source for just that\n"
@@ -6481,7 +7060,7 @@ msgid "Open "
 msgstr ""
 
 msgid "Open Document Scanner"
-msgstr ""
+msgstr "Avaa Dokumenttiskanneri"
 
 msgid "open kernel module supports Turing and newer"
 msgstr ""
@@ -6587,7 +7166,7 @@ msgid ""
 msgstr ""
 
 msgid "Pair"
-msgstr ""
+msgstr "Yhdistä"
 
 msgid "Panel / taskbar"
 msgstr ""
@@ -6602,7 +7181,7 @@ msgid "Papirus is supplied by Alpine and keeps its own licence."
 msgstr ""
 
 msgid "Papirus-Dark"
-msgstr ""
+msgstr "Papirus-Dark"
 
 msgid "Papirus-Dark icons"
 msgstr ""
@@ -6673,7 +7252,7 @@ msgid "Pick "
 msgstr ""
 
 msgid "Pila"
-msgstr ""
+msgstr "Pila"
 
 msgid ""
 "Pila uses DRM/KMS for the local desktop. On supported GPUs, Mesa Zink runs\n"
@@ -6691,7 +7270,7 @@ msgid ""
 msgstr ""
 
 msgid "pipewire-pulse"
-msgstr ""
+msgstr "pipewire-pulse"
 
 msgid "Point the "
 msgstr ""
@@ -6718,13 +7297,13 @@ msgid "Power profile drop-ins"
 msgstr ""
 
 msgid "Power saver"
-msgstr ""
+msgstr "Virtasäästö"
 
 msgid "PowerPC:"
-msgstr ""
+msgstr "PowerPC:"
 
 msgid "ppc64le"
-msgstr ""
+msgstr "ppc64le"
 
 msgid "ppc64le and riscv64 have no UFLinux flavour for the generic ISO"
 msgstr ""
@@ -6750,10 +7329,10 @@ msgid "Previous gzip/XZ image"
 msgstr ""
 
 msgid "Print test page"
-msgstr ""
+msgstr "Tulosta testisivu"
 
 msgid "Printing"
-msgstr ""
+msgstr "Tulostus"
 
 msgid "Printing and scanning are "
 msgstr ""
@@ -6777,7 +7356,7 @@ msgid "Provenance control"
 msgstr ""
 
 msgid "Ptyxis"
-msgstr ""
+msgstr "Ptyxis"
 
 msgid "public"
 msgstr ""
@@ -6826,10 +7405,10 @@ msgid ""
 msgstr ""
 
 msgid "qemu-ppc64le"
-msgstr ""
+msgstr "qemu-ppc64le"
 
 msgid "qemu-riscv64"
-msgstr ""
+msgstr "qemu-riscv64"
 
 msgid "QEMU, KVM and other hypervisors"
 msgstr ""
@@ -6850,7 +7429,7 @@ msgid "RAM / 4"
 msgstr "RAM / 4"
 
 msgid "Raspberry Pi 3–5"
-msgstr ""
+msgstr "Raspberry Pi 3–5"
 
 msgid "Raspberry Pi 3, 4 and 5"
 msgstr ""
@@ -6880,7 +7459,7 @@ msgid ""
 msgstr ""
 
 msgid "Receive Files"
-msgstr ""
+msgstr "Vastaanota tiedostoja"
 
 msgid "Record results as JSON with optional keys "
 msgstr ""
@@ -6966,7 +7545,7 @@ msgid "Replace the reserved "
 msgstr ""
 
 msgid "Report an issue"
-msgstr ""
+msgstr "Ilmoita ongelma"
 
 msgid "Report readiness and visibility"
 msgstr ""
@@ -6996,7 +7575,7 @@ msgid "restart"
 msgstr ""
 
 msgid "Restore default wallpaper"
-msgstr ""
+msgstr "Palauta oletustaustakuva"
 
 msgid "Restore it"
 msgstr ""
@@ -7022,7 +7601,7 @@ msgid "Right column"
 msgstr ""
 
 msgid "riscv64"
-msgstr ""
+msgstr "riscv64"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Role"
@@ -7038,7 +7617,7 @@ msgid "ROOM FOR YOUR IDEAS"
 msgstr ""
 
 msgid "ROOT"
-msgstr ""
+msgstr "ROOT"
 
 msgid ""
 "Root D-Bus helper, authorized per typed operation with polkit. Exits after "
@@ -7046,7 +7625,7 @@ msgid ""
 msgstr ""
 
 msgid "Root filesystem"
-msgstr ""
+msgstr "Juuritiedostojärjestelmä"
 
 msgid "Root fs"
 msgstr ""
@@ -7082,7 +7661,7 @@ msgid "SANE"
 msgstr "SANE"
 
 msgid "Save location"
-msgstr ""
+msgstr "Tallennuspaikka"
 
 msgid "Screen"
 msgstr "Näyttö"
@@ -7100,7 +7679,7 @@ msgid "Screenshots and recording"
 msgstr ""
 
 msgid "Search"
-msgstr ""
+msgstr "Haku"
 
 msgid ""
 "Search takes focus when the menu opens. Arrow keys move through applications"
@@ -7116,7 +7695,7 @@ msgid "Secret"
 msgstr ""
 
 msgid "Secure Boot"
-msgstr ""
+msgstr "Secure Boot"
 
 msgid "See "
 msgstr ""
@@ -7130,10 +7709,10 @@ msgid ""
 msgstr ""
 
 msgid "Select language"
-msgstr ""
+msgstr "Valitse kieli"
 
 msgid "Send via Bluetooth"
-msgstr ""
+msgstr "Lähetä Bluetooth:n kautta"
 
 msgid "separate"
 msgstr ""
@@ -7151,7 +7730,7 @@ msgid "Service"
 msgstr "Palvelu"
 
 msgid "Session"
-msgstr ""
+msgstr "Sesointi"
 
 msgid "Session settings"
 msgstr ""
@@ -7231,7 +7810,7 @@ msgid "Show all packages"
 msgstr ""
 
 msgid "Show PIN"
-msgstr ""
+msgstr "Näytä PIN-koodi"
 
 msgid "Show the boot menu"
 msgstr ""
@@ -7243,7 +7822,7 @@ msgid "Show the desktop"
 msgstr ""
 
 msgid "Shut down"
-msgstr ""
+msgstr "Sammuta"
 
 msgid "Signed APKs plus "
 msgstr ""
@@ -7346,10 +7925,10 @@ msgid "Start here"
 msgstr ""
 
 msgid "Start menu"
-msgstr ""
+msgstr "Käynnistysvalikko"
 
 msgid "Start menu and taskbar"
-msgstr ""
+msgstr "Aloitusvalikko ja työpöydän päällinen"
 
 msgid "Start menu navigation"
 msgstr ""
@@ -7358,7 +7937,7 @@ msgid "Start or ensure the hidden resident process"
 msgstr ""
 
 msgid "Start service"
-msgstr ""
+msgstr "Käynnistä palvelu"
 
 msgid "Start with the essentials."
 msgstr ""
@@ -7389,16 +7968,16 @@ msgid "Still open"
 msgstr ""
 
 msgid "Stop service"
-msgstr ""
+msgstr "Pysäytä palvelu"
 
 msgid "Store"
-msgstr ""
+msgstr "Kauppa"
 
 msgid "Stripped executables: "
 msgstr ""
 
 msgid "Super+L"
-msgstr ""
+msgstr "Super+L"
 
 msgid "supplementary"
 msgstr ""
@@ -7438,7 +8017,7 @@ msgid "Taskbar menus can be opened directly:"
 msgstr ""
 
 msgid "Terminal"
-msgstr ""
+msgstr "Pääte"
 
 msgid "Terminal (Ptyxis)"
 msgstr ""
@@ -8246,7 +8825,7 @@ msgid "Toggle the Start menu"
 msgstr ""
 
 msgid "Transmission"
-msgstr ""
+msgstr "Transmission"
 
 msgid "Tray icons"
 msgstr ""
@@ -8321,13 +8900,13 @@ msgid "UEFI with GRUB"
 msgstr ""
 
 msgid "UEFI:"
-msgstr ""
+msgstr "UEFI:"
 
 msgid "UFLinux"
-msgstr ""
+msgstr "UFLinux"
 
 msgid "UFLinux "
-msgstr ""
+msgstr "UFLinux "
 
 msgid "UFLinux apps"
 msgstr ""
@@ -8361,7 +8940,7 @@ msgid ""
 msgstr ""
 
 msgid "UFLinux Files"
-msgstr ""
+msgstr "UFLinux tiedostot"
 
 msgid "UFLinux Files ("
 msgstr ""
@@ -8444,7 +9023,7 @@ msgid "UFLinux signs with an "
 msgstr ""
 
 msgid "UFLinux Software"
-msgstr ""
+msgstr "UFLinux ohjelmisto"
 
 msgid ""
 "UFLinux Software is the application you open to put something on the machine and\n"
@@ -8474,13 +9053,13 @@ msgid "UFLinux website"
 msgstr ""
 
 msgid "UFlinux-project/apps"
-msgstr ""
+msgstr "UFlinux-project/apps"
 
 msgid "UFlinux-project/docs"
-msgstr ""
+msgstr "UFlinux-project/docs"
 
 msgid "UFlinux-project/store"
-msgstr ""
+msgstr "UFlinux-project/store"
 
 msgid "UFLinux's own code and packages are "
 msgstr ""
@@ -8544,7 +9123,7 @@ msgid "Used by"
 msgstr ""
 
 msgid "user / user"
-msgstr ""
+msgstr "user / user"
 
 msgid "User preferences live under "
 msgstr ""
@@ -8873,7 +9452,7 @@ msgid "Writing it"
 msgstr ""
 
 msgid "x86_64"
-msgstr ""
+msgstr "x86_64"
 
 msgid "x86_64 and aarch64"
 msgstr ""
@@ -8882,7 +9461,7 @@ msgid "x86_64 ISO, BIOS and UEFI"
 msgstr ""
 
 msgid "x86_64, aarch64"
-msgstr ""
+msgstr "x86_64, aarch64"
 
 msgid "XFS"
 msgstr "XFS"
@@ -8930,7 +9509,7 @@ msgid "Your system.<br />Your next step."
 msgstr ""
 
 msgid "zram"
-msgstr ""
+msgstr "zram"
 
 msgid "zram "
 msgstr ""
@@ -8945,7 +9524,7 @@ msgid "Zstandard level 19"
 msgstr ""
 
 msgid "zswap"
-msgstr ""
+msgstr "zswap"
 
 msgid "zswap "
 msgstr ""
@@ -8979,3 +9558,2033 @@ msgstr "Hae kieliä"
 
 msgid "{count} languages"
 msgstr "{count} kieltä"
+
+msgid "\nbefore reading "
+msgstr ""
+"\n"
+"ennen lukemista "
+
+msgid "\nfor differences between tagged images and current builds."
+msgstr ""
+"\n"
+"merkittyjen kuvien ja nykyisten buildien välisille eroille."
+
+msgid "\nfor the complete shortcut and mount reference."
+msgstr ""
+"\n"
+"koko oikopolkun ja kiinnitysviitteen osalta."
+
+msgid "\nin place of "
+msgstr ""
+"\n"
+"sen sijaan "
+
+msgid "\nin the three-dot menu or open it from Files. An APK whose signature cannot be\nverified requires separate confirmation and fresh administrator authorization."
+msgstr ""
+"\n"
+"kolmen pisteen valikossa tai avaa se Tiedostoista. APK, jonka allekirjoitusta ei voida\n"
+"todentaa, edellyttää erillistä vahvistusta ja uutta hallintajärjestelmän käyttäjän valtuutusta."
+
+msgid "\non its welcome screen to use a shell, or run "
+msgstr ""
+"\n"
+"vastaanotossäällään kuoren käyttämiseksi tai suorittamiseksi "
+
+msgid "\non ppc64le, and GNOME's "
+msgstr ""
+"\n"
+"on ppc64le, ja GNOME:n "
+
+msgid "\nor a computer prepared with "
+msgstr ""
+"\n"
+"tai tietokone, joka on valmistettu "
+
+msgid "\nrestores a snapped window."
+msgstr ""
+"\n"
+"palauttaa rikkoutuneen ikkunan."
+
+msgid "\nstill uses labwc and selects the UFLinux Web Browser."
+msgstr ""
+"\n"
+"käyttää edelleen labwc:tä ja valitsee UFLinux verkkoselaimen."
+
+msgid "\nto change the default source order. A source chosen for an application on its\nown page is remembered for that application."
+msgstr ""
+"\n"
+"oletuslähteiden järjestyksen muuttaminen. Sovellukselle sen\n"
+"omalla sivulla valittu lähde muistetaan kyseiselle sovellukselle."
+
+msgid "\nto check the ISO and its build attestation."
+msgstr ""
+"\n"
+"tarkistaa ISO ja sen build-attestaatio."
+
+msgid "\nto close it and "
+msgstr ""
+"\n"
+"sulkea se ja "
+
+msgid "\nto follow the progress of a transaction."
+msgstr ""
+"\n"
+"seurata transaktion edistymistä."
+
+msgid "\nto scan, "
+msgstr ""
+"\n"
+"skannata, "
+
+msgid "\nto show two tabs side by side or separate them. "
+msgstr ""
+"\n"
+"näyttää kaksi välilehteä rinnakkain tai erottaa ne toisistaan. "
+
+msgid " (HardInfo2),\n"
+msgstr ""
+
+msgid " adds or removes the current folder's sidebar bookmark."
+msgstr " lisää tai poistaa nykyisen kansion sivupalkin merkinnän."
+
+msgid " and apply the change. Settings saves personal overrides in\n"
+msgstr " ja sovita muutos. Asetukset tallentavat henkilökohtaiset ylitykset\n"
+
+msgid " and approve any authorization prompt for the chosen\nsource. Follow the transaction in "
+msgstr ""
+" ja hyväksy kaikki valitun\n"
+"lähteen valtuutuspyynnöt. Seuraa transaktiota "
+
+msgid " and browse a category, or search for the app name."
+msgstr " ja selaa luokkaa tai etsi sovelluksen nimi."
+
+msgid " and choose "
+msgstr " ja valitse "
+
+msgid " and choose the installed\ncopy you want to remove. A package and a Flatpak for the same app may be listed\nseparately."
+msgstr ""
+
+msgid " and find the result in\n"
+msgstr " ja löydä tulos\n"
+
+msgid " and keep the computer powered on. If a download fails, choose\n"
+msgstr " ja pidä tietokone käynnissä. Jos lataus epäonnistuu, valitse\n"
+
+msgid " and remove the installation\nmedia before handing over the computer. The mounted-target CLI accepts "
+msgstr ""
+" ja poista asennus\n"
+"media ennen tietokoneen luovuttamista. Asennettu-kohde CLI hyväksyy "
+
+msgid " and remove the installation media. The next\nperson to start the computer creates the administrator account."
+msgstr ""
+" ja poista asennusmedia. Seuraava\n"
+"henkilö, joka käynnistää tietokoneen, luo hallintatilin."
+
+msgid " and search for your language. The wizard changes\nlanguage immediately. Missing translations appear in English."
+msgstr ""
+" ja etsi kielisi. Viisari vaihtaa\n"
+"kieltä välittömästi. Puuttuvat käännökset näkyvät englanniksi."
+
+msgid " and search. App classification uses metadata\nincluding AppStream and installed desktop entries, plus the alias table used\nto map APK packages to applications."
+msgstr ""
+" ja hakua. Sovellusten luokittelu käyttää meta-tietoja\n"
+", mukaan lukien AppStream ja asennetut työpöytäkirjaukset, sekä alias-taulukkoa\n"
+", jota käytetään APK-pakettien kartoittamiseen sovelluksiksi."
+
+msgid " and select a Wi-Fi network. Enter its password if prompted.\nUse the Settings link in the menu to manage saved networks, Ethernet, or VPN."
+msgstr ""
+" ja valitse Wi-Fi-verkko. Syötä sen salasana, jos pyydetään.\n"
+"Käytä valikossa olevaa Asetukset -linkkiä tallennettujen verkkojen, Ethernetin tai VPN:n hallintaan."
+
+msgid " and the boot filesystem separately at "
+msgstr " ja käynnistysjärjestelmän tiedostojärjestelmä erikseen osoitteessa "
+
+msgid " and the project’s\n"
+msgstr " ja hankkeen\n"
+
+msgid " and upgrade transactions retain\n"
+msgstr " ja päivitystransaktiot säilyttävät\n"
+
+msgid " and, on x86_64,\n"
+msgstr ""
+
+msgid " at 115200 baud, 8N1.\nThe text wizard appears before login. You do not need a default password."
+msgstr ""
+" 115 200 baudilla, 8N1.\n"
+"Tekstivihki ilmestyy ennen kirjautumista. Vakiolaskentaohjetta ei tarvita."
+
+msgid " before first boot. Complete the "
+msgstr " ennen ensimmäistä käynnistystä. Täytä "
+
+msgid " by repository and architecture."
+msgstr " tallennuspaikan ja arkkitehtuurin mukaan."
+
+msgid " can undo the most recent supported file operation."
+msgstr " voi peruuttaa viimeisimmän tuetun tiedostotoimenpiteen."
+
+msgid " cancels and "
+msgstr " peruu ja "
+
+msgid " carefully before confirming. The\nerase option deletes the contents of the selected disk. When installation\nfinishes, choose "
+msgstr ""
+" tarkasti ennen vahvistamista. Vaihtoehto \n"
+"Poista poistaa valitun levyn sisällön. Kun asennus\n"
+"on valmis, valitse "
+
+msgid " contains "
+msgstr " sisältää "
+
+msgid " controls how supported applications display dates and\nnumbers. The automatic setting follows the display language."
+msgstr ""
+" ohjaa, miten tuetut sovellukset näyttävät päivämääriä ja\n"
+"lukuja. Automaattinen asetus seuraa näyttökieltä."
+
+msgid " controls. The included codec filter uses detected hardware\ndecoding support to limit which video formats the browser advertises to sites."
+msgstr ""
+" ohjaimet. Mukana oleva kooderi-suodatin käyttää havaittua laitteistollista\n"
+"dekoodaus-tukea rajoittaakseen, mitä videomuotoja selain ilmoittaa sivustoille."
+
+msgid " covers all three installer entry points. You can\nalso use a preinstalled "
+msgstr ""
+" kattaa kaikki kolme asentajan käyttöpistettä. Voit\n"
+"myös käyttää ennalta asennettua "
+
+msgid " data is available.\nWhen it is unavailable, the simplified UFLinux leaf takes that position.\nThe leaf and logotype use pinned artwork."
+msgstr ""
+
+msgid " device image uses a gzip initramfs because its vendor kernel\ndisables "
+msgstr ""
+" laitteen kuva käyttää gzip-initramfsiä, koska sen toimittajan ydin\n"
+"kytkee pois "
+
+msgid " EFI driver from "
+msgstr " EFI-ohjain: "
+
+msgid " extracts\nan archive into a folder."
+msgstr ""
+" poimii\n"
+"arkiston kansioon."
+
+msgid " file:"
+msgstr " tiedosto:"
+
+msgid " for\nlive CPU, memory, or process activity, and\n"
+msgstr ""
+
+msgid " for\nvideo recording on supported encoders"
+msgstr ""
+
+msgid " for backend and hardware details."
+msgstr " takapuolen ja laitteistotietojen osalta."
+
+msgid " for connection details and\n"
+msgstr ""
+
+msgid " for details."
+msgstr " yksityiskohtia varten."
+
+msgid " for illustrated instructions,\nincluding setup from a serial console."
+msgstr ""
+" kuviteltujen ohjeiden osalta,\n"
+"mukaan lukien asennus sarjakonsolista."
+
+msgid " for image compatibility."
+msgstr " kuvien yhteensopivuuden vuoksi."
+
+msgid " for pairing and sending files."
+msgstr " tiedostojen koppaamiseen ja lähettämiseen."
+
+msgid " for PowerPC if selecting a mode explicitly. Repeat "
+msgstr " PowerPC jos tila valitaan nimenomaisesti. Toista "
+
+msgid " for screenshots and "
+msgstr " kuvausten ja "
+
+msgid " for SMB, NFS, SFTP, WebDAV\nor FTP. Manual SMB and NFS mounts ask for your local account password.\nSMB server credentials are entered separately. "
+msgstr ""
+" SMB-, NFS-, SFTP-, WebDAV\n"
+"- tai FTP-tilaa varten. Manuaalisissa SMB- ja NFS-käyttöoikeuksien liittämisissä pyydetään paikallisen tilisi salasanaa.\n"
+"SMB-palvelimen tunnistetiedot syötetään erikseen. "
+
+msgid " for step-by-step guides. "
+msgstr " vaiheittaisille ohjeille. "
+
+msgid " for system package management."
+msgstr " järjestelmän pakettihallinnalle."
+
+msgid " for the configured coverage."
+msgstr " konfiguroidun peittävyyden osalta."
+
+msgid " for the configured matrix and\nthe release build records for results on a particular image."
+msgstr ""
+
+msgid " for the distribution settings\nthat affect your machine."
+msgstr ""
+" koneesi vaikuttaviin jakeliasetuksiin\n"
+"."
+
+msgid " for the repository configuration."
+msgstr " repositorion kokoonpanoa varten."
+
+msgid " for UFLinux package updates."
+msgstr " UFLinux-pakettien päivityksille."
+
+msgid " from an\ninteractive live console."
+msgstr ""
+
+msgid " from Start. The overview lists the processor,\nmemory, graphics, storage, operating system, and kernel detected on the machine.\nThe command-line executable is "
+msgstr ""
+" Alusta alkaen. Yleiskatsaus luettelee koneella havaitut prosessorin,\n"
+"muistin, grafiikan, tallennustilan, käyttöjärjestelmän ja ytimen.\n"
+"Komentorivikäytettävä tiedosto on "
+
+msgid " from the application menu. Select the language, keyboard, time zone,\ndisk, account and optional software suites, then review and confirm the proposed changes."
+msgstr ""
+
+msgid " from the same\n"
+msgstr " samasta\n"
+
+msgid " from the taskbar or press "
+msgstr " tehtäväpalkista tai paina "
+
+msgid " from the taskbar or Start menu. UFLinux Web Browser is based on Firefox ESR. The app supplied with an image can vary by release."
+msgstr ""
+" tehtäväpalkista tai Aloitus-valikosta. UFLinux Verkkoselain perustuu "
+"Firefox ESR:ään. Kuvan kanssa toimitettu sovellus voi vaihdella julkaisun "
+"mukaan."
+
+msgid " has Output and Input tabs. Select a device name to change the default.\nSelect a speaker or microphone icon to mute that device or application."
+msgstr ""
+" Sillä on Tulostus- ja Syöttö-välilehdet. Valitse laitteen nimi oletuksen muuttamiseksi.\n"
+"Valitse kaiuttimen tai mikrofonin ikoni kyseisen laitteen tai sovelluksen äänen pois kytkemiseksi."
+
+msgid " icon appears when a radio is available. Enable Bluetooth,\npair the device, then select it to connect. Open the full Bluetooth panel for\ndiscovery or if the device needs further setup."
+msgstr ""
+" Kuvake näkyy, kun radiolaitteisto on saatavilla. Kytke Bluetooth päälle, ‹\n"
+" yhdistä laite, ja valitse se sitten liittämiseksi. Avaa täysi Bluetooth-paneeli \n"
+" löytämistä varten tai jos laitteelle tarvitaan lisäsäätöjä."
+
+msgid " image targets the Arrow Dragon Q6A and similar QCS6490 boards.\nIt uses the UFLinux "
+msgstr ""
+" kuva kohdistuu Arrow Dragon Q6A:han ja vastaaviin QCS6490-kortteihin.\n"
+"Se käyttää UFLinux "
+
+msgid " images install directly onto a PC's storage. Write the image,\nboot it and log in. These images carry both BIOS and UEFI boot chains on the\nsame disk."
+msgstr ""
+
+msgid " images use XFS, the default for ISO installations on kernels\nthat support it."
+msgstr ""
+" Kuvat käyttävät XFS:ää, joka on oletusarvo ISO-asennuksille ytimissä\n"
+", jotka tukevat sitä."
+
+msgid " in place of "
+msgstr " korvaamaan "
+
+msgid " in the\ncurrent ISO boot menu. The installer can create or use existing XFS or F2FS partitions.\nThe generic riscv64 ISO uses F2FS. Review the selected drive before confirming.\n"
+msgstr ""
+
+msgid " in the context menu. Choose the output format and where to save it."
+msgstr " valikossa. Valitse lähtömuoto ja sijainti, johon se tallennetaan."
+
+msgid " in the graphical or text installer.\n"
+msgstr " graafisessa tai tekstipohjaisessa asentajassa.\n"
+
+msgid " in the three-dot menu to\ninclude them in "
+msgstr ""
+" kolmipistemenussa \n"
+" sisällyttää ne "
+
+msgid " installed, turn on "
+msgstr " asennettu, käynnistä "
+
+msgid " is available from the apps repository for all\nfour architectures. It is based on Firefox ESR and includes uBlock Origin and a\nhardware codec filter. The v0.3.0 release images used Alpine's Firefox ESR."
+msgstr ""
+" on saatavilla sovellusten repositorioista kaikille\n"
+"neljälle arkkitehtuurille. Se perustuu Firefox ESR:ään ja sisältää uBlock Originin sekä\n"
+"laitteistokooderin suodattimen. v0.3.0 -julkaisun kuvat käyttivät Alpine'n Firefox ESR:ää."
+
+msgid " keeps the saved\nconnection available for "
+msgstr ""
+" pitää tallennetun\n"
+"yhteyden saatavilla "
+
+msgid " kernel and is experimental pending physical\nvalidation of the current boot chain."
+msgstr ""
+" ydin, ja se on kokeellista odottaen nykyisen käynnistysketjun fyysistä\n"
+"vahvistusta."
+
+msgid " lists published images.\nThe Alpine version depends on the image you download. ISO validation varies\nby architecture, and QCS6490 and SpacemiT K1 device images are experimental.\nSee "
+msgstr ""
+" luettelee julkaistut kuvat.\n"
+"Alpine-versio riippuu lataamastasi kuvasta. ISO-vahvistus vaihtelee\n"
+"arkkitehtuurin mukaan, ja QCS6490- sekä SpacemiT K1-laittekuvat ovat kokeellisia.\n"
+"Katso "
+
+msgid " lists the published assets it\nhas release metadata for. The v0.3.0 images use labwc and Alpine's Firefox ESR.\nThe "
+msgstr ""
+
+msgid " mail from the apps repository"
+msgstr " lähetä postia sovellusten repositorioista"
+
+msgid " moves focus between panes."
+msgstr " siirtää fokusta ikkunoiden välillä."
+
+msgid " on a benchmark page to measure the current system.\nOpening or refreshing a page shows existing results. Use "
+msgstr ""
+" vertailusivulla nykyisen järjestelmän mittaamiseksi.\n"
+"Sivun avaaminen tai päivittäminen näyttää olemassa olevat tulokset. Käytä "
+
+msgid " on the active screen before continuing on another console."
+msgstr " aktiiviselle näytölle ennen jatkamista toisella konsolella."
+
+msgid " on the display or serial console\n("
+msgstr ""
+" näytöllä tai sarjakonsolilla\n"
+"("
+
+msgid " on the display or serial console.\nUse your password for "
+msgstr ""
+" näytöllä tai sarjakonsolilla.\n"
+"Käytä salasanaasi "
+
+msgid " on the FAT32 partition. On MBR, leave at least 1 MiB before the first partition and mark only the primary FAT32 boot partition active."
+msgstr ""
+" FAT32-jakautumisella. MBR:llä jätä vähintään 1 MiB ensimmäisen jakautumisen"
+" edelle ja merkitse aktiiviseksi vain primaarinen FAT32-käynnistysjakautuma."
+
+msgid " on the graphical or text welcome screen to prepare a\ncomputer for another person. Select the storage layout, review the disk changes\nand confirm installation. Choose "
+msgstr ""
+
+msgid " on the live desktop or choose "
+msgstr " live-tasolla tai valitse "
+
+msgid " on the welcome page."
+msgstr ""
+
+msgid " on x86_64, aarch64 and riscv64, "
+msgstr " x86_64-, aarch64- ja riscv64-osastoilla, "
+
+msgid " Once enabled and started, the service opens the\nconfigured RDP listener and, if enabled, the web gateway listener. A user's\ncompositor and encoder start on connection and are cleaned up when the session ends."
+msgstr ""
+" Kun palvelu on aktivoitu ja käynnistetty, se avaa\n"
+"konfiguroidun RDP-listaajan ja, jos se on aktivoitu, verkkoväylälistaajan. Käyttäjän\n"
+"kompositori ja koodari käynnistyvät yhteyden muodostuessa ja puhdistetaan, kun sessio päättyy."
+
+msgid " only performs the\npackage transaction and leaves the boot configuration unchanged."
+msgstr ""
+" suorittaa vain \n"
+"-pakettitransaktion ja jättää käynnistyskonfiguraation muuttumattomaksi."
+
+msgid " opens a shell as your new user. Later logins require the password."
+msgstr ""
+" avaa kuoren uutena käyttäjänäsi. Myöhemmät kirjautumiset edellyttävät "
+"salasanaa."
+
+msgid " opens hidden and enterprise Wi-Fi setup."
+msgstr " avaa piilotetun ja enterprise Wi-Fi-asetuksen."
+
+msgid " opens on "
+msgstr " avautuu "
+
+msgid " opens when you first start a new "
+msgstr " avautuu, kun aloitat ensimmäisen kerran uuden "
+
+msgid " opens your first session. Use your new password on later boots."
+msgstr ""
+" avaa ensimmäisen istunnon. Käytä uutta salasanaasi myöhemmissä "
+"käynnistyksissä."
+
+msgid " or click outside the menu to close it."
+msgstr " tai napsauta ruudun ulkopuolelle sen sulkemiseksi."
+
+msgid " or connect to your\n"
+msgstr " tai liitä tiliisi\n"
+
+msgid " or Display key"
+msgstr " tai Näyttöavain"
+
+msgid " or inspect published APKs in the "
+msgstr " tai tarkista julkaistut APK:t "
+
+msgid " or run "
+msgstr " tai juokse "
+
+msgid " or the arrow keys to move and "
+msgstr " tai nuolipainikkeilla liikkua ja "
+
+msgid " or the sidebar to open it. Files can\nautomatically mount supported, unencrypted USB volumes while it is running.\nUse "
+msgstr ""
+" tai sivupalkki sen avaamiseksi. Tiedostot voivat\n"
+"kiinnittää automaattisesti tuetut salatut USB-asemat, kun se on käynnissä.\n"
+"Käytä "
+
+msgid " panel to find more controls."
+msgstr " paneeli lisäohjaimien löytämiseen."
+
+msgid " puts the radio switch next to the title. Choose "
+msgstr " asettaa radion kytkimen otsikon viereen. Valitse "
+
+msgid " refreshes\nthe list and "
+msgstr ""
+" päivittää\n"
+"luettelon ja "
+
+msgid " removes custom layouts after\nconfirmation."
+msgstr ""
+" poistaa räätälöidyt asettelut\n"
+"vahvistuksen jälkeen."
+
+msgid " removes the saved entry\nand its saved credentials. A connection that requires authorization has to\nbe reopened from Network after login."
+msgstr ""
+" poistaa tallennetun kirjauksen\n"
+"ja sen tallennetut tunnistetiedot. Yhteys, joka edellyttää valtuutusta, on\n"
+"avattava uudelleen Verkosta kirjautumisen jälkeen."
+
+msgid " root at "
+msgstr " juuri kohdassa "
+
+msgid " selects the language for applications with an available\ntranslation."
+msgstr ""
+" valitsee kielen sovelluksille, joilla on saatavilla\n"
+"käännös."
+
+msgid " selects the layout and variant. Personal Pila\nconfiguration takes precedence over the managed keyboard preferences."
+msgstr ""
+" valitsee asettelun ja variantin. Henkilökohtainen Pila\n"
+"-kokoonpano on etusijalla hallinnoituihin näppäimistöasetuksiin nähden."
+
+msgid " shows\npreferred folders and local volumes. This guide describes the current\nUFLinux Files source. Installed versions may have a different layout."
+msgstr ""
+
+msgid " shows available versions and download sizes. Use "
+msgstr " näyttää saatavilla olevat versiot ja latauskoot. Käytä "
+
+msgid " shows battery status and brightness for controllable displays.\nWhere power modes are available, the leaf selects Power saver, the scales\nselect Balanced, and the speedometer selects Performance."
+msgstr ""
+" näyttää akun tilan ja kirkkauden ohjattaville näytöille.\n"
+"Kun tehomoodit ovat saatavilla, lehti valitsee Energiansäästön, mittakaavat\n"
+"valitsevat Tasapainoisen, ja nopeusmittari valitsee Suorituskyvyn."
+
+msgid " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\nare available. The switch in the Wi-Fi tab controls that radio. "
+msgstr ""
+" näyttää Wi-Fi-, Ethernet- ja VPN-välilehdet, kun useita yhteystyyppejä\n"
+"on saatavilla. Wi-Fi-välilehden kytkin ohjaa sitä radiota. "
+
+msgid " slider steps from 50%\nto 400% in increments of 25 percentage points and includes the display's\ncurrent custom scale."
+msgstr ""
+" Liukusäädin vaihtuu 50 %\n"
+":sta 400% i:iin 25 prosenttipisteen askeleilla ja sisältää näytön\n"
+"nykyisen räätälöidyn asteikon."
+
+msgid " supports EAP-TLS, PEAP/MSCHAPv2 and TTLS/PAP. Supply a valid CA, the\nexpected server domain, and the matching identity/password or client certificate and key.\nAuthentication happens in a protected iwd profile while ConnMan stays the connection\ncontroller. Profiles and imported certificates are machine-wide and root-readable;\nsecrets are kept out of shared snapshots and preferences. Forgetting a connection removes\nits certificate files. UFLinux patches ConnMan so iwd-managed\nenterprise connections are accepted; the separate "
+msgstr ""
+" tukee EAP-TLS:ää, PEAP/MSCHAPv2:ta ja TTLS/PAP:ia. Toimita voimassa oleva CA,\n"
+"odotettu palvelimen domeeni sekä vastaava identiteetti/salasana tai asiakastodistus ja avain.\n"
+"Vahvistus tapahtuu suojatussa iwd-profiilissa, kun ConnMan pysyy yhteyden\n"
+"ohjaimena. Profiilit ja tuodut todistukset ovat koneen laajuisia ja juuritasolla luettavissa;\n"
+"salaisuudet pidetään pois jaetuista snapshoteista ja mieltymyksistä. Yhteyden unohduttaminen poistaa\n"
+"sen todistus tiedostot. UFLinux päivittää ConnManin siten, että iwd-hallinnoimat\n"
+"yritys yhteydet hyväksytään; erillinen "
+
+msgid " switch appears on displays that report adaptive\nsync support. Pila 0.15 supports SDR."
+msgstr ""
+" Vaihtaja näkyy näytöillä, jotka ilmoittavat adaptiivisen\n"
+"synkronoinnin tuen. Pila 0.15 tukee SDR:ää."
+
+msgid " tap is a\nlauncher gesture. The WLAN key opens Network Settings and the screen-lock key\nlocks the session where those keys are available."
+msgstr ""
+" Nappi on\n"
+"käynnistysliike. WLAN-nappi avaa verkkiasetukset, ja näyttö lukitusnappi\n"
+"lukitsee sessioon, jossa nämä napit ovat saatavilla."
+
+msgid " the UFLinux installer writes the GRUB core image to the PReP partition."
+msgstr " UFLinux-asentaja kirjoittaa GRUBin ydinimageen PReP-osioon."
+
+msgid " to\nchoose layouts, adjust activation sensitivity and window gaps, or turn off\nthe indicator, preview or shortcut. Duplicate a preset to edit it or choose\n"
+msgstr ""
+" valita\n"
+"asettelut, säätää aktivaation herkkyyttä ja ikkunaväliä tai sammuttaa\n"
+"indikaattorin, esikatselun tai pikakäynnistimen. Kopioi esiasetus sitä muokataksesi tai valitse\n"
+
+msgid " to\nrequest another check."
+msgstr ""
+" pyytää\n"
+"toista tarkistusta."
+
+msgid " to\nset up the NVIDIA boot entry."
+msgstr ""
+" asettaa\n"
+"NVIDIA käynnistyskohteen."
+
+msgid " to add\noptional downloads, for example "
+msgstr ""
+" lisätä\n"
+"valinnaisia latauksia, esimerkiksi "
+
+msgid " to adjust volume or choose an input or output. The list depends on\nthe devices currently connected. Use the full "
+msgstr ""
+" äänenvoimakkuuden säätämiseen tai tulo- tai lähtökanavan valitsemiseen. Luettelo riippuu\n"
+"nykyisistä liitettyjen laitteiden määrästä. Käytä kokonaista "
+
+msgid " to advance and "
+msgstr " edetä ja "
+
+msgid " to bookmark it. To keep individual files handy,\nselect them and press "
+msgstr ""
+" lisätä se merkinnöiksi. Yksittäisten tiedostojen helpomman saatavuuden varmistamiseksi\n"
+"valitse ne ja paina "
+
+msgid " to change the display language,\nregional formats or keyboard layout."
+msgstr ""
+" näyttökielen,\n"
+"alueellisten muotojen tai näppäimistön asettelun muuttamiseksi."
+
+msgid " to check battery status or change the power profile on a supported\nsystem. Use "
+msgstr ""
+" Tarkista akun tila tai muuta virrankäyttöprofiilia tuetussa\n"
+"järjestelmässä. Käytä "
+
+msgid " to check the backend status and choose an\naudio source, frame rate, and quality. See\n"
+msgstr ""
+" Tarkista takapuolen tila ja valitse\n"
+"äänilähde, kuvausnopeus ja laatu. Katso\n"
+
+msgid " to close the filter or search."
+msgstr " sulkea suodatin tai hakutoiminto."
+
+msgid " to configure idle, suspend, and power-button\nbehaviour. See "
+msgstr ""
+" tyhjäkäynti-, lepotila- ja virtapainikkeen\n"
+"käyttäytymisen asettamiseksi. Katso "
+
+msgid " to continue without that suite."
+msgstr " jatkaa ilman sitä kokonaisuutta."
+
+msgid " to detach a volume or "
+msgstr ""
+
+msgid " to edit or select."
+msgstr ""
+
+msgid " to enter a path or URI and "
+msgstr ""
+
+msgid " to enter coordinates. The "
+msgstr ""
+
+msgid " to extract\nthe archive. To bundle files, select items from the same folder and use\n"
+msgstr ""
+
+msgid " to filter the current folder or "
+msgstr ""
+
+msgid " to find a page or "
+msgstr ""
+
+msgid " to go back."
+msgstr ""
+
+msgid " to go to the\nparent folder. "
+msgstr ""
+
+msgid " to install it. Systems with\nunsupported NVIDIA cards use the stock graphics stack. The page lists\ndetected cards and their support status."
+msgstr ""
+
+msgid " to match a prepared root. On the\ngeneric riscv64 ISO use F2FS. The root must be empty apart from "
+msgstr ""
+
+msgid " to open a new tab.\nThe default layout uses horizontal tabs and hides the bookmarks toolbar. You can\nchange the toolbar layout from the browser menu, and choose a different default\nbrowser in "
+msgstr ""
+
+msgid " to open the current location in a new tab, "
+msgstr ""
+
+msgid " to open the UFLinux capture overlay. Choose "
+msgstr ""
+
+msgid " to open your desktop. This happens once. Use your new\npassword the next time you sign in."
+msgstr ""
+
+msgid " to pair a device or receive files."
+msgstr ""
+
+msgid " to preview it. For a folder\nyou use often, press "
+msgstr ""
+
+msgid " to receive files, or a device name for its controls."
+msgstr ""
+
+msgid " to refresh availability.\nYou can leave every suite unselected and install apps later in the\n"
+msgstr ""
+
+msgid " to refresh the displayed information."
+msgstr ""
+
+msgid " to reopen a closed tab. Press "
+msgstr ""
+
+msgid " to restore deleted files from the home trash and supported mounted\nvolumes. "
+msgstr ""
+
+msgid " to retry or "
+msgstr ""
+
+msgid " to search\nthe index. Press "
+msgstr ""
+
+msgid " to search the current table."
+msgstr ""
+
+msgid " to see the default before formatting.\nPass "
+msgstr ""
+
+msgid " to see the installed extensions. See\n"
+msgstr ""
+
+msgid " to see where\neach comes from and choose the one you want."
+msgstr ""
+
+msgid " to select sections for export. Review the report before\nsharing it, since it can include machine and account details."
+msgstr ""
+
+msgid " to skip downloads and set up networking later."
+msgstr ""
+
+msgid " to skip."
+msgstr ""
+
+msgid " to take a screenshot or start a recording."
+msgstr ""
+
+msgid " to unmount a drive's volumes\nbefore removing it. If a volume is busy, close the files or applications using it\nbefore trying again. Eligible blank or removable volumes can open the GNOME Disks\nformat dialog."
+msgstr ""
+
+msgid " to view the system's repositories and Flatpak\nremotes or add a source. The store puts its own APK entries in\n"
+msgstr ""
+
+msgid " uses XFS, the default filesystem for an ISO installation on x86_64."
+msgstr ""
+
+msgid " wallpaper. See\n"
+msgstr ""
+
+msgid " was selected for\nscreenshots, the recorder asks you to choose an area."
+msgstr ""
+
+msgid " while unlocked"
+msgstr ""
+
+msgid " with featured apps, categories and "
+msgstr ""
+
+msgid ", 115200 8n1).\nUse your password for "
+msgstr ""
+
+msgid ", a GTK4 application covering network, Bluetooth, displays,\nsound, power, performance, default applications, date and time, appearance, screen\ncapture, remote desktop, printing, NVIDIA graphics, language and region, and window\ntiling. The taskbar provides separate Network, Bluetooth, Sound and Power panels."
+msgstr ""
+
+msgid ", and press "
+msgstr ""
+
+msgid ", and the Mesa Vulkan drivers for Intel, Nouveau and virtio GPUs.\nCurrent PC builds include the NVIDIA driver packages and the corresponding\nkernel. The image boots the stock kernel by default. On supported hardware,\nuse "
+msgstr ""
+
+msgid ", choose "
+msgstr ""
+
+msgid ", choose the image format and "
+msgstr ""
+
+msgid ", drag the selection\naround what you want to show. The tool can save the image as WebP and copy it to\nthe clipboard according to your preferences."
+msgstr ""
+
+msgid ", lists them for five seconds on the next restart.\nThe live ISO always shows its own menu for 30 seconds. It offers Standard, Debug,\nand Text-based Installer, plus Memtest86+ on x86_64 and aarch64 media."
+msgstr ""
+
+msgid ", move with the arrow keys\nor "
+msgstr ""
+
+msgid ", normally under "
+msgstr ""
+
+msgid ", or "
+msgstr ""
+
+msgid ", or another tool that\ncan copy a hybrid ISO. Replace the example filename and double-check the\ntarget device before writing:"
+msgstr ""
+
+msgid ", or pair the current tab\nwith the most recently used tab by pressing "
+msgstr ""
+
+msgid ", or run "
+msgstr ""
+
+msgid ", or the keyboard's Search key, also opens it. The menu uses\nthe configured icon and GTK themes."
+msgstr ""
+
+msgid ", so from a serial console you can log in with your account, stop\ngreetd if needed, and run "
+msgstr ""
+
+msgid ", then sign out and back in to apply the saved choices to the\ndesktop and new applications. To go back to the installation defaults,\nchoose "
+msgstr ""
+
+msgid ", then use the capture button. For "
+msgstr ""
+
+msgid ", which only ships in the Arrow\nDragon Q6A image, so it needs noticeably more memory than an installed system. Plan for at\nleast 4 GiB for x86_64. The configured PowerPC live test uses 8 GiB because\nits larger memory pages increase the cost of unpacking the live filesystem."
+msgstr ""
+
+msgid "; hardware encoding requires a supported GPU and driver. The desktop includes\nMesa VA-API support, with additional Intel VA-API drivers on x86_64."
+msgstr ""
+
+msgid ".\nComplete "
+msgstr ""
+
+msgid ".\nDark Ivy is by Garrett LeSage, and Endless Shapes and the Symbolics images are by\nJakub Steiner, under CC BY-SA 3.0. Cold Warm is by invisiblepower and Road by\nJoshua Welch, under CC0."
+msgstr ""
+
+msgid ".\nEmpty overrides inherit the machine defaults."
+msgstr ""
+
+msgid ".\nRun "
+msgstr ""
+
+msgid ".\nSearch by a native or translated name, or by a code such as "
+msgstr ""
+
+msgid ".\nSelect "
+msgstr ""
+
+msgid ".\nSelect a paired device that supports Object Push. See\n"
+msgstr ""
+
+msgid ".\nThe default folder is "
+msgstr ""
+
+msgid ".\nThe defaults are "
+msgstr ""
+
+msgid ". A\nlive image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The PowerPC\nlive boot test uses 8 GiB. Installed systems and device images enable compressed swap. See\n"
+msgstr ""
+
+msgid ". A regular installation creates the account during\ninstallation and goes straight to sign-in on the next boot."
+msgstr ""
+
+msgid ". Check the sample dates, numbers and times.\nYou can keep the interface in English and use another region for formatting."
+msgstr ""
+
+msgid ". Device images start with "
+msgstr ""
+
+msgid ". Find them in "
+msgstr ""
+
+msgid ". Follow\n"
+msgstr ""
+
+msgid ". For a device image, use\nits own "
+msgstr ""
+
+msgid ". It works independently of RDP and the browser client."
+msgstr ""
+
+msgid ". Its embedded\nconfiguration starts Nura's "
+msgstr ""
+
+msgid ". Leave out\n"
+msgstr ""
+
+msgid ". Leave out "
+msgstr ""
+
+msgid ". Leave space for the installed files and package cache."
+msgstr ""
+
+msgid ". Live images unpack into a tmpfs root whose default capacity is 75% of RAM.\nPlan for 4 GiB for x86_64 live media. The PowerPC live test uses 8 GiB and\nthe image defaults to Adwaita icons."
+msgstr ""
+
+msgid ". Mount a writable\n"
+msgstr ""
+
+msgid ". On device images, create your account on first boot."
+msgstr ""
+
+msgid ". Open "
+msgstr ""
+
+msgid ". PipeWire and\nWirePlumber are the audio stack; there is no PulseAudio server. Devices, profiles, ports,\ndefaults, volume, balance, mute and per-application streams share state between the panel\nflyout and the full page, and subscriptions reconnect after a server restart. Input and\noutput devices are on separate tabs. Select the device name to pick another device."
+msgstr ""
+
+msgid ". Prebuilt device images\n"
+msgstr ""
+
+msgid ". Search remembers its query for each section."
+msgstr ""
+
+msgid ". Split a tile, drag a divider or enter its position, then name\nand save the layout. Keep at least one of the maximum 24 layouts visible.\nLayouts have 2–12 tiles. "
+msgstr ""
+
+msgid ". Substitute your downloaded filename and run these\ncommands in the download directory:"
+msgstr ""
+
+msgid ". The boot menu preference requires a generated GRUB\nconfiguration with the visibility setting. Settings reports when an older\nconfiguration or a different bootloader lacks that setting."
+msgstr ""
+
+msgid ". The bundled artwork keeps its own\nterms. The SVG has an attribution in the installed artwork notice and the website\nprovides a "
+msgstr ""
+
+msgid ". The GRUB entry loads the Q6A device tree\nfrom the UFLinux kernel package and applies any advertised EFI device-tree fixups."
+msgstr ""
+
+msgid ". The same page controls clipboard\ncopying, cursor visibility, flash, and capture delay. Use a delay when you need\ntime to open another menu before the screenshot."
+msgstr ""
+
+msgid ". The suite names\nare "
+msgstr ""
+
+msgid ". UFlinux is already installed.\nYou can complete setup without internet access."
+msgstr ""
+
+msgid ") in the ISO boot menu. It opens on the\nlocal display and the configured serial console. Choose "
+msgstr ""
+
+msgid "512 MiB of RAM, one display, and zram\nswap"
+msgstr ""
+
+msgid "A lock means the suite needs a connection to download."
+msgstr ""
+
+msgid "Account form with fields for your name, username, computer name and password"
+msgstr ""
+
+msgid "Add-ons and themes"
+msgstr ""
+
+msgid "Adjust sound and power"
+msgstr ""
+
+msgid "After creating your account, select any combination of Office (LibreOffice),\nGraphics (GIMP and Inkscape), Development (GNOME Builder, Git and build tools), HTPC (Kodi)\nand Virtualization (Virtual Machine Manager and QEMU/KVM). Gaming adds Steam\nand Discord from Flathub on x86_64. All suites start unchecked and require\ninternet access. The other five suites use Alpine packages on every architecture.\nVirtualization enables libvirt and gives your account access to it. KVM acceleration\ndepends on the hardware and kernel."
+msgstr ""
+
+msgid "All Apps"
+msgstr "Kaikki sovellukset"
+
+msgid "Alpine icon theme packages"
+msgstr ""
+
+msgid "Alt+Up"
+msgstr "Alt+Up"
+
+msgid "Amberol"
+msgstr "Amberol"
+
+msgid "Any card larger than 6144 MiB works; the root partition grows to fill the rest on first\nboot. On first boot, create your account in "
+msgstr ""
+
+msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
+msgstr ""
+
+msgid "Apply"
+msgstr "Toteuta"
+
+msgid "Available apps, compositor features, and installer options vary by image. Check the release notes for the image you download."
+msgstr ""
+
+msgid "Bluetooth in Settings"
+msgstr ""
+
+msgid "Browse and find files"
+msgstr "Tarkastele ja löydä tiedostot"
+
+msgid "Browse the "
+msgstr ""
+
+msgid "Check again"
+msgstr "Tarkista uudelleen"
+
+msgid "Choose "
+msgstr ""
+
+msgid "Choose a display language, regional formats and keyboard layout in UFLinux."
+msgstr ""
+
+msgid "Choose a keyboard layout and type a few characters in the test field.\nCheck punctuation and any symbols you plan to use in your password."
+msgstr ""
+
+msgid "Choose a server type before entering the address and any credentials."
+msgstr ""
+
+msgid "Choose an icon grid, a list, or Miller columns from the view menu. Columns\nshow adjacent levels of the folder hierarchy."
+msgstr ""
+
+msgid "Choose software"
+msgstr ""
+
+msgid "Choose the installer language from the welcome screen."
+msgstr ""
+
+msgid "Choose the language you want to use on the desktop."
+msgstr ""
+
+msgid "Choose the style and wallpaper in Settings → Appearance."
+msgstr ""
+
+msgid "Choose your time zone using the map or search for a nearby city."
+msgstr ""
+
+msgid "Click the leaf on the taskbar or tap either "
+msgstr ""
+
+msgid "Click the red timer in the taskbar to stop. Right-click it to pause or resume."
+msgstr ""
+
+msgid "companion licence"
+msgstr ""
+
+msgid "Completed setup with the Get Started button"
+msgstr ""
+
+msgid "Compress"
+msgstr ""
+
+msgid "Computer"
+msgstr "Tietokone"
+
+msgid "Connect to a network"
+msgstr "Yhdistä verkkoon"
+
+msgid "Connect to Wi-Fi or Bluetooth"
+msgstr ""
+
+msgid "Continue offline"
+msgstr "Jatka ilman verkkoyhteyttä"
+
+msgid "Continue when the command reports your file as "
+msgstr ""
+
+msgid "Control a running MPRIS-compatible player"
+msgstr ""
+
+msgid "Copy or move the files to the destination pane. If a transfer takes a while,\nopen the progress indicator in the header to pause, resume, or cancel it."
+msgstr ""
+
+msgid "Create your account"
+msgstr "Luo tilisi"
+
+msgid "Ctrl+Alt+F2"
+msgstr "Ctrl+Alt+F2"
+
+msgid "Ctrl+D"
+msgstr "Ctrl+D"
+
+msgid "Ctrl+E"
+msgstr "Ctrl+E"
+
+msgid "Ctrl+K"
+msgstr "Ctrl+K"
+
+msgid "Ctrl+L"
+msgstr "Ctrl+L"
+
+msgid "Ctrl+N"
+msgstr "Ctrl+N"
+
+msgid "Ctrl+R"
+msgstr "Ctrl+R"
+
+msgid "Ctrl+S"
+msgstr "Ctrl+S"
+
+msgid "Ctrl+Shift+F"
+msgstr "Ctrl+Shift+F"
+
+msgid "Ctrl+Shift+S"
+msgstr "Ctrl+Shift+S"
+
+msgid "Ctrl+Shift+T"
+msgstr "Ctrl+Shift+T"
+
+msgid "Ctrl+T"
+msgstr "Ctrl+T"
+
+msgid "Ctrl+W"
+msgstr "Ctrl+W"
+
+msgid "Ctrl+Z"
+msgstr "Ctrl+Z"
+
+msgid "Device images pin the kernel version. For an in-place kernel update, update\nthe kernel, its matching initramfs, and any device trees together on the\nboot partition. A newer image already contains matching boot files."
+msgstr ""
+
+msgid "device’s serial console"
+msgstr ""
+
+msgid "Discover"
+msgstr "Löydä"
+
+msgid "Discover shows featured software. The catalog depends on your sources and architecture."
+msgstr ""
+
+msgid "Display language"
+msgstr "Näyttökieli"
+
+msgid "download page"
+msgstr ""
+
+msgid "Download the checksum file from the same release. For a single ISO, select its\nentry in "
+msgstr ""
+
+msgid "Drag a resizable window toward the indicator at the top centre of a display.\nPoint at a tile for a preview and release to snap. The very top edge maximizes\nthe window. For keyboard placement press "
+msgstr ""
+
+msgid "Drives and network shares"
+msgstr ""
+
+msgid "Each panel has a gear that opens its full Settings page. Short lists fit their\ncontents and long lists scroll. The tabs keep the panel size stable."
+msgstr ""
+
+msgid "Each PC image has an ESP, a dedicated BIOS boot partition and a root partition.\nQEMU tests these images separately from the ISO publication gate."
+msgstr ""
+
+msgid "Eject"
+msgstr "Irrota"
+
+msgid "Enter your name, check the suggested username and choose a computer name.\nUse at least eight characters for your password and enter it again to confirm.\nThe username identifies your account at a console. Your password also authorizes\nadministrative commands with "
+msgstr ""
+
+msgid "Esc"
+msgstr "Esc"
+
+msgid "Explore UFLinux features"
+msgstr "Tutki UFLinux ominaisuuksia"
+
+msgid "Explore UFLinux Files"
+msgstr "Tutki UFLinux tiedostoja"
+
+msgid "Explore UFLinux Software"
+msgstr "Tutki UFLinux ohjelmistoja"
+
+msgid "Explore UFLinux Web Browser"
+msgstr "Tutki UFLinux verkkobisnestä"
+
+msgid "F2"
+msgstr "F2"
+
+msgid "Files"
+msgstr "Tiedostot"
+
+msgid "Find and install an app"
+msgstr "Löydä ja asenna sovellus"
+
+msgid "Find and share details"
+msgstr ""
+
+msgid "Find the browser controls"
+msgstr ""
+
+msgid "Finish setup"
+msgstr "Viimeistele käyttöönotto"
+
+msgid "First boot and system setup"
+msgstr ""
+
+msgid "Folder actions"
+msgstr ""
+
+msgid "For a failed download, press "
+msgstr ""
+
+msgid "For a hardware issue, include the image version, architecture, firmware mode,\nand whether you used a live ISO or device image. Include any available boot log.\nSee "
+msgstr ""
+
+msgid "Forget"
+msgstr "Unohda"
+
+msgid "Full-matrix runs check serial installation and reboot. aarch64 and ppc64le use XFS. riscv64 uses F2FS and checks the UEFI GRUB menu."
+msgstr ""
+
+msgid "Get Started"
+msgstr "Aloita"
+
+msgid "Get Started opens the new desktop."
+msgstr ""
+
+msgid "Get the ISO for your machine and its "
+msgstr ""
+
+msgid "GNOME Papers"
+msgstr ""
+
+msgid "GNOME Text Editor"
+msgstr ""
+
+msgid "GPL-3.0 licence text"
+msgstr ""
+
+msgid "GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.\nThe desktop shell takes its application icons from the configured GTK icon theme."
+msgstr ""
+
+msgid "GTK3, GTK4, ReGreet and Mako select the packaged theme for the architecture.\nAdwaita supplies fallback icons, and personal preferences override defaults. The pointer uses the\nAdwaita dark scheme of the "
+msgstr ""
+
+msgid "hardinfo2"
+msgstr "hardinfo2"
+
+msgid "Hardware support, available apps, and installer options vary by image. See\n"
+msgstr ""
+
+msgid "Hover over a tile to preview where the window will snap."
+msgstr ""
+
+msgid "How UFLinux sets up compressed swap — zram and zswap autodetected from installed RAM and CPU, and how to override them."
+msgstr ""
+
+msgid "HTTPS-Only Mode tries an encrypted connection first. If a site supports only\nHTTP, the browser asks before continuing. Use the extensions menu for\n"
+msgstr ""
+
+msgid "Hylki"
+msgstr "Hylki"
+
+msgid "If setup is interrupted"
+msgstr ""
+
+msgid "If the computer loses power before setup finishes, start it again and re-enter\nyour choices. Use the same username if account creation had started.\nPreviously installed suites are kept. If the sign-in\nscreen appears, use the account you created."
+msgstr ""
+
+msgid "If you are the owner, go straight to the language selection below."
+msgstr ""
+
+msgid "Image compatibility"
+msgstr ""
+
+msgid "Inspect hardware and operating system details in UFLinux System Information and export selected sections for support."
+msgstr ""
+
+msgid "Inspect the model and capacity before selecting a disk. These drives are examples."
+msgstr ""
+
+msgid "Install"
+msgstr "Asenna"
+
+msgid "Install from File…"
+msgstr "Asenna tiedostosta…"
+
+msgid "Installation defaults"
+msgstr ""
+
+msgid "Installed GPT disk images for PCs, Raspberry Pi, QCS6490 and SpacemiT K1 boards, and virtual machines."
+msgstr ""
+
+msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
+msgstr ""
+
+msgid "Keyboard layout"
+msgstr "Näppäimistön asettelu"
+
+msgid "Language & Region"
+msgstr "Kieli ja alue"
+
+msgid "Language, keyboard and time"
+msgstr ""
+
+msgid "locale implementation notes"
+msgstr ""
+
+msgid "Manage"
+msgstr "Hallitse"
+
+msgid "Manage → Installed"
+msgstr ""
+
+msgid "Manage → Preferences"
+msgstr ""
+
+msgid "Manage → Repositories"
+msgstr ""
+
+msgid "Manage → Updates"
+msgstr ""
+
+msgid "Manage → Updates lists installed and available versions and download sizes."
+msgstr ""
+
+msgid "Measurements and live activity"
+msgstr ""
+
+msgid "Microphone mute"
+msgstr ""
+
+msgid "Minimize the focused window"
+msgstr ""
+
+msgid "More options"
+msgstr "Lisää vaihtoehtoja"
+
+msgid "Move the window to an adjacent display"
+msgstr ""
+
+msgid "Move the window to an adjacent workspace and follow it"
+msgstr ""
+
+msgid "Navigate folders, use tabs and split views, and connect drives and network shares in UFLinux Files."
+msgstr ""
+
+msgid "Network setup with Ethernet disconnected and the option to continue offline"
+msgstr ""
+
+msgid "New Layout"
+msgstr "Uusi asettelu"
+
+msgid "NVIDIA-enabled x86_64 installations"
+msgstr ""
+
+msgid "OEM installation"
+msgstr "OEM-asennus"
+
+msgid "OEM installation and first boot"
+msgstr ""
+
+msgid "On first boot, create your account in "
+msgstr ""
+
+msgid "On GPT, include a dedicated BIOS boot partition of at least 1 MiB and set "
+msgstr ""
+
+msgid "On systems with a usable display, Plymouth places the UFLinux spinner and\nlogotype below the firmware logo when the ACPI "
+msgstr ""
+
+msgid "On the live ISO, choose "
+msgstr ""
+
+msgid "On x86_64 the installer automatically downloads the UFlinux NVIDIA driver if\nonline and all NVIDIA graphics cards are GTX 16, RTX 20 or newer generations.\nReview shows this choice. The matching kernel boots by default and GRUB keeps\nthe stock kernel as a fallback. Offline users can add the driver in Settings."
+msgstr ""
+
+msgid "Only one screen can control setup at a time. To switch screens, return to\n"
+msgstr ""
+
+msgid "Open a destination folder and a source folder in two tabs. Right-click the\nsecond tab and choose "
+msgstr ""
+
+msgid "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, and\nPower each have their own menu. Press "
+msgstr ""
+
+msgid "Open a ZIP, TAR, or 7z archive to browse its contents. Press "
+msgstr ""
+
+msgid "Open and configure the Firefox ESR-based UFLinux Web Browser and find its included extensions."
+msgstr ""
+
+msgid "Open Displays"
+msgstr ""
+
+msgid "Open Live Shell"
+msgstr "Avaa Live-kotelo"
+
+msgid "Open the "
+msgstr ""
+
+msgid "Open the app page. If it has more than one offer, use "
+msgstr ""
+
+msgid "Open the overlay and select recording mode."
+msgstr ""
+
+msgid "Ordinary pull requests and main pushes exercise x86_64. Version tags and manual\nfull-matrix runs exercise all four architectures. Consult the release workflow\nand build records for the outcome of an individual run."
+msgstr ""
+
+msgid "Packages catalog"
+msgstr ""
+
+msgid "Papirus-Dark on x86_64, aarch64 and riscv64. Adwaita on ppc64le."
+msgstr ""
+
+msgid "Personal settings"
+msgstr ""
+
+msgid "Pictures/Screenshots"
+msgstr "Pictures/Screenshots"
+
+msgid "Pila for ScreenCast, Screenshot and GlobalShortcuts. UFLinux supplies the other portals."
+msgstr ""
+
+msgid "Pila uses DRM/KMS for the local desktop. It tries hardware OpenGL ES first,\nthen hardware Mesa Zink over Vulkan, then software rendering. Software GL\nsessions default to GTK Cairo. Animations, shadows, blur and tearing are off\nby default. Pila 0.15 supports SDR output.\nTouchscreens and drawing tablets are unsupported in this version."
+msgstr ""
+
+msgid "pin their kernel"
+msgstr ""
+
+msgid "Playback controls"
+msgstr ""
+
+msgid "Plug in an Ethernet cable or turn on Wi-Fi, select a network and enter its\npassword if requested. If the network does not appear, choose "
+msgstr ""
+
+msgid "Position"
+msgstr "Sijainti"
+
+msgid "Preparing a computer for someone else"
+msgstr ""
+
+msgid "Press Print Screen to choose the part of the desktop to capture."
+msgstr ""
+
+msgid "Print Screen"
+msgstr "Print Screen"
+
+msgid "Privacy and video playback"
+msgstr ""
+
+msgid "published system and application packages"
+msgstr ""
+
+msgid "Quick settings"
+msgstr ""
+
+msgid "R"
+msgstr "R"
+
+msgid "Reconnect"
+msgstr "Yhdistä uudelleen"
+
+msgid "Record the desktop"
+msgstr ""
+
+msgid "Recording requires the recording backend and a supported hardware encoder.\nOpen "
+msgstr ""
+
+msgid "Refresh"
+msgstr "Päivitä"
+
+msgid "Regional formats"
+msgstr "Alueelliset muodot"
+
+msgid "remainder minus one alignment gap"
+msgstr ""
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr "Etätyöpöydän asetukset UFLinux-asetuksissa"
+
+msgid "Remote Desktop is off on a fresh install. Open this page to configure it."
+msgstr ""
+
+msgid "Repositories"
+msgstr "Pakettivarastot"
+
+msgid "Restore Defaults"
+msgstr "Palauta oletukset"
+
+msgid "Restore system defaults"
+msgstr "Palauta järjestelmän oletukset"
+
+msgid "Retry"
+msgstr "Yritä uudelleen"
+
+msgid "Review and finish"
+msgstr ""
+
+msgid "Review the storage layout"
+msgstr ""
+
+msgid "Review the target disk and planned changes before starting installation."
+msgstr ""
+
+msgid "Right-click a folder for actions such as opening it in a new tab or pane."
+msgstr ""
+
+msgid "Run Benchmark"
+msgstr "Käytä benchmarkia"
+
+msgid "S"
+msgstr "S"
+
+msgid "Save or copy a screenshot"
+msgstr ""
+
+msgid "Scale"
+msgstr "Skaalaus"
+
+msgid "Scan"
+msgstr "Hae"
+
+msgid "Scan for networks"
+msgstr "Etsi verkkoja"
+
+msgid "Screen capture guide"
+msgstr ""
+
+msgid "Screen capture settings"
+msgstr ""
+
+msgid "Search key"
+msgstr ""
+
+msgid "See the "
+msgstr ""
+
+msgid "Select a display in the preview or its matching tab. Drag it into place or\nexpand "
+msgstr ""
+
+msgid "Select a drive in "
+msgstr ""
+
+msgid "Select a picture or text file and press "
+msgstr ""
+
+msgid "Select a row to change a setting. When the summary is correct, select\n"
+msgstr ""
+
+msgid "Select a row to change your choice before finishing."
+msgstr ""
+
+msgid "Select a screen or area and start recording. If "
+msgstr ""
+
+msgid "Select any software suites you want to download. Each card lists the included\napps. If you have just connected, choose "
+msgstr ""
+
+msgid "Set up a preinstalled UFLinux computer, create your account and choose apps using the display or a serial console."
+msgstr ""
+
+msgid "Set up from a console"
+msgstr ""
+
+msgid "Settings → Default Applications"
+msgstr ""
+
+msgid "Settings → Language & Region"
+msgstr ""
+
+msgid "Settings → Power"
+msgstr ""
+
+msgid "Settings → Screen Capture"
+msgstr ""
+
+msgid "Settings → Window Tiling"
+msgstr ""
+
+msgid "Settings installs the package, copies the compatible kernel and initramfs to\nthe boot partition, and adds a GRUB entry. Restart to use the NVIDIA kernel.\nThe stock kernel remains available. To return to it, remove the driver from\nthe same page and restart. A manual "
+msgstr ""
+
+msgid "Setup summary with editable region, keyboard, account and software choices"
+msgstr ""
+
+msgid "Show Beside Current Tab"
+msgstr ""
+
+msgid "Show Packages"
+msgstr "Näytä paketit"
+
+msgid "Shut Down"
+msgstr "Sammuta"
+
+msgid "Skip"
+msgstr "Ohita"
+
+msgid "Software suites with downloads unavailable offline"
+msgstr ""
+
+msgid "Sort and preview a set of files"
+msgstr ""
+
+msgid "Sources that offer the same AppStream component ID share one page. The\ncatalogue also groups packages mapped to the same component by its alias\ntable. Select an installed copy or a source on the app page. The initial\nselection favours installed copies, then saved choices, then source order."
+msgstr ""
+
+msgid "Space"
+msgstr ""
+
+msgid "Starred"
+msgstr ""
+
+msgid "Start in "
+msgstr ""
+
+msgid "Store → Discover"
+msgstr ""
+
+msgid "Super+Down"
+msgstr "Super+Down"
+
+msgid "Super+E"
+msgstr "Super+E"
+
+msgid "Super+Z"
+msgstr "Super+Z"
+
+msgid "Switch to "
+msgstr ""
+
+msgid "Switch workspace"
+msgstr ""
+
+msgid "System Information"
+msgstr ""
+
+msgid "Tab"
+msgstr "Tab"
+
+msgid "Take screenshots or record part of your UFLinux desktop using the Print Screen overlay and its capture settings."
+msgstr ""
+
+msgid "Tasks"
+msgstr "Tehtävät"
+
+msgid "text setup wizard"
+msgstr ""
+
+msgid "Text-based installer"
+msgstr ""
+
+msgid "Text-based Installer"
+msgstr ""
+
+msgid "The apps repository also carries companion packages. See\n"
+msgstr ""
+
+msgid "The apps repository carries Files, Software, the UFLinux web browser, Remote Desktop,\nMission Center and System Information (HardInfo2). The current apps checkout\nalso contains the Hylki mail package."
+msgstr ""
+
+msgid "The base system always installs from the signed media repository. You can\ncontinue offline or connect and choose "
+msgstr ""
+
+msgid "The Connect to Server dialog with SMB address and login fields"
+msgstr ""
+
+msgid "The current guided installers can create or use an existing XFS or F2FS root.\nThe command-line installer uses prepared partitions. F2FS is required on the\ngeneric riscv64 ISO. See "
+msgstr ""
+
+msgid "The current release workflow requires x86_64 ISO boot and installation checks\nunder BIOS and UEFI. It also checks serial installation and reboot on aarch64,\nppc64le and riscv64. The riscv64 test uses F2FS and checks the UEFI GRUB menu.\nPC and VM disk images have separate QEMU checks. Device images are supplementary.\nSee "
+msgstr ""
+
+msgid "The current UFLinux desktop is a standalone Wayland session. It uses some GNOME\napplications and libraries. For older images, see\n"
+msgstr ""
+
+msgid "The current x86_64 installer downloads the NVIDIA driver when online and all\ndetected NVIDIA GPUs are Turing (GTX 16 or RTX 20) or newer. After an offline\ninstall, use "
+msgstr ""
+
+msgid "The current x86_64 loader also reserves static thread-local storage for\nthe dynamically loaded NVIDIA OpenGL library. This is enabled in the x86_64\nrecipe with "
+msgstr ""
+
+msgid "The desktop includes Files, Software, System Information, Mission Center, Ptyxis,\nand media tools. The v0.3.0 images use Firefox ESR. The current build selects\nthe Firefox ESR-based UFLinux Web Browser.\nSee "
+msgstr ""
+
+msgid "The graphical and text installers offer the same language and keyboard\nchoices. If the wizard has no translation for your selection, it displays\nEnglish and saves your chosen language for the installed system.\nThe installer records machine defaults in "
+msgstr ""
+
+msgid "The GTK quick-panel test feeds synthetic snapshots into Network, Bluetooth,\nSound and Power. The taskbar AT-SPI checks exercise panel navigation and\nthe Settings protocol test drives the full window. A separate fixture test drives the daemon against\nBlueZ and ConnMan VPN fixtures, covering adapter power, scanning, pairing, trust, connect and\ndisconnect plus a WireGuard import, connect and removal, and checks that an imported private\nkey is never echoed back. A taskbar phase seeds "
+msgstr ""
+
+msgid "The guided option erases the selected disk and creates an XFS or F2FS root and a 1 GiB boot\nfilesystem. XFS is the default where the kernel supports it. Select F2FS on the generic\nriscv64 ISO. The prepared option uses an existing empty XFS or F2FS root and compatible boot\npartition on the same disk; it does not format them but may replace boot files or\nbootloader sectors. Mounted and live-media disks cannot be selected. Allow at least 8 GiB\nfor the root and additional space for boot and package cache. DASD and board-specific\nU-Boot layouts are outside the ISO installer."
+msgstr ""
+
+msgid "The installed x86_64 desktop test uses "
+msgstr ""
+
+msgid "The installer owns "
+msgstr ""
+
+msgid "The installer review page with a summary of the planned changes"
+msgstr ""
+
+msgid "The installer storage page listing example disks and partition options"
+msgstr ""
+
+msgid "The ISO build checks these capabilities on the kernel it selects. The\n"
+msgstr ""
+
+msgid "The kernel is installed from an APK and its version is pinned on the device image.\nAn in-place kernel update must update the kernel, initramfs and device trees\ntogether on the boot partition."
+msgstr ""
+
+msgid "The live root unpacks the desktop into tmpfs, whose default capacity is 75% of\nRAM. A historical 2 GiB guest exhausted its root filesystem using the Papirus\nicon theme. Current x86_64 live tests allocate 4 GiB. The ppc64le live test uses\n8 GiB with Adwaita icons because the architecture's 64 KiB memory pages increase\nthe cost of unpacking many small files. The runner rejects boot-time\nAPK database and kernel memory failures explicitly and logs byte and inode capacity."
+msgstr ""
+
+msgid "The mounted-target installer accepts "
+msgstr ""
+
+msgid "The overview shows the hardware and operating system detected on this machine."
+msgstr ""
+
+msgid "The owner creates an account and chooses software on first boot.\nFollow "
+msgstr ""
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr "Pila -viivittämisen valitsija, jossa korostettu ikkunanasosia"
+
+msgid "The preinstalled UFLinux disk images for x86_64 machines, with BIOS and UEFI boot on one disk."
+msgstr ""
+
+msgid "The progress bar shows the current installation stage. You can retry or skip\nfailed optional downloads. Closing the window hides it. Reopen the installer\nto see progress."
+msgstr ""
+
+msgid "The rounded Files context menu with actions for a selected folder"
+msgstr ""
+
+msgid "The simplified leaf logo has an attribution in the installed artwork notice.\nThe website distributes its SVG with the "
+msgstr ""
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr "Aloitusvalikko ja tehtävien viivikkö UFLinux-tietokoneella"
+
+msgid "The Start menu opens above the pinned apps on the taskbar."
+msgstr ""
+
+msgid "The store hides system tools, libraries and other components from app\nbrowsing by default. Choose "
+msgstr ""
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr "UFLinux graafinen asennusohjelman vastaanotonsivu"
+
+msgid "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\nwith the taskbar panels, which use plain GTK4 inside the desktop shell."
+msgstr ""
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr "UFLinux tehtävien viivikkö, jossa on avoin verkko-valikko"
+
+msgid "The UFLinux Web Browser in its dark appearance"
+msgstr ""
+
+msgid "The wizard offers the same disk choices and software suites as the graphical\ninstaller. Use Up and Down to move between controls, Left and Right to\nchange a choice, and Enter or Space to activate it. F3 goes back and F2\nadvances. During installation, Up and Down scroll the log. When a download\nfails, press R to retry or S to skip it."
+msgstr ""
+
+msgid "These steps describe the current installer. See "
+msgstr ""
+
+msgid "tiling layout picker"
+msgstr ""
+
+msgid "To remove an app, open it from "
+msgstr ""
+
+msgid "To review a downloaded "
+msgstr ""
+
+msgid "Trash"
+msgstr ""
+
+msgid "Trash and Bluetooth"
+msgstr ""
+
+msgid "uBlock Origin"
+msgstr "uBlock Origin"
+
+msgid "UEFI GRUB menu, serial installation and installed F2FS reboot"
+msgstr ""
+
+msgid "UFLinux Files repository"
+msgstr ""
+
+msgid "UFLinux Files showing the Home folder, sidebar, and view controls"
+msgstr ""
+
+msgid "UFLinux moved from Alpine 3.24 to 3.25 with v0.3.0. The publishing workflow\nserves one Alpine branch tree at a time. Reinstall from a matching current ISO\nto move a 3.24 installation to UFLinux on 3.25."
+msgstr ""
+
+msgid "UFLinux Screen Capture"
+msgstr ""
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+"UFLinux näyttökuvake, jossa on näytön, ikkunan ja alueen hallintalaitteet"
+
+msgid "UFlinux Setup"
+msgstr "UFlinuxin käyttöönotto"
+
+msgid "UFlinux Setup showing the display language selector"
+msgstr ""
+
+msgid "UFLinux Software installs, removes and updates applications and packages from\nconfigured APK repositories and Flatpak remotes."
+msgstr ""
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr "UFLinux Ohjelmisto, joka näyttää löytää-sivun ja sovelluskategoriat"
+
+msgid "UFLinux Software showing two example application updates"
+msgstr ""
+"UFLinux Ohjelmisto, joka näyttää kaksi esimerkkisovellusten päivitystä"
+
+msgid "UFLinux starts a catalogue refresh after the panel appears and the network\nis ready, if enabled in Store preferences. It reuses a successful login\nrefresh for six hours while the catalogue exists. Use "
+msgstr ""
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr "UFLinux Järjestelmätiedot, joka näyttää laitteiston yleiskuvan"
+
+msgid "UFLinux uses project kernel flavours for x86_64 and aarch64 ISOs and device\nimages. The generic ppc64le and riscv64 ISOs use Alpine's "
+msgstr ""
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux Verkkobrauseri"
+
+msgid "UFLinux Web Browser uses horizontal tabs and a streamlined toolbar."
+msgstr ""
+
+msgid "Unmount"
+msgstr "Irrota"
+
+msgid "Use the address bar to open a site or search. Press "
+msgstr ""
+
+msgid "Use the Network icon on the taskbar to open connection controls."
+msgstr ""
+
+msgid "Use the published release key to verify public updates. A key supplied only with a specific image is unsuitable for verifying updates from the public repositories."
+msgstr ""
+
+msgid "Use the sidebar to open folders and drives."
+msgstr ""
+
+msgid "Use the UFLinux taskbar to manage Wi-Fi, Bluetooth, sound, and power without opening the full Settings window."
+msgstr ""
+
+msgid "v0.3.1 source tag"
+msgstr ""
+
+msgid "Variable refresh rate"
+msgstr "Muuttuva virkistystaajuus"
+
+msgid "Web Browser"
+msgstr ""
+
+msgid "web Store"
+msgstr ""
+
+msgid "Welcome"
+msgstr "Tervetuloa"
+
+msgid "Window tiling"
+msgstr ""
+
+msgid "With Bluetooth enabled, select up to 64 local files and choose "
+msgstr ""
+
+msgid "Work with archives"
+msgstr ""
+
+msgid "Write the ISO to a USB stick with GNOME Disks, "
+msgstr ""
+
+msgid "You can change these preferences later in "
+msgstr ""
+
+msgid "You can complete setup offline. Choose your language, regional formats, keyboard and\ntime zone, set a password and select optional apps. Use tty2 or the board's serial\nconsole for text setup. Only one console can proceed beyond Welcome at a time.\n"
+msgstr ""
+
+msgid "You can finish setup without a network connection."
+msgstr ""
+
+msgid "Your username is also your console login."
+msgstr ""
+
+msgid "ZIP, TAR and 7z archives open as read-only folders. "
+msgstr ""
+
+msgid " (twelve)"
+msgstr ""
+
+msgid " for graphical and console sessions (one)"
+msgstr " graafisten ja konsolisessioiden osalta (yksi)"
+
+msgid ". On x86_64 a tenth job builds "
+msgstr ""
+
+msgid ". The full matrix\nschedules 37 jobs, up to eight at a time. Each job has its own VM, development signing key,\ntimeout and cache."
+msgstr ""
+
+msgid "Distribution packages including "
+msgstr ""
+
+msgid "First-boot setup"
+msgstr ""
+
+msgid "GitHub schedules ten independent package jobs for x86_64 and nine for each other\narchitecture. Full-matrix runs schedule 37 jobs, up to eight concurrently. Each job\nuses its own VM, development signing key and cache. An unchanged origin can reuse\nits exact published package set."
+msgstr ""
+
+msgid "Nine package origins run independently on each architecture. They include "
+msgstr ""
+
+msgid "The build produces 51 custom APKs on x86_64 and 46 on each other architecture."
+msgstr ""
+
+msgid "Wayland compositor and related packages (three)"
+msgstr ""
+
+msgid "\nto skip this step. The network button in the toolbar lets you reconnect later.\nOn the live desktop, use the taskbar network menu."
+msgstr ""
+"\n"
+"Ohita tämä vaihe. Työkalupalkin verkko-painike antaa mahdollisuuden yhdistää uudelleen myöhemmin.\n"
+"Reaaliaikaisella työpöydällä käytä tehtäväpalkin verkko-valikkoa."
+
+msgid " from the application menu to install in a window\nwhile your other apps stay open."
+msgstr ""
+" sovellusvalikosta asentamista ikkunaan\n"
+", kun muut sovelluksesi pysyvät auki."
+
+msgid " opens the full desktop without changing your disks. Your\nlanguage and keyboard choices follow you into this temporary session.\nOpen "
+msgstr ""
+
+msgid " prepares a computer for someone else to set up on first boot."
+msgstr ""
+" valmistaa tietokoneen sille, että joku muu asentaa sen ensimmäisellä "
+"käynnistyksellä."
+
+msgid " starts installation without loading the desktop. Choose\nyour regional formats, test the keyboard and select a time zone."
+msgstr ""
+" Aloittaa asennuksen ilman työpöydän lataamista. Valitse\n"
+"alueelliset muotonsa, testaa näppäimistö ja valitse aikavyöhyke."
+
+msgid " to boot the installed system\nor "
+msgstr ""
+" asennetun järjestelmän käynnistämiseksi\n"
+"tai "
+
+msgid " to go straight to installation."
+msgstr ""
+
+msgid " to open the graphical installer. Choose your language and\nkeyboard layout. Changing the keyboard briefly restarts the display."
+msgstr ""
+
+msgid " to open the live desktop as\n"
+msgstr ""
+
+msgid " to open the temporary desktop. Remove the ISO or USB\ndrive before booting from the installed disk."
+msgstr ""
+
+msgid " to refresh the available software."
+msgstr ""
+
+msgid ", connect to Wi-Fi or use Ethernet. Choose "
+msgstr ""
+
+msgid ". On the desktop, pick "
+msgstr ""
+
+msgid ". The installer appears first. Select your\nlanguage and keyboard, then choose "
+msgstr ""
+
+msgid "Boot from it and choose "
+msgstr ""
+
+msgid "Choose your language and keyboard, then install UFlinux or try the desktop."
+msgstr ""
+
+msgid "Continue live session"
+msgstr "Jatka live-istuntoa"
+
+msgid "In the installer, use the network button or choose "
+msgstr ""
+
+msgid "Install UFlinux"
+msgstr "Asenna UFlinux"
+
+msgid "Install UFlinux directly from the ISO, try the live desktop or install from a console."
+msgstr ""
+
+msgid "On "
+msgstr ""
+
+msgid "On a\nserial console, use "
+msgstr ""
+
+msgid "Restart now"
+msgstr "Käynnistä uudelleen nyt"
+
+msgid "The base system installs from the signed media repository. After connecting,\nchoose "
+msgstr ""
+
+msgid "The Network step of the live installer with the offline option"
+msgstr ""
+
+msgid "The progress bar shows the current installation stage. You can retry or skip\nfailed optional downloads. The installer keeps progress visible and disables\nits power menu while installing. In the desktop version, you can close the window\nand reopen it to see progress."
+msgstr ""
+
+msgid "Try UFlinux"
+msgstr "Kokeile UFlinux"
+
+msgid "When installation finishes, choose "
+msgstr ""
+
+msgid "You can connect later using the network button in the toolbar."
+msgstr ""
+
+msgid " (eleven)"
+msgstr " (yksitoista)"
+
+msgid ""
+" command. These tools stay on the live image\n"
+"when you install UFlinux."
+msgstr ""
+" komento. Nämä työkalut pysyvät elävässä kuvassa\n"
+", kun asennat UFlinux."
+
+msgid ""
+" on release tags. Release builds use Cargo's default\n"
+"debug-info level, and Alpine still splits any available debug symbols into "
+"the debug APKs.\n"
+"There is no "
+msgstr ""
+" julkaisutageista. Julkaisukokoonpanot käyttävät Cargon oletusarvoista\n"
+"debug-info-tasoa, ja Alpine jakaa edelleen kaikki saatavilla olevat debug-merkit debug-APK:ihin.\n"
+"Ei ole "
+
+msgid ""
+" package. It provides the graphical\n"
+"installer, the text installer and the "
+msgstr ""
+" paketti. Se tarjoaa graafisen\n"
+"asentajan, tekstiasentajan ja "
+
+msgid ""
+" with graphical, text and command-line interfaces, backend and translations "
+"(one)"
+msgstr ""
+
+msgid ""
+", eight codegen units, abort-on-panic, and dynamically linked Alpine "
+"libraries.\n"
+"Settings, the installer and first-boot setup enable fat LTO. Build the "
+"installer\n"
+"independently with "
+msgstr ""
+
+msgid ""
+". It shares the Cargo\n"
+"workspace with Settings and keeps "
+msgstr ""
+
+msgid ". On x86_64 an eleventh job builds "
+msgstr ""
+
+msgid ""
+". The full matrix\n"
+"schedules 41 jobs, up to eight at a time. Each job has its own VM, "
+"development signing key,\n"
+"timeout and cache."
+msgstr ""
+
+msgid ""
+"GUI, desktop shell, capture tool, daemon compatibility package, system "
+"helper, OpenRC, documentation and debug symbols (eight)"
+msgstr ""
+
+msgid ""
+"GitHub schedules eleven independent package jobs for x86_64 and ten for "
+"each other\n"
+"architecture. Full-matrix runs schedule 41 jobs, up to eight concurrently. "
+"Each job\n"
+"uses its own VM, development signing key and cache. An unchanged origin can "
+"reuse\n"
+"its exact published package set."
+msgstr ""
+
+msgid "Live installer"
+msgstr ""
+
+msgid "Ten package origins run independently on each architecture. They include "
+msgstr ""
+
+msgid ""
+"The build produces 48 custom APKs on x86_64 and 43 on each other "
+"architecture."
+msgstr ""
+
+msgid "The live image includes the "
+msgstr ""

@@ -16,6 +16,8 @@ msgid ""
 "(splash off, console-only runlevel), so a board can be switched to one of them without\n"
 "touching the default."
 msgstr ""
+"\n"
+"(splash ўчирилган, фақат консоль иш режими), шунинг учун тақсимотни иккисининг бирига ўтказиш мумкин, андозани ушламасдан."
 
 msgid ""
 "\n"
@@ -167,6 +169,8 @@ msgid ""
 "\n"
 "the image writes "
 msgstr ""
+"\n"
+"расми ёзувчи "
 
 msgid ""
 "\n"
@@ -257,6 +261,10 @@ msgid ""
 "is written to the bootloader environment, so an existing U-Boot setup keeps working. If you\n"
 "normally flash U-Boot separately, that step is unchanged."
 msgstr ""
+" — ҳар бири стандарт, отладка ва фақат консоль вариантларида, RV2 стандарт "
+"кириши андоза сифатида. Bootloader муҳитига ҳеч нарса ёзилиб қўйилмайди, шу "
+"сабабли мавжуд U-Boot созламалари ишлашни давом эттиради. Агар сиз одатда "
+"U-Boot'ни алоҳида ёзсангиз, бу қадам ўзгармайди."
 
 msgid " — how the images are built."
 msgstr ""
@@ -341,7 +349,7 @@ msgstr ""
 msgid ""
 " — the only\n"
 "Plymouth plugin that reads "
-msgstr ""
+msgstr " — "
 
 msgid " — the repository the desktop itself comes from."
 msgstr ""
@@ -404,7 +412,7 @@ msgid " (released)"
 msgstr ""
 
 msgid " (verbose logging, splash off) and "
-msgstr ""
+msgstr " (батафсил журнал, splash ўчирилган) ва "
 
 msgid " + Pila with UFLinux configuration"
 msgstr ""
@@ -531,7 +539,7 @@ msgstr ""
 msgid ""
 " and\n"
 "check that it reports "
-msgstr ""
+msgstr " ва унинг ҳисоботини текширинг "
 
 msgid ""
 " and\n"
@@ -539,7 +547,7 @@ msgid ""
 msgstr ""
 
 msgid " and "
-msgstr ""
+msgstr " ва "
 
 msgid ""
 " and a discovery section for devices that have not been configured yet. The\n"
@@ -597,7 +605,7 @@ msgid ""
 msgstr ""
 
 msgid " and is signed by its own "
-msgstr ""
+msgstr " ва ўзига хос "
 
 msgid ""
 " and is written into the generated boot entries, so\n"
@@ -769,12 +777,12 @@ msgstr ""
 msgid ""
 " at each root handoff so the daemon\n"
 "survives "
-msgstr ""
+msgstr " ни ҳар бир root топширишда чақиради, шунинг учун демон « "
 
 msgid ""
 " at the head of\n"
 "the partition and "
-msgstr ""
+msgstr " бўлими бошидаги "
 
 msgid " automatically uses "
 msgstr ""
@@ -804,6 +812,8 @@ msgid ""
 " before kernel options are read, starts the splash as soon as boot-driver module\n"
 "probes finish — right after "
 msgstr ""
+" тайёрланади, бут-драйвер модулларини текшириш тугагани билан сплэш-экранни "
+"ишга туширади — « "
 
 msgid ""
 " before the root filesystem mounts — without it the I2C bus\n"
@@ -873,7 +883,7 @@ msgid ""
 msgstr ""
 
 msgid " CLI"
-msgstr ""
+msgstr " CLI орқали тасдиқланг"
 
 msgid " clock synchronizer — no "
 msgstr ""
@@ -896,7 +906,7 @@ msgid ""
 msgstr ""
 
 msgid " configuration. See\n"
-msgstr ""
+msgstr " \" созламаси билан ижро қилади. Қаранг:\n"
 
 msgid ""
 " controls these images and Pila’s Alt+Tab grid.\n"
@@ -1173,7 +1183,7 @@ msgid " for the scope of the test coverage."
 msgstr ""
 
 msgid " for the stages and work-directory rules, and\n"
-msgstr ""
+msgstr " босқичлари ва иш директорияси қоидалари учун, ва\n"
 
 msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
@@ -1185,6 +1195,10 @@ msgid ""
 "ConnMan, the desktop shell, runner images, QEMU, firmware or Alpine's kernel means the relevant\n"
 "tests have to pass again — failed targets are not marked optional to make a release happen."
 msgstr ""
+" фиксация қилинган киритишга ўзгартириш киритиш нима деганини билиш учун. "
+"ConnMan, иш столи қобиги, runner расмлари, QEMU, прошивка ёки Alpine "
+"ядросига ўзгартириш киритилса, мос тестлар қайтадан ўтиши керак — чiqариш "
+"амалга ошириш учун муваффақиятсиз натижалар иختиёрий деб белгиланмайди."
 
 msgid " for what else changes when you take over a fork."
 msgstr ""
@@ -1221,6 +1235,8 @@ msgid ""
 " frontmatter field and a link to the exact upstream\n"
 "file at the bottom. If you change one, keep both in place."
 msgstr ""
+" frontmatter майдони ва pastда aniq upstream файлига боғланиш бор. Агар "
+"бирини ўзгартирсангиз, иккаласини ўрнинда сақланг."
 
 msgid ""
 " gear icon instead of branded\n"
@@ -1256,6 +1272,8 @@ msgid ""
 " has separate installation and reboot tests that gate\n"
 "publication."
 msgstr ""
+" да нашр қилиш учун тўсиқ бўлган алоҳида ўрнатиш ва қайта ижро тестлари "
+"мавжуд."
 
 msgid ""
 " holds applications: things with a name, an icon and a description that\n"
@@ -1309,11 +1327,16 @@ msgid ""
 "live session and no installer — you write it, boot it, and log in. It is the quickest way to\n"
 "run the desktop in a VM, and the only device image that is built for both x86_64 and ARM64."
 msgstr ""
+" UFLinux тизими гипервизорлар учун олдиндан ўрнатилган расмдир. ISO дан "
+"фарқли равишда, унда жонли сессия ва ўрнатиш воситаси йўқ — уни ёзасиз, "
+"ижрога киритасиз ва тизимга кирасиз. Бу дастурни виртуал машинада ишга "
+"туширишнинг энг тез йўли, шунингdek, x86_64 ва ARM64 иккала архитектура учун"
+" ҳам тайyorlangan yagona qurilma rasmi hisoblanadi."
 
 msgid ""
 " image is the most conventional of the UFLinux device images: an aarch64 system on\n"
 "the UFLinux "
-msgstr ""
+msgstr " тасвири UFLinux қурилма тасвирларининг энг анъанавийси: UFLinux "
 
 msgid ""
 " image is UFLinux's only RISC-V device target. It is intended to be driven\n"
@@ -1335,6 +1358,9 @@ msgid ""
 " image uses the same signed packages as the ISO. Its UEFI smoke tests\n"
 "check the expected kernel, the VirtIO disk, and the XFS root on x86_64 and aarch64. The\n"
 msgstr ""
+" расми ISO билан бир хил имзоланган пакетлардан фойдаланади. Унинг UEFI "
+"тўтиқ тестлари кутилган ядро, VirtIO диск ва x86_64 ва aarch64 "
+"архитектураларидаги XFS root тизимини текширади.\n"
 
 msgid " image viewer and "
 msgstr ""
@@ -1387,6 +1413,11 @@ msgid ""
 "the regular signed APK boot path. The offline installer still uses the on-media\n"
 "package repository. To verify the candidate boot, run "
 msgstr ""
+" расм муҳитида Zstandard SquashFS иш столи ва вақтинча ёзилиш қўстламасини "
+"қўшиш учун. initramfs унинг ҳашини ўрнатишдан олдин текширади. Юклама йўқ "
+"ёки бузилган бўлса, тизим одатдаги имзоли APK йўлидан ўтади. Офлайн "
+"ўрнатишчи ҳали ҳам орадаги пакет репозиторийдан фойдаланади. Намойиш "
+"ижросини тасдиқлаш учун ижро қилинг "
 
 msgid " in the MBR, "
 msgstr ""
@@ -1515,6 +1546,8 @@ msgid ""
 " is needed only at build time. The spinner is 24 frames\n"
 "at a 15-degree step, animated by the "
 msgstr ""
+" фақат йиғиш вақтида керак бўлади. Спиннер 15 даражали қадамда 24 кадрдан "
+"иборат бўлиб, « "
 
 msgid " is optional: builds from the distribution repository default to\n"
 msgstr ""
@@ -1587,6 +1620,8 @@ msgstr ""
 
 msgid " kernel flavour, booted by the board's own VideoCore firmware."
 msgstr ""
+" ядроси таъминидаги aarch64 тизими, тактанинг ўз VideoCore firmware'и "
+"томонидан йўқотилади."
 
 msgid ""
 " kernel package inspected when this board was first brought up shipped a\n"
@@ -1621,7 +1656,7 @@ msgid " key, which "
 msgstr ""
 
 msgid " key."
-msgstr ""
+msgstr " калифи билан имзоланган."
 
 msgid " key. "
 msgstr ""
@@ -1673,7 +1708,7 @@ msgstr ""
 msgid ""
 " mean the image has been booted on a\n"
 "physical Pi — see "
-msgstr ""
+msgstr " ки тасвир физик Pi да йўқотилганлигини англатмайди — қаранг "
 
 msgid " media player and "
 msgstr ""
@@ -1709,12 +1744,14 @@ msgid ""
 " module itself. Separate images cover the\n"
 "passphrase and filesystem-check dialogs."
 msgstr ""
+" модул томонидан анимацияланади. Алоҳида расмлар парол ва файл тизимини "
+"текшириш диалогларини қамраб олади."
 
 msgid " module with "
-msgstr ""
+msgstr " модулидан "
 
 msgid " names "
-msgstr ""
+msgstr " номи "
 
 msgid ""
 " names the\n"
@@ -1781,6 +1818,8 @@ msgid ""
 " on every architecture. Only x86_64 and aarch64 install a UFLinux kernel\n"
 "flavour; ppc64le and riscv64 install Alpine's "
 msgstr ""
+" барча архитектурада. Фақат x86_64 ва aarch64 UFLinux ядросининг навини "
+"ўрнатади; ppc64le ва riscv64 Alpine'ning "
 
 msgid " on ext4, XFS and btrfs, and "
 msgstr ""
@@ -2011,7 +2050,7 @@ msgid ""
 msgstr ""
 
 msgid " packages eligible again."
-msgstr ""
+msgstr " пакетларини яна мос келади."
 
 msgid ""
 " page lists the sources in the order they are used, and you can\n"
@@ -2146,7 +2185,7 @@ msgid ""
 msgstr ""
 
 msgid " record pointing at the repository's\n"
-msgstr ""
+msgstr " репозиторийга кўрсатилган жаз\n"
 
 msgid ""
 " records\n"
@@ -2173,12 +2212,19 @@ msgid ""
 "Plymouth can quit while retaining its splash. After 15 seconds without a signal it quits\n"
 "normally. Live, installed, and device images enable these OpenRC services."
 msgstr ""
+" қарши олувчи ишга тушишдан олдин дисплейни озод қилади. Plymouth аввал "
+"деактивлаштирилади. Қарши олувчи ёки жонли панел биринчи кадрни сигнал "
+"қилади, шунинг учун Plymouth сплэш-экранини сақлаб қолиб чиқиши мумкин. 15 "
+"сония давомида сигнал бўлмаганда у одатдаги тарзда чиқади. Жонли, ўрнатилган"
+" ва қурилма расмлари ушбу OpenRC хизматларини фаоллаштиради."
 
 msgid ""
 " renders the\n"
 "simplified website SVG into the fallback image at its native 220 × 220 size, keeping the white\n"
 "circle and black leaf. "
 msgstr ""
+" веб-сайтнинг соддалаштирилган SVG расмини фолбэк расмига унинг тўғри 220 × "
+"220 ҳажмида рендерлайди, оқ доира ва қора баргни сақлаб қолади. « "
 
 msgid ""
 " replacement that conflicts with Alpine's, and apk solves against everything"
@@ -2238,7 +2284,7 @@ msgstr ""
 msgid ""
 " runlevel after\n"
 "hardware discovery, and "
-msgstr ""
+msgstr " рангли иш режимида ишлайди ва « "
 
 msgid ""
 " runlevel of installed systems and device images. The live\n"
@@ -2256,9 +2302,11 @@ msgstr ""
 
 msgid " runs Alpine's own init with three injected hooks: it prepares\n"
 msgstr ""
+" Alpine'ning ўз инициализациясини учта киритилган хук билан ишга туширади: "
+"ядро параметрлари ўқилишидан олдин «\n"
 
 msgid " runs in the "
-msgstr ""
+msgstr " аппарат тафаккуриндан сўнгги « "
 
 msgid " runs on version tags and on manual runs with both "
 msgstr ""
@@ -2335,6 +2383,11 @@ msgid ""
 "Settings, flyout, GTK authentication, TLP and ACPI tests passed at 512 MiB with one display, no\n"
 "swap and no OOM. Network hwsim fixtures were not repeated."
 msgstr ""
+" қобиги билан алмашилган. x86_64 расми BIOS ва UEFI жонли ижроси, имзоли "
+"modloop ўрнатиш, Ironbar тасдиқлаш, XFS ўрнатиш ва қайта ижроси, шунингдек "
+"бошқа бўлимнинг сақланишидан ўтган. Ўрнатилган Сода, чўзиш, GTK имтиҳони, "
+"TLP ва ACPI тестлари 512 MiB да бир дисплей, алмаштириш ва OOM сизмаслиги "
+"билан ўтган. Тармоқ hwsim фикстурлари такрорланмаган."
 
 msgid " ships the bundled copy) and updating the pins in the "
 msgstr ""
@@ -2361,6 +2414,8 @@ msgid ""
 " site. The separate apps repository, which carries the desktop applications\n"
 "including UFLinux Files, lives at\n"
 msgstr ""
+" сайт. Мустақил дастурлар репозиторийи, UFLinux Файлларни о‘з ичига олган "
+"майдон дастурларини ўз ичига олади ва ушбу манзилда жойлашган:\n"
 
 msgid ""
 " site) at GitHub Pages and set the\n"
@@ -2479,6 +2534,13 @@ msgid ""
 "but not part of the ISO publication gate. PC and VM images have configured QEMU boot tests;\n"
 "board-specific images need physical hardware validation."
 msgstr ""
+" мақсадлар такта эмас, балки машиналардир: улар ички диск ёки USB-флешкага "
+"ёзилади, BIOS ёки x86_64 UEFI орқали ижрога тушади ва бир хил дискда BIOS ва"
+" UEFI ижро занжирини ўз ичига олган ягона расмлардир. Қурилма расмлари "
+"қўшимча хусусиятга эга: улар теглар асосида ясалган ва чиқарилган версияга "
+"бирiktirilgan, лекин ISO нашриёт дарвозасининг қисми эмас. ПК ва ВМ расмлари"
+" созланган QEMU ижро тестларига эга; тактага мос расмлар эса физик аппарат "
+"таъкидлашга муҳтож."
 
 msgid ""
 " targets are not boards but machines: they write to an internal disk or to a\n"
@@ -2596,6 +2658,8 @@ msgid ""
 " to make it the default for subsequent builds —\n"
 "without that archive, the package job records a fresh profile."
 msgstr ""
+" кейинги кураштиришлар учун андоза қилиш учун — шу архивсиз пакет иши янги "
+"профилни ёзиб олади."
 
 msgid ""
 " to match; the kernel refuses the mount option unless\n"
@@ -2623,6 +2687,8 @@ msgid ""
 " to reproduce the rewrite on an identical input ELF and BOLT version,\n"
 "or add it at "
 msgstr ""
+" бир хил кириш ELF ва BOLT версиясида қайта ёзишни такрорлаш учун, ёки "
+"қуйилган жойга қўшинг "
 
 msgid ""
 " to search pages and individual settings. Use the arrow keys to select a\n"
@@ -2768,7 +2834,7 @@ msgstr ""
 msgid ""
 " with\n"
 "explicit Alpine versions for "
-msgstr ""
+msgstr " ва бир транзакцияда қуйилган учун аниқ Alpine версияларини "
 
 msgid ""
 " with\n"
@@ -2974,7 +3040,7 @@ msgid ""
 msgstr ""
 
 msgid ", and its packaged configuration is\n"
-msgstr ""
+msgstr ", унинг пакетланган конфигурацияси эса\n"
 
 msgid ""
 ", and keep\n"
@@ -2991,6 +3057,9 @@ msgid ""
 "its logotype box is cut out into the watermark image, with the black background converted to\n"
 "alpha and no resampling. The leaf in that splash is not used: "
 msgstr ""
+"сифатида ўзгартирилмасдан сақланади ва унинг логотип қутиси факат сувоқ "
+"расмига кесиб олинади, қора фон альфага айлантирилади ва қайта намуналаш "
+"амалга оширилмайди. Ушбу сплэш-экрандаги барг ишлатилмайди: « "
 
 msgid ", and other repositories derive\n"
 msgstr ""
@@ -2999,7 +3068,7 @@ msgid ", and pinned taskbar favourites in "
 msgstr ""
 
 msgid ", and regenerate the BOLT profiles."
-msgstr ""
+msgstr "ва BOLT профилларини қайта яратиш."
 
 msgid ""
 ", and selects a trusted\n"
@@ -3287,6 +3356,8 @@ msgid ""
 ", since those architectures have no\n"
 "UFLinux flavour for a generic image — see\n"
 msgstr ""
+"навинини ўрнатади, чунки ушбу архитектуралар учун умумий тасма учун UFLinux "
+"нави мавжуд эмас — қаранг:\n"
 
 msgid ""
 ", so\n"
@@ -3310,6 +3381,8 @@ msgid ""
 ", so a good docs\n"
 "contribution usually takes one of these forms:"
 msgstr ""
+"ичидаги ривожлантирувчи эслатмаларининг ўқувчи учун қайта ёзилиши, шунинг "
+"учун яхши ҳужжатлаш ҳиссаси одатда бу шакллардан бирини олади:"
 
 msgid ""
 ", so a kernel package transaction replaces the kernel and initramfs in place instead\n"
@@ -3345,13 +3418,17 @@ msgstr ""
 msgid ""
 ", so nothing listens on any port until you enable it —\n"
 "see "
-msgstr ""
+msgstr ", шунинг учун уни фаоллаштиргунча ҳеч қандай портга эшитилмайди — "
 
 msgid ""
 ", so the animation is up before root probing or the\n"
 "live image's package unpacking — repeats that start at both single-user checkpoints for\n"
 "slow device nodes, and calls "
 msgstr ""
+"дан сўнг, шунинг учун анимация root текшируви ёки жонли расмнинг пакетларини"
+" жойлаштиришдан олдин ишга тушади, секин қурилма тугунлари учун ягона "
+"фойдаланувчи текширув нуқталарининг иккисинида ҳам ушбу ишга тушишни "
+"такрорлайди ва « "
 
 msgid ""
 ", so the binaries are\n"
@@ -3590,6 +3667,9 @@ msgid ""
 "whose firmware decides how to load a kernel: the Raspberry Pi firmware boots the kernel image\n"
 "itself, and the SpacemiT K1 boards boot through U-Boot with an "
 msgstr ""
+"; иккита истисно — ядрони қандай юклаш йўллама даражаси томонидан "
+"белгиланадиган иккита тахта: Raspberry Pi йўллама даражаси ядро тасмасини "
+"ўзи юклайди, SpacemiT K1 тахталари эса U-Boot орқали \" "
 
 msgid "; the unprivileged builder runs plain "
 msgstr ""
@@ -3679,7 +3759,7 @@ msgstr ""
 msgid ""
 ".\n"
 "Attach a serial cable at 115200 8n1 on "
-msgstr ""
+msgstr ". Биринчи йўқотилишдан олдин 115200 8n1 да "
 
 msgid ""
 ".\n"
@@ -3720,6 +3800,8 @@ msgid ""
 "Remove those version constraints before resuming normal Alpine updates. Re-enabling the UFLinux\n"
 "repository makes its "
 msgstr ""
+". Шундан кейин оддий Alpine янгилашларни давом эттиришдан олдин шу версия "
+"чекловларини олиб ташланг. UFLinux репозиторийни қайта қўйиш унинг "
 
 msgid ""
 ".\n"
@@ -3767,7 +3849,7 @@ msgstr ""
 msgid ""
 ". Allow more RAM for\n"
 "applications such as a browser."
-msgstr ""
+msgstr "да мавжуд. Браузер каби дастурлар учун кўпроқ RAM ажратинг."
 
 msgid ". Alpine's desktop packages largely live in "
 msgstr ""
@@ -3792,6 +3874,7 @@ msgid ""
 ". Build the shard and collect a fresh\n"
 "profile with:"
 msgstr ""
+"керак. Шардни кураштириш ва янги профилни жамлаш учун қуйилганини ишлатиш:"
 
 msgid ""
 ". Device disk\n"
@@ -3928,7 +4011,7 @@ msgid ""
 msgstr ""
 
 msgid ". Pass that archive as\n"
-msgstr ""
+msgstr ". Шу архивни қуйилган сифатида ўтказинг\n"
 
 msgid ""
 ". PipeWire and\n"
@@ -3979,6 +4062,8 @@ msgid ""
 ". The\n"
 "theme lives in "
 msgstr ""
+".\n"
+"Мавзу « "
 
 msgid ""
 ". The\n"
@@ -4052,7 +4137,7 @@ msgstr ""
 msgid ""
 ". The RISC-V job\n"
 "additionally needs "
-msgstr ""
+msgstr ". RISC-V иши учун қўшимча равишда "
 
 msgid ". The root account is locked."
 msgstr ""
@@ -4097,6 +4182,8 @@ msgid ""
 ". These images do not provide enrolled UEFI\n"
 "Secure Boot signatures; APK and modloop signatures are separate mechanisms."
 msgstr ""
+"ҳолатда ишлайди. Бу расмларда ro'yxatdan ўтказилган UEFI Secure Boot "
+"имзолари мавжуд эмас; APK ва modloop имзолари алоҳида механизмлардир."
 
 msgid ""
 ". They are built on version tags and attached to the\n"
@@ -4142,6 +4229,8 @@ msgid ""
 "\"Supported\" here means the target is part of the regular build and is not marked\n"
 "experimental in the release matrix. It does "
 msgstr ""
+"Бу ердаги \"Қўллаб-quvvатланади\" маъноси, мақсад мунтазам йиғимнинг бир "
+"қисми экани ва чиқариш матрицасида тажрибавий деб белгиланмаганидир. Бу "
 
 msgid ""
 ")\n"
@@ -4339,7 +4428,7 @@ msgid ""
 msgstr ""
 
 msgid "512 MiB of RAM, one display and zram swap"
-msgstr ""
+msgstr "512 MiB ҳажмдаги RAM, бир дисплей ва zram алмашиниш билан ишлайди"
 
 msgid "512 MiB with one display and zram swap"
 msgstr ""
@@ -4375,6 +4464,9 @@ msgid ""
 "a claim that overstates what upstream actually claims — the project is careful about hedging,\n"
 "and a page that says \"supported\" where upstream says \"built but never booted\" is a bug;"
 msgstr ""
+"upstream аслида даъво қилгандан ортиқроқ даъво қилиш — лойиҳа эҳтиёткорликка"
+" аҳамият беради, upstream \"қурилган, лекин бут қилинмаган\" дейдиган жойда "
+"\"қўллаб-қувватланади\" дейдиган саҳифа хато ҳисобланади;"
 
 msgid ""
 "A controlled ConnMan D-Bus fixture for credentials, cancellation, network power, addressing,\n"
@@ -4382,7 +4474,7 @@ msgid ""
 msgstr ""
 
 msgid "a Czech translation improvement."
-msgstr ""
+msgstr "чех таржимасини яхшилаш."
 
 msgid ""
 "A disposable Linux host with Python 3.11+, GNU tar, gzip, coreutils, util-linux, network\n"
@@ -4395,7 +4487,7 @@ msgid ""
 msgstr ""
 
 msgid "a missing step or wrong flag in a procedure;"
-msgstr ""
+msgstr "таълимотда йўқ қадам ёки нотўғри белги;"
 
 msgid "a new regular user with password-authenticated "
 msgstr ""
@@ -4440,7 +4532,7 @@ msgid "A Wayland desktop"
 msgstr ""
 
 msgid "aarch64"
-msgstr ""
+msgstr "aarch64"
 
 msgid "aarch64 ISO installs"
 msgstr ""
@@ -4449,7 +4541,7 @@ msgid "aarch64, ppc64le and riscv64 ISOs"
 msgstr ""
 
 msgid "About"
-msgstr ""
+msgstr "Ҳақида"
 
 msgid "Access"
 msgstr ""
@@ -4462,12 +4554,14 @@ msgid ""
 "Add any of these to the kernel command line to disable the splash and keep normal boot\n"
 "output:"
 msgstr ""
+"Splash'ni бекор қилиш ва оддий ижро чиқимини сақлаш учун ядро буйруқ "
+"қаторига буларнинг бирини қўшинг:"
 
 msgid "Add Device"
 msgstr ""
 
 msgid "Add printer…"
-msgstr ""
+msgstr "Принтер қўшиш…"
 
 msgid "Add the "
 msgstr ""
@@ -4488,7 +4582,7 @@ msgid "Adopting a fork"
 msgstr ""
 
 msgid "Adwaita"
-msgstr ""
+msgstr "Adwaita"
 
 msgid "Adwaita dark scheme of "
 msgstr ""
@@ -4511,16 +4605,16 @@ msgid "After upgrading, review "
 msgstr ""
 
 msgid "All Applications"
-msgstr ""
+msgstr "Бarcha дастурлар"
 
 msgid "Alpine"
-msgstr ""
+msgstr "Alpine"
 
 msgid "Alpine "
 msgstr ""
 
 msgid "Alpine architecture"
-msgstr ""
+msgstr "Alpine архитектураси"
 
 msgid ""
 "Alpine gives you a base system and lets you assemble a desktop yourself. UFLinux makes\n"
@@ -4528,7 +4622,7 @@ msgid ""
 msgstr ""
 
 msgid "Alpine Linux"
-msgstr ""
+msgstr "Alpine Linux"
 
 msgid "Alpine packages"
 msgstr ""
@@ -4554,11 +4648,17 @@ msgid ""
 "Generic ARM ISOs need appropriate firmware and do not replace Alpine's board-specific\n"
 "Raspberry Pi tarballs."
 msgstr ""
+"Архитектура номи шунга кафолат берадиган эмаски, ISO шунга мос CPU ишлатувчи"
+" ҳар бир тактани ижрога тушира олади. Умумий ARM ISO ларга мос firmware лар "
+"керак ва улар Alpine'ning тактага мос Raspberry Pi tarball лари ўрнига "
+"қўйилмайди."
 
 msgid ""
 "An attestation ties the artifact to the workflow run that produced it, which a checksum\n"
 "alone cannot."
 msgstr ""
+"Тасдиқнома артефактни уни ишлаб чиққан иш жараёни ижроси билан боғлайди, "
+"буни шартли код ягона ҳолатда амалга ошира олмайди."
 
 msgid "An eligible machine can use a "
 msgstr ""
@@ -4592,7 +4692,7 @@ msgid "An unpacked package gets no triggers and "
 msgstr ""
 
 msgid "and every installed musl split package in one transaction"
-msgstr ""
+msgstr "ва ўрнатилган ҳар бир musl ажратилган пакетини"
 
 msgid ""
 "Any card larger than 6144 MiB works; the root partition grows to fill the rest on first\n"
@@ -4622,7 +4722,7 @@ msgid "apps"
 msgstr ""
 
 msgid "Architecture"
-msgstr ""
+msgstr "Архитектура"
 
 msgid ""
 "Architecture support does not guarantee a usable local GPU, so the splash on physical\n"
@@ -4630,10 +4730,10 @@ msgid ""
 msgstr ""
 
 msgid "Architectures and boot"
-msgstr ""
+msgstr "Архитектуралар ва бут"
 
 msgid "Area"
-msgstr ""
+msgstr "Майдон"
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr ""
@@ -4642,7 +4742,7 @@ msgid "Arrow Dragon Q6A and similar QCS6490 boards"
 msgstr ""
 
 msgid "Artifact"
-msgstr ""
+msgstr "Артефакт"
 
 msgid "Artwork & licenses"
 msgstr ""
@@ -4660,7 +4760,7 @@ msgid "Asset"
 msgstr ""
 
 msgid "Astro Starlight"
-msgstr ""
+msgstr "Astro Starlight"
 
 msgid "At or below "
 msgstr ""
@@ -4712,7 +4812,7 @@ msgid ""
 msgstr ""
 
 msgid "Balanced"
-msgstr ""
+msgstr "Мувофиқ"
 
 msgid "BBRv3 as the default congestion control"
 msgstr ""
@@ -4735,7 +4835,7 @@ msgid ""
 msgstr ""
 
 msgid "Before you change the distribution"
-msgstr ""
+msgstr "Дистрибутивни ўзгартиришдан олдин"
 
 msgid ""
 "Beside the Start button, application buttons come from the pinned favourites"
@@ -4755,10 +4855,10 @@ msgid "BIOS (PC images only)"
 msgstr ""
 
 msgid "BIOS and UEFI"
-msgstr ""
+msgstr "BIOS ва UEFI"
 
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 msgid "Bluetooth and WireGuard VPN"
 msgstr ""
@@ -4773,7 +4873,7 @@ msgid "Bluetooth panel"
 msgstr ""
 
 msgid "BlueZ"
-msgstr ""
+msgstr "BlueZ"
 
 msgid "Board id"
 msgstr ""
@@ -4785,7 +4885,7 @@ msgid "Board UEFI + GRUB built for this firmware"
 msgstr ""
 
 msgid "board UEFI plus GRUB built for that firmware"
-msgstr ""
+msgstr "тахта UEFI ва шунинг йўллама даражаси учун тузиб қўйилган GRUB"
 
 msgid "Boards"
 msgstr ""
@@ -4800,7 +4900,7 @@ msgid "BOLT on x86_64, aarch64 and riscv64"
 msgstr ""
 
 msgid "Boot"
-msgstr ""
+msgstr "Ижрога киритиш"
 
 msgid "Boot "
 msgstr ""
@@ -4809,17 +4909,17 @@ msgid "Boot an ISO that matches your architecture and firmware. Prebuilt\n"
 msgstr ""
 
 msgid "Boot files"
-msgstr ""
+msgstr "Ўтиш файллари"
 
 msgid "Boot firmware"
-msgstr ""
+msgstr "Ижро қилиш йўллама даражаси"
 
 msgid ""
 "Boot from it. The live desktop starts automatically and logs you in as "
 msgstr ""
 
 msgid "Boot lifecycle"
-msgstr ""
+msgstr "Бут жараёни"
 
 msgid ""
 "Boot policy the boot entries are written from: CPU vulnerability "
@@ -4827,7 +4927,7 @@ msgid ""
 msgstr ""
 
 msgid "Boot tests"
-msgstr ""
+msgstr "Ижро тестлари"
 
 msgid ""
 "Boot the UFLinux live image, get online, and try the desktop before "
@@ -4835,7 +4935,7 @@ msgid ""
 msgstr ""
 
 msgid "Boot-image compression"
-msgstr ""
+msgstr "Ижро расми сикиштириш"
 
 msgid "Booting"
 msgstr ""
@@ -4900,7 +5000,7 @@ msgid "Build-signed APKs and their public key"
 msgstr ""
 
 msgid "Building"
-msgstr ""
+msgstr "Қуриш"
 
 msgid "Building one package"
 msgstr ""
@@ -4936,7 +5036,7 @@ msgid "CC0"
 msgstr "CC0"
 
 msgid "Celluloid"
-msgstr ""
+msgstr "Celluloid"
 
 msgid "Changes are written to "
 msgstr ""
@@ -4954,7 +5054,7 @@ msgid "Check the devices listed by "
 msgstr ""
 
 msgid "Checksums"
-msgstr ""
+msgstr "Текширув кодлари"
 
 msgid "Checksums first:"
 msgstr ""
@@ -4995,7 +5095,7 @@ msgid "Codec"
 msgstr ""
 
 msgid "Codecs"
-msgstr ""
+msgstr "Кодеклар"
 
 msgid "Cold Warm by invisiblepower and Road by Joshua Welch — "
 msgstr ""
@@ -5073,7 +5173,7 @@ msgid ""
 msgstr ""
 
 msgid "ConnMan"
-msgstr ""
+msgstr "ConnMan"
 
 msgid "ConnMan + iwd, managed from Settings"
 msgstr ""
@@ -5125,7 +5225,7 @@ msgid ""
 msgstr ""
 
 msgid "Covers the ISOs"
-msgstr ""
+msgstr "ISO фойдаланиши"
 
 msgid "CPU class"
 msgstr ""
@@ -5134,7 +5234,7 @@ msgid "CPU vulnerability workarounds"
 msgstr ""
 
 msgid "Ctrl+F"
-msgstr ""
+msgstr "Ctrl+F"
 
 msgid "CUPS"
 msgstr "CUPS"
@@ -5149,9 +5249,12 @@ msgid ""
 "Daemon startup and client calls are bounded. A renderer failure does not stop the boot — it\n"
 "records a short message and continues; details are in "
 msgstr ""
+"Демон ишга тушириш ва клиент чақириқлари чекланган. Рендерер хатоси бут "
+"жараёнини тўхтатмайди — у қисқа хабарни қайд қилади ва давом эттиради; "
+"тafsилотлар « "
 
 msgid "Dark Ivy"
-msgstr ""
+msgstr "Dark Ivy"
 
 msgid ""
 "Dark Ivy by Garrett LeSage; Endless Shapes and the Symbolics images by Jakub"
@@ -5223,7 +5326,7 @@ msgid "Development and pre-release images are signed with an "
 msgstr ""
 
 msgid "Device checksums"
-msgstr ""
+msgstr "Қурилма текширув кодлари"
 
 msgid "Device disk images ("
 msgstr ""
@@ -5232,7 +5335,7 @@ msgid "device image"
 msgstr ""
 
 msgid "Device image targets"
-msgstr ""
+msgstr "Қурилма тасмаси мақсадлари"
 
 msgid ""
 "Device image targets have no hardware evidence yet. When one is tested, record at least that\n"
@@ -5246,7 +5349,7 @@ msgid "device images"
 msgstr ""
 
 msgid "Device images"
-msgstr ""
+msgstr "Қурилма тасвирлари"
 
 msgid "Device images are "
 msgstr ""
@@ -5270,13 +5373,13 @@ msgid "Directory"
 msgstr ""
 
 msgid "disabled"
-msgstr ""
+msgstr "ўчирилган"
 
 msgid "disabled by default"
-msgstr ""
+msgstr "стандарт равишда ўчирилган"
 
 msgid "Disconnect"
-msgstr ""
+msgstr "Алоқани узиш"
 
 msgid "Disk layout"
 msgstr ""
@@ -5299,7 +5402,7 @@ msgid ""
 msgstr ""
 
 msgid "Displays"
-msgstr ""
+msgstr "Дисплейлар"
 
 msgid "distribution packages (eleven)"
 msgstr ""
@@ -5326,10 +5429,10 @@ msgid "Documentation"
 msgstr ""
 
 msgid "DOCUMENTATION"
-msgstr ""
+msgstr "DOCUMENTATION"
 
 msgid "Documentation contributions"
-msgstr ""
+msgstr "Ҳужжатлашга ҳисса қўшиш"
 
 msgid "Does UFLinux use systemd?"
 msgstr ""
@@ -5338,7 +5441,7 @@ msgid "Download UFLinux"
 msgstr ""
 
 msgid "Downloads"
-msgstr ""
+msgstr "Юкланганлар"
 
 msgid "Downloads and verification"
 msgstr ""
@@ -5387,16 +5490,16 @@ msgid "End the process explicitly"
 msgstr ""
 
 msgid "Enter"
-msgstr ""
+msgstr "Enter"
 
 msgid "Enterprise Wi-Fi"
-msgstr ""
+msgstr "Корпоратив Wi-Fi"
 
 msgid "ephemeral development key"
 msgstr ""
 
 msgid "Escape"
-msgstr ""
+msgstr "Escape"
 
 msgid "ESP"
 msgstr "ESP"
@@ -5436,9 +5539,11 @@ msgstr ""
 
 msgid "Every target runs the Settings workspace unit tests ("
 msgstr ""
+"Ҳар бир мақсад кураш давомида Settings workspace unit тестларини ижро қилади"
+" ("
 
 msgid "Everything that has a bootloader of its own uses "
-msgstr ""
+msgstr "Ўз юкловчига эга бўлганларнинг барчаси "
 
 msgid "exact upstream bytes in the artwork lock"
 msgstr ""
@@ -5447,7 +5552,7 @@ msgid "except"
 msgstr ""
 
 msgid "experimental"
-msgstr ""
+msgstr "синовда"
 
 msgid "Experimental"
 msgstr ""
@@ -5462,7 +5567,7 @@ msgid "Explore the live session"
 msgstr ""
 
 msgid "f2fs"
-msgstr ""
+msgstr "f2fs"
 
 msgid "F2FS"
 msgstr "F2FS"
@@ -5474,6 +5579,9 @@ msgid ""
 "f2fs is used deliberately for SD-card wear levelling. The root is grown offline in the\n"
 "initramfs, before it is mounted, so the full size is there from the first boot — see\n"
 msgstr ""
+"f2fs SD-карта эскиришини тенглаштириш учун атайлақ ишлатилади. Илдиз "
+"initramfs да, у ўрнатилишдан олдин, офлайн ҳолатда кенгайтирилади, шунинг "
+"учун тўлиқ ҳажм биринчи ўтишдан бошлаб мавжуд бўлади —\n"
 
 msgid "f2fs is used on the single-board targets and on "
 msgstr ""
@@ -5508,10 +5616,10 @@ msgid "fetched and unpacked"
 msgstr ""
 
 msgid "File manager"
-msgstr ""
+msgstr "Файллар бошқарувчиси"
 
 msgid "File Roller"
-msgstr ""
+msgstr "File Roller"
 
 # Matched against installed GNOME translation catalogs.
 msgid "filename"
@@ -5545,7 +5653,7 @@ msgid "Firmware is Alpine's "
 msgstr ""
 
 msgid "First boot"
-msgstr ""
+msgstr "Биринчи ўтиш"
 
 msgid "First boot: the root partition grows"
 msgstr ""
@@ -5560,10 +5668,10 @@ msgid "fixed"
 msgstr ""
 
 msgid "Flathub"
-msgstr ""
+msgstr "Flathub"
 
 msgid "FlatPark"
-msgstr ""
+msgstr "FlatPark"
 
 msgid "flavour"
 msgstr ""
@@ -5611,7 +5719,7 @@ msgid "Formula"
 msgstr ""
 
 msgid "Four architectures"
-msgstr ""
+msgstr "Тўрт архитектура"
 
 msgid "Four CPU architectures"
 msgstr ""
@@ -5632,6 +5740,8 @@ msgid ""
 "Full details — layout, first login, the resize service, and updates — are "
 "on\n"
 msgstr ""
+"Тўлиқ маълумот — жойлаштириш, биринчи кириш, кенгайтириш хизмати ва "
+"янгилашлар —\n"
 
 msgid "Full UI PSS"
 msgstr ""
@@ -5654,7 +5764,7 @@ msgid ""
 msgstr ""
 
 msgid "GitHub Actions"
-msgstr ""
+msgstr "GitHub Actions"
 
 msgid ""
 "GitHub schedules nine independent package jobs for x86_64 and eight for each other\n"
@@ -5673,10 +5783,10 @@ msgid "GNOME Disks"
 msgstr ""
 
 msgid "GPL-3.0-only"
-msgstr ""
+msgstr "GPL-3.0-only"
 
 msgid "gpu-screen-recorder"
-msgstr ""
+msgstr "gpu-screen-recorder"
 
 msgid "Grab the ISO for your machine from the\n"
 msgstr ""
@@ -5685,7 +5795,7 @@ msgid "Graphical installer"
 msgstr ""
 
 msgid "Graphics"
-msgstr ""
+msgstr "Графика"
 
 msgid "Greeter"
 msgstr ""
@@ -5697,13 +5807,13 @@ msgid "GRUB"
 msgstr "GRUB"
 
 msgid "GRUB, BIOS + UEFI"
-msgstr ""
+msgstr "GRUB, BIOS + UEFI"
 
 msgid "GRUB, BIOS and UEFI"
 msgstr ""
 
 msgid "GRUB, BIOS and UEFI on one disk"
-msgstr ""
+msgstr "GRUB, BIOS ва UEFI бир дискда"
 
 msgid "GTK3"
 msgstr "GTK3"
@@ -5801,7 +5911,7 @@ msgid "How it is wired up"
 msgstr ""
 
 msgid "How it works"
-msgstr ""
+msgstr "Қандай ишлайди"
 
 msgid "How much memory do I need?"
 msgstr ""
@@ -5838,13 +5948,13 @@ msgid ""
 msgstr ""
 
 msgid "htop"
-msgstr ""
+msgstr "htop"
 
 msgid "https://store.uflinux.org/"
-msgstr ""
+msgstr "https://store.uflinux.org/"
 
 msgid "Hypervisors"
-msgstr ""
+msgstr "Гипервизорлар"
 
 msgid "I/O and memory tuning"
 msgstr ""
@@ -5860,6 +5970,9 @@ msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it unmodified and\n"
 "the OpenRC services take over. "
 msgstr ""
+"да яшайверади. Agar Alpine'ning инициализацияси кўтарилган тузилмани "
+"сақламаган бўлса, обёрт уни ўзгартирилмасдан ишга туширади ва OpenRC "
+"хизматлари бошқаришни ўз олдига олади. « "
 
 msgid ""
 "If an installation fails, do not boot the partial target. Read the reported failure, then\n"
@@ -5906,7 +6019,7 @@ msgid ""
 msgstr ""
 
 msgid "Inactivity"
-msgstr ""
+msgstr "Фаолликсизлик"
 
 msgid "Include a PReP boot partition."
 msgstr ""
@@ -5915,7 +6028,7 @@ msgid "Initramfs"
 msgstr ""
 
 msgid "Input"
-msgstr ""
+msgstr "Киритиш"
 
 msgid "Inspect what is available before choosing:"
 msgstr ""
@@ -5929,7 +6042,7 @@ msgid ""
 msgstr ""
 
 msgid "Installation"
-msgstr ""
+msgstr "Ўрнатиш"
 
 msgid ""
 "Installation uses the signed media repository. Enable the online option to allow Alpine\n"
@@ -5988,7 +6101,7 @@ msgid ""
 msgstr ""
 
 msgid "IronRDP"
-msgstr ""
+msgstr "IronRDP"
 
 msgid "Is Bluetooth supported?"
 msgstr ""
@@ -6012,13 +6125,13 @@ msgid "ISO and SHA-256/SHA-512 sidecars"
 msgstr ""
 
 msgid "ISO installer"
-msgstr ""
+msgstr "ISO ўрнатиш воситаси"
 
 msgid "ISO installs, "
 msgstr ""
 
 msgid "ISO matrix"
-msgstr ""
+msgstr "ISO матрицаси"
 
 msgid "ISO, install and reboot console logs and result"
 msgstr ""
@@ -6027,7 +6140,7 @@ msgid "Isolated compile outputs before collection"
 msgstr ""
 
 msgid "ISOs boot "
-msgstr ""
+msgstr "ISO тасмалари ижро қилади "
 
 msgid "issue tracker of the documentation repo"
 msgstr ""
@@ -6064,7 +6177,7 @@ msgid ""
 msgstr ""
 
 msgid "iwd"
-msgstr ""
+msgstr "iwd"
 
 msgid "Keep the Alpine branch on a currently supported release with "
 msgstr ""
@@ -6075,10 +6188,10 @@ msgid ""
 msgstr ""
 
 msgid "Kernel"
-msgstr ""
+msgstr "Ядро"
 
 msgid "Kernel and system tuning"
-msgstr ""
+msgstr "Ядро ва тизимни мослаш"
 
 msgid "kernel is not one of these origins."
 msgstr ""
@@ -6096,7 +6209,7 @@ msgid "Keyboard behaviour"
 msgstr ""
 
 msgid "Keyboard shortcuts"
-msgstr ""
+msgstr "Клавиатура қисқалашлари"
 
 msgid "Keys"
 msgstr ""
@@ -6141,7 +6254,7 @@ msgid "Licensing your contribution"
 msgstr ""
 
 msgid "live / live"
-msgstr ""
+msgstr "live / live"
 
 msgid ""
 "Live boot, installation and installed reboot on every configured run. BIOS "
@@ -6157,7 +6270,7 @@ msgid "Live image memory"
 msgstr ""
 
 msgid "Live ISO"
-msgstr ""
+msgstr "Жонли ISO"
 
 msgid "Live serial login"
 msgstr ""
@@ -6181,7 +6294,7 @@ msgid "Log out, Restart and Shut down ask for confirmation with "
 msgstr ""
 
 msgid "Loupe"
-msgstr ""
+msgstr "Loupe"
 
 msgid "LZ4 on "
 msgstr ""
@@ -6200,15 +6313,18 @@ msgid ""
 "desktop can be tested with a headless Wayland backend. A remote-desktop server ships in the\n"
 "image but is "
 msgstr ""
+"Катта машиналарда одатда маҳаллий дисплей бўлмайди. UFLinux serial консолни "
+"таъминлайди, ва desktop ни headless Wayland backend билан тест қилиш мумкин."
+" Remote-desktop сервери расмда мавжуд, лекин у "
 
 msgid "Maintenance"
-msgstr ""
+msgstr "Тартибга олиш"
 
 msgid "Make default"
-msgstr ""
+msgstr "Анъанавий қилиш"
 
 msgid "Mako"
-msgstr ""
+msgstr "Mako"
 
 msgid "Maximize the focused window"
 msgstr ""
@@ -6226,19 +6342,19 @@ msgid "mimalloc 3.7.0 with "
 msgstr ""
 
 msgid "Mission Center"
-msgstr ""
+msgstr "Mission Center"
 
 msgid "Models"
-msgstr ""
+msgstr "Моделлар"
 
 msgid "Modloop"
-msgstr ""
+msgstr "Modloop"
 
 msgid "Module signing"
 msgstr ""
 
 msgid "Moonlight (GameStream)"
-msgstr ""
+msgstr "Moonlight (GameStream)"
 
 msgid "Moonlight streaming"
 msgstr ""
@@ -6271,13 +6387,13 @@ msgid "n"
 msgstr ""
 
 msgid "Naming"
-msgstr ""
+msgstr "Номланиш"
 
 msgid "native (q35 machine)"
-msgstr ""
+msgstr "туғри (q35 машина)"
 
 msgid "native ARM64 runner"
-msgstr ""
+msgstr "туғри ARM64 ижро қилувчи"
 
 msgid ""
 "Native clients must allow TLS security. NLA cannot be required, because the PAM backend does\n"
@@ -6296,13 +6412,13 @@ msgid "Native PowerPC"
 msgstr ""
 
 msgid "native x86_64 and ARM64 runners"
-msgstr ""
+msgstr "ягона x86_64 ва ARM64 ижро қилувчилари"
 
 msgid "native x86_64 runner"
-msgstr ""
+msgstr "ягона x86_64 ижро қилувчиси"
 
 msgid "native x86_64 runners"
-msgstr ""
+msgstr "ягона x86_64 ижро қилувчилари"
 
 msgid "Neither. The session is Pila, the "
 msgstr ""
@@ -6338,7 +6454,7 @@ msgid "never pass credentials as command arguments"
 msgstr ""
 
 msgid "No artificial delay is added to a normal boot either way."
-msgstr ""
+msgstr "Одий ижрога ҳеч қандай сунъий кечиктириш қўшилмайди."
 
 msgid "no automatic filesystem snapshots"
 msgstr ""
@@ -6377,20 +6493,20 @@ msgid "none, GRUB BIOS boot partition"
 msgstr ""
 
 msgid "not"
-msgstr ""
+msgstr "эмас"
 
 msgid "Not supported. UEFI images boot with Secure Boot "
 msgstr ""
 
 msgid "not verified"
-msgstr ""
+msgstr "тасдиқланмаган"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Notes"
 msgstr "Изоҳлар"
 
 msgid "Notes for Pi users"
-msgstr ""
+msgstr "Pi фойдаланувчилари учун эслатмалар"
 
 msgid ""
 "Nothing is read from a board table. The service looks at the machine it is running on and\n"
@@ -6410,7 +6526,7 @@ msgid "Nura, the postmarketOS distribution, is now used "
 msgstr ""
 
 msgid "NVIDIA Graphics"
-msgstr ""
+msgstr "NVIDIA Графика"
 
 msgid "off"
 msgstr ""
@@ -6421,7 +6537,7 @@ msgid ""
 msgstr ""
 
 msgid "On an Ubuntu 26.04 build host, install "
-msgstr ""
+msgstr "Ubuntu 26.04 кураштириш узлида қуйилганини ўрнатиш "
 
 msgid ""
 "On architectures with a UFLinux kernel, new installs include this line in\n"
@@ -6466,7 +6582,7 @@ msgid "One disk, both firmware classes"
 msgstr ""
 
 msgid "One sidecar per image"
-msgstr ""
+msgstr "Ҳар бир расм учун бир ёрдамчи файл"
 
 msgid "only"
 msgstr ""
@@ -6482,7 +6598,7 @@ msgid "Open "
 msgstr ""
 
 msgid "Open Document Scanner"
-msgstr ""
+msgstr "Ҳужжат сканерини очиш"
 
 msgid "open kernel module supports Turing and newer"
 msgstr ""
@@ -6528,6 +6644,8 @@ msgid ""
 "Other architecture images have not been rebuilt or boot-tested for this "
 "change."
 msgstr ""
+"Бунга муносабатли бошқа архитектура расмлари қайта тузилиб ёки ижро-тест "
+"қилинмаган."
 
 msgid ""
 "Other choices visible from the outside: the kernel and its modules are Zstandard-compressed, the\n"
@@ -6556,10 +6674,10 @@ msgid "Package"
 msgstr ""
 
 msgid "Package build"
-msgstr ""
+msgstr "Пакет тузиш"
 
 msgid "Package repository"
-msgstr ""
+msgstr "Пакет репозиторий"
 
 msgid "Packaged desktop defaults"
 msgstr ""
@@ -6571,7 +6689,7 @@ msgid "Packages are signed with an EC P-256 or P-384 key published as "
 msgstr ""
 
 msgid "Page not found"
-msgstr ""
+msgstr "Саҳифа топилмади"
 
 msgid ""
 "Pages and Releases are separate services, so this is not a cross-service "
@@ -6579,7 +6697,7 @@ msgid ""
 msgstr ""
 
 msgid "Pages derived from upstream carry a "
-msgstr ""
+msgstr "Upstream'dan олинган саҳифаларда "
 
 msgid ""
 "Pages keeps three release generations and checks the complete bundle's size before\n"
@@ -6587,7 +6705,7 @@ msgid ""
 msgstr ""
 
 msgid "Pair"
-msgstr ""
+msgstr "Жўрлаш"
 
 msgid "Panel / taskbar"
 msgstr ""
@@ -6602,7 +6720,7 @@ msgid "Papirus is supplied by Alpine and keeps its own licence."
 msgstr ""
 
 msgid "Papirus-Dark"
-msgstr ""
+msgstr "Papirus-Dark"
 
 msgid "Papirus-Dark icons"
 msgstr ""
@@ -6620,7 +6738,7 @@ msgid "Path"
 msgstr ""
 
 msgid "Pause"
-msgstr ""
+msgstr "Пауза"
 
 msgid "PCs"
 msgstr ""
@@ -6638,7 +6756,7 @@ msgid "Per-connection session host"
 msgstr ""
 
 msgid "Performance"
-msgstr ""
+msgstr "Ишчанлик"
 
 msgid "Personal compositor overrides"
 msgstr ""
@@ -6654,6 +6772,9 @@ msgid ""
 "board-specific Raspberry Pi tarballs remain the better-tested option if you need\n"
 "guaranteed hardware support."
 msgstr ""
+"Pi да физик GPU, HDMI, аудио ва Wi-Fi рафтори тасдиқланмаган. Агар сизга "
+"кафолатланган аппарат таъминоти керак бўлса, Alpine'ning тақсимотга мос "
+"Raspberry Pi архивлари яхшироқ синалган вариант бўлиб қолмоқда."
 
 msgid "Physical GPU, Wi-Fi, suspend and multiple displays"
 msgstr ""
@@ -6673,7 +6794,7 @@ msgid "Pick "
 msgstr ""
 
 msgid "Pila"
-msgstr ""
+msgstr "Pila"
 
 msgid ""
 "Pila uses DRM/KMS for the local desktop. On supported GPUs, Mesa Zink runs\n"
@@ -6691,7 +6812,7 @@ msgid ""
 msgstr ""
 
 msgid "pipewire-pulse"
-msgstr ""
+msgstr "pipewire-pulse"
 
 msgid "Point the "
 msgstr ""
@@ -6703,7 +6824,7 @@ msgid "Pointer theme"
 msgstr ""
 
 msgid "Power"
-msgstr ""
+msgstr "Қувват"
 
 msgid "Power → Inactivity"
 msgstr ""
@@ -6718,13 +6839,13 @@ msgid "Power profile drop-ins"
 msgstr ""
 
 msgid "Power saver"
-msgstr ""
+msgstr "Қувватни тежаш"
 
 msgid "PowerPC:"
-msgstr ""
+msgstr "PowerPC:"
 
 msgid "ppc64le"
-msgstr ""
+msgstr "ppc64le"
 
 msgid "ppc64le and riscv64 have no UFLinux flavour for the generic ISO"
 msgstr ""
@@ -6750,10 +6871,10 @@ msgid "Previous gzip/XZ image"
 msgstr ""
 
 msgid "Print test page"
-msgstr ""
+msgstr "Синаб босма саҳифасини чоп этиш"
 
 msgid "Printing"
-msgstr ""
+msgstr "Чоп этиш"
 
 msgid "Printing and scanning are "
 msgstr ""
@@ -6777,7 +6898,7 @@ msgid "Provenance control"
 msgstr ""
 
 msgid "Ptyxis"
-msgstr ""
+msgstr "Ptyxis"
 
 msgid "public"
 msgstr ""
@@ -6826,16 +6947,16 @@ msgid ""
 msgstr ""
 
 msgid "qemu-ppc64le"
-msgstr ""
+msgstr "qemu-ppc64le"
 
 msgid "qemu-riscv64"
-msgstr ""
+msgstr "qemu-riscv64"
 
 msgid "QEMU, KVM and other hypervisors"
 msgstr ""
 
 msgid "QEMU, KVM and others"
-msgstr ""
+msgstr "QEMU, KVM ва бошқалар"
 
 msgid "Quick start"
 msgstr ""
@@ -6850,7 +6971,7 @@ msgid "RAM / 4"
 msgstr "RAM / 4"
 
 msgid "Raspberry Pi 3–5"
-msgstr ""
+msgstr "Raspberry Pi 3–5"
 
 msgid "Raspberry Pi 3, 4 and 5"
 msgstr ""
@@ -6880,7 +7001,7 @@ msgid ""
 msgstr ""
 
 msgid "Receive Files"
-msgstr ""
+msgstr "Файлларни қабул қилиш"
 
 msgid "Record results as JSON with optional keys "
 msgstr ""
@@ -6895,9 +7016,11 @@ msgid ""
 "Recorded for the development image of 8 November 2026, whose taskbar was Ironbar — the current\n"
 "tree has since replaced it with the in-repo "
 msgstr ""
+"8 ноябрь 2026 кунги ривожлантириш расми учун қайд этилган, унинг вазифа "
+"панели Ironbar бўлган — жорий даракта у репозиторийдаги "
 
 msgid "Recording and replaying a BOLT profile"
-msgstr ""
+msgstr "BOLT профилини ёзиб олиш ва такрорлаш"
 
 msgid "Reference"
 msgstr ""
@@ -6920,7 +7043,7 @@ msgid "Relationship to Settings"
 msgstr ""
 
 msgid "Relationship to the ISO"
-msgstr ""
+msgstr "ISO билан алоқаси"
 
 msgid "release"
 msgstr ""
@@ -6943,7 +7066,7 @@ msgid ""
 msgstr ""
 
 msgid "Remote Desktop"
-msgstr ""
+msgstr "Узоқдан иш юритадиган иш юритувчи"
 
 msgid "Remote Desktop page in Settings"
 msgstr ""
@@ -6996,13 +7119,13 @@ msgid "restart"
 msgstr ""
 
 msgid "Restore default wallpaper"
-msgstr ""
+msgstr "Стандарт фон расмини тиклаш"
 
 msgid "Restore it"
 msgstr ""
 
 msgid "Resume"
-msgstr ""
+msgstr "Давом эттириш"
 
 msgid ""
 "Retained old-generation APKs must also be verified with the old key and re-signed with the\n"
@@ -7022,7 +7145,7 @@ msgid "Right column"
 msgstr ""
 
 msgid "riscv64"
-msgstr ""
+msgstr "riscv64"
 
 msgid "Role"
 msgstr ""
@@ -7031,13 +7154,13 @@ msgid "Rolling a package back"
 msgstr ""
 
 msgid "Rolling back"
-msgstr ""
+msgstr "Қайтариш"
 
 msgid "ROOM FOR YOUR IDEAS"
 msgstr ""
 
 msgid "ROOT"
-msgstr ""
+msgstr "ROOT"
 
 msgid ""
 "Root D-Bus helper, authorized per typed operation with polkit. Exits after "
@@ -7045,7 +7168,7 @@ msgid ""
 msgstr ""
 
 msgid "Root filesystem"
-msgstr ""
+msgstr "Илдиз файллари тизими"
 
 msgid "Root fs"
 msgstr ""
@@ -7065,29 +7188,29 @@ msgid ""
 msgstr ""
 
 msgid "Run the repository checks first:"
-msgstr ""
+msgstr "Аввал репозиторий текширувларини ижро этинг:"
 
 msgid ""
 "Run the workflow manually first to inspect development artifacts, then tag."
 msgstr ""
 
 msgid "Running the UFLinux device image on Raspberry Pi 3, 4 and 5."
-msgstr ""
+msgstr "UFLinux дастури расмини Raspberry Pi 3, 4 ва 5 да ишга тушириш."
 
 msgid "Same procedure as every other device image — see "
-msgstr ""
+msgstr "Бундан ташқари бошқа қурилма тасвирлари учун бир хил тартиб — қаранг "
 
 msgid "SANE"
 msgstr "SANE"
 
 msgid "Save location"
-msgstr ""
+msgstr "Сақлаш жойи"
 
 msgid "Screen"
-msgstr ""
+msgstr "Экран"
 
 msgid "Screen capture"
-msgstr ""
+msgstr "Экранни олиш"
 
 msgid "Screenshot and recording overlay"
 msgstr ""
@@ -7116,7 +7239,7 @@ msgid "Secret"
 msgstr "Махфий"
 
 msgid "Secure Boot"
-msgstr ""
+msgstr "Secure Boot"
 
 msgid "See "
 msgstr ""
@@ -7133,7 +7256,7 @@ msgid "Select language"
 msgstr ""
 
 msgid "Send via Bluetooth"
-msgstr ""
+msgstr "Bluetooth орқали юбориш"
 
 msgid "separate"
 msgstr ""
@@ -7145,7 +7268,7 @@ msgid "Separate FAT32 filesystem"
 msgstr ""
 
 msgid "serial installation and installed XFS reboot"
-msgstr ""
+msgstr "сериявий ўрнатиш ва ўрнатилган XFS қайта ижроси"
 
 msgid "Service"
 msgstr ""
@@ -7231,7 +7354,7 @@ msgid "Show all packages"
 msgstr ""
 
 msgid "Show PIN"
-msgstr ""
+msgstr "PIN-кодни кўрсатиш"
 
 msgid "Show the boot menu"
 msgstr ""
@@ -7243,10 +7366,10 @@ msgid "Show the desktop"
 msgstr ""
 
 msgid "Shut down"
-msgstr ""
+msgstr "О‘чириш"
 
 msgid "Signed APKs plus "
-msgstr ""
+msgstr "Имзоланган APK файллари ва "
 
 msgid "Signing"
 msgstr ""
@@ -7347,7 +7470,7 @@ msgid "Start here"
 msgstr ""
 
 msgid "Start menu"
-msgstr ""
+msgstr "Бошлаш мениюси"
 
 msgid "Start menu and taskbar"
 msgstr ""
@@ -7359,7 +7482,7 @@ msgid "Start or ensure the hidden resident process"
 msgstr ""
 
 msgid "Start service"
-msgstr ""
+msgstr "Хизматни бошлаш"
 
 msgid "Start with the essentials."
 msgstr ""
@@ -7390,7 +7513,7 @@ msgid "Still open"
 msgstr ""
 
 msgid "Stop service"
-msgstr ""
+msgstr "Хизматни тўхтатиш"
 
 msgid "Store"
 msgstr ""
@@ -7399,7 +7522,7 @@ msgid "Stripped executables: "
 msgstr ""
 
 msgid "Super+L"
-msgstr ""
+msgstr "Super+L"
 
 msgid "supplementary"
 msgstr ""
@@ -7408,10 +7531,10 @@ msgid "Support depends on which interface you use:"
 msgstr ""
 
 msgid "supported"
-msgstr ""
+msgstr "қўллаб-қувватланади"
 
 msgid "Supported"
-msgstr ""
+msgstr "Қўллаб-quvvatланади"
 
 msgid "Suspend"
 msgstr "Тўхтатиб қўймоқ"
@@ -7438,7 +7561,7 @@ msgid "Taskbar menus can be opened directly:"
 msgstr ""
 
 msgid "Terminal"
-msgstr ""
+msgstr "Терминал"
 
 msgid "Terminal (Ptyxis)"
 msgstr ""
@@ -7471,6 +7594,10 @@ msgid ""
 "runner list can lag GitHub's releases. It does not provision self-hosted runners; the workflow\n"
 "continues to request GitHub-hosted runners."
 msgstr ""
+"actionlint конфигурацияси ҳужжатлашган Ubuntu runner этикетларини тан олади,"
+" чунки унинг ички runner рўйхати GitHub чiqаришларидан орқada қолиши мумкин."
+" У self-hosted runner'ларни таъминламайди; workflow даволиб GitHub-hosted "
+"runner'ларни сўрайди."
 
 msgid "The Adreno GPU firmware is in the initramfs too."
 msgstr ""
@@ -7562,6 +7689,8 @@ msgid ""
 "The desktop expects a local display; the serial console is configured at 115200 8n1 on\n"
 "the board's default UART."
 msgstr ""
+"Иш столи маҳаллий дисплейни кутади; серияли консоль тақсимотнинг андоза "
+"UART'ида 115200 8n1 сифатида созланади."
 
 msgid "The desktop meta package pulls in "
 msgstr ""
@@ -7600,6 +7729,7 @@ msgstr ""
 msgid ""
 "The ESP carries the Raspberry Pi boot scheme rather than an EFI loader: "
 msgstr ""
+"ESP Raspberry Pi ўтиш режасини, EFI юклагичидан фарқли равишда, сақлайди: "
 
 msgid ""
 "The exact GNOME attribution and licence notice, GPL text and artwork notice "
@@ -7652,6 +7782,11 @@ msgid ""
 "hardware testing. Bluetooth (BlueZ) and ConnMan's WireGuard VPN service ship in the\n"
 "desktop meta but have only fixture-level verification."
 msgstr ""
+"График стек пакетланган Mesa ва Alpine ядролари ва firmware ларини ишлатади."
+" Физик GPU, Wi-Fi, уйқу, бир неча дисплей, Bluetooth ва махсус "
+"драйверларнинг ҳаммаси алоҳида аппарат тестлашга муҳтож. Bluetooth (BlueZ) "
+"ва ConnMan'ning WireGuard VPN хизмати desktop метада мавжуд, лекин фақат "
+"fixture darajasidagi tekshiruvdan ўтган."
 
 msgid "The greeter is ReGreet, running inside "
 msgstr ""
@@ -7698,7 +7833,7 @@ msgid ""
 msgstr ""
 
 msgid "The image requires aarch64 firmware."
-msgstr ""
+msgstr "Расм aarch64 прошивкасини талаб қилади."
 
 msgid "The image reuses the board's "
 msgstr ""
@@ -7896,11 +8031,12 @@ msgid "The policy lives in "
 msgstr ""
 
 msgid "The prebuilt "
-msgstr ""
+msgstr "Тайёрланган "
 
 msgid ""
 "The preinstalled UFLinux disk image for QEMU, KVM and other hypervisors."
 msgstr ""
+"QEMU, KVM ва бошқа гипервизорлар учун тайёр ўрнатилган UFLinux диск расми."
 
 msgid ""
 "The preinstalled UFLinux disk images for x86_64 machines, with BIOS and UEFI"
@@ -7933,11 +8069,16 @@ msgid ""
 "stays available, and machines with neither a local VT nor a graphics device simply skip the\n"
 "splash."
 msgstr ""
+"Рендерер маҳаллий виртуал терминал ва DRM фреймбафер қурилмасини ишлатиши. "
+"Серийалик чиқимда ишлаш давом этади, янги маҳаллий VT ёки график қурилмаси "
+"бўлмаган машиналар сплэш-экранини одатдаги тарзда сақлаб қолади."
 
 msgid ""
 "The replacement C library — why it is versioned 99., how mimalloc and BOLT "
 "are wired in, and how to roll back."
 msgstr ""
+"Алмаштириш C кутубхонаси — нима учун версияси 99., mimalloc ва BOLT қандай "
+"туташтирилган ва қандай қайтариш."
 
 msgid "the repositories themselves, which stay the system's"
 msgstr ""
@@ -7946,7 +8087,7 @@ msgid "The repository keeps the current generation and "
 msgstr ""
 
 msgid "The repository URL for the current baseline is:"
-msgstr ""
+msgstr "Жорий базалик учун репозиторий URL манзили:"
 
 msgid "the reserved "
 msgstr ""
@@ -8076,7 +8217,7 @@ msgid "the tree the latest stable Raspberry Pi firmware release references, "
 msgstr ""
 
 msgid "The two "
-msgstr ""
+msgstr "Иккита "
 
 msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
@@ -8116,7 +8257,7 @@ msgid "The unified desktop is the default session: "
 msgstr ""
 
 msgid "The upstream bootloader splash is kept unaltered as "
-msgstr ""
+msgstr "Юқори оқимдаги бутлодер сплэш-экрани « "
 
 msgid "The USB RTL8153 Ethernet device ("
 msgstr ""
@@ -8152,10 +8293,10 @@ msgid ""
 msgstr ""
 
 msgid "Then read "
-msgstr ""
+msgstr "Сўнг ўқинг "
 
 msgid "Then verify the build attestation with the "
-msgstr ""
+msgstr "Сўнгра, қурилиш тасдиқномасини "
 
 msgid "There is no "
 msgstr ""
@@ -8174,7 +8315,7 @@ msgid "These controls help reproducibility, but "
 msgstr ""
 
 msgid "These pages are a reader-facing rewrite of the developer notes in "
-msgstr ""
+msgstr "Бу саҳифалар "
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr ""
@@ -8186,6 +8327,8 @@ msgid ""
 "This matrix describes the configured build and test setup, not physical hardware\n"
 "certification."
 msgstr ""
+"Ушбу матрица созланган кураш ва тест муҳитини, физик аппарат "
+"сертификатлашисини тавсифлайди."
 
 msgid "This page does not exist. Check the address, or use the search box."
 msgstr ""
@@ -8241,12 +8384,14 @@ msgid ""
 "To return to Alpine musl, disable the UFLinux repository temporarily and use"
 " "
 msgstr ""
+"Alpine musl'га қайтиш учун UFLinux репозиторийни вақтинча ўчириб, "
+"қуйилганини ишлатинг "
 
 msgid "Toggle the Start menu"
 msgstr ""
 
 msgid "Transmission"
-msgstr ""
+msgstr "Transmission"
 
 msgid "Tray icons"
 msgstr ""
@@ -8255,7 +8400,7 @@ msgid "Turn on "
 msgstr ""
 
 msgid "Turning it off"
-msgstr ""
+msgstr "Уни ўчириш"
 
 msgid "Two consequences follow:"
 msgstr ""
@@ -8307,6 +8452,10 @@ msgid ""
 "the guest with Secure Boot disabled. APK and modloop signatures are separate mechanisms and\n"
 "are unaffected."
 msgstr ""
+"UEFI ижроси ишлайди, лекин бу расмларда рўйхатдан ўтказилган UEFI Secure "
+"Boot имзолари мавжуд эмас. Мехмон тизимини Secure Boot ўчирилган ҳолатда "
+"ишга тушинг. APK ва modloop имзолари алоҳида механизмлар бўлиб, уларга "
+"таъсир кўрсатилмайди."
 
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr ""
@@ -8321,13 +8470,13 @@ msgid "UEFI with GRUB"
 msgstr ""
 
 msgid "UEFI:"
-msgstr ""
+msgstr "UEFI:"
 
 msgid "UFLinux"
-msgstr ""
+msgstr "UFLinux"
 
 msgid "UFLinux "
-msgstr ""
+msgstr "UFLinux "
 
 msgid "UFLinux apps"
 msgstr ""
@@ -8345,6 +8494,8 @@ msgid ""
 "UFLinux builds packages and ISO images for four Alpine architectures. The current CI\n"
 "configuration runs the QEMU checks below."
 msgstr ""
+"UFLinux тўрт Alpine архитектураси учун пакетлар ва ISO расмларини тузади. "
+"Жорий CI содда QEMU текширувларини ижро қилади."
 
 msgid ""
 "UFLinux builds real Alpine packages and then assembles them into images with"
@@ -8474,13 +8625,13 @@ msgid "UFLinux website"
 msgstr ""
 
 msgid "UFlinux-project/apps"
-msgstr ""
+msgstr "UFlinux-project/apps"
 
 msgid "UFlinux-project/docs"
-msgstr ""
+msgstr "UFlinux-project/docs"
 
 msgid "UFlinux-project/store"
-msgstr ""
+msgstr "UFlinux-project/store"
 
 msgid "UFLinux's own code and packages are "
 msgstr ""
@@ -8510,7 +8661,7 @@ msgid "Updates"
 msgstr ""
 
 msgid "Updates and packages"
-msgstr ""
+msgstr "Янгилашлар ва пакетлар"
 
 msgid "Updates on a board"
 msgstr ""
@@ -8534,6 +8685,9 @@ msgid ""
 "Use the native runner for aarch64 and the x86_64 runner for riscv64. The profiling command needs\n"
 "permission to use Linux perf events. The profile is saved in\n"
 msgstr ""
+"aarch64 учун тугма ишлатувчи ва riscv64 учун x86_64 ишлатувчидан "
+"фойдаланинг. Профилаш буйруғи Linux perf воқеаларидан фойдаланишга рухсат "
+"талаб қилади. Профил қуйилган жойга сақланади:\n"
 
 msgid ""
 "Use the same entry point, and repeat independently for each origin on the "
@@ -8544,7 +8698,7 @@ msgid "Used by"
 msgstr ""
 
 msgid "user / user"
-msgstr ""
+msgstr "user / user"
 
 msgid "User preferences live under "
 msgstr ""
@@ -8558,7 +8712,7 @@ msgid "v0.3.0"
 msgstr ""
 
 msgid "Validation"
-msgstr ""
+msgstr "Тасдиқлаш"
 
 msgid "Validation record"
 msgstr ""
@@ -8580,7 +8734,7 @@ msgid "Verify the checksum sidecar first:"
 msgstr ""
 
 msgid "Verifying a download"
-msgstr ""
+msgstr "Юкловни тасдиқлаш"
 
 msgid "Verifying published artifacts"
 msgstr ""
@@ -8592,10 +8746,10 @@ msgid "VideoCore firmware with "
 msgstr ""
 
 msgid "VideoCore firmware, which loads the kernel directly"
-msgstr ""
+msgstr "VideoCore йўллама даражаси, ядрони бевосита юклайди"
 
 msgid "Virtual machines"
-msgstr ""
+msgstr "Виртуал машиналар"
 
 msgid "Volume up / down"
 msgstr ""
@@ -8630,10 +8784,10 @@ msgid "Web gateway with the compiled wasm client embedded"
 msgstr ""
 
 msgid "What \"supported architecture\" does not mean"
-msgstr ""
+msgstr "«Қўллаб-қувватланадиган архитектура» нима деганини англатмайди"
 
 msgid "What a release contains"
-msgstr ""
+msgstr "Нусхада нималар бор"
 
 msgid "What a session costs"
 msgstr ""
@@ -8645,7 +8799,7 @@ msgid "What each run does"
 msgstr ""
 
 msgid "What every target does get checked"
-msgstr ""
+msgstr "Ҳар бир мақсадга текшириладиган нарса"
 
 msgid "What gets written"
 msgstr ""
@@ -8707,7 +8861,7 @@ msgid "What they are"
 msgstr ""
 
 msgid "What to expect on unusual hardware"
-msgstr ""
+msgstr "Нодир аппарат тафаккурини кутиб туриш"
 
 msgid ""
 "What UFLinux Software shows, where each package comes from, how the source "
@@ -8733,6 +8887,8 @@ msgid ""
 "When Alpine updates musl, refresh the pinned recipe and patches, update the "
 "upstream fields in\n"
 msgstr ""
+"Alpine musl янгилашда, қатланган рецепт ва патчларни янгилаш, қуйилгандаги "
+"юқори оқим майдонларини янгилаш\n"
 
 msgid ""
 "When changing Alpine branches, update the branch URLs in the UFLinux APKBUILD and the\n"
@@ -8791,7 +8947,7 @@ msgid ""
 msgstr ""
 
 msgid "Which artifact to trust most"
-msgstr ""
+msgstr "Қайси артефактга ишончлироқ бўлиши мумкин"
 
 msgid "Which compressor"
 msgstr ""
@@ -8829,9 +8985,11 @@ msgid ""
 "Why UFLinux ISOs use Zstandard for the initramfs and modloop, and what that "
 "changed about image sizes."
 msgstr ""
+"UFLinux ISO лари initramfs ва modloop учун Zstandard нима учун фойдаланади "
+"ва расм ҳажмларида нима ўзгарди."
 
 msgid "Window"
-msgstr ""
+msgstr "Ойна"
 
 msgid "Window decorations"
 msgstr ""
@@ -8872,7 +9030,7 @@ msgid "Writing it"
 msgstr ""
 
 msgid "x86_64"
-msgstr ""
+msgstr "x86_64"
 
 msgid "x86_64 and aarch64"
 msgstr ""
@@ -8881,7 +9039,7 @@ msgid "x86_64 ISO, BIOS and UEFI"
 msgstr ""
 
 msgid "x86_64, aarch64"
-msgstr ""
+msgstr "x86_64, aarch64"
 
 msgid "XFS"
 msgstr "XFS"
@@ -8929,7 +9087,7 @@ msgid "Your system.<br />Your next step."
 msgstr ""
 
 msgid "zram"
-msgstr ""
+msgstr "zram"
 
 msgid "zram "
 msgstr ""
@@ -8944,7 +9102,7 @@ msgid "Zstandard level 19"
 msgstr ""
 
 msgid "zswap"
-msgstr ""
+msgstr "zswap"
 
 msgid "zswap "
 msgstr ""
@@ -8957,3 +9115,1925 @@ msgstr "F6"
 
 msgid "Connect to Server"
 msgstr "Серверга уланиш"
+
+msgid "\nbefore reading "
+msgstr ""
+
+msgid "\nfor differences between tagged images and current builds."
+msgstr ""
+
+msgid "\nfor the complete shortcut and mount reference."
+msgstr ""
+
+msgid "\nin place of "
+msgstr ""
+
+msgid "\nin the three-dot menu or open it from Files. An APK whose signature cannot be\nverified requires separate confirmation and fresh administrator authorization."
+msgstr ""
+
+msgid "\non its welcome screen to use a shell, or run "
+msgstr ""
+
+msgid "\non ppc64le, and GNOME's "
+msgstr ""
+
+msgid "\nor a computer prepared with "
+msgstr ""
+
+msgid "\nrestores a snapped window."
+msgstr ""
+
+msgid "\nstill uses labwc and selects the UFLinux Web Browser."
+msgstr ""
+"\n"
+"ҳали ҳам labwc ишлатилади ва UFLinux веб-браузерини танлайди."
+
+msgid "\nto change the default source order. A source chosen for an application on its\nown page is remembered for that application."
+msgstr ""
+
+msgid "\nto check the ISO and its build attestation."
+msgstr ""
+
+msgid "\nto close it and "
+msgstr ""
+
+msgid "\nto follow the progress of a transaction."
+msgstr ""
+
+msgid "\nto scan, "
+msgstr ""
+
+msgid "\nto show two tabs side by side or separate them. "
+msgstr ""
+
+msgid " (HardInfo2),\n"
+msgstr ""
+
+msgid " adds or removes the current folder's sidebar bookmark."
+msgstr ""
+
+msgid " and apply the change. Settings saves personal overrides in\n"
+msgstr ""
+
+msgid " and approve any authorization prompt for the chosen\nsource. Follow the transaction in "
+msgstr ""
+
+msgid " and browse a category, or search for the app name."
+msgstr ""
+
+msgid " and choose "
+msgstr ""
+
+msgid " and choose the installed\ncopy you want to remove. A package and a Flatpak for the same app may be listed\nseparately."
+msgstr ""
+
+msgid " and find the result in\n"
+msgstr ""
+
+msgid " and keep the computer powered on. If a download fails, choose\n"
+msgstr ""
+
+msgid " and remove the installation\nmedia before handing over the computer. The mounted-target CLI accepts "
+msgstr ""
+
+msgid " and remove the installation media. The next\nperson to start the computer creates the administrator account."
+msgstr ""
+
+msgid " and search for your language. The wizard changes\nlanguage immediately. Missing translations appear in English."
+msgstr ""
+
+msgid " and search. App classification uses metadata\nincluding AppStream and installed desktop entries, plus the alias table used\nto map APK packages to applications."
+msgstr ""
+
+msgid " and select a Wi-Fi network. Enter its password if prompted.\nUse the Settings link in the menu to manage saved networks, Ethernet, or VPN."
+msgstr ""
+
+msgid " and the boot filesystem separately at "
+msgstr ""
+
+msgid " and the project’s\n"
+msgstr " ва лойиҳанинг\n"
+
+msgid " and upgrade transactions retain\n"
+msgstr ""
+
+msgid " and, on x86_64,\n"
+msgstr ""
+
+msgid " at 115200 baud, 8N1.\nThe text wizard appears before login. You do not need a default password."
+msgstr ""
+
+msgid " before first boot. Complete the "
+msgstr " га серияли кабельни ulang. "
+
+msgid " by repository and architecture."
+msgstr ""
+
+msgid " can undo the most recent supported file operation."
+msgstr ""
+
+msgid " cancels and "
+msgstr ""
+
+msgid " carefully before confirming. The\nerase option deletes the contents of the selected disk. When installation\nfinishes, choose "
+msgstr ""
+
+msgid " contains "
+msgstr ""
+
+msgid " controls how supported applications display dates and\nnumbers. The automatic setting follows the display language."
+msgstr ""
+
+msgid " controls. The included codec filter uses detected hardware\ndecoding support to limit which video formats the browser advertises to sites."
+msgstr ""
+
+msgid " covers all three installer entry points. You can\nalso use a preinstalled "
+msgstr ""
+
+msgid " data is available.\nWhen it is unavailable, the simplified UFLinux leaf takes that position.\nThe leaf and logotype use pinned artwork."
+msgstr ""
+
+msgid " device image uses a gzip initramfs because its vendor kernel\ndisables "
+msgstr ""
+
+msgid " EFI driver from "
+msgstr ""
+
+msgid " extracts\nan archive into a folder."
+msgstr ""
+
+msgid " file:"
+msgstr " файлидан фойдаланинг:"
+
+msgid " for\nlive CPU, memory, or process activity, and\n"
+msgstr ""
+" ни\n"
+"CPU, хотира ёки жараён фаоллигини жонли кузатув учун, ва\n"
+
+msgid " for\nvideo recording on supported encoders"
+msgstr ""
+
+msgid " for backend and hardware details."
+msgstr " да орқа қисм ва аппарат ҳақида маълумотлар бор."
+
+msgid " for connection details and\n"
+msgstr ""
+
+msgid " for details."
+msgstr ""
+
+msgid " for illustrated instructions,\nincluding setup from a serial console."
+msgstr ""
+
+msgid " for image compatibility."
+msgstr ""
+
+msgid " for pairing and sending files."
+msgstr " ."
+
+msgid " for PowerPC if selecting a mode explicitly. Repeat "
+msgstr ""
+
+msgid " for screenshots and "
+msgstr ""
+
+msgid " for SMB, NFS, SFTP, WebDAV\nor FTP. Manual SMB and NFS mounts ask for your local account password.\nSMB server credentials are entered separately. "
+msgstr ""
+
+msgid " for step-by-step guides. "
+msgstr ""
+
+msgid " for system package management."
+msgstr ""
+
+msgid " for the configured coverage."
+msgstr " созишма қоплави учун."
+
+msgid " for the configured matrix and\nthe release build records for results on a particular image."
+msgstr ""
+
+msgid " for the distribution settings\nthat affect your machine."
+msgstr ""
+" ни тақсимот созламалари учун\n"
+"ишлатинг, улар сизнинг компьютерингизга таъсир қилади."
+
+msgid " for the repository configuration."
+msgstr ""
+
+msgid " for UFLinux package updates."
+msgstr " UFLinux пакетларини янгилаш учун."
+
+msgid " from an\ninteractive live console."
+msgstr ""
+
+msgid " from Start. The overview lists the processor,\nmemory, graphics, storage, operating system, and kernel detected on the machine.\nThe command-line executable is "
+msgstr ""
+
+msgid " from the application menu. Select the language, keyboard, time zone,\ndisk, account and optional software suites, then review and confirm the proposed changes."
+msgstr ""
+
+msgid " from the same\n"
+msgstr ""
+
+msgid " from the taskbar or press "
+msgstr ""
+
+msgid " from the taskbar or Start menu. UFLinux Web Browser is based on Firefox ESR. The app supplied with an image can vary by release."
+msgstr ""
+" ни вазифалар панелидан ёки Бошланиш мениюдан. UFLinux Веб-браузер Firefox "
+"ESR асосида яратилган. Расм билан таъминланган илова нусхасига қараб фарқ "
+"қилиши мумкин."
+
+msgid " has Output and Input tabs. Select a device name to change the default.\nSelect a speaker or microphone icon to mute that device or application."
+msgstr ""
+
+msgid " icon appears when a radio is available. Enable Bluetooth,\npair the device, then select it to connect. Open the full Bluetooth panel for\ndiscovery or if the device needs further setup."
+msgstr ""
+
+msgid " image targets the Arrow Dragon Q6A and similar QCS6490 boards.\nIt uses the UFLinux "
+msgstr ""
+
+msgid " images install directly onto a PC's storage. Write the image,\nboot it and log in. These images carry both BIOS and UEFI boot chains on the\nsame disk."
+msgstr ""
+
+msgid " images use XFS, the default for ISO installations on kernels\nthat support it."
+msgstr ""
+
+msgid " in place of "
+msgstr ""
+
+msgid " in the\ncurrent ISO boot menu. The installer can create or use existing XFS or F2FS partitions.\nThe generic riscv64 ISO uses F2FS. Review the selected drive before confirming.\n"
+msgstr ""
+
+msgid " in the context menu. Choose the output format and where to save it."
+msgstr ""
+
+msgid " in the graphical or text installer.\n"
+msgstr ""
+
+msgid " in the three-dot menu to\ninclude them in "
+msgstr ""
+
+msgid " installed, turn on "
+msgstr ""
+
+msgid " is available from the apps repository for all\nfour architectures. It is based on Firefox ESR and includes uBlock Origin and a\nhardware codec filter. The v0.3.0 release images used Alpine's Firefox ESR."
+msgstr ""
+
+msgid " keeps the saved\nconnection available for "
+msgstr ""
+
+msgid " kernel and is experimental pending physical\nvalidation of the current boot chain."
+msgstr ""
+
+msgid " lists published images.\nThe Alpine version depends on the image you download. ISO validation varies\nby architecture, and QCS6490 and SpacemiT K1 device images are experimental.\nSee "
+msgstr ""
+
+msgid " lists the published assets it\nhas release metadata for. The v0.3.0 images use labwc and Alpine's Firefox ESR.\nThe "
+msgstr ""
+" да нашр қилинган активлар рўйхатга олинган, уларнинг нусха метамалумотлари "
+"мавжуд. v0.3.0 расмлари labwc ва Alpine'ning Firefox ESR ишлатилади. "
+
+msgid " mail from the apps repository"
+msgstr ""
+
+msgid " moves focus between panes."
+msgstr ""
+
+msgid " on a benchmark page to measure the current system.\nOpening or refreshing a page shows existing results. Use "
+msgstr ""
+" бенчмарк саҳифасида жорий тизимни ўлчаш учун.\n"
+"Саҳифани очиш ёки янгилаш мавжуд натижаларни кўрсатади. "
+
+msgid " on the active screen before continuing on another console."
+msgstr ""
+
+msgid " on the display or serial console\n("
+msgstr ""
+
+msgid " on the display or serial console.\nUse your password for "
+msgstr ""
+
+msgid " on the FAT32 partition. On MBR, leave at least 1 MiB before the first partition and mark only the primary FAT32 boot partition active."
+msgstr ""
+
+msgid " on the graphical or text welcome screen to prepare a\ncomputer for another person. Select the storage layout, review the disk changes\nand confirm installation. Choose "
+msgstr ""
+
+msgid " on the live desktop or choose "
+msgstr ""
+
+msgid " on the welcome page."
+msgstr ""
+
+msgid " on x86_64, aarch64 and riscv64, "
+msgstr ""
+
+msgid " Once enabled and started, the service opens the\nconfigured RDP listener and, if enabled, the web gateway listener. A user's\ncompositor and encoder start on connection and are cleaned up when the session ends."
+msgstr ""
+
+msgid " only performs the\npackage transaction and leaves the boot configuration unchanged."
+msgstr ""
+
+msgid " opens a shell as your new user. Later logins require the password."
+msgstr ""
+
+msgid " opens hidden and enterprise Wi-Fi setup."
+msgstr ""
+
+msgid " opens on "
+msgstr ""
+
+msgid " opens when you first start a new "
+msgstr ""
+
+msgid " opens your first session. Use your new password on later boots."
+msgstr ""
+
+msgid " or click outside the menu to close it."
+msgstr ""
+
+msgid " or connect to your\n"
+msgstr ""
+
+msgid " or Display key"
+msgstr ""
+
+msgid " or inspect published APKs in the "
+msgstr ""
+
+msgid " or run "
+msgstr ""
+
+msgid " or the arrow keys to move and "
+msgstr ""
+
+msgid " or the sidebar to open it. Files can\nautomatically mount supported, unencrypted USB volumes while it is running.\nUse "
+msgstr ""
+
+msgid " panel to find more controls."
+msgstr ""
+
+msgid " puts the radio switch next to the title. Choose "
+msgstr ""
+
+msgid " refreshes\nthe list and "
+msgstr ""
+
+msgid " removes custom layouts after\nconfirmation."
+msgstr ""
+
+msgid " removes the saved entry\nand its saved credentials. A connection that requires authorization has to\nbe reopened from Network after login."
+msgstr ""
+
+msgid " root at "
+msgstr ""
+
+msgid " selects the language for applications with an available\ntranslation."
+msgstr ""
+
+msgid " selects the layout and variant. Personal Pila\nconfiguration takes precedence over the managed keyboard preferences."
+msgstr ""
+
+msgid " shows\npreferred folders and local volumes. This guide describes the current\nUFLinux Files source. Installed versions may have a different layout."
+msgstr ""
+
+msgid " shows available versions and download sizes. Use "
+msgstr ""
+
+msgid " shows battery status and brightness for controllable displays.\nWhere power modes are available, the leaf selects Power saver, the scales\nselect Balanced, and the speedometer selects Performance."
+msgstr ""
+
+msgid " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\nare available. The switch in the Wi-Fi tab controls that radio. "
+msgstr ""
+
+msgid " slider steps from 50%\nto 400% in increments of 25 percentage points and includes the display's\ncurrent custom scale."
+msgstr ""
+
+msgid " supports EAP-TLS, PEAP/MSCHAPv2 and TTLS/PAP. Supply a valid CA, the\nexpected server domain, and the matching identity/password or client certificate and key.\nAuthentication happens in a protected iwd profile while ConnMan stays the connection\ncontroller. Profiles and imported certificates are machine-wide and root-readable;\nsecrets are kept out of shared snapshots and preferences. Forgetting a connection removes\nits certificate files. UFLinux patches ConnMan so iwd-managed\nenterprise connections are accepted; the separate "
+msgstr ""
+
+msgid " switch appears on displays that report adaptive\nsync support. Pila 0.15 supports SDR."
+msgstr ""
+
+msgid " tap is a\nlauncher gesture. The WLAN key opens Network Settings and the screen-lock key\nlocks the session where those keys are available."
+msgstr ""
+
+msgid " the UFLinux installer writes the GRUB core image to the PReP partition."
+msgstr ""
+
+msgid " to\nchoose layouts, adjust activation sensitivity and window gaps, or turn off\nthe indicator, preview or shortcut. Duplicate a preset to edit it or choose\n"
+msgstr ""
+
+msgid " to\nrequest another check."
+msgstr ""
+
+msgid " to\nset up the NVIDIA boot entry."
+msgstr ""
+
+msgid " to add\noptional downloads, for example "
+msgstr ""
+
+msgid " to adjust volume or choose an input or output. The list depends on\nthe devices currently connected. Use the full "
+msgstr ""
+
+msgid " to advance and "
+msgstr ""
+
+msgid " to bookmark it. To keep individual files handy,\nselect them and press "
+msgstr ""
+
+msgid " to change the display language,\nregional formats or keyboard layout."
+msgstr ""
+
+msgid " to check battery status or change the power profile on a supported\nsystem. Use "
+msgstr ""
+
+msgid " to check the backend status and choose an\naudio source, frame rate, and quality. See\n"
+msgstr ""
+" ни очиб, орқа қисм ҳолатини текширинг ва аудио манба, кадр суръати ва "
+"сифатни танланг. Батафсил\n"
+
+msgid " to close the filter or search."
+msgstr ""
+
+msgid " to configure idle, suspend, and power-button\nbehaviour. See "
+msgstr ""
+
+msgid " to continue without that suite."
+msgstr ""
+
+msgid " to detach a volume or "
+msgstr ""
+
+msgid " to edit or select."
+msgstr ""
+
+msgid " to enter a path or URI and "
+msgstr ""
+
+msgid " to enter coordinates. The "
+msgstr ""
+
+msgid " to extract\nthe archive. To bundle files, select items from the same folder and use\n"
+msgstr ""
+
+msgid " to filter the current folder or "
+msgstr ""
+
+msgid " to find a page or "
+msgstr ""
+
+msgid " to go back."
+msgstr ""
+
+msgid " to go to the\nparent folder. "
+msgstr ""
+
+msgid " to install it. Systems with\nunsupported NVIDIA cards use the stock graphics stack. The page lists\ndetected cards and their support status."
+msgstr ""
+
+msgid " to match a prepared root. On the\ngeneric riscv64 ISO use F2FS. The root must be empty apart from "
+msgstr ""
+
+msgid " to open a new tab.\nThe default layout uses horizontal tabs and hides the bookmarks toolbar. You can\nchange the toolbar layout from the browser menu, and choose a different default\nbrowser in "
+msgstr ""
+" босинг янги тирра очиб.\n"
+"Андоза тартиби горизонтал тирралардан фойдаланади ва китобхона панелини яширади. Siz\n"
+"brauzer menyusi orqali panel tartibini o'zgartirishingiz va "
+
+msgid " to open the current location in a new tab, "
+msgstr ""
+
+msgid " to open the UFLinux capture overlay. Choose "
+msgstr " ни ochish учун UFLinux тўсиқ қатламини танланг. "
+
+msgid " to open your desktop. This happens once. Use your new\npassword the next time you sign in."
+msgstr ""
+
+msgid " to pair a device or receive files."
+msgstr ""
+
+msgid " to preview it. For a folder\nyou use often, press "
+msgstr ""
+
+msgid " to receive files, or a device name for its controls."
+msgstr ""
+
+msgid " to refresh availability.\nYou can leave every suite unselected and install apps later in the\n"
+msgstr ""
+
+msgid " to refresh the displayed information."
+msgstr ""
+
+msgid " to reopen a closed tab. Press "
+msgstr ""
+
+msgid " to restore deleted files from the home trash and supported mounted\nvolumes. "
+msgstr ""
+
+msgid " to retry or "
+msgstr ""
+
+msgid " to search\nthe index. Press "
+msgstr ""
+
+msgid " to search the current table."
+msgstr ""
+
+msgid " to see the default before formatting.\nPass "
+msgstr ""
+
+msgid " to see the installed extensions. See\n"
+msgstr ""
+
+msgid " to see where\neach comes from and choose the one you want."
+msgstr ""
+
+msgid " to select sections for export. Review the report before\nsharing it, since it can include machine and account details."
+msgstr ""
+
+msgid " to skip downloads and set up networking later."
+msgstr ""
+
+msgid " to skip."
+msgstr ""
+
+msgid " to take a screenshot or start a recording."
+msgstr ""
+
+msgid " to unmount a drive's volumes\nbefore removing it. If a volume is busy, close the files or applications using it\nbefore trying again. Eligible blank or removable volumes can open the GNOME Disks\nformat dialog."
+msgstr ""
+
+msgid " to view the system's repositories and Flatpak\nremotes or add a source. The store puts its own APK entries in\n"
+msgstr ""
+
+msgid " uses XFS, the default filesystem for an ISO installation on x86_64."
+msgstr ""
+
+msgid " wallpaper. See\n"
+msgstr ""
+
+msgid " was selected for\nscreenshots, the recorder asks you to choose an area."
+msgstr ""
+" скриншотлар учун танланган бўлса, ёзувчи сиздан майдон танлашни сўрайди."
+
+msgid " while unlocked"
+msgstr ""
+
+msgid " with featured apps, categories and "
+msgstr ""
+
+msgid ", 115200 8n1).\nUse your password for "
+msgstr ""
+
+msgid ", a GTK4 application covering network, Bluetooth, displays,\nsound, power, performance, default applications, date and time, appearance, screen\ncapture, remote desktop, printing, NVIDIA graphics, language and region, and window\ntiling. The taskbar provides separate Network, Bluetooth, Sound and Power panels."
+msgstr ""
+
+msgid ", and press "
+msgstr ""
+
+msgid ", and the Mesa Vulkan drivers for Intel, Nouveau and virtio GPUs.\nCurrent PC builds include the NVIDIA driver packages and the corresponding\nkernel. The image boots the stock kernel by default. On supported hardware,\nuse "
+msgstr ""
+
+msgid ", choose "
+msgstr ""
+
+msgid ", choose the image format and "
+msgstr "да рўйхат форматини ва "
+
+msgid ", drag the selection\naround what you want to show. The tool can save the image as WebP and copy it to\nthe clipboard according to your preferences."
+msgstr ""
+"учун танловни кўрсатмоқчи бўлган жой атрофида суринг. Бу асбоб сизнинг "
+"камолиятларингизга мувофиқ рўйхатни WebP сифатида сақлаш ва буферга нусхалаш"
+" имконини беради."
+
+msgid ", lists them for five seconds on the next restart.\nThe live ISO always shows its own menu for 30 seconds. It offers Standard, Debug,\nand Text-based Installer, plus Memtest86+ on x86_64 and aarch64 media."
+msgstr ""
+
+msgid ", move with the arrow keys\nor "
+msgstr ""
+
+msgid ", normally under "
+msgstr ""
+
+msgid ", or "
+msgstr "ёки "
+
+msgid ", or another tool that\ncan copy a hybrid ISO. Replace the example filename and double-check the\ntarget device before writing:"
+msgstr ""
+
+msgid ", or pair the current tab\nwith the most recently used tab by pressing "
+msgstr ""
+
+msgid ", or run "
+msgstr ""
+
+msgid ", or the keyboard's Search key, also opens it. The menu uses\nthe configured icon and GTK themes."
+msgstr ""
+
+msgid ", so from a serial console you can log in with your account, stop\ngreetd if needed, and run "
+msgstr ""
+
+msgid ", then sign out and back in to apply the saved choices to the\ndesktop and new applications. To go back to the installation defaults,\nchoose "
+msgstr ""
+
+msgid ", then use the capture button. For "
+msgstr "ни танланг, сўнгра тўсиқ тугмасидан фойдаланг. "
+
+msgid ", which only ships in the Arrow\nDragon Q6A image, so it needs noticeably more memory than an installed system. Plan for at\nleast 4 GiB for x86_64. The configured PowerPC live test uses 8 GiB because\nits larger memory pages increase the cost of unpacking the live filesystem."
+msgstr ""
+
+msgid "; hardware encoding requires a supported GPU and driver. The desktop includes\nMesa VA-API support, with additional Intel VA-API drivers on x86_64."
+msgstr ""
+
+msgid ".\nComplete "
+msgstr ""
+
+msgid ".\nDark Ivy is by Garrett LeSage, and Endless Shapes and the Symbolics images are by\nJakub Steiner, under CC BY-SA 3.0. Cold Warm is by invisiblepower and Road by\nJoshua Welch, under CC0."
+msgstr ""
+
+msgid ".\nEmpty overrides inherit the machine defaults."
+msgstr ""
+
+msgid ".\nRun "
+msgstr ""
+
+msgid ".\nSearch by a native or translated name, or by a code such as "
+msgstr ""
+
+msgid ".\nSelect "
+msgstr ""
+
+msgid ".\nSelect a paired device that supports Object Push. See\n"
+msgstr ""
+
+msgid ".\nThe default folder is "
+msgstr ""
+"ни танланг.\n"
+"Андоза папка "
+
+msgid ".\nThe defaults are "
+msgstr ""
+
+msgid ". A\nlive image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The PowerPC\nlive boot test uses 8 GiB. Installed systems and device images enable compressed swap. See\n"
+msgstr ""
+
+msgid ". A regular installation creates the account during\ninstallation and goes straight to sign-in on the next boot."
+msgstr ""
+
+msgid ". Check the sample dates, numbers and times.\nYou can keep the interface in English and use another region for formatting."
+msgstr ""
+
+msgid ". Device images start with "
+msgstr ""
+
+msgid ". Find them in "
+msgstr ""
+
+msgid ". Follow\n"
+msgstr ""
+
+msgid ". For a device image, use\nits own "
+msgstr "деб хабар берганда давом этинг. Қурилма расми учун, унинг ўз "
+
+msgid ". It works independently of RDP and the browser client."
+msgstr ""
+
+msgid ". Its embedded\nconfiguration starts Nura's "
+msgstr ""
+
+msgid ". Leave out\n"
+msgstr ""
+
+msgid ". Leave out "
+msgstr ""
+
+msgid ". Leave space for the installed files and package cache."
+msgstr ""
+
+msgid ". Live images unpack into a tmpfs root whose default capacity is 75% of RAM.\nPlan for 4 GiB for x86_64 live media. The PowerPC live test uses 8 GiB and\nthe image defaults to Adwaita icons."
+msgstr ""
+
+msgid ". Mount a writable\n"
+msgstr ""
+
+msgid ". On device images, create your account on first boot."
+msgstr ""
+
+msgid ". Open "
+msgstr ""
+
+msgid ". PipeWire and\nWirePlumber are the audio stack; there is no PulseAudio server. Devices, profiles, ports,\ndefaults, volume, balance, mute and per-application streams share state between the panel\nflyout and the full page, and subscriptions reconnect after a server restart. Input and\noutput devices are on separate tabs. Select the device name to pick another device."
+msgstr ""
+
+msgid ". Prebuilt device images\n"
+msgstr ""
+
+msgid ". Search remembers its query for each section."
+msgstr ""
+
+msgid ". Split a tile, drag a divider or enter its position, then name\nand save the layout. Keep at least one of the maximum 24 layouts visible.\nLayouts have 2–12 tiles. "
+msgstr ""
+
+msgid ". Substitute your downloaded filename and run these\ncommands in the download directory:"
+msgstr ""
+"даги унинг қайдини танланг. Юклаган файл номини алмаштиринг ва юклаш "
+"майдонида бу буйруқларни ижро этинг:"
+
+msgid ". The boot menu preference requires a generated GRUB\nconfiguration with the visibility setting. Settings reports when an older\nconfiguration or a different bootloader lacks that setting."
+msgstr ""
+
+msgid ". The bundled artwork keeps its own\nterms. The SVG has an attribution in the installed artwork notice and the website\nprovides a "
+msgstr ""
+
+msgid ". The GRUB entry loads the Q6A device tree\nfrom the UFLinux kernel package and applies any advertised EFI device-tree fixups."
+msgstr ""
+
+msgid ". The same page controls clipboard\ncopying, cursor visibility, flash, and capture delay. Use a delay when you need\ntime to open another menu before the screenshot."
+msgstr ""
+"дир. Шунингдек, бу саҳифа буферга нусхалаш, курсор кўриниши, мигиш ва тўсиқ "
+"кечикишини бошқаради. Скриншотдан олдин бошқа мениюни очиб олиш учун вақт "
+"керак бўлса, кечикишдан фойдаланинг."
+
+msgid ". The suite names\nare "
+msgstr ""
+
+msgid ". UFlinux is already installed.\nYou can complete setup without internet access."
+msgstr ""
+
+msgid ") in the ISO boot menu. It opens on the\nlocal display and the configured serial console. Choose "
+msgstr ""
+
+msgid "{count} languages"
+msgstr ""
+
+msgid "1 language"
+msgstr ""
+
+msgid "512 MiB of RAM, one display, and zram\nswap"
+msgstr ""
+
+msgid "A lock means the suite needs a connection to download."
+msgstr ""
+
+msgid "Account form with fields for your name, username, computer name and password"
+msgstr ""
+
+msgid "Add-ons and themes"
+msgstr ""
+
+msgid "Adjust sound and power"
+msgstr ""
+
+msgid "After creating your account, select any combination of Office (LibreOffice),\nGraphics (GIMP and Inkscape), Development (GNOME Builder, Git and build tools), HTPC (Kodi)\nand Virtualization (Virtual Machine Manager and QEMU/KVM). Gaming adds Steam\nand Discord from Flathub on x86_64. All suites start unchecked and require\ninternet access. The other five suites use Alpine packages on every architecture.\nVirtualization enables libvirt and gives your account access to it. KVM acceleration\ndepends on the hardware and kernel."
+msgstr ""
+
+msgid "All Apps"
+msgstr ""
+
+msgid "Alpine icon theme packages"
+msgstr ""
+
+msgid "Alt+Up"
+msgstr "Alt+Up"
+
+msgid "Amberol"
+msgstr "Amberol"
+
+msgid "Any card larger than 6144 MiB works; the root partition grows to fill the rest on first\nboot. On first boot, create your account in "
+msgstr ""
+"6144 MiB дан каттароқ ҳар қандаги карта ишлайди; илдиз бўлими биринчи ўтишда"
+" қолган жойни тўлдириш учун кенгайади. Биринчи ўтишда, сизнинг ҳисобингизни "
+
+msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
+msgstr ""
+
+msgid "Apply"
+msgstr "Қўллаш"
+
+msgid "Available apps, compositor features, and installer options vary by image. Check the release notes for the image you download."
+msgstr ""
+"Мавжуд иловалар, композитор имкониятлари ва ўрнатиш параметрлари расмга "
+"қараб фарқ қилади. Юклаган расмингиз учун нусха эълонотларини текширинг."
+
+msgid "Back to the page"
+msgstr ""
+
+msgid "Bluetooth in Settings"
+msgstr ""
+
+msgid "Browse and find files"
+msgstr ""
+
+msgid "Browse the "
+msgstr ""
+
+msgid "Check again"
+msgstr "Қайта текшириш"
+
+msgid "Choose "
+msgstr "ни танланг "
+
+msgid "Choose a display language, regional formats and keyboard layout in UFLinux."
+msgstr ""
+"UFLinuxда дисплей тили, минтақавий форматлар ва клавиатура расмларини "
+"танланг."
+
+msgid "Choose a keyboard layout and type a few characters in the test field.\nCheck punctuation and any symbols you plan to use in your password."
+msgstr ""
+
+msgid "Choose a server type before entering the address and any credentials."
+msgstr ""
+
+msgid "Choose an icon grid, a list, or Miller columns from the view menu. Columns\nshow adjacent levels of the folder hierarchy."
+msgstr ""
+
+msgid "Choose software"
+msgstr ""
+
+msgid "Choose the installer language from the welcome screen."
+msgstr ""
+
+msgid "Choose the language you want to use on the desktop."
+msgstr ""
+
+msgid "Choose the style and wallpaper in Settings → Appearance."
+msgstr ""
+
+msgid "Choose your time zone using the map or search for a nearby city."
+msgstr ""
+
+msgid "Click the leaf on the taskbar or tap either "
+msgstr ""
+
+msgid "Click the red timer in the taskbar to stop. Right-click it to pause or resume."
+msgstr ""
+"Тасмадаги қизил таймерга босиб тўхтатинг. Уни тугатувчи ёки давом эттирувчи "
+"учун ўнг тугмани босинг."
+
+msgid "companion licence"
+msgstr ""
+
+msgid "Completed setup with the Get Started button"
+msgstr ""
+
+msgid "Compress"
+msgstr ""
+
+msgid "Computer"
+msgstr "Компьютер"
+
+msgid "Connect to a network"
+msgstr "Тармоққа уланиш"
+
+msgid "Connect to Wi-Fi or Bluetooth"
+msgstr ""
+
+msgid "Continue offline"
+msgstr "Офлайн давом этиш"
+
+msgid "Continue when the command reports your file as "
+msgstr "Буйруқ файлларингизни "
+
+msgid "Control a running MPRIS-compatible player"
+msgstr ""
+
+msgid "Copy or move the files to the destination pane. If a transfer takes a while,\nopen the progress indicator in the header to pause, resume, or cancel it."
+msgstr ""
+
+msgid "Create your account"
+msgstr "Аккаунтингизни ясаб олинг"
+
+msgid "Ctrl+Alt+F2"
+msgstr "Ctrl+Alt+F2"
+
+msgid "Ctrl+D"
+msgstr "Ctrl+D"
+
+msgid "Ctrl+E"
+msgstr "Ctrl+E"
+
+msgid "Ctrl+K"
+msgstr "Ctrl+K"
+
+msgid "Ctrl+L"
+msgstr "Ctrl+L"
+
+msgid "Ctrl+N"
+msgstr "Ctrl+N"
+
+msgid "Ctrl+R"
+msgstr "Ctrl+R"
+
+msgid "Ctrl+S"
+msgstr "Ctrl+S"
+
+msgid "Ctrl+Shift+F"
+msgstr "Ctrl+Shift+F"
+
+msgid "Ctrl+Shift+S"
+msgstr "Ctrl+Shift+S"
+
+msgid "Ctrl+Shift+T"
+msgstr "Ctrl+Shift+T"
+
+msgid "Ctrl+T"
+msgstr "Ctrl+T"
+
+msgid "Ctrl+W"
+msgstr "Ctrl+W"
+
+msgid "Ctrl+Z"
+msgstr "Ctrl+Z"
+
+msgid "Current language"
+msgstr ""
+
+msgid "Device images pin the kernel version. For an in-place kernel update, update\nthe kernel, its matching initramfs, and any device trees together on the\nboot partition. A newer image already contains matching boot files."
+msgstr ""
+
+msgid "device’s serial console"
+msgstr ""
+
+msgid "Discover"
+msgstr ""
+
+msgid "Discover shows featured software. The catalog depends on your sources and architecture."
+msgstr ""
+
+msgid "Display language"
+msgstr "Экран тили"
+
+msgid "download page"
+msgstr "юклаш саҳифаси"
+
+msgid "Download the checksum file from the same release. For a single ISO, select its\nentry in "
+msgstr "Шартли файлни шу хамон чиқарилган нусхадан юкланг. Ягона ISO учун, "
+
+msgid "Drag a resizable window toward the indicator at the top centre of a display.\nPoint at a tile for a preview and release to snap. The very top edge maximizes\nthe window. For keyboard placement press "
+msgstr ""
+
+msgid "Drives and network shares"
+msgstr ""
+
+msgid "Each panel has a gear that opens its full Settings page. Short lists fit their\ncontents and long lists scroll. The tabs keep the panel size stable."
+msgstr ""
+
+msgid "Each PC image has an ESP, a dedicated BIOS boot partition and a root partition.\nQEMU tests these images separately from the ISO publication gate."
+msgstr ""
+
+msgid "Eject"
+msgstr ""
+
+msgid "Enter your name, check the suggested username and choose a computer name.\nUse at least eight characters for your password and enter it again to confirm.\nThe username identifies your account at a console. Your password also authorizes\nadministrative commands with "
+msgstr ""
+
+msgid "Esc"
+msgstr "Esc"
+
+msgid "Explore UFLinux features"
+msgstr ""
+
+msgid "Explore UFLinux Files"
+msgstr ""
+
+msgid "Explore UFLinux Software"
+msgstr ""
+
+msgid "Explore UFLinux Web Browser"
+msgstr "UFLinux веб-браузерини кўриб чиқиш"
+
+msgid "F2"
+msgstr "F2"
+
+msgid "Files"
+msgstr "Файллар"
+
+msgid "Find and install an app"
+msgstr ""
+
+msgid "Find and share details"
+msgstr ""
+
+msgid "Find the browser controls"
+msgstr "Браузер бoshқарув элементларини топинг"
+
+msgid "Finish setup"
+msgstr "Созлашни якунлаш"
+
+msgid "First boot and system setup"
+msgstr ""
+
+msgid "Folder actions"
+msgstr ""
+
+msgid "For a failed download, press "
+msgstr ""
+
+msgid "For a hardware issue, include the image version, architecture, firmware mode,\nand whether you used a live ISO or device image. Include any available boot log.\nSee "
+msgstr ""
+"Аппарат муаммоси бўлса, расмнинг версияси, архитектураси, прошивка режими ва"
+" live ISO ёки қурилма расмини ишлатган ёки ишлатмаганлигингизни кўрсатинг. "
+"Мавжуд бўлган бут журналларини ҳам қўшинг. Бунга қаранг: "
+
+msgid "Forget"
+msgstr ""
+
+msgid "Full-matrix runs check serial installation and reboot. aarch64 and ppc64le use XFS. riscv64 uses F2FS and checks the UEFI GRUB menu."
+msgstr ""
+
+msgid "Get Started"
+msgstr "Бошлаш"
+
+msgid "Get Started opens the new desktop."
+msgstr ""
+
+msgid "Get the ISO for your machine and its "
+msgstr ""
+
+msgid "GNOME Papers"
+msgstr ""
+
+msgid "GNOME Text Editor"
+msgstr ""
+
+msgid "GPL-3.0 licence text"
+msgstr ""
+
+msgid "GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.\nThe desktop shell takes its application icons from the configured GTK icon theme."
+msgstr ""
+
+msgid "GTK3, GTK4, ReGreet and Mako select the packaged theme for the architecture.\nAdwaita supplies fallback icons, and personal preferences override defaults. The pointer uses the\nAdwaita dark scheme of the "
+msgstr ""
+
+msgid "hardinfo2"
+msgstr "hardinfo2"
+
+msgid "Hardware support, available apps, and installer options vary by image. See\n"
+msgstr ""
+
+msgid "Hover over a tile to preview where the window will snap."
+msgstr ""
+
+msgid "How UFLinux sets up compressed swap — zram and zswap autodetected from installed RAM and CPU, and how to override them."
+msgstr ""
+
+msgid "HTTPS-Only Mode tries an encrypted connection first. If a site supports only\nHTTP, the browser asks before continuing. Use the extensions menu for\n"
+msgstr ""
+
+msgid "Hylki"
+msgstr "Hylki"
+
+msgid "If setup is interrupted"
+msgstr ""
+
+msgid "If the computer loses power before setup finishes, start it again and re-enter\nyour choices. Use the same username if account creation had started.\nPreviously installed suites are kept. If the sign-in\nscreen appears, use the account you created."
+msgstr ""
+
+msgid "If you are the owner, go straight to the language selection below."
+msgstr ""
+
+msgid "Image compatibility"
+msgstr ""
+
+msgid "Inspect hardware and operating system details in UFLinux System Information and export selected sections for support."
+msgstr ""
+"UFLinux Тизим маълумотларида аппарат таъминот ва операцион тизим "
+"батафсилларини кўриб чиқинг ва қўллаб-қувватлаш учун танланган бўлимларни "
+"экспорт қилинг."
+
+msgid "Inspect the model and capacity before selecting a disk. These drives are examples."
+msgstr ""
+
+msgid "Install"
+msgstr "Ўрнатиш"
+
+msgid "Install from File…"
+msgstr ""
+
+msgid "Installation defaults"
+msgstr "Ўрнатиш андозалари"
+
+msgid "Installed GPT disk images for PCs, Raspberry Pi, QCS6490 and SpacemiT K1 boards, and virtual machines."
+msgstr ""
+
+msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
+msgstr ""
+
+msgid "Keyboard layout"
+msgstr ""
+
+msgid "Language & Region"
+msgstr "Тил ва минтақа"
+
+msgid "Language, keyboard and time"
+msgstr ""
+
+msgid "locale implementation notes"
+msgstr "локал амалга ошириш эслатмалари"
+
+msgid "Manage"
+msgstr ""
+
+msgid "Manage → Installed"
+msgstr ""
+
+msgid "Manage → Preferences"
+msgstr ""
+
+msgid "Manage → Repositories"
+msgstr ""
+
+msgid "Manage → Updates"
+msgstr ""
+
+msgid "Manage → Updates lists installed and available versions and download sizes."
+msgstr ""
+
+msgid "Measurements and live activity"
+msgstr "Олчовлар ва жонли фаоллик"
+
+msgid "Microphone mute"
+msgstr ""
+
+msgid "Minimize the focused window"
+msgstr ""
+
+msgid "More options"
+msgstr "Қўшимча имкониятлар"
+
+msgid "Move the window to an adjacent display"
+msgstr ""
+
+msgid "Move the window to an adjacent workspace and follow it"
+msgstr ""
+
+msgid "Navigate folders, use tabs and split views, and connect drives and network shares in UFLinux Files."
+msgstr ""
+
+msgid "Network setup with Ethernet disconnected and the option to continue offline"
+msgstr ""
+
+msgid "New Layout"
+msgstr "Янги жойлашув"
+
+msgid "No languages found."
+msgstr ""
+
+msgid "NVIDIA-enabled x86_64 installations"
+msgstr ""
+
+msgid "OEM installation"
+msgstr "OEM ўрнатиш"
+
+msgid "OEM installation and first boot"
+msgstr ""
+
+msgid "On first boot, create your account in "
+msgstr ""
+
+msgid "On GPT, include a dedicated BIOS boot partition of at least 1 MiB and set "
+msgstr ""
+
+msgid "On systems with a usable display, Plymouth places the UFLinux spinner and\nlogotype below the firmware logo when the ACPI "
+msgstr ""
+
+msgid "On the live ISO, choose "
+msgstr ""
+
+msgid "On x86_64 the installer automatically downloads the UFlinux NVIDIA driver if\nonline and all NVIDIA graphics cards are GTX 16, RTX 20 or newer generations.\nReview shows this choice. The matching kernel boots by default and GRUB keeps\nthe stock kernel as a fallback. Offline users can add the driver in Settings."
+msgstr ""
+
+msgid "Only one screen can control setup at a time. To switch screens, return to\n"
+msgstr ""
+
+msgid "Open a destination folder and a source folder in two tabs. Right-click the\nsecond tab and choose "
+msgstr ""
+
+msgid "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, and\nPower each have their own menu. Press "
+msgstr ""
+
+msgid "Open a ZIP, TAR, or 7z archive to browse its contents. Press "
+msgstr ""
+
+msgid "Open and configure the Firefox ESR-based UFLinux Web Browser and find its included extensions."
+msgstr ""
+
+msgid "Open Displays"
+msgstr ""
+
+msgid "Open Live Shell"
+msgstr "Жонли тизим буйруқ қобиғини очиш"
+
+msgid "Open the "
+msgstr ""
+
+msgid "Open the app page. If it has more than one offer, use "
+msgstr ""
+
+msgid "Open the overlay and select recording mode."
+msgstr "Оверлейни очиб, ёзув режими танланг."
+
+msgid "Ordinary pull requests and main pushes exercise x86_64. Version tags and manual\nfull-matrix runs exercise all four architectures. Consult the release workflow\nand build records for the outcome of an individual run."
+msgstr ""
+"Одатий тортинишлар ва асосий иттерилар x86_64 ни ижро қилади. Версия "
+"белгилари ва қўлда тўлиқ матрица ижроси тўрт архитектуранинг барчасини ижро "
+"қилади. Алоҳида ижро натижаси учун чиқариш иш жараёни ва тузиш қайдларига "
+"мурожаат қилинг."
+
+msgid "Packages catalog"
+msgstr ""
+
+msgid "Papirus-Dark on x86_64, aarch64 and riscv64. Adwaita on ppc64le."
+msgstr ""
+
+msgid "Personal settings"
+msgstr ""
+
+msgid "Pictures/Screenshots"
+msgstr "Pictures/Screenshots"
+
+msgid "Pila for ScreenCast, Screenshot and GlobalShortcuts. UFLinux supplies the other portals."
+msgstr ""
+
+msgid "Pila uses DRM/KMS for the local desktop. It tries hardware OpenGL ES first,\nthen hardware Mesa Zink over Vulkan, then software rendering. Software GL\nsessions default to GTK Cairo. Animations, shadows, blur and tearing are off\nby default. Pila 0.15 supports SDR output.\nTouchscreens and drawing tablets are unsupported in this version."
+msgstr ""
+
+msgid "pin their kernel"
+msgstr ""
+
+msgid "Playback controls"
+msgstr ""
+
+msgid "Plug in an Ethernet cable or turn on Wi-Fi, select a network and enter its\npassword if requested. If the network does not appear, choose "
+msgstr ""
+
+msgid "Position"
+msgstr "Жойлашув"
+
+msgid "Preferences"
+msgstr ""
+
+msgid "Preparing a computer for someone else"
+msgstr ""
+
+msgid "Press Print Screen to choose the part of the desktop to capture."
+msgstr ""
+
+msgid "Print Screen"
+msgstr "Print Screen"
+
+msgid "Privacy and video playback"
+msgstr ""
+
+msgid "published system and application packages"
+msgstr ""
+
+msgid "Quick settings"
+msgstr ""
+
+msgid "R"
+msgstr "R"
+
+msgid "Reconnect"
+msgstr ""
+
+msgid "Record the desktop"
+msgstr "Иш столини ёзиб олиш"
+
+msgid "Recording requires the recording backend and a supported hardware encoder.\nOpen "
+msgstr ""
+"Ёзув учун ёзув орқа қисми ва қўллаб-қувватланадиган аппаратли кодлашчи талаб"
+" қилинади. "
+
+msgid "Refresh"
+msgstr "Янгилаш"
+
+msgid "Regional formats"
+msgstr "Минтақавий форматлар"
+
+msgid "remainder minus one alignment gap"
+msgstr ""
+
+msgid "Remote Desktop configuration in UFLinux Settings"
+msgstr ""
+
+msgid "Remote Desktop is off on a fresh install. Open this page to configure it."
+msgstr ""
+
+msgid "Repositories"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr "Стандартларни тиклаш"
+
+msgid "Restore system defaults"
+msgstr "Тизимнинг стандарт созламаларини тиклаш"
+
+msgid "Retry"
+msgstr "Қайта уриниш"
+
+msgid "Review and finish"
+msgstr ""
+
+msgid "Review the storage layout"
+msgstr ""
+
+msgid "Review the target disk and planned changes before starting installation."
+msgstr ""
+
+msgid "Right-click a folder for actions such as opening it in a new tab or pane."
+msgstr ""
+
+msgid "Run Benchmark"
+msgstr "Бенчмаркни ижро қилиш"
+
+msgid "S"
+msgstr "S"
+
+msgid "Save or copy a screenshot"
+msgstr "Скриншотни сақлаш ёки нусхалаш"
+
+msgid "Scale"
+msgstr "Масштаб"
+
+msgid "Scan"
+msgstr "Сканерлаш"
+
+msgid "Scan for networks"
+msgstr "Тармоқларни қидириш"
+
+msgid "Screen capture guide"
+msgstr ""
+
+msgid "Screen capture settings"
+msgstr "Экранни олиш созламалари"
+
+msgid "Search key"
+msgstr ""
+
+msgid "Search languages"
+msgstr ""
+
+msgid "See the "
+msgstr ""
+
+msgid "Select a display in the preview or its matching tab. Drag it into place or\nexpand "
+msgstr ""
+
+msgid "Select a drive in "
+msgstr ""
+
+msgid "Select a picture or text file and press "
+msgstr ""
+
+msgid "Select a row to change a setting. When the summary is correct, select\n"
+msgstr ""
+
+msgid "Select a row to change your choice before finishing."
+msgstr ""
+
+msgid "Select a screen or area and start recording. If "
+msgstr "Экран ёки майдонни танлаб, ёзувни бошланг. Агар "
+
+msgid "Select any software suites you want to download. Each card lists the included\napps. If you have just connected, choose "
+msgstr ""
+
+msgid "Set up a preinstalled UFLinux computer, create your account and choose apps using the display or a serial console."
+msgstr ""
+
+msgid "Set up from a console"
+msgstr ""
+
+msgid "Settings → Default Applications"
+msgstr ""
+
+msgid "Settings → Language & Region"
+msgstr ""
+
+msgid "Settings → Power"
+msgstr ""
+
+msgid "Settings → Screen Capture"
+msgstr "Созламалар → Экранни тўсиш"
+
+msgid "Settings → Window Tiling"
+msgstr ""
+
+msgid "Settings installs the package, copies the compatible kernel and initramfs to\nthe boot partition, and adds a GRUB entry. Restart to use the NVIDIA kernel.\nThe stock kernel remains available. To return to it, remove the driver from\nthe same page and restart. A manual "
+msgstr ""
+
+msgid "Setup summary with editable region, keyboard, account and software choices"
+msgstr ""
+
+msgid "Show Beside Current Tab"
+msgstr ""
+
+msgid "Show Packages"
+msgstr ""
+
+msgid "Shut Down"
+msgstr "Ўчириш"
+
+msgid "Skip"
+msgstr "Ўтказиб юбориш"
+
+msgid "Software suites with downloads unavailable offline"
+msgstr ""
+
+msgid "Sort and preview a set of files"
+msgstr ""
+
+msgid "Sources that offer the same AppStream component ID share one page. The\ncatalogue also groups packages mapped to the same component by its alias\ntable. Select an installed copy or a source on the app page. The initial\nselection favours installed copies, then saved choices, then source order."
+msgstr ""
+
+msgid "Space"
+msgstr ""
+
+msgid "Starred"
+msgstr ""
+
+msgid "Start in "
+msgstr ""
+
+msgid "Store → Discover"
+msgstr ""
+
+msgid "Super+Down"
+msgstr "Super+Down"
+
+msgid "Super+E"
+msgstr "Super+E"
+
+msgid "Super+Z"
+msgstr "Super+Z"
+
+msgid "Switch to "
+msgstr ""
+
+msgid "Switch workspace"
+msgstr ""
+
+msgid "System Information"
+msgstr ""
+
+msgid "Tab"
+msgstr "Tab"
+
+msgid "Take screenshots or record part of your UFLinux desktop using the Print Screen overlay and its capture settings."
+msgstr ""
+"Print Screen оверлейи ва унинг олиш созламалари ёрдамида UFLinux иш "
+"столининг бир қисмини скриншотга олиш ёки ёзувга олиш."
+
+msgid "Tasks"
+msgstr ""
+
+msgid "text setup wizard"
+msgstr "матнли созлаш виizardsини"
+
+msgid "Text-based installer"
+msgstr ""
+
+msgid "Text-based Installer"
+msgstr ""
+
+msgid "The apps repository also carries companion packages. See\n"
+msgstr ""
+
+msgid "The apps repository carries Files, Software, the UFLinux web browser, Remote Desktop,\nMission Center and System Information (HardInfo2). The current apps checkout\nalso contains the Hylki mail package."
+msgstr ""
+
+msgid "The base system always installs from the signed media repository. You can\ncontinue offline or connect and choose "
+msgstr ""
+
+msgid "The Connect to Server dialog with SMB address and login fields"
+msgstr ""
+
+msgid "The current guided installers can create or use an existing XFS or F2FS root.\nThe command-line installer uses prepared partitions. F2FS is required on the\ngeneric riscv64 ISO. See "
+msgstr ""
+
+msgid "The current release workflow requires x86_64 ISO boot and installation checks\nunder BIOS and UEFI. It also checks serial installation and reboot on aarch64,\nppc64le and riscv64. The riscv64 test uses F2FS and checks the UEFI GRUB menu.\nPC and VM disk images have separate QEMU checks. Device images are supplementary.\nSee "
+msgstr ""
+"Жорий чиқариш иш жараёни x86_64 ISO ижроси ва BIOS ва UEFI остида ўрнатиш "
+"текширувларини талаб қилади. Шунингдек, aarch64, ppc64le ва riscv64 учун "
+"сериявий ўрнатиш ва қайта юклашни текширади. riscv64 testi F2FS дан "
+"фойдаланади ва UEFI GRUB мениюсини текширади. PC ва VM диск расmlari alohida"
+" QEMU tekshiruvlariga ega. Qurilma rasmlari qo‘shimcha hisoblanadi. "
+
+msgid "The current UFLinux desktop is a standalone Wayland session. It uses some GNOME\napplications and libraries. For older images, see\n"
+msgstr ""
+
+msgid "The current x86_64 installer downloads the NVIDIA driver when online and all\ndetected NVIDIA GPUs are Turing (GTX 16 or RTX 20) or newer. After an offline\ninstall, use "
+msgstr ""
+
+msgid "The current x86_64 loader also reserves static thread-local storage for\nthe dynamically loaded NVIDIA OpenGL library. This is enabled in the x86_64\nrecipe with "
+msgstr ""
+"Жорий x86_64 юклашчиси динамик юкланган NVIDIA OpenGL кутубхонаси учун "
+"статик тред-локал сақлаш жойини ҳам ажратади. Бу x86_64 рецептида қўйилган "
+
+msgid "The desktop includes Files, Software, System Information, Mission Center, Ptyxis,\nand media tools. The v0.3.0 images use Firefox ESR. The current build selects\nthe Firefox ESR-based UFLinux Web Browser.\nSee "
+msgstr ""
+
+msgid "The graphical and text installers offer the same language and keyboard\nchoices. If the wizard has no translation for your selection, it displays\nEnglish and saves your chosen language for the installed system.\nThe installer records machine defaults in "
+msgstr ""
+"График ва матнли ўрнатиш дастурлари бир хил тил ва клавиатура танловларини таклиф этади. Агар мастер сизнинг танловингизга таржимага эга бўлмаса, у инглиз тилини кўрсатади ва ўрнатилган тизим учун сиз танлаган тилни сақлайди.\n"
+"Ўрнатиш дастури машина андозаларини қайд этади "
+
+msgid "The GTK quick-panel test feeds synthetic snapshots into Network, Bluetooth,\nSound and Power. The taskbar AT-SPI checks exercise panel navigation and\nthe Settings protocol test drives the full window. A separate fixture test drives the daemon against\nBlueZ and ConnMan VPN fixtures, covering adapter power, scanning, pairing, trust, connect and\ndisconnect plus a WireGuard import, connect and removal, and checks that an imported private\nkey is never echoed back. A taskbar phase seeds "
+msgstr ""
+
+msgid "The guided option erases the selected disk and creates an XFS or F2FS root and a 1 GiB boot\nfilesystem. XFS is the default where the kernel supports it. Select F2FS on the generic\nriscv64 ISO. The prepared option uses an existing empty XFS or F2FS root and compatible boot\npartition on the same disk; it does not format them but may replace boot files or\nbootloader sectors. Mounted and live-media disks cannot be selected. Allow at least 8 GiB\nfor the root and additional space for boot and package cache. DASD and board-specific\nU-Boot layouts are outside the ISO installer."
+msgstr ""
+
+msgid "The installed x86_64 desktop test uses "
+msgstr ""
+
+msgid "The installer owns "
+msgstr ""
+
+msgid "The installer review page with a summary of the planned changes"
+msgstr ""
+
+msgid "The installer storage page listing example disks and partition options"
+msgstr ""
+
+msgid "The ISO build checks these capabilities on the kernel it selects. The\n"
+msgstr ""
+
+msgid "The kernel is installed from an APK and its version is pinned on the device image.\nAn in-place kernel update must update the kernel, initramfs and device trees\ntogether on the boot partition."
+msgstr ""
+
+msgid "The live root unpacks the desktop into tmpfs, whose default capacity is 75% of\nRAM. A historical 2 GiB guest exhausted its root filesystem using the Papirus\nicon theme. Current x86_64 live tests allocate 4 GiB. The ppc64le live test uses\n8 GiB with Adwaita icons because the architecture's 64 KiB memory pages increase\nthe cost of unpacking many small files. The runner rejects boot-time\nAPK database and kernel memory failures explicitly and logs byte and inode capacity."
+msgstr ""
+
+msgid "The mounted-target installer accepts "
+msgstr ""
+
+msgid "The overview shows the hardware and operating system detected on this machine."
+msgstr ""
+
+msgid "The owner creates an account and chooses software on first boot.\nFollow "
+msgstr ""
+
+msgid "The Pila tiling chooser with a highlighted window position"
+msgstr ""
+
+msgid "The preinstalled UFLinux disk images for x86_64 machines, with BIOS and UEFI boot on one disk."
+msgstr ""
+
+msgid "The progress bar shows the current installation stage. You can retry or skip\nfailed optional downloads. Closing the window hides it. Reopen the installer\nto see progress."
+msgstr ""
+
+msgid "The rounded Files context menu with actions for a selected folder"
+msgstr ""
+
+msgid "The simplified leaf logo has an attribution in the installed artwork notice.\nThe website distributes its SVG with the "
+msgstr ""
+
+msgid "The Start menu and taskbar on the UFLinux desktop"
+msgstr ""
+
+msgid "The Start menu opens above the pinned apps on the taskbar."
+msgstr ""
+
+msgid "The store hides system tools, libraries and other components from app\nbrowsing by default. Choose "
+msgstr ""
+
+msgid "The UFLinux graphical installer welcome screen"
+msgstr ""
+
+msgid "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\nwith the taskbar panels, which use plain GTK4 inside the desktop shell."
+msgstr ""
+
+msgid "The UFLinux taskbar with the Network menu open"
+msgstr ""
+
+msgid "The UFLinux Web Browser in its dark appearance"
+msgstr ""
+
+msgid "The wizard offers the same disk choices and software suites as the graphical\ninstaller. Use Up and Down to move between controls, Left and Right to\nchange a choice, and Enter or Space to activate it. F3 goes back and F2\nadvances. During installation, Up and Down scroll the log. When a download\nfails, press R to retry or S to skip it."
+msgstr ""
+
+msgid "These steps describe the current installer. See "
+msgstr ""
+
+msgid "tiling layout picker"
+msgstr ""
+
+msgid "To remove an app, open it from "
+msgstr ""
+
+msgid "To review a downloaded "
+msgstr ""
+
+msgid "Trash"
+msgstr ""
+
+msgid "Trash and Bluetooth"
+msgstr ""
+
+msgid "uBlock Origin"
+msgstr "uBlock Origin"
+
+msgid "UEFI GRUB menu, serial installation and installed F2FS reboot"
+msgstr "UEFI GRUB мениюси, сериявий ўрнатиш ва ўрнатилган F2FS қайта ижроси"
+
+msgid "UFLinux Files repository"
+msgstr ""
+
+msgid "UFLinux Files showing the Home folder, sidebar, and view controls"
+msgstr ""
+
+msgid "UFLinux moved from Alpine 3.24 to 3.25 with v0.3.0. The publishing workflow\nserves one Alpine branch tree at a time. Reinstall from a matching current ISO\nto move a 3.24 installation to UFLinux on 3.25."
+msgstr ""
+
+msgid "UFLinux Screen Capture"
+msgstr ""
+
+msgid "UFLinux Screen Capture overlay with screen, window, and area controls"
+msgstr ""
+
+msgid "UFlinux Setup"
+msgstr "UFlinuxʼни созлаш"
+
+msgid "UFlinux Setup showing the display language selector"
+msgstr ""
+
+msgid "UFLinux Software installs, removes and updates applications and packages from\nconfigured APK repositories and Flatpak remotes."
+msgstr ""
+
+msgid "UFLinux Software showing the Discover page and application categories"
+msgstr ""
+
+msgid "UFLinux Software showing two example application updates"
+msgstr ""
+
+msgid "UFLinux starts a catalogue refresh after the panel appears and the network\nis ready, if enabled in Store preferences. It reuses a successful login\nrefresh for six hours while the catalogue exists. Use "
+msgstr ""
+
+msgid "UFLinux System Information showing the hardware overview"
+msgstr ""
+
+msgid "UFLinux uses project kernel flavours for x86_64 and aarch64 ISOs and device\nimages. The generic ppc64le and riscv64 ISOs use Alpine's "
+msgstr ""
+
+msgid "UFLinux Web Browser"
+msgstr "UFLinux веб-браузери"
+
+msgid "UFLinux Web Browser uses horizontal tabs and a streamlined toolbar."
+msgstr ""
+
+msgid "Unmount"
+msgstr ""
+
+msgid "Use the address bar to open a site or search. Press "
+msgstr "Сайт очиб ёки қидириш учун манзил панелидан фойдаланинг. "
+
+msgid "Use the Network icon on the taskbar to open connection controls."
+msgstr ""
+
+msgid "Use the published release key to verify public updates. A key supplied only with a specific image is unsuitable for verifying updates from the public repositories."
+msgstr ""
+
+msgid "Use the sidebar to open folders and drives."
+msgstr ""
+
+msgid "Use the UFLinux taskbar to manage Wi-Fi, Bluetooth, sound, and power without opening the full Settings window."
+msgstr ""
+
+msgid "v0.3.1 source tag"
+msgstr "v0.3.1 манба теги"
+
+msgid "Variable refresh rate"
+msgstr "Ўзгарадиган янгиланиш частотаси"
+
+msgid "Web Browser"
+msgstr "Веб-браузер"
+
+msgid "web Store"
+msgstr ""
+
+msgid "Welcome"
+msgstr "Хуш келибсиз"
+
+msgid "Window tiling"
+msgstr ""
+
+msgid "With Bluetooth enabled, select up to 64 local files and choose "
+msgstr ""
+
+msgid "Work with archives"
+msgstr ""
+
+msgid "Write the ISO to a USB stick with GNOME Disks, "
+msgstr ""
+
+msgid "You can change these preferences later in "
+msgstr ""
+
+msgid "You can complete setup offline. Choose your language, regional formats, keyboard and\ntime zone, set a password and select optional apps. Use tty2 or the board's serial\nconsole for text setup. Only one console can proceed beyond Welcome at a time.\n"
+msgstr ""
+
+msgid "You can finish setup without a network connection."
+msgstr ""
+
+msgid "Your username is also your console login."
+msgstr ""
+
+msgid "ZIP, TAR and 7z archives open as read-only folders. "
+msgstr ""
+
+msgid " (twelve)"
+msgstr ""
+
+msgid " for graphical and console sessions (one)"
+msgstr ""
+
+msgid ". On x86_64 a tenth job builds "
+msgstr ""
+
+msgid ". The full matrix\nschedules 37 jobs, up to eight at a time. Each job has its own VM, development signing key,\ntimeout and cache."
+msgstr ""
+
+msgid "Distribution packages including "
+msgstr ""
+
+msgid "First-boot setup"
+msgstr ""
+
+msgid "GitHub schedules ten independent package jobs for x86_64 and nine for each other\narchitecture. Full-matrix runs schedule 37 jobs, up to eight concurrently. Each job\nuses its own VM, development signing key and cache. An unchanged origin can reuse\nits exact published package set."
+msgstr ""
+
+msgid "Nine package origins run independently on each architecture. They include "
+msgstr ""
+
+msgid "The build produces 51 custom APKs on x86_64 and 46 on each other architecture."
+msgstr ""
+
+msgid "Wayland compositor and related packages (three)"
+msgstr ""
+
+msgid "\nto skip this step. The network button in the toolbar lets you reconnect later.\nOn the live desktop, use the taskbar network menu."
+msgstr ""
+
+msgid " from the application menu to install in a window\nwhile your other apps stay open."
+msgstr ""
+
+msgid " opens the full desktop without changing your disks. Your\nlanguage and keyboard choices follow you into this temporary session.\nOpen "
+msgstr ""
+
+msgid " prepares a computer for someone else to set up on first boot."
+msgstr ""
+
+msgid " starts installation without loading the desktop. Choose\nyour regional formats, test the keyboard and select a time zone."
+msgstr ""
+
+msgid " to boot the installed system\nor "
+msgstr ""
+
+msgid " to go straight to installation."
+msgstr ""
+
+msgid " to open the graphical installer. Choose your language and\nkeyboard layout. Changing the keyboard briefly restarts the display."
+msgstr ""
+
+msgid " to open the live desktop as\n"
+msgstr ""
+
+msgid " to open the temporary desktop. Remove the ISO or USB\ndrive before booting from the installed disk."
+msgstr ""
+
+msgid " to refresh the available software."
+msgstr ""
+
+msgid ", connect to Wi-Fi or use Ethernet. Choose "
+msgstr ""
+
+msgid ". On the desktop, pick "
+msgstr ""
+
+msgid ". The installer appears first. Select your\nlanguage and keyboard, then choose "
+msgstr ""
+
+msgid "Boot from it and choose "
+msgstr ""
+
+msgid "Choose your language and keyboard, then install UFlinux or try the desktop."
+msgstr ""
+
+msgid "Continue live session"
+msgstr "Жонли сессияни давом эттириш"
+
+msgid "In the installer, use the network button or choose "
+msgstr ""
+
+msgid "Install UFlinux"
+msgstr "UFlinux ни ўрнатиш"
+
+msgid "Install UFlinux directly from the ISO, try the live desktop or install from a console."
+msgstr ""
+
+msgid "On "
+msgstr ""
+
+msgid "On a\nserial console, use "
+msgstr ""
+
+msgid "Restart now"
+msgstr "Ҳозир қайта ишга тушириш"
+
+msgid "The base system installs from the signed media repository. After connecting,\nchoose "
+msgstr ""
+
+msgid "The Network step of the live installer with the offline option"
+msgstr ""
+
+msgid "The progress bar shows the current installation stage. You can retry or skip\nfailed optional downloads. The installer keeps progress visible and disables\nits power menu while installing. In the desktop version, you can close the window\nand reopen it to see progress."
+msgstr ""
+
+msgid "Try UFlinux"
+msgstr "UFlinux ни синанг"
+
+msgid "When installation finishes, choose "
+msgstr ""
+
+msgid "You can connect later using the network button in the toolbar."
+msgstr ""
+
+msgid " (eleven)"
+msgstr ""
+
+msgid ""
+" command. These tools stay on the live image\n"
+"when you install UFlinux."
+msgstr ""
+
+msgid ""
+" on release tags. Release builds use Cargo's default\n"
+"debug-info level, and Alpine still splits any available debug symbols into "
+"the debug APKs.\n"
+"There is no "
+msgstr ""
+
+msgid ""
+" package. It provides the graphical\n"
+"installer, the text installer and the "
+msgstr ""
+
+msgid ""
+" with graphical, text and command-line interfaces, backend and translations "
+"(one)"
+msgstr ""
+
+msgid ""
+", eight codegen units, abort-on-panic, and dynamically linked Alpine "
+"libraries.\n"
+"Settings, the installer and first-boot setup enable fat LTO. Build the "
+"installer\n"
+"independently with "
+msgstr ""
+
+msgid ""
+". It shares the Cargo\n"
+"workspace with Settings and keeps "
+msgstr ""
+
+msgid ". On x86_64 an eleventh job builds "
+msgstr ""
+
+msgid ""
+". The full matrix\n"
+"schedules 41 jobs, up to eight at a time. Each job has its own VM, "
+"development signing key,\n"
+"timeout and cache."
+msgstr ""
+
+msgid ""
+"GUI, desktop shell, capture tool, daemon compatibility package, system "
+"helper, OpenRC, documentation and debug symbols (eight)"
+msgstr ""
+
+msgid ""
+"GitHub schedules eleven independent package jobs for x86_64 and ten for "
+"each other\n"
+"architecture. Full-matrix runs schedule 41 jobs, up to eight concurrently. "
+"Each job\n"
+"uses its own VM, development signing key and cache. An unchanged origin can "
+"reuse\n"
+"its exact published package set."
+msgstr ""
+
+msgid "Live installer"
+msgstr ""
+
+msgid "Ten package origins run independently on each architecture. They include "
+msgstr ""
+
+msgid ""
+"The build produces 48 custom APKs on x86_64 and 43 on each other "
+"architecture."
+msgstr ""
+
+msgid "The live image includes the "
+msgstr ""

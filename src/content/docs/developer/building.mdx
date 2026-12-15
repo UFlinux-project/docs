@@ -68,7 +68,7 @@ picked up. Resolved package versions and hashes are recorded, but a pinned minir
 
 ## The stages
 
-The build produces 46 custom APKs on x86_64 and 41 on each other architecture.
+The build produces 48 custom APKs on x86_64 and 43 on each other architecture.
 
 | Origin | APKs |
 | --- | --- |
@@ -76,8 +76,11 @@ The build produces 46 custom APKs on x86_64 and 41 on each other architecture.
 | `connman` | patched ConnMan: runtime, OpenRC, dev, docs, debug (seven) |
 | `uflinux-regreet` | ReGreet (one) |
 | `gpu-screen-recorder` | patched recorder: runtime, dev, docs, debug (four) |
-| `uflinux-settings` | GUI, desktop shell, capture tool, graphical installer, text installer, installer backend, daemon/CLI, system helper, OpenRC, documentation and debug symbols (eleven) |
-| `uflinux` | distribution packages (eleven) |
+| `uflinux-settings` | GUI, desktop shell, capture tool, daemon compatibility package, system helper, OpenRC, documentation and debug symbols (eight) |
+| `uflinux-install` | [Live installer](../installing.md) with graphical, text and command-line interfaces, backend and translations (one) |
+| `pila` | Wayland compositor and related packages (three) |
+| `uflinux-oobe` | [First-boot setup](../first-boot.md) for graphical and console sessions (one) |
+| `uflinux` | Distribution packages including `uflinux-setup-common` (eleven) |
 | `simp1e-cursors` | the Simp1e scheme and its Adwaita-dark variant (two) |
 | `uflinux-nvidia` | userspace for the open NVIDIA kernel modules: driver, libraries, utilities, firmware, OpenCL (five) |
 
@@ -132,8 +135,8 @@ clean-rebuild report first. Parallel builds retain build APKs, Cargo inputs and 
 separately under `out/inputs/ARCH/ORIGIN`, with the origin in the release asset name;
 sequential builds keep the original four-archive format.
 
-GitHub schedules nine independent package jobs for x86_64 and eight for each other
-architecture. Full-matrix runs schedule 33 jobs, up to eight concurrently. Each job
+GitHub schedules eleven independent package jobs for x86_64 and ten for each other
+architecture. Full-matrix runs schedule 41 jobs, up to eight concurrently. Each job
 uses its own VM, development signing key and cache. An unchanged origin can reuse
 its exact published package set.
 
@@ -159,8 +162,9 @@ Do not reuse results after changing inputs.
 The build sets `SOURCE_DATE_EPOCH`, UTC, stable paths, normalised tar metadata, and gzip
 without timestamps; GitHub uses the source commit time. The Rust origins build with
 `opt-level=s`, eight codegen units, abort-on-panic, and dynamically linked Alpine libraries.
-The Settings origin additionally forces fat LTO in its `APKBUILD`, overriding the workspace's
-`lto = "thin"`; ReGreet only sets the optimization level. Release builds use Cargo's default
+Settings, the installer and first-boot setup enable fat LTO. Build the installer
+independently with `--stage packages --package uflinux-install`. It shares the Cargo
+workspace with Settings and keeps `opt-level=s` on release tags. Release builds use Cargo's default
 debug-info level, and Alpine still splits any available debug symbols into the debug APKs.
 There is no `target-cpu=native` or host instruction-set tuning.
 

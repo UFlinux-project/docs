@@ -12,10 +12,10 @@ vydání a ruční spuštění s volbou **Build and test all architectures** ses
 
 ## Průběh sestavení
 
-Na každé architektuře běží osm samostatných úloh pro balíčky `connman`,
-`gpu-screen-recorder`, `musl`, `pila`, `simp1e-cursors`, `uflinux`, `uflinux-regreet`
-a `uflinux-settings`. Devátá úloha na x86_64 sestavuje `uflinux-nvidia`. Celá matice má
-33 úloh, z nichž nejvýše osm běží současně. Každá úloha má vlastní VM, vývojový
+Na každé architektuře běží deset samostatných úloh pro balíčky `connman`,
+`gpu-screen-recorder`, `musl`, `pila`, `simp1e-cursors`, `uflinux`, `uflinux-install`, `uflinux-oobe`, `uflinux-regreet`
+a `uflinux-settings`. Jedenáctá úloha na x86_64 sestavuje `uflinux-nvidia`. Celá matice má
+41 úloh, z nichž nejvýše osm běží současně. Každá úloha má vlastní VM, vývojový
 podpisový klíč, časový limit a mezipaměť.
 
 Jádro se tady nekompiluje. První krok spuštění vyřeší nejnovější vydání repozitáře jádra a

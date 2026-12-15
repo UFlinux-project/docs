@@ -6,7 +6,7 @@ with [Astro Starlight](https://starlight.astro.build).
 - Live site: <https://docs.uflinux.org>
 - Much of the content follows the developer notes in
   [`UFlinux-project/uflinux`](https://github.com/UFlinux-project/uflinux). Derived pages link to the current source, and historical records can link to a specific revision.
-- Languages: English at the root and all 155 GNOME team locales under their language tags.
+- Languages: English at the root and the supported locales under their language tags.
   Pages without a complete translation show the English source with Starlight’s fallback notice.
 
 ## Layout

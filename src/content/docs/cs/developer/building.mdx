@@ -67,7 +67,7 @@ bezpečnostní revize. Vyřešené verze balíčků a hash jsou zaznamenány, al
 
 ## Fáze sestavení
 
-Sestavení vytváří 46 vlastních souborů APK na x86_64 a 41 na každé další architektuře.
+Sestavení vytváří 48 vlastních souborů APK na x86_64 a 43 na každé další architektuře.
 
 | Původ | APK |
 | --- | --- |
@@ -75,8 +75,11 @@ Sestavení vytváří 46 vlastních souborů APK na x86_64 a 41 na každé dalš
 | `connman` | opraveno ConnMan: runtime, OpenRC, dev, docs, debug (sedm) |
 | `uflinux-regreet` | ReGreet (jeden) |
 | `gpu-screen-recorder` | opravený rekordér: runtime, dev, docs, debug (čtyři) |
-| `uflinux-settings` | grafické Nastavení, shell plochy, nástroj pro snímání, grafický a textový instalátor, backend instalátoru, démon a CLI, systémový pomocník, OpenRC, dokumentace a ladicí symboly (jedenáct) |
-| `uflinux` | distribuční balíčky (jedenáct) |
+| `uflinux-settings` | grafické Nastavení, shell plochy, nástroj pro snímání, balíček pro kompatibilitu s démonem, systémový pomocník, OpenRC, dokumentace a ladicí symboly (osm) |
+| `uflinux-install` | [Instalátor](../installing.md) s grafickým a textovým rozhraním, příkazovou řádkou, backendem a překlady (jeden) |
+| `pila` | Kompozitor pro Wayland a související balíčky (tři) |
+| `uflinux-oobe` | [Nastavení při prvním spuštění](../first-boot.md) v grafickém i textovém režimu (jeden) |
+| `uflinux` | Distribuční balíčky včetně `uflinux-setup-common` (jedenáct) |
 | `simp1e-cursors` | schéma Simp1e a jeho varianta Adwaita-dark (dvě) |
 | `uflinux-nvidia` | userspace pro open kernel moduly NVIDIA: ovladač, knihovny, utility, firmware, OpenCL (pět) |
 
@@ -130,8 +133,8 @@ nejprve svůj report clean-rebuild. Paralelní sestavení uchovávají soubory A
 vstupy nákladu a zdroje samostatně pod `out/inputs/ARCH/ORIGIN`, s původem v názvu aktiva
 vydání; sekvenční sestavení zachovávají původní formát four-archive.
 
-GitHub plánuje devět samostatných úloh pro x86_64 a osm pro každou další architekturu.
-Celá matice má 33 úloh, z nichž nejvýše osm běží současně. Každá úloha má vlastní VM,
+GitHub plánuje jedenáct samostatných úloh pro x86_64 a deset pro každou další architekturu.
+Celá matice má 41 úloh, z nichž nejvýše osm běží současně. Každá úloha má vlastní VM,
 vývojový podpisový klíč a mezipaměť. Beze změn lze převzít přesnou sadu již vydaných
 balíčků daného zdroje.
 
@@ -154,14 +157,15 @@ změně vstupů výsledky znovu nepoužívejte.
 
 ## Reprodukovatelnost
 
-Sestavení sady `SOURCE_DATE_EPOCH`, UTC, stabilní cesty, normalizovaná metadata tar a gzip bez
-časových razítek; GitHub používá čas potvrzení zdroje. Počátky Rust se skládají z
-`opt-level=s`, osmi kodegenových jednotek, abort-on-panic a dynamicky propojených Alpine
-knihoven. Počátek nastavení navíc vynutí tlusté LTO ve svém `APKBUILD`, čímž přepíše `lto =
-"thin"` pracovního prostoru; ReGreet pouze nastavuje úroveň optimalizace. Sestavení verze
-používají výchozí úroveň debug-info Cargo a Alpine stále rozděluje všechny dostupné symboly
-ladění do ladicích souborů APK. Neexistuje žádné ladění `target-cpu=native` nebo hostitele
-instruction-set.
+Sestavení používá `SOURCE_DATE_EPOCH`, UTC, stálé cesty, normalizovaná metadata archivů
+tar a gzip bez časových razítek. GitHub přebírá čas zdrojového commitu. Balíčky v Rustu
+používají `opt-level=s`, osm jednotek pro generování kódu, ukončení procesu při panice
+a dynamické knihovny Alpine. Nastavení, instalátor a průvodce prvním spuštěním používají
+plné LTO. Instalátor sestavíte samostatně pomocí `--stage packages --package uflinux-install`.
+Sdílí pracovní prostor Cargo s Nastavením a zachovává `opt-level=s` i pro označená vydání.
+Cargo používá výchozí úroveň ladicích informací. Alpine odděluje dostupné ladicí symboly
+do samostatných APK. Sestavení nepoužívá `target-cpu=native` ani jiné optimalizace
+pro instrukční sadu hostitele.
 
 Při sestavování označených vydání se Nastavení na nativních strojích x86_64 a aarch64
 kompilují s `opt-level=3`, plným LTO, PGO a BOLT. Profily vznikají v soukromé relaci

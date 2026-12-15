@@ -88,14 +88,11 @@ komprimované Zstandardem na úroveň 12.
 
 ## První přihlášení
 
-Každý obraz pro zařízení obsahuje běžný účet **user / user**. U grafické přihlašovací obrazovky
-vyberte relaci UFLinux, nebo tento účet použijte na textové či sériové konzoli. Účet je ve
-skupinách `wheel`, `audio`, `video`, `input`, `netdev` a až na výjimky také `render`, a `sudo`
-i `doas` po zadání jeho hesla povolují správcovské příkazy. Heslo změníte po přihlášení:
+Při prvním spuštění si v průvodci [Nastavení UFlinuxu](../first-boot.md) vytvořte účet na obrazovce nebo
+přes sériovou konzoli. Své heslo používejte i pro `sudo` a `doas`.
 
-```sh
-passwd
-```
+Průvodce lze dokončit i bez internetu. Pro textové nastavení použijte tty2 nebo sériovou
+konzoli. Po dokončení se poprvé přihlásíte automaticky. Při dalším přihlášení zadejte heslo.
 
 ## Co je při startu jinak
 

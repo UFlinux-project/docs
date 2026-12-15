@@ -34,9 +34,15 @@ zkontrolujte cílové zařízení:
 doas dd if=uflinux-0.3.0-x86_64.iso of=/dev/sdX bs=4M oflag=sync status=progress
 ```
 
-Nabootujte z něj. Live prostředí se spustí samo a přihlásí vás jako `live`. Na sériové konzoli
+Spusťte počítač z média a zvolte **Standard**. Nejprve se zobrazí instalátor.
+Vyberte jazyk a klávesnici. Volbou **Vyzkoušet UFlinux** otevřete živou plochu
+pod účtem `live`. Volbou **Nainstalovat UFlinux** přejdete přímo k instalaci.
+
+<Screenshot name="installer-welcome" />
+
+Na sériové konzoli
 použijte **live / live**. Live obraz obsahuje také účet **user / user** s `sudo` i `doas`
-ověřovanými heslem – ten samý, který mají diskové obrazy pro desky a virtuální stroje.
+ověřovanými heslem. Obrazy pro zařízení při prvním spuštění otevřou [průvodce nastavením](./first-boot.md).
 
 Live relace běží celá z média a k přístupu k ploše nepotřebuje síť. Dvě věci si zapamatujte:
 
@@ -55,7 +61,7 @@ s většími paměťovými stránkami zabírá více místa.
 Síť má na starosti **ConnMan** s **iwd** jako backendem Wi-Fi. Není tam `wpa_supplicant`,
 žádný NetworkManager ani `ntpd`/`chronyd` — hodiny drží SNTP klient ConnManu.
 
-Klikněte v panelu úloh na **Síť**, nebo otevřete **Nastavení → Síť**, vyberte svůj access point a
+V instalátoru použijte tlačítko sítě nebo zvolte **Pokračovat offline**. Na ploše klikněte v panelu úloh na **Síť**, nebo otevřete **Nastavení → Síť**, vyberte svůj access point a
 zadejte heslo. Z konzole funguje obvyklé `connmanctl`. Nastavené tunely WireGuard se zobrazí v rychlém panelu Síť. S kompatibilním
 hardwarem se vedle něj zobrazí samostatný [panel Bluetooth](./desktop/settings.md#bluetooth).
 
