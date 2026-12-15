@@ -12,7 +12,7 @@
 		"preview": "astro preview",
 		"check": "astro check",
 		"astro": "astro",
-		"postbuild": "node scripts/create-sitemap-alias.mjs"
+		"postbuild": "node scripts/create-sitemap-alias.mjs && node scripts/language-routes.mjs && node scripts/language-anchors.mjs"
 	},
 	"dependencies": {
 		"@astrojs/mdx": "^8.1.6",

@@ -11,6 +11,7 @@ export const onRequest = defineRouteMiddleware(({ locals, site }) => {
 	}
 
 	const canonical = route.head.find(({ tag, attrs }) => tag === 'link' && attrs?.rel === 'canonical')?.attrs?.href;
+	if (/(?:^|\/)languages$/.test(route.id)) return;
 	if (!site || typeof canonical !== 'string' || /(?:^|\/)404$/.test(route.id)) return;
 
 	const home = route.id === (route.locale ?? '');

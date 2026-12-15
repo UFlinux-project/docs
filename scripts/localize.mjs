@@ -117,8 +117,11 @@ function extract() {
     }
   }
   navigation(sidebar);
-  for (const component of ['Header', 'Footer', 'DocsHub', 'PageTitle', 'ThemeSelect', 'Screenshot']) {
-    const source = readFileSync(new URL(`../src/components/${component}.astro`, import.meta.url), 'utf8');
+  const uiSources = ['Header', 'Footer', 'DocsHub', 'PageTitle', 'ThemeSelect', 'Screenshot']
+    .map(component => `components/${component}.astro`);
+  uiSources.push('pages/[...locale]/languages.astro');
+  for (const file of uiSources) {
+    const source = readFileSync(new URL('../src/' + file, import.meta.url), 'utf8');
     for (const match of source.matchAll(/(?:cs\s*\?\s*'([^']*)'\s*:\s*'([^']*)'|translate\('([^']*)',\s*'([^']*)'\))/g)) {
       const english = match[2] ?? match[3];
       const czech = match[1] ?? match[4];

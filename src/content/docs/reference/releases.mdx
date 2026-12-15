@@ -11,16 +11,16 @@ UFLinux images are published as GitHub Releases of
 artifact is built by GitHub Actions from a version tag, and the workflow attaches build
 attestations to what it publishes.
 
-## Release and development builds
+<span id="release-and-development-builds" />
+
+## Image compatibility
 
 The [download page](https://uflinux.org/downloads/) lists the published assets it
 has release metadata for. The v0.3.0 images use labwc and Alpine's Firefox ESR.
 The [v0.3.1 source tag](https://github.com/UFlinux-project/uflinux/tree/v0.3.1)
 still uses labwc and selects the UFLinux Web Browser.
 
-These guides describe the current development tree on Alpine Linux 3.25.0.
-Pila, the latest installer workflow, and additions such as Hylki mail describe
-builds containing those changes. Check the notes for the release you download.
+Available apps, compositor features, and installer options vary by image. Check the release notes for the image you download.
 
 ## What a release contains
 
@@ -89,8 +89,6 @@ published next to the apps index, and the kernel packages published with the ker
 repository's own site are verified under the key name `uflinux-kernel.ec.pem.pub`, which
 `uflinux-release` installs on the architectures that have a UFLinux kernel flavour.
 
-Development and pre-release images are signed with an **ephemeral development key**, not the
-release key. Do not treat a development image as a persistent-key release or use it to
-validate public updates.
+Use the published release key to verify public updates. A key supplied only with a specific image is unsuitable for verifying updates from the public repositories.
 
 <UpstreamSource path="README.md" />

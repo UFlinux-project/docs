@@ -1,0 +1,57 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { locales, routeLocale, translated } from '../../localization';
+import cards from '../../../po/language-cards.json';
+
+export function getStaticPaths() {
+  return Object.keys(locales).map(code => ({
+    params: { locale: routeLocale(code) || undefined },
+    props: { code },
+  }));
+}
+
+const { code } = Astro.props;
+const translate = (english: string, czech: string) => translated(code, english, czech);
+const home = (key: string) => routeLocale(key) ? '/' + routeLocale(key) + '/' : '/';
+const ordered = [...cards].sort((a, b) => Number(b.code === code) - Number(a.code === code));
+---
+<StarlightPage frontmatter={{
+  title: translate('Select language', 'Vybrat jazyk'),
+  template: 'splash',
+  pagefind: false,
+  head: [
+    { tag: 'meta', attrs: { name: 'robots', content: 'noindex,follow' } },
+    { tag: 'link', attrs: { rel: 'stylesheet', href: '/assets/language-picker.css' } },
+  ],
+}} sidebar={[]}>
+  <div class="language-picker" data-language-picker data-language-anchors="/assets/language-anchors.json">
+    <div class="language-picker-controls">
+      <div class="language-picker-search" data-language-search hidden>
+        <label for="language-search">{translate('Search languages', 'Hledat jazyky')}</label>
+        <input id="language-search" type="search" autocomplete="off" />
+      </div>
+      <a class="language-picker-back" href={home(code)} data-language-back>{translate('Back to the page', 'Zpět na stránku')}</a>
+    </div>
+    <p class="language-picker-status" role="status"
+      data-one-result={translate('1 language', '1 jazyk')}
+      data-results={translate('{count} languages', 'Počet jazyků: {count}')}></p>
+    <ul class="language-picker-grid">
+      {ordered.map(language => (
+        <li data-language-card data-language-tag={language.tag}>
+          <a class="language-picker-card" href={home(language.code)} hreflang={language.tag}
+            aria-current={language.code === code ? 'true' : undefined}>
+            <span class="language-picker-flag" aria-hidden="true">{language.flag}</span>
+            <span>
+              <bdi class="language-picker-native" lang={language.tag} dir={language.dir === 'rtl' ? 'rtl' : 'ltr'}>{language.native}</bdi>
+              {language.native.toLowerCase() !== language.english.toLowerCase() && (
+                <bdi class="language-picker-english" lang="en">{language.english}</bdi>
+              )}
+              {language.code === code && <span class="language-picker-current">{translate('Current language', 'Aktuální jazyk')}</span>}
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p data-no-languages hidden>{translate('No languages found.', 'Žádné jazyky nenalezeny.')}</p>
+  </div>
+</StarlightPage>

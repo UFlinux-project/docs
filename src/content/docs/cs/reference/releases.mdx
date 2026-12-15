@@ -11,17 +11,16 @@ Obrazy UFLinux jsou publikovány jako vydání
 Každý artefakt vytváří GitHub Actions ze značky verze a pracovní postup připojuje atestace
 sestavení k tomu, co publikuje.
 
-## Vydání a vývojová sestavení
+<span id="vydání-a-vývojová-sestavení" />
+
+## Kompatibilita obrazů
 
 Stránka [Stahování](https://uflinux.org/cs/downloads/) nabízí zveřejněné obrazy,
 ke kterým má údaje o vydání. Obrazy v0.3.0 používají labwc a Firefox ESR z Alpine.
 [Zdrojová verze v0.3.1](https://github.com/UFlinux-project/uflinux/tree/v0.3.1)
 stále používá labwc a obsahuje konfiguraci pro webový prohlížeč UFLinux.
 
-Tyto příručky popisují aktuální vývojovou větev založenou na Alpine Linuxu
-3.25.0. Pila, novější postup instalace a aplikace jako poštovní klient Hylki
-jsou dostupné v sestaveních, která tyto změny obsahují. Podrobnosti ke staženému
-obrazu najdete v poznámkách k jeho vydání.
+Dostupné aplikace, funkce kompozitoru a možnosti instalace závisí na obrazu. Podrobnosti najdete v poznámkách k příslušnému vydání.
 
 ## Obsah vydání
 
@@ -91,8 +90,6 @@ indexu aplikací, a balíčky kernelu publikované s vlastními vydáními repoz
 klíč pod názvem `uflinux-kernel.ec.pem.pub`, který `uflinux-release` nainstaluje na architekturách
 s variantou kernelu UFLinux.
 
-Vývojové obrazy a obrazy pre-release jsou podepsány pomocí **efemérní klíč rozvoje**, nikoli
-klíčem k vydání. Nepovažujte vývojový obraz za vydání persistent-key ani jej nepoužívejte k
-ověřování veřejných aktualizací.
+Veřejné aktualizace ověřujte zveřejněným klíčem vydání. Klíč dodaný pouze s konkrétním obrazem není vhodný k ověření aktualizací z veřejných repozitářů.
 
 <UpstreamSource path="README.md" />

@@ -5,9 +5,7 @@ description: Open and configure the Firefox ESR-based UFLinux Web Browser and fi
 
 import Screenshot from '../../../components/Screenshot.astro';
 
-Open **Web Browser** from the taskbar or Start menu. Current UFLinux builds ship
-the Firefox ESR-based UFLinux Web Browser. Older releases can use the Alpine
-Firefox ESR package. See [release and development builds](../reference/releases.md#release-and-development-builds).
+Open **Web Browser** from the taskbar or Start menu. UFLinux Web Browser is based on Firefox ESR. The app supplied with an image can vary by release.
 
 <Screenshot name="web-browser" />
 
@@ -18,11 +16,14 @@ The default layout uses horizontal tabs and hides the bookmarks toolbar. You can
 change the toolbar layout from the browser menu, and choose a different default
 browser in **Settings → Default Applications**.
 
-## Included extensions
+## Privacy and video playback
 
-The UFLinux browser package includes **uBlock Origin** and a codec filter that
-limits the video formats advertised to sites based on available hardware
-decoding. Open the browser's **Add-ons and themes** page to see the installed
-extensions and their controls.
+HTTPS-Only Mode tries an encrypted connection first. If a site supports only
+HTTP, the browser asks before continuing. Use the extensions menu for
+**uBlock Origin** controls. The included codec filter uses detected hardware
+decoding support to limit which video formats the browser advertises to sites.
 
-See [Updates and packages](../updating.md) for UFLinux package updates.
+Open **Add-ons and themes** to see the installed extensions. See
+[Updates and packages](../updating.md) for UFLinux package updates.
+
+[Explore UFLinux Web Browser](https://uflinux.org/apps/web-browser/)

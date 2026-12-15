@@ -60,6 +60,7 @@ export default defineConfig({
 		// Locale alternates make each entry large. Keep chunks below the Pages asset limit.
 		sitemap({
 			entryLimit: 1000,
+			filter: url => !/\/languages\/?$/.test(new URL(url).pathname),
 			i18n: {
 				defaultLocale: 'root',
 				locales: Object.fromEntries(

@@ -43,15 +43,6 @@ a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid
 .uf-global a:focus-visible { outline: 3px solid #d1d1d1; outline-offset: 5px; }
 .uf-language-switcher { flex: 0 0 128px; border-left: 1px solid #3a3a3a; padding-left: 16px; font-size: .875rem; color: #bcbcbc; }
 .uf-language-switcher:hover { color: #f5f5f5; }
-.uf-language-switcher details { position: relative; }
-.uf-language-switcher summary { display: flex; align-items: center; gap: 10px; min-height: 38px; cursor: pointer; list-style: none; }
-.uf-language-switcher summary::-webkit-details-marker { display: none; }
-.uf-language-switcher summary:focus-visible { outline: 3px solid #d1d1d1; outline-offset: 4px; }
-.uf-language-switcher summary .uf-icon { flex: 0 0 14px; width: 14px; min-width: 14px; font-size: .875rem; }
-.uf-language-switcher summary .uf-icon-chevron-down { font-size: .7rem; }
-.uf-language-switcher details div { position: absolute; z-index: 2; right: 0; top: 100%; width: 112px; padding: 4px; border: 1px solid #3a3a3a; border-radius: 7px; background: #242424; }
-.uf-language-switcher details a { display: block; padding: 8px; border-radius: 4px; text-decoration: none; color: inherit; }
-.uf-language-switcher details a:hover, .uf-language-switcher [aria-current] { background: #303030; color: #fff; }
 /* The header menu serves both languages on small screens, so the drawer keeps only its icons. */
 .sidebar-pane starlight-lang-select { display: none; }
 .uf-toolbar { height: 52px; padding: 6px 48px; max-width: 1376px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-top: 1px solid #3a3a3a; }
@@ -168,7 +159,6 @@ a[aria-current='page'] { border-radius: 6px; }
 .uf-action-start::after { content: '\f35d' / '';  }
 .uf-action-download::after { content: '\f35d' / '';  }
 
-.uf-language-switcher details div { width: min(18rem, 75vw); max-height: 65vh; overflow-y: auto; inset-inline-end: 0; right: auto; }
 
 :root, :root[data-theme='dark'] {
  --sl-color-accent-low: #18395c;
@@ -178,5 +168,11 @@ a[aria-current='page'] { border-radius: 6px; }
 a:focus-visible, button:focus-visible, select:focus-visible, .uf-global a:focus-visible {
  outline-color: var(--sl-color-accent);
 }
-.uf-language-switcher details div { border-radius: 12px; padding: 6px; }
 .uf-feature-link { margin: .85rem 0 0; }
+
+.uf-language-switcher .language-button { display: flex; align-items: center; gap: .55rem; min-height: 38px; min-width: 0; color: inherit; text-decoration: none; }
+.uf-language-switcher .language-button-label { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+
+.uf-language-switcher .language-button { padding-inline: .5rem; border: 1px solid #454545; border-radius: .55rem; background: #242424; }
+.uf-language-switcher .language-button:hover { border-color: #88b8f3; background: #303030; }
+.uf-language-switcher .language-button i, .uf-language-switcher .language-button .uf-icon, .uf-language-switcher .language-button .ui-icon { flex: 0 0 14px; width: 14px; text-align: center; }

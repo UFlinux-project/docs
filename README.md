@@ -75,7 +75,7 @@ GPL-3.0-only, matching the distribution.
 The documentation follows the dark design of https://uflinux.org/, using Ubuntu typography
 and the live logo and favicons hosted at https://uflinux.org/. Fonts load from Google
 Fonts with system-font fallbacks. Navigation and footers use the selected language where a translation is available.
-The navbar mirrors the main website’s dimensions, responsive navigation, and language menu, and
+The navbar mirrors the main website’s dimensions, responsive navigation, and language button, and
 the storefront and the package browser use the same header down to their breakpoints. Its last
 item is the storefront at `store.uflinux.org`, in the language of the page. The two sites offer
 the trip between them as a button at the top of every page, level with the page's own heading,
@@ -89,8 +89,11 @@ The illustrated guides use 10-bit SDR AVIF screenshots from the actual desktop a
 apps. Put the full-size and 640-pixel files in public/screenshots/, record the
 native dimensions in src/screenshots.json, and add the localized descriptions to
 Screenshot.astro. When a screenshot also appears on the main website, use the same
-encoded files there. Keep development previews labelled and use the packaged
-dark theme for new captures.
+encoded files there. Use the packaged dark theme for new captures.
+
+The header links to a full-page language picker. Its card data mirrors the main
+website, while the route index allows equivalent guides and anchors to stay in
+view during a language change.
 
 Astro generates the multilingual sitemap index and limits each numbered sitemap
 to 1,000 entries so locale alternates fit under the Cloudflare Pages asset limit.

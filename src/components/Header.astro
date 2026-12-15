@@ -1,7 +1,7 @@
 ---
 import BrandIcon from './BrandIcon.astro';
 import Search from '@astrojs/starlight/components/Search.astro';
-import { codeForRoute, locales, routeLocale, translated } from '../localization';
+import { codeForRoute, locales, translated } from '../localization';
 const route = Astro.locals.starlightRoute.locale ?? '';
 const code = codeForRoute(route);
 const cs = code === 'cs';
@@ -10,8 +10,9 @@ const home = 'https://uflinux.org' + prefix + '/';
 const pathWithoutLocale = prefix && Astro.url.pathname.startsWith(prefix)
   ? Astro.url.pathname.slice(prefix.length) || '/' : Astro.url.pathname;
 const isNotFound = /^\/404(?:\/|\.html)?$/.test(pathWithoutLocale);
-const routes = Object.entries(locales).sort(([a, first], [b, second]) =>
-  Number(b === code) - Number(a === code) || first.name.localeCompare(second.name));
+const isPicker = /^\/languages\/?$/.test(pathWithoutLocale);
+const returnPath = isNotFound || isPicker ? '/' : pathWithoutLocale;
+const pickerHref = prefix + '/languages/?from=' + encodeURIComponent(returnPath);
 const translate = (english: string, czech: string) => translated(code, english, czech);
 
 ---
@@ -26,20 +27,14 @@ const translate = (english: string, czech: string) => translated(code, english, 
       <a href={cs ? 'https://store.uflinux.org/cs/' : 'https://store.uflinux.org/'}>{translate('Store', 'Obchod')}</a>
     </nav>
     <div class="uf-language-switcher">
-      <details>
-        <summary aria-label={translate('Select language', 'Vybrat jazyk')}>
-          <BrandIcon name="language" />{locales[code].name}<BrandIcon name="chevron-down" />
-        </summary>
-        <div>
-          {routes.map(([id, locale]) => {
-            const slug = routeLocale(id);
-            const href = isNotFound ? (slug ? '/' + slug + '/404/' : '/404.html')
-              : (slug ? '/' + slug + pathWithoutLocale : pathWithoutLocale);
-            return <a href={href} lang={locale.tag} aria-current={id === code ? 'true' : undefined}>{locale.name}</a>;
-          })}
-        </div>
-      </details>
+      <a class="language-button" href={pickerHref} data-language-button={returnPath}
+        data-language-home={isNotFound || isPicker ? '' : undefined}
+        aria-label={translate('Select language', 'Vybrat jazyk')} aria-current={isPicker ? 'page' : undefined}>
+        <BrandIcon name="language" /><span class="language-button-label">{locales[code].name}</span>
+      </a>
     </div>
   </div>
   <div class="uf-toolbar"><a href={prefix + '/'}>{translate('DOCUMENTATION', 'DOKUMENTACE')}</a><Search /></div>
 </div>
+
+<script is:inline defer src="/assets/language-picker.js"></script>

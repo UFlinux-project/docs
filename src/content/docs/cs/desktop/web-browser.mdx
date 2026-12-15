@@ -5,10 +5,7 @@ description: Otevřete a nastavte webový prohlížeč UFLinux založený na Fir
 
 import Screenshot from '../../../../components/Screenshot.astro';
 
-Z hlavního panelu nebo nabídky Start otevřete **Webový prohlížeč**. Současná
-sestavení obsahují webový prohlížeč UFLinux založený na Firefox ESR. Starší
-vydání mohou používat balíček Firefox ESR z Alpine. Viz
-[Vydání a vývojová sestavení](../reference/releases.md).
+Otevřete **Webový prohlížeč** z hlavního panelu nebo nabídky Start. Webový prohlížeč UFLinux je založen na Firefox ESR. Prohlížeč dodaný s obrazem se může lišit podle vydání.
 
 <Screenshot name="web-browser" />
 
@@ -19,11 +16,14 @@ novou kartu. Výchozí rozložení má vodorovné karty a skrytou lištu zálož
 Rozložení lišty změníte v nabídce prohlížeče. Výchozí prohlížeč nastavíte v
 **Nastavení → Výchozí aplikace**.
 
-## Dodávaná rozšíření
+## Soukromí a přehrávání videa
 
-Balíček prohlížeče UFLinux obsahuje **uBlock Origin** a filtr kodeků, který
-omezuje videoformáty hlášené webům podle dostupného hardwarového dekódování.
-Nainstalovaná rozšíření a jejich ovládání najdete na stránce
-**Doplňky a vzhledy**.
+Režim Pouze HTTPS nejprve zkusí šifrované spojení. Pokud stránka podporuje jen
+HTTP, prohlížeč se před pokračováním zeptá. **uBlock Origin** ovládáte z nabídky
+rozšíření. Filtr kodeků omezuje formáty videa hlášené webům podle dostupného
+hardwarového dekódování.
 
-Informace o aktualizacích najdete v části [Aktualizace a balíčky](../updating.md).
+Nainstalovaná rozšíření najdete na stránce **Doplňky a vzhledy**. Informace
+o aktualizacích najdete v části [Aktualizace a balíčky](../updating.md).
+
+[Prozkoumat webový prohlížeč UFLinux](https://uflinux.org/cs/apps/web-browser/)
