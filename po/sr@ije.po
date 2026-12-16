@@ -181,6 +181,12 @@ msgid ""
 "control and data streams excluding signatures; publication requires that report to match the\n"
 "exact native package set being published."
 msgstr ""
+"\n"
+"док се не упореде два чиста билда са идентичним резолвираним пакетима. Упоређивања чистих билдова\n"
+"обухватају непотписане контролне и податковне пејлоаде APK-а, а не целе ISO фајлове. Нативни задаци CI-ја\n"
+"поново граде сваки оригинал са новим директоријумом циља компајлера и упоређују контролне и податковне стримове сваког прилагођеног APK-а\n"
+"искључујући потписе; објављивање захтева да тај извештај одговара\n"
+"тачном скупу нативних пакета који се објављује."
 
 msgid ""
 "\n"
@@ -410,10 +416,10 @@ msgid " + Pila with UFLinux configuration"
 msgstr ""
 
 msgid " 1,370,184 B, "
-msgstr ""
+msgstr " 1,370,184 B, "
 
 msgid " 735,328 B,\n"
-msgstr ""
+msgstr " 735,328 B,\n"
 
 msgid ""
 " 775,912 B, Ironbar 6,703,128 B.\n"
@@ -422,7 +428,7 @@ msgid ""
 msgstr ""
 
 msgid " 989,176 B, "
-msgstr ""
+msgstr " 989,176 B, "
 
 msgid ""
 " a release\n"
@@ -1464,6 +1470,10 @@ msgid ""
 "observed on real hardware: the board's firmware reached the bootloader and the entry loaded,\n"
 "but nothing appeared on the screen."
 msgstr ""
+" није\n"
+"ни конфигурисан ни патчован за дисплеј платформе — тако да ХДМИ остаје црн. То је\n"
+"запажено на стварном хардверу: фирмвер плоче је стигао до бутлоадера и унос се учитао,\n"
+"али се ништа није појавило на екрану."
 
 msgid " is "
 msgstr ""
@@ -2157,6 +2167,8 @@ msgid ""
 " refreshes that view at login so a\n"
 "scanner plugged in later appears without a reboot."
 msgstr ""
+" освежава тај приказ приликом пријављивања, тако да се\n"
+"скенер уметнут касније појави без поновног покретања."
 
 msgid " release references"
 msgstr ""
@@ -3372,7 +3384,7 @@ msgid ""
 msgstr ""
 
 msgid ", the "
-msgstr ""
+msgstr ", та "
 
 msgid ", the board vendor's tree for "
 msgstr ""
@@ -3843,6 +3855,10 @@ msgid ""
 "Wayland session, a custom Settings application, a custom Start menu, and an\n"
 "installer with guided disk setup or prepared partitions."
 msgstr ""
+". Оно\n"
+"спаја Алпинову малу базу оријентисану на безбедност са десктопом UFLinux-овог сопственог: а\n"
+"Wayland сесијом, прилагођеном апликацијом за подешавања, прилагођеним менијем Старт и инсталером\n"
+" са вођеним подешавањем диска или припремљеним партицијама."
 
 msgid ". It does nothing unless "
 msgstr ""
@@ -3969,6 +3985,8 @@ msgid ""
 ". Some Settings operations go\n"
 "through a polkit-authenticated helper instead, using your own password."
 msgstr ""
+"Неке операције подешавања уместо тога прођу\n"
+"кроз помоћни програм аутентификован преко Polkit-а, користећи ваш лични лозинки."
 
 msgid ""
 ". The\n"
@@ -4271,7 +4289,7 @@ msgid "© UFlinux contributors · Built in the open."
 msgstr ""
 
 msgid "1 MiB"
-msgstr ""
+msgstr "1 MiB"
 
 msgid "1. Download and verify"
 msgstr ""
@@ -4280,46 +4298,46 @@ msgid "1050624, or 1052672 on the PC images"
 msgstr ""
 
 msgid "159.71 MiB"
-msgstr ""
+msgstr "159.71 MiB"
 
 msgid "173.29 MiB"
-msgstr ""
+msgstr "173.29 MiB"
 
 msgid "1900 MiB"
 msgstr ""
 
 msgid "2 GiB"
-msgstr ""
+msgstr "2 GiB"
 
 msgid "2 GiB – 8 GiB"
-msgstr ""
+msgstr "2 GiB – 8 GiB"
 
 msgid "2. Boot the live image"
 msgstr ""
 
 msgid "256 MiB – 2 GiB"
-msgstr ""
+msgstr "256 MiB – 2 GiB"
 
 msgid "289.78 MiB"
-msgstr ""
+msgstr "289.78 MiB"
 
 msgid "3. Get online"
 msgstr ""
 
 msgid "300.30 MiB"
-msgstr ""
+msgstr "300.30 MiB"
 
 msgid "31.22 MiB"
-msgstr ""
+msgstr "31.22 MiB"
 
 msgid "31.34 MiB"
-msgstr ""
+msgstr "31.34 MiB"
 
 msgid "34.77 MiB"
-msgstr ""
+msgstr "34.77 MiB"
 
 msgid "34.78 MiB"
-msgstr ""
+msgstr "34.78 MiB"
 
 msgid "4. Explore the live session"
 msgstr ""
@@ -4331,7 +4349,7 @@ msgid "5. Install when you are ready"
 msgstr ""
 
 msgid "512 MiB"
-msgstr ""
+msgstr "512 MiB"
 
 msgid ""
 "512 MiB of\n"
@@ -4348,25 +4366,25 @@ msgid "5120 MiB uncompressed"
 msgstr ""
 
 msgid "54.29 s"
-msgstr ""
+msgstr "54.29 s"
 
 msgid "6.05 MiB"
-msgstr ""
+msgstr "6.05 MiB"
 
 msgid "6.29 MiB"
-msgstr ""
+msgstr "6.29 MiB"
 
 msgid "6144 MiB uncompressed"
 msgstr ""
 
 msgid "64 MiB – 1 GiB"
-msgstr ""
+msgstr "64 MiB – 1 GiB"
 
 msgid "942.00 MiB"
-msgstr ""
+msgstr "942.00 MiB"
 
 msgid "945.00 MiB"
-msgstr ""
+msgstr "945.00 MiB"
 
 msgid "A "
 msgstr ""
@@ -5219,6 +5237,8 @@ msgid ""
 "development\n"
 "signing key"
 msgstr ""
+"кључ за развој\n"
+"потписивање"
 
 msgid "Development and pre-release images are signed with an "
 msgstr ""
@@ -5469,7 +5489,7 @@ msgid "F2FS"
 msgstr "F2FS"
 
 msgid "f2fs (lz4)"
-msgstr ""
+msgstr "ф2фс (лз4)"
 
 msgid ""
 "f2fs is used deliberately for SD-card wear levelling. The root is grown offline in the\n"
@@ -5670,7 +5690,7 @@ msgid "GNOME 3.38.0 source archive"
 msgstr ""
 
 msgid "GNOME Disks"
-msgstr ""
+msgstr "GNOME Disks"
 
 msgid "GPL-3.0-only"
 msgstr "GPL-3.0-only"
@@ -5912,7 +5932,7 @@ msgid "Include a PReP boot partition."
 msgstr ""
 
 msgid "Initramfs"
-msgstr ""
+msgstr "Initramfs"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Input"
@@ -6188,7 +6208,7 @@ msgid "LZ4 on "
 msgstr ""
 
 msgid "m"
-msgstr ""
+msgstr "м"
 
 msgid "Machines and boards"
 msgstr ""
@@ -6269,7 +6289,7 @@ msgid "Mute"
 msgstr ""
 
 msgid "n"
-msgstr ""
+msgstr "н"
 
 msgid "Naming"
 msgstr ""
@@ -6506,7 +6526,7 @@ msgid "opt-in"
 msgstr ""
 
 msgid "Orange Pi RV2, Orange Pi R2S, BananaPi-F3"
-msgstr ""
+msgstr "Orange Pi RV2, Orange Pi R2S, BananaPi-F3"
 
 msgid "Orange Pi's current RV2 vendor recipe, carrying "
 msgstr ""
@@ -7131,6 +7151,8 @@ msgid ""
 "Select and review an Alpine stable release and aports commit. Obtain each architecture's\n"
 "official minirootfs and verify its published signatures and hashes."
 msgstr ""
+"Изабери и прегледај алпинску стабилну верзију и комит за апорте. Добиј званични минирутфс за сваку архитектуру\n"
+" и провери његове објављене потписе и хешеве."
 
 msgid "Select language"
 msgstr "Изаберите језик"
@@ -8952,7 +8974,7 @@ msgid "zswap"
 msgstr "zswap"
 
 msgid "zswap "
-msgstr ""
+msgstr "zswap "
 
 msgid "F3"
 msgstr "F3"
@@ -9027,7 +9049,7 @@ msgid "\nto show two tabs side by side or separate them. "
 msgstr ""
 
 msgid " (HardInfo2),\n"
-msgstr ""
+msgstr " (HardInfo2),\n"
 
 msgid " adds or removes the current folder's sidebar bookmark."
 msgstr ""
@@ -9966,7 +9988,7 @@ msgid "Get the ISO for your machine and its "
 msgstr ""
 
 msgid "GNOME Papers"
-msgstr ""
+msgstr "GNOME Papers"
 
 msgid "GNOME Text Editor"
 msgstr ""
@@ -10726,6 +10748,8 @@ msgstr ""
 
 msgid "On a\nserial console, use "
 msgstr ""
+"На серијској конзоли\n"
+", користи "
 
 msgid "Restart now"
 msgstr ""

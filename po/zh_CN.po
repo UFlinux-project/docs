@@ -12705,3 +12705,99 @@ msgstr "x86_64 的构建会产生 48 个自订 APK，其他架构各产生 43 �
 
 msgid "The live image includes the "
 msgstr "Live 镜像包含 "
+
+
+msgid "The default "
+msgstr "默认 "
+
+msgid "The shared "
+msgstr "共享的 "
+
+msgid " secret. Configure\n"
+msgstr " 秘密。配置\n"
+
+msgid ""
+". The signed index for each\n"
+"architecture is "
+msgstr ""
+"每个\n"
+"架构的已签名索引为 "
+
+msgid ". The browser retains its own key,\n"
+msgstr "浏览器保留其自身的密钥，\n"
+
+msgid ""
+" against the distribution source before\n"
+"running "
+msgstr ""
+" 在\n"
+"运行之前，针对分发源 "
+
+msgid ""
+"\n"
+"as repository variables. The origin verifies each snapshot before activating it.\n"
+"System images remain on GitHub Releases."
+msgstr ""
+"\n"
+"作为存储库变量。Origin会在激活每个快照之前对其进行验证。\n"
+"系统镜像仍保留在 GitHub Releases 上。"
+
+msgid ""
+"The server keeps three snapshots. The catalog retains three OS releases and\n"
+"the latest apps and kernels. GitHub release assets must each be smaller than 2 GiB."
+msgstr ""
+"服务器保留三个快照。目录保留三个操作系统版本以及\n"
+"最新的应用程序和内核。GitHub 发布资产每个都必须小于 2 GiB。"
+
+msgid " with this single line."
+msgstr " 仅用这一行。"
+
+msgid " workflow merges signed packages from "
+msgstr " 工作流合并已签名的包来自 "
+
+msgid ". Each project has its own "
+msgstr ". 每个项目都有其自己的 "
+
+msgid ". Old repository addresses have no redirects."
+msgstr ". 旧仓库地址没有重定向。"
+
+msgid ". Verify keys through an independent trusted channel."
+msgstr "通过独立的可信渠道验证密钥。"
+
+msgid "Check the signing keys in "
+msgstr "检查 "
+
+msgid ""
+"Configuring a UFLinux fork or the upstream repository for Actions, SFTP and "
+"signing."
+msgstr "中的签名密钥，用于配置 UFLinux 分支或上游仓库，以支持 Actions、SFTP 和签名。"
+
+msgid ""
+"OS releases require package and installation tests across all architectures.\n"
+"GitHub Actions verifies packages, signs the combined indexes and sends changes\n"
+"over SFTP. The server verifies signatures, package contents and the base snapshot\n"
+"before activating a generation. A concurrent change triggers a fresh merge.\n"
+"The OS workflow verifies the HTTPS deployment before publishing the release."
+msgstr ""
+"操作系统发布需要在所有架构上执行包测试和安装测试。\n"
+"GitHub Actions 会验证包、对合并索引进行签名，并通过 SFTP 发送变更\n"
+"。服务器会在激活某次生成之前，验证签名、包内容以及基础快照\n"
+"。并发变更会触发新的合并。\n"
+"操作系统工作流会在发布版本前验证 HTTPS 部署。"
+
+
+msgid ""
+"UFLinux publishes the same EC public key under three names so existing APK\n"
+"signatures resolve by filename. Preserve "
+msgstr ""
+"UFLinux 以三个名称发布相同的 EC 公钥，因此现有的 APK\n"
+"签名按文件名解析。保留 "
+
+msgid ""
+"UFLinux publishes applications, system packages, GPU drivers and kernels together.\n"
+"Keep the Alpine 3.25 main and community entries. On an existing 3.25 system,\n"
+"replace all previous UFLinux entries in "
+msgstr ""
+"UFLinux 将应用程序、系统软件包、GPU 驱动和内核一并发布。\n"
+"保留 Alpine 3.25 主分支和社区分支条目。在现有的 3.25 系统上，\n"
+"替换所有先前的 UFLinux 条目于 "

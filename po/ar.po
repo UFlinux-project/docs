@@ -13383,3 +13383,99 @@ msgstr "ينتج البناء 48 حزمة APK مخصصة على x86_64 و43 عل
 
 msgid "The live image includes the "
 msgstr "تتضمن الصورة الحية "
+
+
+msgid "The default "
+msgstr "الافتراضي "
+
+msgid "The shared "
+msgstr "المشترك "
+
+msgid " secret. Configure\n"
+msgstr " سري. إعداد\n"
+
+msgid ""
+" against the distribution source before\n"
+"running "
+msgstr ""
+" ضد مصدر التوزيع قبل\n"
+"التشغيل "
+
+msgid ""
+". The signed index for each\n"
+"architecture is "
+msgstr ""
+"الفهرس الموقّع لكل\n"
+"بنية هو "
+
+msgid ". The browser retains its own key,\n"
+msgstr "يحتفظ المتصفح بمفتاحه الخاص،\n"
+
+msgid ""
+"\n"
+"as repository variables. The origin verifies each snapshot before activating it.\n"
+"System images remain on GitHub Releases."
+msgstr ""
+"\n"
+"كمتغيرات مستودع. يتحقق المصدر من كل لقطة قبل تفعيلها.\n"
+"تظل صور النظام على GitHub Releases."
+
+msgid ". Verify keys through an independent trusted channel."
+msgstr ". تحقق من المفاتيح عبر قناة موثوقة مستقلة."
+
+msgid "Check the signing keys in "
+msgstr "تحقق من مفاتيح التوقيع في "
+
+msgid ""
+"Configuring a UFLinux fork or the upstream repository for Actions, SFTP and "
+"signing."
+msgstr "إعداد UFLinux فورك أو مستودع الرأس لـ Actions وSFTP والتوقيع."
+
+msgid " with this single line."
+msgstr " بهذا السطر الواحد."
+
+msgid " workflow merges signed packages from "
+msgstr " سير العمل يدمج الحزم الموقعة من "
+
+msgid ". Each project has its own "
+msgstr ". لكل مشروع خاصته "
+
+msgid ". Old repository addresses have no redirects."
+msgstr ". عناوين المستودع القديمة لا تحتوي على إعادة توجيه."
+
+msgid ""
+"UFLinux publishes the same EC public key under three names so existing APK\n"
+"signatures resolve by filename. Preserve "
+msgstr ""
+"UFLinux ينشر نفس المفتاح العام EC تحت ثلاثة أسماء، بحيث تُحل توقيعات APK\n"
+"القائمة حسب اسم الملف. حافظ على "
+
+msgid ""
+"The server keeps three snapshots. The catalog retains three OS releases and\n"
+"the latest apps and kernels. GitHub release assets must each be smaller than 2 GiB."
+msgstr ""
+"يحتفظ الخادم بثلاث لقطات. يحتفظ الكتالوج بثلاث إصدارات من نظام التشغيل و\n"
+"أحدث التطبيقات والنوى. يجب أن يكون حجم كل أصول إصدار GitHub أقل من 2 غيغابايت."
+
+msgid ""
+"UFLinux publishes applications, system packages, GPU drivers and kernels together.\n"
+"Keep the Alpine 3.25 main and community entries. On an existing 3.25 system,\n"
+"replace all previous UFLinux entries in "
+msgstr ""
+"UFLinux ينشر التطبيقات وحزم النظام وبرامج تشغيل وحدة معالجة الرسومات والنوى معًا.\n"
+" احتفظ بمدخلات Alpine 3.25 الرئيسية ومدخلات المجتمع. على نظام 3.25 موجود،\n"
+" استبدل جميع المدخلات السابقة UFLinux في "
+
+
+msgid ""
+"OS releases require package and installation tests across all architectures.\n"
+"GitHub Actions verifies packages, signs the combined indexes and sends changes\n"
+"over SFTP. The server verifies signatures, package contents and the base snapshot\n"
+"before activating a generation. A concurrent change triggers a fresh merge.\n"
+"The OS workflow verifies the HTTPS deployment before publishing the release."
+msgstr ""
+"تتطلب إصدارات نظام التشغيل اختبارات للحزم والتثبيت عبر جميع البنى.\n"
+"GitHub Actions يتحقق من الحزم، ويوقّع الفهارس المدمجة، ويرسل التغييرات\n"
+"عبر SFTP. يتحقق الخادم من التوقيعات ومحتويات الحزم ولقطة القاعدة\n"
+"قبل تفعيل جيل. يؤدي تغيير متزامن إلى دمج جديد.\n"
+"يتحقق سير عمل نظام التشغيل من نشر HTTPS قبل نشر الإصدار."

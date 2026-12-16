@@ -13349,3 +13349,99 @@ msgstr "x86_64 的建置會產生 48 個自訂 APK，其他架構各產生 43 �
 
 msgid "The live image includes the "
 msgstr "Live 影像包含 "
+
+
+msgid "The shared "
+msgstr "共享的 "
+
+msgid "The default "
+msgstr "預設值 "
+
+msgid " secret. Configure\n"
+msgstr " 機密。設定\n"
+
+msgid ""
+" against the distribution source before\n"
+"running "
+msgstr ""
+" 在\n"
+"執行前，對抗發佈來源 "
+
+msgid ""
+". The signed index for each\n"
+"architecture is "
+msgstr ""
+". 每個\n"
+"架構的簽名索引為 "
+
+msgid ". The browser retains its own key,\n"
+msgstr "瀏覽器保留其自身的金鑰，\n"
+
+msgid ""
+"\n"
+"as repository variables. The origin verifies each snapshot before activating it.\n"
+"System images remain on GitHub Releases."
+msgstr ""
+"\n"
+"作為儲存庫變數。來源會在啟用每個快照前進行驗證。\n"
+"系統映像仍保留在 GitHub Releases 上。"
+
+msgid " with this single line."
+msgstr " 以這單一行。"
+
+msgid " workflow merges signed packages from "
+msgstr " 工作流程會合併來自 "
+
+msgid ". Each project has its own "
+msgstr "的已簽署套件。每個專案都有其自己的 "
+
+msgid ". Old repository addresses have no redirects."
+msgstr "。舊儲存庫地址沒有重導向。"
+
+msgid ""
+"The server keeps three snapshots. The catalog retains three OS releases and\n"
+"the latest apps and kernels. GitHub release assets must each be smaller than 2 GiB."
+msgstr ""
+"伺服器會保留三個快照。目錄會保留三個作業系統版本以及\n"
+"最新的應用程式與核心。GitHub 發佈檔案每個都必須小於 2 GiB。"
+
+msgid ". Verify keys through an independent trusted channel."
+msgstr ". 透過獨立的可信管道驗證金鑰。"
+
+msgid "Check the signing keys in "
+msgstr "檢查 "
+
+msgid ""
+"Configuring a UFLinux fork or the upstream repository for Actions, SFTP and "
+"signing."
+msgstr "中的簽章金鑰，用於設定 UFLinux 分支或用於 Actions、SFTP 與簽章的上游儲存庫。"
+
+
+msgid ""
+"UFLinux publishes the same EC public key under three names so existing APK\n"
+"signatures resolve by filename. Preserve "
+msgstr ""
+"UFLinux 以三個名稱發布相同的 EC 公開金鑰，因此現有的 APK\n"
+"簽章會依檔案名稱解決。保留 "
+
+msgid ""
+"UFLinux publishes applications, system packages, GPU drivers and kernels together.\n"
+"Keep the Alpine 3.25 main and community entries. On an existing 3.25 system,\n"
+"replace all previous UFLinux entries in "
+msgstr ""
+"UFLinux 將應用程式、系統套件、GPU 驅動程式與核心一起發布。\n"
+"保留 Alpine 3.25 主版與社群版項目。在現有的 3.25 系統上，\n"
+"取代所有先前的 UFLinux 項目於 "
+
+msgid ""
+"OS releases require package and installation tests across all architectures.\n"
+"GitHub Actions verifies packages, signs the combined indexes and sends changes\n"
+"over SFTP. The server verifies signatures, package contents and the base snapshot\n"
+"before activating a generation. A concurrent change triggers a fresh merge.\n"
+"The OS workflow verifies the HTTPS deployment before publishing the release."
+msgstr ""
+"作業系統版本發行需要針對所有架構進行套件與安裝測試。\n"
+"GitHub Actions 會驗證套件、簽署合併索引，並透過 SFTP 傳送變更\n"
+"。伺服器會在啟動一個版本生成之前，驗證簽章、套件內容與基礎快照\n"
+"。同時發生的變更會觸發新的合併。\n"
+"作業系統工作流程會在發布版本前驗證 HTTPS 部署。"

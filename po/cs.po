@@ -547,7 +547,7 @@ msgid " + Pila with UFLinux configuration"
 msgstr " + Pila s konfigurací UFLinux"
 
 msgid " 1,370,184 B, "
-msgstr ""
+msgstr " 1 370 184 B, "
 
 msgid " 735,328 B,\n"
 msgstr " 735 328 B,\n"
@@ -561,7 +561,7 @@ msgstr ""
 "Tyto artefakty distribuovaly Ironbar jako svůj panel; aktuální strom ho nahrazuje tím, co je v repozitáři "
 
 msgid " 989,176 B, "
-msgstr ""
+msgstr " 989,176 B, "
 
 msgid ""
 " a release\n"
@@ -605,6 +605,8 @@ msgid ""
 " Actions secrets. Anything that is not an EC P-256 or P-384 key — an\n"
 "uploaded RSA pair, for example — is rejected rather than silently accepted. See\n"
 msgstr ""
+" Tajné akce. Cokoli, co není klíčem EC P-256 nebo P-384 – například nahraná "
+"RSA dvojice – je odmítnuto, místo aby bylo potichu přijato. Viz\n"
 
 msgid ""
 " Actions variable\n"
@@ -1069,6 +1071,11 @@ msgid ""
 "initramfs was inspected and all four early firmware files were present and intact, but\n"
 "that is archive-level evidence, not a board test."
 msgstr ""
+" před načtením jádra a spouštění\n"
+"může selhat, i když textová konzole funguje. Tím se odstraní známé selhání; urychlená grafická relace\n"
+"stále vyžaduje ověření hardwaru. Rekonstruovaný\n"
+"initramfs byl zkontrolován a všechny čtyři rané soubory firmwaru byly přítomny a neporušené, ale\n"
+"to je důkaz na úrovni archivu, nikoli test desky."
 
 msgid " BitTorrent client"
 msgstr " BitTorrentový klient"
@@ -1330,6 +1337,9 @@ msgid ""
 "writes with the board id — so it is inert on an ordinary installed system. When armed, it\n"
 "runs "
 msgstr ""
+" existuje — což obraz zařízení\n"
+"zapisuje s id desky — takže je neaktivní na běžném nainstalovaném systému. Po aktivaci\n"
+"běží "
 
 msgid ""
 " fallback on machines without a firmware logo; only\n"
@@ -2602,7 +2612,7 @@ msgid ""
 msgstr " hraje stejnou roli pro zswap."
 
 msgid " plus "
-msgstr ""
+msgstr " plus "
 
 msgid " plus a matching "
 msgstr " plus odpovídající "
@@ -2723,6 +2733,8 @@ msgid ""
 " records\n"
 "dependency data. The Start menu is not a separate crate: its sources live in\n"
 msgstr ""
+" zaznamenává datové závislosti. Nabídka Start není samostatný crate: její "
+"zdrojové soubory se nacházejí v\n"
 
 msgid ""
 " refreshes that view at login so a\n"
@@ -2800,7 +2812,7 @@ msgstr ""
 "nativních spojení vyžaduje podporu AVC a kodér, "
 
 msgid " restart."
-msgstr ""
+msgstr " restartovat."
 
 msgid " returns an error. "
 msgstr " vrátí chybu. "
@@ -3162,7 +3174,7 @@ msgstr ""
 "podepisuje; sestavení vyhodnotí jeden přesný tag vydání ("
 
 msgid " The "
-msgstr ""
+msgstr " The "
 
 msgid ""
 " The Adreno driver is built in as\n"
@@ -3292,6 +3304,8 @@ msgid ""
 " to match; the kernel refuses the mount option unless\n"
 "both are present in the superblock, and the build verifies that it is."
 msgstr ""
+" souladit; jádro odmítne možnost mount, pokud obě nejsou v superbloku "
+"přítomny, a build ověří, že tomu tak je."
 
 msgid " to name the whole boot drive."
 msgstr " celý zaváděcí disk."
@@ -4141,7 +4155,7 @@ msgid ", root account locked"
 msgstr ", účet root je uzamčen"
 
 msgid ", root D-Bus + polkit"
-msgstr ""
+msgstr ", kořenový D-Bus + polkit"
 
 msgid ""
 ", root is locked, and SSH\n"
@@ -4599,6 +4613,9 @@ msgid ""
 "Symbolics images. This subset has explicit upstream attribution and fits the Settings app's\n"
 "16-megapixel image limit. Dark Ivy is the login default, and "
 msgstr ""
+": Dark Ivy, Cold Warm, Endless Shapes, Road a dvě obrázky Symbolics. Tato "
+"podmnožina má výslovné přiřazení zdroje a odpovídá limitu 16 megapixelů pro "
+"obrázky v aplikaci Nastavení. Dark Ivy je výchozí při přihlašování a "
 
 msgid ""
 ": installs the target's package set into a separate chroot, configures an "
@@ -5104,6 +5121,8 @@ msgid ""
 ". The explicit type means the initramfs carries only the one\n"
 "filesystem module it needs. A target that wants F2FS cluster compression — "
 msgstr ""
+"Explicitní typ znamená, že initramfs obsahuje pouze jeden\n"
+"modul souborového systému, který potřebuje. Cíl, který chce kompresi klastrů F2FS — "
 
 msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, and\n"
@@ -5438,7 +5457,7 @@ msgid "© UFlinux contributors · Built in the open."
 msgstr "© Přispěvatelé UFlinux · Vyvíjeno otevřeně."
 
 msgid "1 MiB"
-msgstr ""
+msgstr "1 MiB"
 
 msgid "1. Download and verify"
 msgstr "1. Stáhnout a ověřit"
@@ -5459,13 +5478,13 @@ msgid "2 GiB"
 msgstr "2 GiB RAM"
 
 msgid "2 GiB – 8 GiB"
-msgstr ""
+msgstr "2 GiB – 8 GiB"
 
 msgid "2. Boot the live image"
 msgstr "2. Nabootujte live obraz"
 
 msgid "256 MiB – 2 GiB"
-msgstr ""
+msgstr "256 MiB – 2 GiB"
 
 msgid "289.78 MiB"
 msgstr "289.78 MiB"
@@ -5498,7 +5517,7 @@ msgid "5. Install when you are ready"
 msgstr "5. Instalace, až budete připraveni"
 
 msgid "512 MiB"
-msgstr ""
+msgstr "512 MiB"
 
 msgid ""
 "512 MiB of\n"
@@ -5529,7 +5548,7 @@ msgid "6144 MiB uncompressed"
 msgstr "6144 MiB nekomprimovaný"
 
 msgid "64 MiB – 1 GiB"
-msgstr ""
+msgstr "64 MiB – 1 GiB"
 
 msgid "942.00 MiB"
 msgstr "942.00 MiB"
@@ -5715,7 +5734,7 @@ msgid "Alpine"
 msgstr "alpský"
 
 msgid "Alpine "
-msgstr ""
+msgstr "Alpský "
 
 msgid "Alpine architecture"
 msgstr "Alpská architektura"
@@ -6012,7 +6031,7 @@ msgid "Bluetooth page and quick panel"
 msgstr "Stránka a rychlý panel Bluetooth"
 
 msgid "Bluetooth panel"
-msgstr ""
+msgstr "Panel Bluetooth"
 
 msgid "BlueZ"
 msgstr "BlueZ"
@@ -6756,6 +6775,9 @@ msgid ""
 "partition between them, because GRUB's BIOS core image needs somewhere to live that is not a\n"
 "filesystem:"
 msgstr ""
+"Každý obraz má GPT s ESP a kořenovou oddílovou strukturou; oba PC obrazy "
+"mezi sebe přidávají spouštěcí oddíl BIOS, protože jádrový obraz GRUBu BIOS "
+"potřebuje nějaké místo, kde může být uložen, které není souborovým systémem:"
 
 msgid "Every knob lives in "
 msgstr "Každá hodnota žije v "
@@ -6803,7 +6825,7 @@ msgid "F2FS"
 msgstr "F2FS"
 
 msgid "f2fs (lz4)"
-msgstr ""
+msgstr "f2fs (lz4)"
 
 msgid ""
 "f2fs is used deliberately for SD-card wear levelling. The root is grown offline in the\n"
@@ -7231,7 +7253,7 @@ msgid "Icons"
 msgstr "Ikony"
 
 msgid "Id"
-msgstr ""
+msgstr "ID"
 
 msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it unmodified and\n"
@@ -7274,7 +7296,7 @@ msgid "If you have the "
 msgstr ""
 
 msgid "Images are published with Zstandard level 12 compression. See\n"
-msgstr ""
+msgstr "Obrázky jsou publikovány se stlačením Zstandard na úrovni 12. Viz\n"
 
 msgid ""
 "Images ship an SPDX 2.3 inventory that validates against the official JSON schema. It\n"
@@ -7578,7 +7600,7 @@ msgid "Live image memory"
 msgstr "Spotřeba paměti živého obrazu"
 
 msgid "Live ISO"
-msgstr ""
+msgstr "Živá ISO"
 
 msgid "Live serial login"
 msgstr "Živé sériové přihlášení"
@@ -7610,7 +7632,7 @@ msgid "LZ4 on "
 msgstr "LZ4 na "
 
 msgid "m"
-msgstr ""
+msgstr "m"
 
 msgid "Machines and boards"
 msgstr "Stroje a desky"
@@ -7667,7 +7689,7 @@ msgid "Moonlight (GameStream)"
 msgstr "Moonlight (GameStream)"
 
 msgid "Moonlight streaming"
-msgstr ""
+msgstr "Pronikající měsíční svit"
 
 msgid ""
 "Moonlight uses the resolution and frame rate requested by the client within the\n"
@@ -7697,7 +7719,7 @@ msgid "Mute"
 msgstr "Ztlumit"
 
 msgid "n"
-msgstr ""
+msgstr "n"
 
 msgid "Naming"
 msgstr "Pojmenování"
@@ -7967,7 +7989,7 @@ msgid "opt-in"
 msgstr ""
 
 msgid "Orange Pi RV2, Orange Pi R2S, BananaPi-F3"
-msgstr ""
+msgstr "Orange Pi RV2, Orange Pi R2S, BananaPi-F3"
 
 msgid "Orange Pi's current RV2 vendor recipe, carrying "
 msgstr "aktuální recept dodavatele RV2 od Orange Pi, obsahující "
@@ -8553,7 +8575,7 @@ msgid "riscv64"
 msgstr "riscv64"
 
 msgid "Role"
-msgstr ""
+msgstr "Role"
 
 msgid "Rolling a package back"
 msgstr "Návrat ke starší verzi balíčku"
@@ -8842,7 +8864,7 @@ msgid "Snap the focused window to that screen edge"
 msgstr "Přichytit zaměřené okno k tomuto okraji obrazovky"
 
 msgid "Software centre"
-msgstr "Centrum softwaru"
+msgstr "Obchod s aplikacemi"
 
 msgid ""
 "Some QCS6490 boards have no firmware-provided device tree, and Alpine's "
@@ -9802,6 +9824,9 @@ msgid ""
 "partition expands to fill it on first boot: XFS online through the first-boot service, F2FS\n"
 "offline in the initramfs. See\n"
 msgstr ""
+"Nezkomprimovaný obraz má velikost 6144 MiB, takže postačí jakýkoli větší disk, SSD nebo paměťová kartu. Rozdělení root\n"
+"se rozšíří tak, aby jej zaplnilo při prvním spuštění: XFS online prostřednictvím služby pro první spuštění, F2FS\n"
+"offline v initramfs. Viz\n"
 
 msgid "The unified desktop"
 msgstr "Jednotné pracovní prostředí"
@@ -10727,7 +10752,7 @@ msgid "zram"
 msgstr "zram"
 
 msgid "zram "
-msgstr ""
+msgstr "zram "
 
 msgid "Zstandard image"
 msgstr "Zstandardní obraz"
@@ -10742,7 +10767,7 @@ msgid "zswap"
 msgstr "zswap"
 
 msgid "zswap "
-msgstr ""
+msgstr "zswap "
 
 msgid ""
 "Installed GPT disk images for PCs, Raspberry Pi, QCS6490 and SpacemiT K1 "
@@ -10942,7 +10967,7 @@ msgid "Keyboard layout"
 msgstr "Rozložení klávesnice"
 
 msgid "Open Live Shell"
-msgstr "Otevřít živý shell"
+msgstr "Otevřít terminál"
 
 msgid "Preferences"
 msgstr "Předvolby"
@@ -11095,7 +11120,7 @@ msgid "Current language"
 msgstr "Aktuální jazyk"
 
 msgid "No languages found."
-msgstr "Žádné jazyky nenalezeny."
+msgstr "Nenašli jsme žádný odpovídající jazyk."
 
 msgid "Search languages"
 msgstr "Hledat jazyky"
@@ -11186,7 +11211,7 @@ msgstr ""
 "zobrazit dvě karty vedle sebe nebo je oddělit. "
 
 msgid " (HardInfo2),\n"
-msgstr ""
+msgstr " (HardInfo2),\n"
 
 msgid " adds or removes the current folder's sidebar bookmark."
 msgstr " přidává nebo odstraňuje záložku postranního panelu aktuální složky."
@@ -11414,6 +11439,9 @@ msgstr " místo "
 
 msgid " in the\ncurrent ISO boot menu. The installer can create or use existing XFS or F2FS partitions.\nThe generic riscv64 ISO uses F2FS. Review the selected drive before confirming.\n"
 msgstr ""
+" v\n"
+"aktuálním nabídkovém menu pro spuštění ISO. Instalátor může vytvořit nebo použít existující oddíly XFS nebo F2FS.\n"
+"Generické ISO riscv64 používá F2FS. Před potvrzením si zkontrolujte vybraný disk.\n"
 
 msgid " in the context menu. Choose the output format and where to save it."
 msgstr " v kontextové nabídce. Zvolte výstupní formát a místo uložení."
@@ -11587,6 +11615,9 @@ msgstr ""
 
 msgid " shows\npreferred folders and local volumes. This guide describes the current\nUFLinux Files source. Installed versions may have a different layout."
 msgstr ""
+" zobrazuje\n"
+"preferované složky a lokální svazky. Tato příručka popisuje aktuální\n"
+"zdroj UFLinux Files. Instalované verze mohou mít odlišné uspořádání."
 
 msgid " shows available versions and download sizes. Use "
 msgstr " zobrazuje dostupné verze a velikosti ke stažení. Použijte "
@@ -12116,6 +12147,13 @@ msgstr "Úprava zvuku a napájení"
 
 msgid "After creating your account, select any combination of Office (LibreOffice),\nGraphics (GIMP and Inkscape), Development (GNOME Builder, Git and build tools), HTPC (Kodi)\nand Virtualization (Virtual Machine Manager and QEMU/KVM). Gaming adds Steam\nand Discord from Flathub on x86_64. All suites start unchecked and require\ninternet access. The other five suites use Alpine packages on every architecture.\nVirtualization enables libvirt and gives your account access to it. KVM acceleration\ndepends on the hardware and kernel."
 msgstr ""
+"Po vytvoření účtu vyberte libovolnou kombinaci Office (LibreOffice),\n"
+"Graphics (GIMP a Inkscape), Development (GNOME Builder, Git a nástroje pro sestavení), HTPC (Kodi)\n"
+"a Virtualization (Virtual Machine Manager a QEMU/KVM). Gaming přidává Steam\n"
+"a Discord z Flathubu na x86_64. Všechny sady začínají neoznačené a vyžadují\n"
+"přístup k internetu. Dalších pět sad používá balíčky Alpine na každé architektuře.\n"
+"Virtualizace povoluje libvirt a poskytuje vašemu účtu přístup k němu. Akcelerace KVM\n"
+"závisí na hardwaru a jádře."
 
 msgid "All Apps"
 msgstr "Všechny aplikace"
@@ -12936,6 +12974,13 @@ msgstr ""
 
 msgid "The live root unpacks the desktop into tmpfs, whose default capacity is 75% of\nRAM. A historical 2 GiB guest exhausted its root filesystem using the Papirus\nicon theme. Current x86_64 live tests allocate 4 GiB. The ppc64le live test uses\n8 GiB with Adwaita icons because the architecture's 64 KiB memory pages increase\nthe cost of unpacking many small files. The runner rejects boot-time\nAPK database and kernel memory failures explicitly and logs byte and inode capacity."
 msgstr ""
+"Live root rozbaluje plochu do tmpfs, jehož výchozí kapacita je 75% of RAM. "
+"Historický guest o velikosti 2 GiB vyčerpal svůj rootový souborový systém "
+"pomocí ikonového tématu Papirus. Současné x86_64 live testy přidělují 4 GiB."
+" ppc64le live test spotřebovává 8 GiB s ikonami Adwaita, protože 64 KiB "
+"paměťové stránky architektury zvyšují náklady na rozbalení mnoha malých "
+"souborů. Spouštěč výslovně odmítá selhání databáze APK a paměti jádra během "
+"spouštění a loguje kapacitu v bajtech a inodech."
 
 msgid "The mounted-target installer accepts "
 msgstr "V instalátoru pro připojené oddíly použijte "
@@ -13036,6 +13081,8 @@ msgstr "Výběr jazyka v průvodci Nastavení UFlinuxu"
 
 msgid "UFLinux Software installs, removes and updates applications and packages from\nconfigured APK repositories and Flatpak remotes."
 msgstr ""
+"Software UFLinux instaluje, odstraňuje a aktualizuje aplikace a balíčky z\n"
+"konfigurovaných repozitářů APK a vzdálených serverů Flatpak."
 
 msgid "UFLinux starts a catalogue refresh after the panel appears and the network\nis ready, if enabled in Store preferences. It reuses a successful login\nrefresh for six hours while the catalogue exists. Use "
 msgstr ""
@@ -13365,3 +13412,140 @@ msgstr "Sestavení vytváří 48 vlastních souborů APK na x86_64 a 43 na každ
 
 msgid "The live image includes the "
 msgstr "Živý obraz obsahuje balíček "
+
+
+msgid ""
+" against the distribution source before\n"
+"running "
+msgstr ""
+" proti zdroji distribuce před\n"
+"spuštěním "
+
+msgid " secret. Configure\n"
+msgstr " tajemství. Nastavit\n"
+
+msgid ""
+"\n"
+"as repository variables. The origin verifies each snapshot before activating it.\n"
+"System images remain on GitHub Releases."
+msgstr ""
+"\n"
+"jako proměnné repozitáře. Origin ověřuje každý snímek před jeho aktivací.\n"
+"Systémové obrazy zůstávají na GitHub Releases."
+
+msgid ". The browser retains its own key,\n"
+msgstr "Prohlížeč si ponechává vlastní klíč,\n"
+
+msgid " with this single line."
+msgstr " s touto jedinou řádkou."
+
+msgid " workflow merges signed packages from "
+msgstr " workflow slučuje podepsané balíčky z "
+
+msgid ". Each project has its own "
+msgstr ". Každý projekt má svůj vlastní "
+
+msgid ". Old repository addresses have no redirects."
+msgstr ". Staré adresy repozitářů nemají přesměrování."
+
+msgid ""
+". The signed index for each\n"
+"architecture is "
+msgstr ""
+". Podpisovaný index pro každou\n"
+"architekturu je "
+
+msgid "The default "
+msgstr "Výchozí "
+
+msgid "The shared "
+msgstr "Sdílený "
+
+msgid "Check the signing keys in "
+msgstr "Zkontrolujte klíče pro podpis v "
+
+msgid ""
+"Configuring a UFLinux fork or the upstream repository for Actions, SFTP and "
+"signing."
+msgstr ""
+"Konfigurace UFLinux forku nebo upstreamového repozitáře pro Actions, SFTP a "
+"podpis."
+
+msgid ". Verify keys through an independent trusted channel."
+msgstr ". Ověřte klíče prostřednictvím nezávislého důvěryhodného kanálu."
+
+msgid ""
+"The server keeps three snapshots. The catalog retains three OS releases and\n"
+"the latest apps and kernels. GitHub release assets must each be smaller than 2 GiB."
+msgstr ""
+"Server uchovává tři snímky. Katalog si ponechává tři vydání operačního systému a\n"
+"nejnovější aplikace a jádra. Každý soubor vydání na GitHubu musí být menší než 2 GiB."
+
+msgid ""
+"UFLinux publishes the same EC public key under three names so existing APK\n"
+"signatures resolve by filename. Preserve "
+msgstr ""
+"UFLinux zveřejňuje stejný veřejný klíč EC pod třemi názvy, takže stávající podpisy APK\n"
+" se řeší podle názvu souboru. Zachovat "
+
+msgid ""
+"UFLinux publishes applications, system packages, GPU drivers and kernels together.\n"
+"Keep the Alpine 3.25 main and community entries. On an existing 3.25 system,\n"
+"replace all previous UFLinux entries in "
+msgstr ""
+"UFLinux vydává aplikace, systémové balíčky, ovladače GPU a jádra společně.\n"
+"Udržujte hlavní a komunitní položky Alpine 3.25. Na existujícím systému 3.25,\n"
+"nahraďte všechny předchozí UFLinux položky v "
+
+
+msgid ""
+"OS releases require package and installation tests across all architectures.\n"
+"GitHub Actions verifies packages, signs the combined indexes and sends changes\n"
+"over SFTP. The server verifies signatures, package contents and the base snapshot\n"
+"before activating a generation. A concurrent change triggers a fresh merge.\n"
+"The OS workflow verifies the HTTPS deployment before publishing the release."
+msgstr ""
+"Vydání operačního systému vyžadují testy balíčků a instalace napříč všemi architekturami.\n"
+"GitHub Actions ověřuje balíčky, podepisuje kombinované indexy a odesílá změny\n"
+"přes SFTP. Server ověřuje podpisy, obsah balíčků a základní snímek\n"
+"před aktivací generace. Současná změna spustí nové sloučení.\n"
+"Workflow operačního systému ověřuje nasazení přes HTTPS před vydáním vydání."
+
+msgid " environment of all four projects. Compilation uses temporary keys. Back up the private key separately and keep it out of source control and off the nginx server."
+msgstr " všech čtyř projektů. Ke kompilaci se používají dočasné klíče. Soukromý klíč zálohujte samostatně a neukládejte ho do repozitáře ani na server nginx."
+
+msgid " in the protected "
+msgstr " v chráněném prostředí "
+
+msgid " indexes use Zstandard level 9."
+msgstr " indexy používají kompresi Zstandard na úrovni 9."
+
+msgid ", verify the new key and install Zstandard-enabled apk-tools using the "
+msgstr ", ověřte nový klíč a nainstalujte apk-tools s podporou Zstandard podle "
+
+msgid ". APKv3 packages and "
+msgstr ". Balíčky APKv3 a "
+
+msgid ". You can also install from a fresh image."
+msgstr ". Můžete také nainstalovat systém z nového obrazu."
+
+msgid "Before your first upgrade"
+msgstr "Před první aktualizací systému"
+
+msgid "Draft"
+msgstr "Rozpracováno"
+
+msgid "For a key rotation, rebuild the packages from source with new revisions. Preserve old snapshots offline for recovery."
+msgstr "Při výměně klíče sestavte balíčky znovu ze zdrojového kódu a zvyšte jejich revize. Starší snímky uchovejte mimo síť pro případ obnovy."
+
+msgid "migration guide"
+msgstr "průvodce přechodem"
+
+msgid "Store the same PEM pair as "
+msgstr "Stejný pár klíčů PEM uložte jako "
+
+msgid "System packages, kernels, applications and the browser share one P-384 key, "
+msgstr "Systémové balíčky, jádra, aplikace i prohlížeč používají společný klíč P-384, "
+
+msgid "Verifies development signatures and signs APKv3 packages and indexes with the P-384 key."
+msgstr "Ověřuje vývojové podpisy a podepisuje balíčky a indexy APKv3 klíčem P-384."

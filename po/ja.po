@@ -12915,3 +12915,96 @@ msgstr "ビルドで生成される独自の APK は、x86_64 では 48 個、�
 
 msgid "The live image includes the "
 msgstr "ライブイメージには "
+
+
+msgid "The shared "
+msgstr "共有された "
+
+msgid "The default "
+msgstr "デフォルト "
+
+msgid " secret. Configure\n"
+msgstr " 秘密。設定\n"
+
+msgid ". The browser retains its own key,\n"
+msgstr "ブラウザは自身の鍵を保持する、\n"
+
+msgid ""
+". The signed index for each\n"
+"architecture is "
+msgstr ""
+"各\n"
+"アーキテクチャの署名済みインデックスは "
+
+msgid ""
+"\n"
+"as repository variables. The origin verifies each snapshot before activating it.\n"
+"System images remain on GitHub Releases."
+msgstr ""
+"\n"
+"リポジトリ変数として。オリジンは各スナップショットを有効化する前に検証する。\n"
+"システムイメージはGitHub Releasesに残る。"
+
+msgid ""
+"The server keeps three snapshots. The catalog retains three OS releases and\n"
+"the latest apps and kernels. GitHub release assets must each be smaller than 2 GiB."
+msgstr ""
+"サーバーは3つのスナップショットを保持する。カタログは3つのOSリリースと\n"
+"最新のアプリおよびカーネルを保持する。GitHubリリースアセットはそれぞれ2 GiB未満でなければならない。"
+
+msgid " with this single line."
+msgstr " この1行で。"
+
+msgid " workflow merges signed packages from "
+msgstr " ワークフローは署名済みパッケージをからマージする "
+
+msgid ". Each project has its own "
+msgstr ". 各プロジェクトには独自の "
+
+msgid ". Old repository addresses have no redirects."
+msgstr ". 古いリポジトリアドレスにはリダイレクトがない。"
+
+msgid ". Verify keys through an independent trusted channel."
+msgstr ". 独立した信頼できるチャネルを通じてキーを検証する。"
+
+msgid "Check the signing keys in "
+msgstr "における署名キーを確認する "
+
+
+msgid ""
+" against the distribution source before\n"
+"running "
+msgstr ""
+" 実行\n"
+"前に配布元に対して "
+
+
+msgid ""
+"Configuring a UFLinux fork or the upstream repository for Actions, SFTP and "
+"signing."
+msgstr "Actions、SFTP、および署名用のUFLinuxフォークまたはアップストリームリポジトリを設定する。"
+
+msgid ""
+"UFLinux publishes the same EC public key under three names so existing APK\n"
+"signatures resolve by filename. Preserve "
+msgstr "UFLinuxは同一のEC公開鍵を3つの名前で公開するため、既存のAPK署名はファイル名によって解決される。保持 "
+
+msgid ""
+"UFLinux publishes applications, system packages, GPU drivers and kernels together.\n"
+"Keep the Alpine 3.25 main and community entries. On an existing 3.25 system,\n"
+"replace all previous UFLinux entries in "
+msgstr ""
+"UFLinuxはアプリケーション、システムパッケージ、GPUドライバー、カーネルを一緒に公開する。 Alpine "
+"3.25のメインおよびコミュニティエントリは維持する。 既存の3.25システム上で、における以前のすべてのUFLinuxエントリを置き換え "
+
+msgid ""
+"OS releases require package and installation tests across all architectures.\n"
+"GitHub Actions verifies packages, signs the combined indexes and sends changes\n"
+"over SFTP. The server verifies signatures, package contents and the base snapshot\n"
+"before activating a generation. A concurrent change triggers a fresh merge.\n"
+"The OS workflow verifies the HTTPS deployment before publishing the release."
+msgstr ""
+"OSリリースには、すべてのアーキテクチャにわたるパッケージテストおよびインストールテストが必要です。 GitHub "
+"Actionsはパッケージを検証し、結合インデックスに署名し、変更をSFTPで送信する。 "
+"サーバーは、ジェネレーションを有効化する前に署名、パッケージ内容、およびベーススナップショットを検証します。並行変更が発生すると、新たなマージがトリガーされます。"
+" OSワークフローは、リリースを公開する前にHTTPSデプロイメントを検証する。"

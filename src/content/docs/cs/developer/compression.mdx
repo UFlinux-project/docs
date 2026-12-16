@@ -52,9 +52,10 @@ soubory APK byly před sestavením ověřeny a podepsány novým vývojovým kl�
 | Modloop | 289.78 MiB | 300.30 MiB |
 | ISO | 945.00 MiB | 942.00 MiB |
 
-Čistá redukce ISO je 3.00 MiB: initramfs se zmenšil, modloop rostl a součet se sotva pohnul.
-Tato měření **ne** stanoví zlepšení boot-time nebo reprodukovatelnost repeat-build a jiné
-architektury mohou mít jinou velikost trade-offs.
+Obraz ISO se celkem zmenšil o 3 MiB. Menší initramfs z větší části vyvážil nárůst
+modloopu. Měření se týká velikosti obrazu. Dobu spouštění a reprodukovatelnost
+sestavení je třeba ověřit samostatně. Na jiných architekturách se výsledná velikost
+může lišit.
 
 ## Experimentální komprimovaný kořen živého systému
 

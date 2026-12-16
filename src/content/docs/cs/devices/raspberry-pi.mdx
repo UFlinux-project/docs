@@ -54,13 +54,13 @@ na [Obrazy zařízení](./index.md).
 ## Poznámky pro uživatele Raspberry Pi
 
 - Obraz vyžaduje firmware aarch64.
-- f2fs se záměrně používá pro vyrovnávání opotřebení karty SD. Kořen je pěstován offline v
-  initramfs, než je připojen, takže plná velikost je k dispozici od prvního spuštění — viz
-  [První spuštění](./index.md#co-je-při-startu-jinak).
-- Plocha očekává místní zobrazení; sériová konzole je nakonfigurována na 115200 8n1 na výchozí
-  desce UART.
-- Fyzické chování GPU, HDMI, zvuku a Wi-Fi na Pi nebylo certifikováno. Tarbally Alpine
-  board-specific Raspberry Pi zůstávají možností better-tested, pokud potřebujete zaručenou
-  hardwarovou podporu.
+- Souborový systém F2FS pomáhá rovnoměrně rozložit opotřebení karty SD. Kořenový oddíl
+  se v initramfs zvětší ještě před připojením, takže je celé místo k dispozici už při
+  [prvním spuštění](./index.md#co-je-při-startu-jinak).
+- Pracovní prostředí se zobrazuje na připojeném monitoru. Sériová konzole používá
+  výchozí rozhraní UART desky s nastavením 115200 8N1.
+- Funkčnost grafiky, HDMI, zvuku a Wi-Fi na fyzickém Raspberry Pi zatím není ověřená.
+  Pokud potřebujete spolehlivou podporu hardwaru, lépe otestovanou volbou jsou archivy
+  Alpine určené přímo pro Raspberry Pi.
 
 <UpstreamSource path="docs/device-images.md" />

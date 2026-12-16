@@ -13358,3 +13358,102 @@ msgstr ""
 
 msgid "The live image includes the "
 msgstr "Живой образ включает пакет "
+
+
+msgid "The shared "
+msgstr "Общий "
+
+msgid "The default "
+msgstr "По умолчанию "
+
+msgid " secret. Configure\n"
+msgstr " секрет. Настроить\n"
+
+msgid ". The browser retains its own key,\n"
+msgstr "Браузер сохраняет собственный ключ,\n"
+
+msgid ""
+". The signed index for each\n"
+"architecture is "
+msgstr ""
+"Подписанный индекс для каждой\n"
+"архитектуры — "
+
+msgid ""
+" against the distribution source before\n"
+"running "
+msgstr ""
+" против источника распределения перед\n"
+"запуском "
+
+msgid ""
+"\n"
+"as repository variables. The origin verifies each snapshot before activating it.\n"
+"System images remain on GitHub Releases."
+msgstr ""
+"\n"
+"как переменные репозитория. Оригин проверяет каждый снимок перед его активацией.\n"
+"Системные образы остаются в релизах GitHub."
+
+msgid ""
+"The server keeps three snapshots. The catalog retains three OS releases and\n"
+"the latest apps and kernels. GitHub release assets must each be smaller than 2 GiB."
+msgstr ""
+"Сервер хранит три снимка. Каталог содержит три версии ОС и\n"
+"последние приложения и ядра. Каждый релизный артефакт на GitHub должен быть меньше 2 ГБ."
+
+msgid ". Verify keys through an independent trusted channel."
+msgstr ". Проверьте ключи через независимый надежный канал."
+
+msgid "Check the signing keys in "
+msgstr "Проверьте ключи подписи в "
+
+msgid ""
+"Configuring a UFLinux fork or the upstream repository for Actions, SFTP and "
+"signing."
+msgstr ""
+"Настройка UFLinux форка или репозитория-источника для Actions, SFTP и "
+"подписи."
+
+msgid " with this single line."
+msgstr " с этой единственной строкой."
+
+msgid " workflow merges signed packages from "
+msgstr " рабочий процесс объединяет подписанные пакеты из "
+
+msgid ". Each project has its own "
+msgstr ". У каждого проекта есть свой "
+
+msgid ". Old repository addresses have no redirects."
+msgstr ". Старые адреса репозиториев не имеют перенаправлений."
+
+msgid ""
+"UFLinux publishes the same EC public key under three names so existing APK\n"
+"signatures resolve by filename. Preserve "
+msgstr ""
+"UFLinux публикует один и тот же открытый ключ EC под тремя именами, поэтому существующие подписи APK\n"
+" разрешаются по имени файла. Сохранить "
+
+msgid ""
+"UFLinux publishes applications, system packages, GPU drivers and kernels together.\n"
+"Keep the Alpine 3.25 main and community entries. On an existing 3.25 system,\n"
+"replace all previous UFLinux entries in "
+msgstr ""
+"UFLinux публикует приложения, системные пакеты, драйверы GPU и ядра вместе.\n"
+"Сохраните основные и сообщественные записи Alpine 3.25. На существующей системе 3.25\n"
+"замените все предыдущие UFLinux записи в "
+
+
+msgid ""
+"OS releases require package and installation tests across all architectures.\n"
+"GitHub Actions verifies packages, signs the combined indexes and sends changes\n"
+"over SFTP. The server verifies signatures, package contents and the base snapshot\n"
+"before activating a generation. A concurrent change triggers a fresh merge.\n"
+"The OS workflow verifies the HTTPS deployment before publishing the release."
+msgstr ""
+"Для выпусков ОС требуются тесты пакетов и установки на всех архитектурах. "
+"GitHub Actions проверяет пакеты, подписывает объединённые индексы и "
+"отправляет изменения по SFTP. Сервер проверяет подписи, содержимое пакетов и"
+" базовый снимок перед активацией генерации. Одновременное изменение "
+"запускает новое слияние. Пайплайн ОС проверяет HTTPS развёртывание перед "
+"публикацией релиза."

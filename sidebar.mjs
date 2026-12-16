@@ -41,7 +41,7 @@ export const sidebar = [
 			page({ label: 'UFLinux Settings', cs: 'Nastavení UFLinux', slug: 'desktop/settings' }),
 			page({ label: 'Language & Region', cs: 'Jazyk a oblast', slug: 'desktop/language-and-region' }),
 			page({ label: 'UFLinux Files', cs: 'Soubory UFLinux', slug: 'desktop/files' }),
-			page({ label: 'Software centre', cs: 'Centrum softwaru', slug: 'desktop/software' }),
+			page({ label: 'Software centre', cs: 'Obchod s aplikacemi', slug: 'desktop/software' }),
 			page({ label: 'Start menu', cs: 'Start menu', slug: 'desktop/start-menu' }),
 			page({ label: 'Appearance and themes', cs: 'Vzhled a motivy', slug: 'desktop/appearance' }),
 			page({ label: 'Remote Desktop', cs: 'Vzdálená plocha', slug: 'desktop/remote-desktop' }),

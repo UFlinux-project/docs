@@ -31,7 +31,7 @@ hlavním panelu. `Escape`, vnější kliknutí nebo opakované kliknutí na hlav
 Hlavní panel nakreslí plovoucí nabídku na monitor, který ji vlastní.
 
 ```sh
-uflinux-settings --page network        # full window on one page
+uflinux-settings --page network        # celé okno s jednou stránkou
 uflinux-settings --panel network --output DP-1
 uflinux-settings --panel bluetooth --output DP-1
 uflinux-settings --panel sound --output DP-1
@@ -146,19 +146,20 @@ TLP a háčky udev aplikují vybranou politiku.
 
 ### Fyzické tlačítko napájení
 
-Konfigurovatelné **pouze** v Nastavení → Napájení: vyberte **Vypněte**, **Pozastavit** nebo
-**Nedělejte nic** nezávisle pro AC a baterii. Změny vyžadují autorizaci správce a pozastavení
-je odmítnuto, pokud není k dispozici. Výchozí akce short-press je Vypnout. Dlouhé stisky
-Firmware-controlled zde nelze změnit.
+V **Nastavení → Napájení** můžete pro napájení ze sítě a z baterie zvlášť zvolit
+**Vypnout**, **Uspat** nebo **Nedělat nic**. Změny vyžadují ověření správce. Uspání lze
+zvolit jen tam, kde je dostupné. Krátký stisk ve výchozím nastavení počítač vypne.
+Dlouhý stisk řídí firmware.
 
-Mapování je řízeno `uflinux-acpid`, které vyvolává `/bin/busybox acpid` a přijímá pouze
-tiskové události power-key s ohraničeným, odskočeným kořenovým háčkem. Hák přečte zásady
-root-owned v `/etc/uflinux/power.json`, zkontroluje vypnutí a inhibitory spánku a požádá
-elogind, aby jednal. Elogind `HandlePowerKey=ignore` drop-in zabraňuje dvojité manipulaci;
-zásada víka zachovává výchozí hodnoty elogind. Instalace jiného démona `acpid` nebo
-power-profile je v konfliktu s tímto balíčkem.
+Služba `uflinux-acpid` spouští `/bin/busybox acpid` a zpracovává pouze stisky vypínače.
+Obslužný skript běží jako root, má omezenou dobu běhu a odfiltruje rychle opakované stisky.
+Načte pravidla ze souboru `/etc/uflinux/power.json`, který vlastní root, zkontroluje
+požadavky na blokování vypnutí a uspání a předá akci službě elogind. Nastavení
+`HandlePowerKey=ignore` zabraňuje dvojímu zpracování stisku. Pro zavření víka platí
+výchozí chování elogind. Jiná služba `acpid` nebo služba pro správu profilů napájení
+je s tímto balíčkem v konfliktu.
 
-Běžné akce pozastavení, restartování a vypnutí v nabídce Start tuto zásadu nemění.
+Volby **Uspat**, **Restartovat** a **Vypnout** v nabídce Start nastavení vypínače nemění.
 
 ### Nečinnost
 

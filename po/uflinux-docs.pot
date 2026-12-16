@@ -103,11 +103,6 @@ msgstr ""
 
 msgid ""
 "\n"
-"is the desktop's user-preference directory:"
-msgstr ""
-
-msgid ""
-"\n"
 "launches the selection. "
 msgstr ""
 
@@ -364,9 +359,6 @@ msgid ""
 "across reboots and charger changes through "
 msgstr ""
 
-msgid " — not paths, not base64 — as the "
-msgstr ""
-
 msgid ""
 " — nothing is\n"
 "written to your disk until you run the installer."
@@ -551,16 +543,7 @@ msgid ""
 "mirror of "
 msgstr ""
 
-msgid ""
-" Actions secrets. Anything that is not an EC P-256 or P-384 key — an\n"
-"uploaded RSA pair, for example — is rejected rather than silently accepted. "
-"See\n"
-msgstr ""
-
 msgid " adds or removes the current folder's sidebar bookmark."
-msgstr ""
-
-msgid " affected packages rather than merely re-signing unknown binaries."
 msgstr ""
 
 msgid ""
@@ -1128,19 +1111,6 @@ msgid ""
 "The leaf and logotype use pinned artwork."
 msgstr ""
 
-msgid " describes that digest, not the algorithm. "
-msgstr ""
-
-msgid ""
-" describes the digest rather than the algorithm. The apps repository uses a\n"
-"separate key, "
-msgstr ""
-
-msgid ""
-" describes the digest, not the\n"
-"algorithm. The apps repository is signed by a separate key, "
-msgstr ""
-
 msgid ""
 " detects\n"
 "the running firmware. Use "
@@ -1211,6 +1181,12 @@ msgid ""
 msgstr ""
 
 msgid " encoder, which needs the optional\n"
+msgstr ""
+
+msgid ""
+" environment of all four projects. Compilation uses temporary keys. Back up "
+"the private key separately and keep it out of source control and off the "
+"nginx server."
 msgstr ""
 
 msgid ""
@@ -1449,12 +1425,6 @@ msgid " freeze those repositories."
 msgstr ""
 
 msgid ""
-" from a plain public-key PEM, so an X.509 certificate is not accepted\n"
-"as a key. The EC signature is therefore carried in the SHA-256 stream, and "
-"the stream name\n"
-msgstr ""
-
-msgid ""
 " from an\n"
 "interactive live console."
 msgstr ""
@@ -1684,6 +1654,9 @@ msgid ""
 "assembled. Firmware or\n"
 msgstr ""
 
+msgid " in the protected "
+msgstr ""
+
 msgid ""
 " in the selected kernel configuration before\n"
 "proceeding."
@@ -1705,6 +1678,9 @@ msgid ""
 "Firmware-controlled long presses cannot be changed here."
 msgstr ""
 
+msgid " indexes use Zstandard level 9."
+msgstr ""
+
 msgid ""
 " input parser in a private chroot: only power-key presses invoke the\n"
 "hook; release, repeat and unrelated events are ignored. The installed VM "
@@ -1713,16 +1689,6 @@ msgid ""
 msgstr ""
 
 msgid " installed, turn on "
-msgstr ""
-
-msgid ""
-" installs and which is also\n"
-"published next to the apps index, and the kernel packages published with "
-"the kernel\n"
-"repository's own site are verified under the key name "
-msgstr ""
-
-msgid " installs on the architectures that have a UFLinux kernel flavour."
 msgstr ""
 
 msgid " installs three configuration drop-ins."
@@ -1813,11 +1779,6 @@ msgid " is the better filesystem;"
 msgstr ""
 
 msgid ""
-" is the desktop's own preference\n"
-"directory. Follow the commands in "
-msgstr ""
-
-msgid ""
 " is the normal way in:\n"
 "it turns the service on and off, and every change it makes goes through the\n"
 msgstr ""
@@ -1872,26 +1833,10 @@ msgid ""
 "Starting a disabled service is refused: enable it first."
 msgstr ""
 
-msgid ""
-" key published under the stable\n"
-"filename "
-msgstr ""
-
-msgid " key that signs the desktop packages."
-msgstr ""
-
-msgid " key, "
-msgstr ""
-
 msgid " key, so a lone "
 msgstr ""
 
 msgid " key. "
-msgstr ""
-
-msgid ""
-" key. apk v2 has no ECDSA signature: apk-tools 3.0.9\n"
-"recognises only the stream names "
 msgstr ""
 
 msgid " line at all, which relies on the DTB U-Boot passes and is "
@@ -2831,11 +2776,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-" supports this directly — it\n"
-"accepts any OpenSSL-capable private key under "
-msgstr ""
-
-msgid ""
 " swap off the devices the service created and reset the zram device, so a\n"
 "restart does not leak a device."
 msgstr ""
@@ -2846,13 +2786,6 @@ msgid ""
 msgstr ""
 
 msgid " switch does four things at once: starts "
-msgstr ""
-
-msgid ""
-" switching the signing secret. Replacing an\n"
-"already trusted key is an administrator operation; this version does not "
-"implement unattended\n"
-"key rollover or dual-signature migration."
 msgstr ""
 
 msgid " tab manages "
@@ -3558,9 +3491,6 @@ msgid ""
 "locates the ESP by a marker file and then loads "
 msgstr ""
 
-msgid ", add:"
-msgstr ""
-
 msgid ", adds your account to the "
 msgstr ""
 
@@ -3601,11 +3531,6 @@ msgid ", and its packaged configuration is\n"
 msgstr ""
 
 msgid ""
-", and keep\n"
-"the directory and private key owner-restricted and out of Git."
-msgstr ""
-
-msgid ""
 ", and no UEFI signature is\n"
 "enrolled. APK and modloop signatures are separate mechanisms and are "
 "unaffected."
@@ -3625,11 +3550,6 @@ msgid ", and press "
 msgstr ""
 
 msgid ", and regenerate the BOLT profiles."
-msgstr ""
-
-msgid ""
-", and selects a trusted\n"
-"key by its "
 msgstr ""
 
 msgid ""
@@ -3931,11 +3851,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-", separate from\n"
-"the "
-msgstr ""
-
-msgid ""
 ", since those architectures have no\n"
 "UFLinux flavour for a generic image — see\n"
 msgstr ""
@@ -4088,7 +4003,7 @@ msgid ""
 "library is additionally rewritten with "
 msgstr ""
 
-msgid ", which\n"
+msgid ", verify the new key and install Zstandard-enabled apk-tools using the "
 msgstr ""
 
 msgid ""
@@ -4099,9 +4014,6 @@ msgstr ""
 msgid ""
 ", which\n"
 "the generic "
-msgstr ""
-
-msgid ", which "
 msgstr ""
 
 msgid ", which invokes "
@@ -4197,13 +4109,6 @@ msgstr ""
 msgid ""
 "; service\n"
 "dependencies still determine ordering. Set "
-msgstr ""
-
-msgid ""
-"; that directory contains development keys and temporarily contains the\n"
-"release key during signing. Published metadata includes only public keys "
-"and key paths, never\n"
-"private PEM contents."
 msgstr ""
 
 msgid ""
@@ -4455,16 +4360,7 @@ msgstr ""
 msgid ". Alpine's desktop packages largely live in "
 msgstr ""
 
-msgid ""
-". apk v2 has\n"
-"no ECDSA signature stream, so the signature is carried in the SHA-256 "
-"stream and the stream\n"
-"name "
-msgstr ""
-
-msgid ""
-". apk v2 has no ECDSA signature stream, so the signature travels\n"
-"in the SHA-256 stream and the stream name "
+msgid ". APKv3 packages and "
 msgstr ""
 
 msgid ""
@@ -4525,11 +4421,6 @@ msgid ""
 "comparisons cover unsigned\n"
 "APK control and data payloads, not byte-identical whole ISOs or signing "
 "streams."
-msgstr ""
-
-msgid ""
-". If you\n"
-"maintain your own fork, see "
 msgstr ""
 
 msgid ""
@@ -4746,9 +4637,6 @@ msgid ""
 "configuration or a different bootloader lacks that setting."
 msgstr ""
 
-msgid ". The browser retains its own key,\n"
-msgstr ""
-
 msgid ""
 ". The bundled artwork keeps its own\n"
 "terms. The SVG has an attribution in the installed artwork notice and the "
@@ -4907,7 +4795,7 @@ msgstr ""
 msgid ". Use "
 msgstr ""
 
-msgid ". Verify keys through an independent trusted channel."
+msgid ". You can also install from a fresh image."
 msgstr ""
 
 msgid ""
@@ -5264,9 +5152,6 @@ msgstr ""
 msgid "Add printer…"
 msgstr ""
 
-msgid "Add the "
-msgstr ""
-
 msgid ""
 "Add the UFLinux host in Moonlight. Enter the PIN shown by Moonlight on the\n"
 "corresponding pairing request in Settings. For the Moonlight Qt command\n"
@@ -5534,18 +5419,6 @@ msgid "Back to the page"
 msgstr ""
 
 msgid ""
-"Back up the private key before publishing a release. Do not commit it or "
-"paste it into\n"
-"issues, logs or chat."
-msgstr ""
-
-msgid ""
-"Back up the release private key securely outside both Git and Actions "
-"caches. Never commit it\n"
-"or upload "
-msgstr ""
-
-msgid ""
 "Background components are budgeted at ≤16 MiB PSS, the full Settings UI at "
 "≤80 MiB, and\n"
 "the flyout at ≤64 MiB. See "
@@ -5564,9 +5437,6 @@ msgid "Balanced"
 msgstr ""
 
 msgid "BBRv3 as the default congestion control"
-msgstr ""
-
-msgid "before"
 msgstr ""
 
 msgid ""
@@ -5590,6 +5460,9 @@ msgid ""
 msgstr ""
 
 msgid "Before you change the distribution"
+msgstr ""
+
+msgid "Before your first upgrade"
 msgstr ""
 
 msgid ""
@@ -5701,14 +5574,6 @@ msgid "both "
 msgstr ""
 
 msgid "Both images ship "
-msgstr ""
-
-msgid ""
-"Both must hold the EC key above; a previously uploaded RSA pair is rejected "
-"by the build\n"
-"rather than silently accepted. apk v2 has no ECDSA signature type, so the "
-"key is carried in\n"
-"the SHA-256 signature stream — see "
 msgstr ""
 
 msgid ""
@@ -5940,9 +5805,6 @@ msgid ""
 "Compilation is interrupted before the six-hour job limit so caches can be "
 "saved. Emulated\n"
 "cold builds are slow, and "
-msgstr ""
-
-msgid "Complete PEM contents of "
 msgstr ""
 
 msgid "Completed setup with the Get Started button"
@@ -6370,6 +6232,9 @@ msgstr ""
 msgid "Downloads and verification"
 msgstr ""
 
+msgid "Draft"
+msgstr ""
+
 msgid ""
 "Drag a resizable window toward the indicator at the top centre of a "
 "display.\n"
@@ -6405,9 +6270,6 @@ msgid "Early-boot details specific to this board"
 msgstr ""
 
 msgid "EC NIST P-384 key and SHA-384"
-msgstr ""
-
-msgid "EC P-256 or P-384"
 msgstr ""
 
 msgid "Editing this site"
@@ -6588,9 +6450,6 @@ msgstr ""
 msgid "File Roller"
 msgstr ""
 
-msgid "filename"
-msgstr ""
-
 msgid "Files"
 msgstr ""
 
@@ -6690,15 +6549,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-"For a planned rotation, distribute the replacement public key to installed "
-"systems through an\n"
-"independently authenticated channel "
-msgstr ""
-
-msgid ""
-"For an unexpected compromise, revoke the old key through your authenticated "
-"release channel\n"
-"and "
+"For a key rotation, rebuild the packages from source with new revisions. "
+"Preserve old snapshots offline for recovery."
 msgstr ""
 
 msgid "For contributors"
@@ -6745,9 +6597,6 @@ msgstr ""
 msgid ""
 "Full-matrix runs check serial installation and reboot. aarch64 and ppc64le "
 "use XFS. riscv64 uses F2FS and checks the UEFI GRUB menu."
-msgstr ""
-
-msgid "Generating a persistent key (P-256 or P-384), in a directory of its own — "
 msgstr ""
 
 msgid "Get started"
@@ -7420,6 +7269,9 @@ msgstr ""
 msgid "Microphone mute"
 msgstr ""
 
+msgid "migration guide"
+msgstr ""
+
 msgid "mimalloc 3.7.0 with "
 msgstr ""
 
@@ -7849,9 +7701,6 @@ msgstr ""
 msgid "Overview"
 msgstr ""
 
-msgid "own"
-msgstr ""
-
 msgid "own U-Boot"
 msgstr ""
 
@@ -7868,9 +7717,6 @@ msgid "Packaged desktop defaults"
 msgstr ""
 
 msgid "Packages"
-msgstr ""
-
-msgid "Packages are signed with an EC P-256 or P-384 key published as "
 msgstr ""
 
 msgid "Packages catalog"
@@ -7928,9 +7774,6 @@ msgid "PCs booted from a flash drive or SD card"
 msgstr ""
 
 msgid "PCs with a hard drive or SSD"
-msgstr ""
-
-msgid "PEM file contents"
 msgstr ""
 
 msgid "Per-connection session host"
@@ -8051,11 +7894,6 @@ msgid "ppc64le and riscv64 have no UFLinux flavour for the generic ISO"
 msgstr ""
 
 msgid "Preferences"
-msgstr ""
-
-msgid ""
-"Prepare a persistent EC P-256 or P-384 keypair locally, outside the build "
-"workspace, in\n"
 msgstr ""
 
 msgid "Prepare and mount the partitions before running "
@@ -8189,9 +8027,6 @@ msgid ""
 "saved-layout fallback."
 msgstr ""
 
-msgid "rebuild"
-msgstr ""
-
 msgid "Receive Files"
 msgstr ""
 
@@ -8257,16 +8092,6 @@ msgid "Relationship to the ISO"
 msgstr ""
 
 msgid "release"
-msgstr ""
-
-msgid ""
-"Release keys are passed only to the signing, assembly and repository-index "
-"steps, and private\n"
-"key files are removed when those commands finish — including on failure. "
-"Builds use isolated\n"
-"development keys without release secrets, so only public keys, APKs, "
-"images, caches of public\n"
-"inputs and test records are uploaded."
 msgstr ""
 
 msgid ""
@@ -8349,17 +8174,6 @@ msgstr ""
 msgid "Resume"
 msgstr ""
 
-msgid ""
-"Retained old-generation APKs must also be verified with the old key and "
-"re-signed with the\n"
-"replacement key before being combined into the new repository. The "
-"publisher deliberately\n"
-"fails if those signatures no longer match rather than silently trusting an "
-"old snapshot's\n"
-"bundled key, so keep the prior key and snapshot available during the "
-"migration."
-msgstr ""
-
 msgid "Retention and limits"
 msgstr ""
 
@@ -8414,9 +8228,6 @@ msgid "Root fs"
 msgstr ""
 
 msgid "Root installs recipe dependencies with "
-msgstr ""
-
-msgid "Rotating a key"
 msgstr ""
 
 msgid "Run "
@@ -8498,9 +8309,6 @@ msgstr ""
 msgid ""
 "Search takes focus when the menu opens. Arrow keys move through the results "
 "and "
-msgstr ""
-
-msgid "Secret"
 msgstr ""
 
 msgid "Secure Boot"
@@ -8628,9 +8436,6 @@ msgid "Settings → Screen capture"
 msgstr ""
 
 msgid "Settings → Screen Capture"
-msgstr ""
-
-msgid "Settings → Secrets and variables → Actions"
 msgstr ""
 
 msgid "Settings → Window Tiling"
@@ -8879,6 +8684,9 @@ msgstr ""
 msgid "Store → Discover"
 msgstr ""
 
+msgid "Store the same PEM pair as "
+msgstr ""
+
 msgid "Stripped executables: "
 msgstr ""
 
@@ -8916,6 +8724,9 @@ msgid "Switch workspace"
 msgstr ""
 
 msgid "System Information"
+msgstr ""
+
+msgid "System packages, kernels, applications and the browser share one P-384 key, "
 msgstr ""
 
 msgid "System tools and components"
@@ -9393,9 +9204,6 @@ msgid ""
 "The kernel is not compiled here. The first step of a run resolves the "
 "newest release of the\n"
 "kernel repository and exports that tag as "
-msgstr ""
-
-msgid "The kernel repository is signed with its "
 msgstr ""
 
 msgid "the layout, and every size"
@@ -10100,11 +9908,6 @@ msgid ""
 "replace all previous UFLinux entries in "
 msgstr ""
 
-msgid ""
-"UFLinux publishes the same EC public key under three names so existing APK\n"
-"signatures resolve by filename. Preserve "
-msgstr ""
-
 msgid "UFLinux Screen Capture"
 msgstr ""
 
@@ -10142,12 +9945,6 @@ msgid "UFLinux ships a remote desktop server, "
 msgstr ""
 
 msgid "UFLinux ships its own musl build as the "
-msgstr ""
-
-msgid "UFLinux signs packages with an "
-msgstr ""
-
-msgid "UFLinux signs with an "
 msgstr ""
 
 msgid "UFLinux Software"
@@ -10276,12 +10073,6 @@ msgid "Use the Network icon on the taskbar to open connection controls."
 msgstr ""
 
 msgid ""
-"Use the published release key to verify public updates. A key supplied only "
-"with a specific image is unsuitable for verifying updates from the public "
-"repositories."
-msgstr ""
-
-msgid ""
 "Use the same entry point, and repeat independently for each origin on the "
 "target architecture:"
 msgstr ""
@@ -10329,8 +10120,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-"Verifies incoming development signatures, replaces only the APK v2 "
-"signature stream, signs indexes, and verifies the results."
+"Verifies development signatures and signs APKv3 packages and indexes with "
+"the P-384 key."
 msgstr ""
 
 msgid "Verify the checksum sidecar first:"

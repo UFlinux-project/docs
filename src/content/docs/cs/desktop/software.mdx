@@ -1,11 +1,11 @@
 ---
-title: "Centrum softwaru"
-description: "Co Centrum softwaru ukazuje, odkud se balíčky berou, jak se vybírá zdroj a co dělá aktualizace."
+title: "Obchod s aplikacemi"
+description: "Jak v Obchodě instalovat a aktualizovat aplikace a vybírat jejich zdroje."
 ---
 
 import Screenshot from '../../../../components/Screenshot.astro';
 
-Centrum softwaru instaluje, odebírá a aktualizuje aplikace a balíčky z
+Aplikace **Obchod** instaluje, odebírá a aktualizuje aplikace a balíčky z
 nastavených repozitářů APK a zdrojů Flatpak.
 
 Procházejte [webový obchod](https://store.uflinux.org/cs/) nebo si prohlédněte vydané APK v [katalogu balíčků](https://pkgs.uflinux.org/cs/).
@@ -31,7 +31,7 @@ Chcete-li aplikaci odebrat, otevřete ji ze seznamu nainstalovaných aplikací
 a vyberte kopii k odebrání. Balíček APK a Flatpak téže aplikace mohou být
 uvedeny samostatně.
 
-[Prozkoumat Centrum softwaru UFLinux](https://uflinux.org/cs/apps/software/)
+[Prohlédnout si aplikaci Obchod](https://uflinux.org/cs/apps/software/)
 
 ## Jedna aplikace, čtyři místa
 
@@ -47,9 +47,8 @@ Rozhoduje pořadí zdrojů:
 3. **Alpine `main` a `community`** — distribuce pod tím.
 4. **Flathub** a pak **FlatPark** — izolované aplikace, v tomto pořadí.
 
-Cokoliv přidáte sami, se řadí za tyto zdroje, apk repozitáře před flatpak remote.
-Přidání vlastního repozitáře vás tedy nikdy nepředřadí ten, ze kterého byl systém
-sestaven.
+Vlastní zdroje se ve výchozím pořadí řadí za uvedené zdroje. Mezi vlastními zdroji
+mají repozitáře APK přednost před zdroji Flatpak.
 
 ### Jak zdroj změnit
 
@@ -107,5 +106,5 @@ cache, příští obnovení ji postaví znovu.
 Podrobnosti o balíčcích obecněji má stránka [Aktualizace a balíčky](../updating.md).
 
 Zdroj centra je [UFlinux-project/store](https://github.com/UFlinux-project/store) a
-recipe, která je sestavuje, je `aports/apps/uflinux-software/APKBUILD` v
+předpis pro sestavení je `aports/apps/uflinux-software/APKBUILD` v
 [UFlinux-project/apps](https://github.com/UFlinux-project/apps).

@@ -410,10 +410,10 @@ msgid " + Pila with UFLinux configuration"
 msgstr ""
 
 msgid " 1,370,184 B, "
-msgstr ""
+msgstr " 1,370,184 B, "
 
 msgid " 735,328 B,\n"
-msgstr ""
+msgstr " 735,328 B,\n"
 
 msgid ""
 " 775,912 B, Ironbar 6,703,128 B.\n"
@@ -422,7 +422,7 @@ msgid ""
 msgstr ""
 
 msgid " 989,176 B, "
-msgstr ""
+msgstr " 989,176 B, "
 
 msgid ""
 " a release\n"
@@ -550,6 +550,8 @@ msgid ""
 " and a fake sysfs: a small board with a weak CPU gets LZ4 zram only, a large board\n"
 "gets Zstandard zram plus a swapfile plus zswap, an F2FS root gets a "
 msgstr ""
+" i un sysfs fals: una placa petita amb una CPU feble només rep LZ4 zram, una placa gran\n"
+"rep Zstandard zram més un swapfile més zswap, un F2FS root rep un "
 
 msgid " and a fresh "
 msgstr ""
@@ -1314,6 +1316,8 @@ msgid ""
 " image is the most conventional of the UFLinux device images: an aarch64 system on\n"
 "the UFLinux "
 msgstr ""
+" la imatge és la més convencional de les imatges del dispositiu UFLinux: un sistema aarch64 sobre \n"
+" el UFLinux "
 
 msgid ""
 " image is UFLinux's only RISC-V device target. It is intended to be driven\n"
@@ -1682,6 +1686,8 @@ msgid ""
 " mkinitfs collects firmware by\n"
 "scanning the "
 msgstr ""
+" mkinitfs recull el firmware escanejant\n"
+"el "
 
 msgid ""
 " mkinitfs feature, which the device profile enables\n"
@@ -1968,6 +1974,9 @@ msgid ""
 "x86_64 and aarch64. The training session runs on two private virtual outputs.\n"
 "The ppc64le and riscv64 builds use ThinLTO."
 msgstr ""
+" El paquet utilitza el nivell d'optimització 3, LTO complet, PGO i LLVM BOLT en\n"
+"x86_64 i aarch64. La sessió de formació s'executa en dues sortides virtuals privades.\n"
+"Les compilacions ppc64le i riscv64 utilitzen ThinLTO."
 
 msgid ""
 " package version and the distribution default version. Bump the\n"
@@ -2335,6 +2344,11 @@ msgid ""
 "Settings, flyout, GTK authentication, TLP and ACPI tests passed at 512 MiB with one display, no\n"
 "swap and no OOM. Network hwsim fixtures were not repeated."
 msgstr ""
+" shell. La imatge x86_64 va superar\n"
+" tant el boot en viu BIOS com UEFI, el muntatge signed-modloop, la validació Ironbar\n"
+", l'instal·lació d'XFS i el reinici, i la preservació d'una partició no relacionada. Instal·lat\n"
+"Configuracions, flyout, autenticació GTK, proves TLP i ACPI superades amb 512 MiB amb un sol monitor, sense\n"
+"swap i sense OOM. Les fixacions de hwsim de xarxa no es van repetir."
 
 msgid " ships the bundled copy) and updating the pins in the "
 msgstr ""
@@ -3675,6 +3689,12 @@ msgid ""
 "otherwise the main package is published but never installed and the release is refused.\n"
 "Original APK licence annotations are retained in "
 msgstr ""
+": aquests APKs es construeixen, signen i publiquen perquè les imatges de disc del dispositiu puguin\n"
+"instal·lar-los des del repositori de llançaments, però el sistema en viu mai no els descarrega, de manera que\n"
+"requerir-los a l'ISO bloquejaria cada llançament. Un subpaquet separat sota un sufix personalitzat\n"
+"no obté cap dependència automàtica del seu paquet principal, per tant una recepta d'aquest tipus ha de declarar-ne una —\n"
+"sinó el paquet principal es publica però mai no s'instal·la i el llançament es rebutja.\n"
+"Les anotacions originals de la llicència de l'APK es conserven en "
 
 msgid ""
 ".\n"
@@ -4271,7 +4291,7 @@ msgid "© UFlinux contributors · Built in the open."
 msgstr ""
 
 msgid "1 MiB"
-msgstr ""
+msgstr "1 MiB"
 
 msgid "1. Download and verify"
 msgstr ""
@@ -4280,46 +4300,46 @@ msgid "1050624, or 1052672 on the PC images"
 msgstr ""
 
 msgid "159.71 MiB"
-msgstr ""
+msgstr "159.71 MiB"
 
 msgid "173.29 MiB"
-msgstr ""
+msgstr "173.29 MiB"
 
 msgid "1900 MiB"
 msgstr ""
 
 msgid "2 GiB"
-msgstr ""
+msgstr "2 GiB"
 
 msgid "2 GiB – 8 GiB"
-msgstr ""
+msgstr "2 GiB – 8 GiB"
 
 msgid "2. Boot the live image"
 msgstr ""
 
 msgid "256 MiB – 2 GiB"
-msgstr ""
+msgstr "256 MiB – 2 GiB"
 
 msgid "289.78 MiB"
-msgstr ""
+msgstr "289.78 MiB"
 
 msgid "3. Get online"
 msgstr ""
 
 msgid "300.30 MiB"
-msgstr ""
+msgstr "300.30 MiB"
 
 msgid "31.22 MiB"
-msgstr ""
+msgstr "31.22 MiB"
 
 msgid "31.34 MiB"
-msgstr ""
+msgstr "31.34 MiB"
 
 msgid "34.77 MiB"
-msgstr ""
+msgstr "34.77 MiB"
 
 msgid "34.78 MiB"
-msgstr ""
+msgstr "34.78 MiB"
 
 msgid "4. Explore the live session"
 msgstr ""
@@ -4331,7 +4351,7 @@ msgid "5. Install when you are ready"
 msgstr ""
 
 msgid "512 MiB"
-msgstr ""
+msgstr "512 MiB"
 
 msgid ""
 "512 MiB of\n"
@@ -4348,25 +4368,25 @@ msgid "5120 MiB uncompressed"
 msgstr ""
 
 msgid "54.29 s"
-msgstr ""
+msgstr "54.29 s"
 
 msgid "6.05 MiB"
-msgstr ""
+msgstr "6.05 MiB"
 
 msgid "6.29 MiB"
-msgstr ""
+msgstr "6.29 MiB"
 
 msgid "6144 MiB uncompressed"
 msgstr ""
 
 msgid "64 MiB – 1 GiB"
-msgstr ""
+msgstr "64 MiB – 1 GiB"
 
 msgid "942.00 MiB"
-msgstr ""
+msgstr "942.00 MiB"
 
 msgid "945.00 MiB"
-msgstr ""
+msgstr "945.00 MiB"
 
 msgid "A "
 msgstr ""
@@ -4427,6 +4447,10 @@ msgid ""
 "desktop is torn down rather than left running — reconnecting starts a fresh session. A client\n"
 "silent for "
 msgstr ""
+"Una sessió és un escritori real: el compositor, el bus de sessió i tot allò que hi ha en l'conjunt normal\n"
+"d'autoinici. Una sessió inactiva atura completament l'encodificació, i quan el client es desconecta l'\n"
+"escritori es desmunta en lloc de deixar-lo corrent — la reconexió inicia una sessió nova. Un client\n"
+"silenciós per "
 
 msgid "A small system. Room for your ideas."
 msgstr ""
@@ -5469,7 +5493,7 @@ msgid "F2FS"
 msgstr "F2FS"
 
 msgid "f2fs (lz4)"
-msgstr ""
+msgstr "f2fs (lz4)"
 
 msgid ""
 "f2fs is used deliberately for SD-card wear levelling. The root is grown offline in the\n"
@@ -5606,6 +5630,8 @@ msgid ""
 "Format, folder, clipboard, flash, cursor capture, delay, recording target, quality preset,\n"
 "audio source and frame rate are all configured in\n"
 msgstr ""
+"El format, la carpeta, l'aliçat, el flaix, la captura del cursor, el retard, el destí d'enregistrament, la preselecció de qualitat, \n"
+"la font d'àudio i la taxa de fotogrames estan tots configurats en\n"
 
 msgid "Formula"
 msgstr ""
@@ -5670,7 +5696,7 @@ msgid "GNOME 3.38.0 source archive"
 msgstr ""
 
 msgid "GNOME Disks"
-msgstr ""
+msgstr "GNOME Disks"
 
 msgid "GPL-3.0-only"
 msgstr "GPL-3.0-only"
@@ -5911,7 +5937,7 @@ msgid "Include a PReP boot partition."
 msgstr ""
 
 msgid "Initramfs"
-msgstr ""
+msgstr "Initramfs"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Input"
@@ -6248,6 +6274,9 @@ msgid ""
 "server's limits. You can change them before reconnecting. The session count\n"
 "limit covers Moonlight, RDP and the browser client."
 msgstr ""
+"Moonlight utilitza la resolució i la taxa d'imatges sol·licitades pel client dins dels límits del\n"
+"servei. Podeu canviar-les abans de reconnectar-vos. El límit del nombre de sessions\n"
+"inclou Moonlight, RDP i el client del navegador."
 
 msgid "More about packages in general on the "
 msgstr ""
@@ -6505,7 +6534,7 @@ msgid "opt-in"
 msgstr ""
 
 msgid "Orange Pi RV2, Orange Pi R2S, BananaPi-F3"
-msgstr ""
+msgstr "Orange Pi RV2, Orange Pi R2S, BananaPi-F3"
 
 msgid "Orange Pi's current RV2 vendor recipe, carrying "
 msgstr ""
@@ -6863,7 +6892,7 @@ msgid ""
 msgstr ""
 
 msgid "Real "
-msgstr ""
+msgstr "Reial "
 
 msgid ""
 "Real headless Pila output management: test and apply, exact modes, last-display rejection,\n"
@@ -8951,7 +8980,7 @@ msgid "zswap"
 msgstr "zswap"
 
 msgid "zswap "
-msgstr ""
+msgstr "zswap "
 
 msgid "F3"
 msgstr "F3"
@@ -9026,7 +9055,7 @@ msgid "\nto show two tabs side by side or separate them. "
 msgstr ""
 
 msgid " (HardInfo2),\n"
-msgstr ""
+msgstr " (HardInfo2),\n"
 
 msgid " adds or removes the current folder's sidebar bookmark."
 msgstr ""
@@ -9243,6 +9272,9 @@ msgstr ""
 
 msgid " lists the published assets it\nhas release metadata for. The v0.3.0 images use labwc and Alpine's Firefox ESR.\nThe "
 msgstr ""
+" lista els actius publicats per a els quals\n"
+"té metadades de lliurament. Les imatges v0.3.0 utilitzen labwc i el Firefox ESR d'Alpine.\n"
+"El "
 
 msgid " mail from the apps repository"
 msgstr ""
@@ -9965,7 +9997,7 @@ msgid "Get the ISO for your machine and its "
 msgstr ""
 
 msgid "GNOME Papers"
-msgstr ""
+msgstr "GNOME Papers"
 
 msgid "GNOME Text Editor"
 msgstr ""
@@ -10548,6 +10580,8 @@ msgstr ""
 
 msgid "UFLinux Software installs, removes and updates applications and packages from\nconfigured APK repositories and Flatpak remotes."
 msgstr ""
+"UFLinux El programari instala, elimina i actualitza aplicacions i paquets procedents de repositoris APK \n"
+"configurats i de remots Flatpak."
 
 msgid "UFLinux Software showing the Discover page and application categories"
 msgstr ""
