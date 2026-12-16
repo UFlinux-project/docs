@@ -19,11 +19,11 @@ nebo napsána pro konkrétní úlohu. Nemá žádné závislosti GNOME nebo KDE.
 | Panel / hlavní panel | `uflinux-desktop`, rezidentní proces GTK4 napsaný pro UFLinux |
 | Nabídka Start | stejný proces `uflinux-desktop` |
 | Nastavení UI | `uflinux-settings`, GTK4 a libadwaita |
-| Služba relace | `uflinux-settingsd`, bezhlavý GLib/GIO |
+| Nastavení relace | Služba `org.uflinux.Settings1` v procesu hlavního panelu |
 | Privilegovaný pomocník | `uflinux-settings-system`, kořen D-Bus + polkit |
 | Pozdravit | ReGreet s temným tématem adw-gtk3 |
 | Terminál | Ptyxis |
-| Správce souborů | [Soubory UFLinux](./files.md) (`uflinux-files`, z repozitáře aplikací) |
+| Správce souborů | [Soubory UFLinux](./files.md) (`uflinux-files`, z podepsaného repozitáře UFLinux) |
 | Oznámení | Mako |
 | Portály plochy | Pila zajišťuje ScreenCast, Screenshot a GlobalShortcuts. Ostatní portály zajišťuje UFLinux. |
 | Zvuk | PipeWire a WirePlumber, s `pipewire-pulse` |
@@ -33,7 +33,8 @@ nebo napsána pro konkrétní úlohu. Nemá žádné závislosti GNOME nebo KDE.
 
 Nabídka Start a hlavní panel tvoří proces `uflinux-desktop`. Nastavení a Soubory UFLinux
 používají libadwaita. Mako zobrazuje oznámení nad hodinami, které otevírají kalendář
-a centrum oznámení.
+a centrum oznámení. Nabídka Start zobrazí názvy a popisy dodávaných spouštěčů
+v jazyce rozhraní, pokud je k dispozici překlad.
 
 ## Spuštění relace
 
@@ -49,8 +50,9 @@ nastaví prostředí relace, otevře soukromou relační sběrnici D-Bus a před
 kompozitor Pila. Ten pomocí skriptu `/usr/libexec/uflinux-autostart` spustí zvukové
 služby, pomocný program pro tisk a `uflinux-desktop --supervise`, který dohlíží
 na běh prostředí a služeb relace. Nabídka Start je zkompilována, ale začíná skrytě, s již připravenými widgety,
-rozložením a katalogem aplikací, takže její otevření je rychlé. Živý obraz přihlašovací
-obrazovku přeskočí a přihlásí uživatele `live` stejným způsobem.
+rozložením a katalogem aplikací, takže její otevření je rychlé. Při spuštění
+živého ISO se nejdřív otevře [instalátor](../installing.md#grafický-instalátor).
+Volba **Vyzkoušet UFlinux** spustí relaci uživatele `live`.
 
 ## Výběr vykreslovacího modulu
 
@@ -76,14 +78,14 @@ Nainstalovaný systém dostane meta balíček `uflinux-desktop-meta` a do něj p
 - **Snímání obrazovky UFLinux** pro snímky a **gpu-screen-recorder** pro záznam videa
   na podporovaných kodérech
 - **Soubory UFLinux**, **Software UFLinux**, **Informace o systému** (HardInfo2),
-  **Mission Center** a poštovní klient **Hylki** z repozitáře aplikací
+  **Mission Center** a poštovní klient **Hylki**
 - **Textový editor GNOME**, **Amberol** a **GNOME Papers**
 - **BlueZ** pro Bluetooth a VPN démon ConnMan pro WireGuard tunely
 - zásobník **CUPS** a **SANE** pro tisk a skenování
 
-**Webový prohlížeč UFLinux** je dostupný z repozitáře aplikací pro všechny čtyři
-architektury. Vychází z Firefoxu ESR a obsahuje uBlock Origin a
-filtr podle hardwarové podpory kodeků. Obrazy v0.3.0 používaly Firefox ESR z Alpine.
+**Webový prohlížeč UFLinux** je součástí živé plochy a je dostupný z podepsaného
+repozitáře UFLinux pro všechny čtyři architektury. Vychází z Firefoxu ESR
+a obsahuje uBlock Origin a filtr podle hardwarové podpory kodeků.
 Viz [Kompatibilita obrazů](../reference/releases.md#kompatibilita-obrazů).
 
 Tisk a skenování jsou **nainstalované, ale nečinné**: `cupsd` a `avahi-daemon` nejsou v žádném
@@ -94,15 +96,14 @@ runlevelu a Dokumentový skener zůstává skrytý, dokud zásobník nezapne př
 zakázána**, takže na žádném portu nic neposlouchá, dokud ji nezapnete — viz [Vzdálená
 plocha](./remote-desktop.md).
 
-Repozitář aplikací obsahuje také doplňkové balíčky. Viz
-[Aktualizace a balíčky](../updating.md).
+Nastavení repozitáře popisuje příručka [Aktualizace a balíčky](../updating.md).
 
 ## Paměť
 
 Test nainstalovaného prostředí na x86_64 používá **512 MiB RAM, jeden displej
 a swap v zram**. Živý obraz se rozbaluje do tmpfs s výchozí kapacitou 75 % RAM.
-Pro živé médium x86_64 počítejte se 4 GiB. Test živého obrazu pro PowerPC
-používá 8 GiB a výchozím motivem ikon na této architektuře je Adwaita.
+Testy živého obrazu používají na všech čtyřech architekturách 8 GiB RAM.
+Výchozím motivem ikon na PowerPC je Adwaita.
 
 Součásti pozadí jsou rozpočteny na ≤16 MiB PSS, úplné nastavení UI na ≤80 MiB a rozbalovací
 nabídka na ≤64 MiB. Naměřená čísla viz [Ověřovací záznam](../developer/validation.md).

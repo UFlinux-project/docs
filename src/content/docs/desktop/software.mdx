@@ -33,7 +33,9 @@ separately.
 
 [Explore UFLinux Software](https://uflinux.org/apps/software/)
 
-## One application, four places
+<span id="one-application-four-places" />
+
+## How Software chooses a source
 
 Sources that offer the same AppStream component ID share one page. The
 catalogue also groups packages mapped to the same component by its alias
@@ -42,10 +44,9 @@ selection favours installed copies, then saved choices, then source order.
 
 The default is a position in an ordered list of sources:
 
-1. **UFLinux apps** — the applications this project builds and signs.
-2. **UFLinux system** — the repository the desktop itself comes from.
-3. **Alpine `main` and `community`** — the distribution underneath.
-4. **Flathub**, then **FlatPark** — sandboxed applications, in that order.
+1. **UFlinux system**, the signed APKv3 repository for UFLinux apps, system packages and kernels.
+2. **Alpine `main` and `community`**, for Alpine packages.
+3. **Flathub**, then **FlatPark**, for Flatpak apps.
 
 Anything you add yourself is placed after these, with apk repositories ahead of
 flatpak remotes, so adding a repository never quietly puts it in front of the one
@@ -76,7 +77,8 @@ to map APK packages to applications.
 UFLinux starts a catalogue refresh after the panel appears and the network
 is ready, if enabled in Store preferences. It reuses a successful login
 refresh for six hours while the catalogue exists. Use **Refresh** to
-request another check.
+request another check. In a live session, use **Refresh** to check manually.
+Automatic checks and update notifications are disabled in that session.
 
 <Screenshot name="software-updates" />
 
@@ -103,7 +105,7 @@ offline if you ask.
 | `~/.cache/uflinux-software/` | the catalogue, the search index, the downloaded indexes and the icons |
 | `~/.config/uflinux/software/` | your preferences, including the source order and per-application choices |
 | `/etc/apk/repositories` | the repositories themselves, which stay the system's |
-| `/usr/share/uflinux/software/aliases.json` | which apk package is which application, for the ones not installed yet; published by the apps repository |
+| `/usr/share/uflinux/software/aliases.json` | maps APK packages from UFLinux to applications, including apps you have yet to install |
 
 Deleting the cache directory costs one round of downloads and loses nothing else:
 it is a cache, and the store rebuilds it on the next refresh.

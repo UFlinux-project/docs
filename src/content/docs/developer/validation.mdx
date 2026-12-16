@@ -92,9 +92,10 @@ facilities fail the gate rather than silently claiming coverage.
 
 The live root unpacks the desktop into tmpfs, whose default capacity is 75% of
 RAM. A historical 2 GiB guest exhausted its root filesystem using the Papirus
-icon theme. Current x86_64 live tests allocate 4 GiB. The ppc64le live test uses
-8 GiB with Adwaita icons because the architecture's 64 KiB memory pages increase
-the cost of unpacking many small files. The runner rejects boot-time
+icon theme. Live tests allocate 8 GiB on all four architectures to unpack the
+desktop and bundled apps, including the browser. The ppc64le image uses Adwaita
+icons because its 64 KiB memory pages increase the cost of unpacking small
+files. The runner rejects boot-time
 APK database and kernel memory failures explicitly and logs byte and inode capacity.
 
 ## The unified desktop

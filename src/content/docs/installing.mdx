@@ -36,14 +36,16 @@ including setup from a serial console.
 ## Graphical installer
 
 Boot **Standard** to open the graphical installer. Choose your language and
-keyboard layout. Changing the keyboard briefly restarts the display.
+keyboard layout. The layout takes effect immediately. Test it on the regional
+settings page. If you change layouts after entering a password, enter and
+confirm the password again.
 
 - **Install UFlinux** starts installation without loading the desktop. Choose
   your regional formats, test the keyboard and select a time zone.
 - **Try UFlinux** opens the full desktop without changing your disks. Your
   language and keyboard choices follow you into this temporary session.
-  Open **Install UFlinux** from the application menu to install in a window
-  while your other apps stay open.
+  You can use the included UFlinux Web Browser or open **Install UFlinux**
+  from the application menu while your other apps stay open.
 - **OEM installation** prepares a computer for someone else to set up on first boot.
 
 <Screenshot name="installer-welcome" />
@@ -66,6 +68,10 @@ U-Boot layouts are outside the ISO installer.
 
 The base system installs from the signed media repository. After connecting,
 choose **Check again** to refresh the available software.
+
+The live media carries `uflinux-install` for graphical, text, and command-line
+installation. Preinstalled device images and systems prepared with **OEM installation**
+use `uflinux-oobe` for [first-boot setup](./first-boot.md).
 
 After creating your account, select any combination of Office (LibreOffice),
 Graphics (GIMP and Inkscape), Development (GNOME Builder, Git and build tools), HTPC (Kodi)
@@ -176,9 +182,8 @@ and is a setting in [Settings → Performance](./desktop/settings.md#performance
 The installed system receives:
 
 - a new regular user with password-authenticated `doas`, and a **locked root** account;
-- the full stable update repository list — the signed UFLinux repository, the matching
-  Alpine `main` and `community`, and UFLinux's apps repository on the architectures it
-  indexes (see [Updating](./updating.md));
+- the signed UFLinux repository for system packages, kernels and apps, plus the
+  matching Alpine `main` and `community` repositories (see [Updating](./updating.md));
 - ReGreet as the greeter, using the adw-gtk3 dark theme, starting the UFLinux desktop
   directly with no session selector;
 - an initramfs containing the graphics drivers that were active during installation, so

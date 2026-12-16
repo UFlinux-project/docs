@@ -52,9 +52,9 @@ reach the desktop. Two things to know:
 
 The live image loads its root filesystem into RAM and carries Alpine's `linux-firmware`
 collection except the Snapdragon-only `linux-firmware-qcom`, which only ships in the Arrow
-Dragon Q6A image, so it needs noticeably more memory than an installed system. Plan for at
-least 4 GiB for x86_64. The configured PowerPC live test uses 8 GiB because
-its larger memory pages increase the cost of unpacking the live filesystem.
+Dragon Q6A image, so it needs more memory than an installed system. Use
+8 GiB to match the live-image tests on all four architectures. On PowerPC,
+larger memory pages increase the cost of unpacking the live filesystem.
 
 ## 3. Get online
 
@@ -84,8 +84,11 @@ flyout, and the clock, which opens a calendar with a notification centre. The ba
 | `Print Screen` | Screenshot and recording tool |
 
 The desktop includes Files, Software, System Information, Mission Center, Ptyxis,
-and media tools. The v0.3.0 images use Firefox ESR. The current build selects
-the Firefox ESR-based UFLinux Web Browser.
+and media tools. Try the Firefox ESR-based UFLinux Web Browser from the taskbar.
+For the apps included with a particular image, check its release notes.
+The live account comes with sample photos, music and a video. Open a sample in
+Files to try thumbnails or the preview, or right-click inside a folder to
+create a document from a bundled template.
 See [Desktop overview](./desktop/overview.md) and [Keyboard shortcuts](./reference/keyboard-shortcuts.md).
 
 ## 5. Install when you are ready

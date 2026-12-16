@@ -20,11 +20,11 @@ applications and libraries. For older images, see
 | Panel / taskbar | `uflinux-desktop`, a resident GTK4 process written for UFLinux |
 | Start menu | the same `uflinux-desktop` process |
 | Settings UI | `uflinux-settings`, GTK4 and libadwaita |
-| Session settings | `uflinux-settingsd` |
+| Session settings | `org.uflinux.Settings1`, provided by the desktop shell |
 | Privileged helper | `uflinux-settings-system`, root D-Bus + polkit |
 | Greeter | ReGreet with the adw-gtk3 dark theme |
 | Terminal | Ptyxis |
-| File manager | [UFLinux Files](./files.md) (`uflinux-files`, from the apps repository) |
+| File manager | [UFLinux Files](./files.md) (`uflinux-files`, from the signed UFLinux repository) |
 | Notifications | Mako |
 | Desktop portals | Pila for ScreenCast, Screenshot and GlobalShortcuts. UFLinux supplies the other portals. |
 | Audio | PipeWire and WirePlumber, with `pipewire-pulse` |
@@ -34,7 +34,8 @@ applications and libraries. For older images, see
 
 The desktop shell hosts the panel and Start menu. Mako shows notifications above the
 clock, which opens a calendar and notification centre. Settings and UFLinux Files use
-libadwaita.
+libadwaita. Start shows the names and descriptions of bundled app launchers in the
+display language when a translation is available.
 
 ## Session start
 
@@ -51,8 +52,9 @@ session environment, opens a private D-Bus session bus and hands over to
 Pila. Pila runs `/usr/libexec/uflinux-autostart`, which starts the audio services,
 the printing helper and `uflinux-desktop --supervise`. The supervisor keeps the
 shell and its session services running. The Start menu is compiled in but starts hidden, with
-its widgets, layout and application catalog already prepared, so opening it is fast. The live
-image skips the greeter and signs the `live` user in the same way.
+its widgets, layout and application catalog already prepared, so opening it is fast.
+The [live installer](../installing.md#graphical-installer) opens first on live ISO
+boots. Choose **Try UFlinux** to start the desktop session as `live`.
 
 ## Renderer selection
 
@@ -77,14 +79,14 @@ The `uflinux-desktop-meta` package is what an installed system gets, and it pull
 - **UFLinux Screen Capture** for screenshots and **gpu-screen-recorder** for
   video recording on supported encoders
 - **UFLinux Files**, **UFLinux Software**, **System Information** (HardInfo2),
-  **Mission Center**, and **Hylki** mail from the apps repository
+  **Mission Center**, and **Hylki** mail
 - **GNOME Text Editor**, **Amberol** and **GNOME Papers**
 - **BlueZ** for Bluetooth and ConnMan's VPN daemon for WireGuard tunnels
 - the **CUPS** and **SANE** stack for printing and scanning
 
-The **UFLinux Web Browser** is available from the apps repository for all
-four architectures. It is based on Firefox ESR and includes uBlock Origin and a
-hardware codec filter. The v0.3.0 release images used Alpine's Firefox ESR.
+The **UFLinux Web Browser** is included in the live desktop and available
+from the signed UFLinux repository for all four architectures. It is based on
+Firefox ESR and includes uBlock Origin and a hardware codec filter.
 
 Printing and scanning are **installed but inert**: `cupsd` and `avahi-daemon` are in no
 runlevel and the Document Scanner stays hidden until the toggle in
@@ -93,15 +95,14 @@ runlevel and the Document Scanner stays hidden until the toggle in
 **Remote Desktop** (RDP) ships in the image too, but **disabled by default**, so nothing listens on any port until you
 turn it on — see [Remote Desktop](./remote-desktop.md).
 
-The apps repository also carries companion packages. See
-[Updates and packages](../updating.md) for the repository configuration.
+See [Updates and packages](../updating.md) for the repository configuration.
 
 ## Memory
 
 The installed x86_64 desktop test uses **512 MiB of RAM, one display, and zram
 swap**. Live images unpack into a tmpfs root whose default capacity is 75% of RAM.
-Plan for 4 GiB for x86_64 live media. The PowerPC live test uses 8 GiB and
-the image defaults to Adwaita icons.
+Live-image tests use 8 GiB of RAM on all four architectures.
+The PowerPC image defaults to Adwaita icons.
 
 Background components are budgeted at ≤16 MiB PSS, the full Settings UI at ≤80 MiB, and
 the flyout at ≤64 MiB. See [Validation record](../developer/validation.md) for measured

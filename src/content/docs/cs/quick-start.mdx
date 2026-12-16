@@ -52,9 +52,9 @@ Live relace běží celá z média a k přístupu k ploše nepotřebuje síť. D
 Live obraz načítá kořenový systém do RAM a obsahuje i sbírku `linux-firmware` od Alpine,
 jen bez Snapdragon-only `linux-firmware-qcom`, která se dodává jen v obraze pro Arrow Dragon Q6A,
 takže potřebuje výrazně více paměti než
-nainstalovaný systém. Pro x86_64 počítejte nejméně se 4 GiB. Nakonfigurovaný test
-živého obrazu na PowerPC používá 8 GiB, protože rozbalení souborového systému
-s většími paměťovými stránkami zabírá více místa.
+nainstalovaný systém. Pro živou relaci počítejte s 8 GiB, stejně jako při testech na
+všech čtyřech architekturách. Na PowerPC zabírá rozbalování souborového systému
+více paměti kvůli větším paměťovým stránkám.
 
 ## 3. Připojte se k síti
 
@@ -83,8 +83,12 @@ nastavení a hodiny, které otevírají kalendář s centrem oznámení. Základ
 | `Print Screen` | Nástroj na snímky a záznam obrazovky |
 
 Pracovní prostředí obsahuje Soubory, Software, Informace o systému, Mission Center,
-Ptyxis a multimediální nástroje. Obrazy v0.3.0 používají Firefox ESR.
-Aktuální sestavení vybírá webový prohlížeč UFLinux založený na Firefoxu ESR.
+Ptyxis a multimediální nástroje. Z hlavního panelu můžete spustit webový
+prohlížeč UFLinux založený na Firefoxu ESR. Aplikace obsažené v konkrétním
+obrazu najdete v poznámkách k jeho vydání.
+Živý účet obsahuje ukázkové fotografie, hudbu a video. Otevřete ukázku
+v aplikaci Soubory a vyzkoušejte miniatury nebo náhled. Kliknutím pravým
+tlačítkem uvnitř složky můžete vytvořit dokument z dodané šablony.
 Viz [Přehled pracovního prostředí](./desktop/overview.md) a
 [Klávesové zkratky](./reference/keyboard-shortcuts.md).
 

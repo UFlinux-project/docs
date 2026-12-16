@@ -91,9 +91,10 @@ testovací zařízení spíše selhávají, než aby si tiše nárokovali pokryt
 
 Živé prostředí se rozbaluje do tmpfs s výchozí kapacitou 75 % RAM.
 Při starším testu vyčerpal host s 2 GiB kořenový souborový systém při použití
-motivu ikon Papirus. Aktuální test živého obrazu x86_64 používá 4 GiB. Test
-ppc64le používá 8 GiB a ikony Adwaita, protože 64KiB stránky zvyšují spotřebu
-paměti při rozbalování malých souborů. Test zaznamenává volné místo i počet
+motivu ikon Papirus. Testy živých obrazů na všech čtyřech architekturách
+používají 8 GiB k rozbalení plochy a dodaných aplikací včetně prohlížeče.
+Obraz pro ppc64le používá ikony Adwaita, protože 64KiB stránky zvyšují
+spotřebu paměti při rozbalování malých souborů. Test zaznamenává volné místo i počet
 inodů a zachytává chyby databáze APK a paměti jádra.
 
 ## Jednotné pracovní prostředí

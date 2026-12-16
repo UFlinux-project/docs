@@ -33,7 +33,9 @@ uvedeny samostatně.
 
 [Prohlédnout si aplikaci Obchod](https://uflinux.org/cs/apps/software/)
 
-## Jedna aplikace, čtyři místa
+<span id="jedna-aplikace-čtyři-místa" />
+
+## Jak Obchod vybírá zdroj
 
 Zdroje se stejným identifikátorem AppStream sdílejí jednu stránku. Katalog
 také seskupuje balíčky, které tabulka aliasů přiřazuje ke stejné aplikaci.
@@ -42,10 +44,9 @@ nainstalované kopie, pak uložená volba a potom pořadí zdrojů.
 
 Rozhoduje pořadí zdrojů:
 
-1. **Aplikace UFLinux** — aplikace, které tento projekt sestavuje a podepisuje.
-2. **Systém UFLinux** — repozitář, ze kterého pochází samo pracovní prostředí.
-3. **Alpine `main` a `community`** — distribuce pod tím.
-4. **Flathub** a pak **FlatPark** — izolované aplikace, v tomto pořadí.
+1. **Systém UFLinux**, podepsaný repozitář APKv3 pro aplikace, systémové balíčky a jádra UFLinux.
+2. **Alpine `main` a `community`** pro balíčky Alpine.
+3. **Flathub** a poté **FlatPark** pro aplikace ve formátu Flatpak.
 
 Vlastní zdroje se ve výchozím pořadí řadí za uvedené zdroje. Mezi vlastními zdroji
 mají repozitáře APK přednost před zdroji Flatpak.
@@ -73,7 +74,8 @@ aplikací a tabulky, která přiřazuje balíčky APK k aplikacím.
 
 Pokud to předvolby umožňují, UFLinux po zobrazení panelu a připojení k síti
 obnoví katalog. Po úspěšném obnovení při přihlášení lze stávající katalog
-používat šest hodin. Další kontrolu můžete spustit ručně.
+používat šest hodin. V živé relaci jsou automatické kontroly a oznámení
+o aktualizacích vypnuté. Kontrolu můžete spustit ručně tlačítkem **Obnovit**.
 
 <Screenshot name="software-updates" />
 
@@ -98,7 +100,7 @@ Stažené indexy se uchovávají a katalog z nich lze znovu sestavit i bez sít�
 | `~/.cache/uflinux-software/` | katalog, vyhledávací index, stažené indexy a ikony |
 | `~/.config/uflinux/software/` | vaše předvolby, včetně pořadí zdrojů a voleb pro jednotlivé aplikace |
 | `/etc/apk/repositories` | repozitáře samotné, které zůstávají součástí systému |
-| `/usr/share/uflinux/software/aliases.json` | který apk balíček je která aplikace, pro ty ještě nenainstalované; vydává repozitář s aplikacemi |
+| `/usr/share/uflinux/software/aliases.json` | přiřazení balíčků APK z repozitáře UFLinux k aplikacím, včetně těch, které ještě nejsou nainstalované |
 
 Smazání adresáře s cache stojí jedno dotáhnutí dat a nic víc se neztratí: je to
 cache, příští obnovení ji postaví znovu.

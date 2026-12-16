@@ -89,7 +89,11 @@ The illustrated guides use 10-bit SDR AVIF screenshots from the actual desktop a
 apps. Put the full-size and 640-pixel files in public/screenshots/, record the
 native dimensions in src/screenshots.json, and add the localized descriptions to
 Screenshot.astro. When a screenshot also appears on the main website, use the same
-encoded files there. Use the packaged dark theme for new captures.
+encoded files there. Capture in a clean UFLinux session using the packaged GTK
+theme, icon and cursor sets, fonts, and wallpaper. For an isolated app capture,
+load the packaged assets and check the effective settings inside that session.
+Use Fontconfig to verify the resolved Ubuntu Nerd fonts and inspect the UFLinux
+logo, app and symbolic icons, and localized characters in both AVIF sizes.
 
 The header links to a full-page language picker. Its card data mirrors the main
 website, while the route index allows equivalent guides and anchors to stay in

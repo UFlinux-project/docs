@@ -33,14 +33,15 @@ i přes sériovou konzoli popisuje průvodce [První spuštění a nastavení sy
 ## Grafický instalátor
 
 Volba **Standard** spustí grafický instalátor. Vyberte jazyk a rozložení
-klávesnice. Při změně rozložení obrazovka na okamžik zhasne.
+klávesnice. Rozložení se použije okamžitě. Vyzkoušejte ho v nastavení oblasti.
+Pokud rozložení změníte po zadání hesla, zadejte heslo i jeho potvrzení znovu.
 
 - **Nainstalovat UFlinux** spustí průvodce bez načítání pracovní plochy.
   Zvolte místní formáty, vyzkoušejte klávesnici a nastavte časové pásmo.
 - **Vyzkoušet UFlinux** otevře celou pracovní plochu beze změn na disku.
   Do této dočasné relace se přenese zvolený jazyk i rozložení klávesnice.
-  Volbou **Nainstalovat UFlinux** v nabídce aplikací otevřete instalátor
-  v okně. Ostatní aplikace zůstanou spuštěné.
+  Můžete použít webový prohlížeč UFLinux nebo z nabídky aplikací otevřít
+  **Nainstalovat UFlinux**. Ostatní aplikace zůstanou spuštěné.
 - **Instalace OEM** připraví počítač pro někoho jiného. Nový majitel si
   systém nastaví při prvním spuštění.
 
@@ -63,6 +64,10 @@ místo pro zaváděcí oddíl a mezipaměť. DASD a rozložení U-Boot pro desky
 <Screenshot name="installer-storage" />
 
 Základní systém se vždy instaluje z podepsaného repozitáře na médiu.
+Živé médium obsahuje balíček `uflinux-install` pro grafickou a textovou
+instalaci i instalaci z příkazové řádky. Předinstalované obrazy a systémy
+připravené volbou **Instalace OEM** používají balíček `uflinux-oobe`
+pro [nastavení při prvním spuštění](./first-boot.md).
 Po připojení obnovíte nabídku softwaru volbou **Zkontrolovat znovu**.
 
 Po vytvoření účtu můžete vybrat libovolnou kombinaci sad Kancelář (LibreOffice),
@@ -175,8 +180,8 @@ s vypnutými workarounds na zranitelnosti CPU; ta politika je zapsaná v
 Nainstalovaný systém dostane:
 
 - nový běžný účet s `doas` ověřovaným heslem a **zamčeným účtem root**;
-- úplný seznam stabilních repozitářů — podepsaný repozitář UFLinux, odpovídající Alpine
-  `main` a `community` a na architekturách, které indexuje, také repozitář aplikací UFLinux
+- podepsaný repozitář UFLinux pro systémové balíčky, jádra a aplikace a odpovídající
+  repozitáře Alpine `main` a `community`
   (viz [Aktualizace](./updating.md));
 - ReGreet jako přihlašovací obrazovku s tmavým motivem adw-gtk3, která startuje prostředí
   přímo a bez výběru relace;

@@ -32,7 +32,11 @@ const descriptions = {
 	],
 	'files-context': [
 		translate('The rounded Files context menu with actions for a selected folder', 'Zaoblená místní nabídka Souborů s akcemi pro vybranou složku'),
-		translate('Right-click a folder for actions such as opening it in a new tab or pane.', 'Kliknutím pravým tlačítkem na složku zobrazíte akce včetně otevření na nové kartě nebo v druhém panelu.'),
+		translate('Right-click a folder to open it in a new tab or pane, or create a desktop shortcut.', 'Kliknutím pravým tlačítkem na složku ji můžete otevřít na nové kartě či v druhém panelu nebo vytvořit zástupce na ploše.'),
+	],
+	'files-preview': [
+		translate('UFLinux Files showing a photo in the preview pane beside its folder', 'Soubory UFLinux zobrazují fotografii v panelu náhledu vedle složky'),
+		translate('Select a file and press Space to open the preview.', 'Vyberte soubor a mezerníkem otevřete náhled.'),
 	],
 	'files-connect': [
 		translate('The Connect to Server dialog with SMB address and login fields', 'Dialog Připojit k serveru s poli pro adresu SMB a přihlášení'),
@@ -82,6 +86,10 @@ const descriptions = {
 		translate('UFlinux Setup showing the display language selector', 'Výběr jazyka v průvodci Nastavení UFlinuxu'),
 		translate('Choose the language you want to use on the desktop.', 'Vyberte jazyk, který chcete používat na ploše.'),
 	],
+	'oobe-keyboard': [
+		translate('UFLinux Setup showing the keyboard layout and a test field', 'Nastavení UFLinuxu zobrazuje rozložení klávesnice a zkušební pole'),
+		translate('Try the keys you plan to use in your password.', 'Vyzkoušejte klávesy, které chcete použít v hesle.'),
+	],
 	'oobe-network': [
 		translate('Network setup with Ethernet disconnected and the option to continue offline', 'Nastavení sítě s odpojeným ethernetem a možností pokračovat offline'),
 		translate('You can finish setup without a network connection.', 'Průvodce můžete dokončit i bez připojení k síti.'),
@@ -123,7 +131,7 @@ const base = '/screenshots/' + image;
 </figure>
 <style>
 	.doc-screenshot { margin: 1.5rem 0 2rem; }
-	.doc-screenshot a { display: block; width: fit-content; border-radius: 12px; }
+	.doc-screenshot a { display: block; width: fit-content; max-width: 100%; border-radius: 12px; }
 	.doc-screenshot img {
 		display: block;
 		max-width: 100%;
