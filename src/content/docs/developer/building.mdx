@@ -100,7 +100,7 @@ inputs.
 | --- | --- |
 | `bootstrap` | Prepares the root and toolchain. |
 | `packages` | Root installs recipe dependencies with `SUDO_APK=apk abuild -F deps`; the unprivileged builder runs plain `abuild` — dependency validation, locked Cargo fetch, frozen release build and tests, development signing. Root removes temporary dependencies afterwards, including after a failure. This avoids target setuid helpers, which cannot elevate under QEMU user emulation. |
-| `sign` | Verifies incoming development signatures, replaces only the APK v2 signature stream, signs indexes, and verifies the results. |
+| `sign` | Verifies development signatures and signs APKv3 packages and indexes with the P-384 key. |
 | `image` | Alpine `mkimage` with a custom profile, an APK cache, and a reproducible configuration overlay. See [Boot-image compression](./compression.md). |
 | `device` | With `--device`: installs the target's package set into a separate chroot, configures an installed system, regenerates the initramfs without a modloop, and writes a raw GPT image without loop devices or mounts. The assembled disk is re-read and checked for geometry, identifiers, boot files and initramfs compression before compression. |
 | `verify` | Installs the custom packages through apk, tests a headless desktop and toplevel controls against the resident desktop shell (quick-settings panels, Start menu and wallpaper drawing), checks every shipped executable's architecture and library linkage, and exercises the installer safeguards. Firmware boot and disk installation are separate VM jobs. |

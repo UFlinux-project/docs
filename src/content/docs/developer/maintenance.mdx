@@ -74,37 +74,13 @@ produce a release**.
 
 ## Signing keys
 
-Back up the release private key securely outside both Git and Actions caches. Never commit it
-or upload `.state`; that directory contains development keys and temporarily contains the
-release key during signing. Published metadata includes only public keys and key paths, never
-private PEM contents.
+System packages, kernels, applications and the browser share one P-384 key, `uflinux-2026.ec384.pub`. APKv3 packages and `Packages.adb` indexes use Zstandard level 9.
 
-UFLinux signs with an **EC P-256 or P-384** key. apk v2 has no ECDSA signature: apk-tools 3.0.9
-recognises only the stream names `RSA512`, `RSA256`, `RSA` and `DSA`, and selects a trusted
-key by its **filename** from a plain public-key PEM, so an X.509 certificate is not accepted
-as a key. The EC signature is therefore carried in the SHA-256 stream, and the stream name
-`RSA256` describes that digest, not the algorithm. `abuild-sign` supports this directly — it
-accepts any OpenSSL-capable private key under `-t RSA256`.
+Store the same PEM pair as `APK_SIGNING_PRIVATE_KEY` and `APK_SIGNING_PUBLIC_KEY` in the protected `apk-signing` environment of all four projects. Compilation uses temporary keys. Back up the private key separately and keep it out of source control and off the nginx server.
 
-UFLinux publishes the same EC public key under three names so existing APK
-signatures resolve by filename. Preserve `uflinux.ec.pub`, `uflinux3.ec384.pub`
-and `uflinux-kernel.ec.pem.pub`. The browser retains its own key,
-`uflinux-webbrowser.ec384.pub`. Verify keys through an independent trusted channel.
+**Before your first upgrade**, verify the new key and install Zstandard-enabled apk-tools using the [migration guide](https://github.com/UFlinux-project/uflinux/blob/main/docs/apkv3.md). You can also install from a fresh image.
 
-### Rotating a key
-
-For a planned rotation, distribute the replacement public key to installed systems through an
-independently authenticated channel **before** switching the signing secret. Replacing an
-already trusted key is an administrator operation; this version does not implement unattended
-key rollover or dual-signature migration.
-
-Retained old-generation APKs must also be verified with the old key and re-signed with the
-replacement key before being combined into the new repository. The publisher deliberately
-fails if those signatures no longer match rather than silently trusting an old snapshot's
-bundled key, so keep the prior key and snapshot available during the migration.
-
-For an unexpected compromise, revoke the old key through your authenticated release channel
-and **rebuild** affected packages rather than merely re-signing unknown binaries.
+For a key rotation, rebuild the packages from source with new revisions. Preserve old snapshots offline for recovery.
 
 ## Reproducibility and regression review
 

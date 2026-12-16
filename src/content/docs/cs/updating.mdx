@@ -8,6 +8,8 @@ source: docs/installing.md
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
+**Před první aktualizací** ověřte nový klíč a nainstalujte apk-tools s podporou Zstandard podle [návodu k přechodu](https://github.com/UFlinux-project/uflinux/blob/main/docs/apkv3.md). Můžete také provést novou instalaci z aktuálního obrazu.
+
 UFLinux vydává aplikace, systémové balíčky, ovladače grafických karet i jádra
 ve společném repozitáři. Ponechte položky main a community pro Alpine 3.25.
 Ve stávající instalaci pro Alpine 3.25 nahraďte všechny původní položky UFLinuxu
@@ -74,13 +76,7 @@ zamýšleným nástrojem je vrácení balíčku – nikoli obnovení snímku.
 
 ## Podepisování
 
-UFLinux podepisuje balíčky pomocí klíče **EC P-256 nebo P-384** publikovaného pod stabilním
-názvem `uflinux.ec.pub`. apk v2 nemá žádný proud podpisu ECDSA, takže podpis putuje v proudu
-SHA-256 a název streamu `RSA256` popisuje výtah, nikoli algoritmus. Úložiště aplikací je
-podepsáno samostatným klíčem `uflinux3.ec384.pub`. Pokud si udržujete vlastní vidlici, viz
-[Údržba](./developer/maintenance.md#podpisové-klíče).
-
-<UpstreamSource path="docs/installing.md" />
+Balíčky systému, jádra, aplikací i prohlížeče ověřuje jediný klíč P-384 `uflinux-2026.ec384.pub`. Balíčky APKv3 a indexy `Packages.adb` používají kompresi Zstandard na úrovni 9.
 
 ## Přechod z labwc na Pila
 

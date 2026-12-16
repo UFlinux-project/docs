@@ -27,28 +27,8 @@ System images remain on GitHub Releases.
 
 ## Signing secrets
 
-Prepare a persistent EC P-256 or P-384 keypair locally, outside the build workspace, in
-`$HOME/.config/uflinux3-signing/` — `$HOME/.config/uflinux` is the desktop's own preference
-directory. Follow the commands in [CI and publishing](./ci-and-publishing.md#keys), and keep
-the directory and private key owner-restricted and out of Git.
+System packages, kernels, applications and the browser share one P-384 key, `uflinux-2026.ec384.pub`. APKv3 packages and `Packages.adb` indexes use Zstandard level 9.
 
-In **Settings → Secrets and variables → Actions**, add:
-
-| Secret | Contents |
-| --- | --- |
-| `APK_SIGNING_PRIVATE_KEY` | Complete PEM contents of `uflinux.ec` |
-| `APK_SIGNING_PUBLIC_KEY` | Complete PEM contents of `uflinux.ec.pub` |
-
-Both must hold the EC key above; a previously uploaded RSA pair is rejected by the build
-rather than silently accepted. apk v2 has no ECDSA signature type, so the key is carried in
-the SHA-256 signature stream — see [Maintenance](./maintenance.md#signing-keys).
-
-UFLinux publishes the same EC public key under three names so existing APK
-signatures resolve by filename. Preserve `uflinux.ec.pub`, `uflinux3.ec384.pub`
-and `uflinux-kernel.ec.pem.pub`. The browser retains its own key,
-`uflinux-webbrowser.ec384.pub`. Verify keys through an independent trusted channel.
-
-Back up the private key before publishing a release. Do not commit it or paste it into
-issues, logs or chat.
+Store the same PEM pair as `APK_SIGNING_PRIVATE_KEY` and `APK_SIGNING_PUBLIC_KEY` in the protected `apk-signing` environment of all four projects. Compilation uses temporary keys. Back up the private key separately and keep it out of source control and off the nginx server.
 
 <UpstreamSource path="docs/github-setup.md" />

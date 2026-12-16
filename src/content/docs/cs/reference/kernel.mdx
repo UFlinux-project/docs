@@ -20,8 +20,7 @@ podepisuje; sestavení vyhodnotí jeden přesný tag vydání (`UFLINUX_KERNEL_T
 Kontrolní součty pocházejí z digestů assetů vydání, takže sestavení ví, co stáhlo, dřív než
 něco nainstaluje.
 
-Repozitář kernelu podepisuje **vlastní** klíč `uflinux-kernel.ec.pem.pub`, oddělený od klíče
-`uflinux.ec.pub`, který podepisuje balíčky desktopu.
+Balíčky systému, jádra, aplikací i prohlížeče ověřuje jediný klíč P-384 `uflinux-2026.ec384.pub`. Balíčky APKv3 a indexy `Packages.adb` používají kompresi Zstandard na úrovni 9.
 
 Aktualizace jádra systém získává z `v3 https://repo.uflinux.org/apk/v3.25/uflinux`. Viz
 [Aktualizace a balíčky](../updating.md).

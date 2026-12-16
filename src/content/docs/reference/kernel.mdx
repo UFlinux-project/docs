@@ -20,8 +20,7 @@ those packages, and a build resolves one exact release tag (`UFLINUX_KERNEL_TAG`
 Checksums come from the release asset digests, so a build knows what it downloaded before it
 installs anything.
 
-The kernel repository is signed with its **own** key, `uflinux-kernel.ec.pem.pub`, separate from
-the `uflinux.ec.pub` key that signs the desktop packages.
+System packages, kernels, applications and the browser share one P-384 key, `uflinux-2026.ec384.pub`. APKv3 packages and `Packages.adb` indexes use Zstandard level 9.
 
 Systems obtain kernel updates from `v3 https://repo.uflinux.org/apk/v3.25/uflinux`. See
 [Updates and packages](../updating.md).

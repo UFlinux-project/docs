@@ -8,6 +8,8 @@ source: docs/installing.md
 
 import UpstreamSource from '../../components/UpstreamSource.astro';
 
+**Before your first upgrade**, verify the new key and install Zstandard-enabled apk-tools using the [migration guide](https://github.com/UFlinux-project/uflinux/blob/main/docs/apkv3.md). You can also install from a fresh image.
+
 UFLinux publishes applications, system packages, GPU drivers and kernels together.
 Keep the Alpine 3.25 main and community entries. On an existing 3.25 system,
 replace all previous UFLinux entries in `/etc/apk/repositories` and
@@ -75,13 +77,7 @@ the intended tool — not a snapshot restore.
 
 ## Signing
 
-UFLinux signs packages with an **EC P-256 or P-384** key published under the stable
-filename `uflinux.ec.pub`. apk v2 has no ECDSA signature stream, so the signature travels
-in the SHA-256 stream and the stream name `RSA256` describes the digest, not the
-algorithm. The apps repository is signed by a separate key, `uflinux3.ec384.pub`. If you
-maintain your own fork, see [Maintenance](./developer/maintenance.md#signing-keys).
-
-<UpstreamSource path="docs/installing.md" />
+System packages, kernels, applications and the browser share one P-384 key, `uflinux-2026.ec384.pub`. APKv3 packages and `Packages.adb` indexes use Zstandard level 9.
 
 ## Moving from labwc to Pila
 

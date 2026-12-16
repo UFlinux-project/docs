@@ -84,14 +84,8 @@ v záznamech jeho sestavení.
 
 ## Podepisování
 
-Balíčky jsou podepsány klíčem EC P-256 nebo P-384 publikovaným jako `uflinux.ec.pub`. apk v2
-nemá žádný tok podpisů ECDSA, takže podpis je přenášen v toku SHA-256 a název streamu `RSA256`
-popisuje souhrn spíše než algoritmus. Úložiště aplikací používá samostatný klíč
-`uflinux3.ec384.pub`, který `uflinux-release` nainstaluje a který je také publikován vedle
-indexu aplikací, a balíčky kernelu publikované s vlastními vydáními repozitáře kernelu mají
-klíč pod názvem `uflinux-kernel.ec.pem.pub`, který `uflinux-release` nainstaluje na architekturách
-s variantou kernelu UFLinux.
+Balíčky systému, jádra, aplikací i prohlížeče ověřuje jediný klíč P-384 `uflinux-2026.ec384.pub`. Balíčky APKv3 a indexy `Packages.adb` používají kompresi Zstandard na úrovni 9.
 
-Veřejné aktualizace ověřujte zveřejněným klíčem vydání. Klíč dodaný pouze s konkrétním obrazem není vhodný k ověření aktualizací z veřejných repozitářů.
+**Před první aktualizací** ověřte nový klíč a nainstalujte apk-tools s podporou Zstandard podle [návodu k přechodu](https://github.com/UFlinux-project/uflinux/blob/main/docs/apkv3.md). Můžete také provést novou instalaci z aktuálního obrazu.
 
 <UpstreamSource path="README.md" />

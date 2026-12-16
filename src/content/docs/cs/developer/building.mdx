@@ -98,7 +98,7 @@ sestavení.
 | --- | --- |
 | `bootstrap` | Připraví kořenový a toolchain. |
 | `packages` | Root nainstaluje závislosti receptur pomocí `SUDO_APK=apk abuild -F deps`; neprivilegovaný builder spouští prostý `abuild` – ověření závislostí, uzamčené načítání nákladu, sestavení a testy zmrazeného vydání, podepisování vývoje. Root poté odstraní dočasné závislosti, a to i po selhání. Tím se vyhnete cílovým pomocníkům setuid, kteří se nemohou povýšit pod uživatelskou emulací QEMU. |
-| `sign` | Ověřuje příchozí vývojové signatury, nahrazuje pouze tok signatur APK v2, podepisuje indexy a ověřuje výsledky. |
+| `sign` | Ověří vývojové podpisy a podepíše balíčky APKv3 i indexy klíčem P-384. |
 | `image` | Alpine `mkimage` s vlastním profilem, mezipamětí APK a reprodukovatelným konfiguračním překryvem. Viz [Komprese Boot-image](./compression.md). |
 | `device` | S `--device`: nainstaluje sadu balíčků cíle do samostatného chrootu, nakonfiguruje nainstalovaný systém, regeneruje initramfs bez modloop a zapíše nezpracovaný obraz GPT bez smyčkových zařízení nebo připojení. Sestavený disk je re-read a před kompresí zkontrolován na geometrii, identifikátory, spouštěcí soubory a kompresi initramfs. |
 | `verify` | Nainstaluje vlastní balíčky prostřednictvím apk, otestuje bezhlavou plochu a ovládací prvky nejvyšší úrovně oproti rezidentnímu prostředí pracovní plochy (panely quick-settings, nabídka Start a kreslení tapety), zkontroluje architekturu a propojení knihoven každého dodávaného spustitelného souboru a procvičí zabezpečení instalátoru. Spouštění firmwaru a instalace disku jsou samostatné úlohy VM. |

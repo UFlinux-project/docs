@@ -75,37 +75,13 @@ nepovinné jednoduše za účelem uvolnění**.
 
 ## Podpisové klíče
 
-Bezpečně zálohujte soukromý klíč vydání mimo mezipaměti Git a Actions. Nikdy jej neodesílejte
-ani nenahrávejte `.state`; tento adresář obsahuje vývojové klíče a dočasně obsahuje uvolňovací
-klíč během podepisování. Publikovaná metadata zahrnují pouze veřejné klíče a cesty klíčů,
-nikdy soukromý obsah PEM.
+Balíčky systému, jádra, aplikací i prohlížeče ověřuje jediný klíč P-384 `uflinux-2026.ec384.pub`. Balíčky APKv3 a indexy `Packages.adb` používají kompresi Zstandard na úrovni 9.
 
-UFLinux podepisuje klíčem **EC P-256 nebo P-384**. Formát apk v2 nemá samostatný podpis
-ECDSA. Nástroj apk-tools 3.0.9 rozpoznává pouze názvy proudů `RSA512`, `RSA256`, `RSA`
-a `DSA` a vybírá důvěryhodný klíč podle **názvu souboru** s veřejným klíčem ve formátu PEM.
-Certifikát X.509 proto jako klíč nepřijme. Signatura EC je proto přenášena v proudu SHA-256 a název proudu
-`RSA256` popisuje tento výtah, nikoli algoritmus. `abuild-sign` to podporuje přímo — přijímá
-jakýkoli soukromý klíč OpenSSL-capable pod `-t RSA256`.
+Ve všech čtyřech projektech uložte stejnou dvojici klíčů PEM do tajných údajů `APK_SIGNING_PRIVATE_KEY` a `APK_SIGNING_PUBLIC_KEY` v chráněném prostředí `apk-signing`. Kompilace používá dočasné klíče. Soukromý klíč zálohujte mimo repozitář a server nginx.
 
-UFLinux zveřejňuje tentýž veřejný klíč EC pod třemi názvy, protože apk ověřuje
-podpisy podle názvu souboru. Zachovejte `uflinux.ec.pub`, `uflinux3.ec384.pub`
-a `uflinux-kernel.ec.pem.pub`. Prohlížeč má vlastní klíč `uflinux-webbrowser.ec384.pub`.
-Ověřte klíče z nezávislého důvěryhodného zdroje.
+**Před první aktualizací** ověřte nový klíč a nainstalujte apk-tools s podporou Zstandard podle [návodu k přechodu](https://github.com/UFlinux-project/uflinux/blob/main/docs/apkv3.md). Můžete také provést novou instalaci z aktuálního obrazu.
 
-### Výměna klíče
-
-Pro plánovanou rotaci distribuujte náhradní veřejný klíč nainstalovaným systémům
-prostřednictvím nezávisle ověřeného kanálu **dříve** přepínáním podpisového tajemství.
-Nahrazení již důvěryhodného klíče je operace správce; tato verze neimplementuje bezobslužné
-obnovení klíče ani migraci dual-signature.
-
-Zachované old-generation APK musí být také ověřeny se starým klíčem a re-signed s náhradním
-klíčem před zkombinováním do nového úložiště. Vydavatel záměrně selže, pokud se tyto podpisy
-již neshodují, místo aby tiše důvěřoval přibalenému klíči starého snímku, proto mějte
-předchozí klíč a snímek k dispozici během migrace.
-
-Pro neočekávaný kompromis zrušte starý klíč prostřednictvím vašeho ověřeného kanálu vydání a
-balíčků ovlivněných **přestavět**, nikoli pouze neznámé binární soubory re-signing.
+Při změně klíče sestavte balíčky ze zdrojů s novými revizemi. Starší snímky uchovávejte mimo veřejný repozitář.
 
 ## Kontrola reprodukovatelnosti a regresí
 

@@ -34,32 +34,9 @@ silently disappearing from the matrix.
 
 ## Keys
 
-Release keys are passed only to the signing, assembly and repository-index steps, and private
-key files are removed when those commands finish — including on failure. Builds use isolated
-development keys without release secrets, so only public keys, APKs, images, caches of public
-inputs and test records are uploaded.
+System packages, kernels, applications and the browser share one P-384 key, `uflinux-2026.ec384.pub`. APKv3 packages and `Packages.adb` indexes use Zstandard level 9.
 
-Generating a persistent key (P-256 or P-384), in a directory of its own — `$HOME/.config/uflinux`
-is the desktop's user-preference directory:
-
-```sh
-install -d -m 700 "$HOME/.config/uflinux3-signing"
-openssl genpkey -algorithm EC -pkeyopt ec_paramgen_curve:P-256 \
-  -out "$HOME/.config/uflinux3-signing/uflinux.ec"
-chmod 600 "$HOME/.config/uflinux3-signing/uflinux.ec"
-openssl pkey -in "$HOME/.config/uflinux3-signing/uflinux.ec" -pubout \
-  -out "$HOME/.config/uflinux3-signing/uflinux.ec.pub"
-```
-
-Add the **PEM file contents** — not paths, not base64 — as the `APK_SIGNING_PRIVATE_KEY` and
-`APK_SIGNING_PUBLIC_KEY` Actions secrets. Anything that is not an EC P-256 or P-384 key — an
-uploaded RSA pair, for example — is rejected rather than silently accepted. See
-[Repository setup](./repository-setup.md).
-
-UFLinux publishes the same EC public key under three names so existing APK
-signatures resolve by filename. Preserve `uflinux.ec.pub`, `uflinux3.ec384.pub`
-and `uflinux-kernel.ec.pem.pub`. The browser retains its own key,
-`uflinux-webbrowser.ec384.pub`. Verify keys through an independent trusted channel.
+Store the same PEM pair as `APK_SIGNING_PRIVATE_KEY` and `APK_SIGNING_PUBLIC_KEY` in the protected `apk-signing` environment of all four projects. Compilation uses temporary keys. Back up the private key separately and keep it out of source control and off the nginx server.
 
 ## Publication gate
 

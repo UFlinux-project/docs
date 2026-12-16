@@ -83,14 +83,8 @@ the release build records for results on a particular image.
 
 ## Signing
 
-Packages are signed with an EC P-256 or P-384 key published as `uflinux.ec.pub`. apk v2 has
-no ECDSA signature stream, so the signature is carried in the SHA-256 stream and the stream
-name `RSA256` describes the digest rather than the algorithm. The apps repository uses a
-separate key, `uflinux3.ec384.pub`, which `uflinux-release` installs and which is also
-published next to the apps index, and the kernel packages published with the kernel
-repository's own site are verified under the key name `uflinux-kernel.ec.pem.pub`, which
-`uflinux-release` installs on the architectures that have a UFLinux kernel flavour.
+System packages, kernels, applications and the browser share one P-384 key, `uflinux-2026.ec384.pub`. APKv3 packages and `Packages.adb` indexes use Zstandard level 9.
 
-Use the published release key to verify public updates. A key supplied only with a specific image is unsuitable for verifying updates from the public repositories.
+**Before your first upgrade**, verify the new key and install Zstandard-enabled apk-tools using the [migration guide](https://github.com/UFlinux-project/uflinux/blob/main/docs/apkv3.md). You can also install from a fresh image.
 
 <UpstreamSource path="README.md" />

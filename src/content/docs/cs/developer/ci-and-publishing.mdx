@@ -34,32 +34,9 @@ mizí z matrice.
 
 ## Klíče
 
-Uvolňovací klíče jsou předány pouze krokům podepisování, sestavení a repository-index a
-soubory soukromých klíčů jsou odstraněny po dokončení těchto příkazů – včetně selhání.
-Sestavení používají izolované vývojové klíče bez tajemství vydání, takže se nahrávají pouze
-veřejné klíče, soubory APK, obrazy, mezipaměti veřejných vstupů a testovací záznamy.
+Balíčky systému, jádra, aplikací i prohlížeče ověřuje jediný klíč P-384 `uflinux-2026.ec384.pub`. Balíčky APKv3 a indexy `Packages.adb` používají kompresi Zstandard na úrovni 9.
 
-Generování trvalého klíče (P-256 nebo P-384) ve vlastním adresáři — `$HOME/.config/uflinux` je
-adresář user-preference plochy:
-
-```sh
-install -d -m 700 "$HOME/.config/uflinux3-signing"
-openssl genpkey -algorithm EC -pkeyopt ec_paramgen_curve:P-256 \
-  -out "$HOME/.config/uflinux3-signing/uflinux.ec"
-chmod 600 "$HOME/.config/uflinux3-signing/uflinux.ec"
-openssl pkey -in "$HOME/.config/uflinux3-signing/uflinux.ec" -pubout \
-  -out "$HOME/.config/uflinux3-signing/uflinux.ec.pub"
-```
-
-Přidejte **Obsah souboru PEM** – ne cesty, ne base64 – jako tajemství akcí
-`APK_SIGNING_PRIVATE_KEY` a `APK_SIGNING_PUBLIC_KEY`. Cokoli, co není klíčem EC P-256 nebo
-P-384 – například nahraný pár RSA – je spíše odmítnuto než tiše přijato. Viz [Nastavení
-úložiště](./repository-setup.md).
-
-UFLinux zveřejňuje tentýž veřejný klíč EC pod třemi názvy, protože apk ověřuje
-podpisy podle názvu souboru. Zachovejte `uflinux.ec.pub`, `uflinux3.ec384.pub`
-a `uflinux-kernel.ec.pem.pub`. Prohlížeč má vlastní klíč `uflinux-webbrowser.ec384.pub`.
-Ověřte klíče z nezávislého důvěryhodného zdroje.
+Ve všech čtyřech projektech uložte stejnou dvojici klíčů PEM do tajných údajů `APK_SIGNING_PRIVATE_KEY` a `APK_SIGNING_PUBLIC_KEY` v chráněném prostředí `apk-signing`. Kompilace používá dočasné klíče. Soukromý klíč zálohujte mimo repozitář a server nginx.
 
 ## Podmínky publikování
 
