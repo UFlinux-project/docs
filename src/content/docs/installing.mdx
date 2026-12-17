@@ -50,9 +50,11 @@ confirm the password again.
 
 <Screenshot name="installer-welcome" />
 
-On **Network**, connect to Wi-Fi or use Ethernet. Choose **Continue offline**
-to skip this step. The network button in the toolbar lets you reconnect later.
-On the live desktop, use the taskbar network menu.
+The **Network** step uses the same controls as **Settings → Network**. Connect
+over Ethernet or Wi-Fi, including hidden and enterprise networks, or configure
+manual addressing, additional routes, and WireGuard. Choose **Continue offline**
+to skip this step. The network button in the toolbar lets you reconnect later
+and opens **Settings → Network** when the installer is running on the live desktop.
 
 <Screenshot name="installer-network" />
 
@@ -190,8 +192,11 @@ The installed system receives:
   early graphics need little firmware. Other drivers and the rest of the firmware collection
   load after the root filesystem mounts.
 
-Live credentials, live autologin and live-only services are not carried over. Wi-Fi
-secrets are not copied — reconnect in Settings after the first boot.
+The installer removes live autologin and live-only services. A personal installation
+copies saved network profiles into root-owned storage on the new system. This
+includes saved Wi-Fi passwords, enterprise certificates and keys, WireGuard
+profiles, and additional routes. For an OEM installation, the owner configures
+networking during first boot.
 
 If an installation fails, do not boot the partial target. Read the reported failure, then
 clean and reprepare the target before retrying.

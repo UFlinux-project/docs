@@ -47,9 +47,11 @@ Pokud rozložení změníte po zadání hesla, zadejte heslo i jeho potvrzení z
 
 <Screenshot name="installer-welcome" />
 
-V kroku **Síť** se připojte k Wi-Fi nebo použijte ethernet. Připojení můžete
-přeskočit volbou **Pokračovat offline**. Později se můžete připojit tlačítkem
-sítě v horní liště. Na živé ploše využijte nabídku sítě na hlavním panelu.
+Krok **Síť** nabízí stejné ovládání jako **Nastavení → Síť**. Můžete použít
+ethernet, připojit se k Wi-Fi včetně skrytých a podnikových sítí nebo ručně
+nastavit adresy, další trasy a WireGuard. Připojení přeskočíte volbou
+**Pokračovat offline**. Tlačítkem sítě v horní liště se můžete připojit později.
+Při spuštění instalátoru z živé plochy tlačítko otevře **Nastavení → Síť**.
 
 <Screenshot name="installer-network" />
 
@@ -189,8 +191,10 @@ Nainstalovaný systém dostane:
   potřebuje málo firmwaru. Ostatní ovladače a zbytek sbírky firmwaru se načtou po připojení
   kořenového systému.
 
-Přihlašovací údaje z live relace, automatické přihlášení a služby jen pro live se nepřenášejí.
-Hesla k Wi-Fi se nekopírují — po prvním startu se znovu připojte v Nastavení.
+Instalátor odstraní automatické přihlašování a služby určené pro živou relaci.
+Při osobní instalaci se uložené síťové profily zkopírují do úložiště správce
+v novém systému, včetně hesel k Wi-Fi, podnikových certifikátů a klíčů, profilů
+WireGuard a dalších tras. Při instalaci OEM nastaví síť majitel při prvním spuštění.
 
 Když instalace selhává, částečný cíl nespouštějte. Přečtěte si hlášenou chybu a cíl před
 opakováním vyčistěte a připravte znovu.

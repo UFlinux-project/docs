@@ -163,10 +163,10 @@ policy.
 ### Inactivity
 
 Open **Power → Inactivity** to set timers separately for mains and battery. Enter zero to
-disable an action. On mains, the defaults lock the session after 10 minutes and turn off
-displays after 15. On battery, the desktop dims after 3 minutes, locks after 5, and turns
-off displays after 6. Automatic suspend starts disabled. The live desktop skips automatic
-lock and suspend. **Start → Lock** and **Super+L** lock the session manually.
+disable an action. On mains, displays turn off after 15 minutes by default. On battery,
+they dim after 3 minutes and turn off after 6. Input wakes the displays and returns to
+the desktop. Automatic suspend starts disabled and is skipped in the live session.
+Use **Start → Lock** or **Super+L** to lock the session.
 
 ## Performance
 
@@ -219,9 +219,9 @@ Start and taskbar Search use the UFLinux Files index. **Include files** is on by
 default. Hidden files and content matching are off. **Search file contents**
 uses only folders with content indexing enabled in Files.
 
-**Dynamic** desktops keep an empty desktop at the end, up to 32 desktops.
-Minimized windows keep their desktop active. **Single desktop** brings all
-windows together. Open Overview with **Super+Tab** and drag a window to another
+The default **Single desktop** mode keeps all windows together. **Dynamic**
+desktops keep an empty desktop at the end, up to 32 desktops. Minimized windows
+keep their desktop active. Open Overview with **Super+Tab** and drag a window to another
 desktop. The optional hot corner starts off and can be set to any corner with
 a configurable delay.
 

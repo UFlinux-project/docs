@@ -61,9 +61,19 @@ Favorites are fixed. There is no tracking of recent files or recent applications
 Beside the Start button, application buttons come from the pinned favourites in
 `$XDG_CONFIG_HOME/uflinux/taskbar.json` plus the running-window groups. Right click opens
 a menu listing the group's windows with a close button each and, for applications, entries
-to launch another window, pin or unpin the button, and close all windows. Pinned buttons
-can be rearranged by dragging one onto another; the new order is written back to the same
-file, and an unreadable file falls back to the defaults rather than blocking the panel.
+to launch another window, pin or unpin the button, and close all windows.
+
+Drag an app from Start or the **Applications** page in Files to the desktop to
+create a shortcut. Drop it between taskbar launchers to pin it. Drag a pinned
+app to change its position.
+
+Ctrl-click or drag a selection rectangle to select several desktop icons and move
+them together. The outlines show where the group will fit without changing its
+layout. When you drag one installed app shortcut from the desktop to the taskbar,
+the taskbar saves its new pin position and moves the desktop shortcut to Trash.
+Standalone launchers stay on the desktop.
+
+<Screenshot name="desktop-icon-group" />
 
 Running apps are shown for the current desktop by default. Choose **All desktops**
 under **Settings → Desktop → Running apps** to see windows from other desktops.

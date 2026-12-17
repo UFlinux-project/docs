@@ -59,6 +59,13 @@ msgstr ""
 
 msgid ""
 "\n"
+"desktops keep an empty desktop at the end, up to 32 desktops. Minimized "
+"windows\n"
+"keep their desktop active. Open Overview with "
+msgstr ""
+
+msgid ""
+"\n"
 "for anything wrong or missing on these pages, and\n"
 msgstr ""
 
@@ -86,6 +93,11 @@ msgstr ""
 msgid ""
 "\n"
 "from the application menu while your other apps stay open."
+msgstr ""
+
+msgid ""
+"\n"
+"in its context menu."
 msgstr ""
 
 msgid ""
@@ -246,8 +258,8 @@ msgstr ""
 msgid ""
 "\n"
 "to skip this step. The network button in the toolbar lets you reconnect "
-"later.\n"
-"On the live desktop, use the taskbar network menu."
+"later\n"
+"and opens "
 msgstr ""
 
 msgid ""
@@ -993,11 +1005,6 @@ msgid ""
 "signed UFLinux repository for system packages, kernels and apps."
 msgstr ""
 
-msgid ""
-" brings all\n"
-"windows together. Open Overview with "
-msgstr ""
-
 msgid " but disables "
 msgstr ""
 
@@ -1124,11 +1131,6 @@ msgid ""
 " data is available.\n"
 "When it is unavailable, the simplified UFLinux leaf takes that position.\n"
 "The leaf and logotype use pinned artwork."
-msgstr ""
-
-msgid ""
-" desktops keep an empty desktop at the end, up to 32 desktops.\n"
-"Minimized windows keep their desktop active. "
 msgstr ""
 
 msgid ""
@@ -1718,6 +1720,13 @@ msgid ""
 "proceeding."
 msgstr ""
 
+msgid ""
+" in the sidebar to browse installed apps. Double-click an\n"
+"app to launch it. Drag an app onto the desktop to create a shortcut, or "
+"drop it\n"
+"between taskbar launchers to pin it. You can also use "
+msgstr ""
+
 msgid " in the taskbar, or open "
 msgstr ""
 
@@ -1938,9 +1947,6 @@ msgstr ""
 msgid " loads "
 msgstr ""
 
-msgid " lock the session manually."
-msgstr ""
-
 msgid " mail"
 msgstr ""
 
@@ -1974,6 +1980,9 @@ msgid ""
 "firmware and driver collection loads after the root filesystem is mounted. "
 "Per-target initramfs\n"
 "compression is Zstandard except on "
+msgstr ""
+
+msgid " mode keeps all windows together. "
 msgstr ""
 
 msgid ""
@@ -2420,6 +2429,19 @@ msgstr ""
 msgid " packages eligible again."
 msgstr ""
 
+msgid ""
+" page from Settings. Connect over Ethernet or Wi-Fi,\n"
+"including hidden and enterprise networks. Advanced options include manual\n"
+"addressing, additional routes, and WireGuard. Select "
+msgstr ""
+
+msgid ""
+" page in Files to the desktop to\n"
+"create a shortcut. Drop it between taskbar launchers to pin it. Drag a "
+"pinned\n"
+"app to change its position."
+msgstr ""
+
 msgid " page."
 msgstr ""
 
@@ -2469,12 +2491,7 @@ msgid ""
 " plus the running-window groups. Right click opens\n"
 "a menu listing the group's windows with a close button each and, for "
 "applications, entries\n"
-"to launch another window, pin or unpin the button, and close all windows. "
-"Pinned buttons\n"
-"can be rearranged by dragging one onto another; the new order is written "
-"back to the same\n"
-"file, and an unreadable file falls back to the defaults rather than "
-"blocking the panel."
+"to launch another window, pin or unpin the button, and close all windows."
 msgstr ""
 
 msgid ""
@@ -2824,6 +2841,9 @@ msgid ""
 "your regional formats, test the keyboard and select a time zone."
 msgstr ""
 
+msgid " step uses the same controls as "
+msgstr ""
+
 msgid ""
 " still selects firmware for initramfs\n"
 "drivers, and the live root includes the "
@@ -3017,6 +3037,16 @@ msgid ""
 msgstr ""
 
 msgid ""
+" to\n"
+"skip downloads and set up networking later. Saved connections appear in "
+"Settings\n"
+"after you sign in."
+msgstr ""
+
+msgid " to "
+msgstr ""
+
+msgid ""
 " to a paired recipient that\n"
 "supports Object Push. "
 msgstr ""
@@ -3144,6 +3174,9 @@ msgid ""
 "paired client can resume without signing in again. Use "
 msgstr ""
 
+msgid " to lock the session."
+msgstr ""
+
 msgid " to make a shortcut to a file, folder or web address."
 msgstr ""
 
@@ -3167,11 +3200,9 @@ msgstr ""
 
 msgid ""
 " to open a new tab.\n"
-"The default layout uses horizontal tabs and hides the bookmarks toolbar. "
-"You can\n"
-"change the toolbar layout from the browser menu, and choose a different "
-"default\n"
-"browser in "
+"The default layout uses horizontal tabs and hides the bookmarks toolbar and "
+"the\n"
+"sidebar button. To show the sidebar button with horizontal tabs, set\n"
 msgstr ""
 
 msgid ""
@@ -3298,21 +3329,18 @@ msgstr ""
 
 msgid ""
 " to set timers separately for mains and battery. Enter zero to\n"
-"disable an action. On mains, the defaults lock the session after 10 minutes "
-"and turn off\n"
-"displays after 15. On battery, the desktop dims after 3 minutes, locks "
-"after 5, and turns\n"
-"off displays after 6. Automatic suspend starts disabled. The live desktop "
-"skips automatic\n"
-"lock and suspend. "
+"disable an action. On mains, displays turn off after 15 minutes by default. "
+"On battery,\n"
+"they dim after 3 minutes and turn off after 6. Input wakes the displays and "
+"returns to\n"
+"the desktop. Automatic suspend starts disabled and is skipped in the live "
+"session.\n"
+"Use "
 msgstr ""
 
 msgid ""
 " to skip disk swap everywhere.\n"
 "Zswap is global and may cache pages destined for zram too. Set "
-msgstr ""
-
-msgid " to skip downloads and set up networking later."
 msgstr ""
 
 msgid " to skip."
@@ -3400,6 +3428,9 @@ msgstr ""
 msgid ""
 " when diagnosing a boot problem.\n"
 "elogind provides session actions and backlight control."
+msgstr ""
+
+msgid " when the installer is running on the live desktop."
 msgstr ""
 
 msgid ""
@@ -3802,9 +3833,6 @@ msgid ""
 msgstr ""
 
 msgid ", commented out and at its default:\n"
-msgstr ""
-
-msgid ", connect to Wi-Fi or use Ethernet. Choose "
 msgstr ""
 
 msgid ""
@@ -4352,6 +4380,12 @@ msgstr ""
 
 msgid ""
 ".\n"
+"Change the toolbar layout from the browser menu, or choose another default\n"
+"browser in "
+msgstr ""
+
+msgid ""
+".\n"
 "Choose a folder or apply an absolute path. Clear and apply to restore "
 "Pictures/Screenshots.\n"
 "Remaining recording options sit behind an\n"
@@ -4427,11 +4461,6 @@ msgstr ""
 msgid ""
 ".\n"
 "Search by a native or translated name, or by a code such as "
-msgstr ""
-
-msgid ""
-".\n"
-"Select "
 msgstr ""
 
 msgid ""
@@ -4518,6 +4547,13 @@ msgstr ""
 msgid ""
 ". Check the sample dates, numbers and times.\n"
 "You can keep the interface in English and use another region for formatting."
+msgstr ""
+
+msgid ""
+". Connect\n"
+"over Ethernet or Wi-Fi, including hidden and enterprise networks, or "
+"configure\n"
+"manual addressing, additional routes, and WireGuard. Choose "
 msgstr ""
 
 msgid ""
@@ -5120,9 +5156,6 @@ msgstr ""
 msgid "2. Boot the live image"
 msgstr ""
 
-msgid "256 MiB – 2 GiB"
-msgstr ""
-
 msgid "289.78 MiB"
 msgstr ""
 
@@ -5154,6 +5187,9 @@ msgid "5. Install when you are ready"
 msgstr ""
 
 msgid "512 MiB"
+msgstr ""
+
+msgid "512 MiB – 2 GiB"
 msgstr ""
 
 msgid "512 MiB of RAM, one display and zram swap"
@@ -5484,6 +5520,9 @@ msgid "Appearance and themes"
 msgstr ""
 
 msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
+msgstr ""
+
+msgid "Applications"
 msgstr ""
 
 msgid "Apply"
@@ -5864,6 +5903,9 @@ msgid ""
 "show adjacent levels of the folder hierarchy."
 msgstr ""
 
+msgid "Choose Applications in the sidebar to browse installed apps."
+msgstr ""
+
 msgid "Choose software"
 msgstr ""
 
@@ -6109,6 +6151,18 @@ msgid "Create Desktop Shortcut"
 msgstr ""
 
 msgid "Create your account"
+msgstr ""
+
+msgid ""
+"Ctrl-click or drag a selection rectangle to select several desktop icons "
+"and move\n"
+"them together. The outlines show where the group will fit without changing "
+"its\n"
+"layout. When you drag one installed app shortcut from the desktop to the "
+"taskbar,\n"
+"the taskbar saves its new pin position and moves the desktop shortcut to "
+"Trash.\n"
+"Standalone launchers stay on the desktop."
 msgstr ""
 
 msgid "Ctrl++"
@@ -6423,6 +6477,9 @@ msgid ""
 "Point at a tile for a preview and release to snap. The very top edge "
 "maximizes\n"
 "the window. For keyboard placement press "
+msgstr ""
+
+msgid "Drag an app from Start or the "
 msgstr ""
 
 msgid "Dragon Q6A-class boards"
@@ -7386,12 +7443,6 @@ msgid ""
 "also exercises Wi-Fi through hwsim."
 msgstr ""
 
-msgid ""
-"Live credentials, live autologin and live-only services are not carried "
-"over. Wi-Fi\n"
-"secrets are not copied — reconnect in Settings after the first boot."
-msgstr ""
-
 msgid "Live image memory"
 msgstr ""
 
@@ -7615,7 +7666,7 @@ msgstr ""
 msgid "Network"
 msgstr ""
 
-msgid "Network setup with Ethernet disconnected and the option to continue offline"
+msgid "Network setup with example Wi-Fi and the option to continue offline"
 msgstr ""
 
 msgid "Networking"
@@ -7746,9 +7797,6 @@ msgstr ""
 msgid "On"
 msgstr ""
 
-msgid "On "
-msgstr ""
-
 msgid ""
 "On a\n"
 "serial console, use "
@@ -7845,6 +7893,9 @@ msgstr ""
 msgid ""
 "Open and configure the Firefox ESR-based UFLinux Web Browser and find its "
 "included extensions."
+msgstr ""
+
+msgid "Open and pin applications"
 msgstr ""
 
 msgid "Open Displays"
@@ -8105,11 +8156,6 @@ msgid "pipewire-pulse"
 msgstr ""
 
 msgid "Playback controls"
-msgstr ""
-
-msgid ""
-"Plug in an Ethernet cable or turn on Wi-Fi, select a network and enter its\n"
-"password if requested. If the network does not appear, choose "
 msgstr ""
 
 msgid "Pointer"
@@ -8534,9 +8580,6 @@ msgstr ""
 msgid "Scan"
 msgstr ""
 
-msgid "Scan for networks"
-msgstr ""
-
 msgid "Screen"
 msgstr ""
 
@@ -8623,6 +8666,9 @@ msgid ""
 msgstr ""
 
 msgid "Select language"
+msgstr ""
+
+msgid "Select several desktop icons to move them together."
 msgstr ""
 
 msgid "Send via Bluetooth"
@@ -8743,6 +8789,9 @@ msgid "Settings, the desktop shell and the screencapture tool share "
 msgstr ""
 
 msgid "Setup summary with editable region, keyboard, account and software choices"
+msgstr ""
+
+msgid "Setup uses the "
 msgstr ""
 
 msgid ""
@@ -9105,6 +9154,9 @@ msgid ""
 msgstr ""
 
 msgid "The Adreno GPU firmware is in the initramfs too."
+msgstr ""
+
+msgid "The Applications page in UFLinux Files showing installed apps"
 msgstr ""
 
 msgid ""
@@ -9472,6 +9524,17 @@ msgstr ""
 msgid "The installer owns "
 msgstr ""
 
+msgid ""
+"The installer removes live autologin and live-only services. A personal "
+"installation\n"
+"copies saved network profiles into root-owned storage on the new system. "
+"This\n"
+"includes saved Wi-Fi passwords, enterprise certificates and keys, WireGuard\n"
+"profiles, and additional routes. For an OEM installation, the owner "
+"configures\n"
+"networking during first boot."
+msgstr ""
+
 msgid "The installer review page with a summary of the planned changes"
 msgstr ""
 
@@ -9601,8 +9664,8 @@ msgid "The overlay is "
 msgstr ""
 
 msgid ""
-"The overview shows the hardware and operating system detected on this "
-"machine."
+"The overview shows the hardware and operating system detected in this "
+"example session."
 msgstr ""
 
 msgid ""
@@ -9920,6 +9983,11 @@ msgid "The wallpaper chooser starts in the bundled collection, and\n"
 msgstr ""
 
 msgid ""
+"The wallpaper gallery loads bundled previews for the built-in collection.\n"
+"Selecting a wallpaper still uses the full-resolution image on the desktop."
+msgstr ""
+
+msgid ""
 "The wizard offers the same disk choices and software suites as the "
 "graphical\n"
 "installer. Use Up and Down to move between controls, Left and Right to\n"
@@ -10008,6 +10076,9 @@ msgid ""
 msgstr ""
 
 msgid "Three profiles — "
+msgstr ""
+
+msgid "Three selected icons on the UFLinux desktop"
 msgstr ""
 
 msgid "tiling layout picker"
