@@ -8,6 +8,7 @@
 	"scripts": {
 		"dev": "astro dev",
 		"start": "astro dev",
+		"prebuild": "node scripts/check-screenshots.mjs",
 		"build": "astro build",
 		"preview": "astro preview",
 		"check": "astro check",

@@ -94,6 +94,9 @@ theme, icon and cursor sets, fonts, and wallpaper. For an isolated app capture,
 load the packaged assets and check the effective settings inside that session.
 Use Fontconfig to verify the resolved Ubuntu Nerd fonts and inspect the UFLinux
 logo, app and symbolic icons, and localized characters in the encoded screenshot.
+When encoding AVIF with FFmpeg, use `-bsf:v extract_extradata` to populate the
+codec configuration browsers require. The docs build checks this field in every
+AVIF screenshot.
 
 The header links to a full-page language picker. Its card data mirrors the main
 website, while the route index allows equivalent guides and anchors to stay in
