@@ -1,6 +1,6 @@
 ---
 title: "Nabídka Start a hlavní panel"
-description: "Nabídka Start, připnutá tlačítka, náhledy oken, hodiny a oznamovací oblast hlavního panelu UFLinuxu."
+description: "Nabídka Start, hledání aplikací a souborů, virtuální plochy a ovládání hlavního panelu UFLinuxu."
 source: docs/start-menu.md
 ---
 
@@ -16,8 +16,8 @@ okamžitě a GTK a sazeč vykreslí vyrovnávací paměti pouze tehdy, když je 
 ## Otevření nabídky
 
 Klepněte na list na hlavním panelu nebo krátce stiskněte klávesu `Super`.
-Nabídku otevře také `Super` s klávesou `R`, `Space` nebo `S` nebo klávesa
-hledání. Nabídka používá nastavený motiv ikon a GTK.
+Nabídku otevřete také klávesami `Super+R` nebo `Super+Mezerník`.
+Klávesy `Super+S` nebo klávesa hledání otevřou hledání na hlavním panelu.
 
 <Screenshot name="start-menu" />
 
@@ -29,13 +29,24 @@ zůstat otevřené celé okno Nastavení.
 Zkratky pro soubory, terminál, nastavení a váš výchozí webový prohlížeč, pokud je
 nainstalován. **Všechny aplikace** otevře abecední katalog.
 
-Zadáním **Hledat** zobrazíte nejprve indexované aplikace a poté odpovídající názvy souborů a
-složek z konfigurovaných kořenů vyhledávání správcem souborů. Lokální shody aplikací doplňují
-index, když se lokalizované názvy nebo klíčová slova liší, a zůstávají dostupné, pokud
-vyhledávací služba chybí. Spouštění aplikací prostřednictvím GIO desktop-entry zpracování;
-soubory a složky se otevírají ve výchozích aplikacích. Každý řádek výsledku zobrazuje svou
-ikonu s názvem programu nebo souboru, který je svisle vycentrován proti ní, takže text zůstane
-na stejné úrovni s ikonou, místo aby seděl v horní části řádku.
+## Hledání aplikací a souborů
+
+Začněte psát v nabídce Start nebo otevřete **Hledat** na hlavním panelu.
+Obě místa používají index aplikace Soubory UFLinux a zobrazují nejdřív
+odpovídající aplikace. Aplikace můžete hledat podle názvů včetně překladů,
+klíčových slov a popisů. Soubory se hledají ve složkách nastavených v aplikaci
+Soubory. Ve výchozím nastavení se hledá v názvech viditelných souborů.
+
+<Screenshot name="taskbar-search" />
+
+Hledání na hlavním panelu nabízí filtry **Vše**, **Aplikace** a **Soubory**.
+Šipkami nahoru a dolů vyberte výsledek a zobrazte jeho podrobnosti. Klávesou
+Enter ho otevřete. Na úzké obrazovce se pole změní na ikonu a panel
+podrobností se může skrýt. Pokud je vyhledávací služba nedostupná, můžete
+v nabídce Start stále procházet **Všechny aplikace**. Po obnovení služby
+aplikace Soubory UFLinux zvolte **Zkusit znovu**.
+
+Ovládání hledání a volby pro soubory nastavíte v [Nastavení → Plocha](./settings.md#plocha).
 
 ## Pravý sloupec
 
@@ -54,6 +65,10 @@ spuštění dalšího okna, připnutím nebo odepnutím tlačítka a zavřením 
 tlačítka lze přeskupit přetažením jednoho na druhé; nová objednávka je zapsána zpět do
 stejného souboru a nečitelný soubor se vrátí zpět na výchozí hodnoty, místo aby blokoval
 panel.
+
+Ve výchozím nastavení se zobrazují spuštěné aplikace na aktuální ploše.
+Volba **Všechny plochy** v **Nastavení → Plocha → Spuštěné aplikace** zobrazí
+i okna na dalších plochách. Připnuté aplikace zůstanou viditelné v obou režimech.
 
 Najeďte ukazatelem na spuštěnou aplikaci. Karta zobrazí dlaždici pro každé okno. Kliknutím
 okno aktivujete, tlačítkem v rohu ho zavřete. Pokud se všechna okna nevejdou, posouvejte
@@ -79,7 +94,7 @@ objevují chyby autorizace. Fyzická zásada power-button žije v Nastavení, ni
 
 ## Ovládání klávesnicí
 
-Hledání se zaměří po otevření nabídky. Klávesy se šipkami se pohybují ve výsledcích a `Enter`
+Po otevření se kurzor přesune do vyhledávacího pole, pokud je dostupné. Šipky procházejí výsledky a `Enter`
 otevře výběr. `Escape` funguje ve fázích: zruší potvrzení, poté vymaže vyhledávání, vrátí se
 ze všech aplikací a nakonec zavře nabídku. Kliknutí mimo jej okamžitě zavře. Zavření resetuje
 vyhledávání, výběr a potvrzení, ale nezničí katalog.
@@ -88,6 +103,7 @@ vyhledávání, výběr a potvrzení, ale nezničí katalog.
 
 ```sh
 uflinux-desktop --start-menu --output DP-1
+uflinux-desktop --search --output DP-1
 uflinux-desktop --panel network --output HDMI-1
 ```
 

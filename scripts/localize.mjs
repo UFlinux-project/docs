@@ -100,10 +100,13 @@ export function generateDocs() {
       if (existsSync(target)) continue;
       mkdirSync(dirname(target), { recursive: true });
       writeFileSync(join(directory, '.gitignore'), '*\n');
-      // Keep the marker after YAML frontmatter so Astro still reads page metadata.
       const end = output.indexOf('\n---', 4);
+      // Generated pages are edited through their source catalog on GitHub.
+      const editUrl = 'https://github.com/UFlinux-project/docs/edit/main/po/' + encodeURIComponent(code) + '.po';
+      const frontmatter = output.slice(0, end);
+      const catalogLink = /\neditUrl:/.test(frontmatter) ? '' : '\neditUrl: ' + JSON.stringify(editUrl);
       writeFileSync(target, end < 0 ? marker + '\n' + output
-        : output.slice(0, end + 4) + '\n\n' + marker + output.slice(end + 4));
+        : frontmatter + catalogLink + '\n---\n\n' + marker + output.slice(end + 4));
     }
   }
 }

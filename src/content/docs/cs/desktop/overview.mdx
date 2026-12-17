@@ -59,8 +59,9 @@ Volba **Vyzkoušet UFlinux** spustí relaci uživatele `live`.
 Pila používá pro místní relaci DRM/KMS. Nejprve zkouší hardwarové OpenGL ES,
 poté hardwarový Mesa Zink nad Vulkanem a nakonec softwarové vykreslování.
 Při softwarovém vykreslování používá GTK ve výchozím nastavení Cairo.
-Animace, stíny, rozostření a trhání obrazu jsou ve výchozím nastavení vypnuté.
-Pila 0.15 podporuje SDR.
+Automatické omezení pohybu vypne animace při softwarovém nebo neznámém
+vykreslování. Stíny, rozostření a trhání obrazu jsou ve výchozím nastavení
+vypnuté. Pila podporuje výstup SDR.
 Dotykové obrazovky a grafické tablety zatím Pila 0.15 nepodporuje.
 
 Relaci RDP ukončíte odhlášením. Pila na zamčené obrazovce blokuje vstup
@@ -112,8 +113,9 @@ Postupy najdete v průvodcích [Rychlé nastavení](./quick-settings.md), [Sním
 
 ## Rozložení hlavního panelu
 
-Hlavní panel obsahuje tlačítko Start, připnuté oblíbené položky a skupiny running-window,
-zásobník a samostatná tlačítka **Síť**, **Bluetooth**, **Zvuk** a **Napájení** se symbolickými ikonami, které
+Hlavní panel obsahuje nabídku Start, hledání, přehled, tlačítko pro zobrazení plochy,
+připnuté aplikace a skupiny otevřených oken. V oznamovací oblasti jsou samostatná
+tlačítka **Síť**, **Bluetooth**, **Zvuk** a **Napájení** se symbolickými ikonami, které
 sledují stav připojení, výstupní hlasitost a baterii. Stolní stroje zobrazují místo baterie
 šroub. Tlačítka lze připnout, změnit jejich pořadí přetažením a zobrazit náhled při najetí
 myší; hodiny otevřou kalendář s oznamovacím centrem. Ikony StatusNotifier z aplikací na pozadí

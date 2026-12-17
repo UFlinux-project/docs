@@ -14,6 +14,14 @@ const descriptions = {
 		translate('The Start menu and taskbar on the UFLinux desktop', 'Nabídka Start a hlavní panel na ploše UFLinux'),
 		translate('The Start menu opens above the pinned apps on the taskbar.', 'Nabídka Start se otevře nad připnutými aplikacemi na hlavním panelu.'),
 	],
+	'taskbar-search': [
+		translate('Taskbar Search showing matching apps and a file', 'Hledání na hlavním panelu s nalezenými aplikacemi a souborem'),
+		translate('Search lists matching apps above files and shows actions for the selected result.', 'Hledání zobrazuje nalezené aplikace nad soubory a nabízí akce pro vybraný výsledek.'),
+	],
+	'desktop-overview': [
+		translate('Overview showing Files and Settings on one desktop and an empty desktop beside it', 'Přehled se Soubory a Nastavením na jedné ploše a prázdnou plochou vedle ní'),
+		translate('Overview shows open windows and desktop thumbnails. Drag a window onto a thumbnail to move it.', 'Přehled zobrazuje otevřená okna a náhledy ploch. Přetažením okna na náhled ho přesunete na danou plochu.'),
+	],
 	'window-tiling': [
 		translate('The Pila tiling chooser with a highlighted window position', 'Nabídka dlaždic Pila se zvýrazněnou pozicí okna'),
 		translate('Hover over a tile to preview where the window will snap.', 'Najeďte na dlaždici a zobrazí se náhled místa, kam se okno přichytí.'),
@@ -25,6 +33,10 @@ const descriptions = {
 	'settings-appearance': [
 		translate('Appearance settings with Dark selected and the Dark Ivy wallpaper', 'Nastavení vzhledu s vybraným tmavým stylem a tapetou Dark Ivy'),
 		translate('Choose the style and wallpaper in Settings → Appearance.', 'Styl i tapetu vyberete v Nastavení → Vzhled.'),
+	],
+	'settings-desktop': [
+		translate('Desktop settings with taskbar, file search, and virtual desktop controls', 'Nastavení plochy s ovládáním hlavního panelu, hledání souborů a virtuálních ploch'),
+		translate('Choose which taskbar controls to display and how virtual desktops are managed.', 'Vyberte ovládací prvky hlavního panelu a způsob správy virtuálních ploch.'),
 	],
 	'files-home': [
 		translate('UFLinux Files showing the Home folder, sidebar, and view controls', 'Soubory UFLinux s domovskou složkou, postranním panelem a ovládáním zobrazení'),
@@ -113,14 +125,13 @@ const descriptions = {
 } satisfies Record<keyof typeof dimensions, [string, string]>;
 const [alt, caption] = descriptions[name];
 const [width, height] = dimensions[name];
-const image = code === 'cs' ? name.replace(/^(oobe|installer)-/, '$1-cs-') : name;
+const hasCzech = /^(oobe|installer)-/.test(name) || name === 'settings-desktop';
+const image = code === 'cs' && hasCzech ? name.replace('-', '-cs-') : name;
 const base = '/screenshots/' + image;
 ---
 <figure class="doc-screenshot">
 	<a href={base + '.avif'}><img
 		src={base + '.avif'}
-		srcset={base + '-640.avif 640w, ' + base + '.avif ' + width + 'w'}
-		sizes="(max-width: 50rem) calc(100vw - 3rem), (max-width: 72rem) calc(100vw - 22rem), min(64vw, 70rem)"
 		width={width}
 		height={height}
 		alt={alt}

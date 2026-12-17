@@ -207,6 +207,31 @@ uflinux-settingsctl boot-menu status     # or: show | hide
 too. The same helper regenerates the boot entries, which is also what keeps the splash and
 log-level defaults from being edited out of existence by hand.
 
+## Desktop
+
+Open **Settings → Desktop** to choose a taskbar search box, an icon, or a
+hidden search control. You can show or hide **Overview** and **Show desktop**.
+Choose whether running apps appear for the current desktop or all desktops.
+
+<Screenshot name="settings-desktop" />
+
+Start and taskbar Search use the UFLinux Files index. **Include files** is on by
+default. Hidden files and content matching are off. **Search file contents**
+uses only folders with content indexing enabled in Files.
+
+**Dynamic** desktops keep an empty desktop at the end, up to 32 desktops.
+Minimized windows keep their desktop active. **Single desktop** brings all
+windows together. Open Overview with **Super+Tab** and drag a window to another
+desktop. The optional hot corner starts off and can be set to any corner with
+a configurable delay.
+
+<Screenshot name="desktop-overview" />
+
+**Reduced motion → Automatic** disables animations when the renderer is software
+or unknown. Choose **On** to reduce motion on every renderer, or **Off** to use
+the selected effects. Individual switches control transitions for windows,
+desktop switching, Overview and shell popups.
+
 ## Window tiling
 
 Drag a resizable window toward the indicator at the top centre of a display.

@@ -60,8 +60,9 @@ boots. Choose **Try UFlinux** to start the desktop session as `live`.
 
 Pila uses DRM/KMS for the local desktop. It tries hardware OpenGL ES first,
 then hardware Mesa Zink over Vulkan, then software rendering. Software GL
-sessions default to GTK Cairo. Animations, shadows, blur and tearing are off
-by default. Pila 0.15 supports SDR output.
+sessions default to GTK Cairo. Automatic reduced motion disables animations
+on software and unknown renderers. Shadows, blur and tearing default to off.
+Pila supports SDR output.
 Touchscreens and drawing tablets are unsupported in this version.
 
 In RDP sessions, log out to end the session. Pila blocks input from the virtual
@@ -112,8 +113,9 @@ See [Quick settings](./quick-settings.md), [Screen capture](./screen-capture.md)
 
 ## Taskbar layout
 
-The taskbar carries the Start button, pinned favourites and running-window groups, the
-tray, and separate **Network**, **Bluetooth**, **Sound** and **Power** buttons with symbolic icons that
+The taskbar carries Start, Search, Overview, Show desktop, pinned favourites and
+running-window groups. It also has a tray and separate **Network**, **Bluetooth**,
+**Sound** and **Power** buttons with symbolic icons that
 track connection state, output volume and battery. Desktop machines show a bolt instead
 of a battery. Buttons can be pinned, reordered by dragging, and previewed on hover; the
 clock opens a calendar with a notification centre. StatusNotifier icons from background

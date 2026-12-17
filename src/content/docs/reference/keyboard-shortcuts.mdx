@@ -15,12 +15,13 @@ These are the packaged defaults. The compositor configuration lives in `/etc/xdg
 | --- | --- |
 | `Super` (released) | Open the Start menu |
 | `Super` + `L` | Lock the screen |
-| `Super` + `R`, `Space`, or `S` | Open the Start menu |
-| Search key | Open the Start menu |
+| `Super` + `R` or `Space` | Open the Start menu |
+| `Super` + `S` or Search key | Open taskbar Search |
+| `Super` + `Tab` | Toggle the virtual desktop Overview |
 | `Super` + `Enter` | Terminal (Ptyxis) |
 | `Super` + `E` | Files (UFLinux Files) |
 | `Super` + `I` | UFLinux Settings |
-| `Super` + `D` | Show the desktop |
+| `Super` + `D` | Minimize or restore windows on the current desktop |
 | `Super` + `Left` / `Right` | Snap the focused window to that screen edge |
 | `Super` + `Up` | Maximize the focused window |
 | `Super` + `Down` | Restore it |
@@ -77,7 +78,7 @@ uflinux-settingsctl mute
 
 ## Start menu navigation
 
-Search takes focus when the menu opens. Arrow keys move through applications and `Enter`
+The search field takes focus when available. Arrow keys move through results and `Enter`
 launches the selection. `Escape` works in stages: it cancels a confirmation, then clears the
 search, then returns from All Applications, and finally closes the menu.
 

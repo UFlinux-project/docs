@@ -5,6 +5,13 @@ export const onRequest = defineRouteMiddleware(({ locals, site }) => {
 	const route = locals.starlightRoute;
 	// The configured icon links replace Starlight's default shortcut icon.
 	route.head = route.head.filter(({ tag, attrs }) => !(tag === 'link' && attrs?.rel === 'shortcut icon'));
+	if (/(?:^|\/)404$/.test(route.id)) {
+		route.head = route.head.filter(({ tag, attrs }) =>
+			!(tag === 'link' && (attrs?.rel === 'canonical' || attrs?.hreflang)) &&
+			!(tag === 'meta' && attrs?.property === 'og:url'));
+		route.head.push({ tag: 'meta', attrs: { name: 'robots', content: 'noindex,follow' } });
+		return;
+	}
 	if (route.isFallback && illustratedGuides.some(({ slug }) => slug === route.entry.id)) {
 		route.head.push({ tag: 'meta', attrs: { name: 'robots', content: 'noindex,follow' } });
 		return;
@@ -12,7 +19,7 @@ export const onRequest = defineRouteMiddleware(({ locals, site }) => {
 
 	const canonical = route.head.find(({ tag, attrs }) => tag === 'link' && attrs?.rel === 'canonical')?.attrs?.href;
 	if (/(?:^|\/)languages$/.test(route.id)) return;
-	if (!site || typeof canonical !== 'string' || /(?:^|\/)404$/.test(route.id)) return;
+	if (!site || typeof canonical !== 'string') return;
 
 	const home = route.id === (route.locale ?? '');
 	const websiteId = new URL('#website', site).href;
