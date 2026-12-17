@@ -13755,7 +13755,7 @@ msgstr ""
 "การเปลี่ยนแปลงการจัดวางจะลบช่องรหัสผ่านทั้งสองช่องออกไป"
 
 msgid "Ctrl+scroll"
-msgstr "ควบคุม+เลื่อน"
+msgstr "Ctrl+หมุนล้อเมาส์"
 
 msgid "Draft"
 msgstr "แบบร่าง"
@@ -13973,3 +13973,40 @@ msgstr ""
 
 msgid "Taskbar Search showing matching apps and a file"
 msgstr "การค้นหาบนแถบงานแสดงผลโปรแกรมที่ตรงกับแฟ้ม"
+
+msgid ""
+"The live root unpacks the desktop into tmpfs, whose default capacity is 75% of\n"
+"RAM. A historical 2 GiB guest exhausted its root filesystem using the Papirus\n"
+"icon theme. Live tests allocate 8 GiB on all four architectures to unpack the\n"
+"desktop and bundled apps, including the browser. The ppc64le image uses Adwaita\n"
+"icons because its 64 KiB memory pages increase the cost of unpacking small\n"
+"files. The runner rejects boot-time\n"
+"APK database and kernel memory failures explicitly and logs byte and inode capacity."
+msgstr ""
+"ระบบไฟล์รากของเซสชันไลฟ์แตกไฟล์เดสก์ท็อปลงใน tmpfs ซึ่งมีความจุเริ่มต้นที่ "
+"75% ของ RAM ในการทดสอบครั้งก่อน เครื่องเสมือนที่มี RAM 2 GiB "
+"ใช้พื้นที่ระบบไฟล์รากจนหมดเมื่อใช้ชุดไอคอน Papirus การทดสอบอิมเมจไลฟ์จัดสรร 8"
+" GiB บนทั้งสี่สถาปัตยกรรมสำหรับแตกไฟล์เดสก์ท็อปและแอปที่มาพร้อมระบบ "
+"รวมถึงเบราว์เซอร์ อิมเมจ ppc64le ใช้ไอคอน Adwaita เพราะหน้าหน่วยความจำขนาด 64"
+" KiB ทำให้การแตกไฟล์ขนาดเล็กสิ้นเปลืองทรัพยากรมากขึ้น "
+"ตัวรันทดสอบจะปฏิเสธข้อผิดพลาดของฐานข้อมูล APK "
+"และหน่วยความจำเคอร์เนลที่เกิดระหว่างบูตโดยตรง "
+"และบันทึกความจุเป็นไบต์และไอโหนด"
+
+msgid "Fragments"
+msgstr "Fragments"
+
+msgid "GNOME Calculator"
+msgstr "เครื่องคิดเลข (GNOME)"
+
+msgid "GNOME Characters"
+msgstr "อักขระ (GNOME)"
+
+msgid "GNOME Fonts"
+msgstr "แบบอักษร (GNOME)"
+
+msgid "GNOME Snapshot"
+msgstr "กล้อง (GNOME Snapshot)"
+
+msgid " for photos and videos from a camera"
+msgstr " สำหรับถ่ายภาพและบันทึกวิดีโอด้วยกล้อง"

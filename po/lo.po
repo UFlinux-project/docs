@@ -13701,7 +13701,7 @@ msgstr ""
 "ວິທີການ​ຈັດການ​ພື້ນ​ທີ່​ເຮັດວຽກ​ເສມືນ."
 
 msgid "Ctrl+scroll"
-msgstr "ຄວບຄຸມ+Scroll"
+msgstr "Ctrl+ເລື່ອນ"
 
 msgid ""
 "Desktop settings with taskbar, file search, and virtual desktop controls"
@@ -13817,7 +13817,7 @@ msgid "Store the same PEM pair as "
 msgstr "ເກັບຄູ່ PEM ຄືກັນ​ເປັນ "
 
 msgid "Super+Tab"
-msgstr "Super+Tab ​"
+msgstr "Super+Tab"
 
 msgid ""
 "System packages, kernels, applications and the browser share one P-384 key, "
@@ -13949,3 +13949,40 @@ msgstr ""
 
 msgid "Taskbar Search showing matching apps and a file"
 msgstr "ການ​ຄົ້ນຫາ​ໃນ​ແຖບ​ວຽກ​ສະແດງ​ໃຫ້ເຫັນ​ການ​ກົງກັນ​ກັບ​ໂປແກຼມ ແລະ ເອກະສານ"
+
+msgid ""
+"The live root unpacks the desktop into tmpfs, whose default capacity is 75% of\n"
+"RAM. A historical 2 GiB guest exhausted its root filesystem using the Papirus\n"
+"icon theme. Live tests allocate 8 GiB on all four architectures to unpack the\n"
+"desktop and bundled apps, including the browser. The ppc64le image uses Adwaita\n"
+"icons because its 64 KiB memory pages increase the cost of unpacking small\n"
+"files. The runner rejects boot-time\n"
+"APK database and kernel memory failures explicitly and logs byte and inode capacity."
+msgstr ""
+"ລະບົບໄຟລ໌ຮາກຂອງເຊສຊັນສົດຈະແຕກໄຟລ໌ໜ້າຈໍຫຼັກລົງໃນ tmpfs ທີ່ມີຄວາມຈຸເລີ່ມຕົ້ນ "
+"75% ຂອງ RAM. ໃນການທົດລອງກ່ອນໜ້ານີ້ ເຄື່ອງສະເໝືອນທີ່ມີ 2 GiB "
+"ໃຊ້ພື້ນທີ່ລະບົບໄຟລ໌ຮາກຈົນໝົດເມື່ອໃຊ້ຮູບແບບໄອຄອນ Papirus. "
+"ການທົດສອບອິມເມຈສົດຈັດສັນ 8 GiB ໃນທັງສີ່ສະຖາປັດຕະຍະກຳ "
+"ເພື່ອແຕກໄຟລ໌ໜ້າຈໍຫຼັກແລະແອັບທີ່ມານຳກັນ ລວມທັງບຣາວເຊີ. ອິມເມຈ ppc64le ໃຊ້ໄອຄອນ"
+" Adwaita ເພາະໜ້າໜ່ວຍຄວາມຈຳຂະໜາດ 64 KiB "
+"ເຮັດໃຫ້ການແຕກໄຟລ໌ນ້ອຍໃຊ້ຊັບພະຍາກອນຫຼາຍຂຶ້ນ. "
+"ຕົວດຳເນີນການທົດສອບຈະປະຕິເສດຂໍ້ຜິດພາດຂອງຖານຂໍ້ມູນ APK "
+"ແລະໜ່ວຍຄວາມຈຳເຄີເນວຕອນບູດຢ່າງຊັດເຈນ ແລະບັນທຶກຄວາມຈຸເປັນໄບຕ໌ແລະ inode."
+
+msgid "Fragments"
+msgstr "Fragments"
+
+msgid "GNOME Calculator"
+msgstr "ເຄື່ອງຄິດໄລ່ (GNOME)"
+
+msgid "GNOME Characters"
+msgstr "ຕົວອັກສອນ (GNOME)"
+
+msgid "GNOME Fonts"
+msgstr "ແບບອັກສອນ (GNOME)"
+
+msgid "GNOME Snapshot"
+msgstr "ກ້ອງຖ່າຍຮູບ (GNOME Snapshot)"
+
+msgid " for photos and videos from a camera"
+msgstr " ສຳລັບຖ່າຍຮູບ ແລະ ວິດີໂອດ້ວຍກ້ອງ"
