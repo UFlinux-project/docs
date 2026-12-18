@@ -17,7 +17,7 @@ over a serial console or run headless — plan for that before flashing one.
 | Board id | `spacemit-k1` |
 | Boards | SpacemiT K1 family: Orange Pi RV2, Orange Pi R2S, BananaPi-F3 |
 | Architecture | riscv64 |
-| Kernel | UFLinux `orangepi-rv2` flavour (SpacemiT vendor tree) |
+| Kernel | UFLinux `orangepi-rv2` flavour (stable kernel.org release plus the RV2 patch set) |
 | Boot | U-Boot distro boot via `extlinux/extlinux.conf` |
 | Root filesystem | f2fs, label `UFLINUX_ROOT` |
 | Size | 6144 MiB uncompressed |
@@ -26,22 +26,29 @@ over a serial console or run headless — plan for that before flashing one.
 ## Why it is headless-first
 
 The Orange Pi RV2's SpacemiT Ky X1 is a RISC-V SoC of the K1 family, so the image is riscv64
-and runs its own kernel flavour, built from the SpacemiT vendor tree and carrying the
-`ky/x1_orangepi-rv2.dtb` device tree.
+and runs its own kernel flavour: the same stable kernel.org release the PC images use, with the
+RV2 patch set and `rv2_defconfig`, carrying the `spacemit/k1-orangepi-rv2.dtb` device tree.
 
-The mainline K1 device tree has **no display or GPU node**. The desktop does start, but
-there is nothing to draw on — the board is expected to be driven over the serial console
-(`ttyS0`) or run headless.
+That device tree describes the display pipeline and its HDMI output, so a monitor can carry the
+console — but nothing in this flavour has been booted on a board yet, and there is **no GPU
+node**, so there is no 3D acceleration and the desktop runs on software rendering. Plan on
+driving the board over the serial console (`ttyS0`), or headless, until a release has run on
+hardware.
 
 ## Booting
 
 The image reuses the board's **own U-Boot** through `extlinux/extlinux.conf` on the ESP,
 alongside the device trees under `dtbs/`. The menu offers three boards — Orange Pi RV2 with
-`ky/x1_orangepi-rv2.dtb`, Orange Pi R2S with `ky/x1_orangepi-r2s.dtb`, and Banana Pi F3 with no
-`FDT` line at all, which relies on the DTB U-Boot passes and is **not verified** — each in the
-standard, debug and console-only variants, with the RV2 standard entry as the default. Nothing
-is written to the bootloader environment, so an existing U-Boot setup keeps working. If you
+`spacemit/k1-orangepi-rv2.dtb`, Orange Pi R2S with `spacemit/k1-orangepi-r2s.dtb`, and Banana Pi
+F3 with `spacemit/k1-bananapi-f3.dtb` — each in the standard, debug and console-only variants,
+with the RV2 standard entry as the default. None of the three has been verified on hardware.
+Nothing is written to the bootloader environment, so an existing U-Boot setup keeps working. If you
 normally flash U-Boot separately, that step is unchanged.
+
+An installation from an earlier release has an `FDT` line naming `ky/x1_orangepi-rv2.dtb`, the
+device tree of the vendor kernel this flavour replaced. That file is no longer shipped, so edit
+the line in `/boot/extlinux/extlinux.conf` to the path above before upgrading the kernel, or the
+board will not boot after it.
 
 ## Writing it
 

@@ -17,7 +17,7 @@ nebo s provozem bez monitoru.
 | ID desky | `spacemit-k1` |
 | Desky | Rodina SpacemiT K1: Orange Pi RV2, Orange Pi R2S, BananaPi-F3 |
 | Architektura | riscv64 |
-| Jádro | varianta UFLinux `orangepi-rv2` (vendor strom SpacemiT) |
+| Jádro | varianta UFLinux `orangepi-rv2` (stablní vydání kernel.org plus sada záplat RV2) |
 | Spouštění | Spouštění distribuce pomocí U-Boot přes `extlinux/extlinux.conf` |
 | Kořenový souborový systém | f2fs, štítek `UFLINUX_ROOT` |
 | Velikost | 6144 MiB nekomprimováno |
@@ -26,22 +26,29 @@ nebo s provozem bez monitoru.
 ## Proč se počítá s provozem bez monitoru
 
 SpacemiT Ky X1 od Orange Pi RV2 je RISC-V SoC z rodiny K1, takže obraz je riscv64 a provozuje
-vlastní variantu kernelu, postavenou ze SpacemiT vendor stromu a nesoucí devicetree
-`ky/x1_orangepi-rv2.dtb`.
+vlastní variantu kernelu: stejné stablní vydání kernel.org jako obrazy pro PC, se sadou záplat
+RV2 a konfigurací `rv2_defconfig`, nesoucí devicetree `spacemit/k1-orangepi-rv2.dtb`.
 
-Strom zařízení K1 v hlavní větvi jádra **neobsahuje uzel pro displej ani GPU**. Pracovní
-prostředí se spustí, ale bez obrazového výstupu. K ovládání desky použijte sériovou
-konzoli (`ttyS0`) nebo desku provozujte bez monitoru.
+Ten devicetree popisuje zobrazovací pipeline i jeho HDMI výstup, takže konzoli unese i monitor —
+ale nic z této varianty zatím nebylo spuštěno na desce a **chybí uzel GPU**, tedy ani 3D
+akcelerace: pracovní prostředí běží na softwarovém vykreslování. Počítejte s ovládáním přes
+sériovou konzoli (`ttyS0`) nebo s provozem bez monitoru, dokud se jedno vydání neobejde na
+skutečné desce.
 
 ## Spuštění systému
 
 Obraz využívá **vlastní U-Boot desky** prostřednictvím `extlinux/extlinux.conf` na ESP spolu se
-stromy zařízení pod `dtbs/`. Menu nabízí tři desky — Orange Pi RV2 s `ky/x1_orangepi-rv2.dtb`,
-Orange Pi R2S s `ky/x1_orangepi-r2s.dtb` a Banana Pi F3 bez řádku `FDT`, která spoléhá na DTB,
-je jí předá U-Boot, a **není ověřena** — každou ve variantě standardní, ladící a jen pro
-konzoli, s výchozím záznamem RV2 standard. Do prostředí bootloaderu se nic nezapisuje, takže stávající
-nastavení U-Boot nadále funguje. Pokud normálně flashujete U-Boot samostatně, tento krok se
-nezmění.
+stromy zařízení pod `dtbs/`. Menu nabízí tři desky — Orange Pi RV2 s
+`spacemit/k1-orangepi-rv2.dtb`, Orange Pi R2S s `spacemit/k1-orangepi-r2s.dtb` a Banana Pi F3
+s `spacemit/k1-bananapi-f3.dtb` — každou ve variantě standardní, ladící a jen pro konzoli, s
+výchozím záznamem RV2 standard. Žádná ze tří nebyla na desce ověřena. Do prostředí bootloaderu
+se nic nezapisuje, takže stávající nastavení U-Boot nadále funguje. Pokud normálně flashujete
+U-Boot samostatně, tento krok se nezmění.
+
+Instalace z předchozího vydání má řádek `FDT` s názvem `ky/x1_orangepi-rv2.dtb`, tedy devicetree
+vendor kernelu, který tato varianta nahradila. Ten se už nedistribuuje, proto před aktualizací
+kernelu upravte řádek v `/boot/extlinux/extlinux.conf` na cestu uvedenou výše — bez toho se
+deska po aktualizaci nespustí.
 
 ## Zápis obrazu
 
