@@ -16,20 +16,17 @@ následující ověření v QEMU; kompatibilita fyzického hardwaru se liší.
 | x86_64 | nativní (stroj q35) | **BIOS a UEFI** |
 | aarch64 | nativní běžec ARM64 | sériová instalace a restart z XFS |
 | ppc64le | qemu-ppc64le | sériová instalace a restart z XFS |
-| riscv64 | qemu-riscv64 | nabídka GRUB v UEFI, sériová instalace a restart systému s F2FS |
+| riscv64 | qemu-riscv64 | nabídka GRUB v UEFI, sériová instalace a restart systému s XFS |
 
 Testování vydání zahrnuje start x86_64 v BIOS i UEFI a testy dalších architektur.
 Výsledek konkrétního běhu ověřte ve workflow a záznamech sestavení.
 
-Obrazy ISO spouštějí **GRUB** na všech architekturách. UFLinux variantu jádra instalují pouze
-x86_64 a aarch64; ppc64le a riscv64 instalují `linux-lts` od Alpine, protože pro ně žádná
-univerzální UFLinux varianta neexistuje — viz [Kernel a ladění systému](./kernel.md).
+ISO pro ppc64le používá jádro Alpine. Ostatní architektury používají jádro UFLinux.
 
 ## Cílová zařízení
 
 | ID desky | Sestavení balíčku | Spouštěcí firmware | Stav |
 | --- | --- | --- | --- |
-| `pc-f2fs` | nativní běžec x86_64 | GRUB, BIOS i UEFI na jednom disku | podporováno |
 | `pc-xfs` | nativní běžci x86_64 | GRUB, BIOS i UEFI na jednom disku | podporováno |
 | `rpi` | nativní běžec ARM64 | Firmware VideoCore, který zavádí jádro sám | podporováno |
 | `vm` | nativní běžce x86_64 a ARM64 | UEFI s GRUBem | podporováno |

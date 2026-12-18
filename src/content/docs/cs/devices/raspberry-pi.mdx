@@ -19,7 +19,7 @@ UFLinux `rpi`, spouštěný vlastním firmwarem VideoCore desky.
 | Architektura | aarch64 |
 | Jádro | varianta UFLinux `rpi` (strom nadace Raspberry Pi) |
 | Spouštění | Firmware VideoCore s `config.txt` |
-| Kořenový souborový systém | f2fs, štítek `UFLINUX_ROOT` |
+| Kořenový souborový systém | XFS na tenkém svazku LVM |
 | Velikost | 6144 MiB nekomprimováno |
 | Stav | Podporováno |
 
@@ -54,9 +54,7 @@ na [Obrazy zařízení](./index.md).
 ## Poznámky pro uživatele Raspberry Pi
 
 - Obraz vyžaduje firmware aarch64.
-- Souborový systém F2FS pomáhá rovnoměrně rozložit opotřebení karty SD. Kořenový oddíl
-  se v initramfs zvětší ještě před připojením, takže je celé místo k dispozici už při
-  [prvním spuštění](./index.md#co-je-při-startu-jinak).
+- Na větší kartě se při startu oba svazky XFS automaticky zvětší.
 - Pracovní prostředí se zobrazuje na připojeném monitoru. Sériová konzole používá
   výchozí rozhraní UART desky s nastavením 115200 8N1.
 - Funkčnost grafiky, HDMI, zvuku a Wi-Fi na fyzickém Raspberry Pi zatím není ověřená.

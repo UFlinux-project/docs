@@ -8,24 +8,8 @@ source: docs/device-images.md
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
-The two `pc-*` images install directly onto a PC's storage. Write the image,
-boot it and log in. These images carry both BIOS and UEFI boot chains on the
-same disk.
-
-## What they are
-
-| | `pc-xfs` | `pc-f2fs` |
-| --- | --- | --- |
-| For | PCs with a hard drive or SSD | PCs booted from a flash drive or SD card |
-| Architecture | x86_64 | x86_64 |
-| Kernel | UFLinux `x86_64` flavour | UFLinux `x86_64` flavour |
-| Boot | GRUB, BIOS and UEFI | GRUB, BIOS and UEFI |
-| Root filesystem | XFS, label `UFLINUX_ROOT` | f2fs with lz4 cluster compression |
-| Size | 6144 MiB uncompressed | 6144 MiB uncompressed |
-| Status | Supported | Supported |
-
-Both profiles are supported targets. QEMU checks each image in BIOS and UEFI. See
-[Device images](./index.md#how-solid-is-this) for the scope of the test coverage.
+Write the `pc-xfs` image to an x86_64 PC drive or USB stick. It boots with BIOS or UEFI.
+The system and home directories use separate XFS volumes in one thin pool.
 
 ## One disk, both firmware classes
 
@@ -52,15 +36,6 @@ build generates `grub.cfg` once and owns it — otherwise the distro helper woul
 menu on every package update, and on a `qcs6490` image it would rebuild an entry around a kernel
 the board cannot boot.
 
-## Choosing between the two
-
-`pc-xfs` uses XFS, the default filesystem for an ISO installation on x86_64.
-
-`pc-f2fs` is for the USB stick or SD card that has to survive thousands of small writes, and
-asks the kernel for F2FS's lz4 cluster compression (`compress_algorithm=lz4,compress_mode=fs`
-on the mount line, with the matching feature bits in the superblock — the build checks that
-the formatter really set them).
-
 ## Writing it
 
 ```sh
@@ -69,11 +44,7 @@ zstd -d < $IMG | sudo dd of=/dev/sda bs=8M oflag=direct status=progress
 sync
 ```
 
-The uncompressed image is 6144 MiB, so any larger drive, SSD or stick works. The root
-partition expands to fill it on first boot: XFS online through the first-boot service, F2FS
-offline in the initramfs. See
-[First boot](./index.md#first-boot-the-root-partition-grows) for how each one works and what
-a failure looks like.
+The 6144 MiB image expands automatically on larger drives.
 
 On first boot, create your account in [UFlinux Setup](../first-boot.md) on the display or serial console
 (`ttyS0`, 115200 8n1).
@@ -101,7 +72,6 @@ a PC image instead when:
 
 - you want to provision a machine from a script or a bench station rather than answer
   installer questions;
-- the system lives on a flash drive or SD card, where `pc-f2fs` is the better filesystem;
 - you want a re-flashable golden image: a known-good disk state you can put back on a
   machine in one `dd` rather than reinstall.
 

@@ -115,11 +115,6 @@ msgstr ""
 
 msgid ""
 "\n"
-"is given "
-msgstr ""
-
-msgid ""
-"\n"
 "launches the selection. "
 msgstr ""
 
@@ -141,13 +136,6 @@ msgstr ""
 msgid ""
 "\n"
 "on the client within 60 seconds."
-msgstr ""
-
-msgid ""
-"\n"
-"on the mount line, with the matching feature bits in the superblock — the "
-"build checks that\n"
-"the formatter really set them)."
 msgstr ""
 
 msgid ""
@@ -328,9 +316,6 @@ msgid ""
 "display recovers and the saved layout returns."
 msgstr ""
 
-msgid " — as well as on any filesystem it cannot identify from\n"
-msgstr ""
-
 msgid ""
 " — because on a large-RAM machine the percentage defaults let hundreds of\n"
 "megabytes of dirty pages accumulate, and one flush then blocks a desktop "
@@ -451,11 +436,6 @@ msgid ""
 "Plymouth plugin that reads "
 msgstr ""
 
-msgid ""
-" — the root filesystem of the\n"
-"board images and of "
-msgstr ""
-
 msgid " — verify that the control is unavailable."
 msgstr ""
 
@@ -561,12 +541,10 @@ msgid ""
 "diff, run "
 msgstr ""
 
-msgid " after restoring the UFLinux Files search service."
+msgid " after correcting the cause."
 msgstr ""
 
-msgid ""
-" after the storage devices have been located and\n"
-"before the root is mounted: "
+msgid " after restoring the UFLinux Files search service."
 msgstr ""
 
 msgid ""
@@ -634,12 +612,6 @@ msgid ""
 "check that it reports "
 msgstr ""
 
-msgid ""
-" and\n"
-"therefore boot Alpine's kernel. Device images always carry their board's "
-"flavour."
-msgstr ""
-
 msgid " and "
 msgstr ""
 
@@ -651,7 +623,8 @@ msgstr ""
 msgid ""
 " and a fake sysfs: a small board with a weak CPU gets LZ4 zram only, a "
 "large board\n"
-"gets Zstandard zram plus a swapfile plus zswap, an F2FS root gets a "
+"gets Zstandard zram plus a swapfile plus zswap, an unknown filesystem gets "
+"a "
 msgstr ""
 
 msgid " and a fresh "
@@ -682,11 +655,6 @@ msgid " and BFQ available on every queue."
 msgstr ""
 
 msgid " and browse a category, or search for the app name."
-msgstr ""
-
-msgid ""
-" and cannot create missing directories on a read-only filesystem, and\n"
-"without them OpenRC loses its device nodes and kernel interfaces."
 msgstr ""
 
 msgid " and choose "
@@ -786,13 +754,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-" and recreates those directories empty at mode 0755. They have to\n"
-"exist when the initramfs mounts the root read-only: Alpine moves its "
-"runtime mounts there\n"
-"before "
-msgstr ""
-
-msgid ""
 " and remove the installation\n"
 "media before handing over the computer. The mounted-target CLI accepts "
 msgstr ""
@@ -830,9 +791,6 @@ msgid " and sign in to a UFLinux account in ReGreet."
 msgstr ""
 
 msgid " and the board's "
-msgstr ""
-
-msgid " and the boot filesystem separately at "
 msgstr ""
 
 msgid " and the profile writes them into the initramfs."
@@ -911,11 +869,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-" asks\n"
-"for lz4 — adds "
-msgstr ""
-
-msgid ""
 " at\n"
 "115200 8n1) in addition to "
 msgstr ""
@@ -950,12 +903,6 @@ msgstr ""
 msgid ""
 " backend was detected\n"
 "and can re-run that probe."
-msgstr ""
-
-msgid ""
-" because it is built for the\n"
-"wear-levelling and small-write behaviour of SD cards, eMMC and USB flash "
-"drives. The "
 msgstr ""
 
 msgid ""
@@ -1008,9 +955,6 @@ msgstr ""
 msgid " but disables "
 msgstr ""
 
-msgid " but not "
-msgstr ""
-
 msgid " button."
 msgstr ""
 
@@ -1047,6 +991,17 @@ msgid ""
 msgstr ""
 
 msgid " certify wireless association."
+msgstr ""
+
+msgid ""
+" checks for\n"
+"additional space on every boot. On images and whole-disk installations it "
+"expands\n"
+"the final partition, physical volume, shared thin pool, both logical "
+"volumes and\n"
+"both XFS filesystems. It retries incomplete expansion on reboot. Prepared "
+"layouts\n"
+"stay under administrator control."
 msgstr ""
 
 msgid ""
@@ -1194,9 +1149,6 @@ msgid ""
 "from UFLinux and Alpine, and no Nura "
 msgstr ""
 
-msgid " elsewhere — "
-msgstr ""
-
 msgid ""
 " enabled build all four\n"
 "architectures. Publication requires a push of a valid version tag."
@@ -1224,13 +1176,6 @@ msgstr ""
 msgid ""
 " event. Only one tray menu is\n"
 "open at a time, and the flyout stays open while one of its menus is up."
-msgstr ""
-
-msgid ""
-" exists — which a device image\n"
-"writes with the board id — so it is inert on an ordinary installed system. "
-"When armed, it\n"
-"runs "
 msgstr ""
 
 msgid ""
@@ -1298,14 +1243,11 @@ msgstr ""
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
-"been re-tested on physical hardware. The other images, including both PC "
-"images, have not been\n"
+"been re-tested on physical hardware. The other images, including the PC "
+"image, have not been\n"
 "booted on physical hardware either. PC and VM images have configured QEMU "
 "boot tests,\n"
 "which do not establish physical hardware compatibility."
-msgstr ""
-
-msgid " flavour on those architectures and Alpine's\n"
 msgstr ""
 
 msgid " flavour, built from the board vendor's tree and installed normally."
@@ -1328,11 +1270,6 @@ msgid " for "
 msgstr ""
 
 msgid " for allocation failures."
-msgstr ""
-
-msgid ""
-" for an F2FS root so the check is not\n"
-"repeated."
 msgstr ""
 
 msgid " for backend and hardware details."
@@ -1359,11 +1296,6 @@ msgid " for GTK4 still take precedence over it."
 msgstr ""
 
 msgid " for hardware H.264"
-msgstr ""
-
-msgid ""
-" for how each one works and what\n"
-"a failure looks like."
 msgstr ""
 
 msgid ""
@@ -1442,9 +1374,6 @@ msgid ""
 msgstr ""
 
 msgid " for the repository configuration."
-msgstr ""
-
-msgid " for the scope of the test coverage."
 msgstr ""
 
 msgid " for the stages and work-directory rules, and\n"
@@ -1527,8 +1456,7 @@ msgid ""
 "card or eMMC, boots\n"
 "to the login screen, and uses an installed root filesystem. Every image "
 "expands to fill the\n"
-"storage medium on first boot: XFS images online, F2FS images offline in the "
-"initramfs. There\n"
+"storage medium on first boot. There\n"
 "is no squashfs modloop, no "
 msgstr ""
 
@@ -1614,6 +1542,11 @@ msgid ""
 msgstr ""
 
 msgid ""
+" image to an x86_64 PC drive or USB stick. It boots with BIOS or UEFI.\n"
+"The system and home directories use separate XFS volumes in one thin pool."
+msgstr ""
+
+msgid ""
 " image uses the same signed packages as the ISO. Its UEFI smoke tests\n"
 "check the expected kernel, the VirtIO disk, and the XFS root on x86_64 and "
 "aarch64. The\n"
@@ -1627,18 +1560,6 @@ msgid ""
 "and Bluetooth are unaffected — their firmware is in the "
 msgstr ""
 
-msgid ""
-" images install directly onto a PC's storage. Write the image,\n"
-"boot it and log in. These images carry both BIOS and UEFI boot chains on "
-"the\n"
-"same disk."
-msgstr ""
-
-msgid ""
-" images use XFS, the default for ISO installations on kernels\n"
-"that support it."
-msgstr ""
-
 msgid " in\n"
 msgstr ""
 
@@ -1648,6 +1569,33 @@ msgid ""
 msgstr ""
 
 msgid " in "
+msgstr ""
+
+msgid ""
+" in one LVM thin pool.\n"
+"Both draw from the same physical capacity as files are written. There is no "
+"fixed split.\n"
+"Back up your home directory before reinstalling. The installer erases both "
+"volumes.\n"
+msgstr ""
+
+msgid ""
+" in one LVM thin pool.\n"
+"Both draw from the same physical capacity as files are written. There is no "
+"fixed split.\n"
+"Back up your home directory before reinstalling. The installer erases both "
+"volumes. See "
+msgstr ""
+
+msgid ""
+" in one LVM thin pool.\n"
+"Both draw from the same physical capacity as files are written. There is no "
+"fixed split.\n"
+"Guided installation supports disks up to 32 TiB. The pool keeps about 2% of\n"
+"the volume group (up to 2 GiB) in reserve for emergencies. Each filesystem\n"
+"reports its own virtual capacity. Check Settings for shared free space.\n"
+"Back up your home directory before reinstalling. The installer erases both "
+"volumes."
 msgstr ""
 
 msgid " in place of "
@@ -1668,10 +1616,9 @@ msgstr ""
 
 msgid ""
 " in the\n"
-"current ISO boot menu. The installer can create or use existing XFS or F2FS "
-"partitions.\n"
-"The generic riscv64 ISO uses F2FS. Review the selected drive before "
-"confirming.\n"
+"current ISO boot menu. Guided installation erases the entire selected disk. "
+"The installer creates a 1 GiB boot\n"
+"filesystem and two XFS logical volumes for "
 msgstr ""
 
 msgid " in the 1 MiB BIOS boot partition, and its modules in\n"
@@ -1769,15 +1716,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-" into the\n"
-"initramfs. The hook is best-effort and never aborts the boot; a card of the "
-"image's own\n"
-"size, or a second boot after a successful growth, is a no-op. The "
-"first-boot service then\n"
-"only records "
-msgstr ""
-
-msgid ""
 " is\n"
 "neither configured nor patched for the platform's display — so HDMI stays "
 "black. That was\n"
@@ -1802,12 +1740,6 @@ msgid ""
 msgstr ""
 
 msgid " is dropped."
-msgstr ""
-
-msgid ""
-" is for the USB stick or SD card that has to survive thousands of small "
-"writes, and\n"
-"asks the kernel for F2FS's lz4 cluster compression ("
 msgstr ""
 
 msgid ""
@@ -1843,9 +1775,6 @@ msgid ""
 msgstr ""
 
 msgid " is set in\n"
-msgstr ""
-
-msgid " is the better filesystem;"
 msgstr ""
 
 msgid ""
@@ -1969,11 +1898,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-" mkinitfs feature, which the device profile enables\n"
-"for F2FS roots and which carries "
-msgstr ""
-
-msgid ""
 " mkinitfs features are\n"
 "replaced with boot-only lists, so early graphics and storage drivers load "
 "while the rest of the\n"
@@ -2038,9 +1962,6 @@ msgid ""
 "devices and vendor features still needs physical testing."
 msgstr ""
 
-msgid " on "
-msgstr ""
-
 msgid ""
 " on 17 November 2026. It appears on the\n"
 "taskbar Start button and as the "
@@ -2068,14 +1989,6 @@ msgid ""
 "workload. A machine that runs other people's code directly wants them on, "
 "so the choice is a\n"
 "setting rather than an opinion: see\n"
-msgstr ""
-
-msgid ""
-" on every architecture. Only x86_64 and aarch64 install a UFLinux kernel\n"
-"flavour; ppc64le and riscv64 install Alpine's "
-msgstr ""
-
-msgid " on ext4, XFS and btrfs, and "
 msgstr ""
 
 msgid " on it rather than trusting the shipped "
@@ -2135,7 +2048,7 @@ msgstr ""
 
 msgid ""
 " on the graphical or text welcome screen to prepare a\n"
-"computer for another person. Select the storage layout, review the disk "
+"computer for another person. Select the target disk, review the disk "
 "changes\n"
 "and confirm installation. Choose "
 msgstr ""
@@ -2146,12 +2059,6 @@ msgstr ""
 msgid ""
 " on the Raspberry Pi and Orange Pi ones), and the TCP stack is\n"
 "built with "
-msgstr ""
-
-msgid " on the root partition "
-msgstr ""
-
-msgid " on the root partition, then "
 msgstr ""
 
 msgid ""
@@ -2182,9 +2089,6 @@ msgstr ""
 msgid ""
 " only performs the\n"
 "package transaction and leaves the boot configuration unchanged."
-msgstr ""
-
-msgid " OpenRC service — from the\n"
 msgstr ""
 
 msgid " OpenRC service, which ships in the "
@@ -2304,9 +2208,6 @@ msgid ""
 "conflicts with this package."
 msgstr ""
 
-msgid " or reflashing."
-msgstr ""
-
 msgid " or run "
 msgstr ""
 
@@ -2341,6 +2242,15 @@ msgid " origin. "
 msgstr ""
 
 msgid " over HDMI on "
+msgstr ""
+
+msgid ""
+" overlap. Settings shows the shared capacity.\n"
+"At 80% and 90% usage, check the system log and free space. At 95%, managed "
+"pools\n"
+"can use an emergency reserve of 2% (up to 2 GiB). A full pool can interrupt "
+"writes\n"
+"to both filesystems. Delete unnecessary files and run "
 msgstr ""
 
 msgid ""
@@ -2393,11 +2303,6 @@ msgid ""
 "disabled entirely, switched from HTTPS to HTTP, and given a custom "
 "certificate instead of the\n"
 "generated self-signed one."
-msgstr ""
-
-msgid ""
-" package, published in the release repository but not bundled in the live\n"
-"ISO — runs early in the "
 msgstr ""
 
 msgid ""
@@ -2655,18 +2560,6 @@ msgid " returns an error. "
 msgstr ""
 
 msgid ""
-" rewrites on-disk metadata\n"
-"directly, and running it on a mounted root — even read-only, then remounted "
-"writable — can\n"
-"leave the kernel using stale metadata. The initramfs is the only point in "
-"the boot where the\n"
-"root is guaranteed to be unmounted, so it runs\n"
-msgstr ""
-
-msgid " root at "
-msgstr ""
-
-msgid ""
 " rule selects low-latency BFQ where available and\n"
 "128 KiB read-ahead on rotating disks. SSDs keep their default scheduler."
 msgstr ""
@@ -2681,11 +2574,6 @@ msgid ""
 "session leaves the service disabled. The installed 512 MiB reference VM "
 "checks for zram\n"
 "at priority 100 with disk swap disabled."
-msgstr ""
-
-msgid ""
-" runlevel, after filesystem checks and before the root remount\n"
-"and "
 msgstr ""
 
 msgid " runs "
@@ -2868,6 +2756,9 @@ msgid ""
 "command-forwarding API. "
 msgstr ""
 
+msgid " supports both BIOS and UEFI."
+msgstr ""
+
 msgid ""
 " supports EAP-TLS, PEAP/MSCHAPv2 and TTLS/PAP. Supply a valid CA, the\n"
 "expected server domain, and the matching identity/password or client "
@@ -2928,14 +2819,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-" targets are not boards but machines: they write to an internal disk or to "
-"a\n"
-"USB stick and boot via BIOS or x86_64 UEFI, so they are the only images "
-"that carry a BIOS and a\n"
-"UEFI boot chain on the same disk. See "
-msgstr ""
-
-msgid ""
 " taskbar shell, and UFLinux's own GTK4\n"
 "applications. Nothing pulls in a desktop environment. Settings and UFLinux "
 "Files use libadwaita; the desktop shell uses GTK4."
@@ -2947,9 +2830,6 @@ msgstr ""
 msgid ""
 " that signs\n"
 "those packages, and a build resolves one exact release tag ("
-msgstr ""
-
-msgid " The "
 msgstr ""
 
 msgid ""
@@ -3185,16 +3065,6 @@ msgid ""
 "without that archive, the package job records a fresh profile."
 msgstr ""
 
-msgid ""
-" to match a prepared root. On the\n"
-"generic riscv64 ISO use F2FS. The root must be empty apart from "
-msgstr ""
-
-msgid ""
-" to match; the kernel refuses the mount option unless\n"
-"both are present in the superblock, and the build verifies that it is."
-msgstr ""
-
 msgid " to name the whole boot drive."
 msgstr ""
 
@@ -3289,6 +3159,11 @@ msgid " to retry or "
 msgstr ""
 
 msgid ""
+" to return unused blocks. If expansion fails, check the disk\n"
+"layout and run "
+msgstr ""
+
+msgid ""
 " to search\n"
 "the index. Press "
 msgstr ""
@@ -3299,11 +3174,6 @@ msgid ""
 msgstr ""
 
 msgid " to search the current table."
-msgstr ""
-
-msgid ""
-" to see the default before formatting.\n"
-"Pass "
 msgstr ""
 
 msgid " to see the installed extensions. See\n"
@@ -3352,9 +3222,6 @@ msgstr ""
 msgid " to take a screenshot or start a recording."
 msgstr ""
 
-msgid " to those flags, and "
-msgstr ""
-
 msgid ""
 " to unmount a drive's volumes\n"
 "before removing it. If a volume is busy, close the files or applications "
@@ -3385,9 +3252,6 @@ msgid " use "
 msgstr ""
 
 msgid " user, and no live session."
-msgstr ""
-
-msgid " uses XFS, the default filesystem for an ISO installation on x86_64."
 msgstr ""
 
 msgid ""
@@ -3431,12 +3295,6 @@ msgid ""
 msgstr ""
 
 msgid " when the installer is running on the live desktop."
-msgstr ""
-
-msgid ""
-" when the kernel tries to use it, so the slower preallocation is the "
-"correct choice\n"
-"there."
 msgstr ""
 
 msgid ""
@@ -3666,11 +3524,6 @@ msgstr ""
 
 msgid ""
 ", and\n"
-"records "
-msgstr ""
-
-msgid ""
-", and\n"
 "the profile passes them to mkinitfs as "
 msgstr ""
 
@@ -3885,9 +3738,6 @@ msgstr ""
 msgid ", GTK4 and libadwaita"
 msgstr ""
 
-msgid ", label "
-msgstr ""
-
 msgid ""
 ", launched on demand. Screenshots are saved as WebP\n"
 "in your Pictures folder and copied to the clipboard. Recording goes through "
@@ -4005,11 +3855,6 @@ msgstr ""
 msgid ""
 ", select your access point,\n"
 "and enter the passphrase. From a console, "
-msgstr ""
-
-msgid ""
-", since those architectures have no\n"
-"UFLinux flavour for a generic image — see\n"
 msgstr ""
 
 msgid ""
@@ -4248,9 +4093,6 @@ msgstr ""
 msgid ", writing below\n"
 msgstr ""
 
-msgid ", XFS on "
-msgstr ""
-
 msgid "; each has its own "
 msgstr ""
 
@@ -4455,11 +4297,6 @@ msgstr ""
 
 msgid ""
 ".\n"
-"Run "
-msgstr ""
-
-msgid ""
-".\n"
 "Search by a native or translated name, or by a code such as "
 msgstr ""
 
@@ -4496,6 +4333,11 @@ msgid ""
 msgstr ""
 
 msgid ""
+".\n"
+"The two free-space figures from "
+msgstr ""
+
+msgid ""
 ". A\n"
 "live image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The "
 "PowerPC\n"
@@ -4504,17 +4346,8 @@ msgid ""
 msgstr ""
 
 msgid ""
-". A later manual partition change is therefore not\n"
-"undone, and a reboot does not repeat the work. Failures are warnings, not "
-"boot failures."
-msgstr ""
-
-msgid ""
 ". A regular installation creates the account during\n"
 "installation and goes straight to sign-in on the next boot."
-msgstr ""
-
-msgid ". A swap file must not contain holes, and F2FS reports a hole as a hard\n"
 msgstr ""
 
 msgid ""
@@ -4526,6 +4359,12 @@ msgstr ""
 msgid ""
 ". Allow more RAM for\n"
 "applications such as a browser."
+msgstr ""
+
+msgid ""
+". Allow room for\n"
+"the installed files and package cache. The CLI preserves the partition "
+"table."
 msgstr ""
 
 msgid ". Alpine's desktop packages largely live in "
@@ -4619,9 +4458,6 @@ msgid ""
 "installer with guided disk setup or prepared partitions."
 msgstr ""
 
-msgid ". It does nothing unless "
-msgstr ""
-
 msgid ""
 ". It is a\n"
 "firmware blob, so that costs little; it is replaced by flashing a newer "
@@ -4687,9 +4523,6 @@ msgstr ""
 msgid ". Leave out "
 msgstr ""
 
-msgid ". Leave space for the installed files and package cache."
-msgstr ""
-
 msgid ""
 ". Live images unpack into a tmpfs root whose default capacity is 75% of "
 "RAM.\n"
@@ -4697,7 +4530,7 @@ msgid ""
 "The PowerPC image defaults to Adwaita icons."
 msgstr ""
 
-msgid ". Mount a writable\n"
+msgid ". Mount the boot filesystem at "
 msgstr ""
 
 msgid ""
@@ -4806,11 +4639,6 @@ msgid ""
 "theme lives in "
 msgstr ""
 
-msgid ""
-". The\n"
-"work belongs to the "
-msgstr ""
-
 msgid ". The "
 msgstr ""
 
@@ -4838,11 +4666,6 @@ msgid ""
 msgstr ""
 
 msgid ""
-". The explicit type means the initramfs carries only the one\n"
-"filesystem module it needs. A target that wants F2FS cluster compression — "
-msgstr ""
-
-msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, "
 "and\n"
 "Alpine's initramfs passes root to BusyBox "
@@ -4859,6 +4682,9 @@ msgid ""
 ". The GRUB entry loads the Q6A device tree\n"
 "from the UFLinux kernel package and applies any advertised EFI device-tree "
 "fixups."
+msgstr ""
+
+msgid ". The initramfs activates the thin pool before mounting root."
 msgstr ""
 
 msgid ""
@@ -5025,13 +4851,6 @@ msgid ""
 "local display and the configured serial console. Choose "
 msgstr ""
 
-msgid ""
-") indicates damage that was already there. The offline resize\n"
-"removes the unsafe online operation; it does not repair a damaged card. "
-"Preserve your data\n"
-"before running an offline "
-msgstr ""
-
 msgid ") is built in, probes while the initramfs is still running, and asks for\n"
 msgstr ""
 
@@ -5138,7 +4957,7 @@ msgstr ""
 msgid "1. Download and verify"
 msgstr ""
 
-msgid "1050624, or 1052672 on the PC images"
+msgid "1050624, or 1052672 on PC"
 msgstr ""
 
 msgid "159.71 MiB"
@@ -5262,9 +5081,6 @@ msgid "a missing step or wrong flag in a procedure;"
 msgstr ""
 
 msgid "a new regular user with password-authenticated "
-msgstr ""
-
-msgid "A reported reboot failure ("
 msgstr ""
 
 msgid ""
@@ -5393,6 +5209,9 @@ msgid ""
 "go to\n"
 msgstr ""
 
+msgid "After mounting both filesystems, the OpenRC service "
+msgstr ""
+
 msgid "After upgrading, review "
 msgstr ""
 
@@ -5488,9 +5307,6 @@ msgid ""
 msgstr ""
 
 msgid "An installed system is developed and accepted at "
-msgstr ""
-
-msgid "An ISO install takes the "
 msgstr ""
 
 msgid "An unpacked package gets no triggers and "
@@ -5647,11 +5463,6 @@ msgid ""
 "is not a substitute for validating a changed desktop stack."
 msgstr ""
 
-msgid ""
-"Before the image is formatted, the rootfs snapshot drops the build-time "
-"contents of "
-msgstr ""
-
 msgid "Before you change the distribution"
 msgstr ""
 
@@ -5769,9 +5580,7 @@ msgstr ""
 msgid "Both images ship "
 msgstr ""
 
-msgid ""
-"Both profiles are supported targets. QEMU checks each image in BIOS and "
-"UEFI. See\n"
+msgid "Both XFS volumes automatically expand to share the card."
 msgstr ""
 
 msgid "Brightness"
@@ -5873,6 +5682,9 @@ msgstr ""
 msgid "Check GTK and compositor window buttons against the "
 msgstr ""
 
+msgid "Check physical usage with "
+msgstr ""
+
 msgid "Check the devices listed by "
 msgstr ""
 
@@ -5924,9 +5736,6 @@ msgid "Choose your language and keyboard, then install UFlinux or try the deskto
 msgstr ""
 
 msgid "Choose your time zone using the map or search for a nearby city."
-msgstr ""
-
-msgid "Choosing between the two"
 msgstr ""
 
 msgid "CI and publishing"
@@ -6577,8 +6386,8 @@ msgid "Every image carries Alpine's "
 msgstr ""
 
 msgid ""
-"Every image has a GPT with an ESP and a root partition; the two PC images "
-"add a BIOS boot\n"
+"Every image has a GPT with an ESP and a root partition; the PC image adds a "
+"BIOS boot\n"
 "partition between them, because GRUB's BIOS core image needs somewhere to "
 "live that is not a\n"
 "filesystem:"
@@ -6630,37 +6439,6 @@ msgid "Explore UFLinux Web Browser"
 msgstr ""
 
 msgid "F2"
-msgstr ""
-
-msgid "f2fs"
-msgstr ""
-
-msgid "F2FS"
-msgstr ""
-
-msgid "f2fs (lz4)"
-msgstr ""
-
-msgid ""
-"f2fs is used deliberately for SD-card wear levelling. The root is grown "
-"offline in the\n"
-"initramfs, before it is mounted, so the full size is there from the first "
-"boot — see\n"
-msgstr ""
-
-msgid "f2fs is used on the single-board targets and on "
-msgstr ""
-
-msgid "f2fs on boards and "
-msgstr ""
-
-msgid "F2FS roots grow offline, in the initramfs."
-msgstr ""
-
-msgid "f2fs with lz4 cluster compression"
-msgstr ""
-
-msgid "f2fs, label "
 msgstr ""
 
 msgid "F3"
@@ -6734,9 +6512,6 @@ msgstr ""
 msgid "Firmware is Alpine's "
 msgstr ""
 
-msgid "First boot"
-msgstr ""
-
 msgid "First boot and system setup"
 msgstr ""
 
@@ -6780,9 +6555,6 @@ msgid "Folder actions"
 msgstr ""
 
 msgid "Footer links"
-msgstr ""
-
-msgid "For"
 msgstr ""
 
 msgid "For a failed download, press "
@@ -6847,7 +6619,10 @@ msgstr ""
 
 msgid ""
 "Full-matrix runs check serial installation and reboot. aarch64 and ppc64le "
-"use XFS. riscv64 uses F2FS and checks the UEFI GRUB menu."
+"use XFS. riscv64 uses XFS and checks the UEFI GRUB menu."
+msgstr ""
+
+msgid "Generic ISO"
 msgstr ""
 
 msgid "Get started"
@@ -6931,9 +6706,6 @@ msgstr ""
 msgid "GRUB, BIOS + UEFI"
 msgstr ""
 
-msgid "GRUB, BIOS and UEFI"
-msgstr ""
-
 msgid "GRUB, BIOS and UEFI on one disk"
 msgstr ""
 
@@ -6969,6 +6741,12 @@ msgstr ""
 msgid ""
 "GUI, desktop shell, capture tool, daemon compatibility package, system "
 "helper, OpenRC, documentation and debug symbols (eight)"
+msgstr ""
+
+msgid ""
+"Guided installation erases the entire selected disk. The installer creates "
+"a 1 GiB boot\n"
+"filesystem and two XFS logical volumes for "
 msgstr ""
 
 msgid "H.264 is for native clients such as mstsc, FreeRDP and Remmina. "
@@ -7304,7 +7082,7 @@ msgstr ""
 msgid "ISO installer"
 msgstr ""
 
-msgid "ISO installs, "
+msgid "ISO installs and "
 msgstr ""
 
 msgid "ISO matrix"
@@ -7316,16 +7094,15 @@ msgstr ""
 msgid "Isolated compile outputs before collection"
 msgstr ""
 
-msgid "ISOs boot "
+msgid ""
+"ISOs use GRUB. PowerPC uses Alpine’s kernel. The other architectures use "
+"UFlinux kernels. See\n"
 msgstr ""
 
 msgid "issue tracker of the documentation repo"
 msgstr ""
 
 msgid "It is disabled by default."
-msgstr ""
-
-msgid "It uses "
 msgstr ""
 
 msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
@@ -7479,6 +7256,9 @@ msgstr ""
 msgid "Loupe"
 msgstr ""
 
+msgid "LVM"
+msgstr ""
+
 msgid "LZ4 on "
 msgstr ""
 
@@ -7598,6 +7378,9 @@ msgstr ""
 msgid "Mount at "
 msgstr ""
 
+msgid "Mount two distinct, writable, empty XFS thin volumes from the same pool at\n"
+msgstr ""
+
 msgid "Move the window to an adjacent display"
 msgstr ""
 
@@ -7647,9 +7430,6 @@ msgid "Native PowerPC"
 msgstr ""
 
 msgid "native x86_64 and ARM64 runners"
-msgstr ""
-
-msgid "native x86_64 runner"
 msgstr ""
 
 msgid "native x86_64 runners"
@@ -7838,6 +7618,13 @@ msgid "On the live ISO, choose "
 msgstr ""
 
 msgid ""
+"On thin LVM, the service checks physical pool capacity and writes the "
+"entire\n"
+"swapfile before activating it. It keeps at least 15% or 2 GiB free, "
+"whichever is larger."
+msgstr ""
+
+msgid ""
 "On x86_64 the installer automatically downloads the UFlinux NVIDIA driver "
 "if\n"
 "online and all NVIDIA graphics cards are GTX 16, RTX 20 or newer "
@@ -7846,9 +7633,6 @@ msgid ""
 "keeps\n"
 "the stock kernel as a fallback. Offline users can add the driver in "
 "Settings."
-msgstr ""
-
-msgid "once"
 msgstr ""
 
 msgid "One disk, both firmware classes"
@@ -7871,6 +7655,9 @@ msgid ""
 msgstr ""
 
 msgid "Only one screen can control setup at a time. To switch screens, return to\n"
+msgstr ""
+
+msgid "Only PowerPC uses Alpine’s generic kernel."
 msgstr ""
 
 msgid "Open "
@@ -8072,10 +7859,10 @@ msgstr ""
 msgid "Pause"
 msgstr ""
 
-msgid "PCs"
+msgid "PC image"
 msgstr ""
 
-msgid "PCs booted from a flash drive or SD card"
+msgid "PCs"
 msgstr ""
 
 msgid "PCs with a hard drive or SSD"
@@ -8191,13 +7978,7 @@ msgstr ""
 msgid "ppc64le"
 msgstr ""
 
-msgid "ppc64le and riscv64 have no UFLinux flavour for the generic ISO"
-msgstr ""
-
 msgid "Preferences"
-msgstr ""
-
-msgid "Prepare and mount the partitions before running "
 msgstr ""
 
 msgid "Prepares the root and toolchain."
@@ -8403,7 +8184,7 @@ msgid ""
 "the VM and PC profiles."
 msgstr ""
 
-msgid "remainder minus one alignment gap"
+msgid "remaining space minus alignment"
 msgstr ""
 
 msgid "Remote Desktop"
@@ -8520,9 +8301,6 @@ msgid "Rolling back"
 msgstr ""
 
 msgid "ROOM FOR YOUR IDEAS"
-msgstr ""
-
-msgid "ROOT"
 msgstr ""
 
 msgid ""
@@ -8794,6 +8572,9 @@ msgstr ""
 msgid "Setup uses the "
 msgstr ""
 
+msgid "shared XFS root and home"
+msgstr ""
+
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
 "and release status."
@@ -8934,6 +8715,9 @@ msgstr ""
 msgid ""
 "SSH is not enabled, so the machine is not reachable from the network by "
 "default."
+msgstr ""
+
+msgid "Stable Linux"
 msgstr ""
 
 msgid "Stage"
@@ -9145,6 +8929,9 @@ msgstr ""
 msgid "The "
 msgstr ""
 
+msgid "The 6144 MiB image expands automatically on larger drives."
+msgstr ""
+
 msgid ""
 "The actionlint config recognises the documented Ubuntu runner labels "
 "because its built-in\n"
@@ -9218,14 +9005,6 @@ msgstr ""
 msgid "The Connect to Server dialog with SMB address and login fields"
 msgstr ""
 
-msgid ""
-"The current guided installers can create or use an existing XFS or F2FS "
-"root.\n"
-"The command-line installer uses prepared partitions. F2FS is required on "
-"the\n"
-"generic riscv64 ISO. See "
-msgstr ""
-
 msgid "The current installed x86_64 test uses "
 msgstr ""
 
@@ -9234,7 +9013,7 @@ msgid ""
 "checks\n"
 "under BIOS and UEFI. It also checks serial installation and reboot on "
 "aarch64,\n"
-"ppc64le and riscv64. The riscv64 test uses F2FS and checks the UEFI GRUB "
+"ppc64le and riscv64. The riscv64 test uses XFS and checks the UEFI GRUB "
 "menu.\n"
 "PC and VM disk images have separate QEMU checks. Device images are "
 "supplementary.\n"
@@ -9427,22 +9206,6 @@ msgid ""
 msgstr ""
 
 msgid "The GTK4 UI. The only process that registers a polkit authentication agent."
-msgstr ""
-
-msgid ""
-"The guided option erases the selected disk and creates an XFS or F2FS root "
-"and a 1 GiB boot\n"
-"filesystem. XFS is the default where the kernel supports it. Select F2FS on "
-"the generic\n"
-"riscv64 ISO. The prepared option uses an existing empty XFS or F2FS root "
-"and compatible boot\n"
-"partition on the same disk; it does not format them but may replace boot "
-"files or\n"
-"bootloader sectors. Mounted and live-media disks cannot be selected. Allow "
-"at least 8 GiB\n"
-"for the root and additional space for boot and package cache. DASD and "
-"board-specific\n"
-"U-Boot layouts are outside the ISO installer."
 msgstr ""
 
 msgid "The headless harness also runs Files integration phases: "
@@ -9901,9 +9664,6 @@ msgid ""
 "action: clocks, timezones and time synchronization ("
 msgstr ""
 
-msgid "the system lives on a flash drive or SD card, where "
-msgstr ""
-
 msgid ""
 "The taskbar carries Start, Search, Overview, Show desktop, pinned "
 "favourites and\n"
@@ -9957,14 +9717,6 @@ msgid "The UFLinux Web Browser in its dark appearance"
 msgstr ""
 
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
-msgstr ""
-
-msgid ""
-"The uncompressed image is 6144 MiB, so any larger drive, SSD or stick "
-"works. The root\n"
-"partition expands to fill it on first boot: XFS online through the "
-"first-boot service, F2FS\n"
-"offline in the initramfs. See\n"
 msgstr ""
 
 msgid "The unified desktop"
@@ -10200,7 +9952,7 @@ msgid ""
 "are unaffected."
 msgstr ""
 
-msgid "UEFI GRUB menu, serial installation and installed F2FS reboot"
+msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr ""
 
 msgid "UEFI on x86_64, aarch64, or riscv64"
@@ -10385,7 +10137,7 @@ msgstr ""
 
 msgid ""
 "UFLinux uses project kernel flavours for x86_64 and aarch64 ISOs and device\n"
-"images. The generic ppc64le and riscv64 ISOs use Alpine's "
+"images. The generic ppc64le ISO uses Alpine's "
 msgstr ""
 
 msgid "UFLinux Web Browser"
@@ -10655,9 +10407,6 @@ msgid ""
 "session service, and the applications that ship."
 msgstr ""
 
-msgid "What they are"
-msgstr ""
-
 msgid "What to expect on unusual hardware"
 msgstr ""
 
@@ -10815,6 +10564,9 @@ msgstr ""
 msgid "Workarounds for CPU vulnerabilities."
 msgstr ""
 
+msgid "Write the "
+msgstr ""
+
 msgid "Write the ISO to a USB stick with GNOME Disks, "
 msgstr ""
 
@@ -10839,10 +10591,7 @@ msgstr ""
 msgid "XFS"
 msgstr ""
 
-msgid "XFS and ext4 roots grow online."
-msgstr ""
-
-msgid "XFS, label "
+msgid "XFS on thin LVM"
 msgstr ""
 
 msgid ""

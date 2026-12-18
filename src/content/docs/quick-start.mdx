@@ -96,8 +96,10 @@ See [Desktop overview](./desktop/overview.md) and [Keyboard shortcuts](./referen
 ## 5. Install when you are ready
 
 Open **Install UFLinux** on the live desktop or choose **Text-based Installer** in the
-current ISO boot menu. The installer can create or use existing XFS or F2FS partitions.
-The generic riscv64 ISO uses F2FS. Review the selected drive before confirming.
+current ISO boot menu. Guided installation erases the entire selected disk. The installer creates a 1 GiB boot
+filesystem and two XFS logical volumes for `/` and `/home` in one LVM thin pool.
+Both draw from the same physical capacity as files are written. There is no fixed split.
+Back up your home directory before reinstalling. The installer erases both volumes.
 [Installation](./installing.md) covers all three installer entry points. You can
 also use a preinstalled [device image](./devices/index.md).
 

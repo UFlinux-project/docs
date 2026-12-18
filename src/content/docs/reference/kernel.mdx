@@ -7,7 +7,7 @@ source: docs/building.md
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
 UFLinux uses project kernel flavours for x86_64 and aarch64 ISOs and device
-images. The generic ppc64le and riscv64 ISOs use Alpine's `linux-lts`.
+images. The generic ppc64le ISO uses Alpine's `linux-lts`.
 
 ## Where the kernel comes from
 
@@ -29,7 +29,8 @@ Systems obtain kernel updates from `v3 https://repo.uflinux.org/apk/v3.25/uflinu
 
 | Flavour | Architecture | Built from | Used by |
 | --- | --- | --- | --- |
-| `x86_64` | x86_64 | latest stable kernel.org release, Alpine's stable generic config | ISO installs, `pc-xfs`, `pc-f2fs` |
+| `x86_64` | x86_64 | Stable Linux | ISO installs and `pc-xfs` |
+| `riscv64` | riscv64 | Stable Linux | Generic ISO |
 | `nvidia` | x86_64 | the same, plus the latest NVIDIA open GPU kernel modules as a third package | NVIDIA-enabled x86_64 installations |
 | `virt-x86_64` | x86_64 | the same source, Alpine's stable VirtIO guest config | `vm` image |
 | `aarch64` | aarch64 | latest stable kernel.org release, Alpine's stable generic config | aarch64 ISO installs |
@@ -43,9 +44,7 @@ as the default; MGLRU is enabled at boot where the final configuration supports 
 BORE and le9uo scheduler patches are applied when one exists for that kernel series. The
 release manifest reports per-target patch hashes and which optimizations were omitted.
 
-An ISO install takes the `x86_64` or `aarch64` flavour on those architectures and Alpine's
-`linux-lts` elsewhere — **ppc64le and riscv64 have no UFLinux flavour for the generic ISO** and
-therefore boot Alpine's kernel. Device images always carry their board's flavour.
+Only PowerPC uses Alpine’s generic kernel.
 
 ## How it is built
 

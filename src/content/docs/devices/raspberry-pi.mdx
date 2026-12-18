@@ -19,7 +19,7 @@ the UFLinux `rpi` kernel flavour, booted by the board's own VideoCore firmware.
 | Architecture | aarch64 |
 | Kernel | UFLinux `rpi` flavour (Raspberry Pi foundation tree) |
 | Boot | VideoCore firmware with `config.txt` |
-| Root filesystem | f2fs, label `UFLINUX_ROOT` |
+| Root filesystem | XFS on thin LVM |
 | Size | 6144 MiB uncompressed |
 | Status | Supported |
 
@@ -55,9 +55,7 @@ Full details — layout, first login, the resize service, and updates — are on
 ## Notes for Pi users
 
 - The image requires aarch64 firmware.
-- f2fs is used deliberately for SD-card wear levelling. The root is grown offline in the
-  initramfs, before it is mounted, so the full size is there from the first boot — see
-  [First boot](./index.md#first-boot-the-root-partition-grows).
+- Both XFS volumes automatically expand to share the card.
 - The desktop expects a local display; the serial console is configured at 115200 8n1 on
   the board's default UART.
 - Physical GPU, HDMI, audio and Wi-Fi behaviour on a Pi has not been certified. Alpine's

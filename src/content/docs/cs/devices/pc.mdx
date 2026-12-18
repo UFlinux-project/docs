@@ -7,24 +7,7 @@ source: docs/device-images.md
 
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
-Obrazy `pc-*` jsou UFLinux zapsaný přímo na úložiště počítače: žádná live session ani
-instalátor — obraz nahrajete, nabootujete a přihlásíte se. Jsou to jediné cílové obrazy,
-které nejsou desky, a jediné, které mají na jednom disku bootovací řetězec pro BIOS i UEFI.
-
-## Co to je
-
-| | `pc-xfs` | `pc-f2fs` |
-| --- | --- | --- |
-| Pro | Počítače s pevným diskem nebo SSD | Počítače bootující z flash disku nebo SD karty |
-| Architektura | x86_64 | x86_64 |
-| Kernel | varianta UFLinux `x86_64` | varianta UFLinux `x86_64` |
-| Boot | GRUB, BIOS i UEFI | GRUB, BIOS i UEFI |
-| Kořenový souborový systém | XFS s labelem `UFLINUX_ROOT` | f2fs s lz4 kompresí clusterů |
-| Velikost | 6144 MiB bez komprese | 6144 MiB bez komprese |
-| Stav | Podporováno | Podporováno |
-
-Oba profily jsou podporované. QEMU ověřuje každý obraz v BIOSu i UEFI. Rozsah ověření
-popisují [Obrazy pro zařízení](./index.md#jak-číst-stav-zařízení).
+Obraz `pc-xfs` podporuje BIOS i UEFI a používá dva svazky XFS ve společném fondu LVM.
 
 ## Jeden disk, dvě kategorie firmwaru
 
@@ -49,15 +32,6 @@ konfiguraci bootloaderu. Tyto obrazy nastavují `disable_trigger=1` v `/etc/upda
 protože build `grub.cfg` vygeneruje jednou a spravuje ho — jinak by se s ním distro pomocník
 přel na každé aktualizaci balíčku.
 
-## Jak se mezi obrazy rozhodnout
-
-`pc-xfs` používá XFS, výchozí souborový systém při instalaci z ISO na x86_64.
-
-`pc-f2fs` je pro USB flash nebo SD kartu, které musí vydržet tisíce drobných zápisů, a
-žádá kernel o lz4 kompresi clusterů ve F2FS (`compress_algorithm=lz4,compress_mode=fs`
-na řádku připojení s odpovídajícími feature bity v superblocku — build ověřuje, že je
-formátovač skutečně nastavil).
-
 ## Jak ho zapsat
 
 ```sh
@@ -67,10 +41,7 @@ sync
 ```
 
 Nekomprimovaný obraz má 6144 MiB, takže postačí jakýkoli větší disk, SSD nebo flash.
-Kořenový oddíl se při prvním startu roztáhne na celou velikost: XFS online prostřednictvím
-služby prvního startu, F2FS offline v initramfs. Viz
-[První start](./index.md#co-je-při-startu-jinak), jak každá z cest funguje
-a jak vypaduje chyba.
+Služba `uflinux-device` při startu rozšíří oba svazky podle velikosti disku.
 
 Při prvním spuštění si v průvodci [Nastavení UFlinuxu](../first-boot.md) vytvořte účet na obrazovce nebo
 přes sériovou konzoli (`ttyS0`, 115200 8n1). Své heslo používejte i pro `sudo` a `doas`.
@@ -96,7 +67,6 @@ zvolte, když:
 
 - chcete stroj připravit skriptem nebo z měřicí stanice místo odpovídání otázek
   instalátoru;
-- systém žije na USB flashi nebo SD kartě, kde je `pc-f2fs` lepší volbou souborového
   systému;
 - chcete znovu přehratelný zlatý obraz: známý dobrý stav disku, který na stroj vrátíte
   jedním `dd` místo reinstalace.

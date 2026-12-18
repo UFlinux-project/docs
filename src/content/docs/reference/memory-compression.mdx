@@ -65,11 +65,8 @@ An eligible machine can use a `/swapfile` because no UFLinux image creates a swa
 partition. The service creates the file once, marks it `0600`, runs `mkswap -L uflinux-swap`,
 and enables it at the lower priority so that zram is always filled first.
 
-It uses `fallocate` on ext4, XFS and btrfs, and `dd` on **F2FS** — the root filesystem of the
-board images and of `pc-f2fs` — as well as on any filesystem it cannot identify from
-`/proc/mounts`. A swap file must not contain holes, and F2FS reports a hole as a hard
-`-EINVAL` when the kernel tries to use it, so the slower preallocation is the correct choice
-there.
+On thin LVM, the service checks physical pool capacity and writes the entire
+swapfile before activating it. It keeps at least 15% or 2 GiB free, whichever is larger.
 
 ## Overriding
 
@@ -94,7 +91,7 @@ restart does not leak a device.
 
 The policy is checked by `tests/test_zram_policy.py`, which runs the real `start()` against a
 fake `/proc` and a fake sysfs: a small board with a weak CPU gets LZ4 zram only, a large board
-gets Zstandard zram plus a swapfile plus zswap, an F2FS root gets a `dd`-written swapfile,
+gets Zstandard zram plus a swapfile plus zswap, an unknown filesystem gets a `dd`-written swapfile,
 `conf.d` values win, a missing zswap costs only the second layer, and a machine without zram
 fails. A companion test checks the service's `depend()` edges against Alpine's own sysinit and
 boot dependency graph.

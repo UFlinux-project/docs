@@ -24,7 +24,7 @@ when you install UFlinux.
 ## OEM installation and first boot
 
 Choose **OEM installation** on the graphical or text welcome screen to prepare a
-computer for another person. Select the storage layout, review the disk changes
+computer for another person. Select the target disk, review the disk changes
 and confirm installation. Choose **Shut Down** and remove the installation
 media before handing over the computer. The mounted-target CLI accepts `--oem`
 in place of `--user`. Leave out `--hostname` and `--suite`.
@@ -58,13 +58,13 @@ and opens **Settings → Network** when the installer is running on the live des
 
 <Screenshot name="installer-network" />
 
-The guided option erases the selected disk and creates an XFS or F2FS root and a 1 GiB boot
-filesystem. XFS is the default where the kernel supports it. Select F2FS on the generic
-riscv64 ISO. The prepared option uses an existing empty XFS or F2FS root and compatible boot
-partition on the same disk; it does not format them but may replace boot files or
-bootloader sectors. Mounted and live-media disks cannot be selected. Allow at least 8 GiB
-for the root and additional space for boot and package cache. DASD and board-specific
-U-Boot layouts are outside the ISO installer.
+Guided installation erases the entire selected disk. The installer creates a 1 GiB boot
+filesystem and two XFS logical volumes for `/` and `/home` in one LVM thin pool.
+Both draw from the same physical capacity as files are written. There is no fixed split.
+Guided installation supports disks up to 32 TiB. The pool keeps about 2% of
+the volume group (up to 2 GiB) in reserve for emergencies. Each filesystem
+reports its own virtual capacity. Check Settings for shared free space.
+Back up your home directory before reinstalling. The installer erases both volumes.
 
 <Screenshot name="installer-storage" />
 
@@ -114,12 +114,9 @@ fails, press R to retry or S to skip it.
 
 ## Command-line installer
 
-Prepare and mount the partitions before running `uflinux-install`. Mount a writable
-**XFS** or **F2FS** root at `/mnt` and the boot filesystem separately at `/mnt/boot`.
-Run `uflinux-install --print-root-filesystem` to see the default before formatting.
-Pass `--filesystem xfs` or `--filesystem f2fs` to match a prepared root. On the
-generic riscv64 ISO use F2FS. The root must be empty apart from `boot` and
-`lost+found`. Leave space for the installed files and package cache.
+Mount two distinct, writable, empty XFS thin volumes from the same pool at
+`/mnt` and `/mnt/home`. Mount the boot filesystem at `/mnt/boot`. Allow room for
+the installed files and package cache. The CLI preserves the partition table.
 
 | Firmware | Mount at `/mnt/boot` | Additional requirements |
 | --- | --- | --- |

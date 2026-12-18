@@ -7,7 +7,7 @@ source: docs/building.md
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
 UFLinux používá vlastní varianty jádra pro ISO x86_64 a aarch64 a pro obrazy
-zařízení. Obecná ISO pro ppc64le a riscv64 používají `linux-lts` z Alpine.
+zařízení. ISO pro ppc64le používá `linux-lts` z Alpine.
 
 ## Odkud kernel pochází
 
@@ -29,13 +29,14 @@ Aktualizace jádra systém získává z `v3 https://repo.uflinux.org/apk/v3.25/u
 
 | Varianta | Architektura | Sestaveno ze | Používá ji |
 | --- | --- | --- | --- |
-| `x86_64` | x86_64 | nejnovější stabilní vydání kernel.org, stabilní obecná konfigurace Alpine | instalace z ISO, `pc-xfs`, `pc-f2fs` |
+| `x86_64` | x86_64 | nejnovější stabilní vydání kernel.org, stabilní obecná konfigurace Alpine | instalace z ISO, `pc-xfs` |
 | `nvidia` | x86_64 | totéž plus nejnovější open GPU kernel moduly NVIDIA jako třetí balíček | instalace x86_64 se zapnutým ovladačem NVIDIA |
 | `virt-x86_64` | x86_64 | týž zdroj, stabilní konfigurace VirtIO hosta od Alpine | obraz `vm` |
 | `aarch64` | aarch64 | nejnovější stabilní vydání kernel.org, stabilní obecná konfigurace Alpine | instalace z ISO na aarch64 |
 | `virt-aarch64` | aarch64 | týž zdroj, stabilní konfigurace VirtIO hosta od Alpine | obraz `vm` |
 | `dragon-q6a` | aarch64 | strom, na nějž odkazuje nejnovější stabilní vydání `linux-qcom` od Radxy pro Q6A | obraz `qcs6490` |
 | `rpi` | aarch64 | strom, na nějž odkazuje nejnovější stabilní vydání firmwaru Raspberry Pi, `bcm2711_defconfig`, jako jeden `kernel8.img` pro Pi 3, 4 a 5 | obraz `rpi` |
+| `riscv64` | riscv64 | stabilní Linux | obecné ISO |
 | `orangepi-rv2` | riscv64 | stejné vydání kernel.org jako `x86_64`, plus sada záplat Orange Pi RV2 a konfigurace `rv2_defconfig` ve zdrojovém stromu, nesoucí `spacemit/k1-orangepi-rv2.dtb` | obraz `spacemit-k1` |
 
 Každá varianta navíc aplikuje záplatu řízení kongesce BBRv3, která je povinná a je zabudována
@@ -43,9 +44,7 @@ jako výchozí; MGLRU se při startu povolí tam, kde to konečná konfigurace p
 BORE a le9uo se použijí, existují-li pro danou řadu kernelu. Manifest vydání uvádí hash záplat
 pro každý cíl a které optimalizace byly vynechány.
 
-Instalace z ISO vezme na x86_64 a aarch64 příslušnou variantu a jinde `linux-lts` od Alpine —
-**ppc64le a riscv64 žádnou obecnou variantu UFLinux pro ISO nemají**, a proto startují kernel
-od Alpine. Obrazy zařízení vždy nesou variantu dané desky.
+Obrazy zařízení používají vlastní varianty jádra.
 
 ## Jak se sestavuje
 

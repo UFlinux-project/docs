@@ -65,11 +65,7 @@ Na vhodném zařízení lze používat `/swapfile`, protože žádný obraz UFLi
 oddíl. Služba soubor jednou vytvoří, označí ho `0600`, spustí `mkswap -L uflinux-swap` a
 povolí ho s nižší prioritou, aby se vždy nejdřív zaplnil zram.
 
-Používá `fallocate` na ext4, XFS a btrfs a `dd` na **F2FS** — kořenovém souborovém systému
-obrazů pro desky a pro `pc-f2fs` — stejně jako na jakémkoli souborovém systému, který
-z `/proc/mounts` nepozná. Swap soubor nesmí obsahovat díry a F2FS hlásí díru jako tvrdé
-`-EINVAL`, když se ji kernel pokusí použít, proto je tam pomalejší předalokace správná
-volba.
+Na tenkých svazcích služba nejprve ověří volné místo ve fondu a zapíše celý swapovací soubor.
 
 ## Jak to přenastavit
 
@@ -95,7 +91,7 @@ takže restart nezanechá zařízení navíc.
 
 Politiku kontroluje `tests/test_zram_policy.py`, který pouští skutečné `start()` proti
 falešnému `/proc` a falešnému sysfs: malá deska se slabým CPU dostane jen LZ4 zram, velká
-deska dostane Zstandard zram plus swapfile plus zswap, kořen na F2FS dostane swapfile
+deska dostane Zstandard zram plus swapfile plus zswap, kořen s neznámým systémem souborů dostane swapfile
 zapsaný přes `dd`, hodnoty z `conf.d` vyhrávají, chybějící zswap stojí jen druhou vrstvu a
 stroj bez zramu selže. Související test kontroluje hrany `depend()` služby proti grafu
 initovacích a bootovacích závislostí samotného Alpine.
