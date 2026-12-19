@@ -1,0 +1,39 @@
+---
+/**
+ * Starlight TableOfContents override.
+ *
+ * The label of the contents list is a paragraph, not a heading. The right sidebar is painted
+ * before the article, so a heading placed here is the document's first heading: the page
+ * would open at the second level and every heading in the text would sit one level below the
+ * one its author wrote. The `nav` keeps pointing at the label, so the region is still named.
+ *
+ * The list and the element that tracks the section being read are Starlight's own, reached
+ * by path because the internals they live behind are not part of the package's exports.
+ */
+import TableOfContentsList from '../../node_modules/@astrojs/starlight/dist/components-internals/TableOfContents/TableOfContentsList.astro';
+
+const { toc } = Astro.locals.starlightRoute;
+---
+
+{toc && <starlight-toc data-min-h={toc.minHeadingLevel} data-max-h={toc.maxHeadingLevel}>
+	<nav aria-labelledby="uf-on-this-page">
+		<p id="uf-on-this-page">{Astro.locals.t('tableOfContents.onThisPage')}</p>
+		<TableOfContentsList toc={toc.items} />
+	</nav>
+</starlight-toc>}
+
+<script src="../../node_modules/@astrojs/starlight/dist/components-internals/TableOfContents/starlight-toc.js"></script>
+
+<style>
+	@layer starlight.core {
+		/* Starlight styles its own label through PageSidebar's `h2` rule; the same shape for
+		   a paragraph, so the contents read the way they did. */
+		p {
+			color: var(--sl-color-white);
+			font-size: var(--sl-text-h5);
+			font-weight: 600;
+			line-height: var(--sl-line-height-headings);
+			margin: 0 0 0.5rem;
+		}
+	}
+</style>

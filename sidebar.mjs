@@ -23,6 +23,7 @@ export const illustratedGuides = [
 export const sidebar = [
 	{
 		label: 'Start here',
+		translations: cs('Začněte zde'),
 		collapsed: false,
 		items: [
 			{ label: 'Documentation', translations: cs('Dokumentace'), slug: 'index' },
@@ -38,12 +39,19 @@ export const sidebar = [
 		translations: cs('Pracovní prostředí'),
 		items: [
 			page({ label: 'Desktop overview', cs: 'Přehled pracovního prostředí', slug: 'desktop/overview' }),
+			page({ label: 'Logging in and locking', cs: 'Přihlašování a zamčení obrazovky', slug: 'desktop/logging-in' }),
 			page({ label: 'UFLinux Settings', cs: 'Nastavení UFLinux', slug: 'desktop/settings' }),
 			page({ label: 'Language & Region', cs: 'Jazyk a oblast', slug: 'desktop/language-and-region' }),
 			page({ label: 'UFLinux Files', cs: 'Soubory UFLinux', slug: 'desktop/files' }),
 			page({ label: 'Software centre', cs: 'Obchod s aplikacemi', slug: 'desktop/software' }),
 			page({ label: 'Start menu', cs: 'Start menu', slug: 'desktop/start-menu' }),
+			page({ label: 'Notifications and the clock', cs: 'Oznámení a hodiny', slug: 'desktop/notifications' }),
 			page({ label: 'Appearance and themes', cs: 'Vzhled a motivy', slug: 'desktop/appearance' }),
+			page({ label: 'Accessibility and comfort', cs: 'Přístupnost a pohodlí', slug: 'desktop/accessibility' }),
+			page({ label: 'Using the terminal', cs: 'Práce s terminálem', slug: 'desktop/terminal' }),
+			page({ label: 'Printing and scanning', cs: 'Tisk a skenování', slug: 'desktop/printing' }),
+			page({ label: 'Mission Center', cs: 'Mission Center', slug: 'desktop/mission-center' }),
+			page({ label: 'Email', cs: 'E-mail', slug: 'desktop/email' }),
 			page({ label: 'Remote Desktop', cs: 'Vzdálená plocha', slug: 'desktop/remote-desktop' }),
 			...illustratedGuides,
 			page({ label: 'Startup animation', cs: 'Úvodní animace', slug: 'desktop/bootsplash' }),
@@ -81,6 +89,7 @@ export const sidebar = [
 				slug: 'reference/keyboard-shortcuts',
 			}),
 			page({ label: 'Downloads and verification', cs: 'Stahování a ověření', slug: 'reference/releases' }),
+			page({ label: 'Store and package catalog online', cs: 'Obchod a katalog balíčků online', slug: 'reference/online-catalogs' }),
 			page({ label: 'Memory compression', cs: 'Komprese paměti', slug: 'reference/memory-compression' }),
 			page({ label: 'Frequently asked questions', cs: 'Časté dotazy', slug: 'reference/faq' }),
 		],

@@ -1,0 +1,132 @@
+/**
+ * The alternative text and caption of every screenshot, one entry per file in
+ * `src/screenshots.json`, as `[text, czech]` pairs in page order: the alternative text
+ * first, the caption second.
+ *
+ * These are the source strings of the caption pipeline. `scripts/localize.mjs --extract`
+ * writes them into `po/uflinux-docs.pot`, so every locale captions a screenshot from its
+ * own catalog and `Screenshot.astro` holds no wording of its own. The Czech is the one
+ * language this file can carry, the same way `sidebar.mjs` carries its labels.
+ */
+export const captions = {
+  'start-menu': [
+    ['The Start menu and taskbar on the UFLinux desktop', 'Nabídka Start a hlavní panel na ploše UFLinux'],
+    ['The Start menu opens above the pinned apps on the taskbar.', 'Nabídka Start se otevře nad připnutými aplikacemi na hlavním panelu.'],
+  ],
+  'taskbar-search': [
+    ['Taskbar Search showing matching apps and a file', 'Hledání na hlavním panelu s nalezenými aplikacemi a souborem'],
+    ['Search lists matching apps above files and shows actions for the selected result.', 'Hledání zobrazuje nalezené aplikace nad soubory a nabízí akce pro vybraný výsledek.'],
+  ],
+  'desktop-overview': [
+    ['Overview showing Files and Settings on one desktop and an empty desktop beside it', 'Přehled se Soubory a Nastavením na jedné ploše a prázdnou plochou vedle ní'],
+    ['Overview shows open windows and desktop thumbnails. Drag a window onto a thumbnail to move it.', 'Přehled zobrazuje otevřená okna a náhledy ploch. Přetažením okna na náhled ho přesunete na danou plochu.'],
+  ],
+  'desktop-icon-group': [
+    ['Three selected icons on the UFLinux desktop', 'Tři vybrané ikony na ploše UFLinux'],
+    ['Select several desktop icons to move them together.', 'Vyberte více ikon na ploše a přesuňte je společně.'],
+  ],
+  'window-tiling': [
+    ['The Pila tiling chooser with a highlighted window position', 'Nabídka dlaždic Pila se zvýrazněnou pozicí okna'],
+    ['Hover over a tile to preview where the window will snap.', 'Najeďte na dlaždici a zobrazí se náhled místa, kam se okno přichytí.'],
+  ],
+  'quick-network': [
+    ['The UFLinux taskbar with the Network menu open', 'Hlavní panel UFLinux s otevřenou nabídkou Síť'],
+    ['Use the Network icon on the taskbar to open connection controls.', 'Ovládání připojení otevřete ikonou sítě na hlavním panelu.'],
+  ],
+  'settings-appearance': [
+    ['Appearance settings with Dark selected and the Dark Ivy wallpaper', 'Nastavení vzhledu s vybraným tmavým stylem a tapetou Dark Ivy'],
+    ['Choose the style and wallpaper in Settings → Appearance.', 'Styl i tapetu vyberete v Nastavení → Vzhled.'],
+  ],
+  'settings-desktop': [
+    ['Desktop settings with taskbar, file search, and virtual desktop controls', 'Nastavení plochy s ovládáním hlavního panelu, hledání souborů a virtuálních ploch'],
+    ['Choose which taskbar controls to display and how virtual desktops are managed.', 'Vyberte ovládací prvky hlavního panelu a způsob správy virtuálních ploch.'],
+  ],
+  'files-home': [
+    ['UFLinux Files showing the Home folder, sidebar, and view controls', 'Soubory UFLinux s domovskou složkou, postranním panelem a ovládáním zobrazení'],
+    ['Use the sidebar to open folders and drives.', 'Složky a jednotky otevřete z postranního panelu.'],
+  ],
+  'files-applications': [
+    ['The Applications page in UFLinux Files showing installed apps', 'Stránka Aplikace v Souborech UFLinux s nainstalovanými aplikacemi'],
+    ['Choose Applications in the sidebar to browse installed apps.', 'Nainstalované aplikace zobrazíte volbou Aplikace v postranním panelu.'],
+  ],
+  'files-context': [
+    ['The rounded Files context menu with actions for a selected folder', 'Zaoblená místní nabídka Souborů s akcemi pro vybranou složku'],
+    ['Right-click a folder to open it in a new tab or pane, or create a desktop shortcut.', 'Kliknutím pravým tlačítkem na složku ji můžete otevřít na nové kartě či v druhém panelu nebo vytvořit zástupce na ploše.'],
+  ],
+  'files-preview': [
+    ['UFLinux Files showing a photo in the preview pane beside its folder', 'Soubory UFLinux zobrazují fotografii v panelu náhledu vedle složky'],
+    ['Select a file and press Space to open the preview.', 'Vyberte soubor a mezerníkem otevřete náhled.'],
+  ],
+  'files-connect': [
+    ['The Connect to Server dialog with SMB address and login fields', 'Dialog Připojit k serveru s poli pro adresu SMB a přihlášení'],
+    ['Choose a server type before entering the address and any credentials.', 'Před zadáním adresy a případných přihlašovacích údajů vyberte typ serveru.'],
+  ],
+  'software-discover': [
+    ['UFLinux Software showing the Discover page and application categories', 'Centrum softwaru UFLinux se stránkou Objevovat a kategoriemi aplikací'],
+    ['Discover shows featured software. The catalog depends on your sources and architecture.', 'Stránka Objevovat ukazuje vybrané aplikace. Katalog závisí na zdrojích a architektuře.'],
+  ],
+  'software-updates': [
+    ['UFLinux Software showing two example application updates', 'Centrum softwaru UFLinux se dvěma ukázkovými aktualizacemi'],
+    ['Manage → Updates lists installed and available versions and download sizes.', 'Správa → Aktualizace uvádí nainstalované a dostupné verze i velikosti ke stažení.'],
+  ],
+  'web-browser': [
+    ['The UFLinux Web Browser in its dark appearance', 'Webový prohlížeč UFLinux v tmavém vzhledu'],
+    ['UFLinux Web Browser uses horizontal tabs and a streamlined toolbar.', 'Webový prohlížeč UFLinux používá vodorovné karty a zjednodušenou lištu.'],
+  ],
+  'capture-overlay': [
+    ['UFLinux Screen Capture overlay with screen, window, and area controls', 'Překryv snímání UFLinux s volbami pro obrazovku, okno a oblast'],
+    ['Press Print Screen to choose the part of the desktop to capture.', 'Klávesou Print Screen vyberete část plochy, kterou chcete zachytit.'],
+  ],
+  'remote-settings': [
+    ['Remote Desktop configuration in UFLinux Settings', 'Konfigurace vzdálené plochy v Nastavení UFLinux'],
+    ['Remote Desktop is off on a fresh install. Open this page to configure it.', 'Po nové instalaci je vzdálená plocha vypnutá. Nastavíte ji na této stránce.'],
+  ],
+  'system-information': [
+    ['UFLinux System Information showing the hardware overview', 'Nástroj Informace o systému UFLinux s přehledem hardwaru'],
+    ['The overview shows the hardware and operating system detected in this example session.', 'Přehled ukazuje hardware a operační systém zjištěný v této ukázkové relaci.'],
+  ],
+  'installer-welcome': [
+    ['The UFLinux graphical installer welcome screen', 'Úvodní obrazovka grafického instalátoru UFLinux'],
+    ['Choose your language and keyboard, then install UFlinux or try the desktop.', 'Vyberte jazyk a klávesnici a poté UFlinux nainstalujte nebo vyzkoušejte.'],
+  ],
+  'installer-network': [
+    ['The Network step of the live installer with the offline option', 'Krok Síť v instalátoru s možností pokračovat offline'],
+    ['You can connect later using the network button in the toolbar.', 'Později se můžete připojit tlačítkem sítě v horní liště.'],
+  ],
+  'installer-storage': [
+    ['The installer storage page listing example disks and partition options', 'Stránka úložiště instalátoru s ukázkovými disky a možnostmi rozdělení'],
+    ['Inspect the model and capacity before selecting a disk. These drives are examples.', 'Před výběrem disku zkontrolujte model a kapacitu. Na snímku jsou ukázkové jednotky.'],
+  ],
+  'installer-review': [
+    ['The installer review page with a summary of the planned changes', 'Stránka kontroly instalátoru se shrnutím plánovaných změn'],
+    ['Review the target disk and planned changes before starting installation.', 'Před spuštěním instalace zkontrolujte cílový disk a plánované změny.'],
+  ],
+  'oobe-welcome': [
+    ['UFlinux Setup showing the display language selector', 'Výběr jazyka v průvodci Nastavení UFlinuxu'],
+    ['Choose the language you want to use on the desktop.', 'Vyberte jazyk, který chcete používat na ploše.'],
+  ],
+  'oobe-keyboard': [
+    ['UFLinux Setup showing the keyboard layout and a test field', 'Nastavení UFLinuxu zobrazuje rozložení klávesnice a zkušební pole'],
+    ['Try the keys you plan to use in your password.', 'Vyzkoušejte klávesy, které chcete použít v hesle.'],
+  ],
+  'oobe-network': [
+    ['Network setup with example Wi-Fi and the option to continue offline', 'Nastavení sítě s ukázkovou sítí Wi-Fi a možností pokračovat offline'],
+    ['You can finish setup without a network connection.', 'Průvodce můžete dokončit i bez připojení k síti.'],
+  ],
+  'oobe-account': [
+    ['Account form with fields for your name, username, computer name and password', 'Formulář se jménem, uživatelským jménem, názvem počítače a heslem'],
+    ['Your username is also your console login.', 'Uživatelským jménem se přihlašujete také na konzoli.'],
+  ],
+  'oobe-software': [
+    ['Software suites with downloads unavailable offline', 'Sady softwaru s nedostupným stahováním v režimu offline'],
+    ['A lock means the suite needs a connection to download.', 'Zámek označuje sadu, ke které je potřeba připojení k internetu.'],
+  ],
+  'oobe-review': [
+    ['Setup summary with editable region, keyboard, account and software choices', 'Přehled nastavení oblasti, klávesnice, účtu a softwaru'],
+    ['Select a row to change your choice before finishing.', 'Před dokončením můžete kliknutím na řádek změnit svou volbu.'],
+  ],
+  'oobe-complete': [
+    ['Completed setup with the Get Started button', 'Dokončené nastavení s tlačítkem Začít'],
+    ['Get Started opens the new desktop.', 'Tlačítkem Začít otevřete novou plochu.'],
+  ],
+};

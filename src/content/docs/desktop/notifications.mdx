@@ -1,0 +1,35 @@
+---
+title: Notifications and the clock
+description: Where UFLinux shows notifications, how to read them later, and how to clear them.
+---
+
+import ScreenshotPlaceholder from '../../../components/ScreenshotPlaceholder.astro';
+
+UFLinux shows notifications as dark rounded cards in the lower-right corner, just above the
+[taskbar](./start-menu.md). Notifications from the same application are grouped together under
+one heading, so a burst of messages stays tidy instead of stacking into a wall.
+
+<ScreenshotPlaceholder name="notifications" title="A grouped notification above the taskbar clock" czech="Sloučené oznámení nad hodinami na hlavním panelu" />
+
+## Reading notifications later
+
+A notification fades away on its own, but it is not gone. Open the **clock** at the end of the
+taskbar to see a popover with a calendar and a **notification centre** — the list of
+notifications that are still waiting. From there you can:
+
+- dismiss one notification with its close button,
+- clear them all at once,
+- select a notification to open the application that sent it, where that application supports it.
+
+The same popover carries a month-navigable calendar, so the clock is also your quick way to check
+a date.
+
+<ScreenshotPlaceholder name="notification-centre" title="The clock popover with a calendar and the notification list" czech="Vyskakovací okno hodin s kalendářem a seznamem oznámení" />
+
+## What sends notifications
+
+Anything you install can notify you. Out of the box you will most often see them from
+[Software](./software.md) when an update finishes, from a [Bluetooth](./settings.md#bluetooth)
+file transfer, and from media or chat applications you add yourself. There is no separate
+notifications page in Settings yet: applications decide when and what to send, and the clock
+popover is where you manage what arrived.

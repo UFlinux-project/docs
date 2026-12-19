@@ -1,0 +1,61 @@
+---
+title: Logging in and locking
+description: What you see when UFLinux starts, how you sign in, and how to lock or leave your session.
+---
+
+import ScreenshotPlaceholder from '../../../components/ScreenshotPlaceholder.astro';
+
+When UFLinux finishes starting, the [startup animation](./bootsplash.md) hands the screen to the
+**login screen**. It is a dark, single-purpose screen: your user name, a password field, and a
+clock. There is no session chooser — signing in always starts the UFLinux desktop.
+
+<ScreenshotPlaceholder name="login-screen" title="The UFLinux login screen with one account and a password field" czech="Přihlašovací obrazovka UFLinux s jedním účtem a polem pro heslo" />
+
+## Signing in
+
+Select your account and type your password. The same password unlocks the screen later and
+authorizes administrative commands with `doas` and `sudo` — the root account itself stays
+locked. The login screen uses the keyboard layout you chose during [setup](../first-boot.md),
+so if your password contains characters that differ between layouts, type it in the layout you
+set it with.
+
+On a **live image** you are signed in automatically as `live`, so you reach the desktop without
+typing anything. The live image also offers a **`user` / `user`** account with a password, and a
+serial console accepts **`live` / `live`**. See [Live session credentials](../reference/keyboard-shortcuts.md#live-session-credentials).
+
+## Locking the screen
+
+Press **Super+L**, or open the Start menu and choose **Lock**. The screen locks and keeps your
+programs running; type your password to return. Locking is the same action whether you use the
+keyboard or the menu. Over a [Remote Desktop](./remote-desktop.md) connection the lock screen
+ignores the on-screen keyboard, so lock is not offered there — log out instead to end the
+session.
+
+## Leaving your session
+
+The Start menu's power actions cover the rest:
+
+- **Log out** closes the session and returns to the login screen, where you can sign in again or
+  choose another account.
+- **Restart** and **Shut down** ask for confirmation first, with **Cancel** selected, so a stray
+  click does not end your work.
+- **Suspend** pauses to memory immediately and needs no confirmation.
+
+Actions your machine cannot perform, such as suspend on hardware without it, are shown greyed
+out rather than failing after you click. The behaviour of the physical power button is a separate
+setting in [Settings → Power](./settings.md#power).
+
+## What starts when you sign in
+
+Signing in runs a small session starter that sets up your desktop environment and then launches
+the compositor. It brings up audio, the printing helper, and the [taskbar](./start-menu.md) that
+hosts the Start menu and the [clock and notifications](./notifications.md). You do not configure
+any of this; it is the same every time you sign in.
+
+## If the desktop does not appear
+
+A freshly installed or updated machine normally shows the login screen on its own. If you changed
+graphics hardware or drivers and the screen stays blank or falls back to a basic display, switch
+to a text console with **Ctrl+Alt+F2**, log in with your account, and check the system from
+there. On a machine with no working local display, [Remote Desktop](./remote-desktop.md) or the
+serial console reaches the same session.

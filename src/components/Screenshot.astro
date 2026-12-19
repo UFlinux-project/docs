@@ -1,5 +1,6 @@
 ---
 import { codeForRoute, translated } from '../localization';
+import { captions } from '../screenshot-captions.mjs';
 import dimensions from '../screenshots.json';
 
 interface Props {
@@ -8,130 +9,8 @@ interface Props {
 
 const { name } = Astro.props;
 const code = codeForRoute(Astro.locals.starlightRoute.locale ?? '');
-const translate = (english: string, czech: string) => translated(code, english, czech);
-const descriptions = {
-	'start-menu': [
-		translate('The Start menu and taskbar on the UFLinux desktop', 'Nabídka Start a hlavní panel na ploše UFLinux'),
-		translate('The Start menu opens above the pinned apps on the taskbar.', 'Nabídka Start se otevře nad připnutými aplikacemi na hlavním panelu.'),
-	],
-	'taskbar-search': [
-		translate('Taskbar Search showing matching apps and a file', 'Hledání na hlavním panelu s nalezenými aplikacemi a souborem'),
-		translate('Search lists matching apps above files and shows actions for the selected result.', 'Hledání zobrazuje nalezené aplikace nad soubory a nabízí akce pro vybraný výsledek.'),
-	],
-	'desktop-overview': [
-		translate('Overview showing Files and Settings on one desktop and an empty desktop beside it', 'Přehled se Soubory a Nastavením na jedné ploše a prázdnou plochou vedle ní'),
-		translate('Overview shows open windows and desktop thumbnails. Drag a window onto a thumbnail to move it.', 'Přehled zobrazuje otevřená okna a náhledy ploch. Přetažením okna na náhled ho přesunete na danou plochu.'),
-	],
-	'desktop-icon-group': [
-		translate('Three selected icons on the UFLinux desktop', 'Tři vybrané ikony na ploše UFLinux'),
-		translate('Select several desktop icons to move them together.', 'Vyberte více ikon na ploše a přesuňte je společně.'),
-	],
-	'window-tiling': [
-		translate('The Pila tiling chooser with a highlighted window position', 'Nabídka dlaždic Pila se zvýrazněnou pozicí okna'),
-		translate('Hover over a tile to preview where the window will snap.', 'Najeďte na dlaždici a zobrazí se náhled místa, kam se okno přichytí.'),
-	],
-	'quick-network': [
-		translate('The UFLinux taskbar with the Network menu open', 'Hlavní panel UFLinux s otevřenou nabídkou Síť'),
-		translate('Use the Network icon on the taskbar to open connection controls.', 'Ovládání připojení otevřete ikonou sítě na hlavním panelu.'),
-	],
-	'settings-appearance': [
-		translate('Appearance settings with Dark selected and the Dark Ivy wallpaper', 'Nastavení vzhledu s vybraným tmavým stylem a tapetou Dark Ivy'),
-		translate('Choose the style and wallpaper in Settings → Appearance.', 'Styl i tapetu vyberete v Nastavení → Vzhled.'),
-	],
-	'settings-desktop': [
-		translate('Desktop settings with taskbar, file search, and virtual desktop controls', 'Nastavení plochy s ovládáním hlavního panelu, hledání souborů a virtuálních ploch'),
-		translate('Choose which taskbar controls to display and how virtual desktops are managed.', 'Vyberte ovládací prvky hlavního panelu a způsob správy virtuálních ploch.'),
-	],
-	'files-home': [
-		translate('UFLinux Files showing the Home folder, sidebar, and view controls', 'Soubory UFLinux s domovskou složkou, postranním panelem a ovládáním zobrazení'),
-		translate('Use the sidebar to open folders and drives.', 'Složky a jednotky otevřete z postranního panelu.'),
-	],
-	'files-applications': [
-		translate('The Applications page in UFLinux Files showing installed apps', 'Stránka Aplikace v Souborech UFLinux s nainstalovanými aplikacemi'),
-		translate('Choose Applications in the sidebar to browse installed apps.', 'Nainstalované aplikace zobrazíte volbou Aplikace v postranním panelu.'),
-	],
-	'files-context': [
-		translate('The rounded Files context menu with actions for a selected folder', 'Zaoblená místní nabídka Souborů s akcemi pro vybranou složku'),
-		translate('Right-click a folder to open it in a new tab or pane, or create a desktop shortcut.', 'Kliknutím pravým tlačítkem na složku ji můžete otevřít na nové kartě či v druhém panelu nebo vytvořit zástupce na ploše.'),
-	],
-	'files-preview': [
-		translate('UFLinux Files showing a photo in the preview pane beside its folder', 'Soubory UFLinux zobrazují fotografii v panelu náhledu vedle složky'),
-		translate('Select a file and press Space to open the preview.', 'Vyberte soubor a mezerníkem otevřete náhled.'),
-	],
-	'files-connect': [
-		translate('The Connect to Server dialog with SMB address and login fields', 'Dialog Připojit k serveru s poli pro adresu SMB a přihlášení'),
-		translate('Choose a server type before entering the address and any credentials.', 'Před zadáním adresy a případných přihlašovacích údajů vyberte typ serveru.'),
-	],
-	'software-discover': [
-		translate('UFLinux Software showing the Discover page and application categories', 'Centrum softwaru UFLinux se stránkou Objevovat a kategoriemi aplikací'),
-		translate('Discover shows featured software. The catalog depends on your sources and architecture.', 'Stránka Objevovat ukazuje vybrané aplikace. Katalog závisí na zdrojích a architektuře.'),
-	],
-	'software-updates': [
-		translate('UFLinux Software showing two example application updates', 'Centrum softwaru UFLinux se dvěma ukázkovými aktualizacemi'),
-		translate('Manage → Updates lists installed and available versions and download sizes.', 'Správa → Aktualizace uvádí nainstalované a dostupné verze i velikosti ke stažení.'),
-	],
-	'web-browser': [
-		translate('The UFLinux Web Browser in its dark appearance', 'Webový prohlížeč UFLinux v tmavém vzhledu'),
-		translate('UFLinux Web Browser uses horizontal tabs and a streamlined toolbar.', 'Webový prohlížeč UFLinux používá vodorovné karty a zjednodušenou lištu.'),
-	],
-	'capture-overlay': [
-		translate('UFLinux Screen Capture overlay with screen, window, and area controls', 'Překryv snímání UFLinux s volbami pro obrazovku, okno a oblast'),
-		translate('Press Print Screen to choose the part of the desktop to capture.', 'Klávesou Print Screen vyberete část plochy, kterou chcete zachytit.'),
-	],
-	'remote-settings': [
-		translate('Remote Desktop configuration in UFLinux Settings', 'Konfigurace vzdálené plochy v Nastavení UFLinux'),
-		translate('Remote Desktop is off on a fresh install. Open this page to configure it.', 'Po nové instalaci je vzdálená plocha vypnutá. Nastavíte ji na této stránce.'),
-	],
-	'system-information': [
-		translate('UFLinux System Information showing the hardware overview', 'Nástroj Informace o systému UFLinux s přehledem hardwaru'),
-		translate('The overview shows the hardware and operating system detected in this example session.', 'Přehled ukazuje hardware a operační systém zjištěný v této ukázkové relaci.'),
-	],
-	'installer-welcome': [
-		translate('The UFLinux graphical installer welcome screen', 'Úvodní obrazovka grafického instalátoru UFLinux'),
-		translate('Choose your language and keyboard, then install UFlinux or try the desktop.', 'Vyberte jazyk a klávesnici a poté UFlinux nainstalujte nebo vyzkoušejte.'),
-	],
-	'installer-network': [
-		translate('The Network step of the live installer with the offline option', 'Krok Síť v instalátoru s možností pokračovat offline'),
-		translate('You can connect later using the network button in the toolbar.', 'Později se můžete připojit tlačítkem sítě v horní liště.'),
-	],
-	'installer-storage': [
-		translate('The installer storage page listing example disks and partition options', 'Stránka úložiště instalátoru s ukázkovými disky a možnostmi rozdělení'),
-		translate('Inspect the model and capacity before selecting a disk. These drives are examples.', 'Před výběrem disku zkontrolujte model a kapacitu. Na snímku jsou ukázkové jednotky.'),
-	],
-	'installer-review': [
-		translate('The installer review page with a summary of the planned changes', 'Stránka kontroly instalátoru se shrnutím plánovaných změn'),
-		translate('Review the target disk and planned changes before starting installation.', 'Před spuštěním instalace zkontrolujte cílový disk a plánované změny.'),
-	],
-	'oobe-welcome': [
-		translate('UFlinux Setup showing the display language selector', 'Výběr jazyka v průvodci Nastavení UFlinuxu'),
-		translate('Choose the language you want to use on the desktop.', 'Vyberte jazyk, který chcete používat na ploše.'),
-	],
-	'oobe-keyboard': [
-		translate('UFLinux Setup showing the keyboard layout and a test field', 'Nastavení UFLinuxu zobrazuje rozložení klávesnice a zkušební pole'),
-		translate('Try the keys you plan to use in your password.', 'Vyzkoušejte klávesy, které chcete použít v hesle.'),
-	],
-	'oobe-network': [
-		translate('Network setup with example Wi-Fi and the option to continue offline', 'Nastavení sítě s ukázkovou sítí Wi-Fi a možností pokračovat offline'),
-		translate('You can finish setup without a network connection.', 'Průvodce můžete dokončit i bez připojení k síti.'),
-	],
-	'oobe-account': [
-		translate('Account form with fields for your name, username, computer name and password', 'Formulář se jménem, uživatelským jménem, názvem počítače a heslem'),
-		translate('Your username is also your console login.', 'Uživatelským jménem se přihlašujete také na konzoli.'),
-	],
-	'oobe-software': [
-		translate('Software suites with downloads unavailable offline', 'Sady softwaru s nedostupným stahováním v režimu offline'),
-		translate('A lock means the suite needs a connection to download.', 'Zámek označuje sadu, ke které je potřeba připojení k internetu.'),
-	],
-	'oobe-review': [
-		translate('Setup summary with editable region, keyboard, account and software choices', 'Přehled nastavení oblasti, klávesnice, účtu a softwaru'),
-		translate('Select a row to change your choice before finishing.', 'Před dokončením můžete kliknutím na řádek změnit svou volbu.'),
-	],
-	'oobe-complete': [
-		translate('Completed setup with the Get Started button', 'Dokončené nastavení s tlačítkem Začít'),
-		translate('Get Started opens the new desktop.', 'Tlačítkem Začít otevřete novou plochu.'),
-	],
-} satisfies Record<keyof typeof dimensions, [string, string]>;
-const [alt, caption] = descriptions[name];
+// Every caption is a catalog entry: see src/screenshot-captions.mjs.
+const [alt, caption] = captions[name].map(([english]) => translated(code, english));
 const [width, height] = dimensions[name];
 const hasCzech = /^(oobe|installer)-/.test(name) || name === 'settings-desktop';
 const image = code === 'cs' && hasCzech ? name.replace('-', '-cs-') : name;

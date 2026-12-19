@@ -1,0 +1,47 @@
+---
+title: Accessibility and comfort
+description: The motion, size, colour and keyboard options in UFLinux, and what is not yet available.
+---
+
+import ScreenshotPlaceholder from '../../../components/ScreenshotPlaceholder.astro';
+
+UFLinux keeps its accessibility options close to the settings they belong to rather than in one
+separate panel. This page gathers them in one place and is honest about what is not there yet.
+
+## Motion
+
+**Settings → Desktop → Reduced motion** controls animations. The default, **Automatic**, turns
+animations off by itself when the desktop is rendering in software, which is also when they cost
+the most. Choose **On** to reduce motion on any machine, or **Off** to keep the full effects.
+Individual switches cover window animations, desktop switching, the Overview and shell popups.
+
+## Size
+
+Two levers make the desktop easier to read:
+
+- **Display scale** in [Settings → Displays](./settings.md#displays) steps from 50% to 400% and
+  enlarges everything on that screen.
+- The default interface font is Ubuntu Nerd Font at 10. A personal GTK or GSettings preference
+  overrides it — see [Appearance and themes](./appearance.md).
+
+## Colour
+
+[Settings → Appearance](./appearance.md) offers a **Dark** and a **Light** colour scheme, and the
+whole desktop — themes, taskbar and window decorations — follows the choice. The dark scheme is
+the default.
+
+## Keyboard
+
+Everything reachable by mouse is reachable by keyboard, and the
+[Keyboard shortcuts](../reference/keyboard-shortcuts.md) page lists the defaults: the Start menu,
+Search, the Overview, window snapping and workspace switching all have bindings. Settings itself is
+searchable with **Ctrl+F**, so you can find a setting by name instead of hunting for it.
+
+## Not yet available
+
+To set expectations for this version: touchscreens and drawing tablets are not supported, and
+there is no built-in screen reader or on-screen keyboard. Remote assistive tools that speak the
+standard Linux accessibility bus may work with individual applications, but they are not part of
+the base image.
+
+<ScreenshotPlaceholder name="settings-displays-scale" title="Display settings with the scale slider" czech="Nastavení displeje s posuvníkem zvětšení" />

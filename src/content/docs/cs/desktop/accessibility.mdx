@@ -1,0 +1,46 @@
+---
+title: Přístupnost a pohodlí
+description: Možnosti pohybu, velikosti, barev a klávesnice v UFLinuxu a to, co zatím není.
+---
+
+import ScreenshotPlaceholder from '../../../../components/ScreenshotPlaceholder.astro';
+
+UFLinux má volby přístupnosti blízko nastavení, ke kterým patří, nikoli v jednom samostatném panelu.
+Tato stránka je shrnuje na jednom místě a je upřímná i v tom, co zatím chybí.
+
+## Pohyb
+
+**Nastavení → Plocha → Omezení pohybu** řídí animace. Výchozí **Automatické** vypíná animace samo,
+když prostředí vykresluje softwarem — tedy i ve chvíli, kdy nejvíc stojí za to. Zvolte
+**Zapnuto** pro omezení pohybu na kterémkoliv stroji, nebo **Vypnuto** pro plné efekty.
+Samostatné přepínače pokrývají animace oken, přepínání ploch, Přehled a vyskakovací okna shellu.
+
+## Velikost
+
+Plochu zřetelnější udělají dvě páky:
+
+- **Zvětšení displeje** v [Nastavení → Obrazovky](./settings.md#obrazovky) jde od 50 % do 400 % a
+  zvětší vše na dané obrazovce.
+- Výchozí písmo rozhraní je Ubuntu Nerd Font o velikosti 10. Přepíše ho vaše vlastní předvolba GTK
+  nebo GSettings — viz [Vzhled a motivy](./appearance.md).
+
+## Barvy
+
+[Nastavení → Vzhled](./appearance.md) nabízí tmavý a světlý barevný režim a celé prostředí — motivy,
+hlavní panel i dekorace oken — podle volby změní barvu. Tmavý režim je výchozí.
+
+## Klávesnice
+
+Vše, co jde myší, jde i klávesnicí, a výchozí vazby [klávesových zkratek](../reference/keyboard-shortcuts.md)
+popisuje samostatná stránka: nabídka Start, Hledání, Přehled, přichytávání oken i přepínání pracovních
+ploch mají své zkratky. Samotné Nastavení lze prohledat klávesou **Ctrl+F**, takže nastavení najdete
+podle názvu místo hledání klikáním.
+
+## Zatím není
+
+Pro nastavení očekávání od této verze: dotykové obrazovky a kreslicí tablety nejsou podporovány a
+není tu vestavěná čtečka obrazovky ani klávesnice na obrazovce. Vzdálené asistenční nástroje, které
+mluví standardní přístupnostní sběrnicí Linuxu, mohou fungovat s jednotlivými aplikacemi, ale
+nejsou součástí základního obrazu.
+
+<ScreenshotPlaceholder name="settings-displays-scale" title="Nastavení displeje s posuvníkem zvětšení" czech="Nastavení displeje s posuvníkem zvětšení" />

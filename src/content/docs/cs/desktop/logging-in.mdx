@@ -1,0 +1,60 @@
+---
+title: Přihlašování a zamčení obrazovky
+description: Co uvidíte po spuštění UFLinuxu, jak se přihlásíte a jak zamknete nebo ukončíte relaci.
+---
+
+import ScreenshotPlaceholder from '../../../../components/ScreenshotPlaceholder.astro';
+
+Až UFLinux dokončí spouštění, [úvodní animace](./bootsplash.md) předá obrazovku
+**přihlašovací obrazovce**. Je tmavá a má jediný účel: vaše uživatelské jméno, pole pro heslo a
+hodiny. Není tu výběr relace — přihlášení vždy spustí pracovní prostředí UFLinux.
+
+<ScreenshotPlaceholder name="login-screen" title="Přihlašovací obrazovka UFLinux s jedním účtem a polem pro heslo" czech="Přihlašovací obrazovka UFLinux s jedním účtem a polem pro heslo" />
+
+## Přihlášení
+
+Vyberte svůj účet a zadejte heslo. Stejné heslo později odemkne obrazovku a opravňuje i
+spravovské příkazy přes `doas` a `sudo` — účet root sám zůstává zamčený. Přihlašovací obrazovka
+používá rozložení klávesnice zvolené při [prvním spuštění](../first-boot.md). Pokud tedy vaše
+heslo obsahuje znaky, které se v rozloženích liší, zadejte ho v tom rozložení, ve kterém jste ho
+nastavili.
+
+Na **live obrazu** jste přihlášeni automaticky jako `live`, takže se na plochu dostanete bez
+psaní. Live obraz nabízí také účet **`user` / `user`** s heslem a na sériové konzoli funguje
+**`live` / `live`**. Viz [Přihlašovací údaje live relace](../reference/keyboard-shortcuts.md#přihlašovací-údaje-živé-relace).
+
+## Zamčení obrazovky
+
+Stiskněte **Super+L** nebo otevřete nabídku Start a zvolte **Zamknout**. Obrazovka se zamkne a
+programy zůstanou běžet; návrat obnovíte zadáním hesla. Zamčení funguje stejně z klávesnice i z
+nabídky. Připojení přes [vzdálenou plochu](./remote-desktop.md) na zamčené obrazovce ignoruje
+klávesnici na obrazovce, proto se tam zamčení nenabízí — relaci místo toho odhlaste.
+
+## Ukončení relace
+
+Zbylé možnosti najdete v akci napájení v nabídce Start:
+
+- **Odhlásit** zavře relaci a vrátí vás na přihlašovací obrazovku, kde se můžete znovu přihlásit
+  nebo zvolit jiný účet.
+- **Restartovat** a **Vypnout** se nejprve zeptají na potvrzení, přičemž je vybráno **Zrušit**,
+  takže jeden nechtěný klik vaši práci neukončí.
+- **Uspat** okamžitě pozastaví počítač do paměti a nevyžaduje potvrzení.
+
+Akce, které váš počítač neumí (třeba uspání na hardwaru bez něj), jsou zobrazeny šedě, místo aby
+po kliknutí selhaly. Chování fyzického tlačítka napájení je samostatné nastavení v
+[Nastavení → Napájení](./settings.md#napájení).
+
+## Co se spustí po přihlášení
+
+Přihlášení spustí malého startovače relace, který připraví vaše prostředí a pak spustí kompozitor.
+Ten zapne zvuk, pomocníka pro tisk a [hlavní panel](./start-menu.md), který hostí nabídku Start a
+[hodiny s oznámeními](./notifications.md). Nic z toho nenastavujete; je to stejné při každém
+přihlášení.
+
+## Když se plocha nezobrazí
+
+Čerstvě nainstalovaný nebo aktualizovaný počítač normálně zobrazí přihlašovací obrazovku sám.
+Pokud jste vyměnili grafický hardware nebo ovladače a obrazovka zůstává černá nebo se stáhne na
+základní zobrazení, přepněte se na textovou konzoli klávesou **Ctrl+Alt+F2**, přihlaste se svým
+účtem a stav zkontrolujte odtud. Na počítači bez funkčního místního displeje se ke stejné relaci
+dostanete přes [vzdálenou plochu](./remote-desktop.md) nebo sériovou konzoli.

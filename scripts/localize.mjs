@@ -10,11 +10,15 @@ import parse from 'remark-parse';
 import { unified } from 'unified';
 import { isScalar, parseDocument, visit as visitYaml } from 'yaml';
 import { sidebar } from '../sidebar.mjs';
+import { captions } from '../src/screenshot-captions.mjs';
 import { locales, messages, routeLocale } from './locales.mjs';
 
 const root = fileURLToPath(new URL('../src/content/docs/', import.meta.url));
 const parser = unified().use(parse).use(frontmatter).use(gfm).use(mdx);
 const marker = '{/* Generated from gettext. Edit the PO catalog. */}';
+// Written under the marker when a catalog holds only part of a page: the page is generated,
+// marked in the build, and the notice below it says which language is missing.
+const incomplete = '{/* Untranslated segments: the page shows the English source for those. */}';
 
 function files(directory) {
   return readdirSync(directory, { withFileTypes: true })
@@ -66,11 +70,37 @@ const sources = files(root).filter(path => /\.mdx?$/.test(path)
   return { path, content, items: segments(content) };
 });
 
+/** The collection slug of a source file: its path without the extension, `index` folded away. */
+function sourceSlug(path) {
+  const slug = relative(root, path).replace(/\.mdx?$/, '').split(sep).join('/');
+  return slug === 'index' || slug.endsWith('/index') ? slug.slice(0, -'index'.length).replace(/\/$/, '') : slug;
+}
+
+/**
+ * Which locales hold a complete translation of each page, written for the build to read:
+ * `src/head-middleware.ts` marks an incomplete page `noindex` and shows the fallback notice,
+ * the sitemap filter leaves those URLs out, and `scripts/assert-build.mjs` checks the built
+ * site agrees. A page is `partial` when its catalog holds some but not all of its segments,
+ * and absent from both lists when the locale has no page at all and Starlight serves the
+ * English entry under the locale's URL.
+ */
 export function generateDocs() {
   writeFileSync(new URL('../src/.generated-translations.json', import.meta.url), JSON.stringify(messages));
+  /** @type {Record<string, { full: string[], partial: string[] }>} */
+  const states = {};
+  const state = slug => states[slug] ??= { full: [], partial: [] };
+  for (const { path } of sources) state(sourceSlug(path)).full.push('en');
+
   for (const code of Object.keys(locales)) {
-    if (code === 'en' || code === 'cs') continue;
+    if (code === 'en') continue;
     const directory = join(root, routeLocale(code));
+    // Czech pages are authored, not generated; the catalog only carries interface text.
+    if (code === 'cs') {
+      for (const { path } of sources) {
+        if (existsSync(join(directory, relative(root, path)))) state(sourceSlug(path)).full.push(code);
+      }
+      continue;
+    }
     try {
       for (const path of files(directory)) {
         if (readFileSync(path, 'utf8').includes(marker)) rmSync(path);
@@ -80,14 +110,31 @@ export function generateDocs() {
     }
     const catalog = messages[code] ?? {};
     for (const { path, content, items } of sources) {
-      if (!items.length || items.some(item => !Object.hasOwn(catalog, item.text))) continue;
-      const edits = items.filter(item => item.text !== catalog[item.text]).map(item => ({
+      const slug = sourceSlug(path);
+      const target = join(directory, relative(root, path));
+      // An authored page for this locale wins and is complete by definition.
+      if (existsSync(target)) {
+        state(slug).full.push(code);
+        continue;
+      }
+      // Translate what the catalog holds and fall back per segment. A page whose catalog
+      // holds nothing at all is left to Starlight's own fallback, which the build marks the
+      // same way; a page with no text to translate needs no page of its own either.
+      const missing = items.filter(item => !Object.hasOwn(catalog, item.text));
+      if (!items.length) {
+        state(slug).full.push(code);
+        continue;
+      }
+      if (missing.length === items.length) continue;
+      const translated = items.filter(item => Object.hasOwn(catalog, item.text)
+        && item.text !== catalog[item.text]);
+      const edits = translated.map(item => ({
         ...item,
         value: item.yaml ? JSON.stringify(catalog[item.text]) + item.lineBreak
           : catalog[item.text].replace(/[\\`*_{}<>[\]#|!]/g, '\\$&').replace(/\r?\n/g, ' '),
       }));
-      for (const heading of new Set(items.flatMap(item =>
-        item.heading && item.text !== catalog[item.text] ? [item.heading] : []))) {
+      for (const heading of new Set(translated.flatMap(item =>
+        item.heading ? [item.heading] : []))) {
         edits.push({ from: heading.offset, to: heading.offset, value: `<a id="${heading.anchor}" />\n\n` });
       }
       let output = content;
@@ -96,8 +143,6 @@ export function generateDocs() {
       }
       // A generated page lives one directory deeper while using the original imports.
       output = output.replace(/^(import .+? from ['"])(\.\.?\/)/gm, '$1../$2');
-      const target = join(directory, relative(root, path));
-      if (existsSync(target)) continue;
       mkdirSync(dirname(target), { recursive: true });
       writeFileSync(join(directory, '.gitignore'), '*\n');
       const end = output.indexOf('\n---', 4);
@@ -105,14 +150,22 @@ export function generateDocs() {
       const editUrl = 'https://github.com/UFlinux-project/docs/edit/main/po/' + encodeURIComponent(code) + '.po';
       const frontmatter = output.slice(0, end);
       const catalogLink = /\neditUrl:/.test(frontmatter) ? '' : '\neditUrl: ' + JSON.stringify(editUrl);
+      const notice = missing.length ? incomplete + '\n' : '';
       writeFileSync(target, end < 0 ? marker + '\n' + output
-        : frontmatter + catalogLink + '\n---\n\n' + marker + output.slice(end + 4));
+        : frontmatter + catalogLink + '\n---\n\n' + marker + '\n' + notice + output.slice(end + 4));
+      state(slug)[missing.length ? 'partial' : 'full'].push(code);
     }
   }
+  writeFileSync(new URL('../src/.generated-routes.json', import.meta.url), JSON.stringify(states));
 }
 
 function extract() {
   const entries = new Map(sources.flatMap(({ items }) => items.map(({ text }) => [text, ''])));
+  // A sidebar label is a msgid like any other: the template carries the English text, every
+  // locale's own wording comes from its catalog, and the Czech the sidebar authors is the
+  // only translation this repository can write down. `localizeSidebar()` in astro.config.mjs
+  // resolves the three in that order, so a label reads in the page's language wherever a
+  // catalog holds one and in English wherever none does.
   function navigation(items) {
     for (const item of items) {
       entries.set(item.label, item.translations?.cs ?? '');
@@ -120,9 +173,13 @@ function extract() {
     }
   }
   navigation(sidebar);
-  const uiSources = ['Header', 'Footer', 'DocsHub', 'PageTitle', 'ThemeSelect', 'Screenshot']
-    .map(component => `components/${component}.astro`);
-  uiSources.push('pages/[...locale]/languages.astro');
+  // Screenshot captions are authored as source text with their Czech beside them.
+  for (const pairs of Object.values(captions)) {
+    for (const [english, czech] of pairs) entries.set(english, czech);
+  }
+  const uiSources = ['Header', 'Footer', 'DocsHub', 'PageTitle', 'ThemeSelect', 'Screenshot',
+    'ScreenshotPlaceholder', 'TranslationNotice', 'UpstreamSource'].map(component => `components/${component}.astro`);
+  uiSources.push('pages/[...locale]/languages.astro', 'head-middleware.ts');
   for (const file of uiSources) {
     const source = readFileSync(new URL('../src/' + file, import.meta.url), 'utf8');
     for (const match of source.matchAll(/(?:cs\s*\?\s*'([^']*)'\s*:\s*'([^']*)'|translate\('([^']*)',\s*'([^']*)'\))/g)) {

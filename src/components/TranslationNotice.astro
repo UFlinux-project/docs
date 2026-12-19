@@ -1,0 +1,54 @@
+---
+/**
+ * Tells the reader that the page in front of them is not entirely in their language.
+ *
+ * Two things make a page less than its own language: a locale has no page at all and
+ * Starlight serves the English entry under the locale's URL, or the locale's page was
+ * generated from a catalog that holds only part of the text. `generateDocs()` records which
+ * pages those are, the build marks both kinds `noindex`, and this notice is what the reader
+ * sees of that decision. Starlight's own notice covers the first case in the languages it
+ * ships; the catalogs here cover both in all 113.
+ *
+ * The `Banner` override draws it, because that component appears on every page: Starlight
+ * renders the page title and its own notices only for a page without a hero.
+ */
+import type { StarlightRouteData } from '@astrojs/starlight/route-data';
+import { codeForRoute, pageStatus, translated } from '../localization';
+
+const route = Astro.locals.starlightRoute as StarlightRouteData;
+const code = codeForRoute(route.locale ?? '');
+const status = pageStatus(route.id);
+const translate = (english: string, czech: string) => translated(code, english, czech);
+const labels = {
+	partial: translate('Part of this page is not available in your language yet and shows the English source.',
+		'Část této stránky zatím není přeložená do vašeho jazyka a zobrazuje se v angličtině.'),
+	fallback: translate('This page is not available in your language yet and shows the English source.',
+		'Tato stránka zatím není přeložená do vašeho jazyka a zobrazuje anglickou verzi.'),
+};
+---
+
+{status !== 'full' && <p class="uf-fallback" data-status={status}>
+	<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 16a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm10.67 1.47-8.05-14a3 3 0 0 0-5.24 0l-8 14A3 3 0 0 0 3.94 22h16.12a3 3 0 0 0 2.61-4.53Zm-1.73 2a1 1 0 0 1-.88.51H3.94a1 1 0 0 1-.88-.51 1 1 0 0 1 0-1l8-14a1 1 0 0 1 1.78 0l8.05 14a1 1 0 0 1 .05 1.02v-.02ZM12 8a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0V9a1 1 0 0 0-1-1Z"/></svg>
+	<span>{labels[status === 'partial' ? 'partial' : 'fallback']}</span>
+</p>}
+
+<style>
+	@layer starlight.core {
+		.uf-fallback {
+			display: flex;
+			align-items: center;
+			gap: .75em;
+			width: max-content;
+			max-width: 100%;
+			margin: 0 0 1rem;
+			padding: .75em 1em;
+			border: 1px solid var(--sl-color-orange);
+			border-radius: .25rem;
+			background-color: var(--sl-color-orange-low);
+			color: var(--sl-color-orange-high);
+			font-size: var(--sl-text-body-sm);
+			line-height: var(--sl-line-height-headings);
+		}
+		.uf-fallback svg { flex: 0 0 auto; }
+	}
+</style>

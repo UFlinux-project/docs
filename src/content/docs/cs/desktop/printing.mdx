@@ -1,0 +1,55 @@
+---
+title: Tisk a skenování
+description: Zapněte v UFLinuxu tisk a skenování, přidejte tiskárnu a používejte Skener dokumentů.
+---
+
+import ScreenshotPlaceholder from '../../../../components/ScreenshotPlaceholder.astro';
+
+Tisk i skenování jsou na každém systému UFLinux nainstalované, ale **ve výchozím stavu vypnuté**.
+Neběží žádná tisková služba a žádný síťový port není otevřený, dokud tisk nezapnete — nečinný
+systém tak nemá tiskového démona na krku. Zapnutí je jeden přepínač.
+
+<ScreenshotPlaceholder name="settings-printing" title="Stránka Tisk v Nastavení s přepínačem zapnutí" czech="Stránka Tisk v Nastavení s přepínačem zapnutí" />
+
+## Zapnutí tisku
+
+Otevřete **Nastavení → Tisk** a zapněte **Povolit tisk**. Tento jediný přepínač udělá čtyři věci:
+
+1. spustí plánovač tisku a službu síťového objevování,
+2. přidá váš účet do skupin, které mohou používat tiskárny a skenery,
+3. zobrazí aplikaci **Skener dokumentů**,
+4. uloží volbu, aby se tisk po restartu vrátil.
+
+Stránka říká pravdu slovy: zda je tisk vypnutý, povolený při startu ale právě neběží, nebo
+zapnutý s počtem tiskáren a skenerů. Samostatná tlačítka **Spustit službu** a **Zastavit službu**
+umí plánovač pozastavit, aniž by měnila nastavení pro start systému.
+
+**Členství ve skupinách a Skener dokumentů se projeví až při dalším přihlášení.** Stránka to říká,
+aby skener, který ještě tam není, nebyl omylem považován za chybu. Po zapnutí tisku se jednou
+odhlaste a znovu přihlaste.
+
+## Přidání tiskárny
+
+Po zapnutí tisku je stejná stránka vaším seznamem tiskáren. Zařízením nastavíte přes
+**Přidat tiskárnu…**, nebo vyberete některou ze sekce objevování pro tiskárny, které síť našla,
+ale vy jste je ještě nenastavili. U každé nastavené tiskárny je **Vytisknout zkušební stranu**,
+**Pozastavit** nebo **Pokračovat**, **Nastavit jako výchozí** a **Odebrat**.
+
+Až je tiskárna nastavená jako výchozí, dosáhne na ni běžná tisková dialogová okna kterékoliv
+aplikace — kvůli tisku se do Nastavení vracet nemusíte.
+
+## Skenování
+
+Zjištěné skenery jsou na stránce Tisk uvedené s tlačítkem **Otevřít Skener dokumentů**. Skener
+dokumentů (Simple Scan) je skrytý, dokud tisk nezapnete a znovu se nepřihlásíte. Skener připojený
+až po přihlášení se objeví bez restartu.
+
+## Co zapnutí udělá se sítí
+
+Zapnutí tisku také spustí objevování mDNS, které vaše fronty oznamuje v místní síti a umožňuje
+najít sdílené síťové tiskárny. Navenec mimo místní síť nic dosažitelné není a vypnutím tisku se
+port zavře a démon se zastaví.
+
+Podrobnosti o tom, jak je stránka postavená — jaké nástroje příkazové řádky volá, akce polkit za
+každou operací a pohled na skenery, který udržuje — najdete v části
+[Nastavení → Tisk](./settings.md#tisk).

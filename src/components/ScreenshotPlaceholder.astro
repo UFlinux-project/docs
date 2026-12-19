@@ -1,0 +1,55 @@
+---
+import { codeForRoute, translated } from '../localization';
+
+interface Props {
+	/** Target slug: the file belongs at public/screenshots/<name>.avif */
+	name: string;
+	/** English caption, shown on the English page and as the fallback. */
+	title: string;
+	/** Czech caption, shown on the Czech page. */
+	czech: string;
+	/** Native capture size, used to size the box and record the target. */
+	width?: number;
+	height?: number;
+}
+
+const { name, title, czech, width = 1280, height = 800 } = Astro.props;
+const code = codeForRoute(Astro.locals.starlightRoute.locale ?? '');
+const translate = (english: string, czech: string) => translated(code, english, czech);
+const caption = translate(title, czech);
+const hint = translate('Screenshot to be added', 'Sem doplnit snímek obrazovky');
+const file = `public/screenshots/${name}.avif`;
+---
+<figure class="doc-screenshot-placeholder">
+	<div class="box" role="img" aria-label={`${caption} — ${hint}`}>
+		<svg class="glyph" viewBox="0 0 24 24" width="34" height="34" aria-hidden="true" focusable="false">
+			<path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+				d="M4 5h16v14H4z M4 15l4.5-4.5 3.5 3.5 3-3L20 15 M9 9.5h.01" />
+		</svg>
+		<span class="hint">{hint}</span>
+		<span class="meta">{file} · {width} × {height} · AVIF</span>
+	</div>
+	<figcaption>{caption}</figcaption>
+</figure>
+<style>
+	.doc-screenshot-placeholder { margin: 1.5rem 0 2rem; }
+	.doc-screenshot-placeholder .box {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: .35rem;
+		max-width: 100%;
+		min-height: 150px;
+		padding: 1.5rem;
+		border: 1.5px dashed var(--sl-color-hairline);
+		border-radius: 12px;
+		background: var(--sl-color-gray-6);
+		color: var(--sl-color-gray-3);
+		text-align: center;
+	}
+	.doc-screenshot-placeholder .glyph { opacity: .7; }
+	.doc-screenshot-placeholder .hint { font-weight: 600; color: var(--sl-color-gray-2); }
+	.doc-screenshot-placeholder .meta { font-family: var(--sl-font-system-mono, monospace); font-size: .78rem; }
+	.doc-screenshot-placeholder figcaption { margin-top: .65rem; color: var(--sl-color-gray-3); font-size: .875rem; }
+</style>

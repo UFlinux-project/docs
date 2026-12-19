@@ -1,0 +1,32 @@
+---
+title: Mission Center
+description: Watch live CPU, memory, disk, network and process activity in Mission Center.
+---
+
+import ScreenshotPlaceholder from '../../../components/ScreenshotPlaceholder.astro';
+
+Mission Center is the system monitor on UFLinux. Open **Mission Center** from the Start menu to
+see what your machine is doing right now. Where [System Information](./system-information.md) is a
+static inventory of your hardware, Mission Center is the live view: what is running and what it is
+using.
+
+<ScreenshotPlaceholder name="mission-center" title="Mission Center showing CPU and memory graphs with a process list" czech="Mission Center se grafy CPU a paměti a seznamem procesů" />
+
+## What you can see
+
+- **Processor** — per-core load over time, and which applications are using it.
+- **Memory** — how much is in use, cached, and swapped, including the [compressed swap](../reference/memory-compression.md) UFLinux sets up.
+- **Disk** — read and write throughput per drive.
+- **Network** — traffic per interface.
+- **Sensors** — temperatures and fan speeds where the machine reports them.
+- **Processes** — a running list you can sort by any column.
+
+Selecting a process shows more detail, and you can end a runaway program from here rather than
+reaching for a terminal.
+
+## How it reads the whole system
+
+Mission Center is two programs: the window you see, and a small privileged helper that gathers
+system-wide statistics. The helper runs with the access it needs to measure every process, while
+the window stays an ordinary application. That is why the graphs cover the whole machine without
+you running the whole interface as an administrator.

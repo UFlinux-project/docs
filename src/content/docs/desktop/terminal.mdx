@@ -1,0 +1,73 @@
+---
+title: Using the terminal
+description: Open a terminal, run a command as an administrator, and manage packages from the command line in UFLinux.
+---
+
+import ScreenshotPlaceholder from '../../../components/ScreenshotPlaceholder.astro';
+
+The desktop gives you everything you need without a terminal, but a command line is still the
+fastest way to install a package, check a connection, or read a log. UFLinux ships
+**Ptyxis** as its terminal.
+
+<ScreenshotPlaceholder name="terminal" title="The Ptyxis terminal running a few commands" czech="Terminál Ptyxis s několika příkazy" />
+
+## Opening a terminal
+
+Press **Super+Enter**, or open the Start menu and choose **Terminal**. Both start Ptyxis and ask
+an existing window for a new one when a terminal is already open.
+
+## Running a command as an administrator
+
+UFLinux has no usable root password: the root account is locked and administration goes through
+your own account. Prefix a command with `doas` (or `sudo`) and type **your** password:
+
+```sh
+doas apk add gimp
+```
+
+Your account was set up for this during [installation](../installing.md). Some actions in
+Settings go through a polkit-authenticated helper instead, which also asks for your own password —
+you rarely need to reach for the console for those.
+
+## Installing and updating software
+
+The package manager is `apk`. The everyday commands:
+
+```sh
+doas apk update            # refresh the list of available packages
+doas apk add NAME          # install
+doas apk del NAME          # remove
+doas apk search KEYWORD    # look for a package
+doas apk info NAME         # what a package is and where it came from
+doas apk upgrade           # update everything that has a newer version
+```
+
+You can do all of this graphically in [Software](./software.md); the two are the same packages.
+See [Updates and packages](../updating.md) for how the repositories are configured and how to
+roll a package back.
+
+## Checking the network
+
+Networking runs on ConnMan. From a terminal, `connmanctl` lists and controls connections:
+
+```sh
+connmanctl technologies     # what radios and interfaces exist
+connmanctl scan wifi        # look for networks
+connmanctl state            # current connection state
+```
+
+The clock is kept in step by ConnMan's own SNTP client, so you do not run a separate time daemon.
+
+## Other command-line tools
+
+A few UFLinux commands are handy on their own:
+
+```sh
+uflinux-settingsctl volume 5       # change volume without opening a panel
+uflinux-settingsctl brightness -5  # change backlight
+uflinux-settingsctl power-profile balanced
+uflinux-rdsctl status              # Remote Desktop listeners and sessions
+```
+
+Your own settings live under `~/.config/uflinux`, and [Updates and packages](../updating.md)
+lists where everything else is stored.

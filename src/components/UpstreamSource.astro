@@ -1,4 +1,6 @@
 ---
+import { codeForRoute, translated } from '../localization';
+
 interface Props {
 	/** Path inside https://github.com/UFlinux-project/uflinux, e.g. `docs/installing.md`. */
 	path: string;
@@ -9,12 +11,16 @@ interface Props {
 const { path, commit } = Astro.props;
 const ref = commit ?? 'main';
 const url = `https://github.com/UFlinux-project/uflinux/blob/${ref}/${path}`;
+const translate = (english: string, czech: string) =>
+	translated(codeForRoute(Astro.locals.starlightRoute?.locale ?? ''), english, czech);
 ---
 
 <p class="upstream-source">
-	Derived from <a href={url}><code>{path}</code></a> in
-	<a href="https://github.com/UFlinux-project/uflinux">UFlinux-project/uflinux</a>
-	<code class="commit">({ref})</code>. Report documentation problems in
+	{translate('Derived from ', 'Odvozeno z ')}<a href={url}><code>{path}</code></a
+	>{translate(' in ', ' v ')
+	}<a href="https://github.com/UFlinux-project/uflinux">UFlinux-project/uflinux</a>
+	<code class="commit">({ref})</code
+	>{translate('. Report documentation problems in ', '. Chyby v dokumentaci hlaste v ')}
 	<a href="https://github.com/UFlinux-project/docs/issues">UFlinux-project/docs</a>.
 </p>
 

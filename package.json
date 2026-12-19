@@ -8,12 +8,13 @@
 	"scripts": {
 		"dev": "astro dev",
 		"start": "astro dev",
-		"prebuild": "node scripts/check-screenshots.mjs",
+		"prebuild": "node scripts/build-lock.mjs acquire && node scripts/check-screenshots.mjs && node scripts/assert-catalog.mjs",
 		"build": "astro build",
 		"preview": "astro preview",
 		"check": "astro check",
 		"astro": "astro",
-		"postbuild": "node scripts/create-sitemap-alias.mjs && node scripts/language-routes.mjs && node scripts/language-anchors.mjs"
+		"clean": "rm -rf dist .astro src/.generated-routes.json",
+		"postbuild": "node scripts/create-sitemap-alias.mjs && node scripts/language-routes.mjs && node scripts/language-anchors.mjs && node scripts/assert-build.mjs && astro check && node scripts/build-lock.mjs release"
 	},
 	"dependencies": {
 		"@astrojs/mdx": "^8.1.6",

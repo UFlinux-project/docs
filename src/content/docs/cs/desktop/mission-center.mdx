@@ -1,0 +1,32 @@
+---
+title: Mission Center
+description: Sledujte živou aktivitu procesoru, paměti, disku, sítě a procesů v Mission Center.
+---
+
+import ScreenshotPlaceholder from '../../../../components/ScreenshotPlaceholder.astro';
+
+Mission Center je systémový monitor UFLinuxu. Otevřete **Mission Center** z nabídky Start a
+uvidíte, co váš počítač právě dělá. Zatímco [Informace o systému](./system-information.md) jsou
+statickým výčtem hardwaru, Mission Center je živý pohled: co běží a co spotřebovává.
+
+<ScreenshotPlaceholder name="mission-center" title="Mission Center se grafy CPU a paměti a seznamem procesů" czech="Mission Center se grafy CPU a paměti a seznamem procesů" />
+
+## Co uvidíte
+
+- **Procesor** — zatížení po jádrech v čase a které aplikace ho využívají.
+- **Paměť** — kolik je v použití, v cache a odkládáno do swapu, včetně
+  [komprimovaného odkládacího prostoru](../reference/memory-compression.md), který UFLinux připravuje.
+- **Disk** — čtení a zápis po jednotce.
+- **Síť** — přenos po rozhraní.
+- **Senzory** — teploty a otáčky ventilátorů, pokud je stroj hlásí.
+- **Procesy** — běžící seznam seřaditelný podle kteréhokoliv sloupce.
+
+Po výběru procesu uvidíte víc podrobností a zaseklý program můžete ukončit přímo odtud,
+aniž byste sahali do terminálu.
+
+## Jak přečte celý systém
+
+Mission Center jsou dva programy: okno, které vidíte, a malý privilegovaný pomocník, který sbírá
+systémové statistiky. Pomocník běží s přístupem potřebným k měření každého procesu, zatímco okno
+zůstává běžnou aplikací. Proto grafy pokrývají celý stroj, aniž byste celé rozhraní spouštěli jako
+správce.

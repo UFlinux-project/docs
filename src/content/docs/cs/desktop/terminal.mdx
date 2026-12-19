@@ -1,0 +1,73 @@
+---
+title: Práce s terminálem
+description: Otevřete terminál, spusťte příkaz jako správce a spravujte balíčky z příkazové řádky v UFLinuxu.
+---
+
+import ScreenshotPlaceholder from '../../../../components/ScreenshotPlaceholder.astro';
+
+Pracovní prostředí zvládne vše bez terminálu, ale příkazová řádka je pořád nejrychlejší cesta,
+jak nainstalovat balíček, zkontrolovat spojení nebo si přečíst protokol. UFLinux dodává
+terminál **Ptyxis**.
+
+<ScreenshotPlaceholder name="terminal" title="Terminál Ptyxis s několika příkazy" czech="Terminál Ptyxis s několika příkazy" />
+
+## Otevření terminálu
+
+Stiskněte **Super+Enter** nebo otevřete nabídku Start a zvolte **Terminál**. Oboje spustí Ptyxis a
+v případě, že už je terminál otevřený, vyžádá nové okno v tom stávajícím.
+
+## Příkaz jako správce
+
+UFLinux nemá použitelné heslo root: účet root je zamčený a správa jde přes váš vlastní účet.
+Příkaz předraďte příkazem `doas` (nebo `sudo`) a zadejte **své** heslo:
+
+```sh
+doas apk add gimp
+```
+
+Váš účet byl k tomu nastaven při [instalaci](../installing.md). Některé akce v Nastavení místo
+toho používají pomocníka ověřeného přes polkit, který také chce vaše heslo — ke konzoli kvůli nim
+sahal vzácně.
+
+## Instalace a aktualizace softwaru
+
+Správce balíčků je `apk`. Běžné příkazy:
+
+```sh
+doas apk update            # obnovit seznam dostupných balíčků
+doas apk add NAME          # nainstalovat
+doas apk del NAME          # odebrat
+doas apk search KEYWORD    # najít balíček
+doas apk info NAME         # co balíček je a odkud pochází
+doas apk upgrade           # aktualizovat vše s novější verzí
+```
+
+To samé uděláte graficky v [Softwaru](./software.md); jde o stejné balíčky. Jak jsou nastaveny
+repozitáře a jak vrátit balíček starší verzi, najdete v [Aktualizacích a balíčcích](../updating.md).
+
+## Kontrola sítě
+
+Síť spravuje ConnMan. Z terminálu ho zobrazíte a ovládáte přes `connmanctl`:
+
+```sh
+connmanctl technologies     # jaká vysílačka a rozhraní existují
+connmanctl scan wifi        # vyhledat sítě
+connmanctl state            # aktuální stav připojení
+```
+
+Hodiny udržuje synchronizované vlastní SNTP klient ConnManu, takže nespouštíte samostatného
+časového démona.
+
+## Další nástroje příkazové řádky
+
+Některé příkazy UFLinuxu se hodí i samostatně:
+
+```sh
+uflinux-settingsctl volume 5       # upravit hlasitost bez otevírání panelu
+uflinux-settingsctl brightness -5  # upravit jas podsvícení
+uflinux-settingsctl power-profile balanced
+uflinux-rdsctl status              # listenery a relace Vzdálené plochy
+```
+
+Vaše vlastní nastavení je pod `~/.config/uflinux` a [Aktualizace a balíčky](../updating.md)
+uvádějí, kde zbytek bydlí.

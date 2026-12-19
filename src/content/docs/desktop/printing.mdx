@@ -1,0 +1,55 @@
+---
+title: Printing and scanning
+description: Turn on printing and scanning in UFLinux, add a printer, and use the Document Scanner.
+---
+
+import ScreenshotPlaceholder from '../../../components/ScreenshotPlaceholder.astro';
+
+Printing and scanning are installed on every UFLinux system but **switched off by default**. No
+print service runs and no network port is open until you turn printing on, so an idle system
+carries no print daemon. Turning it on is a single switch.
+
+<ScreenshotPlaceholder name="settings-printing" title="The Printing page in Settings with the enable switch" czech="Stránka Tisk v Nastavení s přepínačem zapnutí" />
+
+## Turning printing on
+
+Open **Settings → Printing** and turn on **Enable printing**. This one switch does four things:
+
+1. starts the print scheduler and the network discovery service,
+2. adds your account to the groups that may use printers and scanners,
+3. reveals the **Document Scanner** application,
+4. records the choice so printing comes back after a reboot.
+
+The page tells you the truth in words: whether printing is off, enabled at boot but not running,
+or on with a count of printers and scanners. Separate **Start service** and **Stop service**
+buttons let you pause the scheduler without changing the boot-time setting.
+
+**Group membership and the Document Scanner take effect the next time you sign in.** The page says
+so, so that a scanner that is not there yet is not mistaken for a failure. Sign out and back in
+once after enabling printing.
+
+## Adding a printer
+
+With printing on, the same page is your printer list. Choose **Add printer…** to configure a
+device, or pick one from the discovery section for printers the network has found but you have not
+set up yet. Each configured printer offers **Print test page**, **Pause** or **Resume**, **Make
+default**, and **Remove**.
+
+Once a printer is set as default, any application's normal Print dialog can reach it — you do not
+return to Settings to print.
+
+## Scanning
+
+Detected scanners are listed on the Printing page with an **Open Document Scanner** button.
+Document Scanner (Simple Scan) is hidden until printing is enabled and you have signed in again.
+A scanner plugged in after you sign in appears without a reboot.
+
+## What enabling does to the network
+
+Enabling printing also starts mDNS discovery, which advertises your queues on the local network
+and lets you find shared network printers. Nothing is reachable from outside your local network,
+and turning printing off again closes the port and stops the daemon.
+
+For the details of how the page is wired — the command-line tools it calls, the polkit action
+behind each operation, and the scanner view it maintains — see
+[Settings → Printing](./settings.md#printing).

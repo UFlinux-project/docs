@@ -156,8 +156,10 @@ a[aria-current='page'] { border-radius: 6px; }
  width: 1em;
  text-align: center;
 }
-.uf-action-start::after { content: '\f35d' / '';  }
-.uf-action-download::after { content: '\f35d' / '';  }
+/* Two actions, two promises: the first stays on this site and goes on reading, the second
+   leaves it and takes a file. Both glyphs are in the pinned cdnjs solid subset above. */
+.uf-action-start::after { content: '\f061' / ''; }
+.uf-action-download::after { content: '\f019' / ''; }
 
 
 :root, :root[data-theme='dark'] {

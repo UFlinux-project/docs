@@ -1,0 +1,41 @@
+---
+title: Store and package catalog online
+description: Browse UFLinux software from the web Store and the package catalog, and how each relates to the Software app.
+---
+
+import ScreenshotPlaceholder from '../../../components/ScreenshotPlaceholder.astro';
+
+Two websites cover the same software from two points of view: the **Store** for people choosing an
+application, and the **package catalog** for people who want to know exactly what is published.
+Both are available in English and Czech.
+
+## The web Store
+
+[store.uflinux.org](https://store.uflinux.org/) is the online storefront for the same catalogue
+[UFLinux Software](../desktop/software.md) shows. Browse by category or search, open an
+application's page to read about it, and choose **Install** to hand that application to UFLinux
+Software on your machine — the actual install runs there, with your configured
+[source preferences](../desktop/software.md#how-software-chooses-a-source). The web Store covers
+the same sources: the UFLinux and Alpine repositories and the Flathub and FlatPark hubs.
+
+<ScreenshotPlaceholder name="web-store" title="The UFLinux web Store front page with app shelves" czech="Úvodní stránka webového obchodu UFLinux s řadami aplikací" />
+
+## The package catalog
+
+[pkgs.uflinux.org](https://pkgs.uflinux.org/) is a browser over the signed UFLinux APK repository.
+It is less a shop and more a reference: search for any package, see the versions published for
+each architecture, read what a package is, and follow a link straight to the `.apk` or to its
+Alpine source. Use it when you want to confirm what a release actually contains rather than to
+pick something to install.
+
+## How the three fit together
+
+| You want to | Use |
+| --- | --- |
+| Discover an app and install it from the desktop | [UFLinux Software](../desktop/software.md) |
+| Browse the same catalogue in a browser and install later | [store.uflinux.org](https://store.uflinux.org/) |
+| Inspect published packages, versions and downloads | [pkgs.uflinux.org](https://pkgs.uflinux.org/) |
+| Change repositories or roll back on the command line | [Updates and packages](../updating.md) |
+
+Old package links keep working: they redirect to a search of the current catalog with the package
+name, repository and architecture already filled in.
