@@ -1238,7 +1238,9 @@ msgstr ""
 msgid " flavour (Raspberry Pi foundation tree)"
 msgstr ""
 
-msgid " flavour (stable kernel.org release plus the RV2 patch set)"
+msgid ""
+" flavour (the newest 7.4 release, release candidate included, plus the RV2 "
+"patch set)"
 msgstr ""
 
 msgid ""
@@ -1430,7 +1432,8 @@ msgstr ""
 
 msgid ""
 " from the tree each board\n"
-"needs: the stable LTS tree for x86_64, the virtual-machine images and "
+"needs: the stable LTS tree for x86_64 and the virtual-machine images, the "
+"newest 7.4 release for\n"
 msgstr ""
 
 msgid ""
@@ -1678,6 +1681,9 @@ msgstr ""
 msgid ""
 " in the three-dot menu to\n"
 "include them in "
+msgstr ""
+
+msgid " in the tree, and it carries the\n"
 msgstr ""
 
 msgid ""
@@ -3667,9 +3673,6 @@ msgstr ""
 msgid ", carrying "
 msgstr ""
 
-msgid ", carrying the "
-msgstr ""
-
 msgid ""
 ", check any code on both devices, and\n"
 "confirm. Use the gear beside a saved device to rename, trust, or forget it. "
@@ -3837,9 +3840,6 @@ msgstr ""
 msgid ", plus\n"
 msgstr ""
 
-msgid ", plus the Orange Pi RV2 patch set and an in-tree "
-msgstr ""
-
 msgid ", provided by the desktop shell"
 msgstr ""
 
@@ -3960,11 +3960,6 @@ msgid ""
 "device tree of the vendor kernel this flavour replaced. That file is no "
 "longer shipped, so edit\n"
 "the line in "
-msgstr ""
-
-msgid ""
-", the\n"
-"Raspberry Pi foundation's tree for "
 msgstr ""
 
 msgid ", the "
@@ -4099,6 +4094,12 @@ msgid ""
 msgstr ""
 
 msgid ", whose PAM-enabled "
+msgstr ""
+
+msgid ""
+", whose patch set is written against that series, the Raspberry Pi "
+"foundation's tree\n"
+"for "
 msgstr ""
 
 msgid ""
@@ -9429,6 +9430,12 @@ msgstr ""
 msgid "The Network step of the live installer with the offline option"
 msgstr ""
 
+msgid ""
+"the newest release of the 7.4 series, release candidate included, since its "
+"patch set is written against 7.4, plus the Orange Pi RV2 patch set and an "
+"in-tree "
+msgstr ""
+
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr ""
 
@@ -9444,9 +9451,11 @@ msgstr ""
 msgid ""
 "The Orange Pi RV2's SpacemiT Ky X1 is a RISC-V SoC of the K1 family, so the "
 "image is riscv64\n"
-"and runs its own kernel flavour: the same stable kernel.org release the PC "
-"images use, with the\n"
-"RV2 patch set and "
+"and runs its own kernel flavour. It does not follow the stable release the "
+"PC images use: the\n"
+"patch set is written against work that landed in 7.4, so the flavour tracks "
+"the newest release of\n"
+"that series, release candidate included, with "
 msgstr ""
 
 msgid "The overlay is "
@@ -9568,9 +9577,6 @@ msgid "The rounded Files context menu with actions for a selected folder"
 msgstr ""
 
 msgid "the same "
-msgstr ""
-
-msgid "the same kernel.org release as "
 msgstr ""
 
 msgid "The same menu, for keyboards with only one Super key"

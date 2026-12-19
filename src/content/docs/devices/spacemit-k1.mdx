@@ -17,7 +17,7 @@ over a serial console or run headless — plan for that before flashing one.
 | Board id | `spacemit-k1` |
 | Boards | SpacemiT K1 family: Orange Pi RV2, Orange Pi R2S, BananaPi-F3 |
 | Architecture | riscv64 |
-| Kernel | UFLinux `orangepi-rv2` flavour (stable kernel.org release plus the RV2 patch set) |
+| Kernel | UFLinux `orangepi-rv2` flavour (the newest 7.4 release, release candidate included, plus the RV2 patch set) |
 | Boot | U-Boot distro boot via `extlinux/extlinux.conf` |
 | Root filesystem | XFS on thin LVM |
 | Size | 6144 MiB uncompressed |
@@ -26,8 +26,10 @@ over a serial console or run headless — plan for that before flashing one.
 ## Why it is headless-first
 
 The Orange Pi RV2's SpacemiT Ky X1 is a RISC-V SoC of the K1 family, so the image is riscv64
-and runs its own kernel flavour: the same stable kernel.org release the PC images use, with the
-RV2 patch set and `rv2_defconfig`, carrying the `spacemit/k1-orangepi-rv2.dtb` device tree.
+and runs its own kernel flavour. It does not follow the stable release the PC images use: the
+patch set is written against work that landed in 7.4, so the flavour tracks the newest release of
+that series, release candidate included, with `rv2_defconfig` in the tree, and it carries the
+`spacemit/k1-orangepi-rv2.dtb` device tree.
 
 That device tree describes the display pipeline and its HDMI output, so a monitor can carry the
 console — but nothing in this flavour has been booted on a board yet, and there is **no GPU

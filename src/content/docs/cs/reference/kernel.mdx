@@ -37,7 +37,7 @@ Aktualizace jádra systém získává z `v3 https://repo.uflinux.org/apk/v3.25/u
 | `dragon-q6a` | aarch64 | strom, na nějž odkazuje nejnovější stabilní vydání `linux-qcom` od Radxy pro Q6A | obraz `qcs6490` |
 | `rpi` | aarch64 | strom, na nějž odkazuje nejnovější stabilní vydání firmwaru Raspberry Pi, `bcm2711_defconfig`, jako jeden `kernel8.img` pro Pi 3, 4 a 5 | obraz `rpi` |
 | `riscv64` | riscv64 | stabilní Linux | obecné ISO |
-| `orangepi-rv2` | riscv64 | stejné vydání kernel.org jako `x86_64`, plus sada záplat Orange Pi RV2 a konfigurace `rv2_defconfig` ve zdrojovém stromu, nesoucí `spacemit/k1-orangepi-rv2.dtb` | obraz `spacemit-k1` |
+| `orangepi-rv2` | riscv64 | nejnovější vydání řady 7.4, včetně release candidate, protože sada záplat je psaná pro 7.4, plus konfigurace `rv2_defconfig` ve zdrojovém stromu, nesoucí `spacemit/k1-orangepi-rv2.dtb` | obraz `spacemit-k1` |
 
 Každá varianta navíc aplikuje záplatu řízení kongesce BBRv3, která je povinná a je zabudována
 jako výchozí; MGLRU se při startu povolí tam, kde to konečná konfigurace podporuje, a záplaty

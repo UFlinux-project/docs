@@ -17,7 +17,7 @@ nebo s provozem bez monitoru.
 | ID desky | `spacemit-k1` |
 | Desky | Rodina SpacemiT K1: Orange Pi RV2, Orange Pi R2S, BananaPi-F3 |
 | Architektura | riscv64 |
-| Jádro | varianta UFLinux `orangepi-rv2` (stablní vydání kernel.org plus sada záplat RV2) |
+| Jádro | varianta UFLinux `orangepi-rv2` (nejnovější vydání řady 7.4, včetně release candidate, plus sada záplat RV2) |
 | Spouštění | Spouštění distribuce pomocí U-Boot přes `extlinux/extlinux.conf` |
 | Kořenový souborový systém | XFS na tenkém svazku LVM |
 | Velikost | 6144 MiB nekomprimováno |
@@ -26,8 +26,10 @@ nebo s provozem bez monitoru.
 ## Proč se počítá s provozem bez monitoru
 
 SpacemiT Ky X1 od Orange Pi RV2 je RISC-V SoC z rodiny K1, takže obraz je riscv64 a provozuje
-vlastní variantu kernelu: stejné stablní vydání kernel.org jako obrazy pro PC, se sadou záplat
-RV2 a konfigurací `rv2_defconfig`, nesoucí devicetree `spacemit/k1-orangepi-rv2.dtb`.
+vlastní variantu kernelu: nenásleduje stabilní vydání kernel.org jako obrazy pro PC, protože jeho
+sada záplat je psaná pro 7.4 — staví na nejnovějším vydání řady 7.4, ať už je jím release
+candidate, nebo opravné vydání, s konfigurací `rv2_defconfig` ve zdrojovém stromu a devicetree
+`spacemit/k1-orangepi-rv2.dtb`.
 
 Ten devicetree popisuje zobrazovací pipeline i jeho HDMI výstup, takže konzoli unese i monitor —
 ale nic z této varianty zatím nebylo spuštěno na desce a **chybí uzel GPU**, tedy ani 3D

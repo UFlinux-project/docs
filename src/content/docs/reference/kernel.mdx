@@ -37,7 +37,7 @@ Systems obtain kernel updates from `v3 https://repo.uflinux.org/apk/v3.25/uflinu
 | `virt-aarch64` | aarch64 | the same source, Alpine's stable VirtIO guest config | `vm` image |
 | `dragon-q6a` | aarch64 | the tree Radxa's latest stable Q6A `linux-qcom` release references | `qcs6490` image |
 | `rpi` | aarch64 | the tree the latest stable Raspberry Pi firmware release references, `bcm2711_defconfig`, as one `kernel8.img` covering Pi 3, 4 and 5 | `rpi` image |
-| `orangepi-rv2` | riscv64 | the same kernel.org release as `x86_64`, plus the Orange Pi RV2 patch set and an in-tree `rv2_defconfig`, carrying `spacemit/k1-orangepi-rv2.dtb` | `spacemit-k1` image |
+| `orangepi-rv2` | riscv64 | the newest release of the 7.4 series, release candidate included, since its patch set is written against 7.4, plus the Orange Pi RV2 patch set and an in-tree `rv2_defconfig`, carrying `spacemit/k1-orangepi-rv2.dtb` | `spacemit-k1` image |
 
 Every flavour also applies the BBRv3 congestion-control patch, which is required and built in
 as the default; MGLRU is enabled at boot where the final configuration supports it, and the
