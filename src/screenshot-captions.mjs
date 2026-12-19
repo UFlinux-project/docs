@@ -129,4 +129,44 @@ export const captions = {
     ['Completed setup with the Get Started button', 'Dokončené nastavení s tlačítkem Začít'],
     ['Get Started opens the new desktop.', 'Tlačítkem Začít otevřete novou plochu.'],
   ],
+  'login-screen': [
+    ['The UFLinux login screen with one account selected and a Login button', 'Přihlašovací obrazovka UFLinux s vybraným účtem a tlačítkem Přihlásit'],
+    ['Choose your account and enter your password to sign in.', 'Vyberte účet a zadejte heslo pro přihlášení.'],
+  ],
+  'settings-language': [
+    ['Language & Region settings with the display language selected', 'Nastavení Jazyk a oblast s vybraným jazykem prostředí'],
+    ['Change the display language, region and keyboard layout here.', 'Zde změníte jazyk prostředí, oblast a rozložení klávesnice.'],
+  ],
+  'settings-printing': [
+    ['The Printing page in Settings with the enable switch', 'Stránka Tisk v Nastavení s přepínačem zapnutí'],
+    ['Turn printing on to add a printer and share jobs on your network.', 'Zapnutím tisku přidáte tiskárnu a budete sdílet tisky ve své síti.'],
+  ],
+  'settings-displays-scale': [
+    ['Display settings with the scale slider', 'Nastavení displeje s posuvníkem zvětšení'],
+    ['Raise the scale to make text and icons larger on a high-resolution display.', 'Zvýšením zvětšení zvětšíte text a ikony na displeji s vysokým rozlišením.'],
+  ],
+  'terminal': [
+    ['The Ptyxis terminal running a few commands', 'Terminál Ptyxis s několika příkazy'],
+    ['Run commands in the terminal to inspect and control your computer.', 'Příkazy v terminálu slouží ke kontrole a správě počítače.'],
+  ],
+  'email': [
+    ['The Email app asking you to add your first account', 'Aplikace E-mail vyzývá k přidání prvního účtu'],
+    ['Add a mail account to start reading and writing your email.', 'Pro čtení a psaní pošty přidejte e-mailový účet.'],
+  ],
+  'mission-center': [
+    ['Mission Center showing CPU graphs with process and memory details', 'Mission Center s grafy CPU a údaji o procesech a paměti'],
+    ['Mission Center lists CPU, memory and disk activity and lets you end a process.', 'Mission Center zobrazuje vytížení CPU, paměti a disku a umožňuje ukončit proces.'],
+  ],
+  'notifications': [
+    ['A group of notification banners above the taskbar clock', 'Skupina oznámení nad hodinami na hlavním panelu'],
+    ['Apps post notifications as banners in the corner of the screen.', 'Aplikace zobrazují oznámení jako pruhy v rohu obrazovky.'],
+  ],
+  'notification-centre': [
+    ['The clock popover with a calendar and the notification list', 'Vyskakovací okno hodin s kalendářem a seznamem oznámení'],
+    ['Open the clock to see the calendar and everything you have missed.', 'Otevřením hodin zobrazíte kalendář a všechna zmeškaná oznámení.'],
+  ],
+  'web-store': [
+    ['The UFLinux web Store front page with featured apps', 'Úvodní stránka webového obchodu UFLinux s doporučenými aplikacemi'],
+    ['The web Store lists apps you can install on UFLinux.', 'Webový obchod zobrazuje aplikace, které si v UFLinux můžete nainstalovat.'],
+  ],
 };
