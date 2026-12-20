@@ -119,7 +119,7 @@ the template like any other text, so a caption is read from the page's own catal
 encoded files there. Capture in a clean UFLinux session using the packaged GTK
 theme, icon and cursor sets, fonts, and wallpaper. For an isolated app capture,
 load the packaged assets and check the effective settings inside that session.
-Use Fontconfig to verify the resolved Ubuntu Nerd fonts and inspect the UFLinux
+Use Fontconfig to verify the resolved Ubuntu Sans variable fonts and inspect the UFLinux
 logo, app and symbolic icons, and localized characters in the encoded screenshot.
 When encoding AVIF with FFmpeg, use `-bsf:v extract_extradata` to populate the
 codec configuration browsers require. The docs build checks this field in every
