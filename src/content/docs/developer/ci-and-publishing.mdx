@@ -13,7 +13,7 @@ architectures. Publication requires a push of a valid version tag.
 ## The pipeline
 
 Ten package origins run independently on each architecture. They include `connman`,
-`gpu-screen-recorder`, `musl`, `pila`, `simp1e-cursors`, `uflinux`, `uflinux-install`, `uflinux-oobe`, `uflinux-regreet` and
+`gpu-screen-recorder`, `musl`, `pila`, `simp1e-cursors`, `uflinux`, `uflinux-install`, `uflinux-oobe`, `uflinux-lockscreen` and
 `uflinux-settings`. On x86_64 an eleventh job builds `uflinux-nvidia`. The full matrix
 schedules 41 jobs, up to eight at a time. Each job has its own VM, development signing key,
 timeout and cache.

@@ -50,8 +50,8 @@ ISO – viz [Obrazy zařízení](../devices/index.md).
 ## Co uzamyká soubor se závislostmi
 
 Soubor `config/sources.lock.json` připíná kontrolní součty minirootfs a archivů revizí
-převzatých zdrojů (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder,
-Pila a ReGreet). Určuje také volby funkcí a výchozí časové razítko
+převzatých zdrojů (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder a
+Pila). Určuje také volby funkcí a výchozí časové razítko
 zdrojů. Stažené soubory se kontrolují při každém opětovném použití.
 
 Sekce `apps` připíná adresu repozitáře aplikací, indexované architektury a kontrolní
@@ -71,7 +71,7 @@ Sestavení vytváří 48 vlastních souborů APK na x86_64 a 43 na každé dalš
 | --- | --- |
 | `musl` | knihovna UFLinux C: runtime, dev, debug, utils, libintl (pět) – viz [UFLinux musl](./musl.md) |
 | `connman` | opraveno ConnMan: runtime, OpenRC, dev, docs, debug (sedm) |
-| `uflinux-regreet` | ReGreet (jeden) |
+| `uflinux-lockscreen` | Přihlášení a zamykání plochy (jeden) |
 | `gpu-screen-recorder` | opravený rekordér: runtime, dev, docs, debug (čtyři) |
 | `uflinux-settings` | grafické Nastavení, shell plochy, nástroj pro snímání, balíček pro kompatibilitu s démonem, systémový pomocník, OpenRC, dokumentace a ladicí symboly (osm) |
 | `uflinux-install` | [Instalátor](../installing.md) s grafickým a textovým rozhraním, příkazovou řádkou, backendem a překlady (jeden) |

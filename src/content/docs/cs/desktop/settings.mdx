@@ -208,6 +208,31 @@ uflinux-settingsctl boot-menu status     # nebo: show | hide
 pomocník přegenerovává položky menu, a proto se výchozí hodnoty splashu a úrovně logování nedají
 ruční úpravou zcela odstranit.
 
+## Uživatelé
+
+Otevřete **Nastavení → Uživatelé** nebo spusťte `uflinux-settings --page users`.
+Na kartě **Můj účet** zvolte **Upravit profil**, pokud chcete upravit celé jméno
+nebo zkontrolovat typ účtu. Chcete-li si změnit heslo, zvolte **Změnit heslo**
+a zadejte současné heslo.
+
+Na kartě **Správa** vytvoříte tlačítkem **Přidat uživatele** standardní účet
+nebo účet správce. U jiného účtu
+můžete nastavit nové heslo, změnit celé jméno či typ účtu nebo účet odebrat.
+Při ukládání chráněných změn si Nastavení vyžádá souhlas správce.
+
+Před odebráním účtu uživatele odhlaste. Ve výchozím nastavení se domovská složka
+přesune do chráněného umístění v `/home/.uflinux-removed/` a zobrazí se její cesta.
+Pokud chcete soubory trvale smazat, zapněte **Smazat domovskou složku** a potvrďte volbu.
+
+V části **Správa → Pozadí přihlašovací obrazovky** vyberte tapetu nebo vlastní
+obrázek PNG, JPEG či WebP. Po schválení správcem se uloží veřejně dostupná kopie
+pro místní přihlášení i Moonlight. Při odemykání zůstává pozadí plochy.
+Výchozí tapetu Dark Ivy obnovíte tlačítkem **Obnovit výchozí tapetu** a uložením změny.
+
+V části **Správa → Přihlašovací obrazovka** zapněte **Skrýt uživatelské účty na přihlašovací obrazovce**.
+Při místním přihlášení i v Moonlightu pak bude potřeba zadat uživatelské jméno a heslo.
+Při odemykání plochy se stále zobrazí aktuální uživatel.
+
 ## Plocha
 
 V části **Nastavení → Plocha** zvolte vyhledávací pole, ikonu nebo skryté

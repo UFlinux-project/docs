@@ -21,7 +21,7 @@ nebo napsána pro konkrétní úlohu. Nemá žádné závislosti GNOME nebo KDE.
 | Nastavení UI | `uflinux-settings`, GTK4 a libadwaita |
 | Nastavení relace | Služba `org.uflinux.Settings1` v procesu hlavního panelu |
 | Privilegovaný pomocník | `uflinux-settings-system`, kořen D-Bus + polkit |
-| Pozdravit | ReGreet s temným tématem adw-gtk3 |
+| Přihlášení a zamykání plochy | `uflinux-lockscreen` |
 | Terminál | Ptyxis |
 | Správce souborů | [Soubory UFLinux](./files.md) (`uflinux-files`, z podepsaného repozitáře UFLinux) |
 | Oznámení | Mako |
@@ -43,8 +43,17 @@ nastavuje `rc_parallel="YES"` v `/etc/rc.conf.d/uflinux.conf`; Závislosti služ
 pořadí. Při diagnostice problému se spouštěním nastavte v tomto souboru `rc_parallel="NO"` –
 změna se projeví při příštím spuštění a přežije upgrady.
 
-Přihlašovací obrazovkou je ReGreet, běžící uvnitř `cage` — jednodoknový kompozitor použitý jen
-na přihlašovací obrazovku, ne na plochu. Přihlášení spustí `/usr/bin/uflinux-session`, který
+Místní přihlašovací obrazovka vybere posledního uživatele. Jiný účet zvolíte
+pomocí **Přepnout uživatele**. Tlačítko sítě zobrazí stav kabelového připojení
+a umožní vyhledat, připojit nebo odpojit Wi-Fi. V Moonlightu nejsou k dispozici
+ovládací prvky sítě ani napájení.
+
+V části **Nastavení → Uživatelé → Správa → Přihlašovací obrazovka** může správce zapnout
+**Skrýt uživatelské účty na přihlašovací obrazovce**. Místní přihlášení i Moonlight
+pak vyžadují uživatelské jméno a heslo. Po zamčení pomocí **Super+L** se vždy
+zobrazí aktuální uživatel, pozadí plochy a pole pro heslo. Stav sítě lze jen zobrazit.
+
+Místní přihlašovací obrazovka běží v kompozitoru `cage`. Přihlášení spustí `/usr/bin/uflinux-session`, který
 nastaví prostředí relace, otevře soukromou relační sběrnici D-Bus a předá řízení
 `/usr/libexec/uflinux-compositor`. Tento skript ověří konfiguraci a spustí
 kompozitor Pila. Ten pomocí skriptu `/usr/libexec/uflinux-autostart` spustí zvukové

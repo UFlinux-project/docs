@@ -22,7 +22,7 @@ applications and libraries. For older images, see
 | Settings UI | `uflinux-settings`, GTK4 and libadwaita |
 | Session settings | `org.uflinux.Settings1`, provided by the desktop shell |
 | Privileged helper | `uflinux-settings-system`, root D-Bus + polkit |
-| Greeter | ReGreet with the adw-gtk3 dark theme |
+| Sign-in screen and desktop lock | `uflinux-lockscreen` |
 | Terminal | Ptyxis |
 | File manager | [UFLinux Files](./files.md) (`uflinux-files`, from the signed UFLinux repository) |
 | Notifications | Mako |
@@ -45,8 +45,16 @@ dependencies still determine ordering. Set `rc_parallel="NO"` in that file when
 diagnosing a boot problem — the change takes effect on the next boot and survives
 upgrades.
 
-The greeter is ReGreet, running inside `cage` — a single-window compositor used only for the
-login screen, not for the desktop. Signing in runs `/usr/bin/uflinux-session`, which sets the
+The local sign-in screen selects the last user. Choose **Switch user** to use a
+different account. The network button shows wired status and lets you scan,
+join or disconnect Wi-Fi. Moonlight has no network or power controls.
+
+Under **Settings → Users → Manage → Sign-in screen**, an administrator can enable
+**Hide user accounts on the sign-in screen**. Local and Moonlight sign-in then
+ask for a username and password. **Super+L** always shows the current user,
+the desktop background and a password field. Network status is read-only while locked.
+
+The local greeter runs inside `cage`. Signing in runs `/usr/bin/uflinux-session`, which sets the
 session environment, opens a private D-Bus session bus and hands over to
 `/usr/libexec/uflinux-compositor`. This launcher checks the configuration and starts
 Pila. Pila runs `/usr/libexec/uflinux-autostart`, which starts the audio services,

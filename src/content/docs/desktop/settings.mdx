@@ -207,6 +207,30 @@ uflinux-settingsctl boot-menu status     # or: show | hide
 too. The same helper regenerates the boot entries, which is also what keeps the splash and
 log-level defaults from being edited out of existence by hand.
 
+## Users
+
+Open **Settings → Users** or run `uflinux-settings --page users`. On the **My Account**
+tab, choose **Edit Profile** to edit your full name or review your account type.
+Choose **Change Password** and enter your current password to set a new one.
+
+On the **Manage** tab, choose **Add User** to create a Standard account or an
+Administrator. Select another user to reset their password, edit their display
+name, change their role or remove their account. Settings asks for administrator
+approval when you save protected changes.
+
+Sign the user out before removing their account. By default, Settings moves their
+home folder to a protected location under `/home/.uflinux-removed/` and shows its
+path. To permanently delete their files, turn on **Delete home folder** and confirm.
+
+Choose **Manage → Sign-in background** to preview a wallpaper or select a local
+PNG, JPEG or WebP picture. When you save with administrator approval, Settings
+stores a public copy for local and Moonlight sign-in. Choose **Restore default
+wallpaper** and save to return to Dark Ivy. Unlock still uses the desktop background.
+
+Under **Manage → Sign-in screen**, enable **Hide user accounts on the sign-in screen** to
+require a username and password at local and Moonlight sign-in. Unlocking a desktop
+still shows the current user.
+
 ## Desktop
 
 Open **Settings → Desktop** to choose a taskbar search box, an icon, or a

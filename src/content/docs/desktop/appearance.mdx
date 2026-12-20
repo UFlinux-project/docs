@@ -24,7 +24,7 @@ GNOME's *Dark Ivy*.
 | Wallpaper | Dark Ivy | GNOME 3.38 artwork |
 | Fallback icons | Adwaita | Alpine |
 
-GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.
+GTK3, GTK4 and Mako select the architecture's default icon theme.
 The desktop shell takes its application icons from the configured GTK icon theme.
 
 The pointer uses the Adwaita dark scheme of the `simp1e-cursors` theme, built from the
@@ -33,8 +33,7 @@ generated, so the recipe is a trimmed copy of Alpine's `testing/simp1e-cursors`:
 is not in the pinned release's main and community repositories, and Alpine's 49 scheme
 subpackages would be wasted space. The variant ships as its own `simp1e-cursors-adw-dark`
 package, which depends on the base `simp1e-cursors` package so that selecting the variant
-also pulls the scheme it extends. GTK and GSettings pick it up from the drop-ins below,
-ReGreet from its `cursor_theme_name` option. Pila uses the `[cursor]` section of `/etc/xdg/pila/uflinux.toml`.
+also pulls the scheme it extends. GTK and GSettings pick it up from the drop-ins below. Pila uses the `[cursor]` section of `/etc/xdg/pila/uflinux.toml`.
 
 No global `GTK_THEME` override is set, so personal themes and accessibility preferences
 can take precedence.

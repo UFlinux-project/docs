@@ -51,8 +51,8 @@ instead of an ISO — see [Device images](../devices/index.md).
 ## What the lockfile pins
 
 `config/sources.lock.json` pins minirootfs hashes, commit archive hashes for the vendored
-sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the
-Pila and ReGreet), feature choices, and the default source epoch. Downloaded files are
+sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and
+Pila), feature choices, and the default source epoch. Downloaded files are
 re-checked on every reuse.
 
 The `apps` section pins the apps repository URL, indexed architectures and hashes of the
@@ -72,7 +72,7 @@ The build produces 48 custom APKs on x86_64 and 43 on each other architecture.
 | --- | --- |
 | `musl` | the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see [UFLinux musl](./musl.md) |
 | `connman` | patched ConnMan: runtime, OpenRC, dev, docs, debug (seven) |
-| `uflinux-regreet` | ReGreet (one) |
+| `uflinux-lockscreen` | Sign-in screen and desktop lock (one) |
 | `gpu-screen-recorder` | patched recorder: runtime, dev, docs, debug (four) |
 | `uflinux-settings` | GUI, desktop shell, capture tool, daemon compatibility package, system helper, OpenRC, documentation and debug symbols (eight) |
 | `uflinux-install` | [Live installer](../installing.md) with graphical, text and command-line interfaces, backend and translations (one) |
