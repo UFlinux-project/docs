@@ -37,6 +37,13 @@ msgstr ""
 
 msgid ""
 "\n"
+"and asks for your password, because changing what a machine installs from is "
+"a\n"
+"system change."
+msgstr ""
+
+msgid ""
+"\n"
 "and is a setting in "
 msgstr ""
 "\n"
@@ -79,6 +86,13 @@ msgid ""
 msgstr ""
 "\n"
 "הלחצנים מאפשרים לכם לעצור את המתזמן בלי לשנות את הגדרת ההפעלה."
+
+msgid ""
+"\n"
+"by the project, built from source for four architectures and published to "
+"the same\n"
+"signed repository as the system itself, or it is "
+msgstr ""
 
 msgid ""
 "\n"
@@ -187,6 +201,16 @@ msgstr ""
 "\n"
 "בתפריט שלוש הנקודות או פתח אותו מקבצים. APK שחתימתו אינה יכולה להיות\n"
 "מאומתת דורש אישור נפרד והרשאת מנהל חדשה."
+
+msgid ""
+"\n"
+"installs anything in the enabled repositories, including Alpine's, and\n"
+msgstr ""
+
+msgid ""
+"\n"
+"installs them, verifies the key digest above and "
+msgstr ""
 
 msgid ""
 "\n"
@@ -318,6 +342,12 @@ msgstr ""
 "\n"
 "תמיכה"
 
+#, fuzzy
+msgid ""
+"\n"
+"tab, choose "
+msgstr ", בחר "
+
 msgid ""
 "\n"
 "the image writes "
@@ -448,6 +478,11 @@ msgstr ""
 " של כלי הלכידה במערך שולחן העבודה."
 
 msgid ""
+"\n"
+"will tell you when an update is available for a device that supports it."
+msgstr ""
+
+msgid ""
 " — a compressed cache in front of a compressed device would compress\n"
 "the same page twice. Above 4 GiB, the service can add disk swap at priority "
 "10 in the background.\n"
@@ -463,18 +498,16 @@ msgstr ""
 msgid " — a running list you can sort by any column."
 msgstr " — רשימת התהליכים הרצים, בסדר לפי כל עמודה."
 
-msgid ""
-" — a single-window compositor used only for the\n"
-"login screen, not for the desktop. Signing in runs "
-msgstr ""
-" — מרכיב חלון בודד המשמש רק ל\n"
-"מסך ההתחברות, ולא לשולחן העבודה. ההתחברות מתבצעת "
-
 msgid " — Alpine's collection minus the Snapdragon-only\n"
 msgstr " — אוסף Alpine למעט רק Snapdragon\n"
 
 msgid " — and Alpine's "
 msgstr " — ושל אלפיין "
+
+msgid ""
+" — and three kinds of content, recorded per package so a catalog can\n"
+"filter on them:"
+msgstr ""
 
 msgid ""
 " — apply exact advertised refresh modes, scaling, rotation and arrangement; "
@@ -537,6 +570,13 @@ msgstr ""
 "אין כתיבה לסביבת ה-bootloader, כך שהגדרת U-Boot קיימת ממשיכה לפעול. אם אתה\n"
 "מבצע flash ל-U-Boot בנפרד, שלב זה אינו משתנה."
 
+msgid ""
+" — empty it from Files, because deleted\n"
+"files still occupy the disk until you do — then remove applications you no "
+"longer\n"
+"use in "
+msgstr ""
+
 msgid " — how much is in use, cached, and swapped, including the "
 msgstr " — כמה בשימוש, במטמון וב־swap, כולל "
 
@@ -585,6 +625,11 @@ msgstr ""
 "התוכניות\n"
 "שלך. הדבר ששרת התחברות משותף, או מכונה שפותחת ישירות אתרי אינטרנט לא אמינים\n"
 ", רוצה במקום זאת הוא להפעיל אותם."
+
+msgid ""
+" — or a comma-separated list of PCI\n"
+"addresses — on the kernel command line or in a file under "
+msgstr ""
 
 msgid ""
 " — or it will not appear in the\n"
@@ -681,6 +726,16 @@ msgid ""
 msgstr ""
 " — חשבון root עצמו נשאר נעול. מסך הכניסה משתמש בפריסת המקלדת שבחרתם במהלך "
 
+msgid ""
+" — the source order, the choices you\n"
+"made per application, how often to refresh (hourly by default), whether to "
+"treat the\n"
+"connection as metered, which then hides screenshots and asks before a large\n"
+"download, and the size above which a download is confirmed. That file is "
+"where those\n"
+"are changed."
+msgstr ""
+
 msgid " — traffic per interface."
 msgstr " — תנועה לכל מנשק."
 
@@ -715,17 +770,64 @@ msgstr ""
 " (4 GiB כברירת מחדל) השירות מגדיר רק zram, בעדיפות 100,\n"
 "ומשאיר את zswap "
 
+#, fuzzy
+msgid " (Amberol)"
+msgstr "Amberol"
+
+#, fuzzy
+msgid " (Celluloid)"
+msgstr "Celluloid"
+
 msgid " (default "
 msgstr " (ברירת מחדל "
 
 msgid " (eleven)"
 msgstr " (אחד-עשר)"
 
+#, fuzzy
+msgid " (File Roller)"
+msgstr "File Roller"
+
+msgid " (Firefox ESR)"
+msgstr ""
+
+#, fuzzy
+msgid " (Fragments)"
+msgstr "Fragments"
+
+#, fuzzy
+msgid " (GNOME Text Editor)"
+msgstr "עורך הטקסט של GNOME"
+
 msgid " (HardInfo2),\n"
 msgstr " (HardInfo2),\n"
 
+#, fuzzy
+msgid " (htop)"
+msgstr "htop"
+
+#, fuzzy
+msgid " (Hylki)"
+msgstr "Hylki"
+
+#, fuzzy
+msgid " (Loupe)"
+msgstr "Loupe"
+
+#, fuzzy
+msgid " (Mission Center)"
+msgstr "Mission Center"
+
 msgid " (or "
 msgstr " (או "
+
+#, fuzzy
+msgid " (Papers)"
+msgstr "ניירות של GNOME"
+
+#, fuzzy
+msgid " (Ptyxis)"
+msgstr "Ptyxis"
 
 msgid " (RDP) ships in the image too, but "
 msgstr " (RDP) גם בספינות בתמונה, אבל "
@@ -733,8 +835,20 @@ msgstr " (RDP) גם בספינות בתמונה, אבל "
 msgid " (released)"
 msgstr " (שוחרר)"
 
+#, fuzzy
+msgid " (Snapshot)"
+msgstr "מצלמה (GNOME Snapshot)"
+
 msgid " (the application is\n"
 msgstr " (היישום\n"
+
+#, fuzzy
+msgid " (UFLinux Files)"
+msgstr "UFLinux קבצים"
+
+#, fuzzy
+msgid " (UFLinux Software)"
+msgstr "UFLinux תוכנה"
 
 msgid " (verbose logging, splash off) and "
 msgstr " (יומנות מפורטת, splash off) ו- "
@@ -762,6 +876,11 @@ msgid " 989,176 B, "
 msgstr " 989,176 B, "
 
 msgid ""
+" A new installation starts with Bluetooth\n"
+"switched off, so a machine in a café is not discoverable until you open\n"
+msgstr ""
+
+msgid ""
 " a release\n"
 "approval. The collector does not measure interactive frame latency, widget "
 "or D-Bus subscription\n"
@@ -774,6 +893,11 @@ msgstr ""
 
 msgid " accepts "
 msgstr " מקבל "
+
+msgid ""
+" accepts up to thirty\n"
+"seconds, and "
+msgstr ""
 
 msgid " account can run "
 msgstr " החשבון יכול לפעול "
@@ -820,6 +944,12 @@ msgstr " לאחר תיקון הסיבה."
 msgid " after restoring the UFLinux Files search service."
 msgstr " לאחר שיקום שירות החיפוש קבצים UFLinux."
 
+msgid " again can finish an interrupted one.\n"
+msgstr ""
+
+msgid " again. The package manager picks up where it stopped."
+msgstr ""
+
 msgid ""
 " against a\n"
 "fake "
@@ -853,6 +983,10 @@ msgstr ""
 msgid " also open Start. Use "
 msgstr " גם פתח התחלה. השתמש "
 
+#, fuzzy
+msgid " also opens "
+msgstr " גם פתח התחלה. השתמש "
+
 msgid ""
 " also starts or stops the listeners — that is\n"
 "what the Settings switch promises — while any other field is adopted without "
@@ -869,6 +1003,12 @@ msgid ""
 msgstr ""
 " תמיד נדרש root, מכיוון שהם מזיזים את שני החצאים של\n"
 "המתג הראשי — רמת הריצה הברירתית וה "
+
+msgid ""
+" always shows the current user,\n"
+"the desktop background and a password field. Network status is read-only "
+"while locked."
+msgstr ""
 
 msgid ""
 " An installed machine draws no menu at all: the firmware's own picture\n"
@@ -937,6 +1077,10 @@ msgstr ""
 msgid " and a fresh "
 msgstr " ומשהו טרי "
 
+#, fuzzy
+msgid " and a short video in "
+msgstr " ומתקומבלים ל- "
+
 msgid ""
 " and accepts\n"
 "power-key press events only, with a bounded, debounced root hook. The hook "
@@ -982,6 +1126,9 @@ msgstr ""
 "המותקן שברצונך להסיר. חבילה ו-Flatpak עבור אותה אפליקציה עשויים להופיע\n"
 "בנפרד."
 
+msgid " and confirm."
+msgstr ""
+
 msgid ""
 " and drag a window to another\n"
 "desktop. The optional hot corner starts off and can be set to any corner "
@@ -993,6 +1140,9 @@ msgstr ""
 
 msgid " and enables MTU probing, and it deliberately does\n"
 msgstr " ומאפשר בדיקת MTU, והוא עושה זאת בכוונה\n"
+
+msgid " and enter your current password to set a new one."
+msgstr ""
 
 msgid " and find the result in\n"
 msgstr " ומצאו את התוצאה ב\n"
@@ -1015,6 +1165,10 @@ msgstr ""
 "PEAP/MSCHAPv2, TTLS/PAP ו-EAP-TLS, עם DHCP, התחברות מחדש ושכחה, בנוסף לשחזור "
 "מסלול\n"
 ", שימור מסלולים לא קשורים ודחיית אי-התאמה בין שרת לדומיין."
+
+#, fuzzy
+msgid " and in its\n"
+msgstr " ואחד "
 
 msgid ""
 " and is published beside the\n"
@@ -1040,6 +1194,13 @@ msgid " and keep the computer powered on. If a download fails, choose\n"
 msgstr " ושמרו על המחשב מחובר לחשמל. אם ההורדה נכשלת, בחרו\n"
 
 msgid ""
+" and look at which of CPU, memory, disk or network is\n"
+"actually busy before changing anything. A machine that swaps constantly "
+"usually\n"
+"wants a different "
+msgstr ""
+
+msgid ""
 " and never receive release\n"
 "keys."
 msgstr ""
@@ -1063,6 +1224,15 @@ msgid ""
 msgstr ""
 " ואין סקריפט מדיניות של תושב. הפעלת OpenRC\n"
 " של TLP והוקים של udev מיישמים את המדיניות הנבחרת."
+
+msgid ""
+" and nowhere else, and each architecture must carry\n"
+"exactly the kernel set that belongs to it. A release that fails that check "
+"is not\n"
+"published, which is why a half-updated mirror is not a state a machine "
+"normally\n"
+"sees."
+msgstr ""
 
 msgid ""
 " and pass both microcode images to the boot\n"
@@ -1101,6 +1271,24 @@ msgstr ""
 "שלהם אינו מפסיק מפגשים חיים. הפעלת השירות, הפעלתו וניתוק מפגש\n"
 "עוברים "
 
+#, fuzzy
+msgid " and read "
+msgstr " ואחד "
+
+msgid ""
+" and reboot: OpenRC then\n"
+"starts services in order and stops at the one that fails, instead of hiding "
+"it\n"
+"behind three others. Put the line back when you are done."
+msgstr ""
+
+msgid " and reboot."
+msgstr ""
+
+#, fuzzy
+msgid " and regenerates the initramfs."
+msgstr ", ואנרג' את פרופילי BOLT מחדש."
+
 msgid ""
 " and remove the installation\n"
 "media before handing over the computer. The mounted-target CLI accepts "
@@ -1114,6 +1302,10 @@ msgid ""
 msgstr ""
 " והסר את אמצעי ההתקנה. האדם\n"
 "הבא שיפעיל את המחשב ייצור את חשבון המנהל."
+
+msgid ""
+" and save to return to Dark Ivy. Unlock still uses the desktop background."
+msgstr ""
 
 msgid ""
 " and search for your language. The wizard changes\n"
@@ -1147,17 +1339,38 @@ msgstr ""
 " וצמתי מכשיר נבחרים אך לא sysfs של המארח — זהו סביבת בנייה, ולא\n"
 "גבול אבטחה עבור מקור עוין."
 
-msgid " and sign in to a UFLinux account in ReGreet."
+msgid ""
+" and shows its\n"
+"path. To permanently delete their files, turn on "
+msgstr ""
+
+#, fuzzy
+msgid " and sign in to a UFLinux account."
 msgstr " והתחבר לחשבון UFLinux ב-ReGreet."
+
+msgid ""
+" and sign in with your own\n"
+"account. Everything still works from there: the disk, the network, the\n"
+"package manager."
+msgstr ""
 
 msgid " and the board's "
 msgstr " ושל הלוח "
+
+msgid ""
+" and the compressed memory that sits in front of it\n"
+"belong to the system, not to you. Both are described in\n"
+msgstr ""
 
 msgid " and the profile writes them into the initramfs."
 msgstr " והפרופיל כותב אותם ל-initramfs."
 
 msgid " and the project’s\n"
 msgstr " והפרויקט\n"
+
+#, fuzzy
+msgid " and then "
+msgstr " על ה "
 
 msgid ""
 " and then rerun the command without that flag.\n"
@@ -1178,6 +1391,9 @@ msgstr ""
 
 msgid " and turn on "
 msgstr " והפעילו את "
+
+msgid " and turn the boot menu on, or run:"
+msgstr ""
 
 msgid " and upgrade transactions retain\n"
 msgstr " ועסקאות שדרוג שומרות\n"
@@ -1201,6 +1417,11 @@ msgstr ""
 
 msgid " and, on x86_64,\n"
 msgstr " וב-x86_64,\n"
+
+msgid ""
+" appear in Start, in taskbar search and in Files'\n"
+"Applications page exactly like packaged ones."
+msgstr ""
 
 msgid " appears beside Network."
 msgstr " מופיע לצד Network."
@@ -1226,6 +1447,10 @@ msgstr ""
 msgid " are in the image, "
 msgstr " נמצאים בתמונה, "
 
+#, fuzzy
+msgid " are labelled "
+msgstr ", תווית "
+
 msgid ""
 " are on\n"
 "the same list, carried as Zstandard-compressed files. Without them the "
@@ -1233,6 +1458,42 @@ msgid ""
 msgstr ""
 " נמצאים\n"
 "באותה רשימה, מועברים כקבצים מדוחסים ב-Zstandard. בלעדיהם הקרנל יכול לדווח\n"
+
+msgid ""
+" are read as if they were written\n"
+"in the same file, which is how "
+msgstr ""
+
+#, fuzzy
+msgid ""
+" are the ones to\n"
+"include. See "
+msgstr ""
+" בתפריט בשלוש נקודות ל\n"
+"כלול אותם ב "
+
+msgid ""
+" are written by the\n"
+"session from your Settings. Edit "
+msgstr ""
+
+msgid ""
+" as a\n"
+"backup host, and each file is named after the release it belongs to. A "
+"release\n"
+"that has been retired redirects to its GitHub tag page, where the notes "
+"explain\n"
+"what replaced it. See "
+msgstr ""
+
+msgid ""
+" as a\n"
+"Flatpak and simply offered alongside the packaged ones. Both routes end at "
+"the same\n"
+"Start menu entry. This page is about the first, harder route, and about the "
+"metadata\n"
+"both need."
+msgstr ""
 
 msgid " as a separate process."
 msgstr " כתהליך נפרד."
@@ -1251,6 +1512,11 @@ msgstr ""
 "שורת המשימות, וכאשר הוא מוצג בגודלו המקורי, כ\n"
 
 msgid ""
+" as two logical volumes in one thin pool, so this is where you\n"
+"can see and grow them. See "
+msgstr ""
+
+msgid ""
 " ask a running broker to open or close its listeners and therefore work\n"
 "without root; with no broker answering they fall back to "
 msgstr ""
@@ -1259,6 +1525,9 @@ msgstr ""
 
 msgid " ask for confirmation first, with "
 msgstr " מבקשים אישור תחילה, עם "
+
+msgid " asks for the passphrase when it finds one. See\n"
+msgstr ""
 
 msgid ""
 " at\n"
@@ -1324,6 +1593,10 @@ msgstr ""
 " מכיוון שאף UFLinux תמונה אינה יוצרת חלוקה\n"
 " של החלפה. השירות יוצר את הקובץ פעם אחת, מסמן אותו "
 
+#, fuzzy
+msgid " becomes "
+msgstr " שמות "
+
 msgid " before checking it."
 msgstr " לפני בדיקתו."
 
@@ -1378,6 +1651,11 @@ msgstr " אגף חתום של UFLinux עבור חבילות מערכת, ליבו
 msgid " but disables "
 msgstr " אך משבית "
 
+msgid ""
+" button that updates packaged software.\n"
+"On the command line:"
+msgstr ""
+
 msgid " button."
 msgstr " כפתור."
 
@@ -1420,11 +1698,24 @@ msgstr ""
 "שעון פותח לוח שנה עם מרכז התראות. אייקוני StatusNotifier מאפליקציות ברקע\n"
 "נמצאים מאחורי חץ יחיד, כך שהם אינם יכולים לדחוף"
 
+msgid ""
+" can enable or\n"
+"disable a source without editing yours."
+msgstr ""
+
+msgid ""
+" can store a partition as an encrypted device, protected by a\n"
+"passphrase. The drive then appears in Files as "
+msgstr ""
+
 msgid " can undo the most recent supported file operation."
 msgstr " יכול לבטל את פעולת הקובץ האחרונה הנתמכת."
 
 msgid " cancels and "
 msgstr " מבטל ו "
+
+msgid " cannot read an index."
+msgstr ""
 
 msgid ""
 " carefully before confirming. The\n"
@@ -1437,6 +1728,13 @@ msgstr ""
 
 msgid " certify wireless association."
 msgstr " לאשר התאמה אלחוטית."
+
+msgid ""
+" Check the clock. A clock that is far out makes\n"
+"every certificate look invalid, and a network that has just come up can be "
+"slow to\n"
+"reach a time server. "
+msgstr ""
 
 msgid ""
 " checks for\n"
@@ -1472,11 +1770,26 @@ msgid " clock synchronizer — no "
 msgstr " סינכרוניזטור שעון — לא "
 
 msgid ""
+" Close it and open it again; a\n"
+"window's last size and position are remembered per application."
+msgstr ""
+
+msgid ""
 " closes the session and returns to the login screen, where you can sign in "
 "again or\n"
 "choose another account."
 msgstr ""
 " סוגר את ההפעלה ומחזיר למסך הכניסה, שבו אפשר להיכנס שוב או לבחור חשבון אחר."
+
+msgid ""
+" collects the hardware inventory, kernel, driver and sensor\n"
+"readings into one file you can attach to a report: press "
+msgstr ""
+
+msgid ""
+" collects the same kind of detail as a\n"
+"file you can attach: "
+msgstr ""
 
 msgid ""
 " colour scheme, and the\n"
@@ -1520,6 +1833,11 @@ msgstr ""
 
 msgid " configuration. See\n"
 msgstr " תצורה. ראו\n"
+
+msgid ""
+" confirms — the\n"
+"elevator on a solid-state drive is whatever the kernel chose."
+msgstr ""
 
 msgid ""
 " connection the lock screen\n"
@@ -1570,11 +1888,34 @@ msgid " covering Pi 3, 4 and 5"
 msgstr " כיסוי של Pi 3, 4 ו-5"
 
 msgid ""
+" covers a machine that does not\n"
+"reach the desktop at all."
+msgstr ""
+
+msgid ""
 " covers all three installer entry points. You can\n"
 "also use a preinstalled "
 msgstr ""
 " מכסה את שלוש נקודות הכניסה להתקנה. ניתן\n"
 "גם להשתמש ב- "
+
+msgid ""
+" covers everything that is not a file: partitions, formats, health\n"
+"checks and whole-drive images. "
+msgstr ""
+
+msgid ""
+" covers the everyday half of the same\n"
+"subject — mounting a stick, ejecting a card and seeing how much room is left."
+msgstr ""
+
+msgid " covers the pipeline, and\n"
+msgstr ""
+
+msgid ""
+" covers what the server then\n"
+"serves."
+msgstr ""
 
 msgid ""
 " creates the standard folders at login\n"
@@ -1617,12 +1958,29 @@ msgid " device tree."
 msgstr " עץ המכשירים."
 
 msgid ""
+" directory — so two flavours can be installed\n"
+"side by side and you can point the bootloader at either while keeping the "
+"entry that\n"
+"works."
+msgstr ""
+
+msgid ""
 " disables animations when the renderer is software\n"
 "or unknown. Choose "
 msgstr " מפעילה את האנימציה כאשר המראה הוא תוכנה או לא ידוע. בחר "
 
 msgid " disables H.264 entirely. The frame rate is capped by "
 msgstr " משבית את H.264 לחלוטין. קצב הפריימים מוגבל על ידי "
+
+#, fuzzy
+msgid ""
+" documents the graphical path and what the\n"
+"installer writes."
+msgstr " במתקין הגרפי או הטקסטואלי.\n"
+
+#, fuzzy
+msgid " does the same thing from "
+msgstr " עושה את אותו הדבר:"
 
 msgid " does the same:"
 msgstr " עושה את אותו הדבר:"
@@ -1690,6 +2048,23 @@ msgid " encoder, which needs the optional\n"
 msgstr " אנקודר, שזקוק לאופציונלי\n"
 
 msgid ""
+" ending, and it is your decision whether to\n"
+"look at it:"
+msgstr ""
+
+msgid " entry"
+msgstr ""
+
+msgid ""
+" entry and an AppStream component are installed, with a licence and a\n"
+"homepage that match the recipe."
+msgstr ""
+
+#, fuzzy
+msgid " entry beside it"
+msgstr " מופיע לצד Network."
+
+msgid ""
 " environment of all four projects. Compilation uses temporary keys. Back up "
 "the private key separately and keep it out of source control and off the "
 "nginx server."
@@ -1710,6 +2085,9 @@ msgid ""
 msgstr ""
 " אירוע. רק מגש תפריט אחד\n"
 "פתוח בכל פעם, והחלון הנפתח נשאר פתוח כל עוד אחד מהתפריטים שלו פתוח."
+
+msgid " explains the rest of that screen."
+msgstr ""
 
 msgid ""
 " extracts\n"
@@ -1742,8 +2120,19 @@ msgstr ""
 msgid " feature verifies native renderer takeover; and\n"
 msgstr " התכונה מאמתת השתלטות של הרנדרר הנייטיב; ו\n"
 
+msgid " file and read what it says"
+msgstr ""
+
+msgid ""
+" file to a USB stick, which is\n"
+"how you make installation media."
+msgstr ""
+
 msgid " file:"
 msgstr " קובץ:"
+
+msgid " file. Leaving them alone is safe: the system keeps using your copy."
+msgstr ""
 
 msgid ""
 " files and matching GSettings schema defaults.\n"
@@ -1767,6 +2156,9 @@ msgstr ""
 " קבצים שהוא מעתיק אליהם, כך שהקושחה הנדרשת על ידי דרייבר שמובנה\n"
 "בגרעין אין "
 
+msgid " files: choosing "
+msgstr ""
+
 msgid ""
 " filters. Use Up and Down to\n"
 "select a result and see its details, then press Enter to open it. On narrow\n"
@@ -1785,6 +2177,17 @@ msgstr ""
 " דגל. על\n"
 "מריצי אובונטו:"
 
+msgid ""
+" FlatPark publishes a\n"
+"short list of its applications rather than the full metadata Flathub does, "
+"so\n"
+"Store can show what an application is called and where it came from, but not "
+"a\n"
+"gallery. Opening the application's own homepage from its page usually "
+"answers the\n"
+"question."
+msgstr ""
+
 msgid " flavour"
 msgstr " טעם"
 
@@ -1797,6 +2200,10 @@ msgid ""
 msgstr ""
 " טעם (המהדורה 7.4 החדשה ביותר, כולל release candidate, בתוספת ערכת הטלאים "
 "RV2)"
+
+#, fuzzy
+msgid " flavour adds a "
+msgstr " טעם"
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
@@ -1819,11 +2226,37 @@ msgid ""
 msgstr " תמונת הגרעין של הטעם וה-initramfs משני הנתיבים הללו. לצד "
 
 msgid ""
+" folder holds blank documents — text, Markdown, web page, CSV\n"
+"table, JSON, shell script and the three OpenDocument formats — in your own "
+"language.\n"
+"That is what Files offers when you right-click an empty folder and choose a "
+"new\n"
+"document, so the first thing you create is already a file you can open."
+msgstr ""
+
+msgid ""
+" folder, which\n"
+"already holds a few sample tracks so the player has something to show. The\n"
+"samples are yours to delete."
+msgstr ""
+
+msgid ""
+" folders, and Files offers them in its sidebar from the\n"
+"first login. Three of them already hold something: a picture in "
+msgstr ""
+
+msgid ""
 " for\n"
 "live CPU, memory, or process activity, and\n"
 msgstr ""
 " עבור\n"
 "פעילות לייב של CPU, זיכרון או תהליך, ו\n"
+
+#, fuzzy
+msgid ""
+" for\n"
+"the file manager, "
+msgstr "מנהל קבצים"
 
 msgid ""
 " for\n"
@@ -1884,6 +2317,9 @@ msgstr " לצורך תאימות תמונות."
 msgid " for images and archives"
 msgstr " לצורך תמונות וארכיונים"
 
+msgid " for machine policy,\n"
+msgstr ""
+
 msgid ""
 " for measured\n"
 "numbers."
@@ -1923,6 +2359,14 @@ msgstr " עבור PowerPC אם בוחרים מצב באופן מפורש. חזו
 msgid " for screenshots and "
 msgstr " לצילומי מסך ו "
 
+#, fuzzy
+msgid ""
+" for sign-in and locking, starting the UFLinux desktop\n"
+"directly with no session selector;"
+msgstr ""
+"ReGreet כמקבל הפנים, בשימוש בתמה הכהה adw-gtk3, הפעלת UFLinux שולחן העבודה\n"
+" ישירות ללא בורר מפגש;"
+
 msgid ""
 " for SMB, NFS, SFTP, WebDAV\n"
 "or FTP. Manual SMB and NFS mounts ask for your local account password.\n"
@@ -1951,8 +2395,20 @@ msgstr ""
 " עבור ההתפלגות\n"
 "עצמה. ראו "
 
+#, fuzzy
+msgid ""
+" for the animation\n"
+"itself."
+msgstr ""
+" עבור ההתפלגות\n"
+"עצמה. ראו "
+
 msgid " for the architecture — "
 msgstr " עבור הארכיטקטורה — "
+
+#, fuzzy
+msgid " for the compositor defaults and\n"
+msgstr " לפרטי החיבור ו\n"
 
 msgid " for the configured coverage."
 msgstr " עבור הכיסוי המוגדר."
@@ -1978,6 +2434,21 @@ msgid " for the stages and work-directory rules, and\n"
 msgstr " עבור כללי השלבים ותיקיית העבודה, ו\n"
 
 msgid ""
+" for the Store, and so on. Each script\n"
+"knows what its upstream publishes and how to recognise a real release, "
+"rewrites the\n"
+"version and the checksums it owns, and leaves everything else alone. Run one "
+"with\n"
+msgstr ""
+
+msgid ""
+" for the theme. Copy a file to your own\n"
+"configuration rather than editing the packaged one, or the next update will "
+"leave\n"
+"it behind as an "
+msgstr ""
+
+msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
 "which bounds per-block decompression memory, and XZ-specific BCJ filters are "
 "removed."
@@ -2000,11 +2471,18 @@ msgstr ""
 "בדיקות הרלוונטיות חייבות לעבור שוב — יעדים שנכשלו אינם מסומנים כאופציונליים "
 "כדי שהשחרור יתרחש."
 
+#, fuzzy
+msgid " for what an update does."
+msgstr " לפרטי בקנד וחומרה."
+
 msgid " for x86_64 legacy BIOS or\n"
 msgstr " עבור x86_64 מורשת BIOS או\n"
 
 msgid " freeze those repositories."
 msgstr " להקפיא את אותם מאגרים."
+
+msgid " from "
+msgstr " מ "
 
 msgid ""
 " from an\n"
@@ -2012,6 +2490,11 @@ msgid ""
 msgstr ""
 " מקונסולה חיה אינטראקטיבית\n"
 "."
+
+msgid ""
+" from Flathub or FlatPark install alongside\n"
+"packaged software. A downloaded "
+msgstr ""
 
 msgid ""
 " from Start. The overview lists the processor,\n"
@@ -2033,6 +2516,13 @@ msgid ""
 " from the Start menu to\n"
 "see what your machine is doing right now. Where "
 msgstr " מתפריט ההתחלה כדי לראות מה המחשב שלכם עושה עכשיו. המקום שבו "
+
+msgid ""
+" from the Start menu. Pick a drive on the left and Disks shows its\n"
+"partitions, its size and what is stored in them. The menu over a drive and "
+"the\n"
+"menu over a partition between them offer:"
+msgstr ""
 
 msgid " from the taskbar or press "
 msgstr " משורת המשימות או לחץ "
@@ -2075,6 +2565,15 @@ msgstr ""
 "שלו עוקב אחר נושא הסמלים שלך."
 
 msgid ""
+" gives the key fingerprint, the\n"
+"layout of the repository and the host the installation images are served "
+"from."
+msgstr ""
+
+msgid " goes to the end. Boot "
+msgstr ""
+
+msgid ""
 " GPT disk images for specific\n"
 "machines and boards. A device image is written straight to the disk, SD card "
 "or eMMC, boots\n"
@@ -2088,14 +2587,35 @@ msgstr ""
 "מותקנת של שורש. כל תמונה מתרחבת כדי למלא את מדיית האחסון בהפעלה הראשונה. אין "
 "squashfs modloop, אין "
 
+msgid ""
+" group during installation, which\n"
+"is what makes you an administrator."
+msgstr ""
+
 msgid " GRUB is installed as "
 msgstr " GRUB מותקן כ- "
 
 msgid " GRUB's "
 msgstr " של GRUB "
 
+msgid ""
+" handles everything that is not a file: partitions, formats, swap,\n"
+"SMART health, and writing or mounting a saved image of a whole drive. It "
+"talks to\n"
+"the same "
+msgstr ""
+
 msgid " hands the screen to the\n"
 msgstr " מוסר את המסך\n"
+
+#, fuzzy
+msgid " has an "
+msgstr " מבטל ו "
+
+msgid ""
+" has not been migrated, and the migration removes\n"
+"them."
+msgstr ""
 
 msgid ""
 " has Output and Input tabs. Select a device name to change the default.\n"
@@ -2113,6 +2633,10 @@ msgid ""
 msgstr ""
 " יש לו בדיקות התקנה ואתחול נפרדות שמשמשות כשער\n"
 "לפרסום."
+
+#, fuzzy
+msgid " helper beside it"
+msgstr " מופיע לצד Network."
 
 msgid ""
 " holds the APKBUILD and the\n"
@@ -2144,6 +2668,22 @@ msgstr ""
 
 msgid " identifying device, method and observation. Then run:"
 msgstr " זיהוי מכשיר, שיטה ותצפית. לאחר מכן הרץ:"
+
+msgid " If the machine hangs during boot, set\n"
+msgstr ""
+
+msgid " If the trouble began with an update,\n"
+msgstr ""
+
+msgid ""
+" if the upstream name is not what a person would\n"
+"call it."
+msgstr ""
+
+msgid ""
+" if you want to set something the\n"
+"panels do not offer: the session adds its own layers "
+msgstr ""
 
 msgid " image"
 msgstr " תמונה"
@@ -2235,11 +2775,26 @@ msgstr " ב\n"
 
 msgid ""
 " in\n"
+"its menu often finds the thing on the first try. Beyond that, "
+msgstr ""
+
+msgid ""
+" in\n"
 "Start. Select "
 msgstr " בחר "
 
 msgid " in "
 msgstr " ב- "
+
+msgid ""
+" in a terminal gives the same numbers for the whole machine. To make room,\n"
+"start with "
+msgstr ""
+
+msgid ""
+" in its menu before\n"
+"you unplug it. Mounting your own removable media needs no password."
+msgstr ""
 
 msgid ""
 " in one LVM thin pool.\n"
@@ -2288,6 +2843,10 @@ msgstr " בהגדרות → חשמל: בחר "
 
 msgid " in Settings and run "
 msgstr " בהגדרות והרץ "
+
+#, fuzzy
+msgid " in that application.\n"
+msgstr " (היישום\n"
 
 msgid ""
 " in that file when\n"
@@ -2350,6 +2909,9 @@ msgstr ""
 
 msgid " in the MBR, "
 msgstr " ב-MBR, "
+
+msgid " in the menu and search again."
+msgstr ""
 
 msgid ""
 " in the Nura\n"
@@ -2417,11 +2979,29 @@ msgstr ""
 "; שחרור, חזרה ואירועים לא קשורים מתעלמים מהם. ה-VM המותקנת מאמתת מעברי TLP\n"
 " אמיתיים והתנהגויות Do nothing ו-Shut down של מקשים פיזיים."
 
+msgid " inside "
+msgstr ""
+
 msgid " installed, turn on "
 msgstr " התקן, הפעל "
 
+msgid ""
+" installs into your own folder with no authentication at all, and hides\n"
+"those applications from other accounts. See\n"
+msgstr ""
+
 msgid " installs three configuration drop-ins."
 msgstr " מתקין שלושה drop-ins של תצורה."
+
+msgid " instead to watch the same messages during startup."
+msgstr ""
+
+msgid ""
+" instead: a self-contained bundle that carries its own\n"
+"libraries, so the same file runs on any Linux desktop. Two Flatpak "
+"catalogues are\n"
+"configured before you log in for the first time, and "
+msgstr ""
 
 msgid " into "
 msgstr " אל "
@@ -2469,6 +3049,11 @@ msgstr ""
 "קישור ישיר אל "
 
 msgid ""
+" is also where you\n"
+"turn the CPU vulnerability workarounds back on; see\n"
+msgstr ""
+
+msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
 "exits after its last window closes — no shell processes poll for status."
 msgstr ""
@@ -2484,6 +3069,24 @@ msgstr ""
 " נבנה רק עבור x86_64, מכיוון שמודולי הקרנל הפתוחים שאליהם הוא מתאים\n"
 "מתפרסמים רק עבור אותה ארכיטקטורה; המטריצה, שלב המיזוג והמאגר כולם מדלגים\n"
 "עליו במקומות"
+
+msgid " is cheap."
+msgstr ""
+
+msgid ""
+" is configured before you first start\n"
+"it: HTTPS-Only mode, tracking protection with cryptomining and "
+"fingerprinting\n"
+"blocked, uBlock Origin installed, telemetry and studies off, no sponsored "
+"content\n"
+"on the home page, no account or sync asked for at startup, and no third-"
+"party\n"
+"DNS override — the browser uses the network the machine uses."
+msgstr ""
+
+#, fuzzy
+msgid " is described in "
+msgstr " מתרחש ב\n"
 
 msgid " is dropped."
 msgstr " נזרק."
@@ -2504,6 +3107,10 @@ msgid ""
 msgstr ""
 " נדרש רק בזמן הבילד. הספינר הוא 24 פריימים\n"
 "בצעד של 15 מעלות, באנימציה על ידי ה "
+
+#, fuzzy
+msgid " is not used here — "
+msgstr " במקום אחר — "
 
 msgid ""
 " is on by\n"
@@ -2535,11 +3142,32 @@ msgid " is set in\n"
 msgstr " מתרחש ב\n"
 
 msgid ""
+" is the installer without the window — the same engine the\n"
+"graphical installer drives, and the one to use for a machine you will not "
+"sit at."
+msgstr ""
+
+msgid ""
 " is the normal way in:\n"
 "it turns the service on and off, and every change it makes goes through the\n"
 msgstr ""
 " זו הדרך הרגילה להיכנס:\n"
 "היא מדליקה ומכבה את השירות, וכל שינוי שהיא עושה עובר דרך\n"
+
+#, fuzzy
+msgid ""
+" is the normal way in. It offers the signed UFLinux\n"
+"repository, Alpine's "
+msgstr ""
+"רשימת מאגרי העדכונים המלאה של Stable — מאגר UFLinux החתום, Alpine\n"
+" התואם "
+
+msgid ""
+" is the normal way to install software on UFLinux, and most\n"
+"programs it offers come from the UFLinux package repository. Some "
+"applications are\n"
+"published as "
+msgstr ""
 
 msgid " is the online storefront for the same catalogue\n"
 msgstr " הוא חלון הראווה המקוון של אותו קטלוג\n"
@@ -2552,6 +3180,14 @@ msgstr ""
 "מערכב. ניתן גם להגדיר מספר ערכים נפוצים בתחביר של shell ב "
 
 msgid ""
+" is the UFLinux way to reach a text\n"
+"session. See "
+msgstr ""
+
+msgid " is the user-facing half of this."
+msgstr ""
+
+msgid ""
 " is what bounds the RAM zram actually consumes: once it is reached, further "
 "writes\n"
 "fail instead of pushing the system deeper into memory pressure. "
@@ -2559,6 +3195,17 @@ msgstr ""
 " זהו מה שמגביל את כמות הזיכרון ש-RAM zram באמת צורך: ברגע שמגיעים אליו, "
 "כתיבות נוספות\n"
 "נכשלות במקום לדחוף את המערכת עמוק יותר אל לחץ הזיכרון "
+
+msgid ""
+" is what skips\n"
+"them. See "
+msgstr ""
+
+#, fuzzy
+msgid " is where that is recorded."
+msgstr ""
+"\n"
+"מפרט היכן הכל האחר מאוחסן."
 
 msgid ""
 " ISO, tested in QEMU with legacy BIOS and UEFI.\n"
@@ -2664,14 +3311,31 @@ msgstr ""
 ". בניות המכשיר מאמתות את מפתחות החתימה של האפליקציות ושל דפדפן האינטרנט מול\n"
 "נעילת הבנייה ומתקינות אותם באותם שמות "
 
+msgid ""
+" lists which\n"
+"file holds which setting, so you can put back the parts you want."
+msgstr ""
+
 msgid " load the required modules first."
 msgstr " העמס תחילה את המודולים הנדרשים."
 
 msgid " loads "
 msgstr " מעמיס "
 
+msgid ""
+" locks the screen. Inside a remote session it tells you the screen\n"
+"is not locked instead of locking you out, because that session ends when you "
+"log\n"
+"out of it."
+msgstr ""
+
 msgid " mail"
 msgstr " דואר"
+
+msgid ""
+" makes for you. Two things the driver needs are worth\n"
+"knowing when a machine has the package but no picture: "
+msgstr ""
 
 msgid ""
 " may control\n"
@@ -2689,6 +3353,14 @@ msgstr ""
 
 msgid " media player and "
 msgstr " נגן מדיה ו "
+
+msgid " Messages go to "
+msgstr ""
+
+msgid ""
+" mixes\n"
+"their applications into the same list as packaged ones."
+msgstr ""
 
 msgid ""
 " mkinitfs collects firmware by\n"
@@ -2733,6 +3405,11 @@ msgstr ""
 
 msgid " module with "
 msgstr " מודול עם "
+
+msgid ""
+" Move your desktop\n"
+"configuration away and log in again; the session writes a fresh copy:"
+msgstr ""
 
 msgid " moves focus between panes."
 msgstr " מעביר את המיקוד בין חלונות."
@@ -2787,6 +3464,16 @@ msgstr ""
 "שעוברים אליו."
 
 msgid ""
+" offers two choices: who Flatpak applications are installed\n"
+"for, and whether the store checks for updates in the background when you log "
+"in and\n"
+"come online. The rest of its behaviour is recorded in\n"
+msgstr ""
+
+msgid " on "
+msgstr " על "
+
+msgid ""
 " on 17 November 2026. It appears on the\n"
 "taskbar Start button and as the "
 msgstr ""
@@ -2811,6 +3498,11 @@ msgid " on all four targets"
 msgstr " על כל ארבעת היעדים"
 
 msgid ""
+" On an NVIDIA machine, start the entry\n"
+"labelled "
+msgstr ""
+
+msgid ""
 " on every architecture and target, including the live image\n"
 "and device images. The reasoning is that this is a single-user desktop, and "
 "speculative-execution\n"
@@ -2830,6 +3522,15 @@ msgstr ""
 
 msgid " on it rather than trusting the shipped "
 msgstr " עליו במקום לסמוך על המסופק "
+
+#, fuzzy
+msgid " on its own "
+msgstr " פותח ב- "
+
+msgid ""
+" on one of those decompresses while it writes, so a downloaded image does\n"
+"not have to be unpacked first."
+msgstr ""
 
 msgid ""
 " on release tags. Release builds use Cargo's default\n"
@@ -2908,6 +3609,13 @@ msgstr ""
 " במסך הבאה הגרפי או הטקסטואלי כדי להכין מחשב עבור אדם אחר. בחרו את דיסק "
 "היעד, סקרו את השינויים בדיסק ואשרו את ההתקנה. בחרו "
 
+msgid ""
+" on the kernel command line overrides it for\n"
+"one boot. And the queue discipline on a rotating disk is BFQ with low "
+"latency and\n"
+"128 KiB read-ahead, which "
+msgstr ""
+
 msgid " on the live desktop or choose "
 msgstr " על שולחן העבודה החי או בחר "
 
@@ -2977,12 +3685,23 @@ msgid " opens a shell as your new user. Later logins require the password."
 msgstr " פותח של כשאתה המשתמש החדש שלך. התחברויות מאוחרות דורשות את הסיסמה."
 
 msgid ""
+" opens an image file as a folder, so you can look inside\n"
+"it without writing anything."
+msgstr ""
+
+msgid " opens an RDP listener, and it is "
+msgstr ""
+
+msgid ""
 " opens first on live ISO\n"
 "boots. Choose "
 msgstr " נפתח קודם במצב הפעלת ISO. בחר "
 
 msgid " opens hidden and enterprise Wi-Fi setup."
 msgstr " פותח הגדרה נסתרת וארגונית Wi-Fi."
+
+msgid " opens in the Store for review."
+msgstr ""
 
 msgid " opens on "
 msgstr " פותח ב- "
@@ -3016,8 +3735,24 @@ msgstr ""
 msgid " opens the selection. "
 msgstr " פותח את הבחירה. "
 
+msgid " opens the Settings window, and is useful from a launcher:"
+msgstr ""
+
+msgid ""
+" opens the Start menu from a script, which is how a\n"
+"keybinding outside the compositor can reach it."
+msgstr ""
+
+#, fuzzy
+msgid " opens them and "
+msgstr " פותח ב- "
+
 msgid " opens when you first start a new "
 msgstr " נפתח כאשר אתה מתחיל לראשונה חדש "
+
+#, fuzzy
+msgid " opens your "
+msgstr " פותח ב- "
 
 msgid " opens your first session. Use your new password on later boots."
 msgstr ""
@@ -3036,9 +3771,6 @@ msgstr ""
 
 msgid " option in\n"
 msgstr " אפשרות ב\n"
-
-msgid " option. Pila uses the "
-msgstr " אפשרות. פילה משתמשת ב- "
 
 msgid " or\n"
 msgstr " או\n"
@@ -3071,9 +3803,10 @@ msgstr " או ב "
 msgid " or inspect published APKs in the "
 msgstr " או בדוק APKs שפורסמו ב- "
 
+#, fuzzy
 msgid ""
 " or log out\n"
-"to end the desktop. The next launch opens ReGreet for account selection."
+"to end the desktop. The next launch asks you to sign in again."
 msgstr ""
 " או צא\n"
 "כדי לסיים את שולחן העבודה. ההפעלה הבאה תפתח את ReGreet לבחירת חשבון."
@@ -3202,11 +3935,11 @@ msgstr " החבילה תמיד מותקנת."
 msgid " package is what an installed system gets, and it pulls in:"
 msgstr " החבילה היא מה שמערכת מותקנת מקבלת, והיא משלבת:"
 
+#, fuzzy
 msgid ""
 " package so that selecting the variant\n"
 "also pulls the scheme it extends. GTK and GSettings pick it up from the drop-"
-"ins below,\n"
-"ReGreet from its "
+"ins below. Pila uses the "
 msgstr ""
 " חבילה כך שבחירת הווריאנט\n"
 "משכה גם את הסכימה שאליה הוא מרחיב. GTK ו-GSettings לוקחים אותה מהדרופ-אינים "
@@ -3229,6 +3962,15 @@ msgid ""
 msgstr ""
 " גרסת החבילה וגרסת הברירה המוגדרת של ההפצה. העלה את\n"
 "המקורות המושפעים' "
+
+#, fuzzy
+msgid " package, "
+msgstr " חבילה. "
+
+msgid ""
+" package, and every index is signed\n"
+"with it. Older UFLinux keys are retired: a system that still carries\n"
+msgstr ""
 
 msgid ""
 " package, and falls back to software OpenH264 and then RemoteFX. The web\n"
@@ -3312,11 +4054,24 @@ msgstr ""
 "לחיפוש, לסקירה, להיצמדות חלונות ולמעבר בין סביבות עבודה יש כולם קיצור מקלדת. "
 "ההגדרות עצמן ניתנות למציאה עם "
 
+#, fuzzy
+msgid " page, and\n"
+msgstr ", ו\n"
+
+msgid ""
+" page, where each drive reports what it holds and how much of it is\n"
+"free. Click a drive to open it; use "
+msgstr ""
+
 msgid " page."
 msgstr " עמוד."
 
 msgid " panel to find more controls."
 msgstr " לוח למציאת בקרות נוספות."
+
+#, fuzzy
+msgid " password rather than a separate one."
+msgstr " כתהליך נפרד."
 
 msgid " password:"
 msgstr " סיסמה:"
@@ -3348,11 +4103,11 @@ msgstr ""
 "לפני שהוא\n"
 "מתקין משהו."
 
+#, fuzzy
 msgid ""
 " pins minirootfs hashes, commit archive hashes for the vendored\n"
-"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the\n"
-"Pila and ReGreet), feature choices, and the default source epoch. Downloaded "
-"files are\n"
+"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and\n"
+"Pila), feature choices, and the default source epoch. Downloaded files are\n"
 "re-checked on every reuse."
 msgstr ""
 " מזינים גיבובי minirootfs, גיבובי ארכיון commit עבור המקורות המוטמעים\n"
@@ -3412,11 +4167,27 @@ msgstr ""
 msgid " prefers the out-of-process "
 msgstr " מעדיף את מחוץ לתהליך "
 
+msgid ""
+" prefix. Those are the ones this page lists:\n"
+"they are the command-line face of things you can also do in\n"
+msgstr ""
+
 msgid " prepares a computer for someone else to set up on first boot."
 msgstr " מכין מחשב כדי שמישהו אחר יגדיר אותו בהפעלה הראשונה."
 
 msgid " printers and\n"
 msgstr " מדפסות ו\n"
+
+#, fuzzy
+msgid " Printing is off until you turn it on:\n"
+msgstr ""
+", כך ששום דבר לא מאזין בשום פורט עד ש\n"
+"מדליקים אותו — ראו "
+
+msgid ""
+" prints the graphics path the compositor settled on. It\n"
+"is the first line to include in a graphics bug report."
+msgstr ""
 
 msgid " process"
 msgstr " תהליך"
@@ -3438,6 +4209,14 @@ msgstr ""
 "שהתפריט\n"
 "מופיע מיד, ו-GTK והקומפוזיטור מציירים באפריונים רק כאשר החלון\n"
 "ממופה."
+
+msgid ""
+" project of the UFLinux feed, next\n"
+"to the system packages and under the same signing key. Publication checks "
+"that every\n"
+"application the release is supposed to ship is actually present for every\n"
+"architecture, so a release either has an application or does not exist.\n"
+msgstr ""
 
 msgid " prompts"
 msgstr " פרומפטים"
@@ -3476,11 +4255,23 @@ msgstr ""
 "."
 
 msgid ""
+" Re-enter the key with the keyboard layout you think\n"
+"you are using: a wrong layout turns a right key into a wrong one. "
+"Enterprise\n"
+"networks need the identity and method the network expects, in\n"
+msgstr ""
+
+msgid ""
 " reads its request from standard\n"
 "input; "
 msgstr ""
 " קורא את בקשתו מקלט סטנדרטי\n"
 "; "
+
+msgid ""
+" recipe plus any downstream patches.\n"
+"A recipe names:"
+msgstr ""
 
 msgid ""
 " records\n"
@@ -3503,6 +4294,10 @@ msgid ""
 msgstr ""
 " מחדש את התצוגה הזו בעת ההתחברות, כך שסורק\n"
 " שמחובר מאוחר יותר יופיע ללא אתחול מחדש."
+
+#, fuzzy
+msgid " reinstalls the files of one package."
+msgstr ". השאר מרווח לקבצים שהותקנו ולמטמון החבילות."
 
 msgid " release references"
 msgstr " שחרור הפניות"
@@ -3539,6 +4334,11 @@ msgstr ""
 "להיפתח מחדש מהרשת לאחר ההתחברות."
 
 msgid ""
+" Rename your desktop configuration and log in\n"
+"again; the session writes a fresh copy:"
+msgstr ""
+
+msgid ""
 " renders the\n"
 "simplified website SVG into the fallback image at its native 220 × 220 size, "
 "keeping the white\n"
@@ -3561,6 +4361,17 @@ msgstr ""
 " החלפה שנכנסת בסתירה עם זו של Alpine, ולכן apk לעולם אסור לפתור במקביל בשני\n"
 "המאגרים. Nura לעולם אינה מופיעה ב "
 
+msgid ""
+" report. If the problem is in\n"
+"a log, the lines around the failure from "
+msgstr ""
+
+msgid ""
+" reports that it cannot\n"
+"read an index is a system that has not been given the current package tools. "
+"The\n"
+msgstr ""
+
 msgid " repositories (see "
 msgstr " מאגרים (ראו "
 
@@ -3570,6 +4381,9 @@ msgid ""
 msgstr ""
 " המאגרים נשארים\n"
 "מופעלים, כך שחבילות Alpine רגילות עובדות כרגיל."
+
+msgid " repository, one directory per package under\n"
+msgstr ""
 
 msgid " requests and "
 msgstr " בקשות ו "
@@ -3599,6 +4413,10 @@ msgstr ""
 " הכלל בוחר BFQ בעיכוב נמוך כאשר זמין, ו\n"
 "128 KiB קריאה מראש על דיסקים מסתובבים. SSDs שומרים על לוח הזמנים המוגדר "
 "כברירת מחד"
+
+#, fuzzy
+msgid " run the benchmarks first; "
+msgstr "הרץ תחילה את בדיקות הרפוזיטוריו:"
 
 msgid ""
 " runlevel after\n"
@@ -3630,11 +4448,42 @@ msgstr " פועל ב- "
 msgid " runs on version tags and on manual runs with both "
 msgstr " פועל על תגי גרסה ועל הריצות הידניות עם שני "
 
+#, fuzzy
+msgid " runs the first form with the chooser; "
+msgstr " על שולחן העבודה החי או בחר "
+
+msgid ""
+" say what the\n"
+"network stack can see. See "
+msgstr ""
+
+msgid ""
+" says the repository publishes the current index format. Alpine's own\n"
+"repositories are listed next to it, under their own trust root, so a package "
+"from\n"
+"Alpine is verified by Alpine's key and a package from UFLinux by UFLinux's:"
+msgstr ""
+
+msgid ""
+" says whether the backend is\n"
+"installed and what it can do."
+msgstr ""
+
+msgid ""
+" says which\n"
+"file holds what."
+msgstr ""
+
 msgid " scanners."
 msgstr " הסורקים."
 
 msgid " scans for 30 seconds. Select "
 msgstr " סורק במשך 30 שניות. בחר "
+
+msgid ""
+" Screen capture needs the recorder\n"
+"package for video. "
+msgstr ""
 
 msgid " secret. Configure\n"
 msgstr " סודי. הגדר\n"
@@ -3693,6 +4542,11 @@ msgstr " קונסולה סדרתית."
 
 msgid " serves a login page and the wasm client on port "
 msgstr " משרתת דף התחברות ולקוח WASM בפורט "
+
+msgid ""
+" service that Files uses for automounting, so a drive you\n"
+"format there shows up straight away. See\n"
+msgstr ""
 
 msgid ""
 " session — its own compositor, session bus and autostart —\n"
@@ -3767,6 +4621,31 @@ msgstr ""
 "כאשר מצבי חשמל זמינים, העלה בוחר \"חיסכון בחשמל\", הסקאלות\n"
 "בוחרות \"מאוזן\", ומד המהירות בוחר \"ביצועים\"."
 
+msgid " shows free space on every drive in its "
+msgstr ""
+
+#, fuzzy
+msgid " shows the setting, and\n"
+msgstr " פותח את הבחירה. "
+
+#, fuzzy
+msgid " shows what is installed."
+msgstr " החבילה תמיד מותקנת."
+
+#, fuzzy
+msgid " shows what the session can see."
+msgstr " — ממה מורכבת המפגש."
+
+msgid ""
+" shows which accounts are administrators and which are\n"
+"standard. A standard account can do everything except change the system."
+msgstr ""
+
+msgid ""
+" shows which time server the machine\n"
+"uses."
+msgstr ""
+
 msgid ""
 " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\n"
 "are available. The switch in the Wi-Fi tab controls that radio. "
@@ -3787,6 +4666,9 @@ msgstr ""
 " סיידקר.\n"
 "הורד את הנכסים ששמותיהם מופיעים ב "
 
+msgid " skips the startup animation on one boot, and\n"
+msgstr ""
+
 msgid ""
 " slider steps from 50%\n"
 "to 400% in increments of 25 percentage points and includes the display's\n"
@@ -3803,11 +4685,24 @@ msgstr ""
 " כך שאותו דיסק מאתחל במכונה ללא משתנה אתחול, ו\n"
 "רשומה עבור "
 
+msgid ""
+" Some machines have a hardware switch or a function key that\n"
+"turns the radio off in the firmware; the panel says so, and no software "
+"setting\n"
+"overrides it. Otherwise "
+msgstr ""
+
 msgid " stack for printing and scanning"
 msgstr " ערימה להדפסה וסריקה"
 
 msgid " starts\n"
 msgstr " מתחיל\n"
+
+#, fuzzy
+msgid ""
+" starts a\n"
+"recording. See "
+msgstr "התחל הקלטה מיד"
 
 msgid ""
 " starts a screen recording directly when Screen is the mode selected here.\n"
@@ -3827,6 +4722,9 @@ msgstr ""
 " מתחיל התקנה בלי לטעון את שולחן העבודה. בחר\n"
 "את פורמטים אזוריים, בדוק את המקלדת ובחר אזור זמן."
 
+msgid " starts the service and then shows what it found. See\n"
+msgstr ""
+
 msgid " step uses the same controls as "
 msgstr " שלב משתמש באותם בקרים כמו "
 
@@ -3841,6 +4739,11 @@ msgid ""
 msgstr ""
 " עדיין בוחר קושחה עבור דרייברי initramfs\n"
 ", ושורש ה-live כולל את "
+
+msgid ""
+" stores a partition as an encrypted device\n"
+"and "
+msgstr ""
 
 msgid " subpackages "
 msgstr " תת-חבילות "
@@ -3863,6 +4766,15 @@ msgstr ""
 " מנויים. שדות לא ידועים ו\n"
 "בקשות גדולות מ-256 KiB נדחות — זהו ממשק פרויקט, ולא API כללי\n"
 "להעברת פקודות. "
+
+msgid ""
+" suite offered during installation is a Flatpak suite: it\n"
+"installs Steam and Discord from Flathub. On a machine with an NVIDIA card, "
+"the\n"
+"installer puts the driver in place first, so those applications see the "
+"graphics\n"
+"driver they were meant to run against."
+msgstr ""
 
 msgid " supports both BIOS and UEFI."
 msgstr " תומך הן ב-BIOS והן ב-UEFI."
@@ -3908,6 +4820,10 @@ msgstr " המתג עושה ארבעה דברים בבת אחת: מתחיל "
 msgid " tab manages "
 msgstr " הלשונית מנהלת "
 
+#, fuzzy
+msgid " tab, choose "
+msgstr ", בחר "
+
 msgid ""
 " take\n"
 "precedence over the drop-in and may override the saved boot selection; the "
@@ -3921,6 +4837,17 @@ msgstr ""
 
 msgid " take precedence."
 msgstr " יהיה בעל עדיפות."
+
+msgid " takes "
+msgstr ""
+
+msgid " takes the shot without the flash or the sound. "
+msgstr ""
+
+msgid ""
+" talks to the running session. It changes the same settings\n"
+"the panels do, and it prints what it did."
+msgstr ""
 
 msgid ""
 " tap is a\n"
@@ -3970,6 +4897,12 @@ msgid ""
 msgstr " שמכיל את תפריט ההתחלה ואת "
 
 msgid ""
+" That happens when a packaged\n"
+"copy and a Flatpak copy are both installed. They are separate programs with\n"
+"separate settings. Remove the one you do not use in "
+msgstr ""
+
+msgid ""
 " that signs\n"
 "those packages, and a build resolves one exact release tag ("
 msgstr ""
@@ -3982,6 +4915,11 @@ msgid ""
 msgstr ""
 " דרייבר ה-Adreno מובנה ב\n"
 "מידה כזו, ולכן "
+
+msgid ""
+" The choice is yours and it is\n"
+"remembered for that application:"
+msgstr ""
 
 msgid ""
 " the HDMI output stayed black — which is what prompted giving the\n"
@@ -4006,6 +4944,11 @@ msgid ""
 msgstr ""
 " הקרנל נשאר ברמת האופטימיזציה של Kbuild עצמו מכיוון שהקישור\n"
 " של המודול שלו נכשל בבדיקת קריאה מחוזקת ב- "
+
+msgid ""
+" the newest release, or to ship a\n"
+"fix without waiting for the daily run."
+msgstr ""
 
 msgid ""
 " The page says\n"
@@ -4057,8 +5000,16 @@ msgstr ""
 msgid " theme, which ships as its own\n"
 msgstr " נושא, המגיע כיחידה נפרדת\n"
 
+msgid " then tells you in one line whether the new index verifies.\n"
+msgstr ""
+
 msgid " therefore sets\n"
 msgstr " לפיכך מגדיר\n"
+
+msgid ""
+" They cost performance on\n"
+"machines whose threat model does not need them, and the choice is yours:\n"
+msgstr ""
 
 msgid " thresholds rather than percentages — "
 msgstr " סף ולא אחוזים — "
@@ -4086,6 +5037,13 @@ msgid ""
 " to\n"
 "request another check. In a live session, use "
 msgstr " כדי לבקש בדיקה נוספת. בשיחה חיה, השתמש ב- "
+
+msgid ""
+" to\n"
+"require a username and password at local and Moonlight sign-in. Unlocking a "
+"desktop\n"
+"still shows the current user."
+msgstr ""
 
 msgid ""
 " to\n"
@@ -4130,6 +5088,11 @@ msgstr ""
 
 msgid " to advance and "
 msgstr " להתקדם ו "
+
+msgid ""
+" to be passed as a module option, and the GPU firmware comes from the\n"
+"ordinary firmware package rather than from the driver."
+msgstr ""
 
 msgid ""
 " to bookmark it. To keep individual files handy,\n"
@@ -4207,6 +5170,15 @@ msgid " to continue without that suite."
 msgstr " להמשיך בלי אותו סוויטה."
 
 msgid ""
+" to create a Standard account or an\n"
+"Administrator. Select another user to reset their password, edit their "
+"display\n"
+"name, change their role or remove their account. Settings asks for "
+"administrator\n"
+"approval when you save protected changes."
+msgstr ""
+
+msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
 "("
 msgstr ""
@@ -4218,6 +5190,11 @@ msgstr " לנתק כרך או "
 
 msgid " to edit or select."
 msgstr " לערוך או לבחור."
+
+msgid ""
+" to edit your full name or review your account type.\n"
+"Choose "
+msgstr ""
 
 msgid " to enter a path or URI and "
 msgstr " להזין מסלול או URI ו "
@@ -4279,6 +5256,9 @@ msgstr ""
 " כדי להתקין אותו. מערכות עם\n"
 "כרטיסי NVIDIA שאינם נתמכים משתמשות במערך הגרפיקה המקורי. העמוד מפרט\n"
 "את כרטיסי ה-GPU שזוהו ואת מצ"
+
+msgid " to jump to it."
+msgstr ""
 
 msgid ""
 " to keep the desktop available for five minutes. The same\n"
@@ -4371,6 +5351,13 @@ msgid " to pair a device or receive files."
 msgstr " להזווג מכשיר או לקבל קבצים."
 
 msgid ""
+" to preview a wallpaper or select a local\n"
+"PNG, JPEG or WebP picture. When you save with administrator approval, "
+"Settings\n"
+"stores a public copy for local and Moonlight sign-in. Choose "
+msgstr ""
+
+msgid ""
 " to preview Dark and Light with your wallpaper or a solid colour.\n"
 "The managed GTK theme, Pila decorations, and taskbar follow the selected "
 "colour scheme.\n"
@@ -4437,6 +5424,11 @@ msgstr ""
 "והריצו "
 
 msgid ""
+" to root does not\n"
+"work and a forgotten password cannot lock you out of administration. Instead:"
+msgstr ""
+
+msgid ""
 " to search\n"
 "the index. Press "
 msgstr ""
@@ -4455,6 +5447,22 @@ msgstr " לחפש בטבלה הנוכחית."
 
 msgid " to see the installed extensions. See\n"
 msgstr " כדי לראות את ההרחבות המותקנות. ראו\n"
+
+msgid ""
+" to see versions a release no longer offers. A quoted phrase searches\n"
+"for that exact wording; the package name itself is matched exactly. Every "
+"filter and\n"
+"search is kept in the address, so a catalog page can be bookmarked or pasted "
+"to\n"
+"someone else and shows them the same list. A package page gives the download "
+"size and\n"
+"the installed size, the build date, licence and maintainer, its "
+"dependencies, what it\n"
+"provides, and every version indexed so far."
+msgstr ""
+
+msgid " to see what it would change without changing it:"
+msgstr ""
 
 msgid ""
 " to see where\n"
@@ -4512,6 +5520,10 @@ msgstr " להתחיל את מסך המחשב כ "
 msgid " to take a screenshot or start a recording."
 msgstr " לצלם צילום מסך או להתחיל הקלטה."
 
+#, fuzzy
+msgid " to the features list in\n"
+msgstr " ומצאו את התוצאה ב\n"
+
 msgid ""
 " to the path above before upgrading the kernel, or the\n"
 "board will not boot after it."
@@ -4540,6 +5552,12 @@ msgstr ""
 "שולחנות עבודה, סיכום ופופ- אפים של צללית."
 
 msgid ""
+" to use a\n"
+"different account. The network button shows wired status and lets you scan,\n"
+"join or disconnect Wi-Fi. Moonlight has no network or power controls."
+msgstr ""
+
+msgid ""
 " to view the system's repositories and Flatpak\n"
 "remotes or add a source. The store puts its own APK entries in\n"
 msgstr ""
@@ -4549,17 +5567,45 @@ msgstr ""
 msgid " turns the stack on."
 msgstr " מדליק את הערימה."
 
+msgid " turns them on for the next boot. See\n"
+msgstr ""
+
+msgid " twin."
+msgstr ""
+
 msgid " UFLinux boots with them "
 msgstr " UFLinux מאתחל עם אלה "
 
 msgid " UFLinux sets up."
 msgstr " ש־UFLinux מקים."
 
+msgid ""
+" until you turn it on\n"
+"in Settings. Clients pair with a PIN you read out to them.\n"
+"See "
+msgstr ""
+
+msgid ""
+" until you type that\n"
+"passphrase, and it locks again on unmount or restart. Nothing reads the "
+"contents\n"
+"without the passphrase, which is what makes a lost stick survivable. Keep a\n"
+"copy of the data elsewhere: a forgotten passphrase has no recovery path."
+msgstr ""
+
+msgid " URIs:"
+msgstr ""
+
 msgid " use "
 msgstr " השתמש "
 
 msgid " user, and no live session."
 msgstr " משתמש, ואין מפגש חי."
+
+msgid ""
+" uses that driver and\n"
+"the entries inside "
+msgstr ""
 
 msgid ""
 " using\n"
@@ -4589,6 +5635,9 @@ msgstr " קידומת גרסה"
 
 msgid " wallpaper. See\n"
 msgstr " טפט. ראה\n"
+
+msgid " wants\n"
+msgstr ""
 
 msgid ""
 " was selected for\n"
@@ -4656,6 +5705,9 @@ msgstr ""
 "crypto\n"
 " ו-UDP-tunnel. יצירה מחדש משחזרת את התלויויות, כך שגם mkinitfs וגם ה\n"
 "שהותקן "
+
+msgid " will stay missing until it is switched on."
+msgstr ""
 
 msgid ""
 " WireGuard tunnels. Import a client configuration\n"
@@ -4812,8 +5864,17 @@ msgstr ""
 "ולבסוף סוגר את התפריט. לחיצה מחוץ סגורה מיד. הסגירה מחדשת את החיפוש, הבחירה "
 "והאישורים, אך לא הרס את הקטלוג."
 
+#, fuzzy
+msgid " writes an "
+msgstr " מדפסות ו\n"
+
 msgid " you are signed in automatically as "
 msgstr " אתם נכנסים אוטומטית בתור "
+
+msgid ""
+" your file, so your\n"
+"wording always wins."
+msgstr ""
 
 msgid ""
 "-compressed rather than Zstandard, because that is what this\n"
@@ -4834,6 +5895,18 @@ msgid ""
 msgstr ""
 ",\n"
 "ומאפשר זאת בעדיפות נמוכה יותר כך ש-zram תמיד יתמלא ראשון."
+
+msgid ""
+",\n"
+"because the package manager runs from memory during the upgrade."
+msgstr ""
+
+msgid ""
+",\n"
+"holding the open GPU kernel modules. Installing the kernel package does not "
+"pull it:\n"
+"the driver version is a separate decision, and it is the one\n"
+msgstr ""
 
 msgid ""
 ",\n"
@@ -4879,6 +5952,11 @@ msgstr ""
 
 msgid ""
 ", a\n"
+"couple of audio tracks in "
+msgstr ""
+
+msgid ""
+", a\n"
 "device problem can never leave a release half published."
 msgstr ""
 ", בעיית מכשיר a\n"
@@ -4912,6 +5990,9 @@ msgstr ""
 ", שולחן עבודה מרוחק, הדפסה, NVIDIA גרפיקה, שפה ואזור, וטיילינג חלונות\n"
 ". רצועת המשימות מספקת לוחות נפרדים: רשת, Bluetooth, קול וחשמל."
 
+msgid ", a read and write speed measurement for that partition."
+msgstr ""
+
 msgid ", a resident GTK4 process written for UFLinux"
 msgstr ", תהליך GTK4 שוכן שנכתב עבור UFLinux"
 
@@ -4922,8 +6003,16 @@ msgstr ""
 ", תמונת GRUB עצמאית שהקונפיג\n"
 "המוקדם המשולב בה ממקם את ESP באמצעות קובץ סימן ולאחר מכן טוען "
 
+msgid ""
+", add them to\n"
+"the line that starts with "
+msgstr ""
+
 msgid ", adds your account to the "
 msgstr ", מוסיף את חשבונך ל- "
+
+msgid ", an administrator can enable\n"
+msgstr ""
 
 msgid ""
 ", an outside click, or a repeated taskbar click dismisses it. The taskbar "
@@ -4950,6 +6039,11 @@ msgid ", and a "
 msgstr ", ו- "
 
 msgid ""
+", and a machine that needs the unlock before the root\n"
+"filesystem mounts adds "
+msgstr ""
+
+msgid ""
 ", and Banana Pi\n"
 "F3 with "
 msgstr ""
@@ -4957,11 +6051,26 @@ msgstr ""
 "F3 עם "
 
 msgid ""
+", and check the mute\n"
+"key: the microphone mute has its own state and its own light on some "
+"keyboards.\n"
+msgstr ""
+
+msgid ""
 ", and default manual runs build x86_64. Version tags\n"
 "and manual runs with "
 msgstr ""
 ", והריצות הידניות המוגדרות כברירת מחדל בונות x86_64. תגי גרסאות\n"
 " והריצות הידניות "
+
+msgid ""
+", and it\n"
+"loads ahead of the NVIDIA driver. Its firmware lives under\n"
+msgstr ""
+
+#, fuzzy
+msgid ", and it defaults to\n"
+msgstr "ברירת המחדל של GTK ו- GSettings"
 
 msgid ", and its packaged configuration is\n"
 msgstr ", והגדרת האריזה שלו היא\n"
@@ -4989,6 +6098,14 @@ msgstr ", ואהובים נעולים בשורת המשימות ב "
 
 msgid ", and press "
 msgstr ", ולחץ "
+
+msgid ""
+", and press the key the screen offers to boot.\n"
+"Two are worth knowing: "
+msgstr ""
+
+msgid ", and put the publisher's key in "
+msgstr ""
 
 msgid ", and regenerate the BOLT profiles."
 msgstr ", ואנרג' את פרופילי BOLT מחדש."
@@ -5021,6 +6138,16 @@ msgstr ""
 
 msgid ", and the board vendor's tree for "
 msgstr ", ועץ הספק של הלוח עבור "
+
+msgid ", and the display blanks on the timers in\n"
+msgstr ""
+
+msgid ""
+", and the Flathub and FlatPark\n"
+"Flatpak remotes, and shows one page per application even when several "
+"sources\n"
+"offer it."
+msgstr ""
 
 msgid ""
 ", and the image also provides\n"
@@ -5063,6 +6190,11 @@ msgstr ""
 ", ומאגרי המקור והבנייה רושמים את מדיניות הדחיסה\n"
 " ואת סיכום בדיקת הפאץ'."
 
+msgid ""
+", and they are what a script or a keyboard shortcut\n"
+"uses."
+msgstr ""
+
 msgid ", and used a "
 msgstr ", והשתמש ב- "
 
@@ -5087,12 +6219,13 @@ msgstr ""
 ", מכיוון שה\n"
 "בנייה מייצרת "
 
+#, fuzzy
 msgid ""
 ", because the package is not in\n"
 "the pinned release's main and community repositories and Alpine's 49 scheme "
 "subpackages would be\n"
-"wasted space. GTK and GSettings pick the theme up from packaged drop-ins, "
-"ReGreet from its\n"
+"wasted space. GTK and GSettings pick the theme up from packaged drop-ins. "
+"Pila uses the "
 msgstr ""
 ", מכיוון שהחבילה אינה\n"
 "במאגרי ה-main וה-community של השחרור הפינד, ותת-חבילות סכמת Alpine 49 היו\n"
@@ -5142,6 +6275,12 @@ msgstr ""
 msgid ", choose "
 msgstr ", בחר "
 
+#, fuzzy
+msgid ""
+", choose a\n"
+"format and save. See "
+msgstr ", בחר את פורמט התמונה ו "
+
 msgid ", choose the image format and "
 msgstr ", בחר את פורמט התמונה ו "
 
@@ -5173,6 +6312,9 @@ msgstr ""
 "סביב מה שאתה רוצה להציג. הכלי יכול לשמור את התמונה כ-WebP ולהעתיק אותה ל\n"
 "לשולחן העבודה בהתאם להעדפותיך."
 
+msgid ", each holding an Alpine "
+msgstr ""
+
 msgid ", each with a "
 msgstr ", כל אחד עם "
 
@@ -5186,6 +6328,10 @@ msgstr ""
 ", שמונה יחידות codegen, ביטול בעת פאניקה, וספריות Alpine מקושרות דינמית.\n"
 "הגדרות, המתקין והגדרת ההפעלה הראשונה מאפשרים fat LTO. בנה את המתקין\n"
 "באופן עצמאי עם "
+
+#, fuzzy
+msgid ", enable "
+msgstr ", שלו מופעל PAM "
 
 msgid ""
 ", fat LTO,\n"
@@ -5207,6 +6353,9 @@ msgstr ", עבור חבילות אלפין."
 msgid ", for Flatpak apps."
 msgstr ", עבור יישומי Flatpak."
 
+msgid ", for growing or shrinking a partition into free space."
+msgstr ""
+
 msgid ", from the separate "
 msgstr ", מהנפרד "
 
@@ -5215,6 +6364,9 @@ msgstr ", מהמחסן החתום של UFLinux)"
 
 msgid ", GTK4 and libadwaita"
 msgstr ", GTK4 ו-libadwaita"
+
+msgid ", in your own folder."
+msgstr ""
 
 msgid ""
 ", launched on demand. Screenshots are saved as WebP\n"
@@ -5241,6 +6393,10 @@ msgid ""
 msgstr ""
 ", היכנסו עם החשבון שלכם ובדקו את המערכת משם. במחשב שאין בו תצוגה מקומית "
 "שעובדת, "
+
+#, fuzzy
+msgid ", look at "
+msgstr " שורש ב- "
 
 msgid ""
 ", matching the repository\n"
@@ -5269,8 +6425,22 @@ msgstr ""
 msgid ", no NetworkManager, and no "
 msgstr ", בלי NetworkManager, ובלי "
 
+#, fuzzy
+msgid ", no session picker"
+msgstr "ReGreet, adw-gtk3 חושך, ללא בורר מפגשים"
+
 msgid ", normally under "
 msgstr ", בדרך כלל תחת "
+
+msgid ""
+", not a new component; memory compression is\n"
+"documented in "
+msgstr ""
+
+msgid ""
+", on a logical volume of its own, so reinstalling\n"
+"the system does not have to touch them."
+msgstr ""
 
 msgid ", OpenRC service, PAM and D-Bus/polkit data"
 msgstr ", שירות OpenRC, PAM ונתוני D-Bus/polkit"
@@ -5280,6 +6450,9 @@ msgstr ", או\n"
 
 msgid ", or "
 msgstr ", או "
+
+msgid ", or a file of your own under\n"
+msgstr ""
 
 msgid ", or another resolver alongside ConnMan."
 msgstr ", או רזולבר אחר לצד ConnMan."
@@ -5296,6 +6469,9 @@ msgstr ""
 msgid ", or open the Start menu and choose "
 msgstr ", או פתחו את תפריט ההתחלה ובחרו "
 
+msgid ", or packaged software with\n"
+msgstr ""
+
 msgid ""
 ", or pair the current tab\n"
 "with the most recently used tab by pressing "
@@ -5305,6 +6481,13 @@ msgstr ""
 
 msgid ", or run "
 msgstr ", או לרוץ "
+
+msgid ""
+", or the hub the entry came from. Download sizes are shown for packaged\n"
+"software only: the Flatpak hubs do not publish a size, so a Flatpak offer "
+"shows what\n"
+"it can."
+msgstr ""
 
 msgid ", or:"
 msgstr ", או:"
@@ -5324,6 +6507,15 @@ msgstr ""
 ". זהו ביינר נפרד, כך שניתוק שער האינטרנט מסיר גם את המאזין שלו.\n"
 "ניתן לנתק את הדף לחלוטין, לעבור ל-HTTP רגיל, או להזין את התעודה שלך\n"
 "במקום התעודה החתומה עצמית שהוא מייצר בשימוש הראשון."
+
+msgid ""
+", package by package. The dependency list is treated as\n"
+"a description of advertised features: an application that offers per-process "
+"network\n"
+"usage depends on the tool that measures it, because otherwise the feature is "
+"a blank\n"
+"row rather than a program."
+msgstr ""
 
 msgid ""
 ", Pila chooses the monitor that received the keyboard activation;\n"
@@ -5372,6 +6564,10 @@ msgstr ""
 
 msgid ", runs "
 msgstr ", פועל "
+
+#, fuzzy
+msgid ", select the drive and read its "
+msgstr "בחר כונן ב "
 
 msgid ""
 ", select your access point,\n"
@@ -5445,6 +6641,16 @@ msgstr ""
 "שני טעמים מותקנים זה לצד זה."
 
 msgid ""
+", so a player or\n"
+"a viewer has something to show before you have copied anything over. They "
+"are yours\n"
+"to delete."
+msgstr ""
+
+msgid ", so a program has to ask for them rather than get them by default;\n"
+msgstr ""
+
+msgid ""
 ", so from a serial console you can log in with your account, stop\n"
 "greetd if needed, and run "
 msgstr ""
@@ -5498,6 +6704,11 @@ msgstr ""
 ", כך שאין האצת 3D ושולחן העבודה פועל על רינדור תוכנה. תכננו\n"
 "להפעיל את הלוח דרך קונסולת הסדרה ("
 
+msgid ""
+", so you\n"
+"can start without the driver when it is the thing that broke."
+msgstr ""
+
 msgid ", so you can find a setting by name instead of hunting for it."
 msgstr ", אז אפשר למצוא הגדרה לפי שם במקום לרדוף אחריה."
 
@@ -5518,15 +6729,45 @@ msgstr ""
 msgid ", the "
 msgstr ", ה "
 
+msgid ""
+", the drive's own health report: temperature, reallocated\n"
+"sectors, power-on hours and the drive's own verdict. A failing report is "
+"worth\n"
+"acting on while the machine still boots."
+msgstr ""
+
 msgid ", the IronRDP-based server that ships\n"
 msgstr ", השרת המבוסס על IronRDP שיוצא\n"
+
+msgid ""
+", the module that lets a data-centre\n"
+"Tesla or Quadro card use the desktop features its firmware locks. It is "
+"inert until\n"
+"you ask for it: put "
+msgstr ""
+
+msgid ", the partitions inside a volume group. UFLinux installs\n"
+msgstr ""
+
+msgid ""
+", the release you are\n"
+"on ("
+msgstr ""
 
 msgid ""
 ", the signed APKv3 repository for UFLinux apps, system packages and kernels."
 msgstr ", המאגרי APKv3 חתומים עבור יישומי UFLinux, חבילות מערכת וליבות."
 
+msgid ""
+", the System map, the module certificate and, on\n"
+"board targets, a "
+msgstr ""
+
 msgid ", the tool behind "
 msgstr ", הכלי שמאחורי "
+
+msgid ", the value of "
+msgstr ""
 
 msgid ""
 ", the VideoCore firmware, and the device-tree overlays, all\n"
@@ -5566,6 +6807,9 @@ msgstr ""
 "משאיר אותם\n"
 "בבעלות uid 1000 עם מוד 640, והמשתמש המארח שאורז או משחזר ספריית קאש\n"
 "לא היה יכול לקרוא אותם אחר"
+
+msgid ", together with the package cache."
+msgstr ""
 
 msgid ""
 ", trained on\n"
@@ -5617,6 +6861,11 @@ msgid ", verify the new key and install Zstandard-enabled apk-tools using the "
 msgstr ", לוודא את המפתח החדש ולתקן Zstandard-מופעל apk-כלים בשימוש "
 
 msgid ""
+", where a program has a part that needs different privileges or a\n"
+"different set of libraries than its window does."
+msgstr ""
+
+msgid ""
 ", which\n"
 "does need root. "
 msgstr ""
@@ -5630,11 +6879,39 @@ msgstr ""
 ", אשר\n"
 "הגנרי "
 
+#, fuzzy
+msgid ""
+", which carries the\n"
+"boot files, and "
+msgstr ", אשר מריץ את האמיתי "
+
+msgid ""
+", which carries the module tree. The\n"
+"kernel package depends on the modules package at exactly its own release, so "
+"install\n"
+"the two together and the dependency keeps them together afterwards. The boot "
+"files\n"
+"are named after the flavour — "
+msgstr ""
+
 msgid ", which invokes "
 msgstr ", אשר פונה ל "
 
+msgid ""
+", which is why\n"
+"Store asks for your password the first time. To install without any "
+"authentication,\n"
+"change "
+msgstr ""
+
+msgid ", which is why the first Flatpak install asks for your password.\n"
+msgstr ""
+
 msgid ", which needs the "
 msgstr ", אשר זקוק ל "
+
+msgid ", which only recommends the programs above."
+msgstr ""
 
 msgid ""
 ", which only ships in the Arrow\n"
@@ -5688,6 +6965,15 @@ msgid ""
 msgstr ", שהעמוד אומר כך כדי שסורק חסר לא ייקרא ככישלון. נפרד\n"
 
 msgid ""
+", which write a saved copy of a\n"
+"whole drive to a device, or save a device to a file."
+msgstr ""
+
+#, fuzzy
+msgid ", whichever scope you choose."
+msgstr " על שולחן העבודה החי או בחר "
+
+msgid ""
 ", whose firmware reads an uncompressed or gzip\n"
 "initramfs. See "
 msgstr ""
@@ -5715,6 +7001,15 @@ msgstr ""
 msgid ", with\n"
 msgstr ", עם\n"
 
+#, fuzzy
+msgid ", with "
+msgstr " עם "
+
+msgid ""
+", with a choice of file system and an\n"
+"optional name. Formatting erases what is on it, so check the drive first."
+msgstr ""
+
 msgid ", with its modules in "
 msgstr ", עם המודולים שלו ב "
 
@@ -5728,8 +7023,15 @@ msgstr ""
 msgid ", writing below\n"
 msgstr ", כותב למטה\n"
 
+msgid "; a source that is switched off in "
+msgstr ""
+
 msgid "; each has its own "
 msgstr "; לכל אחד יש שלו "
+
+#, fuzzy
+msgid "; for the network,\n"
+msgstr "סריקת רשתות"
 
 msgid ""
 "; hardware encoding requires a supported GPU and driver. The desktop "
@@ -5752,6 +7054,11 @@ msgid ""
 msgstr ""
 "; תלויויות שירות\n"
 " עדיין קובעות סדר. קבע "
+
+msgid ""
+"; the layout you choose there is the one the greeter\n"
+"uses."
+msgstr ""
 
 msgid ""
 "; the packaged schema override is what keeps the theme, icons, cursor and\n"
@@ -5815,6 +7122,10 @@ msgstr ""
 "רק מזהם את הקרנל. זוהי ויתור מכוון על נוקשות לטובת היכולת לבנות\n"
 "דרייבר בעצמך."
 
+#, fuzzy
+msgid ": a system whose "
+msgstr "המערכת המותקנת מגדירה "
+
 msgid ""
 ": Alpine annotations can contain non-SPDX strings or omit\n"
 "boolean operators, and the inventory does not guess how to reinterpret them."
@@ -5848,12 +7159,27 @@ msgstr ""
 "הדיסק המורכב נקרא מחדש ונבדק לגבי גאומטריה, מזהים, קבצי אתחול ודחיסת "
 "initramfs לפני הדחיסה."
 
+msgid ": log out to end it. See "
+msgstr ""
+
+msgid ""
+": most recipes build with Clang and link-time optimisation,\n"
+"and the busiest ones use profile-guided optimisation on the native "
+"architectures,\n"
+"where the training run can be measured rather than emulated."
+msgstr ""
+
 msgid ""
 ": Papirus and\n"
 "GNOME's "
 msgstr ""
 ": פפירוס ו\n"
 "GNOME's "
+
+msgid ""
+": reallocated or\n"
+"pending sectors and a failing verdict mean the drive, not the software.\n"
+msgstr ""
 
 msgid ""
 ": screenshot format and\n"
@@ -5885,6 +7211,13 @@ msgstr ""
 "החבילה\n"
 "אינה נמצאת במאגרי ה-main וה-community של הריליז המנועץ, ותת-החבילות\n"
 "של סכמת Alpine 49 יהוו שטח מבוזבז. הווריאנט מגיע כישות נפרדת "
+
+msgid ""
+": the upstream source, pinned to one commit or release, with its\n"
+"checksum. A pin is a commit, not a branch, so a rebuild months later "
+"produces the\n"
+"same binary."
+msgstr ""
 
 msgid ""
 ": those APKs are built, signed and published so device disk images can\n"
@@ -6076,6 +7409,12 @@ msgstr ""
 "שני המספרים של מקום פנוי מ- "
 
 msgid ""
+".\n"
+"Those applications land in your own folder and only you can see or update "
+"them."
+msgstr ""
+
+msgid ""
 ". A\n"
 "live image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The "
 "PowerPC\n"
@@ -6087,11 +7426,45 @@ msgstr ""
 "משתמש ב-8 GiB. מערכות מותקנות ותמונות התקנים מאפשרות swap מדוחס. ראו\n"
 
 msgid ""
+". A drive that appears there but will not mount\n"
+"usually has a file system the machine does not know."
+msgstr ""
+
+msgid ""
+". A package that cannot\n"
+"build on an emulated architecture says so here rather than failing the "
+"release."
+msgstr ""
+
+msgid ""
 ". A regular installation creates the account during\n"
 "installation and goes straight to sign-in on the next boot."
 msgstr ""
 "התקנה רגילה יוצרת את החשבון במהלך\n"
 "ההתקנה ועוברת ישירות להתחברות בהפעלה הבאה."
+
+msgid ""
+". A remote session is not locked by that key, because ending\n"
+"the session is the way to leave it. See\n"
+msgstr ""
+
+msgid ""
+". A software path means the driver was not usable; the graphics driver is "
+"then the thing to look at."
+msgstr ""
+
+msgid ""
+". A UFLinux desktop is\n"
+"configured to open that with UFLinux Software, so the link opens the "
+"application's own\n"
+"page in the Store on your machine, and the install runs there with your "
+"source and\n"
+"scope choices. It is a handoff rather than a download: on a machine without "
+"the\n"
+"Store, or an operating system that is not UFLinux, the link has nothing to "
+"hand the\n"
+"application to and nothing happens."
+msgstr ""
 
 msgid ""
 ". Adding a board is a\n"
@@ -6215,6 +7588,11 @@ msgstr ""
 "עדכוני מאגר ציבורי נותרים לא מאומתים באופן מקומי. השוואות Clean-build מכסות "
 "שליטה ב-APK\n"
 " לא מחותמת ונתוני פיילוד, ולא ISO שלמים זהים בכל סיבית או זרמי חתימה."
+
+msgid ""
+". If that works, the driver is the place to\n"
+"look; "
+msgstr ""
 
 msgid ""
 ". Images also ship an SPDX inventory of what is\n"
@@ -6347,8 +7725,18 @@ msgstr ""
 "היא 75% של זיכרון RAM. בדיקות תמונה חיה משתמשות ב-8 GiB של זיכרון RAM על כל "
 "ארבע הארכיטקטורות. התמונות של PowerPC הן ברירת המחדל של סמלי Adwaita."
 
+msgid ""
+". Local and Moonlight sign-in then\n"
+"ask for a username and password. "
+msgstr ""
+
 msgid ". Mount the boot filesystem at "
 msgstr ". הרכיבו את מערכת הקבצים של הפעלה ב- "
+
+msgid ""
+". Move that folder\n"
+"away and log in again for a fresh session;\n"
+msgstr ""
 
 msgid ""
 ". No\n"
@@ -6381,6 +7769,10 @@ msgstr ""
 msgid ". Old repository addresses have no redirects."
 msgstr ". כתובות מאגר ישנות אינן כוללות הפניות מחדש."
 
+#, fuzzy
+msgid ". Old repository addresses have no redirects.\n"
+msgstr ". כתובות מאגר ישנות אינן כוללות הפניות מחדש."
+
 msgid ". On a serial console, use\n"
 msgstr "בקונסולה סדרתית, השתמש ב\n"
 
@@ -6393,6 +7785,10 @@ msgstr ""
 
 msgid ". On device images, create your account on first boot."
 msgstr ". בתמונות המכשיר, צור את החשבון שלך בהפעלה הראשונה."
+
+#, fuzzy
+msgid ". On the "
+msgstr " על ה "
 
 msgid ". On the desktop, pick "
 msgstr ". בשולחן העבודה, בחר "
@@ -6439,6 +7835,11 @@ msgstr ""
 "פלט נמצאים בלשוניות נפרדות. בחר את שם ההתקן כדי לבחור התקן אחר."
 
 msgid ""
+". Reallocated or pending sectors mean the drive is\n"
+"failing, not the software."
+msgstr ""
+
+msgid ""
 ". Record immutable commits and actual archive hashes — avoid\n"
 "moving branches and tags as build inputs."
 msgstr ""
@@ -6473,6 +7874,10 @@ msgid ""
 msgstr ""
 "עבודת שארדים ותיקיות קאש חייבים להישאר נפרדים עבור\n"
 "בניות מקבילות. שארדים תומכים רק ב "
+
+#, fuzzy
+msgid ". Signing in runs "
+msgstr "כניסה"
 
 msgid ""
 ". Some actions in\n"
@@ -6545,8 +7950,18 @@ msgstr ""
 msgid ". The configuration is generated by\n"
 msgstr "הקונפיגורציה נוצרת על ידי\n"
 
+msgid ""
+". The desktop itself is not part of the application set: the\n"
+"session needs "
+msgstr ""
+
 msgid ". The everyday commands:"
 msgstr ". הפקודות של יום־יום:"
+
+msgid ""
+". The first list has to be assembled from the enabled sources before it can "
+"be searched."
+msgstr ""
 
 msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, "
@@ -6555,6 +7970,12 @@ msgid ""
 msgstr ""
 "הפורמטרים מגדירים גם את מערכת הקבצים UUID ל-GUID של מחיצת השורש, ו\n"
 "initramfs של Alpine מעביר את root ל-BusyBox "
+
+#, fuzzy
+msgid ". The four panels are "
+msgstr ""
+".\n"
+"הערכים המוגדרים כברירת מחדל הם "
 
 msgid ""
 ". The full matrix\n"
@@ -6740,11 +8161,25 @@ msgid ". This one switch does four things:"
 msgstr ". המתג האחד הזה עושה ארבעה דברים:"
 
 msgid ""
+". This page\n"
+"is the reference for where those packages come from and how the machine "
+"trusts\n"
+"them. For the everyday tasks, see\n"
+msgstr ""
+
+msgid ""
 ". UFlinux is already installed.\n"
 "You can complete setup without internet access."
 msgstr ""
 "UFlinux כבר מותקן.\n"
 " אפשר להשלים את ההגדרה בלי גישה לאינטרנט."
+
+msgid ""
+". UFLinux supplies the translations\n"
+"for its own tools and for the launchers whose upstream ships none, so the "
+"menu\n"
+"reads in one language rather than a mixture."
+msgstr ""
 
 msgid ""
 ". Uncommenting a value\n"
@@ -6756,6 +8191,17 @@ msgstr ""
 
 msgid ". Use "
 msgstr ". השתמש "
+
+#, fuzzy
+msgid ""
+". What the\n"
+"entries are for is in "
+msgstr "מה שה-initramfs נושא"
+
+msgid ""
+". Wi-Fi and networking behave the same way from the\n"
+"network panel."
+msgstr ""
 
 msgid ". You can also install from a fresh image."
 msgstr ". אתה יכול גם להתקין מתוך תמונה חדשה."
@@ -6777,6 +8223,10 @@ msgid ""
 msgstr ""
 "\"נתמך\" כאן משמעו שהיעד הוא חלק מהבילד הרגיל ואינו מסומן\n"
 "כניסויי במטריצת ההשקות. זה "
+
+#, fuzzy
+msgid "(standard kernel)"
+msgstr "רמת Zstandard 12"
 
 msgid ""
 ")\n"
@@ -6813,6 +8263,11 @@ msgstr ""
 
 msgid ") and type "
 msgstr ") והקלידו "
+
+msgid ""
+") and type your own\n"
+"password. Your account was added to the "
+msgstr ""
 
 msgid ") had "
 msgstr ") היה לו "
@@ -6858,6 +8313,10 @@ msgstr ""
 "שמודולים שנשלחים\n"
 "נושאים חותם אמיתי במקום לזהם את הקרנל. תעודת ההתאמה נשלחת ב\n"
 "כל חבילת קרנל ב "
+
+#, fuzzy
+msgid "), and a "
+msgstr ", ו- "
 
 msgid ""
 "), and caps the writeback backlog\n"
@@ -7061,6 +8520,24 @@ msgstr "942.00 MiB"
 msgid "945.00 MiB"
 msgstr "945.00 מייגה-בייט"
 
+msgid "a"
+msgstr ""
+
+msgid "A "
+msgstr ""
+
+#, fuzzy
+msgid "A built package is published to the "
+msgstr ""
+"\n"
+"חבילה ומופעל ב- "
+
+msgid "A change to a display undid itself."
+msgstr ""
+
+msgid "A checklist for proposing one"
+msgstr ""
+
 msgid ""
 "a claim that overstates what upstream actually claims — the project is "
 "careful about hedging,\n"
@@ -7069,6 +8546,10 @@ msgid ""
 msgstr ""
 "טענה שמגזימה ביחס למה ש-upstream באמת טוען — הפרויקט זהיר בנוגע להדג'ינג,\n"
 "ועמוד שאומר \"נתמך\" בעוד upstream אומר \"נבנה אך מעולם לא הופעל\" הוא באג;"
+
+#, fuzzy
+msgid "A command line in the desktop; "
+msgstr "הקלט את שולחן העבודה"
 
 msgid ""
 "A controlled ConnMan D-Bus fixture for credentials, cancellation, network "
@@ -7091,8 +8572,40 @@ msgstr ""
 "גישה לרשת\n"
 ", זכויות root, ולפחות 10 GiB פנוי — יותר אם תשמור מספר בילדים."
 
+msgid "A drive can say more than one thing about itself:"
+msgstr ""
+
 msgid "A few UFLinux commands are handy on their own:"
 msgstr "כמה פקודות של UFLinux שימושיות בפני עצמן:"
+
+#, fuzzy
+msgid "A file in "
+msgstr " קובץ:"
+
+msgid ""
+"A Flatpak can be installed for everyone on the machine or for you alone. "
+"The\n"
+"choice is "
+msgstr ""
+
+msgid ""
+"A Flatpak from a catalogue that is not the project's own repository is not "
+"built\n"
+"or signed by UFLinux. Store says which catalogue an entry came from."
+msgstr ""
+
+msgid ""
+"A Flatpak is larger, because it brings its own runtimes, and updates on its "
+"own\n"
+"schedule. It is often the only way to get an application that no repository\n"
+"packages."
+msgstr ""
+
+msgid "A FlatPark entry has no description or screenshots."
+msgstr ""
+
+msgid "A flavour is published as two packages: "
+msgstr ""
 
 msgid ""
 "A freshly installed or updated machine normally shows the login screen on "
@@ -7105,6 +8618,16 @@ msgstr ""
 "חומרת הגרפיקה או את המנהל והמסך נשאר ריק או חוזר לתצוגה בסיסית, עברו "
 "לקונסולת טקסט עם "
 
+msgid "A group of notification banners above the taskbar clock"
+msgstr ""
+
+msgid "A keyboard layout that is wrong at the sign-in screen is set in\n"
+msgstr ""
+
+msgid ""
+"A line in the Store's alias file, so the application is findable by name."
+msgstr ""
+
 msgid "A lock means the suite needs a connection to download."
 msgstr "נעילה פירושה שהחבילה זקוקה לחיבור כדי להוריד."
 
@@ -7115,14 +8638,44 @@ msgstr ""
 "שינוי ב-lockfile\n"
 "דורש ספריית עבודה חדשה"
 
+msgid "A maintainer bumps by hand to pin something "
+msgstr ""
+
 msgid "a missing step or wrong flag in a procedure;"
 msgstr "שלב חסר או דגל שגוי בנהליה;"
+
+#, fuzzy
+msgid "A name in "
+msgstr " שמות "
+
+msgid "A network will not join."
+msgstr ""
+
+msgid "A new account starts with the usual "
+msgstr ""
 
 msgid "a new regular user with password-authenticated "
 msgstr "משתמש רגיל חדש עם אימות באמצעות סיסמה "
 
 msgid "A notification fades away on its own, but it is not gone. Open the "
 msgstr "התראה דוהה מעצמה, אבל היא לא נעלמה. פתחו "
+
+msgid ""
+"A package that installs a binary is not yet an application a person can "
+"find. Four\n"
+"files decide what a user sees:"
+msgstr ""
+
+msgid ""
+"A publication is checked before it goes out: the core packages must be "
+"present for\n"
+"every architecture, the applications UFLinux ships must all be there, the "
+"NVIDIA\n"
+"package must exist on "
+msgstr ""
+
+msgid "A remote session is not locked by "
+msgstr ""
 
 msgid ""
 "A repository that is down, unplugged or behind a captive portal is a fact "
@@ -7168,8 +8721,44 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "מערכת קטנה. מקום לרעיונות שלך."
 
+msgid "A smaller catalogue maintained by the Flatpak community itself."
+msgstr ""
+
+msgid "A submenu with the entries below. Press "
+msgstr ""
+
+msgid ""
+"A UFLinux desktop arrives with a small set of applications that covers "
+"everyday\n"
+"work, plus the UFLinux tools that run the desktop itself. They are installed "
+"as\n"
+"separate packages, so removing one never pulls the desktop away and adding\n"
+"another never replaces what is already there."
+msgstr ""
+
+msgid ""
+"A UFLinux terminal has the ordinary Alpine and POSIX tools in it, plus one "
+"group\n"
+"of programs that carry the "
+msgstr ""
+
+msgid "A USB stick, memory card or phone shows up in the sidebar of "
+msgstr ""
+
+msgid ""
+"A useful report says: what you expected, what happened instead, the output "
+"of\n"
+msgstr ""
+
 msgid "A Wayland desktop"
 msgstr "שולחן עבודה Wayland"
+
+msgid "A window is placed badly and stays that way."
+msgstr ""
+
+#, fuzzy
+msgid "A year, unchanged."
+msgstr " ההגדרות אינן משתנות."
 
 msgid "aarch64"
 msgstr "aarch64"
@@ -7211,6 +8800,12 @@ msgstr ""
 "פעולות שהמחשב שלכם לא מסוגל לעשות, כמו שינה בחומרה שאין לה, מוצגות באפור "
 "במקום להיכשל אחרי לחיצה. התנהגות לחצן ההפעלה הפיזי היא הגדרה נפרדת תחת "
 
+msgid "Add a line to "
+msgstr ""
+
+msgid "Add a mail account to start reading and writing your email."
+msgstr ""
+
 msgid ""
 "Add any of these to the kernel command line to disable the splash and keep "
 "normal boot\n"
@@ -7235,11 +8830,23 @@ msgstr ""
 "בקשת ההתאמה המתאימה בהגדרות. עבור שורת הפקודה Moonlight Qt\n"
 ", בחר "
 
+#, fuzzy
+msgid "Add User"
+msgstr "הוסף את "
+
 msgid "Add-ons and themes"
 msgstr "תוספים ונושאים"
 
 msgid "Adding a printer"
 msgstr "הוספת מדפסת"
+
+#, fuzzy
+msgid "Adding an application"
+msgstr " יישומים,"
+
+#, fuzzy
+msgid "Adding another source"
+msgstr "עדכון מקור נעוץ"
 
 msgid "Additional requirements"
 msgstr "דרישות נוספות"
@@ -7253,8 +8860,18 @@ msgstr "התאמת צליל וחשמל"
 msgid "Administration goes through a named user with "
 msgstr "הניהול מתבצע דרך משתמש בעל שם עם "
 
+#, fuzzy
+msgid "Administrator password."
+msgstr ""
+" ללא\n"
+"סיסמה."
+
 msgid "Adopting a fork"
 msgstr "אימוץ פורק"
+
+#, fuzzy
+msgid "Advanced options"
+msgstr "אפשרויות נוספות"
 
 msgid "Adwaita"
 msgstr "Adwaita"
@@ -7310,6 +8927,9 @@ msgstr "לאחר הרכבת שתי מערכות הקבצים, שירות OpenRC 
 msgid "After upgrading, review "
 msgstr "לאחר השדרוג, סקור "
 
+msgid "Algorithm"
+msgstr ""
+
 msgid "All"
 msgstr "הכל"
 
@@ -7321,6 +8941,12 @@ msgstr "כל היישומים"
 
 msgid "All desktops"
 msgstr "כל שולחנות העבודה"
+
+msgid "All users"
+msgstr ""
+
+msgid "All users or only you"
+msgstr ""
 
 msgid "Alpine"
 msgstr "Alpine"
@@ -7367,6 +8993,39 @@ msgstr "Alt+Up"
 msgid "Amberol"
 msgstr "Amberol"
 
+msgid "An application appears twice in the Start menu."
+msgstr ""
+
+msgid "An application is not in the list at all."
+msgstr ""
+
+msgid "An application reaches a UFLinux desktop by one of two routes. It is "
+msgstr ""
+
+msgid ""
+"An application that no repository packages can still be installed, because "
+"Flathub and\n"
+"FlatPark are configured on every desktop. That route costs the vendor one "
+"upload and\n"
+"no recipe, and the application arrives with its own libraries, which is also "
+"its\n"
+"drawback: it is larger, it updates on its own schedule, and it is not built "
+"or signed\n"
+"by the project. Where an application matters to the desktop itself — the "
+"file manager,\n"
+"the Store, the browser — it is packaged. Where it is a game or a vendor's "
+"own tool,\n"
+"Flatpak is usually the better deal for everyone.\n"
+msgstr ""
+
+msgid ""
+"An application's own settings and cache always go to your home folder, "
+"under\n"
+msgstr ""
+
+msgid "An AppStream "
+msgstr ""
+
 msgid ""
 "An architecture name does not guarantee an ISO can boot every board using "
 "that CPU.\n"
@@ -7407,6 +9066,9 @@ msgstr ""
 msgid "An installation from an earlier release has an "
 msgstr "התקנה מגרסה קודמת יש "
 
+msgid "an installed Flatpak application's own settings and data"
+msgstr ""
+
 msgid ""
 "An installed machine lists no boot menu. It goes from the firmware straight "
 "to the startup\n"
@@ -7429,6 +9091,14 @@ msgstr "מערכת מותקנת מפותחת ומתקבלת ב "
 
 msgid "An unpacked package gets no triggers and "
 msgstr "חבילה שלא נפרשה אינה מקבלת טריגרים ו "
+
+msgid ""
+"An update never silently replaces a file you edited. It writes the packaged\n"
+"version beside it with an "
+msgstr ""
+
+msgid "An update stopped halfway."
+msgstr ""
 
 msgid "and every installed musl split package in one transaction"
 msgstr "וכל חבילת musl split מותקנת בעסקה אחת"
@@ -7453,6 +9123,12 @@ msgstr ""
 "שממנו נבנה המערכת."
 
 msgid ""
+"Anything you had to patch is a patch with a comment, and a link to the "
+"upstream\n"
+"issue where it was sent."
+msgstr ""
+
+msgid ""
 "Anything you install can notify you. Out of the box you will most often see "
 "them from\n"
 msgstr "כל מה שאתם מתקינים יכול להודיע לכם. כברירת מחדל תראו אותן הכי הרבה מ\n"
@@ -7466,8 +9142,25 @@ msgstr "מראה ונושאים"
 msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
 msgstr "הגדרות מראה עם Dark נבחר ותמונת הרקע Dark Ivy"
 
+#, fuzzy
+msgid "Application"
+msgstr "יישומים"
+
+msgid ""
+"Application names, descriptions and search keywords are translated for the "
+"whole\n"
+"preinstalled set and shown in the display language you chose in\n"
+msgstr ""
+
+#, fuzzy
+msgid "applications"
+msgstr "יישומים"
+
 msgid "Applications"
 msgstr "יישומים"
+
+msgid "Applications and their data live under "
+msgstr ""
 
 msgid "Apply"
 msgstr "החלה"
@@ -7480,6 +9173,9 @@ msgstr "יישום תצורה שמשנה "
 
 msgid "Apps"
 msgstr "יישומים"
+
+msgid "Apps post notifications as banners in the corner of the screen."
+msgstr ""
 
 msgid "Architecture"
 msgstr "ארכיטקטורה"
@@ -7496,8 +9192,15 @@ msgstr ""
 msgid "Architectures and boot"
 msgstr "ארכיטקטורות ואתחול"
 
+#, fuzzy
+msgid "Archive Manager"
+msgstr "מנהל קבצים"
+
 msgid "Area"
 msgstr "אזור"
+
+msgid "Arithmetic, units and programming modes"
+msgstr ""
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr "Arrow Dragon Q6A ודומים"
@@ -7516,6 +9219,12 @@ msgstr "עבודות אמנות ורישיונות"
 
 msgid "Artwork and licenses"
 msgstr "עיצוב גרפי ורישיונות"
+
+msgid "Ask for a fresh list of networks."
+msgstr ""
+
+msgid "Asking for help"
+msgstr ""
 
 msgid "Aspect"
 msgstr "היבט"
@@ -7542,6 +9251,10 @@ msgstr "אודיו ובהירות"
 
 msgid "Audio controls speak the PulseAudio client protocol to "
 msgstr "בקרות האודיו מדברות את פרוטוקול לקוח PulseAudio אל "
+
+#, fuzzy
+msgid "Authentication"
+msgstr "תיעוד"
 
 msgid "Authorized helper, its D-Bus service and polkit rules"
 msgstr "עוזר מורשה, שירות ה-D-Bus שלו וכללי polkit"
@@ -7588,6 +9301,19 @@ msgid "BBRv3 as the default congestion control"
 msgstr "BBRv3 כבקרת עומס ברירת המחדל"
 
 msgid ""
+"Because a package file is named after its checksum, a new version can never\n"
+"overwrite a file a machine already has, and a partially downloaded package "
+"cannot\n"
+"look like a complete one. Each publication is a directory of its own and "
+"the\n"
+"server switches to it atomically; the current generation and the two before "
+"it\n"
+"stay available, so a machine that is mid-download during a publication "
+"finishes\n"
+"against the copy it started from."
+msgstr ""
+
+msgid ""
 "Before release, review PSS, idle CPU, mapped-frame latency, binary and ISO "
 "size, and physical\n"
 "hardware coverage separately. The x86_64 BIOS job exercises simulated Wi-Fi "
@@ -7618,6 +9344,13 @@ msgstr "לפני שאתה משנה את ההפצה"
 msgid "Before your first upgrade"
 msgstr "לפני החידוש הראשון שלך"
 
+msgid "below"
+msgstr ""
+
+#, fuzzy
+msgid "Benchmark"
+msgstr "יציאת מבחן ביצועים"
+
 msgid ""
 "Beside the Start button, application buttons come from the pinned favourites "
 "in\n"
@@ -7637,6 +9370,10 @@ msgstr "BIOS (רק תמונות PC)"
 
 msgid "BIOS and UEFI"
 msgstr "BIOS ו-UEFI"
+
+#, fuzzy
+msgid "BitTorrent Client"
+msgstr " לקוח BitTorrent"
 
 msgid "Bluetooth"
 msgstr "בלוטות'"
@@ -7692,6 +9429,9 @@ msgstr "מכסה "
 msgid "Boot an ISO that matches your architecture and firmware. Prebuilt\n"
 msgstr "הפעל ISO שתואם לארכיטקטורה ולקושחה שלך. מוכן מראש\n"
 
+msgid "Boot Console only"
+msgstr ""
+
 msgid "Boot files"
 msgstr "קבצי אתחול"
 
@@ -7727,11 +9467,33 @@ msgstr "דחיסת תמונת אתחול"
 msgid "Booting"
 msgstr "אתחול"
 
+msgid "Booting and recovery"
+msgstr ""
+
+msgid ""
+"Boots with every kernel message on screen and no animation, so you can read "
+"what happened."
+msgstr ""
+
 msgid "both "
 msgstr "שניהם "
 
+msgid ""
+"Both appear in the Start menu once an image file is selected in Files, and "
+"both\n"
+"ask which drive to write to before they touch anything."
+msgstr ""
+
 msgid "Both images ship "
 msgstr "שתי התמונות נשלחות "
+
+msgid ""
+"Both sites are generated from the published repository rather than written "
+"by hand,\n"
+"which is why they agree with the machine: what is in the feed is on the "
+"sites, and\n"
+"what is not in the feed is not."
+msgstr ""
 
 msgid "Both XFS volumes automatically expand to share the card."
 msgstr "שני כרכי XFS מתרחבים אוטומטית כדי לשתף את הכרטיס."
@@ -7794,6 +9556,9 @@ msgstr "בנה ובדוק את כל הארכיטקטורות"
 msgid "Build device images"
 msgstr "בנה תמונות מכשיר"
 
+msgid "Build the catalogue now"
+msgstr ""
+
 msgid "Build-signed APKs and their public key"
 msgstr "בנה APKs חתומים ואת המפתח הציבורי שלהם"
 
@@ -7809,6 +9574,9 @@ msgstr "בניית Pila"
 msgid "Built from"
 msgstr "נבנה מ-"
 
+msgid "By default a Flatpak is installed "
+msgstr ""
+
 msgid "byte"
 msgstr "בייט"
 
@@ -7817,6 +9585,23 @@ msgstr "לא נטען לשחזוריות בייט-אחר-בייט"
 
 msgid "Byte-identical whole-ISO rebuild"
 msgstr "שחזור מחדש של כל ה-ISO זהה בייט-בייט"
+
+#, fuzzy
+msgid "Calculator"
+msgstr "מחשבון (GNOME)"
+
+#, fuzzy
+msgid "Calendar"
+msgstr "סטנדרטי"
+
+msgid "Camera"
+msgstr ""
+
+msgid "Can I install software the Store does not list?"
+msgstr ""
+
+msgid "Can I see the boot menu again?"
+msgstr ""
 
 msgid "Can I use my own panel configuration?"
 msgstr "האם אני יכול להשתמש בהגדרת הפאנל שלי?"
@@ -7827,6 +9612,16 @@ msgstr "ביטול"
 msgid "cannot be upgraded with "
 msgstr "לא ניתן לשדרג עם "
 
+msgid "Capture folder, format and recording settings."
+msgstr ""
+
+#, fuzzy
+msgid "Capturing the screen"
+msgstr "נעילת המסך"
+
+msgid "Catalogue"
+msgstr ""
+
 msgid "CC BY-SA 3.0"
 msgstr "CC BY-SA 3.0"
 
@@ -7836,8 +9631,21 @@ msgstr "CC0"
 msgid "Celluloid"
 msgstr "Celluloid"
 
+msgid "Certificate Viewer"
+msgstr ""
+
+#, fuzzy
+msgid "Change Password"
+msgstr " סיסמה:"
+
 msgid "Change repositories or roll back on the command line"
 msgstr "החלפת מאגרים או חזרה לאחור משורת הפקודה"
+
+#, fuzzy
+msgid "Change the display language, region and keyboard layout here."
+msgstr ""
+" לשנות שפת התצוגה,\n"
+"פורמטים אזוריים או סידור מקלדת."
 
 msgid "Change the search control and file options in "
 msgstr "שינוי בחירת הקבצים והבקרת החיפוש ב "
@@ -7845,14 +9653,31 @@ msgstr "שינוי בחירת הקבצים והבקרת החיפוש ב "
 msgid "Changes are written to "
 msgstr "שינויים נכתבים ל "
 
+msgid ""
+"Changing power, network, time, users, printing, Bluetooth or the NVIDIA "
+"driver"
+msgstr ""
+
 msgid "Changing the choice"
 msgstr "שינוי הבחירה"
 
 msgid "Changing the theme"
 msgstr "שינוי הנושא"
 
+#, fuzzy
+msgid "Characters"
+msgstr "תווים (GNOME)"
+
 msgid "Check again"
 msgstr "בדיקה שוב"
+
+msgid ""
+"Check drive health, format a stick, open an encrypted drive and write a disk "
+"image from the UFLinux desktop."
+msgstr ""
+
+msgid "Check for updates"
+msgstr ""
 
 msgid "Check GTK and compositor window buttons against the "
 msgstr "בדוק את כפתורי החלון של GTK ו-compositor לעומת ה "
@@ -7918,6 +9743,9 @@ msgstr ""
 "בחירת אילו בקרות שורת המשימות להציג וכיצד ניהול שולחנות עבודה וירטואליים "
 "מתבצע."
 
+msgid "Choose your account and enter your password to sign in."
+msgstr ""
+
 msgid ""
 "Choose your language and keyboard, then install UFlinux or try the desktop."
 msgstr ""
@@ -7925,6 +9753,10 @@ msgstr ""
 
 msgid "Choose your time zone using the map or search for a nearby city."
 msgstr "בחר את אזור הזמן שלך באמצעות המפה או חפש עיר קרובה."
+
+#, fuzzy
+msgid "Choosing where an app comes from"
+msgstr "מאיפה מגיע כל אסט"
 
 msgid "CI and publishing"
 msgstr "CI ופרסום"
@@ -7937,6 +9769,9 @@ msgstr ""
 
 msgid "Clamp"
 msgstr "קלאמפ"
+
+msgid "Clean up network shares left behind by a dead connection."
+msgstr ""
 
 msgid "clear them all at once,"
 msgstr "לנקות את כולם בבת אחת,"
@@ -8017,6 +9852,10 @@ msgstr "צבעים"
 # Matched against installed GNOME translation catalogs.
 msgid "Command"
 msgstr "פקודה"
+
+#, fuzzy
+msgid "Command line reference"
+msgstr "מתקין שורת פקודה"
 
 msgid "Command-line installer"
 msgstr "מתקין שורת פקודה"
@@ -8118,6 +9957,9 @@ msgstr "התחברות לשרת"
 msgid "Connect to Wi-Fi or Bluetooth"
 msgstr "התחבר ל-Wi-Fi או ל-Bluetooth"
 
+msgid "Connected, but nothing loads."
+msgstr ""
+
 msgid "ConnMan"
 msgstr "ConnMan"
 
@@ -8170,6 +10012,9 @@ msgstr ""
 msgid "ConnMan's SNTP client only"
 msgstr "רק לקוח SNTP של ConnMan"
 
+msgid "Console only"
+msgstr ""
+
 msgid "Contents"
 msgstr "תכנים"
 
@@ -8188,6 +10033,10 @@ msgstr "תורם"
 msgid "Control a running MPRIS-compatible player"
 msgstr "שליטה בנגן פעיל תואם MPRIS"
 
+#, fuzzy
+msgid "Controlling the desktop"
+msgstr "שליטה בתהליך השוכן"
+
 msgid "Controlling the resident process"
 msgstr "שליטה בתהליך השוכן"
 
@@ -8199,6 +10048,9 @@ msgstr ""
 "העתק או זז את הקבצים לחלון היעד. אם ההעברה נמשכת זמן מה,\n"
 "פתח את מד ההתקדמות בכותרת כדי להשהות, להמשיך או לבטל אותה."
 
+msgid "Copy symbols and emoji"
+msgstr ""
+
 msgid "Covers the ISOs"
 msgstr "מכסה את ה-ISOs"
 
@@ -8208,8 +10060,15 @@ msgstr "דרגת CPU"
 msgid "CPU vulnerability workarounds"
 msgstr "פתרונות עקיפים לפגיעויות CPU"
 
+#, fuzzy
+msgid "CPU vulnerability workarounds are off by default."
+msgstr "פתרונות עקיפים לפגיעויות CPU"
+
 msgid "Create Desktop Shortcut"
 msgstr "צור קיצור שולחן עבודה"
+
+msgid "Create Disk Image"
+msgstr ""
 
 msgid "Create your account"
 msgstr "צור את החשבון שלך"
@@ -8318,6 +10177,14 @@ msgstr ""
 "דארק אייבי מאת גארט לסאז'; תמונות \"צורות אינסופיות והסמליות\" מאת יעקב "
 "שטיינר —\n"
 
+msgid ""
+"Debug\n"
+"mode"
+msgstr ""
+
+msgid "Debug mode"
+msgstr ""
+
 msgid "Decides"
 msgstr "מחליט"
 
@@ -8341,6 +10208,9 @@ msgid ""
 msgstr ""
 "קישורי מקשים ברירת מחדל ב-UFLinux desktop, וכיצד מפותחים מקשי האודיו "
 "והבהירות."
+
+msgid "Delete home folder"
+msgstr ""
 
 msgid ""
 "Deleting the cache directory costs one round of downloads and loses nothing "
@@ -8414,6 +10284,10 @@ msgstr "בדיקות סיכום של המכשיר"
 
 msgid "Device disk images ("
 msgstr "תמונות דיסק של המכשיר ("
+
+#, fuzzy
+msgid "Device firmware versions are listed by "
+msgstr "תמונות מכשירים אינן מפורטות ב "
 
 msgid "device image"
 msgstr "תמונת מכשיר"
@@ -8501,8 +10375,23 @@ msgstr "Discover מציג תוכנה בולטת. הקטלוג תלוי במקו�
 msgid "Disk"
 msgstr "דיסק"
 
+#, fuzzy
+msgid "Disk Image Mounter"
+msgstr "פריסת הדיסק"
+
+msgid "Disk Image Writer"
+msgstr ""
+
 msgid "Disk layout"
 msgstr "פריסת הדיסק"
+
+#, fuzzy
+msgid "Disks"
+msgstr "דיסק"
+
+#, fuzzy
+msgid "Disks and storage"
+msgstr "דרייבים ושיתופי רשת"
 
 msgid "dismiss one notification with its close button,"
 msgstr "להסיר התראה אחת בלחצן הסגירה שלה,"
@@ -8512,6 +10401,9 @@ msgstr "סגור את התפריט"
 
 msgid "Display language"
 msgstr "שפת התצוגה"
+
+msgid "Display language and regional formats."
+msgstr ""
 
 msgid "Display manager"
 msgstr "מנהל התצוגה"
@@ -8540,6 +10432,9 @@ msgstr ""
 "בתוך 15 שניות, ומשחזר את המבנה הקודם במקרה של זמן סיום, אובדן מתקשר או אובדן "
 "פלט\n"
 ". ניתוק התצוגה הסופית נדחה."
+
+msgid "Display settings with the scale slider"
+msgstr ""
 
 msgid "Displays"
 msgstr "צגים"
@@ -8574,6 +10469,10 @@ msgstr ""
 msgid "Document Scanner"
 msgstr "Document Scanner"
 
+#, fuzzy
+msgid "Document Viewer"
+msgstr "Document Scanner"
+
 msgid "Documentation"
 msgstr "תיעוד"
 
@@ -8582,6 +10481,13 @@ msgstr "DOCUMENTATION"
 
 msgid "Documentation contributions"
 msgstr "תרומות לתיעוד"
+
+#, fuzzy
+msgid "Documents"
+msgstr "תיעוד"
+
+msgid "does"
+msgstr ""
 
 msgid "Does UFLinux use systemd?"
 msgstr "האם UFLinux משתמש ב-systemd?"
@@ -8632,6 +10538,18 @@ msgstr "דרייבים ושיתופי רשת"
 msgid "Dynamic"
 msgstr "מרחבי עבודה גמישים"
 
+msgid "e"
+msgstr ""
+
+msgid "Each card carries at most one badge, saying "
+msgstr ""
+
+msgid ""
+"Each entry boots the same kernel with a different set of arguments, so "
+"nothing is\n"
+"installed or configured by choosing one:"
+msgstr ""
+
 msgid ""
 "Each panel has a gear that opens its full Settings page. Short lists fit "
 "their\n"
@@ -8661,6 +10579,9 @@ msgstr "פרטי האתחול המוקדם הספציפיים ללוח זה"
 
 msgid "EC NIST P-384 key and SHA-384"
 msgstr "מפתח EC NIST P-384 ו-SHA-384"
+
+msgid "Edit Profile"
+msgstr ""
 
 msgid "Editing this site"
 msgstr "עריכת אתר זה"
@@ -8701,6 +10622,14 @@ msgstr ""
 "למצוא מדפסות רשת משותפות. שום דבר לא נגיש מבחוץ של הרשת המקומית שלכם, וכיבוי "
 "ההדפסה חזרה סוגר את הפתחה ועוצר את הסגן."
 
+msgid "Encrypted drives"
+msgstr ""
+
+# Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Encryption"
+msgstr "פעולה"
+
 msgid "End the process explicitly"
 msgstr "לסיים את התהליך באופן מפורש"
 
@@ -8723,6 +10652,9 @@ msgstr ""
 msgid "Enterprise Wi-Fi"
 msgstr "Wi-Fi תאגידי"
 
+msgid "Entry"
+msgstr ""
+
 msgid "Esc"
 msgstr "Esc"
 
@@ -8731,6 +10663,11 @@ msgstr "Escape"
 
 msgid "ESP"
 msgstr "ESP"
+
+msgid ""
+"Every application that comes with UFLinux, what each one is for, and how to "
+"add or remove programs."
+msgstr ""
 
 msgid "Every firmware class boots "
 msgstr "כל מחלקת קושחה מאתחלת "
@@ -8771,6 +10708,12 @@ msgid "Every knob lives in "
 msgstr "כל ידית חיה ב "
 
 msgid ""
+"Every one of these is a polkit action owned by the program that offers it, "
+"so a\n"
+"script cannot quietly do any of them without the same check."
+msgstr ""
+
+msgid ""
 "Every size scales with installed RAM and is clamped, so a 1 GiB board and a "
 "64 GiB machine\n"
 "both get something sensible:"
@@ -8782,17 +10725,36 @@ msgstr ""
 msgid "Every target runs the Settings workspace unit tests ("
 msgstr "כל מטרה מריצה את בדיקות היחידה של מרחב העבודה Settings ("
 
+msgid "Every UFLinux system names its repository in a single line:"
+msgstr ""
+
+#, fuzzy
+msgid "Everyday applications"
+msgstr " יישומים,"
+
+msgid ""
+"Everything a user changes is in the home folder, and removing the file "
+"resets that\n"
+"one thing to its default."
+msgstr ""
+
 msgid "Everything reachable by mouse is reachable by keyboard, and the\n"
 msgstr "כל מה שנגיש בעכבר נגיש גם במקלדת, ו\n"
 
 msgid "Everything that has a bootloader of its own uses "
 msgstr "כל מה שיש לו bootloader משלו משתמש "
 
+msgid "Everything the session knows about itself, as text."
+msgstr ""
+
 msgid "exact upstream bytes in the artwork lock"
 msgstr "בבייטים המקוריים בדיוק ב-lock של הארטוורק"
 
 msgid "except"
 msgstr "למעט"
+
+msgid "Expected: FlatPark publishes less metadata than Flathub. See "
+msgstr ""
 
 msgid "experimental"
 msgstr "ניסיוני"
@@ -8817,6 +10779,10 @@ msgstr "חקור את UFLinux תוכנה"
 
 msgid "Explore UFLinux Web Browser"
 msgstr "חקור את UFLinux דפדפן אינטרנט"
+
+#, fuzzy
+msgid "Extra files in "
+msgstr "פרטים ב "
 
 msgid "F2"
 msgstr "F2"
@@ -8844,6 +10810,10 @@ msgstr "המועדפים קבועים. אין מעקב אחר קבצים אחר�
 msgid "fetched and unpacked"
 msgstr "הושגו ופורקו"
 
+#, fuzzy
+msgid "File"
+msgstr "קבצים"
+
 msgid "File manager"
 msgstr "מנהל קבצים"
 
@@ -8859,11 +10829,30 @@ msgstr "קבצים"
 msgid "Files (UFLinux Files)"
 msgstr "קבצים (UFLinux קבצים)"
 
+msgid "Files can read the format but has not mounted it yet. Click "
+msgstr ""
+
+msgid "Files the packager did not want to overwrite"
+msgstr ""
+
+msgid "Files, Store and reports"
+msgstr ""
+
+msgid "Files' administrator mode"
+msgstr ""
+
 msgid "Filesystem"
 msgstr "מערכת קבצים"
 
 msgid "Filesystem under "
 msgstr "מערכת קבצים תחת "
+
+#, fuzzy
+msgid ""
+"Filter by repository, Alpine branch, architecture or maintainer, and tick "
+msgstr ""
+" מציין את\n"
+"המאגר, את היעדים שכל ארכיטקטורה יכולה להשתמש בהם, ואת ה "
 
 msgid "Final signed APKs and "
 msgstr "APKs מאומתים סופיים ו "
@@ -8879,6 +10868,13 @@ msgstr "מצא את שליטות הדפדפן"
 
 msgid "FIND YOUR WAY"
 msgstr "מצא את דרכך"
+
+#, fuzzy
+msgid "Find, install and update applications"
+msgstr "יישומים שהותקנו"
+
+msgid "Fingerprint"
+msgstr ""
 
 msgid "Finish setup"
 msgstr "השלמת ההגדרה"
@@ -8913,6 +10909,30 @@ msgstr "תוקן"
 msgid "Flathub"
 msgstr "Flathub"
 
+#, fuzzy
+msgid "Flatpak"
+msgstr "FlatPark"
+
+msgid "Flatpak applications installed for all users"
+msgstr ""
+
+msgid "Flatpak applications installed for you alone"
+msgstr ""
+
+msgid ""
+"Flatpak applications share their runtimes, so Store updates all of them in "
+"one\n"
+"transaction — the same "
+msgstr ""
+
+#, fuzzy
+msgid "Flatpak apps"
+msgstr ", עבור יישומי Flatpak."
+
+#, fuzzy
+msgid "Flatpak installs"
+msgstr "מתקין גרפי"
+
 msgid "FlatPark"
 msgstr "FlatPark"
 
@@ -8933,6 +10953,14 @@ msgstr "טיסת יציאה PSS"
 
 msgid "Folder actions"
 msgstr "פעולות תיקיות"
+
+#, fuzzy
+msgid "Folders, archives, drives and network shares"
+msgstr "דרייבים ושיתופי רשת"
+
+#, fuzzy
+msgid "Fonts"
+msgstr "גופנים (GNOME)"
 
 msgid "Footer links"
 msgstr "קישורים בתחתית"
@@ -8958,8 +10986,24 @@ msgstr ""
 "עבור סיבוב מפתח, בנה מחדש את החבילות מהמקור עם גרסאות חדשות. שמור תמונות "
 "ישנות מחוץ לרשת לשיקום."
 
+msgid "for all users of this computer"
+msgstr ""
+
+msgid ""
+"For an encrypted volume that used to open, check the keyboard layout: the\n"
+"passphrase is typed exactly as it looks."
+msgstr ""
+
+#, fuzzy
+msgid "For anything further, "
+msgstr "אין דרייבר מתאים"
+
 msgid "For contributors"
 msgstr "עבור תורמים"
+
+#, fuzzy
+msgid "For packages, see "
+msgstr " תת-חבילות "
 
 msgid ""
 "For the details of how the page is wired — the command-line tools it calls, "
@@ -8969,8 +11013,21 @@ msgstr ""
 "לפרטים על איך הדף הזה מחובר — כלי שורת הפקודה שהוא קורא, פעולת ה־polkit "
 "שמאחורי כל פעולה, ותצוגת הסורק שהוא מנהל — ראו\n"
 
+#, fuzzy
+msgid "Force a second window."
+msgstr ""
+"\n"
+"משחזר חלון שנשבר."
+
 msgid "Forget"
 msgstr "שכחה"
+
+msgid "Format Disk"
+msgstr ""
+
+#, fuzzy
+msgid "Format Partition"
+msgstr "חלוקה"
 
 msgid ""
 "Format, folder, clipboard, flash, cursor capture, delay, recording target, "
@@ -8980,6 +11037,17 @@ msgstr ""
 "פורמט, תיקייה, לשונית ההעתקה, פלאש, תפיסת עכבר, עיכוב, יעד ההקלטה, הגדרה "
 "מוקדמת של איכות,\n"
 "מקור אודיו וקצב פריימים – כולם מוגדרים ב\n"
+
+msgid "Formatting a drive or changing partitions"
+msgstr ""
+
+msgid ""
+"Formatting a drive, or anything that changes a partition table, asks for "
+"your\n"
+"password first. The same rules protect the system partition, so a mistake "
+"in\n"
+"Files cannot make the machine unbootable."
+msgstr ""
 
 msgid "Formula"
 msgstr "נוסחה"
@@ -8996,11 +11064,18 @@ msgstr "Fragments"
 msgid "Frequently asked questions"
 msgstr "שאלות נפוצות"
 
+msgid "From a script, the store answers to "
+msgstr ""
+
 msgid "From a terminal, "
 msgstr "מטרמינל, "
 
 msgid "From a terminal, without the GUI:"
 msgstr "מטרמינל, ללא GUI:"
+
+#, fuzzy
+msgid "From the project"
+msgstr " והפרויקט\n"
 
 msgid "From your first boot to your own build."
 msgstr "מההפעלה הראשונה שלך ועד לבנייה שלך."
@@ -9022,6 +11097,17 @@ msgstr ""
 "ריצות מטריצה מלאה בודקות התקנה סדרתיית והפעלה מחדש. aarch64 ו-ppc64le "
 "משתמשים ב-XFS. riscv64 משתמש ב-XFS ובוחן את תפריט ה-UEFI GRUB."
 
+msgid "G"
+msgstr ""
+
+#, fuzzy
+msgid "Games"
+msgstr " שמות "
+
+#, fuzzy
+msgid "Gaming"
+msgstr "קריאה"
+
 msgid "Generic ISO"
 msgstr "ISO כללי"
 
@@ -9042,6 +11128,22 @@ msgstr ""
 
 msgid "Get the ISO for your machine and its "
 msgstr "הורד את ה-ISO עבור המחשב שלך ואת "
+
+#, fuzzy
+msgid "Getting help"
+msgstr "ברירת המחדל של GSettings"
+
+#, fuzzy
+msgid "Getting into the repository"
+msgstr " רשומה המצביעה על מאגר ה\n"
+
+#, fuzzy
+msgid "Getting more applications"
+msgstr "הגדרות → יישומים ברירת מחדל"
+
+#, fuzzy
+msgid "Getting software"
+msgstr "בחר תוכנה"
 
 msgid ""
 "GitHub schedules eleven independent package jobs for x86_64 and ten for each "
@@ -9094,14 +11196,14 @@ msgstr "GPL-3.0-only"
 msgid "gpu-screen-recorder"
 msgstr "gpu-screen-recorder"
 
+msgid "gpu-unlock"
+msgstr ""
+
 msgid "Graphical installer"
 msgstr "מתקין גרפי"
 
 msgid "Graphics"
 msgstr "גרפיקה"
-
-msgid "Greeter"
-msgstr "מברך"
 
 msgid "Group"
 msgstr "קבוצה"
@@ -9135,8 +11237,9 @@ msgstr "GTK3 ו-GTK4"
 msgid "GTK3 and GTK4 read XDG "
 msgstr "GTK3 ו-GTK4 קוראים XDG "
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.\n"
+"GTK3, GTK4 and Mako select the architecture's default icon theme.\n"
 "The desktop shell takes its application icons from the configured GTK icon "
 "theme."
 msgstr ""
@@ -9144,9 +11247,9 @@ msgstr ""
 "הארכיטקטורה.\n"
 "שלדת שולחן העבודה לוקחת את סמלי היישומים שלה מנושא הסמלים של GTK שהוגדר."
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the packaged theme for the "
-"architecture.\n"
+"GTK3, GTK4 and Mako select the packaged theme for the architecture.\n"
 "Adwaita supplies fallback icons, and personal preferences override defaults. "
 "The pointer uses the\n"
 "Adwaita dark scheme of the "
@@ -9173,6 +11276,9 @@ msgstr ""
 msgid "H.264 is for native clients such as mstsc, FreeRDP and Remmina. "
 msgstr "H.264 מיועד ללקוחות ילידיים כגון mstsc, FreeRDP ו-Remmina. "
 
+msgid "Hands over to the firmware's own setup screen. Modern PCs only."
+msgstr ""
+
 msgid "hardinfo2"
 msgstr "hardinfo2"
 
@@ -9196,6 +11302,9 @@ msgstr ""
 "Q6A\n"
 " — מאגר הלכידה מיושר ל-128 × 32 לפני שהוא מגיע לקודק, וזה\n"
 "מה שהמכשיר הזה דורש ומה ששומר על קצוות ההקלטה נקיים בכל רזולוציה."
+
+msgid "Hardware inventory, live sensors, and an export for support"
+msgstr ""
 
 msgid ""
 "Hardware support, available apps, and installer options vary by image. See\n"
@@ -9229,6 +11338,9 @@ msgstr ""
 "מורידה ארטיפקטים של קומפילציה ישירות כדי להימנע מהעלאה והורדה נוספות של "
 "הארכיונים המשולבים\n"
 "."
+
+msgid "Hide user accounts on the sign-in screen"
+msgstr ""
 
 msgid "Historical artifacts"
 msgstr "חפצים היסטוריים"
@@ -9264,6 +11376,14 @@ msgstr ""
 msgid "Hover over a tile to preview where the window will snap."
 msgstr "העבר את הסמן מעל אריח כדי לקבל תצוגה מקדימה של המקום שבו החלון יינעל."
 
+msgid ""
+"How a program becomes an application on UFLinux — the recipe, the pin, the "
+"metadata that makes it appear, and how it reaches a user's Store."
+msgstr ""
+
+msgid "How do I know a drive is about to fail?"
+msgstr ""
+
 msgid "How do I report a problem?"
 msgstr "איך אני מדווח על בעיה?"
 
@@ -9274,6 +11394,10 @@ msgid "How it differs from plain Alpine"
 msgstr "במה הוא שונה מ-Alpine רגיל"
 
 msgid "How it is built"
+msgstr "איך הוא נבנה"
+
+#, fuzzy
+msgid "How it is compiled"
 msgstr "איך הוא נבנה"
 
 msgid "How it is put together"
@@ -9288,6 +11412,9 @@ msgstr "איך הוא קורא את כל המערכת"
 msgid "How it works"
 msgstr "איך זה עובד"
 
+msgid "How long a copy may be cached"
+msgstr ""
+
 msgid "How much memory do I need?"
 msgstr "כמה זיכרון אני צריך?"
 
@@ -9296,6 +11423,9 @@ msgstr "איך התוכנה בוחר מקור"
 
 msgid "How solid is this?"
 msgstr "עד כמה זה אמין?"
+
+msgid "How the server answers"
+msgstr ""
 
 msgid "how the swapfile is created"
 msgstr "איך נוצר swapfile"
@@ -9313,6 +11443,11 @@ msgid ""
 "sending a package change."
 msgstr ""
 "כיצד להשתתף ב-UFLinux, החל מדיווח על בעיות במסמכים ועד שליחת שינוי חבילה."
+
+msgid ""
+"How UFLinux handles the root account, passwords, polkit prompts, network "
+"exposure and the choices a desktop makes for privacy."
+msgstr ""
 
 msgid ""
 "How UFLinux images are built locally, the build stages, and what lands in "
@@ -9362,6 +11497,9 @@ msgstr "אייקונים"
 msgid "Id"
 msgstr "איד"
 
+msgid "If a drive stops answering"
+msgstr ""
+
 msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it "
 "unmodified and\n"
@@ -9397,6 +11535,15 @@ msgstr ""
 msgid "If the desktop does not appear"
 msgstr "אם שולחן העבודה לא מופיע"
 
+msgid ""
+"If the desktop now starts, the old folder holds the setting that broke it."
+msgstr ""
+
+msgid ""
+"If things are right now, the setting that caused it is in the folder you "
+"moved.\n"
+msgstr ""
+
 msgid "If you are the owner, go straight to the language selection below."
 msgstr "אם אתה הבעלים, עבור ישר לבחירת השפה שלמטה."
 
@@ -9411,6 +11558,13 @@ msgstr ""
 
 msgid "Image compatibility"
 msgstr "תאימות תמונה"
+
+#, fuzzy
+msgid "Image Viewer"
+msgstr " צפייה בתמונות ו "
+
+msgid "Images are not served from the package repository. They come from\n"
+msgstr ""
 
 msgid "Images are published with Zstandard level 12 compression. See\n"
 msgstr "התמונות מפורסמות עם דחיסה ב-Zstandard רמה 12. ראו\n"
@@ -9436,6 +11590,10 @@ msgstr ""
 msgid "In "
 msgstr "ב- "
 
+#, fuzzy
+msgid "In a terminal, prefix the command with "
+msgstr " טרמינל, נפתח עם "
+
 msgid "In Files, select local files and choose "
 msgstr "בקבצים, בחר קבצים מקומיים ובחר "
 
@@ -9448,11 +11606,27 @@ msgstr ""
 "הווירטואלית\n"
 "על מסך נעול, ולכן Lock אינו זמין דרך RDP."
 
+msgid ""
+"In the desktop, an action that needs privilege asks for the same password "
+"through\n"
+"polkit. Nothing runs as root permanently on your behalf: a helper starts, "
+"does the\n"
+"one job, and exits."
+msgstr ""
+
 msgid "In the installer, use the network button or choose "
 msgstr "במתקין, השתמש בכפתור הרשת או בחר "
 
+msgid "In your home folder, under "
+msgstr ""
+
 msgid "Inactivity"
 msgstr "אי פעילות"
+
+msgid ""
+"Include\n"
+"older versions"
+msgstr ""
 
 msgid "Include a PReP boot partition."
 msgstr "כלול PReP מחיצת אתחול."
@@ -9511,6 +11685,10 @@ msgstr "התקנה"
 msgid "Installation defaults"
 msgstr "הגדרות ברירת המחדל להתקנה"
 
+#, fuzzy
+msgid "Installation images"
+msgstr "התקנה"
+
 msgid "installed"
 msgstr "מותקן"
 
@@ -9539,8 +11717,29 @@ msgstr "התקנת RAM"
 msgid "Installed XFS roots have "
 msgstr "התקנת שורשי XFS יש "
 
+#, fuzzy
+msgid "Installing"
+msgstr "התקנה"
+
+msgid "Installing a package that is not signed by a key you trust"
+msgstr ""
+
+msgid ""
+"Installing a server package, of course. There is no firewall enabled by "
+"default,\n"
+"because there is nothing behind it to protect; if you install a listening "
+"service,\n"
+"add the filtering you want with it."
+msgstr ""
+
 msgid "Installing and updating software"
 msgstr "התקנה ועדכון של תוכנה"
+
+msgid "Installing for everyone or just for you"
+msgstr ""
+
+msgid "Installing or removing an application from an official source"
+msgstr ""
 
 msgid ""
 "Installs the custom packages through apk, tests a headless desktop and "
@@ -9565,6 +11764,10 @@ msgstr "האם Bluetooth נתמך?"
 
 msgid "Is GNOME or KDE required?"
 msgstr "האם נדרש GNOME או KDE?"
+
+#, fuzzy
+msgid "Is there a firewall?"
+msgstr "האם יש VPN?"
 
 msgid "Is there a VPN?"
 msgstr "האם יש VPN?"
@@ -9606,8 +11809,22 @@ msgstr ""
 msgid "issue tracker of the documentation repo"
 msgstr "מעקב בעיות של רפו התיעוד"
 
+msgid "It builds and runs on all four architectures, or explains why not."
+msgstr ""
+
 msgid "It is disabled by default."
 msgstr "הוא מושבת באופן ברירת מחדל."
+
+msgid ""
+"It may only exist as a Flatpak, or as a package Store hides because it is a "
+"system tool. Turn on "
+msgstr ""
+
+msgid ""
+"It takes the target disk, the account to create, a hostname and any number "
+"of\n"
+"optional suites, and it refuses to touch a disk you have not named.\n"
+msgstr ""
 
 msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
 msgstr "הוא משתמש ב-XFS, הברירת המחדל להתקנות ISO על x86_64 ו-aarch64."
@@ -9642,11 +11859,20 @@ msgstr ""
 "ושרת\n"
 ". שמרו על כללי D-Bus של החבילה: קבוצה "
 
+msgid "Its runtime dependencies are the tools its features actually use."
+msgstr ""
+
 msgid "iwd"
 msgstr "iwd"
 
 msgid "Keep the Alpine branch on a currently supported release with "
 msgstr "שמרו על ענף Alpine בגרסה נתמכת כיום עם "
+
+msgid "Keeping Flatpaks up to date"
+msgstr ""
+
+msgid "Keeping it current"
+msgstr ""
 
 msgid ""
 "Keeping the Alpine base current, upgrading pinned inputs, signing keys and "
@@ -9654,14 +11880,27 @@ msgid ""
 msgstr ""
 "שמירה על בסיס Alpine עדכני, שדרוג קלטים מנוערים, חתימת מפתחות וסיבוב מפתחות."
 
+msgid "Keeping the machine honest"
+msgstr ""
+
 msgid "Kernel"
 msgstr "קרן"
 
 msgid "Kernel and system tuning"
 msgstr "כיוונון קרנל ומערכת"
 
+#, fuzzy
+msgid "Kernel arguments it adds"
+msgstr "גרעינים מובנים ב\n"
+
 msgid "kernel is not one of these origins."
 msgstr "הקרנל אינו אחד ממקורות אלה."
+
+msgid ""
+"Kernel modules are signed by a UFLinux key, so a module that did not come "
+"from a\n"
+"UFLinux package is not loaded without a policy change. See\n"
+msgstr ""
 
 msgid "Kernel names are UFLinux "
 msgstr "שמות קרנל הם UFLinux "
@@ -9690,6 +11929,10 @@ msgstr "מקשים"
 msgid "Language & Region"
 msgstr "שפה ואזור"
 
+#, fuzzy
+msgid "Language & Region settings with the display language selected"
+msgstr "UFlinux הגדרה המציגה את בורר שפת המסך"
+
 msgid "Language, keyboard and time"
 msgstr "שפה, מקלדת וזמן"
 
@@ -9712,6 +11955,9 @@ msgstr ""
 
 msgid "Layer"
 msgstr "שכבה"
+
+msgid "Layout, rotation and scale of each display."
+msgstr ""
 
 msgid "Leaf logo"
 msgstr "לוגו Leaf"
@@ -9753,6 +11999,10 @@ msgstr ""
 "אתחול בזמן אמת, התקנה ואתחול מחדש לאחר התקנה בכל הריצה מוגדרת. BIOS גם מתרגל "
 "Wi-Fi באמצעות hwsim."
 
+#, fuzzy
+msgid "Live CPU, memory, disk, network and process activity"
+msgstr "צפו בפעילות חייה של מעבד, זיכרון, דיסק, רשת ותהליכים ב־Mission Center."
+
 msgid "live image"
 msgstr "דמות חיה"
 
@@ -9774,6 +12024,10 @@ msgstr "התחברות סדרתית לייב"
 msgid "Live session credentials"
 msgstr "פרטי אימות של מפגש לייב"
 
+#, fuzzy
+msgid "Local audio"
+msgstr "מיקום"
+
 msgid "locale implementation notes"
 msgstr "הערות ליישום locale"
 
@@ -9785,6 +12039,10 @@ msgstr "נעילה"
 
 msgid "Lock the screen"
 msgstr "נעילת המסך"
+
+#, fuzzy
+msgid "Locked"
+msgstr "נעילה"
 
 msgid "locked root"
 msgstr "root נעול"
@@ -9801,11 +12059,21 @@ msgstr "יציאה, אתחול מחדש וכיבוי מבקשים אישור ע�
 msgid "Logging in and locking"
 msgstr "כניסה ונעילה"
 
+msgid "Logical Volumes"
+msgstr ""
+
 msgid "login screen"
 msgstr "מסך הכניסה"
 
+#, fuzzy
+msgid "Look at the drive in "
+msgstr "בחר כונן ב "
+
 msgid "Loupe"
 msgstr "Loupe"
+
+msgid "Low space"
+msgstr ""
 
 msgid "LVM"
 msgstr "LVM"
@@ -9818,6 +12086,10 @@ msgstr "מ"
 
 msgid "Machines and boards"
 msgstr "מכונות ולוחות"
+
+#, fuzzy
+msgid "Mail, with a "
+msgstr ", כל אחד עם "
 
 msgid "Main navigation"
 msgstr "ניווט ראשי"
@@ -9847,6 +12119,9 @@ msgstr ""
 msgid "Make default"
 msgstr "הגדרה כברירת מחדל"
 
+msgid "Making it look right"
+msgstr ""
+
 msgid "Mako"
 msgstr "Mako"
 
@@ -9861,6 +12136,13 @@ msgstr "ניהול → העדפות"
 
 msgid "Manage → Repositories"
 msgstr "ניהול → מאגרי קוד"
+
+msgid "Manage → Sign-in background"
+msgstr ""
+
+#, fuzzy
+msgid "Manage → Sign-in screen"
+msgstr "ניהול → העדפות"
 
 msgid "Manage → Updates"
 msgstr "ניהול → עדכונים"
@@ -9923,6 +12205,14 @@ msgstr ""
 "סטטיסטיקה על כל המערכת. המסייע רץ עם הגישה הדרושה למדוד כל תהליך, בעוד החלון "
 "נשאר יישום רגיל. לכן הגרפים מכסים את כל המחשב בלי להריץ את כל הממשק כמנהל."
 
+msgid ""
+"Mission Center lists CPU, memory and disk activity and lets you end a "
+"process."
+msgstr ""
+
+msgid "Mission Center showing CPU graphs with process and memory details"
+msgstr ""
+
 msgid "Models"
 msgstr "מודלים"
 
@@ -9961,12 +12251,19 @@ msgstr "רוב מכונות השולחן רוצות את "
 msgid "Motion"
 msgstr "תנועה"
 
+#, fuzzy
+msgid "Mount"
+msgstr "להתקין ב- "
+
 msgid "Mount at "
 msgstr "להתקין ב- "
 
 msgid ""
 "Mount two distinct, writable, empty XFS thin volumes from the same pool at\n"
 msgstr "הצמד שני כרכי XFS דקים נפרדים, ניתנים לכתיבה וריקים מאותו בריכה ב-\n"
+
+msgid "Mounting your own USB stick or card"
+msgstr ""
 
 msgid "Move the window to an adjacent display"
 msgstr "העבר את החלון למסך סמוך"
@@ -9980,12 +12277,25 @@ msgstr "מעבר מ-labwc ל-Pila"
 msgid "Multiple monitors"
 msgstr "מסכים מרובים"
 
+msgid "Music"
+msgstr ""
+
+msgid "Music Player"
+msgstr ""
+
 # Matched against installed GNOME translation catalogs.
 msgid "Mute"
 msgstr "השתקה"
 
+#, fuzzy
+msgid "My Account"
+msgstr " חשבון;"
+
 msgid "n"
 msgstr "נ"
+
+msgid "Names in your language"
+msgstr ""
 
 msgid "Naming"
 msgstr "קריאה"
@@ -10040,6 +12350,9 @@ msgstr ""
 "נווט בתיקיות, השתמש בכרטיסיות ובחלונות מפוצלים, וחבר כוננים ושיתופי רשת "
 "ב-UFLinux Files."
 
+msgid "needs a reboot afterwards"
+msgstr ""
+
 msgid "Neither. The session is Pila, the "
 msgstr "לא אחד ולא השני. המפגש הוא Pila, ה "
 
@@ -10048,6 +12361,9 @@ msgstr "רשת"
 
 msgid "Network setup with example Wi-Fi and the option to continue offline"
 msgstr "הגדרת רשת עם דוגמה ל-Wi-Fi והאפשרות להמשיך במצב לא מקוון"
+
+msgid "Network, Bluetooth, sound, power, displays, users and the desktop"
+msgstr ""
 
 msgid "Networking"
 msgstr "רשתות"
@@ -10088,11 +12404,22 @@ msgstr "פריסה חדשה"
 msgid "New Shortcut…"
 msgstr "דרך מהירה חדשה…"
 
+#, fuzzy
+msgid "NIST P-384, SHA-384"
+msgstr "מפתח EC NIST P-384 ו-SHA-384"
+
 msgid "No artificial delay is added to a normal boot either way."
 msgstr "בשום מקרה לא מוסיפים עיכוב מלאכותי לאתחול רגיל."
 
 msgid "no automatic filesystem snapshots"
 msgstr "אין צילומי מסך אוטומטיים של מערכת הקבצים"
+
+msgid ""
+"No firewall is enabled, because the desktop installs no listening services "
+"for one to\n"
+"protect. What that means for a machine on a shared network, and what changes "
+"it, is in\n"
+msgstr ""
 
 msgid "No global "
 msgstr "אין גלובלי "
@@ -10109,6 +12436,14 @@ msgstr "לא נמצאו שפות."
 
 msgid "no matching driver"
 msgstr "אין דרייבר מתאים"
+
+msgid ""
+"No sound usually means the wrong output is selected, not that audio is "
+"broken. Open\n"
+msgstr ""
+
+msgid "No tool on this machine can read that format."
+msgstr ""
 
 msgid ""
 "No. It is OpenRC, as Alpine is. Boot services run in parallel where "
@@ -10129,6 +12464,9 @@ msgstr ""
 msgid "Non-native architectures need QEMU user emulation and "
 msgstr "ארכיטקטורות לא-ילידיות זקוקות לאמולציית משתמש של QEMU ו "
 
+msgid "None"
+msgstr ""
+
 msgid ""
 "None of this is a fork of Alpine. UFLinux builds a set of custom packages on "
 "top of a\n"
@@ -10144,6 +12482,9 @@ msgstr "אין, מחיצת האתחול של GRUB BIOS"
 msgid "not"
 msgstr "לא"
 
+msgid "Not mounted"
+msgstr ""
+
 msgid "Not supported. UEFI images boot with Secure Boot "
 msgstr "אינו נתמך. UEFI תמונות מתחילות עם Secure Boot "
 
@@ -10155,6 +12496,15 @@ msgstr "הערות"
 
 msgid "Notes for Pi users"
 msgstr "הערות למשתמשי Pi"
+
+msgid "Nothing after the firmware logo."
+msgstr ""
+
+msgid "Nothing happens when I press Print Screen."
+msgstr ""
+
+msgid "Nothing in your own session; the first system change asks."
+msgstr ""
 
 msgid ""
 "Nothing is read from a board table. The service looks at the machine it is "
@@ -10175,6 +12525,12 @@ msgstr ""
 "שהורדו נשמרים כפי שהגיעו, והקאשים מוקמים מחדש מהם\n"
 "באופן לא מקוון אם תבקש."
 
+#, fuzzy
+msgid "Nothing."
+msgstr ""
+"אל תעשה\n"
+"דבר"
+
 msgid "notification centre"
 msgstr "מרכז ההתראות"
 
@@ -10189,6 +12545,9 @@ msgstr "Nura, חלוקת postmarketOS, משמשת כעת "
 
 msgid "NVIDIA Graphics"
 msgstr "NVIDIA גרפיקה"
+
+msgid "NVIDIA machines and gpu-unlock"
+msgstr ""
 
 msgid "NVIDIA-enabled x86_64 installations"
 msgstr "התקנות NVIDIA-מאופשרות x86_64"
@@ -10225,6 +12584,10 @@ msgstr ""
 
 msgid "On a "
 msgstr "על "
+
+#, fuzzy
+msgid "On a machine that runs the NVIDIA driver, "
+msgstr "), והתקנה או הסרה של דרייבר NVIDIA ("
 
 msgid "On an Ubuntu 26.04 build host, install "
 msgstr "על מארח בנייה של Ubuntu 26.04, התקן "
@@ -10271,6 +12634,10 @@ msgstr ""
 "במערכות עם מסך שניתן להשתמש בו, Plymouth ממקם את UFLinux הספינר ו\n"
 " הלוגוטייפ מתחת ללוגו של הקושחה כאשר ACPI "
 
+#, fuzzy
+msgid "On the "
+msgstr "פתח את "
+
 msgid "On the live image, the desktop logs in automatically as "
 msgstr "בתמונה החיה, שולחן העבודה מתחבר אוטומטית כ- "
 
@@ -10312,8 +12679,18 @@ msgstr ""
 msgid "One disk, both firmware classes"
 msgstr "דיסק אחד, שתי מחלקות הקושחה"
 
+msgid "One line, two publishers"
+msgstr ""
+
+msgid "One package, addressed by its own checksum."
+msgstr ""
+
 msgid "One sidecar per image"
 msgstr "סיידקאר אחד לכל תמונה"
+
+#, fuzzy
+msgid "One source did not answer."
+msgstr "כאשר רפוזיטורי לא עונה"
 
 msgid "only"
 msgstr "רק"
@@ -10334,6 +12711,9 @@ msgstr ""
 "לעבוד\n"
 "עם swap מדוחס ו- "
 
+msgid "Only me"
+msgstr ""
+
 msgid ""
 "Only one screen can control setup at a time. To switch screens, return to\n"
 msgstr "רק מסך אחד יכול לשלוט בהגדרות בכל פעם. כדי להחליף מסכים, חזור ל\n"
@@ -10344,12 +12724,19 @@ msgstr "רק PowerPC משתמש בליבה הכללית של Alpine."
 msgid "Open "
 msgstr "פתוח "
 
+#, fuzzy
+msgid "Open a "
+msgstr "פתוח "
+
 msgid ""
 "Open a destination folder and a source folder in two tabs. Right-click the\n"
 "second tab and choose "
 msgstr ""
 "פתח תיקיית יעד ותיקיית מקור בשני לשוניות. לחץ לחיצה ימנית על ה\n"
 "לשונית השנייה ובחר "
+
+msgid "Open a folder in Files, or a new tab in a running window."
+msgstr ""
 
 msgid ""
 "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, "
@@ -10386,8 +12773,15 @@ msgstr "פתיחת סורק מסמכים"
 msgid "Open Live Shell"
 msgstr "פתיחת שורת פקודות חיה"
 
+#, fuzzy
+msgid "Open one application's page."
+msgstr "פתח וצור סימניות ליישומים"
+
 msgid "Open taskbar Search"
 msgstr "פתיחת סרגל המשימות"
+
+msgid "Open that page and press its install button."
+msgstr ""
 
 msgid "Open the "
 msgstr "פתח את "
@@ -10395,11 +12789,17 @@ msgstr "פתח את "
 msgid "Open the app page. If it has more than one offer, use "
 msgstr "פתח את דף האפליקציה. אם יש לו יותר מהצעה אחת, השתמש ב- "
 
+msgid "Open the clock to see the calendar and everything you have missed."
+msgstr ""
+
 msgid "Open the overlay and select recording mode."
 msgstr "פתח את האוברליי ובחר את מצב ההקלטה."
 
 msgid "Open the Start menu"
 msgstr "פתח את תפריט ההתחלה"
+
+msgid "Open, create and extract archives"
+msgstr ""
 
 msgid "Opening a terminal"
 msgstr "פתיחת מסוף"
@@ -10486,6 +12886,11 @@ msgid "out of process"
 msgstr "מחוץ לתהליך"
 
 # Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Output"
+msgstr "ערוצי פלט"
+
+# Matched against installed GNOME translation catalogs.
 msgid "Outputs"
 msgstr "ערוצי פלט"
 
@@ -10523,11 +12928,29 @@ msgstr "קטלוג החבילות"
 msgid "Package repository"
 msgstr "מאגר חבילות"
 
+#, fuzzy
+msgid "packaged"
+msgstr "חבילה"
+
+#, fuzzy
+msgid "Packaged applications live in the "
+msgstr ""
+"\n"
+"חבילה ומופעל ב- "
+
 msgid "Packaged desktop defaults"
 msgstr "הגדרות ברירת המחדל של שולחן העבודה הארוזות"
 
+#, fuzzy
+msgid "packages"
+msgstr "חבילות"
+
 msgid "Packages"
 msgstr "חבילות"
+
+#, fuzzy
+msgid "Packages and repositories"
+msgstr "מאגר חבילות"
 
 msgid "Packages catalog"
 msgstr "קטלוג חבילות"
@@ -10570,11 +12993,28 @@ msgstr "חלק מהדף הזה אינו זמין עדיין בשפתך ומוצ�
 msgid "Partition"
 msgstr "חלוקה"
 
+msgid "Partitions, file systems, encryption, health checks and disk images"
+msgstr ""
+
+msgid ""
+"Passwords you type into the desktop are kept where a desktop should keep "
+"them:\n"
+"Email uses the system keyring, and Files keeps network-share credentials in\n"
+msgstr ""
+
 msgid "patched ConnMan: runtime, OpenRC, dev, docs, debug (seven)"
 msgstr "ConnMan מתוקן: runtime, OpenRC, dev, docs, debug (שבעה)"
 
 msgid "patched recorder: runtime, dev, docs, debug (four)"
 msgstr "מקליט מתוקן: runtime, dev, docs, debug (ארבעה)"
+
+msgid ""
+"Patches are downstream changes that upstream does not have yet, kept as a "
+"series\n"
+"rather than a fork. Each one carries a comment saying what it does and why "
+"UFLinux\n"
+"wants it, and the goal is always to send it upstream and delete the file."
+msgstr ""
 
 msgid "Path"
 msgstr "נתיב"
@@ -10639,6 +13079,13 @@ msgstr ""
 "מעברי סוללה\n"
 " והשהיה/המשך דורשים בדיקות חומרה נפרדות — ראו\n"
 
+#, fuzzy
+msgid "Pictures"
+msgstr "ארכיטקטורה"
+
+msgid "Pictures, with rotation and zoom"
+msgstr ""
+
 msgid "Pictures/Screenshots"
 msgstr "Pictures/Screenshots"
 
@@ -10668,6 +13115,12 @@ msgstr ""
 "Pila תומך בפלט SDR.\n"
 "מסכי מגע וטאבלטים לציור אינם נתמכים בגרסה זו."
 
+msgid "Pinned applications and the panel's position."
+msgstr ""
+
+msgid "Pins are re-checked once a day by a script per package: "
+msgstr ""
+
 msgid "PipeWire and WirePlumber, with "
 msgstr "PipeWire ו-WirePlumber, עם "
 
@@ -10686,8 +13139,15 @@ msgstr "pipewire-pulse"
 msgid "pkgs.uflinux.org"
 msgstr "pkgs.uflinux.org"
 
+msgid "Plain text and source files"
+msgstr ""
+
 msgid "Playback controls"
 msgstr "בקרות השמעה"
+
+#, fuzzy
+msgid "Plugging something in"
+msgstr "כאשר משהו נכשל"
 
 msgid "Pointer"
 msgstr "המצביע"
@@ -10709,6 +13169,10 @@ msgstr "פעולות חשמל"
 
 msgid "Power management"
 msgstr "ניהול חשמל"
+
+#, fuzzy
+msgid "power profile"
+msgstr "), פרופיל החשמל ("
 
 msgid "Power profile drop-ins"
 msgstr "תוספי פרופיל חשמל"
@@ -10737,8 +13201,26 @@ msgstr "לחץ "
 msgid "Press Print Screen to choose the part of the desktop to capture."
 msgstr "לחץ על Print Screen כדי לבחור את החלק של שולחן העבודה שיש ללכוד."
 
+#, fuzzy
+msgid "Preview and install fonts"
+msgstr "מצאו והתקינו אפליקציה"
+
 msgid "Previous gzip/XZ image"
 msgstr "תמונת gzip/XZ קודמת"
+
+#, fuzzy
+msgid ""
+"Print\n"
+"Screen"
+msgstr "Print Screen"
+
+#, fuzzy
+msgid "Print "
+msgstr "הדפסה"
+
+#, fuzzy
+msgid "Print Preview"
+msgstr "Print Screen"
 
 msgid "Print Screen"
 msgstr "Print Screen"
@@ -10761,6 +13243,9 @@ msgstr "הדפסה וסריקה מותקנות בכל מערכת UFLinux אבל 
 msgid "Printing and scanning ship "
 msgstr "הדפסה וסריקה שולחות "
 
+msgid "Printing shows no printers."
+msgstr ""
+
 msgid "Privacy and video playback"
 msgstr "פרטיות והפעלת וידאו"
 
@@ -10776,11 +13261,27 @@ msgstr "בעיה"
 msgid "Process"
 msgstr "תהליך"
 
+#, fuzzy
+msgid "Process Viewer"
+msgstr "תהליכים"
+
 msgid "Processes"
 msgstr "תהליכים"
 
+#, fuzzy
+msgid "Processes in a terminal"
+msgstr "פתיחת מסוף"
+
 msgid "Processor"
 msgstr "מעבד"
+
+#, fuzzy
+msgid "Project"
+msgstr "שליפה"
+
+#, fuzzy
+msgid "Prompt"
+msgstr " פרומפטים"
 
 msgid "Provenance control"
 msgstr "בקרת מוצא"
@@ -10802,6 +13303,9 @@ msgstr ""
 "עבור כל חמש משימות הפרמוור. בדקו את תוצאות זרימת העבודה ואת הדוחות המצורפים "
 "לגבי התוצאה\n"
 "של בילד מסוים."
+
+msgid "published by its upstream"
+msgstr ""
 
 msgid "Pull requests, pushes to "
 msgstr "בקשות פול, פושים ל "
@@ -10843,6 +13347,17 @@ msgstr "יציאה"
 msgid "R"
 msgstr "R"
 
+msgid "Radio state and paired devices. The other verbs drive pairing."
+msgstr ""
+
+#, fuzzy
+msgid "Radios and the whole stack."
+msgstr "איך הוא קורא את כל המערכת"
+
+msgid ""
+"Raise the scale to make text and icons larger on a high-resolution display."
+msgstr ""
+
 msgid "RAM / 2"
 msgstr "RAM / 2"
 
@@ -10867,11 +13382,41 @@ msgstr ""
 "לפני פרסום מערך רשת משונה. הדסקטופ קובע את המהדורה שנבדקה, כך ש\n"
 "חבילה רשמית לא קשורה לא תוכל להסיר את התיקון בשקט."
 
+msgid "Read "
+msgstr ""
+
+#, fuzzy
+msgid "Read a PDF, with a "
+msgstr ", כל אחד עם "
+
 msgid "Read and send mail with the Email application on UFLinux."
 msgstr "קריאה ושליחה של דוא\"ל ביישום הדוא\"ל ב־UFLinux."
 
+#, fuzzy
+msgid "Read one JSON request on standard input and run it."
+msgstr ""
+" קורא את בקשתו מקלט סטנדרטי\n"
+"; "
+
+msgid ""
+"Read the two versions side by side, keep what you need, then delete the\n"
+msgstr ""
+
+msgid "Read what the machine has to say."
+msgstr ""
+
+#, fuzzy
+msgid "Read-only"
+msgstr "רק"
+
 msgid "Reading notifications later"
 msgstr "קריאת התראות מאוחר יותר"
+
+msgid ""
+"Reading the index needs a package manager that understands its compression. "
+"That\n"
+"is the capability "
+msgstr ""
 
 msgid "Real "
 msgstr "אמיתי "
@@ -10947,23 +13492,6 @@ msgstr "רענון"
 msgid "Regional formats"
 msgstr "פורמטים אזוריים"
 
-msgid "ReGreet (one)"
-msgstr "ReGreet (אחד)"
-
-msgid ""
-"ReGreet as the greeter, using the adw-gtk3 dark theme, starting the UFLinux "
-"desktop\n"
-"directly with no session selector;"
-msgstr ""
-"ReGreet כמקבל הפנים, בשימוש בתמה הכהה adw-gtk3, הפעלת UFLinux שולחן העבודה\n"
-" ישירות ללא בורר מפגש;"
-
-msgid "ReGreet with the adw-gtk3 dark theme"
-msgstr "ReGreet עם נושא החושך adw-gtk3"
-
-msgid "ReGreet, adw-gtk3 dark, no session picker"
-msgstr "ReGreet, adw-gtk3 חושך, ללא בורר מפגשים"
-
 msgid "Relationship to Settings"
 msgstr "קשר להגדרות"
 
@@ -11002,6 +13530,20 @@ msgstr "תצורת שירותי שולחן עבודה מרוחק"
 msgid "Remove"
 msgstr "הסרה"
 
+#, fuzzy
+msgid "Remove an app in "
+msgstr "כדי להסיר אפליקציה, פתח אותה מ "
+
+msgid ""
+"Removing a catalogue in Store does not remove the applications installed "
+"from it:\n"
+"they stay and keep working, they simply stop offering updates."
+msgstr ""
+
+#, fuzzy
+msgid "Removing an application"
+msgstr "פתח וצור סימניות ליישומים"
+
 msgid "Renderer selection"
 msgstr "בחירת ממיר"
 
@@ -11038,6 +13580,9 @@ msgstr "שחזריות וסקירת רגרסיה"
 msgid "Require separate hardware tests"
 msgstr "יש לדרוש בדיקות חומרה נפרדות"
 
+msgid "Resize"
+msgstr ""
+
 msgid "resolved-package inventory"
 msgstr "מלאי resolved-package"
 
@@ -11047,11 +13592,27 @@ msgstr "הפעלה מחדש"
 msgid "Restart now"
 msgstr "הפעלה מחדש עכשיו"
 
+#, fuzzy
+msgid ""
+"Restore default\n"
+"wallpaper"
+msgstr "שחזור רקע ברירת המחדל"
+
 msgid "Restore default wallpaper"
 msgstr "שחזור רקע ברירת המחדל"
 
 msgid "Restore Defaults"
 msgstr "שחזור ברירת המחדל"
+
+#, fuzzy
+msgid ""
+"Restore Disk\n"
+"Image"
+msgstr "החזר אותו"
+
+#, fuzzy
+msgid "Restore Disk Image"
+msgstr "החזר אותו"
 
 msgid "Restore it"
 msgstr "החזר אותו"
@@ -11068,8 +13629,18 @@ msgstr "שמירה ומגבלות"
 msgid "Retry"
 msgstr "ניסיון חוזר"
 
+msgid "Revalidated constantly, so "
+msgstr ""
+
+msgid "Revalidated constantly."
+msgstr ""
+
 msgid "reveals the "
 msgstr "חושף את היישום "
+
+#, fuzzy
+msgid "Review a downloaded package or bundle."
+msgstr "כדי לבדוק קובץ שהורד "
 
 msgid "Review and finish"
 msgstr "סקירה וסיום"
@@ -11130,11 +13701,20 @@ msgstr "fs של root"
 msgid "Root installs recipe dependencies with "
 msgstr "Root מתקין תלויויות של המתכון עם "
 
+msgid "Rule out the graphics driver."
+msgstr ""
+
+msgid "Rule out your own settings."
+msgstr ""
+
 msgid "Run "
 msgstr "הרץ "
 
 msgid "Run Benchmark"
 msgstr "יציאת מבחן ביצועים"
+
+msgid "Run commands in the terminal to inspect and control your computer."
+msgstr ""
 
 msgid ""
 "Run privileged builds on a machine you are willing to destroy. The build "
@@ -11153,6 +13733,10 @@ msgstr "התוכניות הרצות מופיעות עבור שולחן העבו�
 
 msgid "Running the UFLinux device image on Raspberry Pi 3, 4 and 5."
 msgstr "הרצת UFLinux תמונת המכשיר על Raspberry Pi 3, 4 ו-5."
+
+msgid ""
+"Runs a memory test instead of booting. Appears when the test is installed."
+msgstr ""
 
 msgid "S"
 msgstr "S"
@@ -11175,13 +13759,27 @@ msgstr "קנה מידה"
 msgid "Scan"
 msgstr "סריקה"
 
+msgid "Scan on a local or network scanner; appears once printing is on"
+msgstr ""
+
 msgid "Scanning"
 msgstr "סריקה"
+
+msgid "Scope"
+msgstr ""
 
 msgid "Screen"
 msgstr "מסך"
 
+#, fuzzy
+msgid "Screen blanking and suspend timers."
+msgstr " לשילוב ושליחת קבצים."
+
 msgid "Screen capture"
+msgstr "לכידת מסך"
+
+#, fuzzy
+msgid "Screen Capture"
 msgstr "לכידת מסך"
 
 msgid "Screen capture guide"
@@ -11189,6 +13787,9 @@ msgstr "מדריך ללכידת מסך"
 
 msgid "Screen capture settings"
 msgstr "הגדרות לכידת מסך"
+
+msgid "Screen lock is on "
+msgstr ""
 
 msgid "Screenshot and recording overlay"
 msgstr "חפיפה של צילום מסך והקלטה"
@@ -11200,6 +13801,10 @@ msgid "Screenshot to be added"
 msgstr "צילום מסך יתווסף"
 
 msgid "Screenshots and recording"
+msgstr "צילומי מסך והקלטה"
+
+#, fuzzy
+msgid "Screenshots and short screen recordings"
 msgstr "צילומי מסך והקלטה"
 
 msgid "Search"
@@ -11219,8 +13824,15 @@ msgid ""
 "result."
 msgstr "החיפוש מציג יישומים תואמים מעל קבצים ומציג פעולות עבור התוצאה הנבחרת."
 
+#, fuzzy
+msgid "Searching the web Store"
+msgstr "חנות האתר"
+
 msgid "Secure Boot"
 msgstr "Secure Boot"
+
+msgid "Security and privileges"
+msgstr ""
 
 msgid "See "
 msgstr "ראה "
@@ -11230,6 +13842,9 @@ msgstr "ראה את "
 
 msgid "Select "
 msgstr "בחר "
+
+msgid "Select a copy to manage it."
+msgstr ""
 
 msgid ""
 "Select a display in the preview or its matching tab. Drag it into place or\n"
@@ -11349,6 +13964,10 @@ msgstr "הגדרת חשבון"
 msgid "Settings"
 msgstr "הגדרות"
 
+#, fuzzy
+msgid "Settings → About"
+msgstr "הגדרות → חשמל"
+
 msgid "Settings → Appearance"
 msgstr "הגדרות → מראה"
 
@@ -11357,6 +13976,10 @@ msgstr "הגדרות → מראה → תצוגות מקדימות של חלונ�
 
 msgid "Settings → Bluetooth"
 msgstr "הגדרות → Bluetooth"
+
+#, fuzzy
+msgid "Settings → Date & Time"
+msgstr "הגדרות → דפים"
 
 msgid "Settings → Default Applications"
 msgstr "הגדרות → יישומים ברירת מחדל"
@@ -11379,6 +14002,10 @@ msgstr "הגדרות → שפה ואזור"
 msgid "Settings → Network"
 msgstr "הגדרות → רשת"
 
+#, fuzzy
+msgid "Settings → Network → Enterprise Wi-Fi"
+msgstr "הגדרות → רשת"
+
 msgid "Settings → NVIDIA Graphics"
 msgstr "הגדרות → NVIDIA גרפיקה"
 
@@ -11399,6 +14026,18 @@ msgstr "הגדרות → צילום מסך"
 
 msgid "Settings → Screen Capture"
 msgstr "הגדרות → צילום מסך"
+
+#, fuzzy
+msgid "Settings → Sound"
+msgstr "הגדרות → חשמל"
+
+#, fuzzy
+msgid "Settings → Users"
+msgstr "הגדרות → חשמל"
+
+#, fuzzy
+msgid "Settings → Users → Manage → Sign-in screen"
+msgstr "הגדרות → מראה → תצוגות מקדימות של חלונות"
 
 msgid "Settings → Window Tiling"
 msgstr "הגדרות → חלוקת חלונות"
@@ -11453,6 +14092,10 @@ msgstr "ההתקנה משתמשת ב- "
 msgid "shared XFS root and home"
 msgstr "שורש ובית משותפים ב-XFS"
 
+#, fuzzy
+msgid "Shift+Print Screen"
+msgstr "Print Screen"
+
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
 "and release status."
@@ -11489,6 +14132,10 @@ msgstr "הצג את תפריט האתחול."
 msgid "Show the desktop"
 msgstr "הצג את שולחן העבודה"
 
+#, fuzzy
+msgid "Show the GRUB menu again. See "
+msgstr "הצג את תפריט האתחול."
+
 msgid "Show the virtual desktop Overview"
 msgstr "הראה את סיכום שולחן העבודה הוירטואלי"
 
@@ -11497,6 +14144,18 @@ msgstr "כיבוי"
 
 msgid "Shut Down"
 msgstr "כיבוי"
+
+msgid ""
+"Sign the user out before removing their account. By default, Settings moves "
+"their\n"
+"home folder to a protected location under "
+msgstr ""
+
+msgid "Sign-in screen and desktop lock"
+msgstr ""
+
+msgid "Sign-in screen and desktop lock (one)"
+msgstr ""
 
 msgid "Signed APKs plus "
 msgstr "APKs מחותמים בתוספת "
@@ -11514,6 +14173,10 @@ msgid ""
 msgstr ""
 "כניסה מריצה מפעיל הפעלות קטן שמקים את סביבת שולחן העבודה שלכם ואז פותח את "
 "המלכד. הוא מעלה את השמע, מסייע ההדפסה ואת "
+
+#, fuzzy
+msgid "Signing key"
+msgstr "מפתחות חתימה"
 
 msgid "Signing keys"
 msgstr "מפתחות חתימה"
@@ -11561,6 +14224,9 @@ msgstr "קטן בליבה. לך לחקור."
 msgid "Small footprint."
 msgstr "שטח תפוס קטן."
 
+msgid "SMART attributes"
+msgstr ""
+
 msgid "Snap the focused window to that screen edge"
 msgstr "הזז את החלון הממוקד לאותו קצה מסך"
 
@@ -11569,6 +14235,15 @@ msgstr "יישומים"
 
 msgid "Software centre"
 msgstr "מרכז תוכנות"
+
+msgid ""
+"Software comes from one signed repository, and every package file is "
+"addressed by\n"
+"its own checksum. See "
+msgstr ""
+
+msgid "Software on UFLinux is installed, updated and removed as "
+msgstr ""
 
 msgid "Software suites with downloads unavailable offline"
 msgstr "ערכות תוכנות שבהן ההורדות אינן זמינות ללא חיבור לאינטרנט"
@@ -11587,6 +14262,10 @@ msgid "Sound"
 msgstr "צליל"
 
 msgid "Sound and audio"
+msgstr "קול ואודיו"
+
+#, fuzzy
+msgid "Sound and input"
 msgstr "קול ואודיו"
 
 msgid "Source"
@@ -11671,8 +14350,23 @@ msgstr "הפעל או הבטח שהתהליך השוכן הנסתר יפעל"
 msgid "Start service"
 msgstr "הפעלת שירות"
 
+#, fuzzy
+msgid "Start services one at a time."
+msgstr "הפעלת שירות"
+
+#, fuzzy
+msgid "Start UFlinux"
+msgstr "ניסיון ב-UFlinux"
+
 msgid "Start with the essentials."
 msgstr "התחל עם הדברים החיוניים."
+
+msgid "Start with the two lines that tell you most of what a report needs:"
+msgstr ""
+
+msgid ""
+"Starts the machine without the desktop: a text login, with the network up."
+msgstr ""
 
 msgid "starts the print scheduler and the network discovery service,"
 msgstr "מפעיל את מתזמן ההדפסה ואת שירות איתור הרשת,"
@@ -11707,6 +14401,9 @@ msgstr "שהייה על בסיס נתמך"
 msgid "Staying on a supported combination"
 msgstr "שהייה על שילוב נתמך"
 
+msgid "Steps of five, in either direction."
+msgstr ""
+
 msgid "Still open"
 msgstr "עדיין פתוח"
 
@@ -11719,8 +14416,25 @@ msgstr "חנות"
 msgid "Store → Discover"
 msgstr "אחסון → גילוי"
 
+#, fuzzy
+msgid "Store → Manage → Installed"
+msgstr "ניהול → מותקן"
+
+#, fuzzy
+msgid "Store → Manage → Preferences"
+msgstr "ניהול → העדפות"
+
 msgid "Store and package catalog online"
 msgstr "חנות וקטלוג חבילות מקוונים"
+
+msgid "Store says the catalogue has not been built yet."
+msgstr ""
+
+msgid "Store sources, refresh interval, install scope."
+msgstr ""
+
+msgid "Store still shows the rest. Check the connection, then "
+msgstr ""
 
 msgid "Store the same PEM pair as "
 msgstr "אחסן את אותו זוג PEM כ "
@@ -11730,6 +14444,10 @@ msgstr "store.uflinux.org"
 
 msgid "Stripped executables: "
 msgstr "קבצי ביצוע מנוקים: "
+
+#, fuzzy
+msgid "Subpackages"
+msgstr " תת-חבילות "
 
 msgid "Super+Down"
 msgstr "Super+Down"
@@ -11765,7 +14483,14 @@ msgstr "נתמך"
 msgid "Suspend"
 msgstr "השהיה"
 
+msgid "Switch the power profile without opening a panel."
+msgstr ""
+
 msgid "Switch to "
+msgstr "מעבר ל- "
+
+#, fuzzy
+msgid "Switch user"
 msgstr "מעבר ל- "
 
 msgid "Switch workspace"
@@ -11774,21 +14499,49 @@ msgstr "מעבר בין חללי עבודה"
 msgid "switched off by default"
 msgstr "כבוי כברירת מחדל"
 
+msgid "Symptom"
+msgstr ""
+
+#, fuzzy
+msgid "System"
+msgstr "מערכת קבצים"
+
 msgid "System Information"
+msgstr "מידע על המערכת"
+
+msgid ""
+"System Information lists every storage device the kernel found, with its "
+"model,\n"
+"capacity and driver, and exports the list as a report — see\n"
+msgstr ""
+
+#, fuzzy
+msgid "System Monitor"
 msgstr "מידע על המערכת"
 
 msgid ""
 "System packages, kernels, applications and the browser share one P-384 key, "
 msgstr "חבילות המערכת, הליבה, התוכנות והדפדפן חולקים מפתח אחד של P-384, "
 
+#, fuzzy
+msgid "System tools"
+msgstr "כלים ורכיבי מערכת"
+
 msgid "System tools and components"
 msgstr "כלים ורכיבי מערכת"
+
+#, fuzzy
+msgid "System-wide defaults live under "
+msgstr "העדפות המשתמש נמצאות תחת "
 
 msgid "Systems obtain kernel updates from "
 msgstr "מערכות מקבלות עדכוני גרעין מ "
 
 msgid "Tab"
 msgstr "Tab"
+
+msgid "Take a picture with the machine's camera"
+msgstr ""
 
 msgid ""
 "Take screenshots or record part of your UFLinux desktop using the Print "
@@ -11821,6 +14574,10 @@ msgstr "חיפוש בשורת המשימות המציג יישומים תואמ�
 msgid "Tasks"
 msgstr "משימות"
 
+#, fuzzy
+msgid "Templates"
+msgstr "עדכון"
+
 msgid ""
 "Ten package origins run independently on each architecture. They include "
 msgstr "עשרה מקורות חבילות פועלים באופן עצמאי בכל ארכיטקטורה. הם כוללים "
@@ -11830,6 +14587,9 @@ msgstr "מסוף"
 
 msgid "Terminal (Ptyxis)"
 msgstr "טרמינל (Ptyxis)"
+
+msgid "Test memory (Memtest86+)"
+msgstr ""
 
 msgid ""
 "Test-only hostapd and dnsmasq packages are not desktop dependencies, and the "
@@ -11843,6 +14603,14 @@ msgstr ""
 " המותקן הוא תלות של מערך בדיקות, ולא תלות שולחן עבודה מותקנת. מתקני מבחן\n"
 " חסרים גורמים לכישלון בשער, במקום לטעון בשקט שהכיסוי הושג."
 
+#, fuzzy
+msgid "Text Editor"
+msgstr "עורך הטקסט של GNOME"
+
+#, fuzzy
+msgid "Text installer"
+msgstr "מתקין מבוסס טקסט"
+
 msgid "text setup wizard"
 msgstr "קוסם הגדרת הטקסט"
 
@@ -11851,6 +14619,11 @@ msgstr "מתקין מבוסס טקסט"
 
 msgid "Text-based Installer"
 msgstr "מתקין מבוסס טקסט"
+
+msgid ""
+"That control talks to the monitor over DDC/CI, and some monitors ignore it. "
+"Use the monitor's own menu."
+msgstr ""
 
 msgid ""
 "That device tree describes the display pipeline and its HDMI output, so a "
@@ -11865,6 +14638,12 @@ msgid "That driver is "
 msgstr "אותו דרייבר הוא "
 
 msgid ""
+"That is the fifteen-second rollback: a mode the panel cannot confirm is "
+"reverted, so a monitor that cannot show it does not leave you blind. Try a "
+"lower resolution or a smaller scale."
+msgstr ""
+
+msgid ""
 "That is why two of the six targets are labelled experimental and why release "
 "notes describe\n"
 "device images as a preview."
@@ -11872,6 +14651,10 @@ msgstr ""
 "לכן שניים מששת היעדים מסומנים כניסוייים, ולכן הערות השחרור מתארות את תמונות "
 "ה\n"
 "מכשיר כתצוגה מקדימה."
+
+#, fuzzy
+msgid "That third package also carries "
+msgstr "חבילת שולחן העבודה גם מתקינה "
 
 msgid "the "
 msgstr "ה "
@@ -11895,10 +14678,18 @@ msgstr ""
 "באוטוהוסט; זרימת העבודה\n"
 " ממשיכה לבקש Runners המאוחסנים ב-GitHub."
 
+msgid ""
+"The actions that ask, and what they are allowed to do, are listed below."
+msgstr ""
+
 msgid "The Adreno GPU firmware is in the initramfs too."
 msgstr "קושחת ה-Adreno GPU נמצאת גם ב-initramfs."
 
 msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "דף היישומים בקבצי UFlinux המציג יישומים מותקנים"
+
+#, fuzzy
+msgid "The applications UFLinux builds or republishes itself."
 msgstr "דף היישומים בקבצי UFlinux המציג יישומים מותקנים"
 
 msgid ""
@@ -11923,6 +14714,9 @@ msgstr ""
 "לתיקון שהבילד המאורז אינו כולל, ולכן הבילד מקמפל את GRUB עם פאץ' קטן\n"
 "וכותב אימג' עצמאי ל "
 
+msgid "The brightness slider does nothing on an external monitor."
+msgstr ""
+
 msgid "The browser client"
 msgstr "לקוח הדפדפן"
 
@@ -11938,6 +14732,9 @@ msgstr "הבילד מגדיר "
 msgid "The build uses Clang, ThinLTO where supported, and "
 msgstr "הבילד משתמש ב-Clang, ThinLTO במקומות שבהם זה נתמך, ו "
 
+msgid "The button is a link of the form "
+msgstr ""
+
 msgid ""
 "The card waits briefly for its first images and shows icons for windows it "
 "cannot capture\n"
@@ -11952,6 +14749,21 @@ msgstr ""
 "לכל שנייה רולינג ומחזיק עד 64 תמונות קטנות לכל כרטיס, כאשר כל אחת בגודל מרבי "
 "של 320 × 180 פיקסלים.\n"
 
+msgid ""
+"The catalogue is downloaded once and searched inside your browser, so "
+"results appear\n"
+"while you type and no search term is sent anywhere. The site is a snapshot "
+"of the\n"
+"repositories, rebuilt once a day, so something published in the last few "
+"hours may\n"
+"not be listed yet — the Store on the machine reads the live repository and "
+"will see\n"
+"it first. The web Store is deliberately not indexed by search engines, so\n"
+"searching the web for a UFLinux package usually finds this documentation "
+"rather than\n"
+"the catalog."
+msgstr ""
+
 msgid "the catalogue, the search index, the downloaded indexes and the icons"
 msgstr "הקטלוג, מדד החיפוש, מדדי ההורדה והסמלים"
 
@@ -11960,6 +14772,14 @@ msgid ""
 "separate time daemon."
 msgstr ""
 "השעון שומר סנכרון עם לקוח SNTP של ConnMan עצמו, אז לא מריצים סגן זמן נפרד."
+
+msgid ""
+"The clock matters here: certificates are only as good as the time they are "
+"checked\n"
+"against, and UFLinux keeps the clock in step with public time servers "
+"through\n"
+"ConnMan. See "
+msgstr ""
 
 msgid ""
 "The clock opens a popover with a month-navigable calendar and a notification "
@@ -11974,6 +14794,14 @@ msgstr ""
 "קורא את רשימתו של מאקו בזמן שהחלון המתפתח פתוח, ומבטל התראות בנפרד או\n"
 "יחד. מאקו עצמו מעוצב כקלפים כהים עגולים, מקובצים לפי סיכום, מנוערכ\n"
 "בפינה הימנית התחתונה מעל שורת המש"
+
+msgid "The clock popover with a calendar and the notification list"
+msgstr ""
+
+msgid ""
+"The commands UFLinux adds to a standard Alpine system, what each one takes, "
+"and where your own settings are stored."
+msgstr ""
 
 msgid "the compressor"
 msgstr "המדחס"
@@ -12072,6 +14900,16 @@ msgstr ""
 "המהירה ביותר להתקין חבילה, לבדוק חיבור, או לקרוא יומן. UFLinux מביא\n"
 
 msgid ""
+"The desktop image installs no SSH server, no web server and no print server "
+"of its\n"
+"own, so a machine sitting on a network listens to almost nothing: it asks "
+"for\n"
+"outgoing connections — DNS, time, updates — and does not accept incoming "
+"ones.\n"
+"Two things change that, and both are your decision:"
+msgstr ""
+
+msgid ""
 "The desktop includes Files, Software, System Information, Mission Center, "
 "Ptyxis,\n"
 "and media tools. Try the Firefox ESR-based UFLinux Web Browser from the "
@@ -12089,6 +14927,10 @@ msgstr ""
 "מגיע עם דגימות תמונות, מוזיקה וסרטון. פתח דגימה ב- קבצים כדי לנסות תמונות "
 "קטנות או תצוגה מקדימה, או לחץ ימנית בתוך תיקיה כדי ליצור מסמך מתבנית קבצים. "
 "ראה "
+
+#, fuzzy
+msgid "The desktop itself"
+msgstr "כל שולחנות העבודה"
 
 msgid "The desktop meta package pulls in "
 msgstr "חבילת המטא של שולחן העבודה משלבת "
@@ -12128,6 +14970,12 @@ msgstr ""
 "מחליפה את סידור הלוח שארוז, במקום להרחיבו. המועדפים\n"
 "בשורת המשימות ה "
 
+msgid "The desktop starts, but animations stutter or a window is garbled."
+msgstr ""
+
+msgid "The desktop, its settings, the session, defaults, installer and tools."
+msgstr ""
+
 msgid ""
 "The device build stage has tests for disk geometry, identifiers, package "
 "set, boot\n"
@@ -12139,6 +14987,13 @@ msgstr ""
 "לתצורת האתחול\n"
 " ולאימות הדיסק לאחר הבנייה, וכל שם חבילה נבדק מול\n"
 "מדדי Alpine החי ומדדי Nura הקבועים."
+
+msgid "The Email app asking you to add your first account"
+msgstr ""
+
+#, fuzzy
+msgid "The entries"
+msgstr "השלבים"
 
 msgid "The ESP carries both boot chains, and both read the same generated "
 msgstr "ה-ESP נושא את שני שרשראות הבוט, ושניהם קוראים את אותו דבר שנוצר "
@@ -12169,6 +15024,21 @@ msgstr "התמונה הניסיונית riscv64 עבור לוחות SpacemiT K1 
 
 msgid "The Files index also powers "
 msgstr "index של קבצים גם מפעיל "
+
+msgid "The files that begin "
+msgstr ""
+
+msgid ""
+"The first is what the session thinks it is running, the second is the "
+"graphics path\n"
+"the compositor chose. "
+msgstr ""
+
+msgid "The first plain launch of "
+msgstr ""
+
+msgid "The Flatpak route"
+msgstr ""
 
 msgid ""
 "The flyout is a grid of square icons above the panel, four to eight columns "
@@ -12236,9 +15106,6 @@ msgstr ""
 ". Bluetooth (BlueZ) ושירות VPN WireGuard של ConnMan מגיעים ב-meta של השולחן "
 "העבודה\n"
 " אך יש להם רק אימות ברמת fixture."
-
-msgid "The greeter is ReGreet, running inside "
-msgstr "מערכת הקבלה היא ReGreet, פועלת בפנים "
 
 msgid ""
 "The GRUB package installs a trigger that regenerates the bootloader "
@@ -12400,6 +15267,27 @@ msgid "The installer storage page listing example disks and partition options"
 msgstr "עמוד אחסון המתקין המפרט דיסקים לדוגמה ואפשרויות חלוקה"
 
 msgid ""
+"The installer turns the menu off when it finishes, because the machine boots "
+"the\n"
+"same way every time and the countdown only slows it down. To bring it back, "
+"open\n"
+msgstr ""
+
+msgid ""
+"The installer writes the system unencrypted, which is what makes a system "
+"that\n"
+"boots everywhere also boot on a machine with an unusual controller. Encrypt "
+"the\n"
+"data that leaves the machine: "
+msgstr ""
+
+msgid ""
+"The installer's optional suites — Office, Graphics, Development, HTPC,\n"
+"Virtualization and Gaming — add larger collections in one step. Choose them\n"
+"while installing, or install the same packages later from Store."
+msgstr ""
+
+msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
 "browser client, codecs, and how to enable it."
 msgstr ""
@@ -12411,6 +15299,9 @@ msgstr "בניית ה-ISO בודקת את היכולות הללו בקרנל ש�
 
 msgid "The kernel command line uses "
 msgstr "שורת הפקודה של הקרנל משתמשת ב- "
+
+msgid "The kernel flavours, their modules and the NVIDIA driver pair."
+msgstr ""
 
 msgid ""
 "The kernel is installed from an APK and its version is pinned on the device "
@@ -12432,6 +15323,10 @@ msgstr ""
 "מאגר ה\n"
 "קרנל ומייצא את התג הזה כ "
 
+#, fuzzy
+msgid "The key is installed by the "
+msgstr "הגרעין המותקן הוא "
+
 msgid "the layout, and every size"
 msgstr "המבנה, וכל גודל"
 
@@ -12440,6 +15335,13 @@ msgstr "העלה הוא הלוגו המפושט שהועתק ללא שינוי �
 
 msgid "The leaf logo"
 msgstr "לוגו העלה"
+
+msgid ""
+"The line that tells the Store this package is an application and which "
+"component it is. Alpine publishes no application metadata of its own, so "
+"without this line a program is a package with a name, not an entry in a "
+"catalogue."
+msgstr ""
 
 msgid "The live image includes the "
 msgstr "התמונה החיה כוללת את "
@@ -12451,6 +15353,9 @@ msgstr ""
 
 msgid "The live media carries "
 msgstr "המדיה החיה נושאת "
+
+msgid "The live media shows its own menu for thirty seconds on every boot: "
+msgstr ""
 
 msgid ""
 "The live root unpacks the desktop into tmpfs, whose default capacity is 75% "
@@ -12484,6 +15389,13 @@ msgstr ""
 "המפגש החי מתנהל כולו מהמדיה ואינו זקוק לחיבור לרשת כדי\n"
 "להגיע לשולחן העבודה. שני דברים שכדאי לדעת:"
 
+#, fuzzy
+msgid "The local greeter runs inside "
+msgstr "מערכת הקבלה היא ReGreet, פועלת בפנים "
+
+msgid "The local sign-in screen selects the last user. Choose "
+msgstr ""
+
 msgid ""
 "The login form posts to the gateway, which authenticates through the same "
 "PAM service, mints\n"
@@ -12499,8 +15411,17 @@ msgstr ""
 "מדבר\n"
 "RDP אמיתי. שום דבר בנוגע למפגש אינו נשמר בצד השרת מעבר לטוקן."
 
+msgid "The main Flatpak site. Most vendors publish here first."
+msgstr ""
+
 msgid "The mapping is handled by "
 msgstr "ההתאמה מטופלת על ידי "
+
+msgid "The media is write-protected or mounted read-only."
+msgstr ""
+
+msgid "The menu then waits five seconds. "
+msgstr ""
 
 msgid "The module index is regenerated for the installed kernel."
 msgstr "מדד המודול מורכב מחדש עבור הקרנל המותקן."
@@ -12517,6 +15438,16 @@ msgid ""
 "The multimedia keys are bound in the shipped compositor configuration to the "
 "same\n"
 msgstr "מקשי המולטימדיה מקושרים בתצורת הקומפוזיטור שנשלחה לאותו\n"
+
+msgid ""
+"The name UFLinux shows, when the upstream name is a project name rather than "
+"what the program is. "
+msgstr ""
+
+msgid ""
+"The name, icon, comment, categories and search keywords in the Start menu, "
+"the panel and Files."
+msgstr ""
 
 msgid ""
 "The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, "
@@ -12537,8 +15468,15 @@ msgstr ""
 "המהדורה העדכנית ביותר של סדרת 7.4, כולל מועמד המהדורה, מאחר שערכת הטלאים שלה "
 "נכתבה מול 7.4, בתוספת ערכת הטלאים של ה־Orange Pi RV2 ו־ "
 
+msgid "The normal boot: graphical desktop, quiet messages, startup animation."
+msgstr ""
+
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr "המכשיר AIC USB Wi-Fi המובנה ("
+
+#, fuzzy
+msgid "The optional "
+msgstr " אפשרות ב\n"
 
 msgid ""
 "The optional Nura repository is a separate distribution. When the Alpine "
@@ -12604,8 +15542,22 @@ msgstr "קטלוג החבילות"
 msgid "The package manager is "
 msgstr "מנהל החבילות הוא "
 
+msgid "The package manager is too old for the repository format. Follow the "
+msgstr ""
+
 msgid "The package set is the desktop meta plus the UFLinux "
 msgstr "סט החבילה הוא מטא השולחן העבודה יחד עם UFLinux "
+
+msgid ""
+"The packaged copy is smaller, uses the system libraries, and updates with\n"
+"everything else."
+msgstr ""
+
+#, fuzzy
+msgid "The page names are "
+msgstr ""
+"שמות הסוויטות\n"
+"הם "
 
 msgid ""
 "The page tells you the truth in words: whether printing is off, enabled at "
@@ -12636,6 +15588,9 @@ msgstr ""
 "מסודרים ברצף, מבוטלים במקרה של כישלון, ומסירים רק מסלולים שנמצאים בבעלות "
 "מדויקת של UFLinux. טבלאות מסלולים לעולם אינן מנוקות. מסלולי IPv4 ו-IPv6 "
 "הנוכחיים גלויים בממשק המשתמש."
+
+msgid "The panel, Start menu or desktop icons stopped behaving."
+msgstr ""
 
 msgid "The physical power button"
 msgstr "כפתור ההפעלה הפיזי"
@@ -12669,6 +15624,9 @@ msgstr ""
 "תמונות הדיסק UFLinux המותקנות מראש עבור מכונות x86_64, כאשר BIOS ו-UEFI "
 "מתחילים את ההפעלה על אותו דיסק."
 
+msgid "The Printing page in Settings with the enable switch"
+msgstr ""
+
 msgid ""
 "The progress bar shows the current installation stage. You can retry or "
 "skip\n"
@@ -12683,8 +15641,18 @@ msgstr ""
 "את תפריט החשמל שלו במהלך ההתקנה. בגרסת שולחן העבודה, ניתן לסגור את החלון\n"
 "ולפתוח אותו מחדש"
 
+msgid "The Ptyxis terminal running a few commands"
+msgstr ""
+
+msgid "The radio is off until you ask."
+msgstr ""
+
 msgid "The real BusyBox "
 msgstr "BusyBox האמיתי "
+
+#, fuzzy
+msgid "The recipe"
+msgstr "לקוח הדפדפן"
 
 msgid ""
 "The recorder reads state and metadata; it does not change hardware settings "
@@ -12721,6 +15689,9 @@ msgstr ""
 msgid "the repositories themselves, which stay the system's"
 msgstr "המאגרים עצמם, אשר נשארים של המערכת"
 
+msgid "The root account exists but has no usable password, so "
+msgstr ""
+
 msgid ""
 "The root partition grows to fill the virtual disk on first boot, so "
 "enlarging the image\n"
@@ -12735,6 +15706,12 @@ msgstr "תפריט ההקשר העגול של Files עם פעולות עבור �
 
 msgid "the same "
 msgstr "אותו דבר "
+
+#, fuzzy
+msgid "The same address serves four architectures — "
+msgstr ""
+"האינדקס החתום עבור כל\n"
+"ארכיטקטורה הוא "
 
 msgid "The same menu, for keyboards with only one Super key"
 msgstr "אותו תפריט, עבור מקלדות עם מקש Super אחד בלבד"
@@ -12756,6 +15733,13 @@ msgid ""
 msgstr ""
 "אותו דבר, בתוספת מודולי הגרעין של GPU פתוחים NVIDIA העדכניים ביותר כחבילה "
 "שלישית"
+
+#, fuzzy
+msgid "The screen"
+msgstr "נעילת המסך"
+
+msgid "The screen locks me out when I connect remotely."
+msgstr ""
 
 msgid ""
 "The search field takes focus when available. Arrow keys move through results "
@@ -12807,6 +15791,16 @@ msgid ""
 "matching Alpine "
 msgstr ""
 "המחסן החתום של UFLinux לחבילות מערכת, ליבות ויישומים, בנוסף ל- Alpine המתאים "
+
+#, fuzzy
+msgid "The signed, compressed index for one architecture."
+msgstr ""
+"האינדקס החתום עבור כל\n"
+"ארכיטקטורה הוא "
+
+#, fuzzy
+msgid "The signing key."
+msgstr "מפתחות חתימה"
 
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
 msgstr "תבנית Simp1e והווריאנט Adwaita-dark שלה (שניים)"
@@ -12877,8 +15871,17 @@ msgstr ""
 "באפ\n"
 ". בחר "
 
+msgid ""
+"The Store page: summary, description, screenshots, licence, homepage, "
+"categories."
+msgstr ""
+
 msgid "The store's source is "
 msgstr "מקור החנות הוא "
+
+#, fuzzy
+msgid "The swap file "
+msgstr "קובץ החילופים"
 
 msgid "The swapfile"
 msgstr "קובץ החילופים"
@@ -12923,6 +15926,11 @@ msgid "The two "
 msgstr "שניים "
 
 msgid ""
+"The UFLinux boot menu, what each entry does, and how to get a machine back "
+"when the desktop will not start."
+msgstr ""
+
+msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
 msgstr "ספריית ה-C UFLinux: runtime, dev, debug, utils, libintl (חמש) — ראו "
 
@@ -12948,6 +15956,9 @@ msgstr ""
 "גרסאות הקרנל UFLinux, כיצד הן נבנות ונחתמות, מדיניות ההפחתה של ה-CPU המוגדרת "
 "כברירת מחדל, וכוונון ה-I/O והזיכרון שהמערכת מיישמת."
 
+msgid "The UFLinux login screen with one account selected and a Login button"
+msgstr ""
+
 msgid ""
 "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\n"
 "with the taskbar panels, which use plain GTK4 inside the desktop shell."
@@ -12961,6 +15972,9 @@ msgstr "דשבור של המחשבון UFLinux עם תפריט הרשת פתוח
 msgid "The UFLinux Web Browser in its dark appearance"
 msgstr "דפדפן האינטרנט של UFLinux במראה הכהה שלו"
 
+msgid "The UFLinux web Store front page with featured apps"
+msgstr ""
+
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
 msgstr "התמונה שלא נדחסה היא 6144 MiB, או 5120 MiB עבור "
 
@@ -12973,8 +15987,27 @@ msgstr "שולחן העבודה המאוחד הוא מצב ההתחלה הרגי
 msgid "The upstream bootloader splash is kept unaltered as "
 msgstr "מסך ההטענה של bootloader העליון נשאר ללא שינוי כך "
 
+msgid "The upstream source is pinned to a release or commit with a checksum."
+msgstr ""
+
 msgid "The USB RTL8153 Ethernet device ("
 msgstr "המכשיר האתרנטי USB RTL8153 ("
+
+msgid "The volume is encrypted. Enter its passphrase to open it."
+msgstr ""
+
+msgid "The volume is nearly full, so a copy into it may fail."
+msgstr ""
+
+msgid ""
+"The volume, brightness and mute verbs are what the keyboard's media keys "
+"run, so\n"
+"a binding you add yourself can use exactly the same command. A script that "
+"needs\n"
+"a password-free action passes JSON on standard input; the password is never "
+"an\n"
+"argument, so it cannot appear in a process list."
+msgstr ""
 
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
 msgstr "בורר טפטים מתחיל באוסף המצורף, ו\n"
@@ -12988,6 +16021,15 @@ msgstr ""
 
 msgid "The web Store"
 msgstr "חנות האתר"
+
+msgid "The web Store lists apps you can install on UFLinux."
+msgstr ""
+
+msgid "The web, with uBlock Origin and a codec filter"
+msgstr ""
+
+msgid "The window layouts you saved."
+msgstr ""
 
 msgid ""
 "The wizard offers the same disk choices and software suites as the "
@@ -13036,6 +16078,10 @@ msgstr "אז אמת את אישור הבילד עם ה "
 msgid "There is no "
 msgstr "אין "
 
+#, fuzzy
+msgid "There is no root password"
+msgstr "אין "
+
 msgid ""
 "These are QEMU software-rendering measurements. Background figures include "
 "the session service\n"
@@ -13055,11 +16101,21 @@ msgstr "אלה הערכים המוגדרים כברירת מחדל שארוזי�
 msgid "These controls help reproducibility, but "
 msgstr "בקרות אלה מסייעות לשחזריות, אך "
 
+msgid ""
+"These names are the ones the Start menu, the taskbar and Files show. The "
+"name in\n"
+"brackets is the upstream project, which is what a repository calls the same "
+"app."
+msgstr ""
+
 msgid "These pages are a reader-facing rewrite of the developer notes in "
 msgstr "דפים אלה הם גרסה מחודשת המיועדת לקורא של הערות המפתח ב "
 
 msgid "These steps describe the current installer. See "
 msgstr "שלבים אלה מתארים את המתקין הנוכחי. ראו "
+
+msgid "third"
+msgstr ""
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr "אתר התיעוד הזה נגזר מהערות המפתח ב\n"
@@ -13170,8 +16226,26 @@ msgstr ""
 "מסך פנימי או מקלדת על המסך. כלי נגישות מרחוק שמדברים את אוטובוס הנגישות "
 "התקני של לינוקס אולי יעבדו עם יישומים בודדים, אבל הם לא חלק מהדמות הבסיסית."
 
+msgid "Toggle the output and the input."
+msgstr ""
+
 msgid "Toggle the virtual desktop Overview"
 msgstr "הפעל/ הפעל את סיכום שולחן העבודה הוירטואלי"
+
+msgid "Torrents and magnet links"
+msgstr ""
+
+msgid ""
+"Translations come from the application when it ships them. Where it does "
+"not, UFLinux\n"
+"supplies the launcher wording, which is why the Start menu reads in one "
+"language\n"
+"instead of a mixture. Icons come from the installed icon theme, with Adwaita "
+"as the\n"
+"fallback; an application that ships no usable icon is the one case where a "
+"UFLinux\n"
+"recipe adds artwork of its own, and\n"
+msgstr ""
 
 msgid "Trash"
 msgstr "פח האשפה"
@@ -13182,8 +16256,25 @@ msgstr "אשפה ו-Bluetooth"
 msgid "Tray icons"
 msgstr "סמלים במגש"
 
+msgid "Troubleshooting"
+msgstr ""
+
+msgid "Trust"
+msgstr ""
+
 msgid "Try again"
 msgstr "נסה שוב"
+
+msgid ""
+"Try another port, and for an external drive another cable: most\n"
+"\"dead\" drives are a cable."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Try or\n"
+"install UFlinux"
+msgstr "התקנת UFlinux"
 
 msgid "Try the keys you plan to use in your password."
 msgstr "נסה את המפתחות שאתה מתכנן להשתמש בסיסמה שלך."
@@ -13197,11 +16288,29 @@ msgid ""
 msgstr ""
 "הפעילו הדפסה וסריקה ב־UFLinux, הוסיפו מדפסת, והשתמשו ב־Document Scanner."
 
+#, fuzzy
+msgid "Turn printing on to add a printer and share jobs on your network."
+msgstr ""
+"הפעילו הדפסה וסריקה ב־UFLinux, הוסיפו מדפסת, והשתמשו ב־Document Scanner."
+
+#, fuzzy
+msgid "Turn the CPU vulnerability workarounds back on from the next boot."
+msgstr "פתרונות עקיפים לפגיעויות CPU"
+
+#, fuzzy
+msgid "Turning a repository source on or off"
+msgstr "כאשר רפוזיטורי לא עונה"
+
 msgid "Turning it off"
 msgstr "כיבויו"
 
 msgid "Turning printing on"
 msgstr "הפעלת ההדפסה"
+
+msgid ""
+"Two app stores come ready to use on UFLinux. Where Flatpak apps come from, "
+"where they are installed, and how they update."
+msgstr ""
 
 msgid "Two consequences follow:"
 msgstr "שתי השלכות נובעות מכך:"
@@ -13209,8 +16318,31 @@ msgstr "שתי השלכות נובעות מכך:"
 msgid "Two decisions, both about what happens before the desktop appears."
 msgstr "שתי החלטות, שתיהן בנוגע למה שקורה לפני שהשולחן העבודה מופיע."
 
+msgid "Two deliberate trade-offs"
+msgstr ""
+
 msgid "Two levers make the desktop easier to read:"
 msgstr "שני מנופים הופכים את שולחן העבודה לקריא יותר:"
+
+msgid ""
+"Two more choices are readable from a running machine. Transparent huge pages "
+"default\n"
+"to "
+msgstr ""
+
+msgid "Two small tools come with Disks for the same job from the other end:"
+msgstr ""
+
+msgid "Two things that look like bugs and are not"
+msgstr ""
+
+msgid "Two things worth knowing about the session"
+msgstr ""
+
+msgid ""
+"Two ways to\n"
+"install"
+msgstr ""
 
 msgid "Two websites cover the same software from two points of view: the "
 msgstr "שני אתרי אינטרנט מכסים את אותה תוכנה משתי נקודות מבט: "
@@ -13278,6 +16410,10 @@ msgstr ""
 " את הגסט עם Secure Boot מושבת. חתימות APK ו-modloop הן מנגנונים נפרדים ו\n"
 "אינן מושפעות."
 
+#, fuzzy
+msgid "UEFI firmware"
+msgstr "פירמוור"
+
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr "תפריט GRUB של UEFI, התקנה סדרתית והפעלה מחדש של XFS שהותקנה"
 
@@ -13298,6 +16434,14 @@ msgstr "UFLinux"
 
 msgid "UFLinux "
 msgstr "UFLinux "
+
+msgid ""
+"UFLinux boots through GRUB, which offers a small menu before the system "
+"starts.\n"
+"The installation writes the menu once and keeps it out of the way "
+"afterwards, so\n"
+"an ordinary restart shows the startup animation and then the sign-in screen."
+msgstr ""
 
 msgid "UFLinux boots with "
 msgstr "UFLinux מתחיל לעבוד עם "
@@ -13370,6 +16514,14 @@ msgid ""
 msgstr ""
 "UFLinux היא חלוקת לינוקס עצמאית וקלת משקל הבנויה על Alpine Linux עם שולחן "
 "העבודה Wayland שלה."
+
+msgid ""
+"UFLinux is built on Alpine and keeps its security model, with two changes "
+"you will\n"
+"notice straight away: the root account is locked, and almost everything that "
+"needs\n"
+"it happens through a prompt for "
+msgstr ""
 
 msgid "UFLinux ISO initramfs and signed modloop images use "
 msgstr "UFLinux ISO initramfs ותמונות modloop מחותמות משתמשים "
@@ -13550,6 +16702,12 @@ msgstr "UFlinux-project/store"
 msgid "UFLinux's own code and packages are "
 msgstr "UFLinux הקוד והחבילות שלו עצמו הם "
 
+#, fuzzy
+msgid "Under "
+msgstr ""
+"\n"
+"מתחת "
+
 msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls "
 "the stock\n"
@@ -13559,6 +16717,9 @@ msgstr ""
 "שורת הפקודה המקורי\n"
 " ("
 
+msgid "Undo the last change."
+msgstr ""
+
 msgid "Unmount"
 msgstr "ביטול עיגון"
 
@@ -13566,6 +16727,14 @@ msgid ""
 "Unmount the target filesystems and remove the media before booting the "
 "installed system."
 msgstr "פרק את מערכות הקבצים היעד והסר את המדיה לפני האתחול של המערכת המותקנת."
+
+#, fuzzy
+msgid "Unsupported"
+msgstr "נתמך"
+
+#, fuzzy
+msgid "Update All"
+msgstr "עדכון"
 
 msgid "Update the "
 msgstr "עדכן את "
@@ -13656,6 +16825,9 @@ msgstr "user / user"
 msgid "User preferences live under "
 msgstr "העדפות המשתמש נמצאות תחת "
 
+msgid "Users"
+msgstr ""
+
 msgid ""
 "userspace for the open NVIDIA kernel modules: driver, libraries, utilities, "
 "firmware, OpenCL (five)"
@@ -13698,6 +16870,12 @@ msgstr "אימות הורדה"
 msgid "Verifying published artifacts"
 msgstr "אימות ארטיפקטים פורסמים"
 
+msgid "Video files and streams"
+msgstr ""
+
+msgid "Video Player"
+msgstr ""
+
 msgid "VideoCore firmware"
 msgstr "קושחת VideoCore"
 
@@ -13706,6 +16884,9 @@ msgstr "קושחת VideoCore עם "
 
 msgid "VideoCore firmware, which loads the kernel directly"
 msgstr "קושחת VideoCore, אשר טוענת את הקרנל ישירות"
+
+msgid "Videos"
+msgstr ""
 
 msgid "View and sort"
 msgstr "צפייה וסידור"
@@ -13736,6 +16917,9 @@ msgstr ""
 "צבע ו\n"
 "לכל פלט. שלדת שולחן העבודה השוכנת מציירת אותם בעצמה על משטחי רקע\n"
 " — אין דמון טפט נפרד."
+
+msgid "Wallpaper, theme choice, sign-in picture."
+msgstr ""
 
 msgid "Wallpapers"
 msgstr "טפטים"
@@ -13774,11 +16958,19 @@ msgstr "בכמה עולה מפגש"
 msgid "What about Secure Boot?"
 msgstr "מה לגבי Secure Boot?"
 
+#, fuzzy
+msgid "What asks for a password"
+msgstr "בלי סיסמה"
+
 msgid "What enabling does to the network"
 msgstr "מה ההפעלה עושה לרשת"
 
 msgid "What every target does get checked"
 msgstr "מה נבדק אצל כל יעד"
+
+#, fuzzy
+msgid "What Files says"
+msgstr "מה הוא"
 
 msgid "What gets written"
 msgstr "מה נכתב"
@@ -13786,6 +16978,10 @@ msgstr "מה נכתב"
 msgid ""
 "What has actually been tested, with the measured numbers — and what has not."
 msgstr "מה אכן נבדק, עם המספרים שנמדדו — ומה לא."
+
+#, fuzzy
+msgid "What is built"
+msgstr "איך הוא נבנה"
 
 msgid "What is covered"
 msgstr "מה מכוסה"
@@ -13796,17 +16992,41 @@ msgstr "מה נמצא בתמונה"
 msgid "What is in the library"
 msgstr "מה נמצא בספרייה"
 
+#, fuzzy
+msgid "What is reachable from the network"
+msgstr "מה ההפעלה עושה לרשת"
+
 msgid "What is UFLinux?"
 msgstr "מהו UFLinux?"
 
+#, fuzzy
+msgid "What it decides"
+msgstr "מה הוא עושה"
+
 msgid "What it does"
+msgstr "מה הוא עושה"
+
+#, fuzzy
+msgid "What it holds"
 msgstr "מה הוא עושה"
 
 msgid "What it is"
 msgstr "מה הוא"
 
+#, fuzzy
+msgid "What it is for"
+msgstr "למי זה מיועד"
+
+#, fuzzy
+msgid "What it means"
+msgstr "מה הוא מדד"
+
 msgid "What it measured"
 msgstr "מה הוא מדד"
+
+#, fuzzy
+msgid "What it needs at runtime"
+msgstr "מה נמצא בתמונה"
 
 msgid "What lives there"
 msgstr "מה חי שם"
@@ -13820,11 +17040,29 @@ msgstr "מה שולח התראות"
 msgid "What starts when you sign in"
 msgstr "מה נפתח כשאתם נכנסים"
 
+msgid "What the browser does by default"
+msgstr ""
+
+#, fuzzy
+msgid "What the entries actually change"
+msgstr "מה שהבדיקות באמת מבצעות"
+
+msgid "What the feed holds, per package and architecture."
+msgstr ""
+
 msgid "What the initramfs carries"
 msgstr "מה שה-initramfs נושא"
 
+#, fuzzy
+msgid "What the Install button does"
+msgstr "מה כל הריצה עושה"
+
 msgid "What the lockfile pins"
 msgstr "מה ש-lockfile קובע"
+
+#, fuzzy
+msgid "What the repository holds"
+msgstr "מאגר Pages מספק "
 
 msgid "What the test suite checks"
 msgstr "מה שמערך הבדיקות בודק"
@@ -13838,6 +17076,15 @@ msgid ""
 msgstr ""
 "ממה מורכבת מפגש UFLinux — Pila, שלד uflinux-desktop, שירות המפגש והיישומים "
 "שנכללים בהתקנה."
+
+#, fuzzy
+msgid "What to do"
+msgstr "מה הוא עושה"
+
+msgid ""
+"What to do when something on a UFLinux desktop does not behave — by symptom, "
+"with the commands that answer the question."
+msgstr ""
 
 msgid "What to expect on unusual hardware"
 msgstr "למה לצפות בחומרה לא שגרתית"
@@ -13893,8 +17140,21 @@ msgstr ""
 msgid "When installation finishes, choose "
 msgstr "כאשר ההתקנה מסתיימת, בחר "
 
+msgid ""
+"When several sources offer one application, Store shows one page for it and "
+"lists\n"
+"the copies under "
+msgstr ""
+
 msgid "When something fails"
 msgstr "כאשר משהו נכשל"
+
+#, fuzzy
+msgid "When the desktop will not start"
+msgstr "אם שולחן העבודה לא מופיע"
+
+msgid "When the machine feels slow"
+msgstr ""
 
 msgid "When to use a PC image instead of the ISO"
 msgstr "מתי להשתמש בתמונת PC במקום ב-ISO"
@@ -13908,17 +17168,32 @@ msgstr "היכן"
 msgid "Where configuration lives"
 msgstr "היכן נמצאת הקונפיגורציה"
 
+msgid "Where do my desktop settings live, and how do I start over?"
+msgstr ""
+
 msgid "Where each asset comes from"
 msgstr "מאיפה מגיע כל אסט"
 
 msgid "Where is "
 msgstr "היכן נמצא "
 
+#, fuzzy
+msgid "Where it runs"
+msgstr "היכן נמצא "
+
 msgid "Where the files are"
+msgstr "היכן נמצאים הקבצים"
+
+#, fuzzy
+msgid "Where the files go"
 msgstr "היכן נמצאים הקבצים"
 
 msgid "Where the kernel comes from"
 msgstr "מאיפה מגיע הקרנל"
+
+#, fuzzy
+msgid "Where things take space"
+msgstr "אזור העבודה הגדרות"
 
 msgid "Where to file things"
 msgstr "היכן לשמור דברים"
@@ -13938,10 +17213,19 @@ msgid ""
 msgstr "היכן UFLinux מציג התראות, איך קוראים אותן מאוחר יותר, ואיך מנקים אותן."
 
 msgid ""
+"Where UFLinux software comes from: the signed repository, its signing key, "
+"what the server keeps, and how apk reads it."
+msgstr ""
+
+msgid ""
 "Where UFLinux's icons, wallpapers and logo come from, and what licences "
 "apply."
 msgstr ""
 "מאיפה מגיעים האייקונים, רקעי המסך והלוגו של UFLinux, ואילו רישיונות חלים."
+
+#, fuzzy
+msgid "Where your own settings are"
+msgstr "ההגדרות הפרטיות שלכם נמצאות תחת "
 
 msgid "Which artifact to trust most"
 msgstr "באיזה ארטיפקט לבטוח ביותר"
@@ -13954,6 +17238,9 @@ msgid ""
 "actually boot-tested."
 msgstr ""
 "עבור אילו ארכיטקטורות CPU UFLinux בונה ISOs, וכמה מכך עבר באמת בדיקת הפעלה."
+
+msgid "Which graphics path the compositor is using."
+msgstr ""
 
 msgid "Which layout"
 msgstr "איזו תצורת מסך"
@@ -13985,6 +17272,12 @@ msgid ""
 msgstr ""
 "מדוע UFLinux ISOs משתמשים ב-Zstandard עבור initramfs ו-modloop, ומה זה שינה "
 "בגדלי האימג'ים."
+
+msgid "Why you may not see the menu"
+msgstr ""
+
+msgid "Wi-Fi is blocked."
+msgstr ""
 
 # Matched against installed GNOME translation catalogs.
 msgid "Window"
@@ -14031,6 +17324,9 @@ msgstr "עבודה עם ארכיונים"
 msgid "Workarounds for CPU vulnerabilities."
 msgstr "פתרונות חלופיים לפגיעויות CPU."
 
+msgid "Write a hardware report without running any benchmark."
+msgstr ""
+
 msgid "Write the "
 msgstr "כתוב את ה- "
 
@@ -14038,6 +17334,10 @@ msgid "Write the ISO to a USB stick with GNOME Disks, "
 msgstr "כתוב את ה-ISO למחיצת USB באמצעות GNOME Disks, "
 
 msgid "Writing an image"
+msgstr "כתיבת תמונה"
+
+#, fuzzy
+msgid "Writing an image to a stick"
 msgstr "כתיבת תמונה"
 
 msgid "Writing it"
@@ -14061,6 +17361,9 @@ msgstr "XFS"
 msgid "XFS on thin LVM"
 msgstr "XFS על LVM דק"
 
+msgid "Yes — "
+msgstr ""
+
 msgid ""
 "Yes — put a file in the right place and it replaces the packaged default "
 "rather than\n"
@@ -14071,6 +17374,13 @@ msgstr ""
 
 msgid "Yes. The "
 msgstr "כן. ה "
+
+#, fuzzy
+msgid "Yes. The Store hides libraries and system tools from browsing, so "
+msgstr ""
+"החנות מסתירה באופן ברירת המחדל כלים של המערכת, ספריות ורכיבים אחרים מגלישה "
+"באפ\n"
+". בחר "
 
 msgid "You can change these preferences later in "
 msgstr "אתה יכול לשנות העדפות אלה מאוחר יותר ב "
@@ -14098,6 +17408,14 @@ msgstr "אפשר לעשות את כל זה גרפית בתוך "
 
 msgid "You can finish setup without a network connection."
 msgstr "תוכל להשלים את ההגדרה ללא חיבור לרשת."
+
+msgid "You can type the same words yourself. Highlight an entry, press "
+msgstr ""
+
+msgid ""
+"You edited that file and the update would have overwritten it. Compare the "
+"two and keep one. See "
+msgstr ""
 
 msgid ""
 "you want a re-flashable golden image: a known-good disk state you can put "
@@ -14139,8 +17457,33 @@ msgstr "הבחירה שלך"
 msgid "Your installed system is unaffected"
 msgstr "המערכת המותקנת שלך אינה מושפעת"
 
+#, fuzzy
+msgid "Your own compositor settings, if you added any."
+msgstr "ההגדרות הפרטיות שלכם נמצאות תחת "
+
+#, fuzzy
+msgid "Your own files live in "
+msgstr "ההגדרות הפרטיות שלכם נמצאות תחת "
+
+msgid "Your own files, ready to open"
+msgstr ""
+
 msgid "Your own settings live under "
 msgstr "ההגדרות הפרטיות שלכם נמצאות תחת "
+
+#, fuzzy
+msgid "Your password"
+msgstr " סיסמה:"
+
+msgid "Your password, for that one tab."
+msgstr ""
+
+msgid "Your password, from the panel that changes it."
+msgstr ""
+
+#, fuzzy
+msgid "Your password."
+msgstr " סיסמה:"
 
 msgid ""
 "your preferences, including the source order and per-application choices"
@@ -14175,6 +17518,25 @@ msgstr "zswap"
 
 msgid "zswap "
 msgstr "זסוואפ "
+
+#~ msgid ""
+#~ " — a single-window compositor used only for the\n"
+#~ "login screen, not for the desktop. Signing in runs "
+#~ msgstr ""
+#~ " — מרכיב חלון בודד המשמש רק ל\n"
+#~ "מסך ההתחברות, ולא לשולחן העבודה. ההתחברות מתבצעת "
+
+#~ msgid " option. Pila uses the "
+#~ msgstr " אפשרות. פילה משתמשת ב- "
+
+#~ msgid "Greeter"
+#~ msgstr "מברך"
+
+#~ msgid "ReGreet (one)"
+#~ msgstr "ReGreet (אחד)"
+
+#~ msgid "ReGreet with the adw-gtk3 dark theme"
+#~ msgstr "ReGreet עם נושא החושך adw-gtk3"
 
 #~ msgid ""
 #~ "\n"
@@ -14390,9 +17752,6 @@ msgstr "זסוואפ "
 #~ msgid " DNS record (a "
 #~ msgstr " רשומת DNS (a "
 
-#~ msgid " elsewhere — "
-#~ msgstr " במקום אחר — "
-
 #~ msgid " environment to allow deployment from version tags such as "
 #~ msgstr " סביבה לאפשר פריסה מתגי גרסה כגון "
 
@@ -14446,9 +17805,6 @@ msgstr "זסוואפ "
 
 #~ msgid " for what else changes when you take over a fork."
 #~ msgstr " למה עוד משתנה כשאתה לוקח שליטה בצומת?"
-
-#~ msgid " from "
-#~ msgstr " מ "
 
 #~ msgid ""
 #~ " from a plain public-key PEM, so an X.509 certificate is not accepted\n"
@@ -14620,9 +17976,6 @@ msgstr "זסוואפ "
 #~ "upstream\n"
 #~ "אינן מאוחסנות ב-Pages."
 
-#~ msgid " on "
-#~ msgstr " על "
-
 #~ msgid ""
 #~ " on every architecture. Only x86_64 and aarch64 install a UFLinux kernel\n"
 #~ "flavour; ppc64le and riscv64 install Alpine's "
@@ -14692,9 +18045,6 @@ msgstr "זסוואפ "
 #~ "על ידי גרירת אחד על השני; הסדר החדש נכתב בחזרה לאותו\n"
 #~ "קובץ, וקובץ שאינו ניתן לקריאה חוזר להגדרות הברירת מחדל במקום לחסום את "
 #~ "הלוח."
-
-#~ msgid " record pointing at the repository's\n"
-#~ msgstr " רשומה המצביעה על מאגר ה\n"
 
 #~ msgid " release secrets."
 #~ msgstr " שחרור סודות."
@@ -14949,9 +18299,6 @@ msgstr "זסוואפ "
 #~ msgid ", from the apps repository)"
 #~ msgstr ", ממאגר האפליקציות)"
 
-#~ msgid ", label "
-#~ msgstr ", תווית "
-
 #~ msgid ", pinned in the "
 #~ msgstr ", נתקע ב- "
 
@@ -15119,9 +18466,6 @@ msgstr "זסוואפ "
 #~ msgstr ""
 #~ "תג גרסה בונה את קבוצת חבילות ההשקה וחושף את המפתח רק למשימות חתימה,\n"
 #~ "הרכבה ופרסום מהימנות."
-
-#~ msgid "Add the "
-#~ msgstr "הוסף את "
 
 #~ msgid ""
 #~ "An installed UFLinux system is an Alpine system. Updates are ordinary "
@@ -15474,9 +18818,6 @@ msgstr "זסוואפ "
 #~ msgid "separate"
 #~ msgstr "נפרד"
 
-#~ msgid "Settings → Pages"
-#~ msgstr "הגדרות → דפים"
-
 #~ msgid "Settings → Secrets and variables → Actions"
 #~ msgstr "הגדרות → סודות ומשתנים → פעולות"
 
@@ -15510,14 +18851,6 @@ msgstr "זסוואפ "
 #~ msgid "The distribution repository uses a custom Pages domain:"
 #~ msgstr "מאגר ההפצה משתמש בדומיין Pages מותאם אישית:"
 
-#~ msgid ""
-#~ "the full stable update repository list — the signed UFLinux repository, "
-#~ "the matching\n"
-#~ "Alpine "
-#~ msgstr ""
-#~ "רשימת מאגרי העדכונים המלאה של Stable — מאגר UFLinux החתום, Alpine\n"
-#~ " התואם "
-
 #~ msgid "The kernel repository is signed with its "
 #~ msgstr "מאגר הקרנל חתום עם ה- "
 
@@ -15543,9 +18876,6 @@ msgstr "זסוואפ "
 #~ msgid ""
 #~ "the package project URL, which should point at your actual repository."
 #~ msgstr "כתובת ה-URL של פרויקט החבילה, אשר צריכה להצביע על המאגר האמיתי שלך."
-
-#~ msgid "The Pages repository provides "
-#~ msgstr "מאגר Pages מספק "
 
 #~ msgid "The repository keeps the current generation and "
 #~ msgstr "המאגר שומר על הדור הנוכחי ו "
@@ -15637,9 +18967,6 @@ msgstr "זסוואפ "
 #~ msgstr ""
 #~ "מאמת חתימות פיתוח מגיעות, מחליף רק את זרם החתימות של APK v2, חותם על "
 #~ "אינדקסים, ומאמת את התוצאות."
-
-#~ msgid "What each run does"
-#~ msgstr "מה כל הריצה עושה"
 
 #~ msgid "What they are"
 #~ msgstr "מה הם"
@@ -15738,9 +19065,6 @@ msgstr "זסוואפ "
 #~ "מחשב עבור אדם אחר. בחר את מבנה האחסון, עיין בשינויי הדיסק\n"
 #~ "ואשר את ההתקנה. בחר "
 
-#~ msgid " root at "
-#~ msgstr " שורש ב- "
-
 #~ msgid ""
 #~ " to\n"
 #~ "request another check."
@@ -15815,9 +19139,6 @@ msgstr "זסוואפ "
 #~ msgstr ""
 #~ ".\n"
 #~ "בחר "
-
-#~ msgid ". Leave space for the installed files and package cache."
-#~ msgstr ". השאר מרווח לקבצים שהותקנו ולמטמון החבילות."
 
 #~ msgid ""
 #~ ". Live images unpack into a tmpfs root whose default capacity is 75% of "
@@ -15902,9 +19223,6 @@ msgstr "זסוואפ "
 #~ "Right-click a folder for actions such as opening it in a new tab or pane."
 #~ msgstr ""
 #~ "לחץ לחיצה ימנית על תיקייה לביצוע פעולות כגון פתיחתה בלשונית או בחלון חדש."
-
-#~ msgid "Scan for networks"
-#~ msgstr "סריקת רשתות"
 
 #~ msgid "Search key"
 #~ msgstr "מפתח חיפוש"

@@ -1,0 +1,92 @@
+---
+title: Bootování a obnova
+description: Bootovací nabídka UFLinux, co dělá která její položka a jak počítač zprovoznit, když se pracovní prostředí nespustí.
+---
+
+import ScreenshotPlaceholder from '../../../../components/ScreenshotPlaceholder.astro';
+
+UFLinux startuje přes GRUB, který před startem systému nabídne malou nabídku.
+Instalace ji napíše jednou potom ji nechává být, takže běžný restart ukáže
+úvodní animaci a přihlašovací obrazovku.
+
+<ScreenshotPlaceholder name="boot-menu" title="Bootovací nabídka UFLinux s položkami a odpočtem časového limitu" czech="Bootovací nabídka UFLinux s položkami a odpočtem časového limitu" />
+## Položky nabídky
+
+| Položka | Co dělá |
+| --- | --- |
+| **Start UFlinux** | Běžný start: grafické pracovní prostředí, tiché hlášky, úvodní animace. |
+| **Advanced options** | Podnabídka s položkami níže. Skočíte do ní klávesou **a**, nebo v ní pokračujte šipkami. |
+| **Debug mode** | Startuje se všemi hláškami kernelu na obrazovce a bez animace, takže si přečtete, co se stalo. |
+| **Console only** | Nastartuje počítač bez pracovního prostředí: textové přihlášení se sítí. |
+| **Test memory (Memtest86+)** | Místo startu systému spustí test paměti. Objeví se, když je test nainstalovaný. |
+| **UEFI firmware** | Předá řízení vlastnímu nastavení firmwaru. Jen u moderních počítačů. |
+
+V počítači, který používá ovladač NVIDIA, používá **Start UFlinux** tento ovladač a
+položky v **Advanced options** se jmenují **(standard kernel)**, abyste je mohli
+spustit bez ovladače ve chvíli, kdy je to právě on, co se rozbilo.
+
+Instalační médium si u každého startu na třicet sekund zobrazí vlastní nabídku:
+**Try or install UFlinux**, **Debug mode**, **Text installer** a **UEFI firmware**.
+
+## Proč nabídku možná nevidíte
+
+Instalátor na konci instalace nabídku vypne, protože počítač startuje pořád stejně
+a odpočet ho jen zbrzdí. Až ji budete chtít zpátky, zapněte ji v
+**Nastavení → Výkon**, nebo spusťte:
+
+```sh
+uflinux-settingsctl boot-menu show
+```
+
+Nabídka pak počká pět sekund. **Nastavení → Výkon** je také místo, kde znovu zapnete
+práce kolem zranitelností procesoru; viz [Kernel a ladění systému](./kernel.md#cpu-vulnerability-workarounds).
+
+## Co položky skutečně mění
+
+Každá položka startuje tentýž kernel s jinou sadou argumentů, takže volbou nic
+neinstalujete ani nenastavujete:
+
+| Položka | Argumenty kernelu, které přidá |
+| --- | --- |
+| **Start UFlinux** | `quiet splash vt.global_cursor_default=0` |
+| **Debug mode** | `loglevel=7 ignore_loglevel debug_init plymouth.enable=0` |
+| **Console only** | `plymouth.enable=0 rc_runlevel=tty` |
+
+Stejná slova tam můžete napsat sami. Zvýrazněte položku, stiskněte **e**, přidejte je
+na řádek, který začíná `linux`, a pro start stiskněte klávesu, kterou obrazovka nabídne.
+Dvě stojí za to znát: `splash=no` přeskočí úvodní animaci pro tento start a `single`
+se tady nepoužívá — textové sezení je v UFLinux položka **Console only**. Popis animace
+je ve stránce [Úvodní animace](../desktop/bootsplash.md), která se jí věnuje celá.
+
+## Když se pracovní prostředí nespustí
+
+1. **Nastartujte Console only** z **Advanced options** a přihlaste se svým účtem.
+   Všechno tam dál funguje: disk, síť i správce balíčků.
+2. **Přečtěte, co počítač říká.** Hlášky jdou do `/var/log/messages`;
+   `less /var/log/messages` je otevře a **G** skočí na konec. Místo toho můžete
+   nastartovat **Debug mode** a hlášky sledovat rovnou při startu.
+3. **Vraťte poslední změnu.** Když problémy začaly aktualizací,
+   `doas apk update && doas apk upgrade` znovu dokončí tu přerušenou.
+   `doas apk fix NÁZEV` přeinstaluje soubory jednoho balíčku.
+4. **Vylučte své vlastní nastavení.** Přejmenujte složku s nastavením pracovního
+   prostředí a znovu se přihlaste; relace napíše čerstvou kopii:
+
+   ```sh
+   mv ~/.config/uflinux ~/.config/uflinux.bak
+   ```
+
+   Když prostředí teď startuje, v původní složce je to nastavení, které to pokazilo.
+5. **Vylučte grafický ovladač.** V počítači s NVIDIA kartou zvolte položku s
+   přídomkem **(standard kernel)**. Když funguje, je místo k hledání u ovladače a
+   **Nastavení → Grafika NVIDIA** ukáže, co je v počítači nainstalované.
+6. **Spouštějte služby jednu po druhé.** Když počítač při startu zasekne, dejte do
+   `/etc/rc.conf.d/uflinux.conf` řádek `rc_parallel="NO"` a restartujte; OpenRC pak
+   startuje služby v pořadí a zastaví u té, která selže, místo aby ji schoul za tři
+   další. Až budete hotovi, řádek vraťte zpět.
+
+## Kde získat pomoc
+
+**Informace o systému** sesbírá výčet hardwaru, kernel, ovladač a hodnoty senzorů do
+jednoho souboru, který můžete přiložit k hlášení: stiskněte **Ctrl+S**, zvolte formát
+a uložte. Viz [Informace o systému](../desktop/system-information.md) a
+[Časté dotazy](./faq.md#how-do-i-report-a-problem).

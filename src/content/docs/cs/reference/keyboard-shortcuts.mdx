@@ -6,6 +6,8 @@ source: README.md
 
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
+import Screenshot from '../../../../components/Screenshot.astro';
+
 Toto jsou zabalené výchozí hodnoty. Konfigurace kompozitoru žije v `/etc/xdg` a `~/.config/pila/config.toml`
 ji přepíše – viz [Vzhled a témata](../desktop/appearance.md).
 
@@ -44,6 +46,8 @@ sítě nebo zamkne relaci.
 | `Print Screen` | Překryvný snímek obrazovky a nahrávání |
 | `Shift` + `Print Screen` | Okamžitě spusťte nahrávání |
 | `Ctrl` + `Print Screen` | Okamžitě spusťte nahrávání |
+
+<Screenshot name="capture-overlay" />
 
 Překryvná vrstva je `uflinux-screencapture`, uvedená na trh na vyžádání. Snímky obrazovky se
 uloží jako WebP do složky Obrazy a zkopírují se do schránky. Záznam probíhá přes patchovaný

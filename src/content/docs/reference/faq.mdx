@@ -91,6 +91,38 @@ WireGuard, through ConnMan's VPN daemon (`connman-vpnd`, from the separate `conn
 package). Import a client configuration in Settings → Network → VPN to create a tunnel, then
 connect, disconnect or remove it. Private keys stay in the daemon and are never echoed back.
 
+## Can I install software the Store does not list?
+
+Yes. The Store hides libraries and system tools from browsing, so **Show Packages** in
+its menu often finds the thing on the first try. Beyond that, `doas apk add NAME`
+installs anything in the enabled repositories, including Alpine's, and
+[Flatpak apps](../desktop/flatpak.md) from Flathub or FlatPark install alongside
+packaged software. A downloaded `.apk` opens in the Store for review.
+
+## Where do my desktop settings live, and how do I start over?
+
+In your home folder, under `~/.config/uflinux` and `~/.config/pila`. Move that folder
+away and log in again for a fresh session;
+[Command line reference](./command-line.md#where-your-own-settings-are) says which
+file holds what.
+
+## Is there a firewall?
+
+No firewall is enabled, because the desktop installs no listening services for one to
+protect. What that means for a machine on a shared network, and what changes it, is in
+[Security and privileges](./security.md#what-is-reachable-from-the-network).
+
+## How do I know a drive is about to fail?
+
+Open **Disks**, select the drive and read its **SMART attributes**: reallocated or
+pending sectors and a failing verdict mean the drive, not the software.
+[Disks and storage](../desktop/storage.md) explains the rest of that screen.
+
+## Can I see the boot menu again?
+
+Yes — **Settings → Performance**, or `uflinux-settingsctl boot-menu show`. What the
+entries are for is in [Booting and recovery](./boot-and-recovery.md).
+
 ## How do I report a problem?
 
 Use the [issue tracker of the documentation repo](https://github.com/UFlinux-project/docs/issues)

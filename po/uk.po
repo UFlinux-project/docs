@@ -38,6 +38,13 @@ msgstr ""
 
 msgid ""
 "\n"
+"and asks for your password, because changing what a machine installs from is "
+"a\n"
+"system change."
+msgstr ""
+
+msgid ""
+"\n"
 "and is a setting in "
 msgstr ""
 "\n"
@@ -82,6 +89,13 @@ msgstr ""
 "\n"
 "дозволяють призупинити планувальник, не змінюючи параметр, вибраний під час "
 "завантаження."
+
+msgid ""
+"\n"
+"by the project, built from source for four architectures and published to "
+"the same\n"
+"signed repository as the system itself, or it is "
+msgstr ""
 
 msgid ""
 "\n"
@@ -195,6 +209,16 @@ msgstr ""
 "можна\n"
 "перевірити, потребує окремого підтвердження та нового авторизування від "
 "адміністратора."
+
+msgid ""
+"\n"
+"installs anything in the enabled repositories, including Alpine's, and\n"
+msgstr ""
+
+msgid ""
+"\n"
+"installs them, verifies the key digest above and "
+msgstr ""
 
 msgid ""
 "\n"
@@ -330,6 +354,12 @@ msgstr ""
 "\n"
 "підтримками"
 
+#, fuzzy
+msgid ""
+"\n"
+"tab, choose "
+msgstr ", виберіть "
+
 msgid ""
 "\n"
 "the image writes "
@@ -461,6 +491,11 @@ msgstr ""
 "інструмента захоплення в тестовому стенді стільниці."
 
 msgid ""
+"\n"
+"will tell you when an update is available for a device that supports it."
+msgstr ""
+
+msgid ""
 " — a compressed cache in front of a compressed device would compress\n"
 "the same page twice. Above 4 GiB, the service can add disk swap at priority "
 "10 in the background.\n"
@@ -476,18 +511,16 @@ msgstr ""
 msgid " — a running list you can sort by any column."
 msgstr " — живий список, який можна упорядкувати за будь-яким стовпчиком."
 
-msgid ""
-" — a single-window compositor used only for the\n"
-"login screen, not for the desktop. Signing in runs "
-msgstr ""
-" — композитор з одним вікном, який використовується лише для екрана входу, а "
-"не для стільниці. Під час входу запускається "
-
 msgid " — Alpine's collection minus the Snapdragon-only\n"
 msgstr " — Колекція Alpine без варіанта лише з Snapdragon\n"
 
 msgid " — and Alpine's "
 msgstr " — і Альпінського "
+
+msgid ""
+" — and three kinds of content, recorded per package so a catalog can\n"
+"filter on them:"
+msgstr ""
 
 msgid ""
 " — apply exact advertised refresh modes, scaling, rotation and arrangement; "
@@ -555,6 +588,13 @@ msgstr ""
 "Boot продовжує працювати. Якщо ви\n"
 "зазвичай окремо прошиваєте U-Boot, цей крок залишається незмінним."
 
+msgid ""
+" — empty it from Files, because deleted\n"
+"files still occupy the disk until you do — then remove applications you no "
+"longer\n"
+"use in "
+msgstr ""
+
 msgid " — how much is in use, cached, and swapped, including the "
 msgstr ""
 " — скільки використано, скільки в кеші і скільки в резервній пам'яті, "
@@ -606,6 +646,11 @@ msgstr ""
 "запускає лише ваші власні програми. Увімкнення саме їх і бажає натомість "
 "спільний сервер входу або машина, яка безпосередньо відкриває ненадійні "
 "вебсайти."
+
+msgid ""
+" — or a comma-separated list of PCI\n"
+"addresses — on the kernel command line or in a file under "
+msgstr ""
 
 msgid ""
 " — or it will not appear in the\n"
@@ -709,6 +754,16 @@ msgstr ""
 " — сам обліковий запис root лишається\n"
 "заблокованим. Екран входу використовує розкладку клавіатури, вибрану під час "
 
+msgid ""
+" — the source order, the choices you\n"
+"made per application, how often to refresh (hourly by default), whether to "
+"treat the\n"
+"connection as metered, which then hides screenshots and asks before a large\n"
+"download, and the size above which a download is confirmed. That file is "
+"where those\n"
+"are changed."
+msgstr ""
+
 msgid " — traffic per interface."
 msgstr " — трафік на кожен інтерфейс."
 
@@ -746,17 +801,64 @@ msgstr ""
 " (за замовчуванням 4 GiB) служба налаштовує лише zram із пріоритетом 100\n"
 "і залишає zswap "
 
+#, fuzzy
+msgid " (Amberol)"
+msgstr "Amberol"
+
+#, fuzzy
+msgid " (Celluloid)"
+msgstr "Celluloid"
+
 msgid " (default "
 msgstr " (типове "
 
 msgid " (eleven)"
 msgstr " (одинадцять)"
 
+#, fuzzy
+msgid " (File Roller)"
+msgstr "File Roller"
+
+msgid " (Firefox ESR)"
+msgstr ""
+
+#, fuzzy
+msgid " (Fragments)"
+msgstr "Fragments"
+
+#, fuzzy
+msgid " (GNOME Text Editor)"
+msgstr "GNOME Текстовий редактор"
+
 msgid " (HardInfo2),\n"
 msgstr " (HardInfo2),\n"
 
+#, fuzzy
+msgid " (htop)"
+msgstr "htop"
+
+#, fuzzy
+msgid " (Hylki)"
+msgstr "Hylki"
+
+#, fuzzy
+msgid " (Loupe)"
+msgstr "Loupe"
+
+#, fuzzy
+msgid " (Mission Center)"
+msgstr "Mission Center"
+
 msgid " (or "
 msgstr " (або "
+
+#, fuzzy
+msgid " (Papers)"
+msgstr "GNOME Стіна"
+
+#, fuzzy
+msgid " (Ptyxis)"
+msgstr "Ptyxis"
 
 msgid " (RDP) ships in the image too, but "
 msgstr " (RDP) також входить до образу, але "
@@ -764,8 +866,20 @@ msgstr " (RDP) також входить до образу, але "
 msgid " (released)"
 msgstr " (випущено)"
 
+#, fuzzy
+msgid " (Snapshot)"
+msgstr "Камера (GNOME Snapshot)"
+
 msgid " (the application is\n"
 msgstr " (застосунок —\n"
+
+#, fuzzy
+msgid " (UFLinux Files)"
+msgstr "Файли UFLinux"
+
+#, fuzzy
+msgid " (UFLinux Software)"
+msgstr "UFLinux Програмне забезпечення"
 
 msgid " (verbose logging, splash off) and "
 msgstr " (розгорнуте ведення журналу, вимкнення заставки) та "
@@ -793,6 +907,11 @@ msgid " 989,176 B, "
 msgstr " 989,176 Б, "
 
 msgid ""
+" A new installation starts with Bluetooth\n"
+"switched off, so a machine in a café is not discoverable until you open\n"
+msgstr ""
+
+msgid ""
 " a release\n"
 "approval. The collector does not measure interactive frame latency, widget "
 "or D-Bus subscription\n"
@@ -807,6 +926,11 @@ msgstr ""
 
 msgid " accepts "
 msgstr " приймає "
+
+msgid ""
+" accepts up to thirty\n"
+"seconds, and "
+msgstr ""
 
 msgid " account can run "
 msgstr " обліковий запис може запускати "
@@ -851,6 +975,12 @@ msgstr " після усунення причини."
 msgid " after restoring the UFLinux Files search service."
 msgstr " після відновлення служби пошуку файлів UFLinux."
 
+msgid " again can finish an interrupted one.\n"
+msgstr ""
+
+msgid " again. The package manager picks up where it stopped."
+msgstr ""
+
 msgid ""
 " against a\n"
 "fake "
@@ -884,6 +1014,10 @@ msgstr ""
 msgid " also open Start. Use "
 msgstr " також відкриває вікно Початок. Use "
 
+#, fuzzy
+msgid " also opens "
+msgstr " також відкриває вікно Початок. Use "
+
 msgid ""
 " also starts or stops the listeners — that is\n"
 "what the Settings switch promises — while any other field is adopted without "
@@ -900,6 +1034,12 @@ msgid ""
 msgstr ""
 " завжди потрібен root, тому що вони перемикають обидві половини\n"
 "головного перемикача — типовий рівень запуску та "
+
+msgid ""
+" always shows the current user,\n"
+"the desktop background and a password field. Network status is read-only "
+"while locked."
+msgstr ""
 
 msgid ""
 " An installed machine draws no menu at all: the firmware's own picture\n"
@@ -970,6 +1110,10 @@ msgstr ""
 msgid " and a fresh "
 msgstr " і свіжий "
 
+#, fuzzy
+msgid " and a short video in "
+msgstr " та компілюються в "
+
 msgid ""
 " and accepts\n"
 "power-key press events only, with a bounded, debounced root hook. The hook "
@@ -1013,6 +1157,9 @@ msgstr ""
 " і виберіть встановлену копію, яку потрібно видалити. Пакет і Flatpak для "
 "однієї й тієї ж програми можуть бути перелічені окремо."
 
+msgid " and confirm."
+msgstr ""
+
 msgid ""
 " and drag a window to another\n"
 "desktop. The optional hot corner starts off and can be set to any corner "
@@ -1025,6 +1172,9 @@ msgstr ""
 
 msgid " and enables MTU probing, and it deliberately does\n"
 msgstr " і дозволяє тестування MTU, і навмисно робить\n"
+
+msgid " and enter your current password to set a new one."
+msgstr ""
 
 msgid " and find the result in\n"
 msgstr " і знайдіть результат у\n"
@@ -1047,6 +1197,10 @@ msgstr ""
 "MSCHAPv2, TTLS/PAP та EAP-TLS, з DHCP, повторним підключенням та забуванням, "
 "а також відновлення маршрутів, збереження незалежних маршрутів та відхилення "
 "невідповідності домену сервера."
+
+#, fuzzy
+msgid " and in its\n"
+msgstr " і "
 
 msgid ""
 " and is published beside the\n"
@@ -1073,6 +1227,13 @@ msgstr ""
 " та тримайте комп’ютер увімкненим. Якщо завантаження не вдасться, виберіть\n"
 
 msgid ""
+" and look at which of CPU, memory, disk or network is\n"
+"actually busy before changing anything. A machine that swaps constantly "
+"usually\n"
+"wants a different "
+msgstr ""
+
+msgid ""
 " and never receive release\n"
 "keys."
 msgstr " і ніколи не отримують релізні ключі."
@@ -1094,6 +1255,15 @@ msgid ""
 msgstr ""
 " і немає резидентного скрипту політики. Скрипт запуску OpenRC TLP та гачки "
 "udev застосовують обрану політику."
+
+msgid ""
+" and nowhere else, and each architecture must carry\n"
+"exactly the kernel set that belongs to it. A release that fails that check "
+"is not\n"
+"published, which is why a half-updated mirror is not a state a machine "
+"normally\n"
+"sees."
+msgstr ""
 
 msgid ""
 " and pass both microcode images to the boot\n"
@@ -1133,6 +1303,24 @@ msgstr ""
 "роз'єднання\n"
 "сесії виконуються через "
 
+#, fuzzy
+msgid " and read "
+msgstr " і "
+
+msgid ""
+" and reboot: OpenRC then\n"
+"starts services in order and stops at the one that fails, instead of hiding "
+"it\n"
+"behind three others. Put the line back when you are done."
+msgstr ""
+
+msgid " and reboot."
+msgstr ""
+
+#, fuzzy
+msgid " and regenerates the initramfs."
+msgstr ", і перегенеруйте профілі BOLT."
+
 msgid ""
 " and remove the installation\n"
 "media before handing over the computer. The mounted-target CLI accepts "
@@ -1146,6 +1334,10 @@ msgid ""
 msgstr ""
 " і вийміть носій встановлення. Наступна людина, яка запустить комп’ютер, "
 "створить обліковий запис адміністратора."
+
+msgid ""
+" and save to return to Dark Ivy. Unlock still uses the desktop background."
+msgstr ""
 
 msgid ""
 " and search for your language. The wizard changes\n"
@@ -1180,17 +1372,38 @@ msgstr ""
 " та вибрані вузли пристроїв, але не sysfs хоста — це середовище збірки, а не "
 "межі безпеки для ворожого коду."
 
-msgid " and sign in to a UFLinux account in ReGreet."
+msgid ""
+" and shows its\n"
+"path. To permanently delete their files, turn on "
+msgstr ""
+
+#, fuzzy
+msgid " and sign in to a UFLinux account."
 msgstr " та увійдіть у обліковий запис UFLinux у ReGreet."
+
+msgid ""
+" and sign in with your own\n"
+"account. Everything still works from there: the disk, the network, the\n"
+"package manager."
+msgstr ""
 
 msgid " and the board's "
 msgstr " і ради "
+
+msgid ""
+" and the compressed memory that sits in front of it\n"
+"belong to the system, not to you. Both are described in\n"
+msgstr ""
 
 msgid " and the profile writes them into the initramfs."
 msgstr " і профіль записує їх у initramfs."
 
 msgid " and the project’s\n"
 msgstr " та примітки щодо реалізації локалі проєкту\n"
+
+#, fuzzy
+msgid " and then "
+msgstr " на "
 
 msgid ""
 " and then rerun the command without that flag.\n"
@@ -1212,6 +1425,9 @@ msgstr ""
 
 msgid " and turn on "
 msgstr " і увімкніть "
+
+msgid " and turn the boot menu on, or run:"
+msgstr ""
 
 msgid " and upgrade transactions retain\n"
 msgstr " та транзакції оновлення зберігають\n"
@@ -1236,6 +1452,11 @@ msgstr ""
 
 msgid " and, on x86_64,\n"
 msgstr " і, на x86_64,\n"
+
+msgid ""
+" appear in Start, in taskbar search and in Files'\n"
+"Applications page exactly like packaged ones."
+msgstr ""
 
 msgid " appears beside Network."
 msgstr " з’являється поруч із мережею."
@@ -1262,6 +1483,10 @@ msgstr ""
 msgid " are in the image, "
 msgstr " у зображенні, "
 
+#, fuzzy
+msgid " are labelled "
+msgstr ", мітка "
+
 msgid ""
 " are on\n"
 "the same list, carried as Zstandard-compressed files. Without them the "
@@ -1270,6 +1495,40 @@ msgstr ""
 " перебувають\n"
 "у тому самому списку, передаються як файли, стиснуті Zstandard. Без них ядро "
 "може повідомляти\n"
+
+msgid ""
+" are read as if they were written\n"
+"in the same file, which is how "
+msgstr ""
+
+#, fuzzy
+msgid ""
+" are the ones to\n"
+"include. See "
+msgstr " у меню з трьома крапками, щоб включити їх до "
+
+msgid ""
+" are written by the\n"
+"session from your Settings. Edit "
+msgstr ""
+
+msgid ""
+" as a\n"
+"backup host, and each file is named after the release it belongs to. A "
+"release\n"
+"that has been retired redirects to its GitHub tag page, where the notes "
+"explain\n"
+"what replaced it. See "
+msgstr ""
+
+msgid ""
+" as a\n"
+"Flatpak and simply offered alongside the packaged ones. Both routes end at "
+"the same\n"
+"Start menu entry. This page is about the first, harder route, and about the "
+"metadata\n"
+"both need."
+msgstr ""
 
 msgid " as a separate process."
 msgstr " як окремий процес."
@@ -1288,6 +1547,11 @@ msgstr ""
 "задач, а також, у своєму рідному розмірі, як\n"
 
 msgid ""
+" as two logical volumes in one thin pool, so this is where you\n"
+"can see and grow them. See "
+msgstr ""
+
+msgid ""
 " ask a running broker to open or close its listeners and therefore work\n"
 "without root; with no broker answering they fall back to "
 msgstr ""
@@ -1297,6 +1561,9 @@ msgstr ""
 
 msgid " ask for confirmation first, with "
 msgstr " спершу питають підтвердження, з кнопкою "
+
+msgid " asks for the passphrase when it finds one. See\n"
+msgstr ""
 
 msgid ""
 " at\n"
@@ -1354,6 +1621,10 @@ msgid ""
 msgstr ""
 " оскільки жодне UFLinux зображення не створює розподіл\n"
 " для обміну. Сервіс створює файл один раз, позначає його "
+
+#, fuzzy
+msgid " becomes "
+msgstr " називає "
 
 msgid " before checking it."
 msgstr " перед перевіркою."
@@ -1414,6 +1685,11 @@ msgstr ""
 msgid " but disables "
 msgstr " але деактивує "
 
+msgid ""
+" button that updates packaged software.\n"
+"On the command line:"
+msgstr ""
+
 msgid " button."
 msgstr " ."
 
@@ -1458,11 +1734,24 @@ msgstr ""
 "розташовуються за одинарною стрілкою, щоб не витісняти годинник на вузькій "
 "панелі."
 
+msgid ""
+" can enable or\n"
+"disable a source without editing yours."
+msgstr ""
+
+msgid ""
+" can store a partition as an encrypted device, protected by a\n"
+"passphrase. The drive then appears in Files as "
+msgstr ""
+
 msgid " can undo the most recent supported file operation."
 msgstr " може скасувати останню підтримувану операцію з файлами."
 
 msgid " cancels and "
 msgstr " скасовує та "
+
+msgid " cannot read an index."
+msgstr ""
 
 msgid ""
 " carefully before confirming. The\n"
@@ -1474,6 +1763,13 @@ msgstr ""
 
 msgid " certify wireless association."
 msgstr " сертифікує асоціацію бездротової мережі."
+
+msgid ""
+" Check the clock. A clock that is far out makes\n"
+"every certificate look invalid, and a network that has just come up can be "
+"slow to\n"
+"reach a time server. "
+msgstr ""
 
 msgid ""
 " checks for\n"
@@ -1510,12 +1806,27 @@ msgid " clock synchronizer — no "
 msgstr " синхронізатор годинника — ні "
 
 msgid ""
+" Close it and open it again; a\n"
+"window's last size and position are remembered per application."
+msgstr ""
+
+msgid ""
 " closes the session and returns to the login screen, where you can sign in "
 "again or\n"
 "choose another account."
 msgstr ""
 " завершує сесію та повертає на екран входу, де можна увійти знову або "
 "вибрати інший обліковий запис."
+
+msgid ""
+" collects the hardware inventory, kernel, driver and sensor\n"
+"readings into one file you can attach to a report: press "
+msgstr ""
+
+msgid ""
+" collects the same kind of detail as a\n"
+"file you can attach: "
+msgstr ""
 
 msgid ""
 " colour scheme, and the\n"
@@ -1558,6 +1869,11 @@ msgstr ""
 
 msgid " configuration. See\n"
 msgstr " конфігурація. Див.\n"
+
+msgid ""
+" confirms — the\n"
+"elevator on a solid-state drive is whatever the kernel chose."
+msgstr ""
 
 msgid ""
 " connection the lock screen\n"
@@ -1609,11 +1925,34 @@ msgid " covering Pi 3, 4 and 5"
 msgstr " , що охоплює Pi 3, 4 та 5"
 
 msgid ""
+" covers a machine that does not\n"
+"reach the desktop at all."
+msgstr ""
+
+msgid ""
 " covers all three installer entry points. You can\n"
 "also use a preinstalled "
 msgstr ""
 " охоплює всі три точки входу засобу встановлення. Ви також можете "
 "використовувати попередньо встановлений "
+
+msgid ""
+" covers everything that is not a file: partitions, formats, health\n"
+"checks and whole-drive images. "
+msgstr ""
+
+msgid ""
+" covers the everyday half of the same\n"
+"subject — mounting a stick, ejecting a card and seeing how much room is left."
+msgstr ""
+
+msgid " covers the pipeline, and\n"
+msgstr ""
+
+msgid ""
+" covers what the server then\n"
+"serves."
+msgstr ""
 
 msgid ""
 " creates the standard folders at login\n"
@@ -1656,6 +1995,13 @@ msgid " device tree."
 msgstr " дерево пристроїв."
 
 msgid ""
+" directory — so two flavours can be installed\n"
+"side by side and you can point the bootloader at either while keeping the "
+"entry that\n"
+"works."
+msgstr ""
+
+msgid ""
 " disables animations when the renderer is software\n"
 "or unknown. Choose "
 msgstr ""
@@ -1664,6 +2010,16 @@ msgstr ""
 
 msgid " disables H.264 entirely. The frame rate is capped by "
 msgstr " повністю вимикає H.264. Частота кадрів обмежена "
+
+#, fuzzy
+msgid ""
+" documents the graphical path and what the\n"
+"installer writes."
+msgstr " у графічному або текстовому засобі встановлення.\n"
+
+#, fuzzy
+msgid " does the same thing from "
+msgstr " робить те саме:"
 
 msgid " does the same:"
 msgstr " робить те саме:"
@@ -1730,6 +2086,23 @@ msgid " encoder, which needs the optional\n"
 msgstr " кодеру, для якого потрібен необов'язковий\n"
 
 msgid ""
+" ending, and it is your decision whether to\n"
+"look at it:"
+msgstr ""
+
+msgid " entry"
+msgstr ""
+
+msgid ""
+" entry and an AppStream component are installed, with a licence and a\n"
+"homepage that match the recipe."
+msgstr ""
+
+#, fuzzy
+msgid " entry beside it"
+msgstr " з’являється поруч із мережею."
+
+msgid ""
 " environment of all four projects. Compilation uses temporary keys. Back up "
 "the private key separately and keep it out of source control and off the "
 "nginx server."
@@ -1752,6 +2125,9 @@ msgid ""
 msgstr ""
 " подію. Одночасно може бути відкрито лише одне меню лотка, і випадаюче меню "
 "залишається відкритим, доки одне з його меню відкрите."
+
+msgid " explains the rest of that screen."
+msgstr ""
 
 msgid ""
 " extracts\n"
@@ -1784,8 +2160,19 @@ msgstr ""
 msgid " feature verifies native renderer takeover; and\n"
 msgstr " , перевіряє перехід до нативного рендерера; та\n"
 
+msgid " file and read what it says"
+msgstr ""
+
+msgid ""
+" file to a USB stick, which is\n"
+"how you make installation media."
+msgstr ""
+
 msgid " file:"
 msgstr " ."
+
+msgid " file. Leaving them alone is safe: the system keeps using your copy."
+msgstr ""
 
 msgid ""
 " files and matching GSettings schema defaults.\n"
@@ -1811,6 +2198,9 @@ msgstr ""
 "вбудований\n"
 "у ядро, не має "
 
+msgid " files: choosing "
+msgstr ""
+
 msgid ""
 " filters. Use Up and Down to\n"
 "select a result and see its details, then press Enter to open it. On narrow\n"
@@ -1828,6 +2218,17 @@ msgid ""
 "Ubuntu runners:"
 msgstr " flag. На виконавчих системах Ubuntu:"
 
+msgid ""
+" FlatPark publishes a\n"
+"short list of its applications rather than the full metadata Flathub does, "
+"so\n"
+"Store can show what an application is called and where it came from, but not "
+"a\n"
+"gallery. Opening the application's own homepage from its page usually "
+"answers the\n"
+"question."
+msgstr ""
+
 msgid " flavour"
 msgstr " смак"
 
@@ -1841,6 +2242,10 @@ msgid ""
 msgstr ""
 " варіант (найновіший випуск 7.4, включно з кандидатом на випуск, плюс набір "
 "патчів RV2)"
+
+#, fuzzy
+msgid " flavour adds a "
+msgstr " смак"
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
@@ -1867,11 +2272,37 @@ msgid ""
 msgstr " образ ядра варіанту та initramfs з цих двох шляхів. Поруч з "
 
 msgid ""
+" folder holds blank documents — text, Markdown, web page, CSV\n"
+"table, JSON, shell script and the three OpenDocument formats — in your own "
+"language.\n"
+"That is what Files offers when you right-click an empty folder and choose a "
+"new\n"
+"document, so the first thing you create is already a file you can open."
+msgstr ""
+
+msgid ""
+" folder, which\n"
+"already holds a few sample tracks so the player has something to show. The\n"
+"samples are yours to delete."
+msgstr ""
+
+msgid ""
+" folders, and Files offers them in its sidebar from the\n"
+"first login. Three of them already hold something: a picture in "
+msgstr ""
+
+msgid ""
 " for\n"
 "live CPU, memory, or process activity, and\n"
 msgstr ""
 " для\n"
 "активності процесора, пам’яті або процесів у реальному часі, а\n"
+
+#, fuzzy
+msgid ""
+" for\n"
+"the file manager, "
+msgstr "Файловий менеджер"
 
 msgid ""
 " for\n"
@@ -1932,6 +2363,9 @@ msgstr " для сумісності зображень."
 msgid " for images and archives"
 msgstr " для зображень та архівів"
 
+msgid " for machine policy,\n"
+msgstr ""
+
 msgid ""
 " for measured\n"
 "numbers."
@@ -1971,6 +2405,15 @@ msgstr " для PowerPC якщо режим вибирається явно. П�
 msgid " for screenshots and "
 msgstr " для знімків екрана та "
 
+#, fuzzy
+msgid ""
+" for sign-in and locking, starting the UFLinux desktop\n"
+"directly with no session selector;"
+msgstr ""
+"ReGreet як привітальний менеджер, з використанням темного стилю adw-gtk3, "
+"запускаючи UFLinux робочий стіл\n"
+" безпосередньо без вибору сеансу;"
+
 msgid ""
 " for SMB, NFS, SFTP, WebDAV\n"
 "or FTP. Manual SMB and NFS mounts ask for your local account password.\n"
@@ -2000,8 +2443,20 @@ msgstr ""
 " для самої\n"
 "дистрибуції. Див. "
 
+#, fuzzy
+msgid ""
+" for the animation\n"
+"itself."
+msgstr ""
+" для самої\n"
+"дистрибуції. Див. "
+
 msgid " for the architecture — "
 msgstr " для архітектури — "
+
+#, fuzzy
+msgid " for the compositor defaults and\n"
+msgstr " для деталей підключення та\n"
 
 msgid " for the configured coverage."
 msgstr " для налаштованого охоплення."
@@ -2025,6 +2480,21 @@ msgstr " для конфігурації репозиторію."
 
 msgid " for the stages and work-directory rules, and\n"
 msgstr " щодо етапів та правил робочого каталогу, а також\n"
+
+msgid ""
+" for the Store, and so on. Each script\n"
+"knows what its upstream publishes and how to recognise a real release, "
+"rewrites the\n"
+"version and the checksums it owns, and leaves everything else alone. Run one "
+"with\n"
+msgstr ""
+
+msgid ""
+" for the theme. Copy a file to your own\n"
+"configuration rather than editing the packaged one, or the next update will "
+"leave\n"
+"it behind as an "
+msgstr ""
 
 msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
@@ -2052,16 +2522,28 @@ msgstr ""
 "тести мають пройти знову — не вдавайтеся до позначення провалених цілей як "
 "необов'язкових, щоб здійснити випуск."
 
+#, fuzzy
+msgid " for what an update does."
+msgstr " , щоб дізнатися більше про засіб запису та апаратне забезпечення."
+
 msgid " for x86_64 legacy BIOS or\n"
 msgstr " для застарілого x86_64 BIOS або\n"
 
 msgid " freeze those repositories."
 msgstr " заморозьте ті репозиторії."
 
+msgid " from "
+msgstr " з "
+
 msgid ""
 " from an\n"
 "interactive live console."
 msgstr " з інтерактивної живої консолі."
+
+msgid ""
+" from Flathub or FlatPark install alongside\n"
+"packaged software. A downloaded "
+msgstr ""
 
 msgid ""
 " from Start. The overview lists the processor,\n"
@@ -2083,6 +2565,13 @@ msgid ""
 " from the Start menu to\n"
 "see what your machine is doing right now. Where "
 msgstr " з меню запуску, щоб побачити, що саме зараз робить ваша машина. Якщо "
+
+msgid ""
+" from the Start menu. Pick a drive on the left and Disks shows its\n"
+"partitions, its size and what is stored in them. The menu over a drive and "
+"the\n"
+"menu over a partition between them offer:"
+msgstr ""
 
 msgid " from the taskbar or press "
 msgstr " з робочого столу або натисніть "
@@ -2124,6 +2613,15 @@ msgstr ""
 "вашій іконочній темі."
 
 msgid ""
+" gives the key fingerprint, the\n"
+"layout of the repository and the host the installation images are served "
+"from."
+msgstr ""
+
+msgid " goes to the end. Boot "
+msgstr ""
+
+msgid ""
 " GPT disk images for specific\n"
 "machines and boards. A device image is written straight to the disk, SD card "
 "or eMMC, boots\n"
@@ -2138,14 +2636,35 @@ msgstr ""
 "розширюється, щоб зайняти все місце на носії під час першого запуску. Тут "
 "немає squashfs modloop, немає "
 
+msgid ""
+" group during installation, which\n"
+"is what makes you an administrator."
+msgstr ""
+
 msgid " GRUB is installed as "
 msgstr " GRUB встановлений як "
 
 msgid " GRUB's "
 msgstr " GRUB-у "
 
+msgid ""
+" handles everything that is not a file: partitions, formats, swap,\n"
+"SMART health, and writing or mounting a saved image of a whole drive. It "
+"talks to\n"
+"the same "
+msgstr ""
+
 msgid " hands the screen to the\n"
 msgstr " передає екран\n"
+
+#, fuzzy
+msgid " has an "
+msgstr " скасовує та "
+
+msgid ""
+" has not been migrated, and the migration removes\n"
+"them."
+msgstr ""
 
 msgid ""
 " has Output and Input tabs. Select a device name to change the default.\n"
@@ -2165,6 +2684,10 @@ msgid ""
 msgstr ""
 " має окремі тести встановлення та перезавантаження, які контролюють "
 "оприлюднення."
+
+#, fuzzy
+msgid " helper beside it"
+msgstr " з’являється поруч із мережею."
 
 msgid ""
 " holds the APKBUILD and the\n"
@@ -2197,6 +2720,22 @@ msgstr ""
 
 msgid " identifying device, method and observation. Then run:"
 msgstr " для ідентифікації пристрою, методу та спостереження. Потім виконайте:"
+
+msgid " If the machine hangs during boot, set\n"
+msgstr ""
+
+msgid " If the trouble began with an update,\n"
+msgstr ""
+
+msgid ""
+" if the upstream name is not what a person would\n"
+"call it."
+msgstr ""
+
+msgid ""
+" if you want to set something the\n"
+"panels do not offer: the session adds its own layers "
+msgstr ""
 
 msgid " image"
 msgstr " зображення"
@@ -2292,11 +2831,26 @@ msgstr " у\n"
 
 msgid ""
 " in\n"
+"its menu often finds the thing on the first try. Beyond that, "
+msgstr ""
+
+msgid ""
+" in\n"
 "Start. Select "
 msgstr " у меню Початок. Виберіть "
 
 msgid " in "
 msgstr " у "
+
+msgid ""
+" in a terminal gives the same numbers for the whole machine. To make room,\n"
+"start with "
+msgstr ""
+
+msgid ""
+" in its menu before\n"
+"you unplug it. Mounting your own removable media needs no password."
+msgstr ""
 
 msgid ""
 " in one LVM thin pool.\n"
@@ -2352,6 +2906,10 @@ msgstr " у «Параметри» → «Живлення»: оберіть "
 
 msgid " in Settings and run "
 msgstr " у Параметрах і запустіть "
+
+#, fuzzy
+msgid " in that application.\n"
+msgstr " (застосунок —\n"
 
 msgid ""
 " in that file when\n"
@@ -2413,6 +2971,9 @@ msgstr ""
 
 msgid " in the MBR, "
 msgstr " у MBR, "
+
+msgid " in the menu and search again."
+msgstr ""
 
 msgid ""
 " in the Nura\n"
@@ -2483,11 +3044,29 @@ msgstr ""
 "віртуальна машина перевіряє справжні переходи TLP\n"
 "та поведінку фізичної кнопки «Нічого не робити» та «Вимкнути»."
 
+msgid " inside "
+msgstr ""
+
 msgid " installed, turn on "
 msgstr " , увімкніть "
 
+msgid ""
+" installs into your own folder with no authentication at all, and hides\n"
+"those applications from other accounts. See\n"
+msgstr ""
+
 msgid " installs three configuration drop-ins."
 msgstr " встановлює три модулі конфігурації типу drop-in."
+
+msgid " instead to watch the same messages during startup."
+msgstr ""
+
+msgid ""
+" instead: a self-contained bundle that carries its own\n"
+"libraries, so the same file runs on any Linux desktop. Two Flatpak "
+"catalogues are\n"
+"configured before you log in for the first time, and "
+msgstr ""
 
 msgid " into "
 msgstr " у "
@@ -2538,6 +3117,11 @@ msgstr ""
 "переходьте за посиланням просто до "
 
 msgid ""
+" is also where you\n"
+"turn the CPU vulnerability workarounds back on; see\n"
+msgstr ""
+
+msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
 "exits after its last window closes — no shell processes poll for status."
 msgstr ""
@@ -2555,6 +3139,24 @@ msgstr ""
 " збирається лише для x86_64, оскільки відкриті модулі ядра, з якими він "
 "відповідає, публікуються лише для цієї архітектури; матриця, крок злиття та "
 "репозиторій пропускають його в інших випадках."
+
+msgid " is cheap."
+msgstr ""
+
+msgid ""
+" is configured before you first start\n"
+"it: HTTPS-Only mode, tracking protection with cryptomining and "
+"fingerprinting\n"
+"blocked, uBlock Origin installed, telemetry and studies off, no sponsored "
+"content\n"
+"on the home page, no account or sync asked for at startup, and no third-"
+"party\n"
+"DNS override — the browser uses the network the machine uses."
+msgstr ""
+
+#, fuzzy
+msgid " is described in "
+msgstr " не встановлено у\n"
 
 msgid " is dropped."
 msgstr " , відключається."
@@ -2575,6 +3177,10 @@ msgid ""
 msgstr ""
 " потрібен лише на етапі збірки. Індикатор очікування складається з 24 кадрів "
 "з кроком у 15 градусів, анімований самим модулем "
+
+#, fuzzy
+msgid " is not used here — "
+msgstr " в інших випадках — "
 
 msgid ""
 " is on by\n"
@@ -2607,12 +3213,34 @@ msgid " is set in\n"
 msgstr " не встановлено у\n"
 
 msgid ""
+" is the installer without the window — the same engine the\n"
+"graphical installer drives, and the one to use for a machine you will not "
+"sit at."
+msgstr ""
+
+msgid ""
 " is the normal way in:\n"
 "it turns the service on and off, and every change it makes goes through the\n"
 msgstr ""
 " це звичайний спосіб входу:\n"
 "він умикає та вимикає сервіс, і кожна зміна, яку він робить, проходить "
 "через\n"
+
+#, fuzzy
+msgid ""
+" is the normal way in. It offers the signed UFLinux\n"
+"repository, Alpine's "
+msgstr ""
+"повний список репозиторіїв оновлень стабільної версії — підписаний UFLinux "
+"репозиторій, відповідний\n"
+"Alpine "
+
+msgid ""
+" is the normal way to install software on UFLinux, and most\n"
+"programs it offers come from the UFLinux package repository. Some "
+"applications are\n"
+"published as "
+msgstr ""
 
 msgid " is the online storefront for the same catalogue\n"
 msgstr " — це інтернет-крамниця того самого каталогу,\n"
@@ -2625,6 +3253,14 @@ msgstr ""
 ". Кілька поширених значень також можна задати в синтаксисі оболонки в "
 
 msgid ""
+" is the UFLinux way to reach a text\n"
+"session. See "
+msgstr ""
+
+msgid " is the user-facing half of this."
+msgstr ""
+
+msgid ""
 " is what bounds the RAM zram actually consumes: once it is reached, further "
 "writes\n"
 "fail instead of pushing the system deeper into memory pressure. "
@@ -2633,6 +3269,17 @@ msgstr ""
 "досягнуто, подальші записи\n"
 "зазнають невдачі замість того, щоб ще більше заганяти систему під тиск на "
 "пам’ять. "
+
+msgid ""
+" is what skips\n"
+"them. See "
+msgstr ""
+
+#, fuzzy
+msgid " is where that is recorded."
+msgstr ""
+"\n"
+"пояснює, де зберігається все інше."
 
 msgid ""
 " ISO, tested in QEMU with legacy BIOS and UEFI.\n"
@@ -2745,14 +3392,31 @@ msgstr ""
 "браузера щодо\n"
 "build lock та встановлюють їх під тими самими назвами, що й "
 
+msgid ""
+" lists which\n"
+"file holds which setting, so you can put back the parts you want."
+msgstr ""
+
 msgid " load the required modules first."
 msgstr " Модулі дисплея завантажуються з"
 
 msgid " loads "
 msgstr " навантаження "
 
+msgid ""
+" locks the screen. Inside a remote session it tells you the screen\n"
+"is not locked instead of locking you out, because that session ends when you "
+"log\n"
+"out of it."
+msgstr ""
+
 msgid " mail"
 msgstr " пошта"
+
+msgid ""
+" makes for you. Two things the driver needs are worth\n"
+"knowing when a machine has the package but no picture: "
+msgstr ""
 
 msgid ""
 " may control\n"
@@ -2768,6 +3432,14 @@ msgstr " означає, що образ було запущено на фізи
 
 msgid " media player and "
 msgstr " медіаплеєра та "
+
+msgid " Messages go to "
+msgstr ""
+
+msgid ""
+" mixes\n"
+"their applications into the same list as packaged ones."
+msgstr ""
 
 msgid ""
 " mkinitfs collects firmware by\n"
@@ -2815,6 +3487,11 @@ msgstr ""
 
 msgid " module with "
 msgstr " з параметром "
+
+msgid ""
+" Move your desktop\n"
+"configuration away and log in again; the session writes a fresh copy:"
+msgstr ""
 
 msgid " moves focus between panes."
 msgstr " переміщує фокус між панелями."
@@ -2871,6 +3548,16 @@ msgstr ""
 "працюватиме в будь-якому клієнті, на який ви перейдете."
 
 msgid ""
+" offers two choices: who Flatpak applications are installed\n"
+"for, and whether the store checks for updates in the background when you log "
+"in and\n"
+"come online. The rest of its behaviour is recorded in\n"
+msgstr ""
+
+msgid " on "
+msgstr " на "
+
+msgid ""
 " on 17 November 2026. It appears on the\n"
 "taskbar Start button and as the "
 msgstr ""
@@ -2894,6 +3581,11 @@ msgid " on all four targets"
 msgstr " на всіх чотирьох цілях"
 
 msgid ""
+" On an NVIDIA machine, start the entry\n"
+"labelled "
+msgstr ""
+
+msgid ""
 " on every architecture and target, including the live image\n"
 "and device images. The reasoning is that this is a single-user desktop, and "
 "speculative-execution\n"
@@ -2913,6 +3605,15 @@ msgstr ""
 
 msgid " on it rather than trusting the shipped "
 msgstr " на ньому, а не довіряє вбудованому "
+
+#, fuzzy
+msgid " on its own "
+msgstr " відкривається на "
+
+msgid ""
+" on one of those decompresses while it writes, so a downloaded image does\n"
+"not have to be unpacked first."
+msgstr ""
 
 msgid ""
 " on release tags. Release builds use Cargo's default\n"
@@ -2990,6 +3691,13 @@ msgstr ""
 "для іншої особи. Виберіть цільовий диск, перегляньте зміни на диску та "
 "підтвердіть встановлення. Виберіть "
 
+msgid ""
+" on the kernel command line overrides it for\n"
+"one boot. And the queue discipline on a rotating disk is BFQ with low "
+"latency and\n"
+"128 KiB read-ahead, which "
+msgstr ""
+
 msgid " on the live desktop or choose "
 msgstr " на стільниці в режимі перегляду або виберіть "
 
@@ -3065,12 +3773,23 @@ msgstr ""
 "входів потрібен пароль."
 
 msgid ""
+" opens an image file as a folder, so you can look inside\n"
+"it without writing anything."
+msgstr ""
+
+msgid " opens an RDP listener, and it is "
+msgstr ""
+
+msgid ""
 " opens first on live ISO\n"
 "boots. Choose "
 msgstr " відкриває спочатку під час завантаження живого ISO. Виберіть "
 
 msgid " opens hidden and enterprise Wi-Fi setup."
 msgstr " відкриває приховану та корпоративну Wi-Fi налаштування."
+
+msgid " opens in the Store for review."
+msgstr ""
 
 msgid " opens on "
 msgstr " відкривається на "
@@ -3105,8 +3824,24 @@ msgstr ""
 msgid " opens the selection. "
 msgstr " відкриває вибраний пункт. "
 
+msgid " opens the Settings window, and is useful from a launcher:"
+msgstr ""
+
+msgid ""
+" opens the Start menu from a script, which is how a\n"
+"keybinding outside the compositor can reach it."
+msgstr ""
+
+#, fuzzy
+msgid " opens them and "
+msgstr " відкривається на "
+
 msgid " opens when you first start a new "
 msgstr " відкривається, коли ви вперше запускаєте новий "
+
+#, fuzzy
+msgid " opens your "
+msgstr " відкривається на "
 
 msgid " opens your first session. Use your new password on later boots."
 msgstr ""
@@ -3125,9 +3860,6 @@ msgstr ""
 
 msgid " option in\n"
 msgstr " значення\n"
-
-msgid " option. Pila uses the "
-msgstr " . Pila використовує розділ "
 
 msgid " or\n"
 msgstr " або\n"
@@ -3160,9 +3892,10 @@ msgstr " або в "
 msgid " or inspect published APKs in the "
 msgstr " або перегляньте опубліковані APK у "
 
+#, fuzzy
 msgid ""
 " or log out\n"
-"to end the desktop. The next launch opens ReGreet for account selection."
+"to end the desktop. The next launch asks you to sign in again."
 msgstr ""
 " або вийдіть, щоб завершити роботу стільниці. При наступному запуску "
 "відкриється ReGreet для вибору облікового запису."
@@ -3296,11 +4029,11 @@ msgstr " ніколи не встановлюється."
 msgid " package is what an installed system gets, and it pulls in:"
 msgstr " — це те, що отримує встановлена система, і вона тягне за собою:"
 
+#, fuzzy
 msgid ""
 " package so that selecting the variant\n"
 "also pulls the scheme it extends. GTK and GSettings pick it up from the drop-"
-"ins below,\n"
-"ReGreet from its "
+"ins below. Pila uses the "
 msgstr ""
 " пакет, щоб вибір варіанта\n"
 "також притягував схему, яку він розширює. GTK і GSettings беруть її з "
@@ -3324,6 +4057,15 @@ msgid ""
 msgstr ""
 " версію пакета та версію за замовчуванням дистрибутива. Збільште\n"
 "значення для зацікавлених джерел "
+
+#, fuzzy
+msgid " package, "
+msgstr " . "
+
+msgid ""
+" package, and every index is signed\n"
+"with it. Older UFLinux keys are retired: a system that still carries\n"
+msgstr ""
 
 msgid ""
 " package, and falls back to software OpenH264 and then RemoteFX. The web\n"
@@ -3406,11 +4148,24 @@ msgstr ""
 "мають свої. Самі\n"
 "«Параметри» можна шукати за "
 
+#, fuzzy
+msgid " page, and\n"
+msgstr ", і\n"
+
+msgid ""
+" page, where each drive reports what it holds and how much of it is\n"
+"free. Click a drive to open it; use "
+msgstr ""
+
 msgid " page."
 msgstr " ."
 
 msgid " panel to find more controls."
 msgstr " , щоб знайти більше керувань."
+
+#, fuzzy
+msgid " password rather than a separate one."
+msgstr " як окремий процес."
 
 msgid " password:"
 msgstr " пароля:"
@@ -3442,11 +4197,11 @@ msgstr ""
 "завантажила, перш ніж\n"
 "встановлювати щось."
 
+#, fuzzy
 msgid ""
 " pins minirootfs hashes, commit archive hashes for the vendored\n"
-"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the\n"
-"Pila and ReGreet), feature choices, and the default source epoch. Downloaded "
-"files are\n"
+"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and\n"
+"Pila), feature choices, and the default source epoch. Downloaded files are\n"
 "re-checked on every reuse."
 msgstr ""
 " фіксує хеші minirootfs, хеші архівів комітів для вбудованих\n"
@@ -3510,12 +4265,27 @@ msgstr ""
 msgid " prefers the out-of-process "
 msgstr " надає перевагу зовнішньому процесу "
 
+msgid ""
+" prefix. Those are the ones this page lists:\n"
+"they are the command-line face of things you can also do in\n"
+msgstr ""
+
 msgid " prepares a computer for someone else to set up on first boot."
 msgstr ""
 " готує комп’ютер для налаштування іншою особою під час першого завантаження."
 
 msgid " printers and\n"
 msgstr " принтерами та\n"
+
+#, fuzzy
+msgid " Printing is off until you turn it on:\n"
+msgstr ""
+", тому ніщо не слухає на жодному порту, доки ви не увімкнете його — див. "
+
+msgid ""
+" prints the graphics path the compositor settled on. It\n"
+"is the first line to include in a graphics bug report."
+msgstr ""
 
 msgid " process"
 msgstr " процес"
@@ -3535,6 +4305,14 @@ msgstr ""
 "віджетами, розташуванням та каталогом програм, і зберігає їх між відкриттями "
 "— тому меню з’являється миттєво, а GTK та композитор малюють буфери лише "
 "тоді, коли вікно стає видимим."
+
+msgid ""
+" project of the UFLinux feed, next\n"
+"to the system packages and under the same signing key. Publication checks "
+"that every\n"
+"application the release is supposed to ship is actually present for every\n"
+"architecture, so a release either has an application or does not exist.\n"
+msgstr ""
 
 msgid " prompts"
 msgstr " сповіщення"
@@ -3573,11 +4351,23 @@ msgstr ""
 "."
 
 msgid ""
+" Re-enter the key with the keyboard layout you think\n"
+"you are using: a wrong layout turns a right key into a wrong one. "
+"Enterprise\n"
+"networks need the identity and method the network expects, in\n"
+msgstr ""
+
+msgid ""
 " reads its request from standard\n"
 "input; "
 msgstr ""
 " зчитує свій запит із стандартного\n"
 "входу; "
+
+msgid ""
+" recipe plus any downstream patches.\n"
+"A recipe names:"
+msgstr ""
 
 msgid ""
 " records\n"
@@ -3601,6 +4391,10 @@ msgid ""
 msgstr ""
 " оновлює цей вигляд під час входу, щоб сканер, підключений пізніше, "
 "з’являвся без перезавантаження."
+
+#, fuzzy
+msgid " reinstalls the files of one package."
+msgstr ". Залиште місце для встановлених файлів та кешу пакетів."
 
 msgid " release references"
 msgstr " посилання на випуск"
@@ -3635,6 +4429,11 @@ msgstr ""
 "бути відкрито знову з Мережі після входу в систему."
 
 msgid ""
+" Rename your desktop configuration and log in\n"
+"again; the session writes a fresh copy:"
+msgstr ""
+
+msgid ""
 " renders the\n"
 "simplified website SVG into the fallback image at its native 220 × 220 size, "
 "keeping the white\n"
@@ -3658,6 +4457,17 @@ msgstr ""
 "одночасно в обох\n"
 "репозиторіях. Nura ніколи не вказується в "
 
+msgid ""
+" report. If the problem is in\n"
+"a log, the lines around the failure from "
+msgstr ""
+
+msgid ""
+" reports that it cannot\n"
+"read an index is a system that has not been given the current package tools. "
+"The\n"
+msgstr ""
+
 msgid " repositories (see "
 msgstr " сховища (див. "
 
@@ -3667,6 +4477,9 @@ msgid ""
 msgstr ""
 " репозиторії залишаються\n"
 "увімкненими, тому звичайні пакети Alpine працюють як зазвичай."
+
+msgid " repository, one directory per package under\n"
+msgstr ""
 
 msgid " requests and "
 msgstr " запити та ⟦1⟧ "
@@ -3695,6 +4508,10 @@ msgstr ""
 " Правило обирає BFQ із низькою затримкою, коли це можливо, та\n"
 "128 КіБ попереднього читання на обертових дисках. SSD зберігають свій "
 "типовий планувальник."
+
+#, fuzzy
+msgid " run the benchmarks first; "
+msgstr "Спершу виконайте перевірки репозиторіїв:"
 
 msgid ""
 " runlevel after\n"
@@ -3725,11 +4542,42 @@ msgstr " запускається на рівні "
 msgid " runs on version tags and on manual runs with both "
 msgstr " запускається на тегах версій і на ручних запусках з обома "
 
+#, fuzzy
+msgid " runs the first form with the chooser; "
+msgstr " на стільниці в режимі перегляду або виберіть "
+
+msgid ""
+" say what the\n"
+"network stack can see. See "
+msgstr ""
+
+msgid ""
+" says the repository publishes the current index format. Alpine's own\n"
+"repositories are listed next to it, under their own trust root, so a package "
+"from\n"
+"Alpine is verified by Alpine's key and a package from UFLinux by UFLinux's:"
+msgstr ""
+
+msgid ""
+" says whether the backend is\n"
+"installed and what it can do."
+msgstr ""
+
+msgid ""
+" says which\n"
+"file holds what."
+msgstr ""
+
 msgid " scanners."
 msgstr " сканерами."
 
 msgid " scans for 30 seconds. Select "
 msgstr " сканує протягом 30 секунд. Виберіть "
+
+msgid ""
+" Screen capture needs the recorder\n"
+"package for video. "
+msgstr ""
 
 msgid " secret. Configure\n"
 msgstr " таємниця. Налаштувати\n"
@@ -3785,6 +4633,11 @@ msgstr " консолі послідовного порт."
 
 msgid " serves a login page and the wasm client on port "
 msgstr " обслуговує сторінку входу та клієнт WASM на порту "
+
+msgid ""
+" service that Files uses for automounting, so a drive you\n"
+"format there shows up straight away. See\n"
+msgstr ""
 
 msgid ""
 " session — its own compositor, session bus and autostart —\n"
@@ -3861,6 +4714,31 @@ msgstr ""
 "У разі наявності режимів живлення листок вибирає «Економія енергії», шкали\n"
 "вибирають «Збалансований», а спідометр — «Продуктивність»."
 
+msgid " shows free space on every drive in its "
+msgstr ""
+
+#, fuzzy
+msgid " shows the setting, and\n"
+msgstr " відкриває вибраний пункт. "
+
+#, fuzzy
+msgid " shows what is installed."
+msgstr " ніколи не встановлюється."
+
+#, fuzzy
+msgid " shows what the session can see."
+msgstr " — з чого складається сесія."
+
+msgid ""
+" shows which accounts are administrators and which are\n"
+"standard. A standard account can do everything except change the system."
+msgstr ""
+
+msgid ""
+" shows which time server the machine\n"
+"uses."
+msgstr ""
+
 msgid ""
 " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\n"
 "are available. The switch in the Wi-Fi tab controls that radio. "
@@ -3880,6 +4758,9 @@ msgid ""
 "Download the assets named in "
 msgstr " супутній файл. Завантажте активи, назви яких вказано в "
 
+msgid " skips the startup animation on one boot, and\n"
+msgstr ""
+
 msgid ""
 " slider steps from 50%\n"
 "to 400% in increments of 25 percentage points and includes the display's\n"
@@ -3895,11 +4776,24 @@ msgstr ""
 " тож той самий диск завантажується на машині без змінної завантаження, і\n"
 "запис для "
 
+msgid ""
+" Some machines have a hardware switch or a function key that\n"
+"turns the radio off in the firmware; the panel says so, and no software "
+"setting\n"
+"overrides it. Otherwise "
+msgstr ""
+
 msgid " stack for printing and scanning"
 msgstr " для друку та сканування"
 
 msgid " starts\n"
 msgstr " запускається\n"
+
+#, fuzzy
+msgid ""
+" starts a\n"
+"recording. See "
+msgstr "Почати запис одразу"
 
 msgid ""
 " starts a screen recording directly when Screen is the mode selected here.\n"
@@ -3919,6 +4813,9 @@ msgstr ""
 " розпочинає встановлення без завантаження стільниці. Оберіть\n"
 "свої регіональні формати, перевірте клавіатуру та оберіть часовий пояс."
 
+msgid " starts the service and then shows what it found. See\n"
+msgstr ""
+
 msgid " step uses the same controls as "
 msgstr " крок використовує ті ж керуючі елементи, що й "
 
@@ -3933,6 +4830,11 @@ msgid ""
 msgstr ""
 " досі вибирає прошивку для ініцрамфс\n"
 "драйверів, а живий корень містить "
+
+msgid ""
+" stores a partition as an encrypted device\n"
+"and "
+msgstr ""
 
 msgid " subpackages "
 msgstr " підпакети "
@@ -3956,6 +4858,15 @@ msgstr ""
 "запити розміром понад 256 КіБ відхиляються — це інтерфейс проєкту, а не "
 "загальний\n"
 "API для пересилання команд. "
+
+msgid ""
+" suite offered during installation is a Flatpak suite: it\n"
+"installs Steam and Discord from Flathub. On a machine with an NVIDIA card, "
+"the\n"
+"installer puts the driver in place first, so those applications see the "
+"graphics\n"
+"driver they were meant to run against."
+msgstr ""
 
 msgid " supports both BIOS and UEFI."
 msgstr " підтримує як BIOS, так і UEFI."
@@ -4005,6 +4916,10 @@ msgstr " » виконує чотири дії одночасно: запуск�
 msgid " tab manages "
 msgstr " вкладка керує "
 
+#, fuzzy
+msgid " tab, choose "
+msgstr ", виберіть "
+
 msgid ""
 " take\n"
 "precedence over the drop-in and may override the saved boot selection; the "
@@ -4018,6 +4933,17 @@ msgstr ""
 
 msgid " take precedence."
 msgstr " має пріоритет."
+
+msgid " takes "
+msgstr ""
+
+msgid " takes the shot without the flash or the sound. "
+msgstr ""
+
+msgid ""
+" talks to the running session. It changes the same settings\n"
+"the panels do, and it prints what it did."
+msgstr ""
 
 msgid ""
 " tap is a\n"
@@ -4066,6 +4992,12 @@ msgid ""
 msgstr " що вміщує меню запуску та "
 
 msgid ""
+" That happens when a packaged\n"
+"copy and a Flatpak copy are both installed. They are separate programs with\n"
+"separate settings. Remove the one you do not use in "
+msgstr ""
+
+msgid ""
 " that signs\n"
 "those packages, and a build resolves one exact release tag ("
 msgstr ""
@@ -4078,6 +5010,11 @@ msgid ""
 msgstr ""
 " Драйвер Adreno вбудований\n"
 "також, тому "
+
+msgid ""
+" The choice is yours and it is\n"
+"remembered for that application:"
+msgstr ""
 
 msgid ""
 " the HDMI output stayed black — which is what prompted giving the\n"
@@ -4103,6 +5040,11 @@ msgid ""
 msgstr ""
 " ядро залишається на власному рівні оптимізації Kbuild, оскільки зв’язування "
 "його модулів не пройшло перевірку захищеного читання на "
+
+msgid ""
+" the newest release, or to ship a\n"
+"fix without waiting for the daily run."
+msgstr ""
 
 msgid ""
 " The page says\n"
@@ -4153,8 +5095,16 @@ msgstr ""
 msgid " theme, which ships as its own\n"
 msgstr " , доступної в окремому пакунку\n"
 
+msgid " then tells you in one line whether the new index verifies.\n"
+msgstr ""
+
 msgid " therefore sets\n"
 msgstr " отже, задає\n"
+
+msgid ""
+" They cost performance on\n"
+"machines whose threat model does not need them, and the choice is yours:\n"
+msgstr ""
 
 msgid " thresholds rather than percentages — "
 msgstr " пороги, а не відсотки — "
@@ -4183,6 +5133,13 @@ msgid ""
 " to\n"
 "request another check. In a live session, use "
 msgstr " щоб запитати про ще одну перевірку. У живому сеансі скористайтеся "
+
+msgid ""
+" to\n"
+"require a username and password at local and Moonlight sign-in. Unlocking a "
+"desktop\n"
+"still shows the current user."
+msgstr ""
 
 msgid ""
 " to\n"
@@ -4229,6 +5186,11 @@ msgstr ""
 
 msgid " to advance and "
 msgstr " для переходу далі, а "
+
+msgid ""
+" to be passed as a module option, and the GPU firmware comes from the\n"
+"ordinary firmware package rather than from the driver."
+msgstr ""
 
 msgid ""
 " to bookmark it. To keep individual files handy,\n"
@@ -4307,6 +5269,15 @@ msgid " to continue without that suite."
 msgstr " щоб продовжити без цього набору."
 
 msgid ""
+" to create a Standard account or an\n"
+"Administrator. Select another user to reset their password, edit their "
+"display\n"
+"name, change their role or remove their account. Settings asks for "
+"administrator\n"
+"approval when you save protected changes."
+msgstr ""
+
+msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
 "("
 msgstr ""
@@ -4318,6 +5289,11 @@ msgstr " для від’єднання тому або "
 
 msgid " to edit or select."
 msgstr " для редагування або вибору."
+
+msgid ""
+" to edit your full name or review your account type.\n"
+"Choose "
+msgstr ""
 
 msgid " to enter a path or URI and "
 msgstr " ввести шлях або URI та "
@@ -4382,6 +5358,9 @@ msgstr ""
 " для його встановлення. Системи з непідтримуваними картками NVIDIA "
 "використовують стандартний графічний стек. На сторінці перелічено виявлені "
 "картки та статус їхньої підтримки."
+
+msgid " to jump to it."
+msgstr ""
 
 msgid ""
 " to keep the desktop available for five minutes. The same\n"
@@ -4475,6 +5454,13 @@ msgid " to pair a device or receive files."
 msgstr " з'єднати пристрій або отримати файли."
 
 msgid ""
+" to preview a wallpaper or select a local\n"
+"PNG, JPEG or WebP picture. When you save with administrator approval, "
+"Settings\n"
+"stores a public copy for local and Moonlight sign-in. Choose "
+msgstr ""
+
+msgid ""
 " to preview Dark and Light with your wallpaper or a solid colour.\n"
 "The managed GTK theme, Pila decorations, and taskbar follow the selected "
 "colour scheme.\n"
@@ -4545,6 +5531,11 @@ msgstr ""
 "розмітку диска та виконайте "
 
 msgid ""
+" to root does not\n"
+"work and a forgotten password cannot lock you out of administration. Instead:"
+msgstr ""
+
+msgid ""
 " to search\n"
 "the index. Press "
 msgstr ""
@@ -4564,6 +5555,22 @@ msgstr " , щоб шукати в поточній таблиці."
 
 msgid " to see the installed extensions. See\n"
 msgstr " , щоб переглянути встановлені розширення. Дивіться\n"
+
+msgid ""
+" to see versions a release no longer offers. A quoted phrase searches\n"
+"for that exact wording; the package name itself is matched exactly. Every "
+"filter and\n"
+"search is kept in the address, so a catalog page can be bookmarked or pasted "
+"to\n"
+"someone else and shows them the same list. A package page gives the download "
+"size and\n"
+"the installed size, the build date, licence and maintainer, its "
+"dependencies, what it\n"
+"provides, and every version indexed so far."
+msgstr ""
+
+msgid " to see what it would change without changing it:"
+msgstr ""
 
 msgid ""
 " to see where\n"
@@ -4622,6 +5629,10 @@ msgstr " щоб запустити сеанс стільниці як "
 msgid " to take a screenshot or start a recording."
 msgstr " для зняття знімка екрана або початку запису."
 
+#, fuzzy
+msgid " to the features list in\n"
+msgstr " і знайдіть результат у\n"
+
 msgid ""
 " to the path above before upgrading the kernel, or the\n"
 "board will not boot after it."
@@ -4653,6 +5664,12 @@ msgstr ""
 "оболонки."
 
 msgid ""
+" to use a\n"
+"different account. The network button shows wired status and lets you scan,\n"
+"join or disconnect Wi-Fi. Moonlight has no network or power controls."
+msgstr ""
+
+msgid ""
 " to view the system's repositories and Flatpak\n"
 "remotes or add a source. The store puts its own APK entries in\n"
 msgstr ""
@@ -4663,17 +5680,45 @@ msgstr ""
 msgid " turns the stack on."
 msgstr " не увімкне цю систему."
 
+msgid " turns them on for the next boot. See\n"
+msgstr ""
+
+msgid " twin."
+msgstr ""
+
 msgid " UFLinux boots with them "
 msgstr " UFLinux чоботи з ними "
 
 msgid " UFLinux sets up."
 msgstr " яку налаштовує UFLinux."
 
+msgid ""
+" until you turn it on\n"
+"in Settings. Clients pair with a PIN you read out to them.\n"
+"See "
+msgstr ""
+
+msgid ""
+" until you type that\n"
+"passphrase, and it locks again on unmount or restart. Nothing reads the "
+"contents\n"
+"without the passphrase, which is what makes a lost stick survivable. Keep a\n"
+"copy of the data elsewhere: a forgotten passphrase has no recovery path."
+msgstr ""
+
+msgid " URIs:"
+msgstr ""
+
 msgid " use "
 msgstr " використовувати "
 
 msgid " user, and no live session."
 msgstr " користувач, і жодного живого сеансу."
+
+msgid ""
+" uses that driver and\n"
+"the entries inside "
+msgstr ""
 
 msgid ""
 " using\n"
@@ -4703,6 +5748,9 @@ msgstr " префікс версії"
 
 msgid " wallpaper. See\n"
 msgstr " із GNOME. Див.\n"
+
+msgid " wants\n"
+msgstr ""
 
 msgid ""
 " was selected for\n"
@@ -4765,6 +5813,9 @@ msgid ""
 "mkinitfs and the\n"
 "installed "
 msgstr " спочатку завантажують потрібні модулі. "
+
+msgid " will stay missing until it is switched on."
+msgstr ""
 
 msgid ""
 " WireGuard tunnels. Import a client configuration\n"
@@ -4930,8 +5981,17 @@ msgstr ""
 "закрити меню. Клацання мишею за межами вікна негайно закриває його. Закриття "
 "програми скасує пошук, вибір і підтвердження, але не знищить каталог."
 
+#, fuzzy
+msgid " writes an "
+msgstr " принтерами та\n"
+
 msgid " you are signed in automatically as "
 msgstr " ви ввійдете автоматично як "
+
+msgid ""
+" your file, so your\n"
+"wording always wins."
+msgstr ""
 
 msgid ""
 "-compressed rather than Zstandard, because that is what this\n"
@@ -4952,6 +6012,18 @@ msgid ""
 msgstr ""
 ",\n"
 "і вмикає його з нижчим пріоритетом, щоб zram завжди спочатку заповнювався."
+
+msgid ""
+",\n"
+"because the package manager runs from memory during the upgrade."
+msgstr ""
+
+msgid ""
+",\n"
+"holding the open GPU kernel modules. Installing the kernel package does not "
+"pull it:\n"
+"the driver version is a separate decision, and it is the one\n"
+msgstr ""
 
 msgid ""
 ",\n"
@@ -4997,6 +6069,11 @@ msgstr ", за замовчуванням 30."
 
 msgid ""
 ", a\n"
+"couple of audio tracks in "
+msgstr ""
+
+msgid ""
+", a\n"
 "device problem can never leave a release half published."
 msgstr ""
 "], проблема з пристроєм ніколи не може залишити реліз напівопублікованим."
@@ -5031,6 +6108,9 @@ msgstr ""
 "тилінг вікон\n"
 ". Рядок завдань має окремі панелі «Мережа», Bluetooth, «Звук» і «Живлення»."
 
+msgid ", a read and write speed measurement for that partition."
+msgstr ""
+
 msgid ", a resident GTK4 process written for UFLinux"
 msgstr ", процес GTK4-резидента, написаний для UFLinux"
 
@@ -5041,8 +6121,16 @@ msgstr ""
 ", автономний образ GRUB, у якому вбудована рання конфіг\n"
 " локалізує ESP за допомогою файлу-маркера, а потім завантажує "
 
+msgid ""
+", add them to\n"
+"the line that starts with "
+msgstr ""
+
 msgid ", adds your account to the "
 msgstr ", додає ваш обліковий запис до "
+
+msgid ", an administrator can enable\n"
+msgstr ""
 
 msgid ""
 ", an outside click, or a repeated taskbar click dismisses it. The taskbar "
@@ -5070,6 +6158,11 @@ msgid ", and a "
 msgstr ", та один "
 
 msgid ""
+", and a machine that needs the unlock before the root\n"
+"filesystem mounts adds "
+msgstr ""
+
+msgid ""
 ", and Banana Pi\n"
 "F3 with "
 msgstr ""
@@ -5077,11 +6170,26 @@ msgstr ""
 "F3 з "
 
 msgid ""
+", and check the mute\n"
+"key: the microphone mute has its own state and its own light on some "
+"keyboards.\n"
+msgstr ""
+
+msgid ""
 ", and default manual runs build x86_64. Version tags\n"
 "and manual runs with "
 msgstr ""
 ", і типові ручні запуски будують x86_64. Теги версій\n"
 "та ручні запуски з "
+
+msgid ""
+", and it\n"
+"loads ahead of the NVIDIA driver. Its firmware lives under\n"
+msgstr ""
+
+#, fuzzy
+msgid ", and it defaults to\n"
+msgstr "Типові параметри GTK і GSettings"
 
 msgid ", and its packaged configuration is\n"
 msgstr ", а її пакована конфігурація —\n"
@@ -5110,6 +6218,14 @@ msgstr ", і закріплені улюбленці на панелі завд�
 
 msgid ", and press "
 msgstr ", і натисніть "
+
+msgid ""
+", and press the key the screen offers to boot.\n"
+"Two are worth knowing: "
+msgstr ""
+
+msgid ", and put the publisher's key in "
+msgstr ""
 
 msgid ", and regenerate the BOLT profiles."
 msgstr ", і перегенеруйте профілі BOLT."
@@ -5143,6 +6259,16 @@ msgstr ""
 
 msgid ", and the board vendor's tree for "
 msgstr ", а також дерево постачальника плати для "
+
+msgid ", and the display blanks on the timers in\n"
+msgstr ""
+
+msgid ""
+", and the Flathub and FlatPark\n"
+"Flatpak remotes, and shows one page per application even when several "
+"sources\n"
+"offer it."
+msgstr ""
 
 msgid ""
 ", and the image also provides\n"
@@ -5184,6 +6310,11 @@ msgstr ""
 ", а інвентарі джерела та збірки фіксують політику стиснення\n"
 "та контрольну суму патча."
 
+msgid ""
+", and they are what a script or a keyboard shortcut\n"
+"uses."
+msgstr ""
+
 msgid ", and used a "
 msgstr "і використовував "
 
@@ -5208,12 +6339,13 @@ msgstr ""
 ", оскільки\n"
 "будування генерує "
 
+#, fuzzy
 msgid ""
 ", because the package is not in\n"
 "the pinned release's main and community repositories and Alpine's 49 scheme "
 "subpackages would be\n"
-"wasted space. GTK and GSettings pick the theme up from packaged drop-ins, "
-"ReGreet from its\n"
+"wasted space. GTK and GSettings pick the theme up from packaged drop-ins. "
+"Pila uses the "
 msgstr ""
 ", оскільки пакет немає в основних та спільнотних репозиторіях закріпленого "
 "випуску, а підпакети схеми Alpine 49 були б марноватим використанням місця. "
@@ -5264,6 +6396,12 @@ msgstr ""
 msgid ", choose "
 msgstr ", виберіть "
 
+#, fuzzy
+msgid ""
+", choose a\n"
+"format and save. See "
+msgstr " виберіть формат зображення та "
+
 msgid ", choose the image format and "
 msgstr " виберіть формат зображення та "
 
@@ -5295,6 +6433,9 @@ msgstr ""
 "може зберегти зображення у форматі WebP та скопіювати його в буфер обміну "
 "відповідно до ваших налаштувань."
 
+msgid ", each holding an Alpine "
+msgstr ""
+
 msgid ", each with a "
 msgstr ", кожен з "
 
@@ -5310,6 +6451,10 @@ msgstr ""
 "Налаштування, інсталятор і налаштування під час першого запуску уможливлюють "
 "fat LTO. Зберіть інсталятор\n"
 "незалежно з "
+
+#, fuzzy
+msgid ", enable "
+msgstr ", чий з підтримкою PAM "
 
 msgid ""
 ", fat LTO,\n"
@@ -5332,6 +6477,9 @@ msgstr ", для пакунків Alpine."
 msgid ", for Flatpak apps."
 msgstr ", для програм Flatpak."
 
+msgid ", for growing or shrinking a partition into free space."
+msgstr ""
+
 msgid ", from the separate "
 msgstr ", з окремого "
 
@@ -5340,6 +6488,9 @@ msgstr ", з підписаного сховища UFLinux)"
 
 msgid ", GTK4 and libadwaita"
 msgstr ", GTK4 та libadwaita"
+
+msgid ", in your own folder."
+msgstr ""
 
 msgid ""
 ", launched on demand. Screenshots are saved as WebP\n"
@@ -5368,6 +6519,10 @@ msgstr ""
 ", увійдіть під своїм обліковим записом і перевірте систему\n"
 "звідти. На машині без робочого локального екрана "
 
+#, fuzzy
+msgid ", look at "
+msgstr " у "
+
 msgid ""
 ", matching the repository\n"
 "licence."
@@ -5393,8 +6548,22 @@ msgstr ""
 msgid ", no NetworkManager, and no "
 msgstr ", NetworkManager і "
 
+#, fuzzy
+msgid ", no session picker"
+msgstr "ReGreet, темна тема adw-gtk3, без вибору сесії"
+
 msgid ", normally under "
 msgstr ", зазвичай у "
+
+msgid ""
+", not a new component; memory compression is\n"
+"documented in "
+msgstr ""
+
+msgid ""
+", on a logical volume of its own, so reinstalling\n"
+"the system does not have to touch them."
+msgstr ""
 
 msgid ", OpenRC service, PAM and D-Bus/polkit data"
 msgstr ", сервіс OpenRC, PAM та дані D-Bus/polkit"
@@ -5404,6 +6573,9 @@ msgstr ", або\n"
 
 msgid ", or "
 msgstr "або "
+
+msgid ", or a file of your own under\n"
+msgstr ""
 
 msgid ", or another resolver alongside ConnMan."
 msgstr ", або інший резолвер поруч із ConnMan."
@@ -5421,6 +6593,9 @@ msgstr ""
 msgid ", or open the Start menu and choose "
 msgstr "або відкрийте меню запуску й оберіть "
 
+msgid ", or packaged software with\n"
+msgstr ""
+
 msgid ""
 ", or pair the current tab\n"
 "with the most recently used tab by pressing "
@@ -5430,6 +6605,13 @@ msgstr ""
 
 msgid ", or run "
 msgstr ", або запустіть "
+
+msgid ""
+", or the hub the entry came from. Download sizes are shown for packaged\n"
+"software only: the Flatpak hubs do not publish a size, so a Flatpak offer "
+"shows what\n"
+"it can."
+msgstr ""
 
 msgid ", or:"
 msgstr ", або:"
@@ -5451,6 +6633,15 @@ msgstr ""
 "Сторінку можна повністю вимкнути, переключити на звичайний HTTP або надати "
 "власний сертифікат\n"
 " замість самопідписаного, який вона генерує під час першого використання."
+
+msgid ""
+", package by package. The dependency list is treated as\n"
+"a description of advertised features: an application that offers per-process "
+"network\n"
+"usage depends on the tool that measures it, because otherwise the feature is "
+"a blank\n"
+"row rather than a program."
+msgstr ""
 
 msgid ""
 ", Pila chooses the monitor that received the keyboard activation;\n"
@@ -5500,6 +6691,10 @@ msgstr ""
 
 msgid ", runs "
 msgstr ", запускається "
+
+#, fuzzy
+msgid ", select the drive and read its "
+msgstr "Виберіть диск у "
 
 msgid ""
 ", select your access point,\n"
@@ -5573,6 +6768,16 @@ msgstr ""
 "встановлено два варіанти поруч."
 
 msgid ""
+", so a player or\n"
+"a viewer has something to show before you have copied anything over. They "
+"are yours\n"
+"to delete."
+msgstr ""
+
+msgid ", so a program has to ask for them rather than get them by default;\n"
+msgstr ""
+
+msgid ""
 ", so from a serial console you can log in with your account, stop\n"
 "greetd if needed, and run "
 msgstr ""
@@ -5628,6 +6833,11 @@ msgstr ""
 "рендерингу. Плануйте\n"
 "керування платою через послідовну консоль ("
 
+msgid ""
+", so you\n"
+"can start without the driver when it is the thing that broke."
+msgstr ""
+
 msgid ", so you can find a setting by name instead of hunting for it."
 msgstr ", тож параметр можна знайти за назвою, а не шукати навмання."
 
@@ -5652,16 +6862,46 @@ msgstr ""
 msgid ", the "
 msgstr ", ле "
 
+msgid ""
+", the drive's own health report: temperature, reallocated\n"
+"sectors, power-on hours and the drive's own verdict. A failing report is "
+"worth\n"
+"acting on while the machine still boots."
+msgstr ""
+
 msgid ", the IronRDP-based server that ships\n"
 msgstr ", сервером на основі IronRDP, який постачається\n"
+
+msgid ""
+", the module that lets a data-centre\n"
+"Tesla or Quadro card use the desktop features its firmware locks. It is "
+"inert until\n"
+"you ask for it: put "
+msgstr ""
+
+msgid ", the partitions inside a volume group. UFLinux installs\n"
+msgstr ""
+
+msgid ""
+", the release you are\n"
+"on ("
+msgstr ""
 
 msgid ""
 ", the signed APKv3 repository for UFLinux apps, system packages and kernels."
 msgstr ""
 ", підписане сховище APKv3 для програм, системних пакунків і ядер UFLinux."
 
+msgid ""
+", the System map, the module certificate and, on\n"
+"board targets, a "
+msgstr ""
+
 msgid ", the tool behind "
 msgstr ", інструмент, що стоїть за "
+
+msgid ", the value of "
+msgstr ""
 
 msgid ""
 ", the VideoCore firmware, and the device-tree overlays, all\n"
@@ -5703,6 +6943,9 @@ msgstr ""
 "у власності uid 1000 із режимом 640, і хост-користувач, який архівує або "
 "відновлює каталог кешу\n"
 ", інакше не міг би їх читати."
+
+msgid ", together with the package cache."
+msgstr ""
 
 msgid ""
 ", trained on\n"
@@ -5759,6 +7002,11 @@ msgstr ""
 "допомогою "
 
 msgid ""
+", where a program has a part that needs different privileges or a\n"
+"different set of libraries than its window does."
+msgstr ""
+
+msgid ""
 ", which\n"
 "does need root. "
 msgstr ""
@@ -5770,11 +7018,39 @@ msgid ""
 "the generic "
 msgstr "— тому плата перелічує їх у "
 
+#, fuzzy
+msgid ""
+", which carries the\n"
+"boot files, and "
+msgstr ", який запускає реальний "
+
+msgid ""
+", which carries the module tree. The\n"
+"kernel package depends on the modules package at exactly its own release, so "
+"install\n"
+"the two together and the dependency keeps them together afterwards. The boot "
+"files\n"
+"are named after the flavour — "
+msgstr ""
+
 msgid ", which invokes "
 msgstr ", який викликає "
 
+msgid ""
+", which is why\n"
+"Store asks for your password the first time. To install without any "
+"authentication,\n"
+"change "
+msgstr ""
+
+msgid ", which is why the first Flatpak install asks for your password.\n"
+msgstr ""
+
 msgid ", which needs the "
 msgstr "— ще одна причина, чому індекс залежностей створюється повторно. "
+
+msgid ", which only recommends the programs above."
+msgstr ""
 
 msgid ""
 ", which only ships in the Arrow\n"
@@ -5830,6 +7106,15 @@ msgstr ""
 "помилка. Окремі кнопки\n"
 
 msgid ""
+", which write a saved copy of a\n"
+"whole drive to a device, or save a device to a file."
+msgstr ""
+
+#, fuzzy
+msgid ", whichever scope you choose."
+msgstr " на стільниці в режимі перегляду або виберіть "
+
+msgid ""
 ", whose firmware reads an uncompressed or gzip\n"
 "initramfs. See "
 msgstr ""
@@ -5857,6 +7142,15 @@ msgstr ""
 msgid ", with\n"
 msgstr ", з\n"
 
+#, fuzzy
+msgid ", with "
+msgstr " з "
+
+msgid ""
+", with a choice of file system and an\n"
+"optional name. Formatting erases what is on it, so check the drive first."
+msgstr ""
+
 msgid ", with its modules in "
 msgstr ", з його модулями в "
 
@@ -5870,8 +7164,15 @@ msgstr ""
 msgid ", writing below\n"
 msgstr ", записуючи нижче\n"
 
+msgid "; a source that is switched off in "
+msgstr ""
+
 msgid "; each has its own "
 msgstr "; кожен має свій "
+
+#, fuzzy
+msgid "; for the network,\n"
+msgstr "Пошук мереж"
 
 msgid ""
 "; hardware encoding requires a supported GPU and driver. The desktop "
@@ -5893,6 +7194,11 @@ msgid ""
 msgstr ""
 "; залежності сервісів\n"
 " все ще визначають порядок. Набір "
+
+msgid ""
+"; the layout you choose there is the one the greeter\n"
+"uses."
+msgstr ""
 
 msgid ""
 "; the packaged schema override is what keeps the theme, icons, cursor and\n"
@@ -5959,6 +7265,10 @@ msgstr ""
 "— він просто марує ядро. Це свідомий компроміс між суворістю та можливістю "
 "зібрати драйвер власноруч."
 
+#, fuzzy
+msgid ": a system whose "
+msgstr "Встановлена система встановлює "
+
 msgid ""
 ": Alpine annotations can contain non-SPDX strings or omit\n"
 "boolean operators, and the inventory does not guess how to reinterpret them."
@@ -5993,12 +7303,27 @@ msgstr ""
 "перечитується та перевіряється на геометрію, ідентифікатори, завантажувальні "
 "файли та стискання initramfs перед стисканням."
 
+msgid ": log out to end it. See "
+msgstr ""
+
+msgid ""
+": most recipes build with Clang and link-time optimisation,\n"
+"and the busiest ones use profile-guided optimisation on the native "
+"architectures,\n"
+"where the training run can be measured rather than emulated."
+msgstr ""
+
 msgid ""
 ": Papirus and\n"
 "GNOME's "
 msgstr ""
 ": Папірус і\n"
 "GNOME's "
+
+msgid ""
+": reallocated or\n"
+"pending sectors and a failing verdict mean the drive, not the software.\n"
+msgstr ""
 
 msgid ""
 ": screenshot format and\n"
@@ -6031,6 +7356,13 @@ msgstr ""
 "не міститься в основному та спільнотному репозиторіях зафіксованого релізу, "
 "а субпакети схеми\n"
 "Alpine 49 були б марною витратою місця. Варіант постачається як окремий "
+
+msgid ""
+": the upstream source, pinned to one commit or release, with its\n"
+"checksum. A pin is a commit, not a branch, so a rebuild months later "
+"produces the\n"
+"same binary."
+msgstr ""
 
 msgid ""
 ": those APKs are built, signed and published so device disk images can\n"
@@ -6233,6 +7565,12 @@ msgstr ""
 "Дві цифри вільного місця з "
 
 msgid ""
+".\n"
+"Those applications land in your own folder and only you can see or update "
+"them."
+msgstr ""
+
+msgid ""
 ". A\n"
 "live image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The "
 "PowerPC\n"
@@ -6245,11 +7583,45 @@ msgstr ""
 "пристроїв дозволяють використовувати стиснутий своп. Див.\n"
 
 msgid ""
+". A drive that appears there but will not mount\n"
+"usually has a file system the machine does not know."
+msgstr ""
+
+msgid ""
+". A package that cannot\n"
+"build on an emulated architecture says so here rather than failing the "
+"release."
+msgstr ""
+
+msgid ""
 ". A regular installation creates the account during\n"
 "installation and goes straight to sign-in on the next boot."
 msgstr ""
 ". Звичайне встановлення створює обліковий запис під час встановлення і "
 "одразу переходить до входу при наступному завантаженні."
+
+msgid ""
+". A remote session is not locked by that key, because ending\n"
+"the session is the way to leave it. See\n"
+msgstr ""
+
+msgid ""
+". A software path means the driver was not usable; the graphics driver is "
+"then the thing to look at."
+msgstr ""
+
+msgid ""
+". A UFLinux desktop is\n"
+"configured to open that with UFLinux Software, so the link opens the "
+"application's own\n"
+"page in the Store on your machine, and the install runs there with your "
+"source and\n"
+"scope choices. It is a handoff rather than a download: on a machine without "
+"the\n"
+"Store, or an operating system that is not UFLinux, the link has nothing to "
+"hand the\n"
+"application to and nothing happens."
+msgstr ""
 
 msgid ""
 ". Adding a board is a\n"
@@ -6375,6 +7747,11 @@ msgstr ""
 "Порівняння чистих збірок охоплюють непідписані\n"
 "APK-контроль та дані пейлоадів, а не байтово ідентичні повні ISO чи потоки "
 "підписування."
+
+msgid ""
+". If that works, the driver is the place to\n"
+"look; "
+msgstr ""
 
 msgid ""
 ". Images also ship an SPDX inventory of what is\n"
@@ -6510,8 +7887,18 @@ msgstr ""
 "оперативної пам’яті. В образі для PowerPC типово використовуються піктограми "
 "Adwaita."
 
+msgid ""
+". Local and Moonlight sign-in then\n"
+"ask for a username and password. "
+msgstr ""
+
 msgid ". Mount the boot filesystem at "
 msgstr ". Підмонтуйте файлову систему завантаження в "
+
+msgid ""
+". Move that folder\n"
+"away and log in again for a fresh session;\n"
+msgstr ""
 
 msgid ""
 ". No\n"
@@ -6547,6 +7934,10 @@ msgstr ""
 msgid ". Old repository addresses have no redirects."
 msgstr "Старі адреси репозиторіїв не мають перенаправлень."
 
+#, fuzzy
+msgid ". Old repository addresses have no redirects.\n"
+msgstr "Старі адреси репозиторіїв не мають перенаправлень."
+
 msgid ". On a serial console, use\n"
 msgstr ". На послідовній консолі використовуйте\n"
 
@@ -6561,6 +7952,10 @@ msgid ". On device images, create your account on first boot."
 msgstr ""
 "На образах пристроїв створіть свій обліковий запис під час першого "
 "завантаження."
+
+#, fuzzy
+msgid ". On the "
+msgstr " на "
 
 msgid ". On the desktop, pick "
 msgstr ". На стільниці виберіть "
@@ -6610,6 +8005,11 @@ msgstr ""
 "щоб обрати інший пристрій."
 
 msgid ""
+". Reallocated or pending sectors mean the drive is\n"
+"failing, not the software."
+msgstr ""
+
+msgid ""
 ". Record immutable commits and actual archive hashes — avoid\n"
 "moving branches and tags as build inputs."
 msgstr ""
@@ -6643,6 +8043,10 @@ msgid ""
 msgstr ""
 ". Каталоги робочих процесів та кешу шарів мають залишатися різними для "
 "паралельних збірок. Шари підтримують лише "
+
+#, fuzzy
+msgid ". Signing in runs "
+msgstr "Вхід"
 
 msgid ""
 ". Some actions in\n"
@@ -6713,8 +8117,18 @@ msgstr ""
 msgid ". The configuration is generated by\n"
 msgstr "Конфігурація генерується\n"
 
+msgid ""
+". The desktop itself is not part of the application set: the\n"
+"session needs "
+msgstr ""
+
 msgid ". The everyday commands:"
 msgstr ". Щоденні команди:"
+
+msgid ""
+". The first list has to be assembled from the enabled sources before it can "
+"be searched."
+msgstr ""
 
 msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, "
@@ -6724,6 +8138,10 @@ msgstr ""
 ". Форматувальники встановлюють UUID файлової системи на GUID кореневого "
 "розділу, а\n"
 "initramfs Alpine передає root у BusyBox "
+
+#, fuzzy
+msgid ". The four panels are "
+msgstr "Значеннями за замовчуванням є "
 
 msgid ""
 ". The full matrix\n"
@@ -6912,11 +8330,25 @@ msgid ". This one switch does four things:"
 msgstr ". Цей один перемикач робить чотири речі:"
 
 msgid ""
+". This page\n"
+"is the reference for where those packages come from and how the machine "
+"trusts\n"
+"them. For the everyday tasks, see\n"
+msgstr ""
+
+msgid ""
 ". UFlinux is already installed.\n"
 "You can complete setup without internet access."
 msgstr ""
 ". UFlinux вже встановлено.\n"
 "Ви можете завершити налаштування без доступу до Інтернету."
+
+msgid ""
+". UFLinux supplies the translations\n"
+"for its own tools and for the launchers whose upstream ships none, so the "
+"menu\n"
+"reads in one language rather than a mixture."
+msgstr ""
 
 msgid ""
 ". Uncommenting a value\n"
@@ -6929,6 +8361,17 @@ msgstr ""
 
 msgid ". Use "
 msgstr ". Використовуйте "
+
+#, fuzzy
+msgid ""
+". What the\n"
+"entries are for is in "
+msgstr "Що несе initramfs"
+
+msgid ""
+". Wi-Fi and networking behave the same way from the\n"
+"network panel."
+msgstr ""
 
 msgid ". You can also install from a fresh image."
 msgstr ". Ви також можете встановити з нового штриха."
@@ -6953,6 +8396,10 @@ msgid ""
 msgstr ""
 "Тут «підтримується» означає, що цільова система є частиною регулярної збірки "
 "та не позначена як експериментальна в матриці випусків. Це не "
+
+#, fuzzy
+msgid "(standard kernel)"
+msgstr "Zstandard, рівень 12"
 
 msgid ""
 ")\n"
@@ -6988,6 +8435,11 @@ msgstr ""
 
 msgid ") and type "
 msgstr ") і наберіть "
+
+msgid ""
+") and type your own\n"
+"password. Your account was added to the "
+msgstr ""
 
 msgid ") had "
 msgstr ") мав "
@@ -7033,6 +8485,10 @@ msgstr ""
 "SHA-256, а також означає, що постачані модулі мають справжнього підписанта, "
 "замість того щоб марувати ядро. Відповідний сертифікат постачається в "
 "кожному пакеті ядра за адресою "
+
+#, fuzzy
+msgid "), and a "
+msgstr ", та один "
 
 msgid ""
 "), and caps the writeback backlog\n"
@@ -7237,6 +8693,24 @@ msgstr "942,00 МБ"
 msgid "945.00 MiB"
 msgstr "945,00 МБ"
 
+msgid "a"
+msgstr ""
+
+msgid "A "
+msgstr ""
+
+#, fuzzy
+msgid "A built package is published to the "
+msgstr ""
+"\n"
+"і вмикається на рівні запуску "
+
+msgid "A change to a display undid itself."
+msgstr ""
+
+msgid "A checklist for proposing one"
+msgstr ""
+
 msgid ""
 "a claim that overstates what upstream actually claims — the project is "
 "careful about hedging,\n"
@@ -7247,6 +8721,10 @@ msgstr ""
 "проєкт ретельно ставиться до обізнаності, і сторінка, яка каже "
 "«підтримується» там, де вихідний проєкт каже «зібрано, але ніколи не "
 "завантажено», є помилкою;"
+
+#, fuzzy
+msgid "A command line in the desktop; "
+msgstr "Записати стільницю"
 
 msgid ""
 "A controlled ConnMan D-Bus fixture for credentials, cancellation, network "
@@ -7269,8 +8747,40 @@ msgstr ""
 "linux, мережевим доступом, правами root та принаймні 10 GiB вільного місця — "
 "більше, якщо ви зберігаєте кілька збірок."
 
+msgid "A drive can say more than one thing about itself:"
+msgstr ""
+
 msgid "A few UFLinux commands are handy on their own:"
 msgstr "Дещо з команд UFLinux корисне саме по собі:"
+
+#, fuzzy
+msgid "A file in "
+msgstr " ."
+
+msgid ""
+"A Flatpak can be installed for everyone on the machine or for you alone. "
+"The\n"
+"choice is "
+msgstr ""
+
+msgid ""
+"A Flatpak from a catalogue that is not the project's own repository is not "
+"built\n"
+"or signed by UFLinux. Store says which catalogue an entry came from."
+msgstr ""
+
+msgid ""
+"A Flatpak is larger, because it brings its own runtimes, and updates on its "
+"own\n"
+"schedule. It is often the only way to get an application that no repository\n"
+"packages."
+msgstr ""
+
+msgid "A FlatPark entry has no description or screenshots."
+msgstr ""
+
+msgid "A flavour is published as two packages: "
+msgstr ""
 
 msgid ""
 "A freshly installed or updated machine normally shows the login screen on "
@@ -7285,6 +8795,16 @@ msgstr ""
 "до базового режиму, перейдіть\n"
 "на текстову консоль за "
 
+msgid "A group of notification banners above the taskbar clock"
+msgstr ""
+
+msgid "A keyboard layout that is wrong at the sign-in screen is set in\n"
+msgstr ""
+
+msgid ""
+"A line in the Store's alias file, so the application is findable by name."
+msgstr ""
+
 msgid "A lock means the suite needs a connection to download."
 msgstr ""
 "Блокування означає, що для завантаження програмного забезпечення потрібне "
@@ -7297,14 +8817,44 @@ msgstr ""
 "Зміна lockfile\n"
 "вимагає нового робочого каталогу"
 
+msgid "A maintainer bumps by hand to pin something "
+msgstr ""
+
 msgid "a missing step or wrong flag in a procedure;"
 msgstr "відсутній крок або неправильний прапорець у процедурі;"
+
+#, fuzzy
+msgid "A name in "
+msgstr " називає "
+
+msgid "A network will not join."
+msgstr ""
+
+msgid "A new account starts with the usual "
+msgstr ""
 
 msgid "a new regular user with password-authenticated "
 msgstr "нового звичайного користувача з автентифікацією за паролем "
 
 msgid "A notification fades away on its own, but it is not gone. Open the "
 msgstr "Сповіщення зникає саме, але воно не зникає назавжди. Відкрийте "
+
+msgid ""
+"A package that installs a binary is not yet an application a person can "
+"find. Four\n"
+"files decide what a user sees:"
+msgstr ""
+
+msgid ""
+"A publication is checked before it goes out: the core packages must be "
+"present for\n"
+"every architecture, the applications UFLinux ships must all be there, the "
+"NVIDIA\n"
+"package must exist on "
+msgstr ""
+
+msgid "A remote session is not locked by "
+msgstr ""
 
 msgid ""
 "A repository that is down, unplugged or behind a captive portal is a fact "
@@ -7350,8 +8900,44 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Невелика система. Місце для ваших ідей."
 
+msgid "A smaller catalogue maintained by the Flatpak community itself."
+msgstr ""
+
+msgid "A submenu with the entries below. Press "
+msgstr ""
+
+msgid ""
+"A UFLinux desktop arrives with a small set of applications that covers "
+"everyday\n"
+"work, plus the UFLinux tools that run the desktop itself. They are installed "
+"as\n"
+"separate packages, so removing one never pulls the desktop away and adding\n"
+"another never replaces what is already there."
+msgstr ""
+
+msgid ""
+"A UFLinux terminal has the ordinary Alpine and POSIX tools in it, plus one "
+"group\n"
+"of programs that carry the "
+msgstr ""
+
+msgid "A USB stick, memory card or phone shows up in the sidebar of "
+msgstr ""
+
+msgid ""
+"A useful report says: what you expected, what happened instead, the output "
+"of\n"
+msgstr ""
+
 msgid "A Wayland desktop"
 msgstr "Wayland робочий стіл"
+
+msgid "A window is placed badly and stays that way."
+msgstr ""
+
+#, fuzzy
+msgid "A year, unchanged."
+msgstr " налаштування не змінилися."
 
 msgid "aarch64"
 msgstr "aarch64"
@@ -7398,6 +8984,12 @@ msgstr ""
 "кнопки живлення — окремий\n"
 "параметр у "
 
+msgid "Add a line to "
+msgstr ""
+
+msgid "Add a mail account to start reading and writing your email."
+msgstr ""
+
 msgid ""
 "Add any of these to the kernel command line to disable the splash and keep "
 "normal boot\n"
@@ -7421,11 +9013,23 @@ msgstr ""
 "відповідному запиті на зв’язування в Параметрах. Для командного рядка "
 "Moonlight Qt виберіть "
 
+#, fuzzy
+msgid "Add User"
+msgstr "Додати "
+
 msgid "Add-ons and themes"
 msgstr "Додатки та теми"
 
 msgid "Adding a printer"
 msgstr "Додавання принтера"
+
+#, fuzzy
+msgid "Adding an application"
+msgstr " застосунків,"
+
+#, fuzzy
+msgid "Adding another source"
+msgstr "Оновлення зафіксованого джерела"
 
 msgid "Additional requirements"
 msgstr "Додаткові вимоги"
@@ -7441,8 +9045,18 @@ msgstr "Налаштування звуку та живлення"
 msgid "Administration goes through a named user with "
 msgstr "Адміністрування здійснюється через іменованого користувача з "
 
+#, fuzzy
+msgid "Administrator password."
+msgstr ""
+" без\n"
+"пароля."
+
 msgid "Adopting a fork"
 msgstr "Прийняття форку"
+
+#, fuzzy
+msgid "Advanced options"
+msgstr "Більше параметрів"
 
 msgid "Adwaita"
 msgstr "Adwaita"
@@ -7504,6 +9118,9 @@ msgstr "Після монтування обох файлових систем, 
 msgid "After upgrading, review "
 msgstr "Після оновлення перегляньте "
 
+msgid "Algorithm"
+msgstr ""
+
 msgid "All"
 msgstr "Усі"
 
@@ -7515,6 +9132,12 @@ msgstr "Усі програми"
 
 msgid "All desktops"
 msgstr "Усі робочі столи"
+
+msgid "All users"
+msgstr ""
+
+msgid "All users or only you"
+msgstr ""
 
 msgid "Alpine"
 msgstr "Alpine"
@@ -7563,6 +9186,39 @@ msgstr "Alt+Up"
 msgid "Amberol"
 msgstr "Amberol"
 
+msgid "An application appears twice in the Start menu."
+msgstr ""
+
+msgid "An application is not in the list at all."
+msgstr ""
+
+msgid "An application reaches a UFLinux desktop by one of two routes. It is "
+msgstr ""
+
+msgid ""
+"An application that no repository packages can still be installed, because "
+"Flathub and\n"
+"FlatPark are configured on every desktop. That route costs the vendor one "
+"upload and\n"
+"no recipe, and the application arrives with its own libraries, which is also "
+"its\n"
+"drawback: it is larger, it updates on its own schedule, and it is not built "
+"or signed\n"
+"by the project. Where an application matters to the desktop itself — the "
+"file manager,\n"
+"the Store, the browser — it is packaged. Where it is a game or a vendor's "
+"own tool,\n"
+"Flatpak is usually the better deal for everyone.\n"
+msgstr ""
+
+msgid ""
+"An application's own settings and cache always go to your home folder, "
+"under\n"
+msgstr ""
+
+msgid "An AppStream "
+msgstr ""
+
 msgid ""
 "An architecture name does not guarantee an ISO can boot every board using "
 "that CPU.\n"
@@ -7606,6 +9262,9 @@ msgstr ""
 msgid "An installation from an earlier release has an "
 msgstr "Встановлення з попереднього релізу має "
 
+msgid "an installed Flatpak application's own settings and data"
+msgstr ""
+
 msgid ""
 "An installed machine lists no boot menu. It goes from the firmware straight "
 "to the startup\n"
@@ -7628,6 +9287,14 @@ msgstr "Встановлена система розробляється та п
 
 msgid "An unpacked package gets no triggers and "
 msgstr "Розпакований пакет не отримує тригерів і "
+
+msgid ""
+"An update never silently replaces a file you edited. It writes the packaged\n"
+"version beside it with an "
+msgstr ""
+
+msgid "An update stopped halfway."
+msgstr ""
 
 msgid "and every installed musl split package in one transaction"
 msgstr "і кожен встановлений musl split-пакет в одній транзакції"
@@ -7655,6 +9322,12 @@ msgstr ""
 "репозиторія, з якого було побудовано систему."
 
 msgid ""
+"Anything you had to patch is a patch with a comment, and a link to the "
+"upstream\n"
+"issue where it was sent."
+msgstr ""
+
+msgid ""
 "Anything you install can notify you. Out of the box you will most often see "
 "them from\n"
 msgstr ""
@@ -7671,8 +9344,25 @@ msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
 msgstr ""
 "Параметри зовнішнього вигляду з вибраним темним режимом та шпалерами Dark Ivy"
 
+#, fuzzy
+msgid "Application"
+msgstr "Програми"
+
+msgid ""
+"Application names, descriptions and search keywords are translated for the "
+"whole\n"
+"preinstalled set and shown in the display language you chose in\n"
+msgstr ""
+
+#, fuzzy
+msgid "applications"
+msgstr "Програми"
+
 msgid "Applications"
 msgstr "Програми"
+
+msgid "Applications and their data live under "
+msgstr ""
 
 msgid "Apply"
 msgstr "Застосувати"
@@ -7686,6 +9376,9 @@ msgstr "Застосування конфігурації, яка змінює "
 
 msgid "Apps"
 msgstr "Програми"
+
+msgid "Apps post notifications as banners in the corner of the screen."
+msgstr ""
 
 msgid "Architecture"
 msgstr "Архітектура"
@@ -7702,8 +9395,15 @@ msgstr ""
 msgid "Architectures and boot"
 msgstr "Архітектури та завантаження"
 
+#, fuzzy
+msgid "Archive Manager"
+msgstr "Файловий менеджер"
+
 msgid "Area"
 msgstr "Область"
+
+msgid "Arithmetic, units and programming modes"
+msgstr ""
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr "Arrow Dragon Q6A та подібні"
@@ -7722,6 +9422,12 @@ msgstr "Мистецтво та ліцензії"
 
 msgid "Artwork and licenses"
 msgstr "Ілюстрації та ліцензії"
+
+msgid "Ask for a fresh list of networks."
+msgstr ""
+
+msgid "Asking for help"
+msgstr ""
 
 msgid "Aspect"
 msgstr "Співвідношення"
@@ -7749,6 +9455,10 @@ msgstr "Звук та яскравість"
 msgid "Audio controls speak the PulseAudio client protocol to "
 msgstr ""
 "Елементи керування аудіо використовують протокол клієнта PulseAudio для "
+
+#, fuzzy
+msgid "Authentication"
+msgstr "Документація"
 
 msgid "Authorized helper, its D-Bus service and polkit rules"
 msgstr "Авторизований допоміжний засіб, його сервіс D-Bus та правила polkit"
@@ -7795,6 +9505,19 @@ msgid "BBRv3 as the default congestion control"
 msgstr "BBRv3 як типовим механізмом контролю заторів"
 
 msgid ""
+"Because a package file is named after its checksum, a new version can never\n"
+"overwrite a file a machine already has, and a partially downloaded package "
+"cannot\n"
+"look like a complete one. Each publication is a directory of its own and "
+"the\n"
+"server switches to it atomically; the current generation and the two before "
+"it\n"
+"stay available, so a machine that is mid-download during a publication "
+"finishes\n"
+"against the copy it started from."
+msgstr ""
+
+msgid ""
 "Before release, review PSS, idle CPU, mapped-frame latency, binary and ISO "
 "size, and physical\n"
 "hardware coverage separately. The x86_64 BIOS job exercises simulated Wi-Fi "
@@ -7825,6 +9548,13 @@ msgstr "Перш ніж змінювати дистрибутив"
 msgid "Before your first upgrade"
 msgstr "Перед першим оновленням"
 
+msgid "below"
+msgstr ""
+
+#, fuzzy
+msgid "Benchmark"
+msgstr "Запустити тест"
+
 msgid ""
 "Beside the Start button, application buttons come from the pinned favourites "
 "in\n"
@@ -7846,6 +9576,10 @@ msgstr "BIOS (лише образи для ПК)"
 
 msgid "BIOS and UEFI"
 msgstr "BIOS та UEFI"
+
+#, fuzzy
+msgid "BitTorrent Client"
+msgstr " Клієнт BitTorrent"
 
 msgid "Bluetooth"
 msgstr "Bluetooth"
@@ -7902,6 +9636,9 @@ msgid "Boot an ISO that matches your architecture and firmware. Prebuilt\n"
 msgstr ""
 "Запустіть ISO, що відповідає вашій архітектурі та прошивці. Передзібрані\n"
 
+msgid "Boot Console only"
+msgstr ""
+
 msgid "Boot files"
 msgstr "Файли завантаження"
 
@@ -7937,11 +9674,33 @@ msgstr "Стискання образів завантаження"
 msgid "Booting"
 msgstr "Завантаження"
 
+msgid "Booting and recovery"
+msgstr ""
+
+msgid ""
+"Boots with every kernel message on screen and no animation, so you can read "
+"what happened."
+msgstr ""
+
 msgid "both "
 msgstr "обома "
 
+msgid ""
+"Both appear in the Start menu once an image file is selected in Files, and "
+"both\n"
+"ask which drive to write to before they touch anything."
+msgstr ""
+
 msgid "Both images ship "
 msgstr "Обидві зображення постачаються "
+
+msgid ""
+"Both sites are generated from the published repository rather than written "
+"by hand,\n"
+"which is why they agree with the machine: what is in the feed is on the "
+"sites, and\n"
+"what is not in the feed is not."
+msgstr ""
 
 msgid "Both XFS volumes automatically expand to share the card."
 msgstr ""
@@ -8002,6 +9761,9 @@ msgstr "Побудуйте та протестуйте всі архітекту
 msgid "Build device images"
 msgstr "Зібрати образи пристроїв"
 
+msgid "Build the catalogue now"
+msgstr ""
+
 msgid "Build-signed APKs and their public key"
 msgstr "Побудуйте підписані APK та їхній відкритий ключ"
 
@@ -8017,6 +9779,9 @@ msgstr "Збірка Pila"
 msgid "Built from"
 msgstr "Побудовано з"
 
+msgid "By default a Flatpak is installed "
+msgstr ""
+
 msgid "byte"
 msgstr "байт"
 
@@ -8025,6 +9790,23 @@ msgstr "відтворюваність байт-по-байт не стверд�
 
 msgid "Byte-identical whole-ISO rebuild"
 msgstr "Повне повторне збирання ISO з ідентичністю на рівні байтів"
+
+#, fuzzy
+msgid "Calculator"
+msgstr "Калькулятор (GNOME)"
+
+#, fuzzy
+msgid "Calendar"
+msgstr "Стандартний"
+
+msgid "Camera"
+msgstr ""
+
+msgid "Can I install software the Store does not list?"
+msgstr ""
+
+msgid "Can I see the boot menu again?"
+msgstr ""
 
 msgid "Can I use my own panel configuration?"
 msgstr "Чи можу я використовувати власну конфігурацію панелі?"
@@ -8035,6 +9817,16 @@ msgstr "Скасувати"
 msgid "cannot be upgraded with "
 msgstr "не може бути оновлений за допомогою "
 
+msgid "Capture folder, format and recording settings."
+msgstr ""
+
+#, fuzzy
+msgid "Capturing the screen"
+msgstr "Блокування екрана"
+
+msgid "Catalogue"
+msgstr ""
+
 msgid "CC BY-SA 3.0"
 msgstr "CC BY-SA 3.0"
 
@@ -8044,8 +9836,21 @@ msgstr "CC0"
 msgid "Celluloid"
 msgstr "Celluloid"
 
+msgid "Certificate Viewer"
+msgstr ""
+
+#, fuzzy
+msgid "Change Password"
+msgstr " пароля:"
+
 msgid "Change repositories or roll back on the command line"
 msgstr "Змінити репозиторії або відкотити пакунок у командному рядку"
+
+#, fuzzy
+msgid "Change the display language, region and keyboard layout here."
+msgstr ""
+" щоб змінити мову відображення,\n"
+"регіональні формати або розкладку клавіатури."
 
 msgid "Change the search control and file options in "
 msgstr "Змінити параметри пошуку і файлів у "
@@ -8053,14 +9858,31 @@ msgstr "Змінити параметри пошуку і файлів у "
 msgid "Changes are written to "
 msgstr "Зміни записуються до "
 
+msgid ""
+"Changing power, network, time, users, printing, Bluetooth or the NVIDIA "
+"driver"
+msgstr ""
+
 msgid "Changing the choice"
 msgstr "Зміна вибору"
 
 msgid "Changing the theme"
 msgstr "Зміна теми"
 
+#, fuzzy
+msgid "Characters"
+msgstr "Символи (GNOME)"
+
 msgid "Check again"
 msgstr "Перевірити ще раз"
+
+msgid ""
+"Check drive health, format a stick, open an encrypted drive and write a disk "
+"image from the UFLinux desktop."
+msgstr ""
+
+msgid "Check for updates"
+msgstr ""
 
 msgid "Check GTK and compositor window buttons against the "
 msgstr "Перевірте кнопки вікон GTK та композитора щодо "
@@ -8130,6 +9952,9 @@ msgstr ""
 "Виберіть, які елементи керування панеллю завдань відображати, та як керувати "
 "віртуальними стільницями."
 
+msgid "Choose your account and enter your password to sign in."
+msgstr ""
+
 msgid ""
 "Choose your language and keyboard, then install UFlinux or try the desktop."
 msgstr ""
@@ -8139,6 +9964,10 @@ msgstr ""
 msgid "Choose your time zone using the map or search for a nearby city."
 msgstr ""
 "Оберіть свій часовий пояс за допомогою карти або шукайте найближче місто."
+
+#, fuzzy
+msgid "Choosing where an app comes from"
+msgstr "Походження кожного ресурсу"
 
 msgid "CI and publishing"
 msgstr "CI та публікація"
@@ -8152,6 +9981,9 @@ msgstr ""
 
 msgid "Clamp"
 msgstr "Затискач"
+
+msgid "Clean up network shares left behind by a dead connection."
+msgstr ""
 
 msgid "clear them all at once,"
 msgstr "очистити усі одразу,"
@@ -8230,6 +10062,10 @@ msgstr "Колір"
 # Matched against installed GNOME translation catalogs.
 msgid "Command"
 msgstr "Команда"
+
+#, fuzzy
+msgid "Command line reference"
+msgstr "Засіб встановлення в командному рядку"
 
 msgid "Command-line installer"
 msgstr "Засіб встановлення в командному рядку"
@@ -8333,6 +10169,9 @@ msgstr "З’єднання із сервером"
 msgid "Connect to Wi-Fi or Bluetooth"
 msgstr "Підключення до Wi-Fi або Bluetooth"
 
+msgid "Connected, but nothing loads."
+msgstr ""
+
 msgid "ConnMan"
 msgstr "ConnMan"
 
@@ -8383,6 +10222,9 @@ msgstr ""
 msgid "ConnMan's SNTP client only"
 msgstr "Лише клієнт SNTP ConnMan"
 
+msgid "Console only"
+msgstr ""
+
 msgid "Contents"
 msgstr "Складові"
 
@@ -8401,6 +10243,10 @@ msgstr "Внесок"
 msgid "Control a running MPRIS-compatible player"
 msgstr "Керування запущеним гравцем, сумісним із MPRIS"
 
+#, fuzzy
+msgid "Controlling the desktop"
+msgstr "Керування постійним процесом"
+
 msgid "Controlling the resident process"
 msgstr "Керування постійним процесом"
 
@@ -8414,6 +10260,9 @@ msgstr ""
 "відкрийте індикатор прогресу в заголовку, щоб призупинити, відновити або "
 "скасувати її."
 
+msgid "Copy symbols and emoji"
+msgstr ""
+
 msgid "Covers the ISOs"
 msgstr "Поширюється на ISO"
 
@@ -8423,8 +10272,15 @@ msgstr "Клас процесора"
 msgid "CPU vulnerability workarounds"
 msgstr "Обхідні заходи для вразливостей ЦП"
 
+#, fuzzy
+msgid "CPU vulnerability workarounds are off by default."
+msgstr "Обхідні заходи для вразливостей ЦП"
+
 msgid "Create Desktop Shortcut"
 msgstr "Створити ярлик на стільниці"
+
+msgid "Create Disk Image"
+msgstr ""
 
 msgid "Create your account"
 msgstr "Створіть свій обліковий запис"
@@ -8535,6 +10391,14 @@ msgstr ""
 "Dark Ivy — Garrett LeSage. Endless Shapes і зображення Symbolics — Jakub "
 "Steiner. Ліцензія —\n"
 
+msgid ""
+"Debug\n"
+"mode"
+msgstr ""
+
+msgid "Debug mode"
+msgstr ""
+
 msgid "Decides"
 msgstr "Визначає"
 
@@ -8557,6 +10421,9 @@ msgid ""
 msgstr ""
 "Типові комбінації клавіш на стільниці UFLinux та те, як підключено клавіші "
 "звуку та яскравості."
+
+msgid "Delete home folder"
+msgstr ""
 
 msgid ""
 "Deleting the cache directory costs one round of downloads and loses nothing "
@@ -8631,6 +10498,10 @@ msgstr "Контрольні суми пристроїв"
 
 msgid "Device disk images ("
 msgstr "Образи дисків пристроїв ("
+
+#, fuzzy
+msgid "Device firmware versions are listed by "
+msgstr "Образи пристроїв не перелічені в "
 
 msgid "device image"
 msgstr "образ пристрою"
@@ -8724,8 +10595,23 @@ msgstr ""
 msgid "Disk"
 msgstr "Диск"
 
+#, fuzzy
+msgid "Disk Image Mounter"
+msgstr "Розташування диска"
+
+msgid "Disk Image Writer"
+msgstr ""
+
 msgid "Disk layout"
 msgstr "Розташування диска"
+
+#, fuzzy
+msgid "Disks"
+msgstr "Диск"
+
+#, fuzzy
+msgid "Disks and storage"
+msgstr "Диски та мережеві ресурси"
 
 msgid "dismiss one notification with its close button,"
 msgstr "приховати одне сповіщення його кнопкою закриття,"
@@ -8735,6 +10621,9 @@ msgstr "Закрити меню"
 
 msgid "Display language"
 msgstr "Мова дисплея"
+
+msgid "Display language and regional formats."
+msgstr ""
 
 msgid "Display manager"
 msgstr "Менеджер входу"
@@ -8765,6 +10654,9 @@ msgstr ""
 "протягом 15 секунд і відновлює попередню розкладку за умови перевищення часу "
 "очікування, втрати виклику або втрати виведення. Вимкнення останнього "
 "дисплея відхиляється."
+
+msgid "Display settings with the scale slider"
+msgstr ""
 
 msgid "Displays"
 msgstr "Дисплеї"
@@ -8797,6 +10689,10 @@ msgstr ""
 msgid "Document Scanner"
 msgstr "Сканер документів"
 
+#, fuzzy
+msgid "Document Viewer"
+msgstr "Сканер документів"
+
 msgid "Documentation"
 msgstr "Документація"
 
@@ -8805,6 +10701,13 @@ msgstr "ДОКУМЕНТАЦІЯ"
 
 msgid "Documentation contributions"
 msgstr "Внески до документації"
+
+#, fuzzy
+msgid "Documents"
+msgstr "Документація"
+
+msgid "does"
+msgstr ""
 
 msgid "Does UFLinux use systemd?"
 msgstr "Чи використовує UFLinux systemd?"
@@ -8858,6 +10761,18 @@ msgstr "Диски та мережеві ресурси"
 msgid "Dynamic"
 msgstr "Динамічний"
 
+msgid "e"
+msgstr ""
+
+msgid "Each card carries at most one badge, saying "
+msgstr ""
+
+msgid ""
+"Each entry boots the same kernel with a different set of arguments, so "
+"nothing is\n"
+"installed or configured by choosing one:"
+msgstr ""
+
 msgid ""
 "Each panel has a gear that opens its full Settings page. Short lists fit "
 "their\n"
@@ -8889,6 +10804,9 @@ msgstr "Деталі раннього завантаження, специфіч
 
 msgid "EC NIST P-384 key and SHA-384"
 msgstr "Ключ EC NIST P-384 та SHA-384"
+
+msgid "Edit Profile"
+msgstr ""
 
 msgid "Editing this site"
 msgstr "Редагування цього сайту"
@@ -8932,6 +10850,14 @@ msgstr ""
 "нічого не доступне,\n"
 "а повторне вимикання друку закриває порт і зупиняє фонового процесу."
 
+msgid "Encrypted drives"
+msgstr ""
+
+# Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Encryption"
+msgstr "Дія"
+
 msgid "End the process explicitly"
 msgstr "Явно завершити процес"
 
@@ -8956,6 +10882,9 @@ msgstr ""
 msgid "Enterprise Wi-Fi"
 msgstr "Корпоративний Wi-Fi"
 
+msgid "Entry"
+msgstr ""
+
 msgid "Esc"
 msgstr "Esc"
 
@@ -8964,6 +10893,11 @@ msgstr "Escape"
 
 msgid "ESP"
 msgstr "ESP"
+
+msgid ""
+"Every application that comes with UFLinux, what each one is for, and how to "
+"add or remove programs."
+msgstr ""
 
 msgid "Every firmware class boots "
 msgstr "Кожен клас прошивки завантажується "
@@ -9006,6 +10940,12 @@ msgid "Every knob lives in "
 msgstr "Кожний параметр зберігається у "
 
 msgid ""
+"Every one of these is a polkit action owned by the program that offers it, "
+"so a\n"
+"script cannot quietly do any of them without the same check."
+msgstr ""
+
+msgid ""
 "Every size scales with installed RAM and is clamped, so a 1 GiB board and a "
 "64 GiB machine\n"
 "both get something sensible:"
@@ -9017,17 +10957,36 @@ msgstr ""
 msgid "Every target runs the Settings workspace unit tests ("
 msgstr "Кожна ціль виконує одиницеві тести робочого простору Settings ("
 
+msgid "Every UFLinux system names its repository in a single line:"
+msgstr ""
+
+#, fuzzy
+msgid "Everyday applications"
+msgstr " застосунків,"
+
+msgid ""
+"Everything a user changes is in the home folder, and removing the file "
+"resets that\n"
+"one thing to its default."
+msgstr ""
+
 msgid "Everything reachable by mouse is reachable by keyboard, and the\n"
 msgstr "Усе, що доступне мишкою, доступне й клавіатурою, а сторінка\n"
 
 msgid "Everything that has a bootloader of its own uses "
 msgstr "Усе, що має власний завантажувач, використовує "
 
+msgid "Everything the session knows about itself, as text."
+msgstr ""
+
 msgid "exact upstream bytes in the artwork lock"
 msgstr "точні байти початкового коду в блокуванні мистецтва"
 
 msgid "except"
 msgstr "крім"
+
+msgid "Expected: FlatPark publishes less metadata than Flathub. See "
+msgstr ""
 
 msgid "experimental"
 msgstr "експериментальний"
@@ -9052,6 +11011,10 @@ msgstr "Ознайомтеся з програмним забезпечення�
 
 msgid "Explore UFLinux Web Browser"
 msgstr "Ознайомтеся з веб-браузером UFLinux"
+
+#, fuzzy
+msgid "Extra files in "
+msgstr "Деталі у "
 
 msgid "F2"
 msgstr "F2"
@@ -9081,6 +11044,10 @@ msgstr ""
 msgid "fetched and unpacked"
 msgstr "отримують і розпаковують"
 
+#, fuzzy
+msgid "File"
+msgstr "Файли"
+
 msgid "File manager"
 msgstr "Файловий менеджер"
 
@@ -9096,11 +11063,30 @@ msgstr "Файли"
 msgid "Files (UFLinux Files)"
 msgstr "Файли (UFLinux Files)"
 
+msgid "Files can read the format but has not mounted it yet. Click "
+msgstr ""
+
+msgid "Files the packager did not want to overwrite"
+msgstr ""
+
+msgid "Files, Store and reports"
+msgstr ""
+
+msgid "Files' administrator mode"
+msgstr ""
+
 msgid "Filesystem"
 msgstr "Файлова система"
 
 msgid "Filesystem under "
 msgstr "Файлова система під "
+
+#, fuzzy
+msgid ""
+"Filter by repository, Alpine branch, architecture or maintainer, and tick "
+msgstr ""
+" вказує\n"
+"репозиторій, цілі, які може використовувати кожна архітектура, та "
 
 msgid "Final signed APKs and "
 msgstr "Остаточні підписані APK та "
@@ -9116,6 +11102,13 @@ msgstr "Знайдіть елементи керування браузером"
 
 msgid "FIND YOUR WAY"
 msgstr "ОРИЄНТУВАННЯ"
+
+#, fuzzy
+msgid "Find, install and update applications"
+msgstr "Встановлені застосунки"
+
+msgid "Fingerprint"
+msgstr ""
 
 msgid "Finish setup"
 msgstr "Завершити налаштування"
@@ -9150,6 +11143,30 @@ msgstr "виправлено"
 msgid "Flathub"
 msgstr "Flathub"
 
+#, fuzzy
+msgid "Flatpak"
+msgstr "FlatPark"
+
+msgid "Flatpak applications installed for all users"
+msgstr ""
+
+msgid "Flatpak applications installed for you alone"
+msgstr ""
+
+msgid ""
+"Flatpak applications share their runtimes, so Store updates all of them in "
+"one\n"
+"transaction — the same "
+msgstr ""
+
+#, fuzzy
+msgid "Flatpak apps"
+msgstr ", для програм Flatpak."
+
+#, fuzzy
+msgid "Flatpak installs"
+msgstr "Графічний засіб встановлення"
+
 msgid "FlatPark"
 msgstr "FlatPark"
 
@@ -9170,6 +11187,14 @@ msgstr "PSS випадаючого меню"
 
 msgid "Folder actions"
 msgstr "Дії з папками"
+
+#, fuzzy
+msgid "Folders, archives, drives and network shares"
+msgstr "Диски та мережеві ресурси"
+
+#, fuzzy
+msgid "Fonts"
+msgstr "Шрифти (GNOME)"
 
 msgid "Footer links"
 msgstr "Посилання у нижній частині"
@@ -9197,8 +11222,24 @@ msgstr ""
 "Для зміни ключів перезбирайте пакунки з коду з новими версіями. Зберігайте "
 "старі знімок автономно для відновлення."
 
+msgid "for all users of this computer"
+msgstr ""
+
+msgid ""
+"For an encrypted volume that used to open, check the keyboard layout: the\n"
+"passphrase is typed exactly as it looks."
+msgstr ""
+
+#, fuzzy
+msgid "For anything further, "
+msgstr "відсутній відповідний драйвер"
+
 msgid "For contributors"
 msgstr "Для учасників розробки"
+
+#, fuzzy
+msgid "For packages, see "
+msgstr " підпакети "
 
 msgid ""
 "For the details of how the page is wired — the command-line tools it calls, "
@@ -9209,8 +11250,21 @@ msgstr ""
 "інструменти, дія polkit\n"
 "за кожною операцією та вид сканера, який вона тримає, — див.\n"
 
+#, fuzzy
+msgid "Force a second window."
+msgstr ""
+"\n"
+"відновлює розірване вікно."
+
 msgid "Forget"
 msgstr "Забути"
+
+msgid "Format Disk"
+msgstr ""
+
+#, fuzzy
+msgid "Format Partition"
+msgstr "Розділ"
 
 msgid ""
 "Format, folder, clipboard, flash, cursor capture, delay, recording target, "
@@ -9220,6 +11274,17 @@ msgstr ""
 "Формат, папка, буфер обміну, спалах, захоплення курсора, затримка, ціль "
 "запису, пресет якості,\n"
 "джерело звуку та частота кадрів налаштовуються в\n"
+
+msgid "Formatting a drive or changing partitions"
+msgstr ""
+
+msgid ""
+"Formatting a drive, or anything that changes a partition table, asks for "
+"your\n"
+"password first. The same rules protect the system partition, so a mistake "
+"in\n"
+"Files cannot make the machine unbootable."
+msgstr ""
 
 msgid "Formula"
 msgstr "Формула"
@@ -9236,11 +11301,18 @@ msgstr "Fragments"
 msgid "Frequently asked questions"
 msgstr "Часті запитання"
 
+msgid "From a script, the store answers to "
+msgstr ""
+
 msgid "From a terminal, "
 msgstr "З термінала, "
 
 msgid "From a terminal, without the GUI:"
 msgstr "З термінала, без GUI:"
+
+#, fuzzy
+msgid "From the project"
+msgstr " та примітки щодо реалізації локалі проєкту\n"
 
 msgid "From your first boot to your own build."
 msgstr "Від першого завантаження до власної збірки."
@@ -9263,6 +11335,17 @@ msgstr ""
 "aarch64 та ppc64le використовують XFS. riscv64 використовує XFS і перевіряє "
 "меню UEFI GRUB."
 
+msgid "G"
+msgstr ""
+
+#, fuzzy
+msgid "Games"
+msgstr " називає "
+
+#, fuzzy
+msgid "Gaming"
+msgstr "Назва"
+
 msgid "Generic ISO"
 msgstr "Універсальний ISO"
 
@@ -9284,6 +11367,22 @@ msgstr ""
 
 msgid "Get the ISO for your machine and its "
 msgstr "Отримайте ISO для вашого пристрою та його "
+
+#, fuzzy
+msgid "Getting help"
+msgstr "Типові параметри GSettings"
+
+#, fuzzy
+msgid "Getting into the repository"
+msgstr " запис, який вказує на сайт сховища.\n"
+
+#, fuzzy
+msgid "Getting more applications"
+msgstr "Параметри → Програми за замовчуванням"
+
+#, fuzzy
+msgid "Getting software"
+msgstr "Оберіть програмне забезпечення"
 
 msgid ""
 "GitHub schedules eleven independent package jobs for x86_64 and ten for each "
@@ -9338,14 +11437,14 @@ msgstr "GPL-3.0-only"
 msgid "gpu-screen-recorder"
 msgstr "gpu-screen-recorder"
 
+msgid "gpu-unlock"
+msgstr ""
+
 msgid "Graphical installer"
 msgstr "Графічний засіб встановлення"
 
 msgid "Graphics"
 msgstr "Графіка"
-
-msgid "Greeter"
-msgstr "Вітальник"
 
 msgid "Group"
 msgstr "Група"
@@ -9381,8 +11480,9 @@ msgstr "GTK3 та GTK4"
 msgid "GTK3 and GTK4 read XDG "
 msgstr "GTK3 та GTK4 читають файли XDG "
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.\n"
+"GTK3, GTK4 and Mako select the architecture's default icon theme.\n"
 "The desktop shell takes its application icons from the configured GTK icon "
 "theme."
 msgstr ""
@@ -9391,9 +11491,9 @@ msgstr ""
 "Оболонка робочого столу бере значки своїх програм із налаштованої теми "
 "значків GTK."
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the packaged theme for the "
-"architecture.\n"
+"GTK3, GTK4 and Mako select the packaged theme for the architecture.\n"
 "Adwaita supplies fallback icons, and personal preferences override defaults. "
 "The pointer uses the\n"
 "Adwaita dark scheme of the "
@@ -9422,6 +11522,9 @@ msgid "H.264 is for native clients such as mstsc, FreeRDP and Remmina. "
 msgstr ""
 "H.264 призначений для нативних клієнтів, таких як mstsc, FreeRDP та Remmina. "
 
+msgid "Hands over to the firmware's own setup screen. Modern PCs only."
+msgstr ""
+
 msgid "hardinfo2"
 msgstr "hardinfo2"
 
@@ -9444,6 +11547,9 @@ msgstr ""
 "Dragon Q6A — буфер захоплення вирівнюється до 128 × 32, перш ніж потрапити "
 "до кодера. Це вимога цього пристрою, яка забезпечує чисті краї запису при "
 "будь-якому роздільному здатності."
+
+msgid "Hardware inventory, live sensors, and an export for support"
+msgstr ""
 
 msgid ""
 "Hardware support, available apps, and installer options vary by image. See\n"
@@ -9482,6 +11588,9 @@ msgstr ""
 "завантаження та вивантаження об’єднаних\n"
 "архівів."
 
+msgid "Hide user accounts on the sign-in screen"
+msgstr ""
+
 msgid "Historical artifacts"
 msgstr "Історичні артефакти"
 
@@ -9519,6 +11628,14 @@ msgid "Hover over a tile to preview where the window will snap."
 msgstr ""
 "Наведіть вказівник на плитку, щоб переглянути, куди буде прикріплено вікно."
 
+msgid ""
+"How a program becomes an application on UFLinux — the recipe, the pin, the "
+"metadata that makes it appear, and how it reaches a user's Store."
+msgstr ""
+
+msgid "How do I know a drive is about to fail?"
+msgstr ""
+
 msgid "How do I report a problem?"
 msgstr "Як повідомити про проблему?"
 
@@ -9529,6 +11646,10 @@ msgid "How it differs from plain Alpine"
 msgstr "Як це відрізняється від звичайного Alpine"
 
 msgid "How it is built"
+msgstr "Як це збирається"
+
+#, fuzzy
+msgid "How it is compiled"
 msgstr "Як це збирається"
 
 msgid "How it is put together"
@@ -9543,6 +11664,9 @@ msgstr "Як він читає усю систему"
 msgid "How it works"
 msgstr "Як це працює"
 
+msgid "How long a copy may be cached"
+msgstr ""
+
 msgid "How much memory do I need?"
 msgstr "Скільки пам’яті мені потрібно?"
 
@@ -9551,6 +11675,9 @@ msgstr "Як програмне забезпечення вибирає джер
 
 msgid "How solid is this?"
 msgstr "Наскільки це надійно?"
+
+msgid "How the server answers"
+msgstr ""
 
 msgid "how the swapfile is created"
 msgstr "спосіб створення файла резервної пам'яті"
@@ -9571,6 +11698,11 @@ msgid ""
 msgstr ""
 "Як долучитися до UFLinux, від повідомлення про проблеми в документації до "
 "надсилання змін у пакеті."
+
+msgid ""
+"How UFLinux handles the root account, passwords, polkit prompts, network "
+"exposure and the choices a desktop makes for privacy."
+msgstr ""
 
 msgid ""
 "How UFLinux images are built locally, the build stages, and what lands in "
@@ -9623,6 +11755,9 @@ msgstr "Іконки"
 msgid "Id"
 msgstr "Ідентифікатор"
 
+msgid "If a drive stops answering"
+msgstr ""
+
 msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it "
 "unmodified and\n"
@@ -9660,6 +11795,15 @@ msgstr ""
 msgid "If the desktop does not appear"
 msgstr "Якщо стільниця не з'являється"
 
+msgid ""
+"If the desktop now starts, the old folder holds the setting that broke it."
+msgstr ""
+
+msgid ""
+"If things are right now, the setting that caused it is in the folder you "
+"moved.\n"
+msgstr ""
+
 msgid "If you are the owner, go straight to the language selection below."
 msgstr "Якщо ви є власником, одразу переходьте до вибору мови нижче."
 
@@ -9674,6 +11818,13 @@ msgstr ""
 
 msgid "Image compatibility"
 msgstr "Сумісність зображень"
+
+#, fuzzy
+msgid "Image Viewer"
+msgstr " переглядача зображень та "
+
+msgid "Images are not served from the package repository. They come from\n"
+msgstr ""
 
 msgid "Images are published with Zstandard level 12 compression. See\n"
 msgstr "Зображення публікуються зі стисненням Zstandard рівня 12. Див.\n"
@@ -9702,6 +11853,10 @@ msgstr ""
 msgid "In "
 msgstr "У "
 
+#, fuzzy
+msgid "In a terminal, prefix the command with "
+msgstr " термінал, який відкривається за допомогою "
+
 msgid "In Files, select local files and choose "
 msgstr "У розділі «Файли» виберіть локальні файли та оберіть "
 
@@ -9714,11 +11869,27 @@ msgstr ""
 "віртуальної клавіатури на заблокованому екрані, тому блокування недоступне "
 "через RDP."
 
+msgid ""
+"In the desktop, an action that needs privilege asks for the same password "
+"through\n"
+"polkit. Nothing runs as root permanently on your behalf: a helper starts, "
+"does the\n"
+"one job, and exits."
+msgstr ""
+
 msgid "In the installer, use the network button or choose "
 msgstr "У засобі встановлення скористайтеся кнопкою мережі або виберіть "
 
+msgid "In your home folder, under "
+msgstr ""
+
 msgid "Inactivity"
 msgstr "Неактивність"
+
+msgid ""
+"Include\n"
+"older versions"
+msgstr ""
 
 msgid "Include a PReP boot partition."
 msgstr "Включіть розділ завантаження PReP."
@@ -9781,6 +11952,10 @@ msgstr "Встановлення"
 msgid "Installation defaults"
 msgstr "Типові параметри встановлення"
 
+#, fuzzy
+msgid "Installation images"
+msgstr "Встановлення"
+
 msgid "installed"
 msgstr "встановлено"
 
@@ -9809,8 +11984,29 @@ msgstr "Оперативна пам'ять"
 msgid "Installed XFS roots have "
 msgstr "Встановлені корені XFS мають "
 
+#, fuzzy
+msgid "Installing"
+msgstr "Встановити"
+
+msgid "Installing a package that is not signed by a key you trust"
+msgstr ""
+
+msgid ""
+"Installing a server package, of course. There is no firewall enabled by "
+"default,\n"
+"because there is nothing behind it to protect; if you install a listening "
+"service,\n"
+"add the filtering you want with it."
+msgstr ""
+
 msgid "Installing and updating software"
 msgstr "Встановлення та оновлення програм"
+
+msgid "Installing for everyone or just for you"
+msgstr ""
+
+msgid "Installing or removing an application from an official source"
+msgstr ""
 
 msgid ""
 "Installs the custom packages through apk, tests a headless desktop and "
@@ -9837,6 +12033,10 @@ msgstr "Чи підтримується Bluetooth?"
 
 msgid "Is GNOME or KDE required?"
 msgstr "Чи потрібні GNOME або KDE?"
+
+#, fuzzy
+msgid "Is there a firewall?"
+msgstr "Чи є VPN?"
 
 msgid "Is there a VPN?"
 msgstr "Чи є VPN?"
@@ -9878,8 +12078,22 @@ msgstr ""
 msgid "issue tracker of the documentation repo"
 msgstr "систему відстеження проблем репозиторію документації"
 
+msgid "It builds and runs on all four architectures, or explains why not."
+msgstr ""
+
 msgid "It is disabled by default."
 msgstr "За замовчуванням вимкнено."
+
+msgid ""
+"It may only exist as a Flatpak, or as a package Store hides because it is a "
+"system tool. Turn on "
+msgstr ""
+
+msgid ""
+"It takes the target disk, the account to create, a hostname and any number "
+"of\n"
+"optional suites, and it refuses to touch a disk you have not named.\n"
+msgstr ""
 
 msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
 msgstr ""
@@ -9918,11 +12132,20 @@ msgstr ""
 "автентифікацію або перевірку CA та сервера не можна обходити. Зберігайте "
 "правила D-Bus пакета: група "
 
+msgid "Its runtime dependencies are the tools its features actually use."
+msgstr ""
+
 msgid "iwd"
 msgstr "iwd"
 
 msgid "Keep the Alpine branch on a currently supported release with "
 msgstr "Тримайте гілку Alpine на поточній підтримуваній версії з "
+
+msgid "Keeping Flatpaks up to date"
+msgstr ""
+
+msgid "Keeping it current"
+msgstr ""
 
 msgid ""
 "Keeping the Alpine base current, upgrading pinned inputs, signing keys and "
@@ -9931,14 +12154,27 @@ msgstr ""
 "Збереження актуальності базової системи Alpine, оновлення закріплених "
 "вхідних даних, ключів підпису та обертання ключів."
 
+msgid "Keeping the machine honest"
+msgstr ""
+
 msgid "Kernel"
 msgstr "Ядро"
 
 msgid "Kernel and system tuning"
 msgstr "Налаштування ядра та системи"
 
+#, fuzzy
+msgid "Kernel arguments it adds"
+msgstr "Ядра збираються в\n"
+
 msgid "kernel is not one of these origins."
 msgstr "ядро не є одним із цих походжень."
+
+msgid ""
+"Kernel modules are signed by a UFLinux key, so a module that did not come "
+"from a\n"
+"UFLinux package is not loaded without a policy change. See\n"
+msgstr ""
 
 msgid "Kernel names are UFLinux "
 msgstr "Назви ядра — це UFLinux "
@@ -9967,6 +12203,10 @@ msgstr "Клавіші"
 msgid "Language & Region"
 msgstr "Мова та регіон"
 
+#, fuzzy
+msgid "Language & Region settings with the display language selected"
+msgstr "Налаштування UFlinux з вибором мови дисплея"
+
 msgid "Language, keyboard and time"
 msgstr "Мова, клавіатура та час"
 
@@ -9990,6 +12230,9 @@ msgstr ""
 
 msgid "Layer"
 msgstr "Шар"
+
+msgid "Layout, rotation and scale of each display."
+msgstr ""
 
 msgid "Leaf logo"
 msgstr "Логотип листка"
@@ -10033,6 +12276,12 @@ msgstr ""
 "встановлення на кожному налаштованому запуску. BIOS також перевіряє Wi-Fi "
 "через hwsim."
 
+#, fuzzy
+msgid "Live CPU, memory, disk, network and process activity"
+msgstr ""
+"Спостерігайте за живим навантаженням процесора, пам'яті, диска, мережі та "
+"процесів у Mission Center."
+
 msgid "live image"
 msgstr "живий образ"
 
@@ -10054,6 +12303,10 @@ msgstr "Вхід через послідовний порт у живій сис
 msgid "Live session credentials"
 msgstr "Облікові дані для сеансу без встановлення"
 
+#, fuzzy
+msgid "Local audio"
+msgstr "Розташування"
+
 msgid "locale implementation notes"
 msgstr "примітки щодо реалізації локалі"
 
@@ -10065,6 +12318,10 @@ msgstr "Заблокувати"
 
 msgid "Lock the screen"
 msgstr "Заблокувати екран"
+
+#, fuzzy
+msgid "Locked"
+msgstr "Заблокувати"
 
 msgid "locked root"
 msgstr "заблокований root"
@@ -10081,11 +12338,21 @@ msgstr "Вихід, Перезавантаження та Вимкнення п�
 msgid "Logging in and locking"
 msgstr "Вхід і блокування"
 
+msgid "Logical Volumes"
+msgstr ""
+
 msgid "login screen"
 msgstr "екран входу"
 
+#, fuzzy
+msgid "Look at the drive in "
+msgstr "Виберіть диск у "
+
 msgid "Loupe"
 msgstr "Loupe"
+
+msgid "Low space"
+msgstr ""
 
 msgid "LVM"
 msgstr "LVM"
@@ -10098,6 +12365,10 @@ msgstr "м"
 
 msgid "Machines and boards"
 msgstr "Комп’ютери та плати"
+
+#, fuzzy
+msgid "Mail, with a "
+msgstr ", кожен з "
 
 msgid "Main navigation"
 msgstr "Головна навігація"
@@ -10128,6 +12399,9 @@ msgstr ""
 msgid "Make default"
 msgstr "Зробити типовою"
 
+msgid "Making it look right"
+msgstr ""
+
 msgid "Mako"
 msgstr "Mako"
 
@@ -10142,6 +12416,13 @@ msgstr "Керування → Налаштування"
 
 msgid "Manage → Repositories"
 msgstr "Керування → Репозиторії"
+
+msgid "Manage → Sign-in background"
+msgstr ""
+
+#, fuzzy
+msgid "Manage → Sign-in screen"
+msgstr "Керування → Налаштування"
 
 msgid "Manage → Updates"
 msgstr "Керування → Оновлення"
@@ -10212,6 +12493,14 @@ msgstr ""
 "машину, не потребуючи запуску\n"
 "усього інтерфейсу від імені адміністратора."
 
+msgid ""
+"Mission Center lists CPU, memory and disk activity and lets you end a "
+"process."
+msgstr ""
+
+msgid "Mission Center showing CPU graphs with process and memory details"
+msgstr ""
+
 msgid "Models"
 msgstr "Моделі"
 
@@ -10250,6 +12539,10 @@ msgstr "Більшість настільних пристроїв потреб�
 msgid "Motion"
 msgstr "Рух"
 
+#, fuzzy
+msgid "Mount"
+msgstr "Змонтувати у "
+
 msgid "Mount at "
 msgstr "Змонтувати у "
 
@@ -10258,6 +12551,9 @@ msgid ""
 msgstr ""
 "Підключіть два окремих, порожніх, доступних для запису тонкі томи XFS з "
 "одного пулу в\n"
+
+msgid "Mounting your own USB stick or card"
+msgstr ""
 
 msgid "Move the window to an adjacent display"
 msgstr "Перемістити вікно на сусідній дисплей"
@@ -10271,12 +12567,25 @@ msgstr "Перехід з labwc на Pila"
 msgid "Multiple monitors"
 msgstr "Кілька моніторів"
 
+msgid "Music"
+msgstr ""
+
+msgid "Music Player"
+msgstr ""
+
 # Matched against installed GNOME translation catalogs.
 msgid "Mute"
 msgstr "Вимкнути звук"
 
+#, fuzzy
+msgid "My Account"
+msgstr " обліковий запис;"
+
 msgid "n"
 msgstr "н"
+
+msgid "Names in your language"
+msgstr ""
 
 msgid "Naming"
 msgstr "Назва"
@@ -10332,6 +12641,9 @@ msgstr ""
 "Навігуйтеся по папках, використовуйте вкладки та розділені подання, а також "
 "підключайте диски й мережеві спільні ресурси в UFLinux Files."
 
+msgid "needs a reboot afterwards"
+msgstr ""
+
 msgid "Neither. The session is Pila, the "
 msgstr "Ані те, ані інше. Сеанс — Pila, "
 
@@ -10342,6 +12654,9 @@ msgid "Network setup with example Wi-Fi and the option to continue offline"
 msgstr ""
 "Налаштування мережі з прикладом Wi-Fi та можливістю продовжити в автономному "
 "режимі"
+
+msgid "Network, Bluetooth, sound, power, displays, users and the desktop"
+msgstr ""
 
 msgid "Networking"
 msgstr "Мережа"
@@ -10384,12 +12699,23 @@ msgstr "Нова розкладка"
 msgid "New Shortcut…"
 msgstr "Новий ярлик…"
 
+#, fuzzy
+msgid "NIST P-384, SHA-384"
+msgstr "Ключ EC NIST P-384 та SHA-384"
+
 msgid "No artificial delay is added to a normal boot either way."
 msgstr ""
 "Штучна затримка не додається до звичайного завантаження в жодному з випадків."
 
 msgid "no automatic filesystem snapshots"
 msgstr "немає автоматичних знімків файлової системи"
+
+msgid ""
+"No firewall is enabled, because the desktop installs no listening services "
+"for one to\n"
+"protect. What that means for a machine on a shared network, and what changes "
+"it, is in\n"
+msgstr ""
 
 msgid "No global "
 msgstr "Глобального "
@@ -10404,6 +12730,14 @@ msgstr "Мови не знайдено."
 
 msgid "no matching driver"
 msgstr "відсутній відповідний драйвер"
+
+msgid ""
+"No sound usually means the wrong output is selected, not that audio is "
+"broken. Open\n"
+msgstr ""
+
+msgid "No tool on this machine can read that format."
+msgstr ""
 
 msgid ""
 "No. It is OpenRC, as Alpine is. Boot services run in parallel where "
@@ -10423,6 +12757,9 @@ msgstr ""
 msgid "Non-native architectures need QEMU user emulation and "
 msgstr "Для не-нативних архітектур потрібна емуляція користувача QEMU та "
 
+msgid "None"
+msgstr ""
+
 msgid ""
 "None of this is a fork of Alpine. UFLinux builds a set of custom packages on "
 "top of a\n"
@@ -10437,6 +12774,9 @@ msgstr "жоден, розділ завантаження GRUB BIOS"
 msgid "not"
 msgstr "не"
 
+msgid "Not mounted"
+msgstr ""
+
 msgid "Not supported. UEFI images boot with Secure Boot "
 msgstr "Не підтримується. Образ UEFI завантажується з Secure Boot "
 
@@ -10448,6 +12788,15 @@ msgstr "Примітки"
 
 msgid "Notes for Pi users"
 msgstr "Примітки для користувачів Pi"
+
+msgid "Nothing after the firmware logo."
+msgstr ""
+
+msgid "Nothing happens when I press Print Screen."
+msgstr ""
+
+msgid "Nothing in your own session; the first system change asks."
+msgstr ""
 
 msgid ""
 "Nothing is read from a board table. The service looks at the machine it is "
@@ -10468,6 +12817,10 @@ msgstr ""
 "Завантажені індекси зберігаються у вигляді, в якому вони надійшли, а кеші "
 "відновлюються з них у автономному режимі, якщо ви цього попросите."
 
+#, fuzzy
+msgid "Nothing."
+msgstr "Нічого не робити"
+
 msgid "notification centre"
 msgstr "центр сповіщень"
 
@@ -10482,6 +12835,9 @@ msgstr "Nura, дистрибутив postmarketOS, зараз використо
 
 msgid "NVIDIA Graphics"
 msgstr "Графіка NVIDIA"
+
+msgid "NVIDIA machines and gpu-unlock"
+msgstr ""
 
 msgid "NVIDIA-enabled x86_64 installations"
 msgstr "NVIDIA-активовані x86_64 встановлення"
@@ -10519,6 +12875,10 @@ msgstr ""
 
 msgid "On a "
 msgstr "На "
+
+#, fuzzy
+msgid "On a machine that runs the NVIDIA driver, "
+msgstr "), та встановлення або видалення драйвера NVIDIA ("
 
 msgid "On an Ubuntu 26.04 build host, install "
 msgstr "На хості збірки Ubuntu 26.04, встановіть "
@@ -10572,6 +12932,10 @@ msgstr ""
 "індикатор очікування UFLinux та логотип під логотипом прошивки, коли дані "
 "ACPI "
 
+#, fuzzy
+msgid "On the "
+msgstr "Відкрити "
+
 msgid "On the live image, the desktop logs in automatically as "
 msgstr "На образі без встановлення стільниця автоматично входить як "
 
@@ -10618,8 +12982,18 @@ msgstr ""
 msgid "One disk, both firmware classes"
 msgstr "Один диск, обидві класи прошивки"
 
+msgid "One line, two publishers"
+msgstr ""
+
+msgid "One package, addressed by its own checksum."
+msgstr ""
+
 msgid "One sidecar per image"
 msgstr "Один супутній файл на зображення"
+
+#, fuzzy
+msgid "One source did not answer."
+msgstr "Коли сховище не відповідає"
 
 msgid "only"
 msgstr "лише"
@@ -10639,6 +13013,9 @@ msgstr ""
 "шару та повідомляється як попередження, тому плата, ядро якої не має zswap, "
 "все одно завантажується зі стиснутою резервною пам'яттю та "
 
+msgid "Only me"
+msgstr ""
+
 msgid ""
 "Only one screen can control setup at a time. To switch screens, return to\n"
 msgstr ""
@@ -10651,6 +13028,10 @@ msgstr "Тільки PowerPC використовує універсальне �
 msgid "Open "
 msgstr "Відкрийте "
 
+#, fuzzy
+msgid "Open a "
+msgstr "Відкрийте "
+
 msgid ""
 "Open a destination folder and a source folder in two tabs. Right-click the\n"
 "second tab and choose "
@@ -10658,6 +13039,9 @@ msgstr ""
 "Відкрийте папку призначення та папку джерела у двох вкладках. Клацніть "
 "правою кнопкою миші\n"
 "другу вкладку та виберіть "
+
+msgid "Open a folder in Files, or a new tab in a running window."
+msgstr ""
 
 msgid ""
 "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, "
@@ -10697,8 +13081,15 @@ msgstr "Відкрити сканер документів"
 msgid "Open Live Shell"
 msgstr "Відкрити оболонку Live"
 
+#, fuzzy
+msgid "Open one application's page."
+msgstr "Відкрити та закріпити програми"
+
 msgid "Open taskbar Search"
 msgstr "Відкрити пошук у панелі задач"
+
+msgid "Open that page and press its install button."
+msgstr ""
 
 msgid "Open the "
 msgstr "Відкрити "
@@ -10707,11 +13098,17 @@ msgid "Open the app page. If it has more than one offer, use "
 msgstr ""
 "Відкрийте сторінку програми. Якщо пропозицій більше однієї, скористайтеся "
 
+msgid "Open the clock to see the calendar and everything you have missed."
+msgstr ""
+
 msgid "Open the overlay and select recording mode."
 msgstr "Відкрийте накладки та виберіть режим запису."
 
 msgid "Open the Start menu"
 msgstr "Відкрити меню «Пуск»"
+
+msgid "Open, create and extract archives"
+msgstr ""
 
 msgid "Opening a terminal"
 msgstr "Відкриття термінала"
@@ -10801,6 +13198,11 @@ msgid "out of process"
 msgstr "окрім процесу"
 
 # Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Output"
+msgstr "Виведення"
+
+# Matched against installed GNOME translation catalogs.
 msgid "Outputs"
 msgstr "Виведення"
 
@@ -10839,11 +13241,29 @@ msgstr "каталог пакунків"
 msgid "Package repository"
 msgstr "Репозиторій пакетів"
 
+#, fuzzy
+msgid "packaged"
+msgstr "Пакет"
+
+#, fuzzy
+msgid "Packaged applications live in the "
+msgstr ""
+"\n"
+"і вмикається на рівні запуску "
+
 msgid "Packaged desktop defaults"
 msgstr "Пакетні значення за замовчуванням для стільниці"
 
+#, fuzzy
+msgid "packages"
+msgstr "Пакети"
+
 msgid "Packages"
 msgstr "Пакети"
+
+#, fuzzy
+msgid "Packages and repositories"
+msgstr "Репозиторій пакетів"
 
 msgid "Packages catalog"
 msgstr "каталозі пакунків"
@@ -10888,11 +13308,28 @@ msgstr ""
 msgid "Partition"
 msgstr "Розділ"
 
+msgid "Partitions, file systems, encryption, health checks and disk images"
+msgstr ""
+
+msgid ""
+"Passwords you type into the desktop are kept where a desktop should keep "
+"them:\n"
+"Email uses the system keyring, and Files keeps network-share credentials in\n"
+msgstr ""
+
 msgid "patched ConnMan: runtime, OpenRC, dev, docs, debug (seven)"
 msgstr "виправлений ConnMan: runtime, OpenRC, dev, docs, debug (сім)"
 
 msgid "patched recorder: runtime, dev, docs, debug (four)"
 msgstr "patched recorder: runtime, dev, docs, debug (чотири)"
+
+msgid ""
+"Patches are downstream changes that upstream does not have yet, kept as a "
+"series\n"
+"rather than a fork. Each one carries a comment saying what it does and why "
+"UFLinux\n"
+"wants it, and the goal is always to send it upstream and delete the file."
+msgstr ""
 
 msgid "Path"
 msgstr "Шлях"
@@ -10960,6 +13397,13 @@ msgstr ""
 " та призупинення/повторне запускання потребують окремих тестів апаратного "
 "забезпечення — див.\n"
 
+#, fuzzy
+msgid "Pictures"
+msgstr "Архітектура"
+
+msgid "Pictures, with rotation and zoom"
+msgstr ""
+
 msgid "Pictures/Screenshots"
 msgstr "Pictures/Screenshots"
 
@@ -10989,6 +13433,12 @@ msgstr ""
 "Типове значення для тіні, розмивання і розриву. Pila підтримує вивід SDR. "
 "Сенсорні екрани і планшети для малювання не підтримуються в цій версії."
 
+msgid "Pinned applications and the panel's position."
+msgstr ""
+
+msgid "Pins are re-checked once a day by a script per package: "
+msgstr ""
+
 msgid "PipeWire and WirePlumber, with "
 msgstr "PipeWire та WirePlumber, з "
 
@@ -11006,8 +13456,15 @@ msgstr "pipewire-pulse"
 msgid "pkgs.uflinux.org"
 msgstr "pkgs.uflinux.org"
 
+msgid "Plain text and source files"
+msgstr ""
+
 msgid "Playback controls"
 msgstr "Керування відтворенням"
+
+#, fuzzy
+msgid "Plugging something in"
+msgstr "Коли щось не вдається"
 
 msgid "Pointer"
 msgstr "Вказівник"
@@ -11029,6 +13486,10 @@ msgstr "Дії живлення"
 
 msgid "Power management"
 msgstr "Керування живленням"
+
+#, fuzzy
+msgid "power profile"
+msgstr "), профіль живлення ("
 
 msgid "Power profile drop-ins"
 msgstr "Вбудовані профілі живлення"
@@ -11057,8 +13518,26 @@ msgstr "Натисніть "
 msgid "Press Print Screen to choose the part of the desktop to capture."
 msgstr "Натисніть Print Screen, щоб обрати частину стільниці для захоплення."
 
+#, fuzzy
+msgid "Preview and install fonts"
+msgstr "Знайти та встановити програму"
+
 msgid "Previous gzip/XZ image"
 msgstr "Попередня зображення gzip/XZ"
+
+#, fuzzy
+msgid ""
+"Print\n"
+"Screen"
+msgstr "Знімок екрана"
+
+#, fuzzy
+msgid "Print "
+msgstr "Друк"
+
+#, fuzzy
+msgid "Print Preview"
+msgstr "Знімок екрана"
 
 msgid "Print Screen"
 msgstr "Знімок екрана"
@@ -11081,6 +13560,9 @@ msgstr "Друк і сканування встановлено на кожні�
 msgid "Printing and scanning ship "
 msgstr "Друк та сканування постачаються "
 
+msgid "Printing shows no printers."
+msgstr ""
+
 msgid "Privacy and video playback"
 msgstr "Конфіденційність та відтворення відео"
 
@@ -11096,11 +13578,27 @@ msgstr "Проблема"
 msgid "Process"
 msgstr "Процес"
 
+#, fuzzy
+msgid "Process Viewer"
+msgstr "Процеси"
+
 msgid "Processes"
 msgstr "Процеси"
 
+#, fuzzy
+msgid "Processes in a terminal"
+msgstr "Відкриття термінала"
+
 msgid "Processor"
 msgstr "Процесор"
+
+#, fuzzy
+msgid "Project"
+msgstr "Витягнути"
+
+#, fuzzy
+msgid "Prompt"
+msgstr " сповіщення"
 
 msgid "Provenance control"
 msgstr "Керування походженням"
@@ -11122,6 +13620,9 @@ msgstr ""
 "архітектур, а також звіти про завантаження для всіх п'яти завдань прошивки. "
 "Перевірте результати робочого процесу та прикріплені звіти, щоб дізнатися "
 "про результат конкретного збирання."
+
+msgid "published by its upstream"
+msgstr ""
 
 msgid "Pull requests, pushes to "
 msgstr "Запити на злиття, пуші в "
@@ -11164,6 +13665,17 @@ msgstr "Вийти"
 msgid "R"
 msgstr "R"
 
+msgid "Radio state and paired devices. The other verbs drive pairing."
+msgstr ""
+
+#, fuzzy
+msgid "Radios and the whole stack."
+msgstr "Як він читає усю систему"
+
+msgid ""
+"Raise the scale to make text and icons larger on a high-resolution display."
+msgstr ""
+
 msgid "RAM / 2"
 msgstr "RAM / 2"
 
@@ -11189,11 +13701,41 @@ msgstr ""
 "перевірену ревізію, тому офіційний пакет, не пов’язаний із цим, не може "
 "мовчки прибрати виправлення."
 
+msgid "Read "
+msgstr ""
+
+#, fuzzy
+msgid "Read a PDF, with a "
+msgstr ", кожен з "
+
 msgid "Read and send mail with the Email application on UFLinux."
 msgstr "Читайте й надсилайте пошту із застосунком Email у UFLinux."
 
+#, fuzzy
+msgid "Read one JSON request on standard input and run it."
+msgstr ""
+" зчитує свій запит із стандартного\n"
+"входу; "
+
+msgid ""
+"Read the two versions side by side, keep what you need, then delete the\n"
+msgstr ""
+
+msgid "Read what the machine has to say."
+msgstr ""
+
+#, fuzzy
+msgid "Read-only"
+msgstr "лише"
+
 msgid "Reading notifications later"
 msgstr "Прочитати сповіщення пізніше"
+
+msgid ""
+"Reading the index needs a package manager that understands its compression. "
+"That\n"
+"is the capability "
+msgstr ""
 
 msgid "Real "
 msgstr "Реальні "
@@ -11267,24 +13809,6 @@ msgstr "Оновити"
 msgid "Regional formats"
 msgstr "Регіональні формати"
 
-msgid "ReGreet (one)"
-msgstr "ReGreet (один)"
-
-msgid ""
-"ReGreet as the greeter, using the adw-gtk3 dark theme, starting the UFLinux "
-"desktop\n"
-"directly with no session selector;"
-msgstr ""
-"ReGreet як привітальний менеджер, з використанням темного стилю adw-gtk3, "
-"запускаючи UFLinux робочий стіл\n"
-" безпосередньо без вибору сеансу;"
-
-msgid "ReGreet with the adw-gtk3 dark theme"
-msgstr "Привітати з темною темою adw-gtk3"
-
-msgid "ReGreet, adw-gtk3 dark, no session picker"
-msgstr "ReGreet, темна тема adw-gtk3, без вибору сесії"
-
 msgid "Relationship to Settings"
 msgstr "Зв'язок із налаштуваннями"
 
@@ -11325,6 +13849,20 @@ msgstr "Конфігурація служб віддаленої стільни�
 msgid "Remove"
 msgstr "Вилучити"
 
+#, fuzzy
+msgid "Remove an app in "
+msgstr "Щоб видалити програму, відкрийте її з "
+
+msgid ""
+"Removing a catalogue in Store does not remove the applications installed "
+"from it:\n"
+"they stay and keep working, they simply stop offering updates."
+msgstr ""
+
+#, fuzzy
+msgid "Removing an application"
+msgstr "Відкрити та закріпити програми"
+
 msgid "Renderer selection"
 msgstr "Вибір рендерера"
 
@@ -11361,6 +13899,9 @@ msgstr "Відтворюваність та огляд регресій"
 msgid "Require separate hardware tests"
 msgstr "Вимагають окремих тестів обладнання"
 
+msgid "Resize"
+msgstr ""
+
 msgid "resolved-package inventory"
 msgstr "інвентаризація розв'язаних пакетів"
 
@@ -11370,11 +13911,27 @@ msgstr "Перезавантажити"
 msgid "Restart now"
 msgstr "Перезапустити зараз"
 
+#, fuzzy
+msgid ""
+"Restore default\n"
+"wallpaper"
+msgstr "Відновити типові шпалери"
+
 msgid "Restore default wallpaper"
 msgstr "Відновити типові шпалери"
 
 msgid "Restore Defaults"
 msgstr "Відновити типові"
+
+#, fuzzy
+msgid ""
+"Restore Disk\n"
+"Image"
+msgstr "Відновити його"
+
+#, fuzzy
+msgid "Restore Disk Image"
+msgstr "Відновити його"
 
 msgid "Restore it"
 msgstr "Відновити його"
@@ -11391,8 +13948,18 @@ msgstr "Зберігання та обмеження"
 msgid "Retry"
 msgstr "Повторити"
 
+msgid "Revalidated constantly, so "
+msgstr ""
+
+msgid "Revalidated constantly."
+msgstr ""
+
 msgid "reveals the "
 msgstr "показує "
+
+#, fuzzy
+msgid "Review a downloaded package or bundle."
+msgstr "Щоб переглянути завантажене "
 
 msgid "Review and finish"
 msgstr "Перевірка та завершення"
@@ -11456,11 +14023,20 @@ msgstr "Кореневе ФС"
 msgid "Root installs recipe dependencies with "
 msgstr "Кореневий процес встановлює залежності рецепта за допомогою "
 
+msgid "Rule out the graphics driver."
+msgstr ""
+
+msgid "Rule out your own settings."
+msgstr ""
+
 msgid "Run "
 msgstr "Запустіть "
 
 msgid "Run Benchmark"
 msgstr "Запустити тест"
+
+msgid "Run commands in the terminal to inspect and control your computer."
+msgstr ""
 
 msgid ""
 "Run privileged builds on a machine you are willing to destroy. The build "
@@ -11481,6 +14057,10 @@ msgstr ""
 
 msgid "Running the UFLinux device image on Raspberry Pi 3, 4 and 5."
 msgstr "Запуск образу пристрою UFLinux на Raspberry Pi 3, 4 та 5."
+
+msgid ""
+"Runs a memory test instead of booting. Appears when the test is installed."
+msgstr ""
 
 msgid "S"
 msgstr "S"
@@ -11503,13 +14083,27 @@ msgstr "Масштаб"
 msgid "Scan"
 msgstr "Сканувати"
 
+msgid "Scan on a local or network scanner; appears once printing is on"
+msgstr ""
+
 msgid "Scanning"
 msgstr "Сканування"
+
+msgid "Scope"
+msgstr ""
 
 msgid "Screen"
 msgstr "Екран"
 
+#, fuzzy
+msgid "Screen blanking and suspend timers."
+msgstr " для спарювання та надсилання файлів."
+
 msgid "Screen capture"
+msgstr "Захоплення екрана"
+
+#, fuzzy
+msgid "Screen Capture"
 msgstr "Захоплення екрана"
 
 msgid "Screen capture guide"
@@ -11517,6 +14111,9 @@ msgstr "Підручник зі знімання екрана"
 
 msgid "Screen capture settings"
 msgstr "Параметри захоплення екрана"
+
+msgid "Screen lock is on "
+msgstr ""
 
 msgid "Screenshot and recording overlay"
 msgstr "Оверлей для знімка екрана та запису"
@@ -11528,6 +14125,10 @@ msgid "Screenshot to be added"
 msgstr "Тут буде снимок екрана"
 
 msgid "Screenshots and recording"
+msgstr "Знімки екрана та запис"
+
+#, fuzzy
+msgid "Screenshots and short screen recordings"
 msgstr "Знімки екрана та запис"
 
 msgid "Search"
@@ -11549,8 +14150,15 @@ msgstr ""
 "Пошук відображає відповідні програми над файлами та показує дії для "
 "вибраного результату."
 
+#, fuzzy
+msgid "Searching the web Store"
+msgstr "Веб-крамниця"
+
 msgid "Secure Boot"
 msgstr "Захищене завантаження"
+
+msgid "Security and privileges"
+msgstr ""
 
 msgid "See "
 msgstr "Див. "
@@ -11560,6 +14168,9 @@ msgstr "Див. "
 
 msgid "Select "
 msgstr "Виберіть "
+
+msgid "Select a copy to manage it."
+msgstr ""
 
 msgid ""
 "Select a display in the preview or its matching tab. Drag it into place or\n"
@@ -11684,6 +14295,10 @@ msgstr "Налаштування облікового запису"
 msgid "Settings"
 msgstr "Параметри"
 
+#, fuzzy
+msgid "Settings → About"
+msgstr "Налаштування → Живлення"
+
 msgid "Settings → Appearance"
 msgstr "Налаштування → Зовнішній вигляд"
 
@@ -11692,6 +14307,10 @@ msgstr "Параметри → Зовнішній вигляд → Попере�
 
 msgid "Settings → Bluetooth"
 msgstr "Налаштування → Bluetooth"
+
+#, fuzzy
+msgid "Settings → Date & Time"
+msgstr "Налаштування → Pages"
 
 msgid "Settings → Default Applications"
 msgstr "Параметри → Програми за замовчуванням"
@@ -11714,6 +14333,10 @@ msgstr "Налаштування → Мова та регіон"
 msgid "Settings → Network"
 msgstr "Налаштування → Мережа"
 
+#, fuzzy
+msgid "Settings → Network → Enterprise Wi-Fi"
+msgstr "Налаштування → Мережа"
+
 msgid "Settings → NVIDIA Graphics"
 msgstr "Налаштування → NVIDIA Графіка"
 
@@ -11734,6 +14357,18 @@ msgstr "Параметри → Знімок екрана"
 
 msgid "Settings → Screen Capture"
 msgstr "Параметри → Знімок екрана"
+
+#, fuzzy
+msgid "Settings → Sound"
+msgstr "Налаштування → Живлення"
+
+#, fuzzy
+msgid "Settings → Users"
+msgstr "Налаштування → Живлення"
+
+#, fuzzy
+msgid "Settings → Users → Manage → Sign-in screen"
+msgstr "Параметри → Зовнішній вигляд → Попередні перегляди вікон"
 
 msgid "Settings → Window Tiling"
 msgstr "Налаштування → Розташування вікон"
@@ -11793,6 +14428,10 @@ msgstr "Програма встановлення використовує "
 msgid "shared XFS root and home"
 msgstr "спільні кореневий та домашній томи XFS"
 
+#, fuzzy
+msgid "Shift+Print Screen"
+msgstr "Знімок екрана"
+
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
 "and release status."
@@ -11830,6 +14469,10 @@ msgstr "Показати меню завантаження."
 msgid "Show the desktop"
 msgstr "Показати стільницю"
 
+#, fuzzy
+msgid "Show the GRUB menu again. See "
+msgstr "Показати меню завантаження."
+
 msgid "Show the virtual desktop Overview"
 msgstr "Показати огляд віртуальної стільниці"
 
@@ -11838,6 +14481,18 @@ msgstr "Вимкнути"
 
 msgid "Shut Down"
 msgstr "Вимкнути"
+
+msgid ""
+"Sign the user out before removing their account. By default, Settings moves "
+"their\n"
+"home folder to a protected location under "
+msgstr ""
+
+msgid "Sign-in screen and desktop lock"
+msgstr ""
+
+msgid "Sign-in screen and desktop lock (one)"
+msgstr ""
 
 msgid "Signed APKs plus "
 msgstr "Підписані APK-файли, а також "
@@ -11856,6 +14511,10 @@ msgstr ""
 "Під час входу запускається невеликий засіб запуску сесії, який готує ваше "
 "стільничне середовище, а потім запускає\n"
 "композитор. Він піднімає звук, помічника друку та "
+
+#, fuzzy
+msgid "Signing key"
+msgstr "Ключі підпису"
 
 msgid "Signing keys"
 msgstr "Ключі підпису"
@@ -11905,6 +14564,9 @@ msgstr "НЕВЕЛИКА ЯДРО. ВАША МОЖЛИВІСТЬ ДОСЛІДЖ�
 msgid "Small footprint."
 msgstr "Малий розмір."
 
+msgid "SMART attributes"
+msgstr ""
+
 msgid "Snap the focused window to that screen edge"
 msgstr "Притягнути активне вікно до цього краю екрана"
 
@@ -11913,6 +14575,15 @@ msgstr "Програмний"
 
 msgid "Software centre"
 msgstr "Центрі програм"
+
+msgid ""
+"Software comes from one signed repository, and every package file is "
+"addressed by\n"
+"its own checksum. See "
+msgstr ""
+
+msgid "Software on UFLinux is installed, updated and removed as "
+msgstr ""
 
 msgid "Software suites with downloads unavailable offline"
 msgstr ""
@@ -11935,6 +14606,10 @@ msgid "Sound"
 msgstr "Звук"
 
 msgid "Sound and audio"
+msgstr "Звук і аудіо"
+
+#, fuzzy
+msgid "Sound and input"
 msgstr "Звук і аудіо"
 
 msgid "Source"
@@ -12021,8 +14696,23 @@ msgstr "Запустити або забезпечити наявність пр
 msgid "Start service"
 msgstr "Запустити службу"
 
+#, fuzzy
+msgid "Start services one at a time."
+msgstr "Запустити службу"
+
+#, fuzzy
+msgid "Start UFlinux"
+msgstr "Спробувати UFlinux"
+
 msgid "Start with the essentials."
 msgstr "Почніть з основ."
+
+msgid "Start with the two lines that tell you most of what a report needs:"
+msgstr ""
+
+msgid ""
+"Starts the machine without the desktop: a text login, with the network up."
+msgstr ""
 
 msgid "starts the print scheduler and the network discovery service,"
 msgstr "запускає планувальник друку і службу виявлення мережі,"
@@ -12057,6 +14747,9 @@ msgstr "Залишатися на підтримуваній базі"
 msgid "Staying on a supported combination"
 msgstr "Залишення на підтримуваному поєднанні"
 
+msgid "Steps of five, in either direction."
+msgstr ""
+
 msgid "Still open"
 msgstr "Відкрито"
 
@@ -12069,8 +14762,25 @@ msgstr "Магазин"
 msgid "Store → Discover"
 msgstr "Магазин → Знайти"
 
+#, fuzzy
+msgid "Store → Manage → Installed"
+msgstr "Керувати → Встановлено"
+
+#, fuzzy
+msgid "Store → Manage → Preferences"
+msgstr "Керування → Налаштування"
+
 msgid "Store and package catalog online"
 msgstr "Крамниця та каталог пакунків в інтернеті"
+
+msgid "Store says the catalogue has not been built yet."
+msgstr ""
+
+msgid "Store sources, refresh interval, install scope."
+msgstr ""
+
+msgid "Store still shows the rest. Check the connection, then "
+msgstr ""
 
 msgid "Store the same PEM pair as "
 msgstr "Зберігати ту ж саму пару PEM як "
@@ -12080,6 +14790,10 @@ msgstr "store.uflinux.org"
 
 msgid "Stripped executables: "
 msgstr "Обрізані виконувані файли: "
+
+#, fuzzy
+msgid "Subpackages"
+msgstr " підпакети "
 
 msgid "Super+Down"
 msgstr "Super+Down"
@@ -12115,7 +14829,14 @@ msgstr "Є підтримка"
 msgid "Suspend"
 msgstr "Призупинити"
 
+msgid "Switch the power profile without opening a panel."
+msgstr ""
+
 msgid "Switch to "
+msgstr "Перемкніться на "
+
+#, fuzzy
+msgid "Switch user"
 msgstr "Перемкніться на "
 
 msgid "Switch workspace"
@@ -12124,7 +14845,24 @@ msgstr "Перемкнути робоче середовище"
 msgid "switched off by default"
 msgstr "типово вимкнено"
 
+msgid "Symptom"
+msgstr ""
+
+#, fuzzy
+msgid "System"
+msgstr "Файлова система"
+
 msgid "System Information"
+msgstr "Системну інформацію"
+
+msgid ""
+"System Information lists every storage device the kernel found, with its "
+"model,\n"
+"capacity and driver, and exports the list as a report — see\n"
+msgstr ""
+
+#, fuzzy
+msgid "System Monitor"
 msgstr "Системну інформацію"
 
 msgid ""
@@ -12132,14 +14870,25 @@ msgid ""
 msgstr ""
 "Системні пакунки, ядра, програми та браузер використовують один ключ P-384, "
 
+#, fuzzy
+msgid "System tools"
+msgstr "Системні інструменти та компоненти"
+
 msgid "System tools and components"
 msgstr "Системні інструменти та компоненти"
+
+#, fuzzy
+msgid "System-wide defaults live under "
+msgstr "Налаштування користувача розташовані під "
 
 msgid "Systems obtain kernel updates from "
 msgstr "Системи отримують оновлення ядра з "
 
 msgid "Tab"
 msgstr "Tab"
+
+msgid "Take a picture with the machine's camera"
+msgstr ""
 
 msgid ""
 "Take screenshots or record part of your UFLinux desktop using the Print "
@@ -12172,6 +14921,10 @@ msgstr "Пошук на панелі завдань, що показує від�
 msgid "Tasks"
 msgstr "Завдання"
 
+#, fuzzy
+msgid "Templates"
+msgstr "Оновлення"
+
 msgid ""
 "Ten package origins run independently on each architecture. They include "
 msgstr ""
@@ -12183,6 +14936,9 @@ msgstr "Термінал"
 
 msgid "Terminal (Ptyxis)"
 msgstr "Термінал (Ptyxis)"
+
+msgid "Test memory (Memtest86+)"
+msgstr ""
 
 msgid ""
 "Test-only hostapd and dnsmasq packages are not desktop dependencies, and the "
@@ -12198,6 +14954,14 @@ msgstr ""
 "тестові засоби призводять до провалу контролю, а не до мовчазного припущення "
 "покриття."
 
+#, fuzzy
+msgid "Text Editor"
+msgstr "GNOME Текстовий редактор"
+
+#, fuzzy
+msgid "Text installer"
+msgstr "Текстовий засіб встановлення"
+
 msgid "text setup wizard"
 msgstr "текстовий майстер налаштування"
 
@@ -12206,6 +14970,11 @@ msgstr "Текстовий засіб встановлення"
 
 msgid "Text-based Installer"
 msgstr "Текстовий засіб встановлення"
+
+msgid ""
+"That control talks to the monitor over DDC/CI, and some monitors ignore it. "
+"Use the monitor's own menu."
+msgstr ""
 
 msgid ""
 "That device tree describes the display pipeline and its HDMI output, so a "
@@ -12221,6 +14990,12 @@ msgid "That driver is "
 msgstr "Цей драйвер "
 
 msgid ""
+"That is the fifteen-second rollback: a mode the panel cannot confirm is "
+"reverted, so a monitor that cannot show it does not leave you blind. Try a "
+"lower resolution or a smaller scale."
+msgstr ""
+
+msgid ""
 "That is why two of the six targets are labelled experimental and why release "
 "notes describe\n"
 "device images as a preview."
@@ -12228,6 +15003,10 @@ msgstr ""
 "Ось чому дві з шести цілей позначені як експериментальні, і ось чому "
 "примітки до випуску описують\n"
 "образи пристроїв як попередній перегляд."
+
+#, fuzzy
+msgid "That third package also carries "
+msgstr "Пакет для робочого столу також встановлює "
 
 msgid "the "
 msgstr "стос "
@@ -12250,10 +15029,18 @@ msgstr ""
 "Вона не створює власних виконавців; робочий процес продовжує запитувати "
 "виконавців, розміщених на GitHub."
 
+msgid ""
+"The actions that ask, and what they are allowed to do, are listed below."
+msgstr ""
+
 msgid "The Adreno GPU firmware is in the initramfs too."
 msgstr "Фермвер Adreno GPU також міститься в initramfs."
 
 msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "Сторінка «Програми» в UFLinux Files із встановленими програмами"
+
+#, fuzzy
+msgid "The applications UFLinux builds or republishes itself."
 msgstr "Сторінка «Програми» в UFLinux Files із встановленими програмами"
 
 msgid ""
@@ -12278,6 +15065,9 @@ msgstr ""
 "потрібен фікс, якого немає в пакованій збірці, тому під час збірки GRUB "
 "компілюється з невеликим патчем, а автономний образ записується в "
 
+msgid "The brightness slider does nothing on an external monitor."
+msgstr ""
+
 msgid "The browser client"
 msgstr "Браузерний клієнт"
 
@@ -12294,6 +15084,9 @@ msgid "The build uses Clang, ThinLTO where supported, and "
 msgstr ""
 "Для збирання використовується Clang, ThinLTO, якщо це підтримується, та "
 
+msgid "The button is a link of the form "
+msgstr ""
+
 msgid ""
 "The card waits briefly for its first images and shows icons for windows it "
 "cannot capture\n"
@@ -12308,6 +15101,21 @@ msgstr ""
 "до 64 мініатюр на картку, кожна з яких має розмір не більше 320 × 180 "
 "пікселів.\n"
 
+msgid ""
+"The catalogue is downloaded once and searched inside your browser, so "
+"results appear\n"
+"while you type and no search term is sent anywhere. The site is a snapshot "
+"of the\n"
+"repositories, rebuilt once a day, so something published in the last few "
+"hours may\n"
+"not be listed yet — the Store on the machine reads the live repository and "
+"will see\n"
+"it first. The web Store is deliberately not indexed by search engines, so\n"
+"searching the web for a UFLinux package usually finds this documentation "
+"rather than\n"
+"the catalog."
+msgstr ""
+
 msgid "the catalogue, the search index, the downloaded indexes and the icons"
 msgstr "каталог, індекс пошуку, завантажені індекси та іконки"
 
@@ -12317,6 +15125,14 @@ msgid ""
 msgstr ""
 "Годинник синхронізує власний SNTP-клієнт ConnMan, тож окремий фоновий процес "
 "часу вам не потрібен."
+
+msgid ""
+"The clock matters here: certificates are only as good as the time they are "
+"checked\n"
+"against, and UFLinux keeps the clock in step with public time servers "
+"through\n"
+"ConnMan. See "
+msgstr ""
 
 msgid ""
 "The clock opens a popover with a month-navigable calendar and a notification "
@@ -12332,6 +15148,14 @@ msgstr ""
 "відкрите, і скасовує сповіщення по одному або всі разом. Сам Mako "
 "стилізовано як темні картки зі скругленими кутами, згруповані за резюме, "
 "закріплені в правому нижньому куті над панеллю задач."
+
+msgid "The clock popover with a calendar and the notification list"
+msgstr ""
+
+msgid ""
+"The commands UFLinux adds to a standard Alpine system, what each one takes, "
+"and where your own settings are stored."
+msgstr ""
 
 msgid "the compressor"
 msgstr "компресор"
@@ -12436,6 +15260,16 @@ msgstr ""
 "постачається\n"
 
 msgid ""
+"The desktop image installs no SSH server, no web server and no print server "
+"of its\n"
+"own, so a machine sitting on a network listens to almost nothing: it asks "
+"for\n"
+"outgoing connections — DNS, time, updates — and does not accept incoming "
+"ones.\n"
+"Two things change that, and both are your decision:"
+msgstr ""
+
+msgid ""
 "The desktop includes Files, Software, System Information, Mission Center, "
 "Ptyxis,\n"
 "and media tools. Try the Firefox ESR-based UFLinux Web Browser from the "
@@ -12455,6 +15289,10 @@ msgstr ""
 "відео. Відкрийте приклад у меню Файл, щоб спробувати переглянути мініатюри "
 "або попередній перегляд, або клацніть правою кнопкою миші на теці, щоб "
 "створити документ за допомогою шаблону, який буде додано до пакета. Зір "
+
+#, fuzzy
+msgid "The desktop itself"
+msgstr "Усі робочі столи"
 
 msgid "The desktop meta package pulls in "
 msgstr "Метапакет стільниці тягне за собою "
@@ -12493,6 +15331,12 @@ msgstr ""
 "користувача відсутній, тому особистий конфіг замінює пакетну розташування "
 "панелі, а не розширює її. Закріплені улюбленці панелі задач зберігаються в "
 
+msgid "The desktop starts, but animations stutter or a window is garbled."
+msgstr ""
+
+msgid "The desktop, its settings, the session, defaults, installer and tools."
+msgstr ""
+
 msgid ""
 "The device build stage has tests for disk geometry, identifiers, package "
 "set, boot\n"
@@ -12504,6 +15348,13 @@ msgstr ""
 "ідентифікатори, набір пакетів, конфігурацію завантаження\n"
 "та перевірку диска після збирання, а кожна назва пакета перевіряється\n"
 "відносно індексів live Alpine та pinned Nura."
+
+msgid "The Email app asking you to add your first account"
+msgstr ""
+
+#, fuzzy
+msgid "The entries"
+msgstr "Етапи"
 
 msgid "The ESP carries both boot chains, and both read the same generated "
 msgstr ""
@@ -12539,6 +15390,21 @@ msgstr ""
 
 msgid "The Files index also powers "
 msgstr "Індекс файлів також містить "
+
+msgid "The files that begin "
+msgstr ""
+
+msgid ""
+"The first is what the session thinks it is running, the second is the "
+"graphics path\n"
+"the compositor chose. "
+msgstr ""
+
+msgid "The first plain launch of "
+msgstr ""
+
+msgid "The Flatpak route"
+msgstr ""
 
 msgid ""
 "The flyout is a grid of square icons above the panel, four to eight columns "
@@ -12611,9 +15477,6 @@ msgstr ""
 "апаратного тестування. Bluetooth (BlueZ) і сервіс VPN WireGuard від ConnMan "
 "постачаються в\n"
 "мета-пакеті для робочого столу, але мають лише перевірку на рівні фікстур."
-
-msgid "The greeter is ReGreet, running inside "
-msgstr "Вітальником є ReGreet, який працює всередині "
 
 msgid ""
 "The GRUB package installs a trigger that regenerates the bootloader "
@@ -12789,6 +15652,27 @@ msgstr ""
 "розділення"
 
 msgid ""
+"The installer turns the menu off when it finishes, because the machine boots "
+"the\n"
+"same way every time and the countdown only slows it down. To bring it back, "
+"open\n"
+msgstr ""
+
+msgid ""
+"The installer writes the system unencrypted, which is what makes a system "
+"that\n"
+"boots everywhere also boot on a machine with an unusual controller. Encrypt "
+"the\n"
+"data that leaves the machine: "
+msgstr ""
+
+msgid ""
+"The installer's optional suites — Office, Graphics, Development, HTPC,\n"
+"Virtualization and Gaming — add larger collections in one step. Choose them\n"
+"while installing, or install the same packages later from Store."
+msgstr ""
+
+msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
 "browser client, codecs, and how to enable it."
 msgstr ""
@@ -12800,6 +15684,9 @@ msgstr "ISO-збірка перевіряє ці можливості на яд�
 
 msgid "The kernel command line uses "
 msgstr "У рядку команди ядра використовується "
+
+msgid "The kernel flavours, their modules and the NVIDIA driver pair."
+msgstr ""
 
 msgid ""
 "The kernel is installed from an APK and its version is pinned on the device "
@@ -12821,6 +15708,10 @@ msgstr ""
 "репозиторію\n"
 "ядра та експортує цей тег як "
 
+#, fuzzy
+msgid "The key is installed by the "
+msgstr "Встановлене ядро — це "
+
 msgid "the layout, and every size"
 msgstr "розташування та кожен розмір"
 
@@ -12829,6 +15720,13 @@ msgstr "Листок — це спрощений логотип, скопійо�
 
 msgid "The leaf logo"
 msgstr "Логотип листка"
+
+msgid ""
+"The line that tells the Store this package is an application and which "
+"component it is. Alpine publishes no application metadata of its own, so "
+"without this line a program is a package with a name, not an entry in a "
+"catalogue."
+msgstr ""
 
 msgid "The live image includes the "
 msgstr "Живий образ містить "
@@ -12840,6 +15738,9 @@ msgstr ""
 
 msgid "The live media carries "
 msgstr "Живий носій переносить "
+
+msgid "The live media shows its own menu for thirty seconds on every boot: "
+msgstr ""
 
 msgid ""
 "The live root unpacks the desktop into tmpfs, whose default capacity is 75% "
@@ -12875,6 +15776,13 @@ msgstr ""
 "Живу сесію повністю запущено з носія, і для доступу до стільниці не потрібне "
 "з’єднання з мережею. Дві речі, які варто знати:"
 
+#, fuzzy
+msgid "The local greeter runs inside "
+msgstr "Вітальником є ReGreet, який працює всередині "
+
+msgid "The local sign-in screen selects the last user. Choose "
+msgstr ""
+
 msgid ""
 "The login form posts to the gateway, which authenticates through the same "
 "PAM service, mints\n"
@@ -12891,8 +15799,17 @@ msgstr ""
 "працює з реальним RDP. Жодна інформація про сесію не зберігається на "
 "сервері, окрім токена."
 
+msgid "The main Flatpak site. Most vendors publish here first."
+msgstr ""
+
 msgid "The mapping is handled by "
 msgstr "Відображення обробляється "
+
+msgid "The media is write-protected or mounted read-only."
+msgstr ""
+
+msgid "The menu then waits five seconds. "
+msgstr ""
 
 msgid "The module index is regenerated for the installed kernel."
 msgstr "Індекс модулів перегенерується для встановленого ядра."
@@ -12912,6 +15829,16 @@ msgid ""
 msgstr ""
 "Мультимедійні клавіші прив’язані в постачаній конфігурації композитора до "
 "тих самих\n"
+
+msgid ""
+"The name UFLinux shows, when the upstream name is a project name rather than "
+"what the program is. "
+msgstr ""
+
+msgid ""
+"The name, icon, comment, categories and search keywords in the Start menu, "
+"the panel and Files."
+msgstr ""
 
 msgid ""
 "The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, "
@@ -12934,8 +15861,15 @@ msgstr ""
 "набір латок написаний під 7.4, плюс набір латок Orange Pi RV2 і вбудований у "
 "дерево "
 
+msgid "The normal boot: graphical desktop, quiet messages, startup animation."
+msgstr ""
+
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr "Бортовий пристрій AIC USB Wi-Fi ("
+
+#, fuzzy
+msgid "The optional "
+msgstr " значення\n"
 
 msgid ""
 "The optional Nura repository is a separate distribution. When the Alpine "
@@ -13005,8 +15939,22 @@ msgstr "Каталог пакунків"
 msgid "The package manager is "
 msgstr "Керування пакунками здійснює "
 
+msgid "The package manager is too old for the repository format. Follow the "
+msgstr ""
+
 msgid "The package set is the desktop meta plus the UFLinux "
 msgstr "Набір пакетів — це desktop meta плюс UFLinux "
+
+msgid ""
+"The packaged copy is smaller, uses the system libraries, and updates with\n"
+"everything else."
+msgstr ""
+
+#, fuzzy
+msgid "The page names are "
+msgstr ""
+". Назви наборів\n"
+" є "
 
 msgid ""
 "The page tells you the truth in words: whether printing is off, enabled at "
@@ -13043,6 +15991,9 @@ msgstr ""
 "очищуються. Поточні IPv4 та IPv6\n"
 "маршрути видно в інтерфейсі користувача."
 
+msgid "The panel, Start menu or desktop icons stopped behaving."
+msgstr ""
+
 msgid "The physical power button"
 msgstr "Фізична кнопка живлення"
 
@@ -13077,6 +16028,9 @@ msgstr ""
 "Передвстановлені зображення дисків UFLinux для машин x86_64, з завантаженням "
 "BIOS та UEFI на одному диску."
 
+msgid "The Printing page in Settings with the enable switch"
+msgstr ""
+
 msgid ""
 "The progress bar shows the current installation stage. You can retry or "
 "skip\n"
@@ -13092,8 +16046,18 @@ msgstr ""
 "для стільниці можна закрити вікно та знову відкрити його, щоб переглянути "
 "прогрес."
 
+msgid "The Ptyxis terminal running a few commands"
+msgstr ""
+
+msgid "The radio is off until you ask."
+msgstr ""
+
 msgid "The real BusyBox "
 msgstr "Справжній BusyBox "
+
+#, fuzzy
+msgid "The recipe"
+msgstr "Браузерний клієнт"
 
 msgid ""
 "The recorder reads state and metadata; it does not change hardware settings "
@@ -13133,6 +16097,9 @@ msgstr ""
 msgid "the repositories themselves, which stay the system's"
 msgstr "самі сховища, які залишаються системними"
 
+msgid "The root account exists but has no usable password, so "
+msgstr ""
+
 msgid ""
 "The root partition grows to fill the virtual disk on first boot, so "
 "enlarging the image\n"
@@ -13148,6 +16115,12 @@ msgstr ""
 
 msgid "the same "
 msgstr "те саме "
+
+#, fuzzy
+msgid "The same address serves four architectures — "
+msgstr ""
+"Підписаний індекс для кожної\n"
+"архітектури є "
 
 msgid "The same menu, for keyboards with only one Super key"
 msgstr "Те саме меню для клавіатур із лише одним клавішею Super"
@@ -13168,6 +16141,13 @@ msgid ""
 "the same, plus the latest NVIDIA open GPU kernel modules as a third package"
 msgstr ""
 "те саме, плюс останні NVIDIA відкриті ядерні модулі GPU як третій пакет"
+
+#, fuzzy
+msgid "The screen"
+msgstr "Заблокувати екран"
+
+msgid "The screen locks me out when I connect remotely."
+msgstr ""
 
 msgid ""
 "The search field takes focus when available. Arrow keys move through results "
@@ -13221,6 +16201,16 @@ msgid ""
 msgstr ""
 "підписане сховище UFLinux для системних пакунків, ядер і програм, а також "
 "відповідне Alpine "
+
+#, fuzzy
+msgid "The signed, compressed index for one architecture."
+msgstr ""
+"Підписаний індекс для кожної\n"
+"архітектури є "
+
+#, fuzzy
+msgid "The signing key."
+msgstr "Ключі підпису"
 
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
 msgstr "схемою Simp1e та її варіантом Adwaita-dark (два)"
@@ -13292,8 +16282,17 @@ msgstr ""
 "Магазин за замовчуванням приховує системні інструменти, бібліотеки та інші "
 "компоненти від перегляду застосунків. Оберіть "
 
+msgid ""
+"The Store page: summary, description, screenshots, licence, homepage, "
+"categories."
+msgstr ""
+
 msgid "The store's source is "
 msgstr "Джерелом сховища є "
+
+#, fuzzy
+msgid "The swap file "
+msgstr "Swap-файл"
 
 msgid "The swapfile"
 msgstr "Swap-файл"
@@ -13339,6 +16338,11 @@ msgid "The two "
 msgstr "Два "
 
 msgid ""
+"The UFLinux boot menu, what each entry does, and how to get a machine back "
+"when the desktop will not start."
+msgstr ""
+
+msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
 msgstr ""
 "UFLinux бібліотека C: runtime, dev, debug, utils, libintl (п'ять) — див. "
@@ -13368,6 +16372,9 @@ msgstr ""
 "пом'якшення для CPU, а також налаштування вводу-виводу й пам'яті, які "
 "застосовує система."
 
+msgid "The UFLinux login screen with one account selected and a Login button"
+msgstr ""
+
 msgid ""
 "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\n"
 "with the taskbar panels, which use plain GTK4 inside the desktop shell."
@@ -13383,6 +16390,9 @@ msgstr "Панель задач UFLinux з відкритим меню мере�
 msgid "The UFLinux Web Browser in its dark appearance"
 msgstr "Веб-браузер UFLinux у темному оформленні"
 
+msgid "The UFLinux web Store front page with featured apps"
+msgstr ""
+
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
 msgstr "Нестиснене зображення має розмір 6144 MiB, або 5120 MiB для "
 
@@ -13395,8 +16405,27 @@ msgstr "Об'єднана стільниця є сеансом за замовч
 msgid "The upstream bootloader splash is kept unaltered as "
 msgstr "Завантажувач верхнього рівня з заставкою зберігається незмінним як "
 
+msgid "The upstream source is pinned to a release or commit with a checksum."
+msgstr ""
+
 msgid "The USB RTL8153 Ethernet device ("
 msgstr ") керується драйвером"
+
+msgid "The volume is encrypted. Enter its passphrase to open it."
+msgstr ""
+
+msgid "The volume is nearly full, so a copy into it may fail."
+msgstr ""
+
+msgid ""
+"The volume, brightness and mute verbs are what the keyboard's media keys "
+"run, so\n"
+"a binding you add yourself can use exactly the same command. A script that "
+"needs\n"
+"a password-free action passes JSON on standard input; the password is never "
+"an\n"
+"argument, so it cannot appear in a process list."
+msgstr ""
 
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
 msgstr "Засіб вибору шпалер запускається зі збіркою, що постачається, і\n"
@@ -13411,6 +16440,15 @@ msgstr ""
 
 msgid "The web Store"
 msgstr "Веб-крамниця"
+
+msgid "The web Store lists apps you can install on UFLinux."
+msgstr ""
+
+msgid "The web, with uBlock Origin and a codec filter"
+msgstr ""
+
+msgid "The window layouts you saved."
+msgstr ""
 
 msgid ""
 "The wizard offers the same disk choices and software suites as the "
@@ -13460,6 +16498,10 @@ msgstr "Потім перевірте засвідчення збірки за �
 msgid "There is no "
 msgstr "Немає "
 
+#, fuzzy
+msgid "There is no root password"
+msgstr "Немає "
+
 msgid ""
 "These are QEMU software-rendering measurements. Background figures include "
 "the session service\n"
@@ -13480,11 +16522,21 @@ msgstr ""
 msgid "These controls help reproducibility, but "
 msgstr "Ці елементи керування сприяють відтворюваності, але "
 
+msgid ""
+"These names are the ones the Start menu, the taskbar and Files show. The "
+"name in\n"
+"brackets is the upstream project, which is what a repository calls the same "
+"app."
+msgstr ""
+
 msgid "These pages are a reader-facing rewrite of the developer notes in "
 msgstr "Ці сторінки пояснюють читачам матеріали з нотаток розробників у "
 
 msgid "These steps describe the current installer. See "
 msgstr "Ці кроки описують поточний засіб встановлення. Дивіться "
+
+msgid "third"
+msgstr ""
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr "Цей сайт документації створено на основі нотаток розробників у\n"
@@ -13606,8 +16658,26 @@ msgstr ""
 "працювати з окремими застосунками,\n"
 "але не входять до базового образу."
 
+msgid "Toggle the output and the input."
+msgstr ""
+
 msgid "Toggle the virtual desktop Overview"
 msgstr "Перемикач віртуальних стільниць Огляд"
+
+msgid "Torrents and magnet links"
+msgstr ""
+
+msgid ""
+"Translations come from the application when it ships them. Where it does "
+"not, UFLinux\n"
+"supplies the launcher wording, which is why the Start menu reads in one "
+"language\n"
+"instead of a mixture. Icons come from the installed icon theme, with Adwaita "
+"as the\n"
+"fallback; an application that ships no usable icon is the one case where a "
+"UFLinux\n"
+"recipe adds artwork of its own, and\n"
+msgstr ""
 
 msgid "Trash"
 msgstr "Кошик"
@@ -13618,8 +16688,25 @@ msgstr "Кошик та Bluetooth"
 msgid "Tray icons"
 msgstr "Іконки лотка"
 
+msgid "Troubleshooting"
+msgstr ""
+
+msgid "Trust"
+msgstr ""
+
 msgid "Try again"
 msgstr "Спробувати ще раз"
+
+msgid ""
+"Try another port, and for an external drive another cable: most\n"
+"\"dead\" drives are a cable."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Try or\n"
+"install UFlinux"
+msgstr "Встановити UFlinux"
 
 msgid "Try the keys you plan to use in your password."
 msgstr "Спробуйте ключі, які ви плануєте використовувати у своєму паролі."
@@ -13634,11 +16721,30 @@ msgstr ""
 "Увімкніть друк і сканування в UFLinux, додайте принтер і користуйтеся "
 "«Сканером документів»."
 
+#, fuzzy
+msgid "Turn printing on to add a printer and share jobs on your network."
+msgstr ""
+"Увімкніть друк і сканування в UFLinux, додайте принтер і користуйтеся "
+"«Сканером документів»."
+
+#, fuzzy
+msgid "Turn the CPU vulnerability workarounds back on from the next boot."
+msgstr "Обхідні заходи для вразливостей ЦП"
+
+#, fuzzy
+msgid "Turning a repository source on or off"
+msgstr "Коли сховище не відповідає"
+
 msgid "Turning it off"
 msgstr "Вимкнення"
 
 msgid "Turning printing on"
 msgstr "Вмикання друку"
+
+msgid ""
+"Two app stores come ready to use on UFLinux. Where Flatpak apps come from, "
+"where they are installed, and how they update."
+msgstr ""
 
 msgid "Two consequences follow:"
 msgstr "З цього випливають два наслідки:"
@@ -13648,8 +16754,31 @@ msgstr ""
 "Два рішення, обидва стосуються того, що відбувається до появи робочого "
 "середовища."
 
+msgid "Two deliberate trade-offs"
+msgstr ""
+
 msgid "Two levers make the desktop easier to read:"
 msgstr "Два важелі роблять стільницю зручнішою для читання:"
+
+msgid ""
+"Two more choices are readable from a running machine. Transparent huge pages "
+"default\n"
+"to "
+msgstr ""
+
+msgid "Two small tools come with Disks for the same job from the other end:"
+msgstr ""
+
+msgid "Two things that look like bugs and are not"
+msgstr ""
+
+msgid "Two things worth knowing about the session"
+msgstr ""
+
+msgid ""
+"Two ways to\n"
+"install"
+msgstr ""
 
 msgid "Two websites cover the same software from two points of view: the "
 msgstr "Два сайти охоплюють те саме програмне забезпечення з двох точок зору: "
@@ -13717,6 +16846,10 @@ msgstr ""
 "захищеним завантаженням. APK та підписи modloop — це окремі механізми, і "
 "вони не зачіпаються."
 
+#, fuzzy
+msgid "UEFI firmware"
+msgstr "Прошивка"
+
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr ""
 "меню UEFI GRUB, встановлення через послідовний порт і перезавантаження "
@@ -13739,6 +16872,14 @@ msgstr "UFLinux"
 
 msgid "UFLinux "
 msgstr "UFLinux "
+
+msgid ""
+"UFLinux boots through GRUB, which offers a small menu before the system "
+"starts.\n"
+"The installation writes the menu once and keeps it out of the way "
+"afterwards, so\n"
+"an ordinary restart shows the startup animation and then the sign-in screen."
+msgstr ""
 
 msgid "UFLinux boots with "
 msgstr "UFLinux запускається з "
@@ -13821,6 +16962,14 @@ msgid ""
 msgstr ""
 "UFLinux — це незалежний легкий дистрибутив Linux, побудований на основі "
 "Alpine Linux зі власною стільницею Wayland."
+
+msgid ""
+"UFLinux is built on Alpine and keeps its security model, with two changes "
+"you will\n"
+"notice straight away: the root account is locked, and almost everything that "
+"needs\n"
+"it happens through a prompt for "
+msgstr ""
 
 msgid "UFLinux ISO initramfs and signed modloop images use "
 msgstr "UFLinux ISO initramfs і підписані образи modloop використовують "
@@ -14007,6 +17156,12 @@ msgstr "UFlinux-project/store"
 msgid "UFLinux's own code and packages are "
 msgstr "Власний код та пакети UFLinux є "
 
+#, fuzzy
+msgid "Under "
+msgstr ""
+"\n"
+"нижче "
+
 msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls "
 "the stock\n"
@@ -14014,6 +17169,9 @@ msgid ""
 msgstr ""
 "Під капотом служба сесії не пов’язана ні з libcups, ні з libsane: вона "
 "викликає стандартні інструменти командного рядка ("
+
+msgid "Undo the last change."
+msgstr ""
 
 msgid "Unmount"
 msgstr "Від'єднати"
@@ -14024,6 +17182,14 @@ msgid ""
 msgstr ""
 "Розмонтуйте цільові файлові системи та вийміть носій перед завантаженням "
 "встановленої системи."
+
+#, fuzzy
+msgid "Unsupported"
+msgstr "підтримується"
+
+#, fuzzy
+msgid "Update All"
+msgstr "Оновлення"
 
 msgid "Update the "
 msgstr "Оновіть "
@@ -14119,6 +17285,9 @@ msgstr "user / user"
 msgid "User preferences live under "
 msgstr "Налаштування користувача розташовані під "
 
+msgid "Users"
+msgstr ""
+
 msgid ""
 "userspace for the open NVIDIA kernel modules: driver, libraries, utilities, "
 "firmware, OpenCL (five)"
@@ -14164,6 +17333,12 @@ msgstr "Перевірка завантаження"
 msgid "Verifying published artifacts"
 msgstr "Перевірка опублікованих артефактів"
 
+msgid "Video files and streams"
+msgstr ""
+
+msgid "Video Player"
+msgstr ""
+
 msgid "VideoCore firmware"
 msgstr "Прошивка VideoCore"
 
@@ -14172,6 +17347,9 @@ msgstr "Прошивка VideoCore з файлом "
 
 msgid "VideoCore firmware, which loads the kernel directly"
 msgstr "Прошивка VideoCore, яка безпосередньо завантажує ядро"
+
+msgid "Videos"
+msgstr ""
 
 msgid "View and sort"
 msgstr "Перегляд і сортування"
@@ -14202,6 +17380,9 @@ msgstr ""
 "мегапікселів, з налаштуваннями масштабування, кольору та параметрами для "
 "кожного виводу. Резидентна оболонка стільниці сама малює їх на фонових "
 "поверхнях — окремого демона шпалер немає."
+
+msgid "Wallpaper, theme choice, sign-in picture."
+msgstr ""
 
 msgid "Wallpapers"
 msgstr "Шпалери"
@@ -14242,11 +17423,19 @@ msgstr "Вартість сесії"
 msgid "What about Secure Boot?"
 msgstr "А що щодо Secure Boot?"
 
+#, fuzzy
+msgid "What asks for a password"
+msgstr "без пароля"
+
 msgid "What enabling does to the network"
 msgstr "Вплив вмикаання на мережу"
 
 msgid "What every target does get checked"
 msgstr "Що перевіряється для кожної цілі"
+
+#, fuzzy
+msgid "What Files says"
+msgstr "Що це таке"
 
 msgid "What gets written"
 msgstr "Що записується"
@@ -14254,6 +17443,10 @@ msgstr "Що записується"
 msgid ""
 "What has actually been tested, with the measured numbers — and what has not."
 msgstr "Що насправді було протестовано, з виміряними числами — і що ні."
+
+#, fuzzy
+msgid "What is built"
+msgstr "Як це збирається"
 
 msgid "What is covered"
 msgstr "Що покрито"
@@ -14264,17 +17457,41 @@ msgstr "Що міститься в образі"
 msgid "What is in the library"
 msgstr "Що міститься в бібліотеці"
 
+#, fuzzy
+msgid "What is reachable from the network"
+msgstr "Вплив вмикаання на мережу"
+
 msgid "What is UFLinux?"
 msgstr "Що таке UFLinux?"
 
+#, fuzzy
+msgid "What it decides"
+msgstr "Що він робить"
+
 msgid "What it does"
+msgstr "Що він робить"
+
+#, fuzzy
+msgid "What it holds"
 msgstr "Що він робить"
 
 msgid "What it is"
 msgstr "Що це таке"
 
+#, fuzzy
+msgid "What it is for"
+msgstr "Для кого"
+
+#, fuzzy
+msgid "What it means"
+msgstr "Що воно виміряло"
+
 msgid "What it measured"
 msgstr "Що воно виміряло"
+
+#, fuzzy
+msgid "What it needs at runtime"
+msgstr "Що міститься в образі"
 
 msgid "What lives there"
 msgstr "Що там зберігається"
@@ -14288,11 +17505,29 @@ msgstr "Що надсилає сповіщення"
 msgid "What starts when you sign in"
 msgstr "Що запускається під час входу"
 
+msgid "What the browser does by default"
+msgstr ""
+
+#, fuzzy
+msgid "What the entries actually change"
+msgstr "Що насправді перевіряють тести"
+
+msgid "What the feed holds, per package and architecture."
+msgstr ""
+
 msgid "What the initramfs carries"
 msgstr "Що несе initramfs"
 
+#, fuzzy
+msgid "What the Install button does"
+msgstr "Що робить кожен запуск"
+
 msgid "What the lockfile pins"
 msgstr "Що фіксує lockfile"
+
+#, fuzzy
+msgid "What the repository holds"
+msgstr "Репозиторій Pages надає "
 
 msgid "What the test suite checks"
 msgstr "Що перевіряє набір тестів"
@@ -14306,6 +17541,15 @@ msgid ""
 msgstr ""
 "З чого складається сесія UFLinux — Pila, оболонка uflinux-desktop, служба "
 "сесії та застосунки, що постачаються."
+
+#, fuzzy
+msgid "What to do"
+msgstr "Що він робить"
+
+msgid ""
+"What to do when something on a UFLinux desktop does not behave — by symptom, "
+"with the commands that answer the question."
+msgstr ""
 
 msgid "What to expect on unusual hardware"
 msgstr "Що очікувати на нетиповому апаратному забезпеченні"
@@ -14362,8 +17606,21 @@ msgstr ""
 msgid "When installation finishes, choose "
 msgstr "Після завершення встановлення оберіть "
 
+msgid ""
+"When several sources offer one application, Store shows one page for it and "
+"lists\n"
+"the copies under "
+msgstr ""
+
 msgid "When something fails"
 msgstr "Коли щось не вдається"
+
+#, fuzzy
+msgid "When the desktop will not start"
+msgstr "Якщо стільниця не з'являється"
+
+msgid "When the machine feels slow"
+msgstr ""
 
 msgid "When to use a PC image instead of the ISO"
 msgstr "Коли використовувати образ PC замість ISO"
@@ -14377,17 +17634,32 @@ msgstr "Куди звертатися"
 msgid "Where configuration lives"
 msgstr "Де зберігається конфігурація"
 
+msgid "Where do my desktop settings live, and how do I start over?"
+msgstr ""
+
 msgid "Where each asset comes from"
 msgstr "Походження кожного ресурсу"
 
 msgid "Where is "
 msgstr "Де "
 
+#, fuzzy
+msgid "Where it runs"
+msgstr "Де "
+
 msgid "Where the files are"
+msgstr "Де зберігаються файли"
+
+#, fuzzy
+msgid "Where the files go"
 msgstr "Де зберігаються файли"
 
 msgid "Where the kernel comes from"
 msgstr "Звідки береться ядро"
+
+#, fuzzy
+msgid "Where things take space"
+msgstr "Робочий простір Settings"
 
 msgid "Where to file things"
 msgstr "Куди повідомляти про проблеми"
@@ -14407,11 +17679,20 @@ msgid ""
 msgstr "Де UFLinux показує сповіщення, як прочитати їх пізніше та як очистити."
 
 msgid ""
+"Where UFLinux software comes from: the signed repository, its signing key, "
+"what the server keeps, and how apk reads it."
+msgstr ""
+
+msgid ""
 "Where UFLinux's icons, wallpapers and logo come from, and what licences "
 "apply."
 msgstr ""
 "Звідки беруться іконки, шпалери та логотип UFLinux і які ліцензії "
 "застосовуються."
+
+#, fuzzy
+msgid "Where your own settings are"
+msgstr "Ваші власні параметри зберігаються в "
 
 msgid "Which artifact to trust most"
 msgstr "Якому артефакту довіряти найбільше"
@@ -14425,6 +17706,9 @@ msgid ""
 msgstr ""
 "Для яких архітектур CPU UFLinux створюють ISO, і наскільки значна їхня "
 "частина фактично протестована на завантаженні."
+
+msgid "Which graphics path the compositor is using."
+msgstr ""
 
 msgid "Which layout"
 msgstr "Яке розташування"
@@ -14456,6 +17740,12 @@ msgid ""
 msgstr ""
 "Чому ISO-образи UFLinux використовують Zstandard для initramfs та modloop, і "
 "що це змінило щодо розмірів образів."
+
+msgid "Why you may not see the menu"
+msgstr ""
+
+msgid "Wi-Fi is blocked."
+msgstr ""
 
 # Matched against installed GNOME translation catalogs.
 msgid "Window"
@@ -14505,6 +17795,9 @@ msgstr "Робота з архівами"
 msgid "Workarounds for CPU vulnerabilities."
 msgstr "Обхідні рішення для вразливостей ЦП."
 
+msgid "Write a hardware report without running any benchmark."
+msgstr ""
+
 msgid "Write the "
 msgstr "Записати "
 
@@ -14512,6 +17805,10 @@ msgid "Write the ISO to a USB stick with GNOME Disks, "
 msgstr "Запишіть ISO на USB-накопичувач за допомогою GNOME Диски, "
 
 msgid "Writing an image"
+msgstr "Запис зображення"
+
+#, fuzzy
+msgid "Writing an image to a stick"
 msgstr "Запис зображення"
 
 msgid "Writing it"
@@ -14535,6 +17832,9 @@ msgstr "XFS"
 msgid "XFS on thin LVM"
 msgstr "XFS на тонкому LVM"
 
+msgid "Yes — "
+msgstr ""
+
 msgid ""
 "Yes — put a file in the right place and it replaces the packaged default "
 "rather than\n"
@@ -14546,6 +17846,12 @@ msgstr ""
 
 msgid "Yes. The "
 msgstr "Так. "
+
+#, fuzzy
+msgid "Yes. The Store hides libraries and system tools from browsing, so "
+msgstr ""
+"Магазин за замовчуванням приховує системні інструменти, бібліотеки та інші "
+"компоненти від перегляду застосунків. Оберіть "
 
 msgid "You can change these preferences later in "
 msgstr "Ви можете змінити ці параметри пізніше в "
@@ -14575,6 +17881,14 @@ msgstr "Усе це можна зробити графічно у "
 
 msgid "You can finish setup without a network connection."
 msgstr "Ви можете завершити налаштування без мережевого з’єднання."
+
+msgid "You can type the same words yourself. Highlight an entry, press "
+msgstr ""
+
+msgid ""
+"You edited that file and the update would have overwritten it. Compare the "
+"two and keep one. See "
+msgstr ""
 
 msgid ""
 "you want a re-flashable golden image: a known-good disk state you can put "
@@ -14615,8 +17929,33 @@ msgstr "на ваш вибір"
 msgid "Your installed system is unaffected"
 msgstr "Ваша встановлена система не постраждала"
 
+#, fuzzy
+msgid "Your own compositor settings, if you added any."
+msgstr "Ваші власні параметри зберігаються в "
+
+#, fuzzy
+msgid "Your own files live in "
+msgstr "Ваші власні параметри зберігаються в "
+
+msgid "Your own files, ready to open"
+msgstr ""
+
 msgid "Your own settings live under "
 msgstr "Ваші власні параметри зберігаються в "
+
+#, fuzzy
+msgid "Your password"
+msgstr " пароля:"
+
+msgid "Your password, for that one tab."
+msgstr ""
+
+msgid "Your password, from the panel that changes it."
+msgstr ""
+
+#, fuzzy
+msgid "Your password."
+msgstr " пароля:"
 
 msgid ""
 "your preferences, including the source order and per-application choices"
@@ -14652,6 +17991,25 @@ msgstr "зсвап"
 
 msgid "zswap "
 msgstr "зсвоп "
+
+#~ msgid ""
+#~ " — a single-window compositor used only for the\n"
+#~ "login screen, not for the desktop. Signing in runs "
+#~ msgstr ""
+#~ " — композитор з одним вікном, який використовується лише для екрана "
+#~ "входу, а не для стільниці. Під час входу запускається "
+
+#~ msgid " option. Pila uses the "
+#~ msgstr " . Pila використовує розділ "
+
+#~ msgid "Greeter"
+#~ msgstr "Вітальник"
+
+#~ msgid "ReGreet (one)"
+#~ msgstr "ReGreet (один)"
+
+#~ msgid "ReGreet with the adw-gtk3 dark theme"
+#~ msgstr "Привітати з темною темою adw-gtk3"
 
 #~ msgid ""
 #~ "\n"
@@ -14865,9 +18223,6 @@ msgstr "зсвоп "
 #~ msgid " DNS record (a "
 #~ msgstr " у DNS (запис "
 
-#~ msgid " elsewhere — "
-#~ msgstr " в інших випадках — "
-
 #~ msgid " environment to allow deployment from version tags such as "
 #~ msgstr " для дозволу розгортання з міток версій, таких як "
 
@@ -14923,9 +18278,6 @@ msgstr "зсвоп "
 #~ msgstr ""
 #~ " щоб дізнатися, що ще змінюється, коли ви берете на себе відповідальність "
 #~ "за форк."
-
-#~ msgid " from "
-#~ msgstr " з "
 
 #~ msgid ""
 #~ " from a plain public-key PEM, so an X.509 certificate is not accepted\n"
@@ -15096,9 +18448,6 @@ msgstr "зсвоп "
 #~ "репозиторію Pages. Пакети та ISO від постачальника не розміщуються на "
 #~ "Pages."
 
-#~ msgid " on "
-#~ msgstr " на "
-
 #~ msgid ""
 #~ " on every architecture. Only x86_64 and aarch64 install a UFLinux kernel\n"
 #~ "flavour; ppc64le and riscv64 install Alpine's "
@@ -15167,9 +18516,6 @@ msgstr "зсвоп "
 #~ "одну на іншу; новий порядок записується в той самий файл, а нечитаний "
 #~ "файл призводить до повернення до значень за замовчуванням, замість "
 #~ "блокування панелі."
-
-#~ msgid " record pointing at the repository's\n"
-#~ msgstr " запис, який вказує на сайт сховища.\n"
 
 #~ msgid " release secrets."
 #~ msgstr " секретів релізу."
@@ -15418,9 +18764,6 @@ msgstr "зсвоп "
 #~ msgid ", from the apps repository)"
 #~ msgstr ", з репозиторію додатків)"
 
-#~ msgid ", label "
-#~ msgstr ", мітка "
-
 #~ msgid ", pinned in the "
 #~ msgstr ", закріпленим у "
 
@@ -15609,9 +18952,6 @@ msgstr "зсвоп "
 #~ "Версійний тег збирає набір пакетів релізу та надає ключ лише довіреним "
 #~ "завданням підпису,\n"
 #~ "збирання та публікації."
-
-#~ msgid "Add the "
-#~ msgstr "Додати "
 
 #~ msgid ""
 #~ "An installed UFLinux system is an Alpine system. Updates are ordinary "
@@ -16013,9 +19353,6 @@ msgstr "зсвоп "
 #~ msgid "separate"
 #~ msgstr "окремим"
 
-#~ msgid "Settings → Pages"
-#~ msgstr "Налаштування → Pages"
-
 #~ msgid "Settings → Secrets and variables → Actions"
 #~ msgstr "Налаштування → Секрети та змінні → Actions"
 
@@ -16052,15 +19389,6 @@ msgstr "зсвоп "
 #~ msgid "The distribution repository uses a custom Pages domain:"
 #~ msgstr "Для репозиторію дистрибутива налаштовано власний домен Pages:"
 
-#~ msgid ""
-#~ "the full stable update repository list — the signed UFLinux repository, "
-#~ "the matching\n"
-#~ "Alpine "
-#~ msgstr ""
-#~ "повний список репозиторіїв оновлень стабільної версії — підписаний "
-#~ "UFLinux репозиторій, відповідний\n"
-#~ "Alpine "
-
 #~ msgid "The kernel repository is signed with its "
 #~ msgstr "Репозиторій ядра підписаний своїм "
 
@@ -16087,9 +19415,6 @@ msgstr "зсвоп "
 #~ "the package project URL, which should point at your actual repository."
 #~ msgstr ""
 #~ "URL проєкту пакета, який має вказувати на ваш фактичний репозиторій."
-
-#~ msgid "The Pages repository provides "
-#~ msgstr "Репозиторій Pages надає "
 
 #~ msgid "The repository keeps the current generation and "
 #~ msgstr "Репозиторій зберігає поточне покоління та "
@@ -16183,9 +19508,6 @@ msgstr "зсвоп "
 #~ msgstr ""
 #~ "Перевіряє вхідні підписи для розробки, замінює лише потік підписів v2 "
 #~ "APK, підписує індекси та перевіряє результати."
-
-#~ msgid "What each run does"
-#~ msgstr "Що робить кожен запуск"
 
 #~ msgid "What they are"
 #~ msgstr "Що це таке"
@@ -16283,9 +19605,6 @@ msgstr "зсвоп "
 #~ "зміни на диску\n"
 #~ "та підтвердіть встановлення. Виберіть "
 
-#~ msgid " root at "
-#~ msgstr " у "
-
 #~ msgid ""
 #~ " to\n"
 #~ "request another check."
@@ -16361,9 +19680,6 @@ msgstr "зсвоп "
 #~ msgstr ""
 #~ ".\n"
 #~ "Оберіть "
-
-#~ msgid ". Leave space for the installed files and package cache."
-#~ msgstr ". Залиште місце для встановлених файлів та кешу пакетів."
 
 #~ msgid ""
 #~ ". Live images unpack into a tmpfs root whose default capacity is 75% of "
@@ -16456,9 +19772,6 @@ msgstr "зсвоп "
 #~ msgstr ""
 #~ "Клацніть правою кнопкою миші по папці, щоб виконати дії, наприклад, "
 #~ "відкрити її в новій вкладці або панелі."
-
-#~ msgid "Scan for networks"
-#~ msgstr "Пошук мереж"
 
 #~ msgid "Search key"
 #~ msgstr "Клавіша пошуку"

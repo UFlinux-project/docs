@@ -1,0 +1,101 @@
+---
+title: Zabezpečení a oprávnění
+description: Jak se v UFLinux zachází s účtem root, hesly, výzvami polkit, dosažitelností ze sítě a volbami, které pracovní prostředí dělá kvůli soukromí.
+---
+
+UFLinux je postavený na Alpine a jeho model bezpečnosti si ponechává, se dvěma
+změnami, které si všimnete hned: účet root je zamčený a skoro všechno, co ho potřebuje,
+se dělá přes výzvu na **vaše** heslo, ne na samostatné.
+
+## Heslo pro root neexistuje
+
+Účet root je, ale nepoužitelné heslo nemá, takže `su -` na root nefunguje a
+zapomenuté heslo vás nevyloučí ze správy systému. Místo toho:
+
+- V terminálu napište před příkaz `doas` (nebo `sudo`) a zadejte své heslo. Váš
+  účet byl k tomu připravený při instalaci a zařazení do skupiny `wheel` je to, co z
+  vás dělá správce.
+- V pracovním prostředí si akce, která potřebuje oprávnění, vyžádá stejné heslo přes
+  polkit. Nic za vás neběží trvale jako root: pomocník se spustí, udělá jednu práci a
+  skončí.
+- **Nastavení → Uživatelé** ukazuje, které účty jsou správci a které běžní uživatelé.
+  Běžný uživatel umí všechno kromě měnit systém.
+
+Jaké akce se ptají a co smí dělat, je uvedeno níže.
+
+## Co se ptá na heslo
+
+| Akce | Na co se ptá |
+| --- | --- |
+| Připojení vašeho USB klíče nebo karty | Na nic. |
+| Formátování disku nebo změna oddílů | Vaše heslo. |
+| Instalace nebo odebrání aplikace z oficiálního zdroje | Ve vašem sezení nic; první změna systému se zeptá. |
+| Instalace balíčku, nepodepsaného důvěryhodným klíčem | Heslo správce. |
+| Zapnutí nebo vypnutí zdroje repozitáře | Heslo správce. |
+| Změna napájení, sítě, času, uživatelů, tisku, Bluetooth nebo ovladače NVIDIA | Vaše heslo, z panelu, který to mění. |
+| Režim správce v Souborech | Vaše heslo, pro jeden list. |
+
+Každá z nich je akce polkit, kterou vlastní program, který ji nabízí, takže skript
+nemůže žádnou z nich udělat potichu bez stejné kontroly.
+
+## Co je dosažitelné ze sítě
+
+Obraz pracovního prostředí nenainstaluje žádný vlastní SSH server, webový server ani
+tiskovou službu, takže počítač v síti skoro nic neposlouchá: ptá se na odchozí
+spojení — DNS, čas, aktualizace — a příchozí nebere. Dvě věci to mění a obojí je vaše
+rozhodnutí:
+
+- **Vzdálená plocha** otevře posluchače RDP a je **vypnutá**, dokud ji nezapnete v
+  Nastavení. Klienti se párují PINem, který jim přečtete.
+  Viz [Vzdálená plocha](../desktop/remote-desktop.md).
+- Instalace serverového balíčku, samozřejmě. Ve výchozím stavu neběží žádná firewall,
+  protože za ní není co chránit; když nainstalujete službu, která poslouchá, přidejte
+  k ní i filtrování, které chcete.
+
+Na hodinách záleží: certifikáty stojí za tolik, na kolik odpovídá čas, proti kterému
+se kontrolují, a UFLinux drží hodiny v souladu s veřejnými časovými servery přes
+ConnMan. Viz [Synchronizace času](../desktop/settings.md#time-sync).
+
+## Šifrování
+
+Instalátor zapíše systém nešifrovaný, a právě to dělá ze systému, který nastartuje
+všude, i systém, který nastartuje i na počítači s nezvyklým řadičem. Šifrujte data,
+která z počítače odchází: **Disky** umí uložit oddíl jako šifrované zařízení a
+[Soubory](../desktop/files.md) se na jeho heslo ptají, když takové najdou. Viz
+[Disky a úložiště](../desktop/storage.md#encrypted-drives).
+
+Hesla, která do pracovního prostředí napíšete, se drží tam, kde je pracovní prostředí
+má držet: E-mail používá systémovou klíčenku a Soubory drží přihlášení k síťovým
+svazkům v `~/.config/uflinux/filemanager/credentials.json`, ve vaší vlastní složce.
+
+## Co prohlížeč dělá ve výchozím stavu
+
+Celý [Webový prohlížeč](../desktop/web-browser.md) je nastavený ještě před prvním
+spuštěním: režim jen HTTPS, ochrana proti sledování s blokovanou těžbou kryptoměn a
+otiskem prstu, nainstalovaný uBlock Origin, vypnutá telemetrie a studie, žádné
+sponzorované obsahy na domovské stránce, bez vyžadování účtu a synchronizace při startu
+a bez override DNS třetí strany — prohlížeč používá síť, kterou používá počítač.
+
+## Dvě vědomé kompromisy
+
+**Práce kolem zranitelností procesoru jsou ve výchozím stavu vypnuté.** Stojí výkon u
+počítačů, jejichž ohrožení je nepotřebuje, a rozhodnutí je na vás: **Nastavení →
+Výkon** je od příštího startu zapne. Viz [Kernel a ladění systému](./kernel.md#cpu-vulnerability-workarounds).
+
+**Rádio je vypnuté, dokud si to nevyžádáte.** Nová instalace začíná s vypnutým
+Bluetooth, takže počítač v kavárně není objevitelný, dokud neotevřete **Nastavení →
+Bluetooth**. Wi-Fi a síť se chovají stejně z panelu sítě.
+
+## Počítač zůstává poctivý
+
+- Software přichází z jednoho podepsaného repozitáře a každý soubor balíčku je
+  adresován svým vlastním kontrolním součtem. Viz
+  [Balíčky a repozitáře](./packages.md#trust).
+- Moduly kernelu jsou podepsané klíčem UFLinux, takže modul, který nepochází z
+  balíčku UFLinux, se bez změny politiky nenahraje. Viz
+  [Podpis modulů](./kernel.md#module-signing).
+- Verze firmwaru zařízení vypisují **Informace o systému** a `fwupdmgr` vám řekne,
+  když je aktualizace dostupná pro zařízení, které ji podporuje.
+- Zámek obrazovky je na **Super+L** a displej zhasíná podle časovačů v
+  **Nastavení → Napájení**. Vzdálenou relaci ta klávesa nezamkne, protože odejít z ní
+  znamená se z ní odhlásit. Viz [Přihlašování a zamykání](../desktop/logging-in.md).

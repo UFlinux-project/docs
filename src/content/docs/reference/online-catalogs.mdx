@@ -20,6 +20,30 @@ the same sources: the UFLinux and Alpine repositories and the Flathub and FlatPa
 
 <Screenshot name="web-store" />
 
+### What the Install button does
+
+The button is a link of the form `appstream://application-id`. A UFLinux desktop is
+configured to open that with UFLinux Software, so the link opens the application's own
+page in the Store on your machine, and the install runs there with your source and
+scope choices. It is a handoff rather than a download: on a machine without the
+Store, or an operating system that is not UFLinux, the link has nothing to hand the
+application to and nothing happens.
+
+### Searching the web Store
+
+The catalogue is downloaded once and searched inside your browser, so results appear
+while you type and no search term is sent anywhere. The site is a snapshot of the
+repositories, rebuilt once a day, so something published in the last few hours may
+not be listed yet — the Store on the machine reads the live repository and will see
+it first. The web Store is deliberately not indexed by search engines, so
+searching the web for a UFLinux package usually finds this documentation rather than
+the catalog.
+
+Each card carries at most one badge, saying **From the project**, **Two ways to
+install**, or the hub the entry came from. Download sizes are shown for packaged
+software only: the Flatpak hubs do not publish a size, so a Flatpak offer shows what
+it can.
+
 ## The package catalog
 
 [pkgs.uflinux.org](https://pkgs.uflinux.org/) is a browser over the signed UFLinux APK repository.
@@ -27,6 +51,18 @@ It is less a shop and more a reference: search for any package, see the versions
 each architecture, read what a package is, and follow a link straight to the `.apk` or to its
 Alpine source. Use it when you want to confirm what a release actually contains rather than to
 pick something to install.
+
+Filter by repository, Alpine branch, architecture or maintainer, and tick **Include
+older versions** to see versions a release no longer offers. A quoted phrase searches
+for that exact wording; the package name itself is matched exactly. Every filter and
+search is kept in the address, so a catalog page can be bookmarked or pasted to
+someone else and shows them the same list. A package page gives the download size and
+the installed size, the build date, licence and maintainer, its dependencies, what it
+provides, and every version indexed so far.
+
+Both sites are generated from the published repository rather than written by hand,
+which is why they agree with the machine: what is in the feed is on the sites, and
+what is not in the feed is not.
 
 ## How the three fit together
 

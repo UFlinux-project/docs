@@ -25,7 +25,12 @@ function files(directory) {
     .flatMap(file => file.isDirectory() ? files(join(directory, file.name)) : join(directory, file.name));
 }
 
-function segments(text) {
+/**
+ * Every piece of a page a translator is offered: each text run, and each frontmatter string the
+ * site shows. Exported because `--import-czech` reads an authored Czech page the same way it
+ * reads the English source, and `scripts/assert-catalog.mjs` asks the same question of both.
+ */
+export function segments(text) {
   const tree = parser.parse(text);
   const items = [];
   const slugger = new Slugger();
@@ -159,8 +164,14 @@ export function generateDocs() {
   writeFileSync(new URL('../src/.generated-routes.json', import.meta.url), JSON.stringify(states));
 }
 
-function extract() {
-  const entries = new Map(sources.flatMap(({ items }) => items.map(({ text }) => [text, ''])));
+/**
+ * Every msgid that is not page prose, with the Czech the repository authors beside it: sidebar
+ * labels, screenshot captions and the interface text of the site's own components. These are the
+ * strings the Czech site renders out of its catalog rather than out of an authored page, so they
+ * are the ones a Czech catalog is held to.
+ */
+export function interfaceEntries() {
+  const entries = new Map();
   // A sidebar label is a msgid like any other: the template carries the English text, every
   // locale's own wording comes from its catalog, and the Czech the sidebar authors is the
   // only translation this repository can write down. `localizeSidebar()` in astro.config.mjs
@@ -188,10 +199,72 @@ function extract() {
       if (english && /\p{L}/u.test(english)) entries.set(english, czech);
     }
   }
+  return entries;
+}
+
+/**
+ * Czech for page prose, taken from the authored Czech page: a page written in two languages here
+ * is paired segment by segment, because both files are written to be the same page. The pairing
+ * needs the two to hold the same runs in the same order — the same headings, the same bold words,
+ * the same links — which is what a translation of a page should hold anyway.
+ * @returns {{ pairs: Map<string, string>, unpaired: string[] }}
+ */
+export function czechPairing() {
+  const pairs = new Map();
+  const unpaired = [];
+  for (const { path, items } of sources) {
+    const twin = join(root, 'cs', relative(root, path));
+    if (!existsSync(twin)) continue;
+    const czech = segments(readFileSync(twin, 'utf8'));
+    if (czech.length !== items.length) {
+      unpaired.push(`${sourceSlug(path)}: ${items.length} English segments, ${czech.length} Czech`);
+      continue;
+    }
+    for (const [index, item] of items.entries()) {
+      const translation = czech[index].text;
+      const known = pairs.get(item.text);
+      // One English run can appear on several pages; it cannot mean two things at once, so the
+      // first page to say it wins and a disagreement is worth printing.
+      if (known && known !== translation) continue;
+      pairs.set(item.text, translation);
+    }
+  }
+  return { pairs, unpaired };
+}
+
+/**
+ * The strings the Czech catalog has to hold: everything the Czech site renders out of a catalog,
+ * plus the prose of any English page that has no authored Czech twin. A page with a twin carries
+ * its Czech in that file, where a person reads and edits it, so the catalog is not asked to keep a
+ * second copy of the same sentences.
+ */
+export function czechRequired() {
+  const required = new Set(interfaceEntries().keys());
+  for (const { path, items } of sources) {
+    if (existsSync(join(root, 'cs', relative(root, path)))) continue;
+    for (const item of items) required.add(item.text);
+  }
+  return required;
+}
+
+function extract() {
+  const entries = new Map(sources.flatMap(({ items }) => items.map(({ text }) => [text, ''])));
+  for (const [english, czech] of interfaceEntries()) entries.set(english, czech);
+  // Czech for one English string is chosen in three steps: the wording the repository authors
+  // beside it (a sidebar label, a caption, an interface pair), then the page's own Czech twin, and
+  // finally whatever the catalog already held — so a fragment whose page stopped pairing keeps
+  // the translation it has instead of arriving empty.
+  const catalog = new URL('../po/cs.po', import.meta.url);
+  const previous = existsSync(catalog)
+    ? gettext.po.parse(readFileSync(catalog)).translations['']
+    : {};
+  const { pairs, unpaired } = czechPairing();
+  for (const [msgid, czech] of pairs) if (!entries.get(msgid)) entries.set(msgid, czech);
   function save(filename, language) {
     const strings = new Map([['', { msgid: '', msgstr: [''] }]]);
     for (const [msgid, cs] of [...entries].sort(([a],[b]) => a.localeCompare(b))) {
-      strings.set(msgid, { msgid, msgstr: [language ? cs : ''] });
+      const kept = previous[msgid]?.msgstr?.[0];
+      strings.set(msgid, { msgid, msgstr: [language ? (cs || kept || '') : ''] });
     }
     const data = gettext.po.compile({
       charset: 'utf-8',
@@ -206,6 +279,18 @@ function extract() {
     writeFileSync(new URL(`../po/${filename}`, import.meta.url), data);
   }
   save('uflinux-docs.pot');
-  if (process.argv.includes('--import-czech')) save('cs.po', 'cs');
+  if (process.argv.includes('--import-czech')) {
+    save('cs.po', 'cs');
+    if (unpaired.length) {
+      process.stdout.write(`localize: ${unpaired.length} authored Czech pages do not hold the same runs as their English source, so their prose could not be paired:\n`
+        + unpaired.map(why => `  ${why}`).join('\n') + '\n');
+    }
+    const brief = id => id.replace(/\s+/g, ' ').slice(0, 60);
+    const missing = [...entries].filter(([msgid, czech]) => !czech && !previous[msgid]?.msgstr?.[0]);
+    if (missing.length) {
+      process.stdout.write(`localize: ${missing.length} template strings have no Czech anywhere, `
+        + `among them "${brief(missing[0][0])}"\n`);
+    }
+  }
 }
 if (process.argv.includes('--extract')) extract();

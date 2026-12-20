@@ -38,6 +38,13 @@ msgstr ""
 
 msgid ""
 "\n"
+"and asks for your password, because changing what a machine installs from is "
+"a\n"
+"system change."
+msgstr ""
+
+msgid ""
+"\n"
 "and is a setting in "
 msgstr ""
 "\n"
@@ -83,6 +90,13 @@ msgstr ""
 "\n"
 "düğmeler, önyükleme ayarını değiştirmeden zamanlayıcıyı duraklatmanızı "
 "sağlar."
+
+msgid ""
+"\n"
+"by the project, built from source for four architectures and published to "
+"the same\n"
+"signed repository as the system itself, or it is "
+msgstr ""
 
 msgid ""
 "\n"
@@ -194,6 +208,16 @@ msgstr ""
 "üç noktalı menüde veya Dosyalar'dan açın. İmzası\n"
 "doğrulanamayan bir APK ayrı onay ve yeni bir yönetici yetkilendirmesi "
 "gerektirir."
+
+msgid ""
+"\n"
+"installs anything in the enabled repositories, including Alpine's, and\n"
+msgstr ""
+
+msgid ""
+"\n"
+"installs them, verifies the key digest above and "
+msgstr ""
 
 msgid ""
 "\n"
@@ -330,6 +354,12 @@ msgstr ""
 "\n"
 "destek"
 
+#, fuzzy
+msgid ""
+"\n"
+"tab, choose "
+msgstr ", seç "
+
 msgid ""
 "\n"
 "the image writes "
@@ -461,6 +491,11 @@ msgstr ""
 "kaynak monitör testlerini masaüstü düzeneğinde tutun."
 
 msgid ""
+"\n"
+"will tell you when an update is available for a device that supports it."
+msgstr ""
+
+msgid ""
 " — a compressed cache in front of a compressed device would compress\n"
 "the same page twice. Above 4 GiB, the service can add disk swap at priority "
 "10 in the background.\n"
@@ -478,18 +513,16 @@ msgstr ""
 msgid " — a running list you can sort by any column."
 msgstr " — çalışan liste, herhangi bir sütuna göre sıralayabilirsiniz."
 
-msgid ""
-" — a single-window compositor used only for the\n"
-"login screen, not for the desktop. Signing in runs "
-msgstr ""
-" — yalnızca oturum açma ekranı için kullanılan, masaüstü için olmayan tek "
-"pencere kompozitörü. Oturum açma çalışır "
-
 msgid " — Alpine's collection minus the Snapdragon-only\n"
 msgstr " — Alpine'in koleksiyonu, yalnızca Snapdragon olanlar hariç\n"
 
 msgid " — and Alpine's "
 msgstr " — ve Alpine'in "
+
+msgid ""
+" — and three kinds of content, recorded per package so a catalog can\n"
+"filter on them:"
+msgstr ""
 
 msgid ""
 " — apply exact advertised refresh modes, scaling, rotation and arrangement; "
@@ -556,6 +589,13 @@ msgstr ""
 "çalışmaya devam eder. Eğer\n"
 "normalde U-Boot'u ayrı olarak yazıyorsanız, bu adım değişmemiştir."
 
+msgid ""
+" — empty it from Files, because deleted\n"
+"files still occupy the disk until you do — then remove applications you no "
+"longer\n"
+"use in "
+msgstr ""
+
 msgid " — how much is in use, cached, and swapped, including the "
 msgstr " — ne kadarı kullanımda, önbellekte ve takas alanındadır, "
 
@@ -604,6 +644,11 @@ msgstr ""
 "yol açar. Bunları açmak ise paylaşımlı oturum açma sunucusunun ya da "
 "güvenilmeyen web sitelerini doğrudan açan bir makinenin aslında istediği "
 "şeydir."
+
+msgid ""
+" — or a comma-separated list of PCI\n"
+"addresses — on the kernel command line or in a file under "
+msgstr ""
 
 msgid ""
 " — or it will not appear in the\n"
@@ -705,6 +750,16 @@ msgid ""
 "locked. The login screen uses the keyboard layout you chose during "
 msgstr " — root hesabının kendisi kilitli kalır. Oturum açma ekranı, "
 
+msgid ""
+" — the source order, the choices you\n"
+"made per application, how often to refresh (hourly by default), whether to "
+"treat the\n"
+"connection as metered, which then hides screenshots and asks before a large\n"
+"download, and the size above which a download is confirmed. That file is "
+"where those\n"
+"are changed."
+msgstr ""
+
 msgid " — traffic per interface."
 msgstr " — her arayüz için trafik."
 
@@ -741,17 +796,64 @@ msgstr ""
 " (varsayılan olarak 4 GiB) hizmet yalnızca zram'ı, 100 öncelikle\n"
 "kurar ve zswap'ı bırakır "
 
+#, fuzzy
+msgid " (Amberol)"
+msgstr "Amberol"
+
+#, fuzzy
+msgid " (Celluloid)"
+msgstr "Celluloid"
+
 msgid " (default "
 msgstr " (varsayılan "
 
 msgid " (eleven)"
 msgstr " (on bir)"
 
+#, fuzzy
+msgid " (File Roller)"
+msgstr "File Roller"
+
+msgid " (Firefox ESR)"
+msgstr ""
+
+#, fuzzy
+msgid " (Fragments)"
+msgstr "Fragments"
+
+#, fuzzy
+msgid " (GNOME Text Editor)"
+msgstr "GNOME Metin Düzenleyici"
+
 msgid " (HardInfo2),\n"
 msgstr " (HardInfo2),\n"
 
+#, fuzzy
+msgid " (htop)"
+msgstr "htop"
+
+#, fuzzy
+msgid " (Hylki)"
+msgstr "Hylki"
+
+#, fuzzy
+msgid " (Loupe)"
+msgstr "Loupe"
+
+#, fuzzy
+msgid " (Mission Center)"
+msgstr "Mission Center"
+
 msgid " (or "
 msgstr " (veya "
+
+#, fuzzy
+msgid " (Papers)"
+msgstr "GNOME Kağıtlar"
+
+#, fuzzy
+msgid " (Ptyxis)"
+msgstr "Ptyxis"
 
 msgid " (RDP) ships in the image too, but "
 msgstr " (RDP) görüntüdeki gemiler de, ama "
@@ -759,8 +861,20 @@ msgstr " (RDP) görüntüdeki gemiler de, ama "
 msgid " (released)"
 msgstr " (yayınlandı)"
 
+#, fuzzy
+msgid " (Snapshot)"
+msgstr "Kamera (GNOME Snapshot)"
+
 msgid " (the application is\n"
 msgstr " (uygulama\n"
+
+#, fuzzy
+msgid " (UFLinux Files)"
+msgstr "UFLinux Dosyalar"
+
+#, fuzzy
+msgid " (UFLinux Software)"
+msgstr "UFLinux Yazılım"
 
 msgid " (verbose logging, splash off) and "
 msgstr " (ayrıntılı günlük kaydı, splash off) ve "
@@ -789,6 +903,11 @@ msgid " 989,176 B, "
 msgstr " 989,176 B, "
 
 msgid ""
+" A new installation starts with Bluetooth\n"
+"switched off, so a machine in a café is not discoverable until you open\n"
+msgstr ""
+
+msgid ""
 " a release\n"
 "approval. The collector does not measure interactive frame latency, widget "
 "or D-Bus subscription\n"
@@ -802,6 +921,11 @@ msgstr ""
 
 msgid " accepts "
 msgstr " kabul eder "
+
+msgid ""
+" accepts up to thirty\n"
+"seconds, and "
+msgstr ""
 
 msgid " account can run "
 msgstr " hesap çalışabilir "
@@ -846,6 +970,12 @@ msgstr " nedenini düzelttikten sonra."
 msgid " after restoring the UFLinux Files search service."
 msgstr " UFLinux Dosyalar arama hizmetini geri yükledikten sonra."
 
+msgid " again can finish an interrupted one.\n"
+msgstr ""
+
+msgid " again. The package manager picks up where it stopped."
+msgstr ""
+
 msgid ""
 " against a\n"
 "fake "
@@ -879,6 +1009,10 @@ msgstr ""
 msgid " also open Start. Use "
 msgstr " Başlat' ı da açın. "
 
+#, fuzzy
+msgid " also opens "
+msgstr " Başlat' ı da açın. "
+
 msgid ""
 " also starts or stops the listeners — that is\n"
 "what the Settings switch promises — while any other field is adopted without "
@@ -895,6 +1029,12 @@ msgid ""
 msgstr ""
 " her zaman root'a ihtiyaç duyar, çünkü ana anahtarın\n"
 "iki yarısını da hareket ettirirler — varsayılan çalışma seviyesi ve "
+
+msgid ""
+" always shows the current user,\n"
+"the desktop background and a password field. Network status is read-only "
+"while locked."
+msgstr ""
 
 msgid ""
 " An installed machine draws no menu at all: the firmware's own picture\n"
@@ -964,6 +1104,10 @@ msgstr ""
 msgid " and a fresh "
 msgstr " ve taze bir "
 
+#, fuzzy
+msgid " and a short video in "
+msgstr " ve şunlara derlenir: "
+
 msgid ""
 " and accepts\n"
 "power-key press events only, with a bounded, debounced root hook. The hook "
@@ -1010,6 +1154,9 @@ msgstr ""
 "kopyayı seç. Aynı uygulama için bir paket ve bir Flatpak ayrı ayrı\n"
 "listelenebilir."
 
+msgid " and confirm."
+msgstr ""
+
 msgid ""
 " and drag a window to another\n"
 "desktop. The optional hot corner starts off and can be set to any corner "
@@ -1021,6 +1168,9 @@ msgstr ""
 
 msgid " and enables MTU probing, and it deliberately does\n"
 msgstr " ve MTU sorgulamasını etkinleştirir ve kasıtlı olarak\n"
+
+msgid " and enter your current password to set a new one."
+msgstr ""
 
 msgid " and find the result in\n"
 msgstr " ve sonucu şurada bul\n"
@@ -1044,6 +1194,10 @@ msgstr ""
 "bağlanma ve unutma ile birlikte, ayrıca route\n"
 "yeniden kurulumu, ilgisiz yolun korunması ve sunucu-etki alanı uyuşmazlığı "
 "reddi."
+
+#, fuzzy
+msgid " and in its\n"
+msgstr " ve bir "
 
 msgid ""
 " and is published beside the\n"
@@ -1071,6 +1225,13 @@ msgid " and keep the computer powered on. If a download fails, choose\n"
 msgstr " ve bilgisayarı açık tut. Bir indirme başarısız olursa, seç\n"
 
 msgid ""
+" and look at which of CPU, memory, disk or network is\n"
+"actually busy before changing anything. A machine that swaps constantly "
+"usually\n"
+"wants a different "
+msgstr ""
+
+msgid ""
 " and never receive release\n"
 "keys."
 msgstr ""
@@ -1093,6 +1254,15 @@ msgid ""
 msgstr ""
 " ve hiçbir yerleşik politika betiği yok. TLP'nin OpenRC başlatma\n"
 " ve udev hook'ları seçilen politikayı uygular."
+
+msgid ""
+" and nowhere else, and each architecture must carry\n"
+"exactly the kernel set that belongs to it. A release that fails that check "
+"is not\n"
+"published, which is why a half-updated mirror is not a state a machine "
+"normally\n"
+"sees."
+msgstr ""
 
 msgid ""
 " and pass both microcode images to the boot\n"
@@ -1134,6 +1304,24 @@ msgstr ""
 "başlatılması ve bir\n"
 "oturumun bağlantısının kesilmesi şu adımlardan geçer "
 
+#, fuzzy
+msgid " and read "
+msgstr " ve bir "
+
+msgid ""
+" and reboot: OpenRC then\n"
+"starts services in order and stops at the one that fails, instead of hiding "
+"it\n"
+"behind three others. Put the line back when you are done."
+msgstr ""
+
+msgid " and reboot."
+msgstr ""
+
+#, fuzzy
+msgid " and regenerates the initramfs."
+msgstr ", ve BOLT profillerini yeniden oluştur."
+
 msgid ""
 " and remove the installation\n"
 "media before handing over the computer. The mounted-target CLI accepts "
@@ -1147,6 +1335,10 @@ msgid ""
 msgstr ""
 " ve kurulum ortamını çıkarın. Bilgisayarı başlatan bir sonraki\n"
 "kişi yönetici hesabını oluşturur."
+
+msgid ""
+" and save to return to Dark Ivy. Unlock still uses the desktop background."
+msgstr ""
 
 msgid ""
 " and search for your language. The wizard changes\n"
@@ -1184,17 +1376,38 @@ msgstr ""
 "derleme ortamıdır, düşmanca kaynak için bir\n"
 "güvenlik sınırı değildir."
 
-msgid " and sign in to a UFLinux account in ReGreet."
+msgid ""
+" and shows its\n"
+"path. To permanently delete their files, turn on "
+msgstr ""
+
+#, fuzzy
+msgid " and sign in to a UFLinux account."
 msgstr " ve ReGreet'te bir UFLinux hesabına giriş yap."
+
+msgid ""
+" and sign in with your own\n"
+"account. Everything still works from there: the disk, the network, the\n"
+"package manager."
+msgstr ""
 
 msgid " and the board's "
 msgstr " ve panonun "
+
+msgid ""
+" and the compressed memory that sits in front of it\n"
+"belong to the system, not to you. Both are described in\n"
+msgstr ""
 
 msgid " and the profile writes them into the initramfs."
 msgstr " ve profil onları initramfs'e yazar."
 
 msgid " and the project’s\n"
 msgstr " ve projenin\n"
+
+#, fuzzy
+msgid " and then "
+msgstr " üzerinde "
 
 msgid ""
 " and then rerun the command without that flag.\n"
@@ -1216,6 +1429,9 @@ msgstr ""
 
 msgid " and turn on "
 msgstr " açın ve "
+
+msgid " and turn the boot menu on, or run:"
+msgstr ""
 
 msgid " and upgrade transactions retain\n"
 msgstr " ve yükseltme işlemleri saklanır\n"
@@ -1239,6 +1455,11 @@ msgstr ""
 
 msgid " and, on x86_64,\n"
 msgstr " ve, x86_64 üzerinde,\n"
+
+msgid ""
+" appear in Start, in taskbar search and in Files'\n"
+"Applications page exactly like packaged ones."
+msgstr ""
 
 msgid " appears beside Network."
 msgstr " Network'in yanında görünür."
@@ -1265,6 +1486,10 @@ msgstr ""
 msgid " are in the image, "
 msgstr " görselde yer alıyor, "
 
+#, fuzzy
+msgid " are labelled "
+msgstr ", etiket "
+
 msgid ""
 " are on\n"
 "the same list, carried as Zstandard-compressed files. Without them the "
@@ -1272,6 +1497,42 @@ msgid ""
 msgstr ""
 " aynı listede yer alır ve Zstandard ile sıkıştırılmış dosyalar olarak "
 "taşınır. Bunlar olmadan çekirdek şunu bildirebilir\n"
+
+msgid ""
+" are read as if they were written\n"
+"in the same file, which is how "
+msgstr ""
+
+#, fuzzy
+msgid ""
+" are the ones to\n"
+"include. See "
+msgstr ""
+" üç noktalı menüde\n"
+"onları içine dahil etmek için "
+
+msgid ""
+" are written by the\n"
+"session from your Settings. Edit "
+msgstr ""
+
+msgid ""
+" as a\n"
+"backup host, and each file is named after the release it belongs to. A "
+"release\n"
+"that has been retired redirects to its GitHub tag page, where the notes "
+"explain\n"
+"what replaced it. See "
+msgstr ""
+
+msgid ""
+" as a\n"
+"Flatpak and simply offered alongside the packaged ones. Both routes end at "
+"the same\n"
+"Start menu entry. This page is about the first, harder route, and about the "
+"metadata\n"
+"both need."
+msgstr ""
 
 msgid " as a separate process."
 msgstr " ayrı bir süreç olarak."
@@ -1291,6 +1552,11 @@ msgstr ""
 "oluşturulduğunda,\n"
 
 msgid ""
+" as two logical volumes in one thin pool, so this is where you\n"
+"can see and grow them. See "
+msgstr ""
+
+msgid ""
 " ask a running broker to open or close its listeners and therefore work\n"
 "without root; with no broker answering they fall back to "
 msgstr ""
@@ -1300,6 +1566,9 @@ msgstr ""
 
 msgid " ask for confirmation first, with "
 msgstr " önce onay ister, "
+
+msgid " asks for the passphrase when it finds one. See\n"
+msgstr ""
 
 msgid ""
 " at\n"
@@ -1364,6 +1633,10 @@ msgstr ""
 " çünkü hiçbir UFLinux imajı bir swap\n"
 "bölümü oluşturmaz. Hizmet dosyayı bir kez oluşturur, onu işaretler "
 
+#, fuzzy
+msgid " becomes "
+msgstr " isimler "
+
 msgid " before checking it."
 msgstr " onu kontrol etmeden önce."
 
@@ -1423,6 +1696,11 @@ msgstr ""
 msgid " but disables "
 msgstr " ancak devre dışı bırakır "
 
+msgid ""
+" button that updates packaged software.\n"
+"On the command line:"
+msgstr ""
+
 msgid " button."
 msgstr " düğme."
 
@@ -1469,11 +1747,24 @@ msgstr ""
 "uygulamalardan gelen StatusNotifier simgeleri tek bir ok işaretinin "
 "arkasında yer alır, böylece saati dar bir panelden dışarı itemezler."
 
+msgid ""
+" can enable or\n"
+"disable a source without editing yours."
+msgstr ""
+
+msgid ""
+" can store a partition as an encrypted device, protected by a\n"
+"passphrase. The drive then appears in Files as "
+msgstr ""
+
 msgid " can undo the most recent supported file operation."
 msgstr " en son desteklenen dosya işlemini geri alabilir."
 
 msgid " cancels and "
 msgstr " iptal eder ve "
+
+msgid " cannot read an index."
+msgstr ""
 
 msgid ""
 " carefully before confirming. The\n"
@@ -1486,6 +1777,13 @@ msgstr ""
 
 msgid " certify wireless association."
 msgstr " Kablosuz ilişkilendirmeyi doğrula."
+
+msgid ""
+" Check the clock. A clock that is far out makes\n"
+"every certificate look invalid, and a network that has just come up can be "
+"slow to\n"
+"reach a time server. "
+msgstr ""
 
 msgid ""
 " checks for\n"
@@ -1522,12 +1820,27 @@ msgid " clock synchronizer — no "
 msgstr " saat senkronizatörü — hayır "
 
 msgid ""
+" Close it and open it again; a\n"
+"window's last size and position are remembered per application."
+msgstr ""
+
+msgid ""
 " closes the session and returns to the login screen, where you can sign in "
 "again or\n"
 "choose another account."
 msgstr ""
 " oturumu kapatır ve oturum açma ekranına döner; orada yeniden oturum "
 "açabilir ya da başka bir hesap seçebilirsiniz."
+
+msgid ""
+" collects the hardware inventory, kernel, driver and sensor\n"
+"readings into one file you can attach to a report: press "
+msgstr ""
+
+msgid ""
+" collects the same kind of detail as a\n"
+"file you can attach: "
+msgstr ""
 
 msgid ""
 " colour scheme, and the\n"
@@ -1571,6 +1884,11 @@ msgstr ""
 
 msgid " configuration. See\n"
 msgstr " yapılandırma. Bkz.\n"
+
+msgid ""
+" confirms — the\n"
+"elevator on a solid-state drive is whatever the kernel chose."
+msgstr ""
 
 msgid ""
 " connection the lock screen\n"
@@ -1623,11 +1941,34 @@ msgid " covering Pi 3, 4 and 5"
 msgstr " Pi 3, 4 ve 5'i kapsayacak şekilde"
 
 msgid ""
+" covers a machine that does not\n"
+"reach the desktop at all."
+msgstr ""
+
+msgid ""
 " covers all three installer entry points. You can\n"
 "also use a preinstalled "
 msgstr ""
 " üç kurulum giriş noktasının tamamını kapsar. Ayrıca\n"
 "önceden yüklenmiş bir "
+
+msgid ""
+" covers everything that is not a file: partitions, formats, health\n"
+"checks and whole-drive images. "
+msgstr ""
+
+msgid ""
+" covers the everyday half of the same\n"
+"subject — mounting a stick, ejecting a card and seeing how much room is left."
+msgstr ""
+
+msgid " covers the pipeline, and\n"
+msgstr ""
+
+msgid ""
+" covers what the server then\n"
+"serves."
+msgstr ""
 
 msgid ""
 " creates the standard folders at login\n"
@@ -1671,6 +2012,13 @@ msgid " device tree."
 msgstr " cihaz ağacı."
 
 msgid ""
+" directory — so two flavours can be installed\n"
+"side by side and you can point the bootloader at either while keeping the "
+"entry that\n"
+"works."
+msgstr ""
+
+msgid ""
 " disables animations when the renderer is software\n"
 "or unknown. Choose "
 msgstr ""
@@ -1678,6 +2026,16 @@ msgstr ""
 
 msgid " disables H.264 entirely. The frame rate is capped by "
 msgstr " H.264'ü tamamen devre dışı bırakır. Kare hızı şu ile sınırlandırılır "
+
+#, fuzzy
+msgid ""
+" documents the graphical path and what the\n"
+"installer writes."
+msgstr " grafiksel veya metin kurulum aracında.\n"
+
+#, fuzzy
+msgid " does the same thing from "
+msgstr " aynısını yapar:"
 
 msgid " does the same:"
 msgstr " aynısını yapar:"
@@ -1747,6 +2105,23 @@ msgid " encoder, which needs the optional\n"
 msgstr " seçmeliye ihtiyaç duyan kodlayıcı\n"
 
 msgid ""
+" ending, and it is your decision whether to\n"
+"look at it:"
+msgstr ""
+
+msgid " entry"
+msgstr ""
+
+msgid ""
+" entry and an AppStream component are installed, with a licence and a\n"
+"homepage that match the recipe."
+msgstr ""
+
+#, fuzzy
+msgid " entry beside it"
+msgstr " Network'in yanında görünür."
+
+msgid ""
 " environment of all four projects. Compilation uses temporary keys. Back up "
 "the private key separately and keep it out of source control and off the "
 "nginx server."
@@ -1769,6 +2144,9 @@ msgid ""
 msgstr ""
 " etkinlik. Aynı anda yalnızca bir tepsili menü\n"
 "açıktır ve açılır menü, menülerinden biri açıkken açık kalır."
+
+msgid " explains the rest of that screen."
+msgstr ""
 
 msgid ""
 " extracts\n"
@@ -1801,8 +2179,19 @@ msgstr ""
 msgid " feature verifies native renderer takeover; and\n"
 msgstr " özellik yerel renderör devralımını doğrular; ve\n"
 
+msgid " file and read what it says"
+msgstr ""
+
+msgid ""
+" file to a USB stick, which is\n"
+"how you make installation media."
+msgstr ""
+
 msgid " file:"
 msgstr " dosya:"
+
+msgid " file. Leaving them alone is safe: the system keeps using your copy."
+msgstr ""
 
 msgid ""
 " files and matching GSettings schema defaults.\n"
@@ -1826,6 +2215,9 @@ msgstr ""
 " kopyaladığı dosyaları, bu yüzden çekirdeğe\n"
 "yerleştirilmiş bir sürücünün istediği firmware'ın hiçbir "
 
+msgid " files: choosing "
+msgstr ""
+
 msgid ""
 " filters. Use Up and Down to\n"
 "select a result and see its details, then press Enter to open it. On narrow\n"
@@ -1845,6 +2237,17 @@ msgstr ""
 " bayrak. On\n"
 "Ubuntu çalıştırıcılarında:"
 
+msgid ""
+" FlatPark publishes a\n"
+"short list of its applications rather than the full metadata Flathub does, "
+"so\n"
+"Store can show what an application is called and where it came from, but not "
+"a\n"
+"gallery. Opening the application's own homepage from its page usually "
+"answers the\n"
+"question."
+msgstr ""
+
 msgid " flavour"
 msgstr " aroma"
 
@@ -1855,6 +2258,10 @@ msgid ""
 " flavour (the newest 7.4 release, release candidate included, plus the RV2 "
 "patch set)"
 msgstr " çeşnisi (en yeni 7.4 sürümü, sürüm adayı dahil, artı RV2 yama kümesi)"
+
+#, fuzzy
+msgid " flavour adds a "
+msgstr " aroma"
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
@@ -1880,9 +2287,35 @@ msgstr ""
 " lezzetin çekirdek görüntüsü ve bu iki yoldan gelen initramfs. Yanı sıra "
 
 msgid ""
+" folder holds blank documents — text, Markdown, web page, CSV\n"
+"table, JSON, shell script and the three OpenDocument formats — in your own "
+"language.\n"
+"That is what Files offers when you right-click an empty folder and choose a "
+"new\n"
+"document, so the first thing you create is already a file you can open."
+msgstr ""
+
+msgid ""
+" folder, which\n"
+"already holds a few sample tracks so the player has something to show. The\n"
+"samples are yours to delete."
+msgstr ""
+
+msgid ""
+" folders, and Files offers them in its sidebar from the\n"
+"first login. Three of them already hold something: a picture in "
+msgstr ""
+
+msgid ""
 " for\n"
 "live CPU, memory, or process activity, and\n"
 msgstr " canlı CPU, bellek veya süreç etkinliği için ve\n"
+
+#, fuzzy
+msgid ""
+" for\n"
+"the file manager, "
+msgstr "Dosya yöneticisi"
 
 msgid ""
 " for\n"
@@ -1943,6 +2376,9 @@ msgstr " görüntü uyumluluğu için."
 msgid " for images and archives"
 msgstr " görüntüler ve arşivler için"
 
+msgid " for machine policy,\n"
+msgstr ""
+
 msgid ""
 " for measured\n"
 "numbers."
@@ -1985,6 +2421,15 @@ msgstr " PowerPC bir mod açıkça seçiliyorsa için. Tekrarla "
 msgid " for screenshots and "
 msgstr " ekran görüntüleri için ve "
 
+#, fuzzy
+msgid ""
+" for sign-in and locking, starting the UFLinux desktop\n"
+"directly with no session selector;"
+msgstr ""
+"Karşılama arayüzü olarak ReGreet'i, adw-gtk3 koyu temasını kullanarak, "
+"oturum seçici olmadan doğrudan UFLinux masaüstü\n"
+" başlat;"
+
 msgid ""
 " for SMB, NFS, SFTP, WebDAV\n"
 "or FTP. Manual SMB and NFS mounts ask for your local account password.\n"
@@ -2011,8 +2456,18 @@ msgid ""
 "distribution itself. See "
 msgstr " dağıtımın kendisi için. Bakınız "
 
+#, fuzzy
+msgid ""
+" for the animation\n"
+"itself."
+msgstr " dağıtımın kendisi için. Bakınız "
+
 msgid " for the architecture — "
 msgstr " mimari için — "
+
+#, fuzzy
+msgid " for the compositor defaults and\n"
+msgstr " bağlantı ayrıntıları ve\n"
 
 msgid " for the configured coverage."
 msgstr " yapılandırılmış kapsama için."
@@ -2036,6 +2491,21 @@ msgstr " depo yapılandırması için."
 
 msgid " for the stages and work-directory rules, and\n"
 msgstr " aşamalar ve çalışma dizini kuralları için, ve\n"
+
+msgid ""
+" for the Store, and so on. Each script\n"
+"knows what its upstream publishes and how to recognise a real release, "
+"rewrites the\n"
+"version and the checksums it owns, and leaves everything else alone. Run one "
+"with\n"
+msgstr ""
+
+msgid ""
+" for the theme. Copy a file to your own\n"
+"configuration rather than editing the packaged one, or the next update will "
+"leave\n"
+"it behind as an "
+msgstr ""
 
 msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
@@ -2063,16 +2533,28 @@ msgstr ""
 "testlerin yeniden geçmesi gerektiği anlamına gelir — başarısız hedefler, bir "
 "sürümün yayımlanabilmesi için isteğe bağlı olarak işaretlenmez."
 
+#, fuzzy
+msgid " for what an update does."
+msgstr " arka uç ve donanım ayrıntıları için."
+
 msgid " for x86_64 legacy BIOS or\n"
 msgstr " x86_64 miras BIOS için veya\n"
 
 msgid " freeze those repositories."
 msgstr " o depoları dondur."
 
+msgid " from "
+msgstr " şundan "
+
 msgid ""
 " from an\n"
 "interactive live console."
 msgstr " etkileşimli canlı konsoldan."
+
+msgid ""
+" from Flathub or FlatPark install alongside\n"
+"packaged software. A downloaded "
+msgstr ""
 
 msgid ""
 " from Start. The overview lists the processor,\n"
@@ -2095,6 +2577,13 @@ msgid ""
 "see what your machine is doing right now. Where "
 msgstr ""
 " makinenizin şu an ne yaptığını görmek için Başlangıç menüsünden açın. "
+
+msgid ""
+" from the Start menu. Pick a drive on the left and Disks shows its\n"
+"partitions, its size and what is stored in them. The menu over a drive and "
+"the\n"
+"menu over a partition between them offer:"
+msgstr ""
 
 msgid " from the taskbar or press "
 msgstr " görev çubuğundan veya basın "
@@ -2138,6 +2627,15 @@ msgstr ""
 "simge temasını takip eder."
 
 msgid ""
+" gives the key fingerprint, the\n"
+"layout of the repository and the host the installation images are served "
+"from."
+msgstr ""
+
+msgid " goes to the end. Boot "
+msgstr ""
+
+msgid ""
 " GPT disk images for specific\n"
 "machines and boards. A device image is written straight to the disk, SD card "
 "or eMMC, boots\n"
@@ -2151,14 +2649,35 @@ msgstr ""
 "kurulu bir kök dosya sistemi kullanır. Her görüntü ilk önyüklemede depolama "
 "ortamını dolduracak şekilde genişler. squashfs modloop yoktur, "
 
+msgid ""
+" group during installation, which\n"
+"is what makes you an administrator."
+msgstr ""
+
 msgid " GRUB is installed as "
 msgstr " GRUB şu şekilde yüklenmiştir "
 
 msgid " GRUB's "
 msgstr " GRUB'un "
 
+msgid ""
+" handles everything that is not a file: partitions, formats, swap,\n"
+"SMART health, and writing or mounting a saved image of a whole drive. It "
+"talks to\n"
+"the same "
+msgstr ""
+
 msgid " hands the screen to the\n"
 msgstr " ekranı şuna devreder:\n"
+
+#, fuzzy
+msgid " has an "
+msgstr " iptal eder ve "
+
+msgid ""
+" has not been migrated, and the migration removes\n"
+"them."
+msgstr ""
 
 msgid ""
 " has Output and Input tabs. Select a device name to change the default.\n"
@@ -2178,6 +2697,10 @@ msgid ""
 msgstr ""
 " yayınını engelleyen ayrı kurulum ve yeniden başlatma testlerine sahiptir\n"
 "."
+
+#, fuzzy
+msgid " helper beside it"
+msgstr " Network'in yanında görünür."
 
 msgid ""
 " holds the APKBUILD and the\n"
@@ -2210,6 +2733,22 @@ msgstr ""
 
 msgid " identifying device, method and observation. Then run:"
 msgstr " tanımlama cihazı, yöntemi ve gözlem. Ardından çalıştır:"
+
+msgid " If the machine hangs during boot, set\n"
+msgstr ""
+
+msgid " If the trouble began with an update,\n"
+msgstr ""
+
+msgid ""
+" if the upstream name is not what a person would\n"
+"call it."
+msgstr ""
+
+msgid ""
+" if you want to set something the\n"
+"panels do not offer: the session adds its own layers "
+msgstr ""
 
 msgid " image"
 msgstr " görüntü"
@@ -2302,11 +2841,26 @@ msgstr " içinde\n"
 
 msgid ""
 " in\n"
+"its menu often finds the thing on the first try. Beyond that, "
+msgstr ""
+
+msgid ""
+" in\n"
 "Start. Select "
 msgstr " Başlat' ta. "
 
 msgid " in "
 msgstr " içinde "
+
+msgid ""
+" in a terminal gives the same numbers for the whole machine. To make room,\n"
+"start with "
+msgstr ""
+
+msgid ""
+" in its menu before\n"
+"you unplug it. Mounting your own removable media needs no password."
+msgstr ""
 
 msgid ""
 " in one LVM thin pool.\n"
@@ -2362,6 +2916,10 @@ msgstr " Ayarlar → Güç bölümünde: seç "
 
 msgid " in Settings and run "
 msgstr " Ayarlarda ve çalıştır "
+
+#, fuzzy
+msgid " in that application.\n"
+msgstr " (uygulama\n"
 
 msgid ""
 " in that file when\n"
@@ -2426,6 +2984,9 @@ msgstr ""
 
 msgid " in the MBR, "
 msgstr " MBR içinde, "
+
+msgid " in the menu and search again."
+msgstr ""
 
 msgid ""
 " in the Nura\n"
@@ -2495,11 +3056,29 @@ msgstr ""
 "Yüklenmiş sanal makine gerçek TLP geçişlerini ve fiziksel tuşun Hiçbir şey "
 "yapma ile Kapat davranışlarını doğrular."
 
+msgid " inside "
+msgstr ""
+
 msgid " installed, turn on "
 msgstr " kuruldu, aç "
 
+msgid ""
+" installs into your own folder with no authentication at all, and hides\n"
+"those applications from other accounts. See\n"
+msgstr ""
+
 msgid " installs three configuration drop-ins."
 msgstr " üç yapılandırma drop-in'i kurar."
+
+msgid " instead to watch the same messages during startup."
+msgstr ""
+
+msgid ""
+" instead: a self-contained bundle that carries its own\n"
+"libraries, so the same file runs on any Linux desktop. Two Flatpak "
+"catalogues are\n"
+"configured before you log in for the first time, and "
+msgstr ""
 
 msgid " into "
 msgstr " içine "
@@ -2547,6 +3126,11 @@ msgstr ""
 "sürümleri görün, paketin ne olduğunu okuyun ve bağlantıyı doğrudan "
 
 msgid ""
+" is also where you\n"
+"turn the CPU vulnerability workarounds back on; see\n"
+msgstr ""
+
+msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
 "exits after its last window closes — no shell processes poll for status."
 msgstr ""
@@ -2564,6 +3148,24 @@ msgstr ""
 "yalnızca o mimari için yayımlanmıştır; matris, birleştirme adımı ve depo "
 "hepsi başka yerlerde\n"
 "onu atlar."
+
+msgid " is cheap."
+msgstr ""
+
+msgid ""
+" is configured before you first start\n"
+"it: HTTPS-Only mode, tracking protection with cryptomining and "
+"fingerprinting\n"
+"blocked, uBlock Origin installed, telemetry and studies off, no sponsored "
+"content\n"
+"on the home page, no account or sync asked for at startup, and no third-"
+"party\n"
+"DNS override — the browser uses the network the machine uses."
+msgstr ""
+
+#, fuzzy
+msgid " is described in "
+msgstr " içinde geçer\n"
 
 msgid " is dropped."
 msgstr " düşürülür."
@@ -2585,6 +3187,10 @@ msgstr ""
 " yalnızca derleme sırasında gerekir. Döner eleman, 15 derecelik adımlarda 24 "
 "kare\n"
 "dir ve  tarafından animasyonlandırılır "
+
+#, fuzzy
+msgid " is not used here — "
+msgstr " başka yerde — "
 
 msgid ""
 " is on by\n"
@@ -2618,10 +3224,31 @@ msgid " is set in\n"
 msgstr " içinde geçer\n"
 
 msgid ""
+" is the installer without the window — the same engine the\n"
+"graphical installer drives, and the one to use for a machine you will not "
+"sit at."
+msgstr ""
+
+msgid ""
 " is the normal way in:\n"
 "it turns the service on and off, and every change it makes goes through the\n"
 msgstr ""
 " normal giriş yoludur: hizmeti açar ve kapatır ve yaptığı her değişiklik\n"
+
+#, fuzzy
+msgid ""
+" is the normal way in. It offers the signed UFLinux\n"
+"repository, Alpine's "
+msgstr ""
+"tam istikrar güncelleme deposu listesi — imzalı UFLinux depo, eşleşen\n"
+"Alpine "
+
+msgid ""
+" is the normal way to install software on UFLinux, and most\n"
+"programs it offers come from the UFLinux package repository. Some "
+"applications are\n"
+"published as "
+msgstr ""
 
 msgid " is the online storefront for the same catalogue\n"
 msgstr " aynı katalogun çevrimiçi dükkânıdır\n"
@@ -2635,6 +3262,14 @@ msgstr ""
 "ayarlanabilir "
 
 msgid ""
+" is the UFLinux way to reach a text\n"
+"session. See "
+msgstr ""
+
+msgid " is the user-facing half of this."
+msgstr ""
+
+msgid ""
 " is what bounds the RAM zram actually consumes: once it is reached, further "
 "writes\n"
 "fail instead of pushing the system deeper into memory pressure. "
@@ -2642,6 +3277,17 @@ msgstr ""
 " RAM'in zram olarak gerçekte tükettiğini sınırlayan şey budur: buna "
 "ulaşıldığında, daha fazla yazma\n"
 "sistemde bellek baskısını daha da artırmak yerine başarısız olur. "
+
+msgid ""
+" is what skips\n"
+"them. See "
+msgstr ""
+
+#, fuzzy
+msgid " is where that is recorded."
+msgstr ""
+"\n"
+"geri kalan her şeyin nerede saklandığını listeler."
 
 msgid ""
 " ISO, tested in QEMU with legacy BIOS and UEFI.\n"
@@ -2752,14 +3398,31 @@ msgstr ""
 "anahtarlarını\n"
 "derleme kilidiyle doğrular ve onları aynı isimler altında kurar "
 
+msgid ""
+" lists which\n"
+"file holds which setting, so you can put back the parts you want."
+msgstr ""
+
 msgid " load the required modules first."
 msgstr " önce gerekli modülleri yükle."
 
 msgid " loads "
 msgstr " yükler "
 
+msgid ""
+" locks the screen. Inside a remote session it tells you the screen\n"
+"is not locked instead of locking you out, because that session ends when you "
+"log\n"
+"out of it."
+msgstr ""
+
 msgid " mail"
 msgstr " e-posta"
+
+msgid ""
+" makes for you. Two things the driver needs are worth\n"
+"knowing when a machine has the package but no picture: "
+msgstr ""
 
 msgid ""
 " may control\n"
@@ -2775,6 +3438,14 @@ msgstr ""
 
 msgid " media player and "
 msgstr " medya oynatıcı ve "
+
+msgid " Messages go to "
+msgstr ""
+
+msgid ""
+" mixes\n"
+"their applications into the same list as packaged ones."
+msgstr ""
 
 msgid ""
 " mkinitfs collects firmware by\n"
@@ -2825,6 +3496,11 @@ msgstr ""
 
 msgid " module with "
 msgstr " ile modül "
+
+msgid ""
+" Move your desktop\n"
+"configuration away and log in again; the session writes a fresh copy:"
+msgstr ""
 
 msgid " moves focus between panes."
 msgstr " pencereler arasında odağı hareket ettirir."
@@ -2877,6 +3553,16 @@ msgstr ""
 "geçtiğiniz her istemcide çalışır."
 
 msgid ""
+" offers two choices: who Flatpak applications are installed\n"
+"for, and whether the store checks for updates in the background when you log "
+"in and\n"
+"come online. The rest of its behaviour is recorded in\n"
+msgstr ""
+
+msgid " on "
+msgstr " üzerinde "
+
+msgid ""
 " on 17 November 2026. It appears on the\n"
 "taskbar Start button and as the "
 msgstr ""
@@ -2902,6 +3588,11 @@ msgid " on all four targets"
 msgstr " dört hedefin tamamında"
 
 msgid ""
+" On an NVIDIA machine, start the entry\n"
+"labelled "
+msgstr ""
+
+msgid ""
 " on every architecture and target, including the live image\n"
 "and device images. The reasoning is that this is a single-user desktop, and "
 "speculative-execution\n"
@@ -2923,6 +3614,15 @@ msgstr ""
 
 msgid " on it rather than trusting the shipped "
 msgstr " gönderilen sürüme güvenmek yerine bunun üzerinde "
+
+#, fuzzy
+msgid " on its own "
+msgstr " üzerinde açar "
+
+msgid ""
+" on one of those decompresses while it writes, so a downloaded image does\n"
+"not have to be unpacked first."
+msgstr ""
 
 msgid ""
 " on release tags. Release builds use Cargo's default\n"
@@ -3000,6 +3700,13 @@ msgstr ""
 "hazırlamak amacıyla. Hedef diski seçin, disk değişikliklerini gözden geçirin "
 "ve kurulumu onaylayın. Seçin "
 
+msgid ""
+" on the kernel command line overrides it for\n"
+"one boot. And the queue discipline on a rotating disk is BFQ with low "
+"latency and\n"
+"128 KiB read-ahead, which "
+msgstr ""
+
 msgid " on the live desktop or choose "
 msgstr " canlı masaüstünde veya seç "
 
@@ -3076,12 +3783,23 @@ msgstr ""
 "gereklidir."
 
 msgid ""
+" opens an image file as a folder, so you can look inside\n"
+"it without writing anything."
+msgstr ""
+
+msgid " opens an RDP listener, and it is "
+msgstr ""
+
+msgid ""
 " opens first on live ISO\n"
 "boots. Choose "
 msgstr " Canlı ISO yüklemelerinde önce açılır. Seç "
 
 msgid " opens hidden and enterprise Wi-Fi setup."
 msgstr " gizli ve kurumsal Wi-Fi ayarlarını açar."
+
+msgid " opens in the Store for review."
+msgstr ""
 
 msgid " opens on "
 msgstr " üzerinde açar "
@@ -3116,8 +3834,24 @@ msgstr ""
 msgid " opens the selection. "
 msgstr " seçimi açar. "
 
+msgid " opens the Settings window, and is useful from a launcher:"
+msgstr ""
+
+msgid ""
+" opens the Start menu from a script, which is how a\n"
+"keybinding outside the compositor can reach it."
+msgstr ""
+
+#, fuzzy
+msgid " opens them and "
+msgstr " üzerinde açar "
+
 msgid " opens when you first start a new "
 msgstr " yeni bir şey ilk kez başlattığında açılır "
+
+#, fuzzy
+msgid " opens your "
+msgstr " üzerinde açar "
 
 msgid " opens your first session. Use your new password on later boots."
 msgstr " ilk oturumunu açar. Daha sonraki başlatmalarda yeni parolanı kullan."
@@ -3135,9 +3869,6 @@ msgstr ""
 
 msgid " option in\n"
 msgstr " ops\n"
-
-msgid " option. Pila uses the "
-msgstr " seçenek. Pila, "
 
 msgid " or\n"
 msgstr " veya\n"
@@ -3170,9 +3901,10 @@ msgstr " veya içinde "
 msgid " or inspect published APKs in the "
 msgstr " veya  içinde yayımlanmış APK'leri incele "
 
+#, fuzzy
 msgid ""
 " or log out\n"
-"to end the desktop. The next launch opens ReGreet for account selection."
+"to end the desktop. The next launch asks you to sign in again."
 msgstr ""
 " veya masaüstünü sonlandırmak için çık\n"
 ". Bir sonraki başlatma, hesap seçimi için ReGreet'i açar."
@@ -3308,11 +4040,11 @@ msgstr " paket her zaman yüklenir."
 msgid " package is what an installed system gets, and it pulls in:"
 msgstr " paket, yüklenmiş bir sistemin elde ettiği şeydir ve şunları çeker:"
 
+#, fuzzy
 msgid ""
 " package so that selecting the variant\n"
 "also pulls the scheme it extends. GTK and GSettings pick it up from the drop-"
-"ins below,\n"
-"ReGreet from its "
+"ins below. Pila uses the "
 msgstr ""
 " bir paket, böylece varyant seçildiğinde onu genişlettiği şema da getirilir. "
 "GTK ve GSettings bunu aşağıdaki drop-in'lardan alır, ReGreet ise kendi "
@@ -3334,6 +4066,15 @@ msgid ""
 msgstr ""
 " paket sürümü ve dağıtımın varsayılan sürümü. Etkilenen\n"
 "kaynakları yükselt "
+
+#, fuzzy
+msgid " package, "
+msgstr " paket. "
+
+msgid ""
+" package, and every index is signed\n"
+"with it. Older UFLinux keys are retired: a system that still carries\n"
+msgstr ""
 
 msgid ""
 " package, and falls back to software OpenH264 and then RemoteFX. The web\n"
@@ -3417,11 +4158,24 @@ msgstr ""
 "pencere yapıştırma ve çalışma alanı değiştirme düğmelerinin hepsi bağlıdır. "
 "Ayarlar'ın kendisini "
 
+#, fuzzy
+msgid " page, and\n"
+msgstr ", ve\n"
+
+msgid ""
+" page, where each drive reports what it holds and how much of it is\n"
+"free. Click a drive to open it; use "
+msgstr ""
+
 msgid " page."
 msgstr " sayfa."
 
 msgid " panel to find more controls."
 msgstr " daha fazla denetim bulmak için panel."
+
+#, fuzzy
+msgid " password rather than a separate one."
+msgstr " ayrı bir süreç olarak."
 
 msgid " password:"
 msgstr " parolanızı yazın:"
@@ -3454,11 +4208,11 @@ msgstr ""
 "herhangi bir şeyi\n"
 "kurmadan önce ne indirdiğini bilir."
 
+#, fuzzy
 msgid ""
 " pins minirootfs hashes, commit archive hashes for the vendored\n"
-"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the\n"
-"Pila and ReGreet), feature choices, and the default source epoch. Downloaded "
-"files are\n"
+"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and\n"
+"Pila), feature choices, and the default source epoch. Downloaded files are\n"
 "re-checked on every reuse."
 msgstr ""
 " minirootfs hash'lerini, vendored\n"
@@ -3523,6 +4277,11 @@ msgstr ""
 msgid " prefers the out-of-process "
 msgstr " süreç dışı olanı tercih eder "
 
+msgid ""
+" prefix. Those are the ones this page lists:\n"
+"they are the command-line face of things you can also do in\n"
+msgstr ""
+
 msgid " prepares a computer for someone else to set up on first boot."
 msgstr ""
 " bir bilgisayarı, ilk açılışta başka birinin kurulum yapabilmesi için "
@@ -3530,6 +4289,17 @@ msgstr ""
 
 msgid " printers and\n"
 msgstr " yazıcılar ve\n"
+
+#, fuzzy
+msgid " Printing is off until you turn it on:\n"
+msgstr ""
+", yani onu\n"
+"açana kadar hiçbir şey hiçbir portta dinlemez — bkz. "
+
+msgid ""
+" prints the graphics path the compositor settled on. It\n"
+"is the first line to include in a graphics bug report."
+msgstr ""
 
 msgid " process"
 msgstr " süreç"
@@ -3550,6 +4320,14 @@ msgstr ""
 "bunları korur — böylece menü\n"
 "hemen görünür ve GTK ile kompozitör, yalnızca pencere\n"
 "eşleştirildiğinde tampon çizer."
+
+msgid ""
+" project of the UFLinux feed, next\n"
+"to the system packages and under the same signing key. Publication checks "
+"that every\n"
+"application the release is supposed to ship is actually present for every\n"
+"architecture, so a release either has an application or does not exist.\n"
+msgstr ""
 
 msgid " prompts"
 msgstr " istemler"
@@ -3588,11 +4366,23 @@ msgstr ""
 "sırasına güvenmek yerine."
 
 msgid ""
+" Re-enter the key with the keyboard layout you think\n"
+"you are using: a wrong layout turns a right key into a wrong one. "
+"Enterprise\n"
+"networks need the identity and method the network expects, in\n"
+msgstr ""
+
+msgid ""
 " reads its request from standard\n"
 "input; "
 msgstr ""
 " isteğini standart\n"
 "girdiden okur; "
+
+msgid ""
+" recipe plus any downstream patches.\n"
+"A recipe names:"
+msgstr ""
 
 msgid ""
 " records\n"
@@ -3614,6 +4404,10 @@ msgid ""
 msgstr ""
 " O görünümü oturum açarken yeniler, böylece daha sonra takılan bir\n"
 "tarayıcı yeniden başlatma yapmadan görünür."
+
+#, fuzzy
+msgid " reinstalls the files of one package."
+msgstr ". Yüklü dosyalar ve paket önbelleği için boşluk bırak."
 
 msgid " release references"
 msgstr " referansları serbest bırak"
@@ -3647,6 +4441,11 @@ msgstr ""
 "gerektiren bir bağlantı, oturum açtıktan sonra Ağ'dan yeniden açılmalıdır."
 
 msgid ""
+" Rename your desktop configuration and log in\n"
+"again; the session writes a fresh copy:"
+msgstr ""
+
+msgid ""
 " renders the\n"
 "simplified website SVG into the fallback image at its native 220 × 220 size, "
 "keeping the white\n"
@@ -3670,6 +4469,17 @@ msgstr ""
 " Alpine'inkiyle çakışan bir değiştirme olduğundan, apk asla her iki\n"
 "depo üzerinde aynı anda çözülmemelidir. Nura asla şurada listelenmez "
 
+msgid ""
+" report. If the problem is in\n"
+"a log, the lines around the failure from "
+msgstr ""
+
+msgid ""
+" reports that it cannot\n"
+"read an index is a system that has not been given the current package tools. "
+"The\n"
+msgstr ""
+
 msgid " repositories (see "
 msgstr " Repositories (gör) "
 
@@ -3679,6 +4489,9 @@ msgid ""
 msgstr ""
 " depolar etkin kalır, böylece sıradan Alpine paketleri her zamanki gibi "
 "çalışır."
+
+msgid " repository, one directory per package under\n"
+msgstr ""
 
 msgid " requests and "
 msgstr " istekler ve "
@@ -3705,6 +4518,10 @@ msgid ""
 msgstr ""
 " kural, mevcut olduğunda düşük gecikmeli BFQ'yu ve döner disklerde 128 KiB "
 "okuma önceliklendirmesini seçer. SSD'ler varsayılan zamanlayıcısını korur."
+
+#, fuzzy
+msgid " run the benchmarks first; "
+msgstr "Önce depo kontrollerini çalıştır:"
 
 msgid ""
 " runlevel after\n"
@@ -3736,11 +4553,42 @@ msgstr " şu içinde çalışır "
 msgid " runs on version tags and on manual runs with both "
 msgstr " sürüm etiketlerinde ve her iki "
 
+#, fuzzy
+msgid " runs the first form with the chooser; "
+msgstr " canlı masaüstünde veya seç "
+
+msgid ""
+" say what the\n"
+"network stack can see. See "
+msgstr ""
+
+msgid ""
+" says the repository publishes the current index format. Alpine's own\n"
+"repositories are listed next to it, under their own trust root, so a package "
+"from\n"
+"Alpine is verified by Alpine's key and a package from UFLinux by UFLinux's:"
+msgstr ""
+
+msgid ""
+" says whether the backend is\n"
+"installed and what it can do."
+msgstr ""
+
+msgid ""
+" says which\n"
+"file holds what."
+msgstr ""
+
 msgid " scanners."
 msgstr " tarayıcıyla yapılan manuel çalışmalarda çalışır."
 
 msgid " scans for 30 seconds. Select "
 msgstr " 30 saniye boyunca tarama yapar. Seç "
+
+msgid ""
+" Screen capture needs the recorder\n"
+"package for video. "
+msgstr ""
 
 msgid " secret. Configure\n"
 msgstr " gizli. Yapılandır\n"
@@ -3800,6 +4648,11 @@ msgstr " seri konsol."
 
 msgid " serves a login page and the wasm client on port "
 msgstr " bağlantı sayfasını ve wasm istemcisini port üzerinde sunar "
+
+msgid ""
+" service that Files uses for automounting, so a drive you\n"
+"format there shows up straight away. See\n"
+msgstr ""
 
 msgid ""
 " session — its own compositor, session bus and autostart —\n"
@@ -3875,6 +4728,31 @@ msgstr ""
 "Güç modları mevcut olduğunda yaprak Güç Tasarrufu'nu, ölçekler\n"
 "Dengeli'yi ve hız göstergesi Performans'ı seçer."
 
+msgid " shows free space on every drive in its "
+msgstr ""
+
+#, fuzzy
+msgid " shows the setting, and\n"
+msgstr " seçimi açar. "
+
+#, fuzzy
+msgid " shows what is installed."
+msgstr " paket her zaman yüklenir."
+
+#, fuzzy
+msgid " shows what the session can see."
+msgstr " — oturumun nelerden oluştuğu."
+
+msgid ""
+" shows which accounts are administrators and which are\n"
+"standard. A standard account can do everything except change the system."
+msgstr ""
+
+msgid ""
+" shows which time server the machine\n"
+"uses."
+msgstr ""
+
 msgid ""
 " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\n"
 "are available. The switch in the Wi-Fi tab controls that radio. "
@@ -3897,6 +4775,9 @@ msgstr ""
 " yan römork.\n"
 "Aşağıda adı geçen varlıkları indir "
 
+msgid " skips the startup animation on one boot, and\n"
+msgstr ""
+
 msgid ""
 " slider steps from 50%\n"
 "to 400% in increments of 25 percentage points and includes the display's\n"
@@ -3913,11 +4794,24 @@ msgstr ""
 " yani aynı disk, boot değişkeni olmayan bir makinede başlatılır ve\n"
 "bir giriş için "
 
+msgid ""
+" Some machines have a hardware switch or a function key that\n"
+"turns the radio off in the firmware; the panel says so, and no software "
+"setting\n"
+"overrides it. Otherwise "
+msgstr ""
+
 msgid " stack for printing and scanning"
 msgstr " Baskı ve tarama için istif"
 
 msgid " starts\n"
 msgstr " başlar\n"
+
+#, fuzzy
+msgid ""
+" starts a\n"
+"recording. See "
+msgstr "Kaydı hemen başlat"
 
 msgid ""
 " starts a screen recording directly when Screen is the mode selected here.\n"
@@ -3937,6 +4831,9 @@ msgstr ""
 " Masaüstünü yüklemeksizin kurulumu başlatır. \n"
 " bölgesel biçimlerinizi seçin, klavyeyi test edin ve bir saat dilimi seçin."
 
+msgid " starts the service and then shows what it found. See\n"
+msgstr ""
+
 msgid " step uses the same controls as "
 msgstr " adımı aynı kontrolleri kullanır "
 
@@ -3952,6 +4849,11 @@ msgid ""
 msgstr ""
 " hâlâ initramfs\n"
 "sürücüleri için firmware seçer ve canlı root şunu içerir "
+
+msgid ""
+" stores a partition as an encrypted device\n"
+"and "
+msgstr ""
 
 msgid " subpackages "
 msgstr " alt paketler "
@@ -3974,6 +4876,15 @@ msgstr ""
 " abonelikler. Bilinmeyen alanlar ve 256 KiB'den büyük\n"
 "istekler reddedilir — bu bir proje arayüzüdür, genel bir\n"
 "komut iletimi API'si değildir. "
+
+msgid ""
+" suite offered during installation is a Flatpak suite: it\n"
+"installs Steam and Discord from Flathub. On a machine with an NVIDIA card, "
+"the\n"
+"installer puts the driver in place first, so those applications see the "
+"graphics\n"
+"driver they were meant to run against."
+msgstr ""
 
 msgid " supports both BIOS and UEFI."
 msgstr " hem BIOS hem de UEFI'yi destekler."
@@ -4025,6 +4936,10 @@ msgstr " anahtar aynı anda dört şey yapar: başlatır "
 msgid " tab manages "
 msgstr " sekmesi yönetir "
 
+#, fuzzy
+msgid " tab, choose "
+msgstr ", seç "
+
 msgid ""
 " take\n"
 "precedence over the drop-in and may override the saved boot selection; the "
@@ -4038,6 +4953,17 @@ msgstr ""
 
 msgid " take precedence."
 msgstr " öncelik alır."
+
+msgid " takes "
+msgstr ""
+
+msgid " takes the shot without the flash or the sound. "
+msgstr ""
+
+msgid ""
+" talks to the running session. It changes the same settings\n"
+"the panels do, and it prints what it did."
+msgstr ""
 
 msgid ""
 " tap is a\n"
@@ -4087,6 +5013,12 @@ msgid ""
 msgstr " — Başlangıç menüsünü ve "
 
 msgid ""
+" That happens when a packaged\n"
+"copy and a Flatpak copy are both installed. They are separate programs with\n"
+"separate settings. Remove the one you do not use in "
+msgstr ""
+
+msgid ""
 " that signs\n"
 "those packages, and a build resolves one exact release tag ("
 msgstr ""
@@ -4099,6 +5031,11 @@ msgid ""
 msgstr ""
 " Adreno sürücüsü zaten\n"
 "yerleşik olarak bulunuyor, bu yüzden "
+
+msgid ""
+" The choice is yours and it is\n"
+"remembered for that application:"
+msgstr ""
 
 msgid ""
 " the HDMI output stayed black — which is what prompted giving the\n"
@@ -4125,6 +5062,11 @@ msgstr ""
 " çekirdek, modül\n"
 "bağlantısı güçlendirilmiş-okuma kontrolünden başarısız olduğu için Kbuild'in "
 "kendi optimizasyon seviyesinde kalır "
+
+msgid ""
+" the newest release, or to ship a\n"
+"fix without waiting for the daily run."
+msgstr ""
 
 msgid ""
 " The page says\n"
@@ -4178,8 +5120,16 @@ msgstr ""
 msgid " theme, which ships as its own\n"
 msgstr " kendi başına gönderilen tema\n"
 
+msgid " then tells you in one line whether the new index verifies.\n"
+msgstr ""
+
 msgid " therefore sets\n"
 msgstr " dolayısıyla ayarlar\n"
+
+msgid ""
+" They cost performance on\n"
+"machines whose threat model does not need them, and the choice is yours:\n"
+msgstr ""
 
 msgid " thresholds rather than percentages — "
 msgstr " yüzdeler yerine eşikler — "
@@ -4207,6 +5157,13 @@ msgid ""
 " to\n"
 "request another check. In a live session, use "
 msgstr " başka bir kontrol istemek için. Yaşayan bir oturumda, "
+
+msgid ""
+" to\n"
+"require a username and password at local and Moonlight sign-in. Unlocking a "
+"desktop\n"
+"still shows the current user."
+msgstr ""
 
 msgid ""
 " to\n"
@@ -4246,6 +5203,11 @@ msgstr ""
 
 msgid " to advance and "
 msgstr " ilerlemek ve "
+
+msgid ""
+" to be passed as a module option, and the GPU firmware comes from the\n"
+"ordinary firmware package rather than from the driver."
+msgstr ""
 
 msgid ""
 " to bookmark it. To keep individual files handy,\n"
@@ -4326,6 +5288,15 @@ msgid " to continue without that suite."
 msgstr " o paket olmadan devam etmek için."
 
 msgid ""
+" to create a Standard account or an\n"
+"Administrator. Select another user to reset their password, edit their "
+"display\n"
+"name, change their role or remove their account. Settings asks for "
+"administrator\n"
+"approval when you save protected changes."
+msgstr ""
+
+msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
 "("
 msgstr ""
@@ -4337,6 +5308,11 @@ msgstr " bir cihazı ayırmak veya "
 
 msgid " to edit or select."
 msgstr " düzenlemek veya seçmek."
+
+msgid ""
+" to edit your full name or review your account type.\n"
+"Choose "
+msgstr ""
 
 msgid " to enter a path or URI and "
 msgstr " bir yol veya URI girmek ve "
@@ -4395,6 +5371,9 @@ msgstr ""
 " kurmak için. Desteklenmeyen NVIDIA kartlara sahip sistemler, standart "
 "grafik yığınını kullanır. Sayfa, algılanan kartları ve destek durumlarını "
 "listeler."
+
+msgid " to jump to it."
+msgstr ""
 
 msgid ""
 " to keep the desktop available for five minutes. The same\n"
@@ -4489,6 +5468,13 @@ msgid " to pair a device or receive files."
 msgstr " bir cihaz eşleştirmek veya dosyalar almak için."
 
 msgid ""
+" to preview a wallpaper or select a local\n"
+"PNG, JPEG or WebP picture. When you save with administrator approval, "
+"Settings\n"
+"stores a public copy for local and Moonlight sign-in. Choose "
+msgstr ""
+
+msgid ""
 " to preview Dark and Light with your wallpaper or a solid colour.\n"
 "The managed GTK theme, Pila decorations, and taskbar follow the selected "
 "colour scheme.\n"
@@ -4556,6 +5542,11 @@ msgstr ""
 "disk düzenini kontrol edin ve çalıştırın "
 
 msgid ""
+" to root does not\n"
+"work and a forgotten password cannot lock you out of administration. Instead:"
+msgstr ""
+
+msgid ""
 " to search\n"
 "the index. Press "
 msgstr ""
@@ -4574,6 +5565,22 @@ msgstr " mevcut tabloyu aramak için."
 
 msgid " to see the installed extensions. See\n"
 msgstr " kurulu eklentileri görmek için. Bkz.\n"
+
+msgid ""
+" to see versions a release no longer offers. A quoted phrase searches\n"
+"for that exact wording; the package name itself is matched exactly. Every "
+"filter and\n"
+"search is kept in the address, so a catalog page can be bookmarked or pasted "
+"to\n"
+"someone else and shows them the same list. A package page gives the download "
+"size and\n"
+"the installed size, the build date, licence and maintainer, its "
+"dependencies, what it\n"
+"provides, and every version indexed so far."
+msgstr ""
+
+msgid " to see what it would change without changing it:"
+msgstr ""
 
 msgid ""
 " to see where\n"
@@ -4630,6 +5637,10 @@ msgstr " Masaüstü oturumu öyle başlat "
 msgid " to take a screenshot or start a recording."
 msgstr " ekran görüntüsü almak veya kayıt başlatmak için."
 
+#, fuzzy
+msgid " to the features list in\n"
+msgstr " ve sonucu şurada bul\n"
+
 msgid ""
 " to the path above before upgrading the kernel, or the\n"
 "board will not boot after it."
@@ -4660,6 +5671,12 @@ msgstr ""
 "değiştirme, genel bakış ve kabuk popupları için geçiş kontrol eder."
 
 msgid ""
+" to use a\n"
+"different account. The network button shows wired status and lets you scan,\n"
+"join or disconnect Wi-Fi. Moonlight has no network or power controls."
+msgstr ""
+
+msgid ""
 " to view the system's repositories and Flatpak\n"
 "remotes or add a source. The store puts its own APK entries in\n"
 msgstr ""
@@ -4670,17 +5687,45 @@ msgstr ""
 msgid " turns the stack on."
 msgstr " yığını açar."
 
+msgid " turns them on for the next boot. See\n"
+msgstr ""
+
+msgid " twin."
+msgstr ""
+
 msgid " UFLinux boots with them "
 msgstr " UFLinux onlarla başlatır "
 
 msgid " UFLinux sets up."
 msgstr " — UFlinux'un kurduğu."
 
+msgid ""
+" until you turn it on\n"
+"in Settings. Clients pair with a PIN you read out to them.\n"
+"See "
+msgstr ""
+
+msgid ""
+" until you type that\n"
+"passphrase, and it locks again on unmount or restart. Nothing reads the "
+"contents\n"
+"without the passphrase, which is what makes a lost stick survivable. Keep a\n"
+"copy of the data elsewhere: a forgotten passphrase has no recovery path."
+msgstr ""
+
+msgid " URIs:"
+msgstr ""
+
 msgid " use "
 msgstr " kullan "
 
 msgid " user, and no live session."
 msgstr " kullanıcı ve canlı oturum yok."
+
+msgid ""
+" uses that driver and\n"
+"the entries inside "
+msgstr ""
 
 msgid ""
 " using\n"
@@ -4712,6 +5757,9 @@ msgstr " sürüm öneki"
 
 msgid " wallpaper. See\n"
 msgstr " duvar kağıdı. Bak\n"
+
+msgid " wants\n"
+msgstr ""
 
 msgid ""
 " was selected for\n"
@@ -4779,6 +5827,9 @@ msgstr ""
 " ve UDP-tünel ile ilgili olanları bildiriyor. Yeniden oluşturma "
 "bağımlılıkları geri yükler, böylece hem mkinitfs hem de\n"
 "kurulmuş "
+
+msgid " will stay missing until it is switched on."
+msgstr ""
 
 msgid ""
 " WireGuard tunnels. Import a client configuration\n"
@@ -4942,8 +5993,17 @@ msgstr ""
 "tıklamalar hemen kapatılıyor. Kapatma arama, seçim ve doğrulamaları yeniden "
 "başlatır, ancak katalogu yok etmez."
 
+#, fuzzy
+msgid " writes an "
+msgstr " yazıcılar ve\n"
+
 msgid " you are signed in automatically as "
 msgstr " olarak otomatik oturum açarsınız "
+
+msgid ""
+" your file, so your\n"
+"wording always wins."
+msgstr ""
 
 msgid ""
 "-compressed rather than Zstandard, because that is what this\n"
@@ -4966,6 +6026,18 @@ msgstr ""
 ",\n"
 "ve bunu daha düşük öncelikte etkinleştirir, böylece zram her zaman önce "
 "dolar."
+
+msgid ""
+",\n"
+"because the package manager runs from memory during the upgrade."
+msgstr ""
+
+msgid ""
+",\n"
+"holding the open GPU kernel modules. Installing the kernel package does not "
+"pull it:\n"
+"the driver version is a separate decision, and it is the one\n"
+msgstr ""
 
 msgid ""
 ",\n"
@@ -5012,6 +6084,11 @@ msgstr ""
 
 msgid ""
 ", a\n"
+"couple of audio tracks in "
+msgstr ""
+
+msgid ""
+", a\n"
 "device problem can never leave a release half published."
 msgstr ""
 ", bir\n"
@@ -5047,6 +6124,9 @@ msgstr ""
 "tilingini kapsayan bir GTK4 uygulaması. Görev çubuğu ayrı Ağ, Bluetooth, Ses "
 "ve Güç panelleri sağlar."
 
+msgid ", a read and write speed measurement for that partition."
+msgstr ""
+
 msgid ", a resident GTK4 process written for UFLinux"
 msgstr ", UFLinux için yazılmış yerleşik bir GTK4 süreci"
 
@@ -5058,8 +6138,16 @@ msgstr ""
 "bir işaret dosyasıyla ESP'yi belirleyip ardından yükleyen bağımsız bir GRUB "
 "imajı "
 
+msgid ""
+", add them to\n"
+"the line that starts with "
+msgstr ""
+
 msgid ", adds your account to the "
 msgstr ", hesabını "
+
+msgid ", an administrator can enable\n"
+msgstr ""
 
 msgid ""
 ", an outside click, or a repeated taskbar click dismisses it. The taskbar "
@@ -5087,9 +6175,20 @@ msgid ", and a "
 msgstr ", ve bir "
 
 msgid ""
+", and a machine that needs the unlock before the root\n"
+"filesystem mounts adds "
+msgstr ""
+
+msgid ""
 ", and Banana Pi\n"
 "F3 with "
 msgstr "ve Banana Pi F3 ile "
+
+msgid ""
+", and check the mute\n"
+"key: the microphone mute has its own state and its own light on some "
+"keyboards.\n"
+msgstr ""
 
 msgid ""
 ", and default manual runs build x86_64. Version tags\n"
@@ -5097,6 +6196,15 @@ msgid ""
 msgstr ""
 ", ve varsayılan manuel çalıştırmalar x86_64 oluşturur. Sürüm etiketleri\n"
 "ve ile manuel çalıştırmalar "
+
+msgid ""
+", and it\n"
+"loads ahead of the NVIDIA driver. Its firmware lives under\n"
+msgstr ""
+
+#, fuzzy
+msgid ", and it defaults to\n"
+msgstr "GTK ve GSettings varsayımları"
 
 msgid ", and its packaged configuration is\n"
 msgstr "ve paketlenmiş yapılandırması\n"
@@ -5126,6 +6234,14 @@ msgstr ", ve sabitlenmiş görev çubuğu favorileri "
 
 msgid ", and press "
 msgstr ", ve bas "
+
+msgid ""
+", and press the key the screen offers to boot.\n"
+"Two are worth knowing: "
+msgstr ""
+
+msgid ", and put the publisher's key in "
+msgstr ""
 
 msgid ", and regenerate the BOLT profiles."
 msgstr ", ve BOLT profillerini yeniden oluştur."
@@ -5160,6 +6276,16 @@ msgstr ""
 
 msgid ", and the board vendor's tree for "
 msgstr "ve anakart üreticisinin ağacı için "
+
+msgid ", and the display blanks on the timers in\n"
+msgstr ""
+
+msgid ""
+", and the Flathub and FlatPark\n"
+"Flatpak remotes, and shows one page per application even when several "
+"sources\n"
+"offer it."
+msgstr ""
 
 msgid ""
 ", and the image also provides\n"
@@ -5201,6 +6327,11 @@ msgstr ""
 "ve kaynak ile derleme envanterleri sıkıştırma\n"
 "politikasını ve yama kontrol toplamını kaydeder."
 
+msgid ""
+", and they are what a script or a keyboard shortcut\n"
+"uses."
+msgstr ""
+
 msgid ", and used a "
 msgstr ", ve bir "
 
@@ -5226,12 +6357,13 @@ msgstr ""
 ", çünkü\n"
 "derleme üretir "
 
+#, fuzzy
 msgid ""
 ", because the package is not in\n"
 "the pinned release's main and community repositories and Alpine's 49 scheme "
 "subpackages would be\n"
-"wasted space. GTK and GSettings pick the theme up from packaged drop-ins, "
-"ReGreet from its\n"
+"wasted space. GTK and GSettings pick the theme up from packaged drop-ins. "
+"Pila uses the "
 msgstr ""
 ", çünkü paket sabitlenmiş sürümün main ve community depolarında değil ve "
 "Alpine'in 49 şeması alt paketleri boşa harcanmış alan olurdu. GTK ve "
@@ -5283,6 +6415,12 @@ msgstr ""
 msgid ", choose "
 msgstr ", seç "
 
+#, fuzzy
+msgid ""
+", choose a\n"
+"format and save. See "
+msgstr ", görüntü biçimini seç ve "
+
 msgid ", choose the image format and "
 msgstr ", görüntü biçimini seç ve "
 
@@ -5317,6 +6455,9 @@ msgstr ""
 "kaydedebilir ve tercihlerine göre onu\n"
 "panoya kopyalayabilir."
 
+msgid ", each holding an Alpine "
+msgstr ""
+
 msgid ", each with a "
 msgstr ", her biri bir "
 
@@ -5332,6 +6473,10 @@ msgstr ""
 "Ayarlar, yükleyici ve ilk açılış kurulumu fat LTO'yu etkinleştirir. "
 "Yükleyiciyi\n"
 "bağımsız olarak  ile oluştur "
+
+#, fuzzy
+msgid ", enable "
+msgstr ", PAM destekli olan "
 
 msgid ""
 ", fat LTO,\n"
@@ -5353,6 +6498,9 @@ msgstr ", Alpine paketleri için."
 msgid ", for Flatpak apps."
 msgstr ", Flatpak uygulamaları için."
 
+msgid ", for growing or shrinking a partition into free space."
+msgstr ""
+
 msgid ", from the separate "
 msgstr ", ayrı "
 
@@ -5361,6 +6509,9 @@ msgstr ", imzalı UFLinux deposundan)"
 
 msgid ", GTK4 and libadwaita"
 msgstr ", GTK4 ve libadwaita"
+
+msgid ", in your own folder."
+msgstr ""
 
 msgid ""
 ", launched on demand. Screenshots are saved as WebP\n"
@@ -5388,6 +6539,10 @@ msgid ""
 msgstr ""
 "kendi hesabınızla oturum açın ve sistemi oradan denetleyin. Çalışan bir "
 "yerel ekranı olmayan makinede, "
+
+#, fuzzy
+msgid ", look at "
+msgstr " şuna kök sal "
 
 msgid ""
 ", matching the repository\n"
@@ -5417,8 +6572,22 @@ msgstr ""
 msgid ", no NetworkManager, and no "
 msgstr ", NetworkManager yok ve "
 
+#, fuzzy
+msgid ", no session picker"
+msgstr "Yeniden karşılama, adw-gtk3 koyu, oturum seçici yok"
+
 msgid ", normally under "
 msgstr ", normalde altında "
+
+msgid ""
+", not a new component; memory compression is\n"
+"documented in "
+msgstr ""
+
+msgid ""
+", on a logical volume of its own, so reinstalling\n"
+"the system does not have to touch them."
+msgstr ""
 
 msgid ", OpenRC service, PAM and D-Bus/polkit data"
 msgstr ", OpenRC hizmeti, PAM ve D-Bus/polkit verileri"
@@ -5428,6 +6597,9 @@ msgstr ", veya\n"
 
 msgid ", or "
 msgstr ", veya "
+
+msgid ", or a file of your own under\n"
+msgstr ""
 
 msgid ", or another resolver alongside ConnMan."
 msgstr ", veya ConnMan ile birlikte başka bir çözücü."
@@ -5444,6 +6616,9 @@ msgstr ""
 msgid ", or open the Start menu and choose "
 msgstr "ya da Başlangıç menüsünü açıp "
 
+msgid ", or packaged software with\n"
+msgstr ""
+
 msgid ""
 ", or pair the current tab\n"
 "with the most recently used tab by pressing "
@@ -5453,6 +6628,13 @@ msgstr ""
 
 msgid ", or run "
 msgstr ", veya çalıştır "
+
+msgid ""
+", or the hub the entry came from. Download sizes are shown for packaged\n"
+"software only: the Flatpak hubs do not publish a size, so a Flatpak offer "
+"shows what\n"
+"it can."
+msgstr ""
 
 msgid ", or:"
 msgstr ", veya:"
@@ -5475,6 +6657,15 @@ msgstr ""
 "veya ilk kullanımda oluşturduğu öz imzalı sertifikanın yerine kendi "
 "sertifikanız\n"
 " verilebilir."
+
+msgid ""
+", package by package. The dependency list is treated as\n"
+"a description of advertised features: an application that offers per-process "
+"network\n"
+"usage depends on the tool that measures it, because otherwise the feature is "
+"a blank\n"
+"row rather than a program."
+msgstr ""
 
 msgid ""
 ", Pila chooses the monitor that received the keyboard activation;\n"
@@ -5524,6 +6715,10 @@ msgstr ""
 
 msgid ", runs "
 msgstr ", çalışır "
+
+#, fuzzy
+msgid ", select the drive and read its "
+msgstr "Bir sürücü seçin "
 
 msgid ""
 ", select your access point,\n"
@@ -5601,6 +6796,16 @@ msgstr ""
 "iki lezzet yan yana kurulduğunda tek bir yolda çatışmaz."
 
 msgid ""
+", so a player or\n"
+"a viewer has something to show before you have copied anything over. They "
+"are yours\n"
+"to delete."
+msgstr ""
+
+msgid ", so a program has to ask for them rather than get them by default;\n"
+msgstr ""
+
+msgid ""
 ", so from a serial console you can log in with your account, stop\n"
 "greetd if needed, and run "
 msgstr ""
@@ -5657,6 +6862,11 @@ msgstr ""
 "bu nedenle 3D hızlandırma yok ve masaüstü yazılım işleme üzerinde çalışıyor. "
 "Anakartı seri konsol üzerinden sürmeyi planlayın ("
 
+msgid ""
+", so you\n"
+"can start without the driver when it is the thing that broke."
+msgstr ""
+
 msgid ", so you can find a setting by name instead of hunting for it."
 msgstr ""
 ", böylece ayarda adıyla bulursunuz, peşinden koşmak zorunda kalmazsınız."
@@ -5679,8 +6889,30 @@ msgstr ""
 msgid ", the "
 msgstr ", Türkçe için normal yazı tipini kullan ve işaretleyicileri koru: "
 
+msgid ""
+", the drive's own health report: temperature, reallocated\n"
+"sectors, power-on hours and the drive's own verdict. A failing report is "
+"worth\n"
+"acting on while the machine still boots."
+msgstr ""
+
 msgid ", the IronRDP-based server that ships\n"
 msgstr ", IronRDP tabanlı, dağıtılan sunucu\n"
+
+msgid ""
+", the module that lets a data-centre\n"
+"Tesla or Quadro card use the desktop features its firmware locks. It is "
+"inert until\n"
+"you ask for it: put "
+msgstr ""
+
+msgid ", the partitions inside a volume group. UFLinux installs\n"
+msgstr ""
+
+msgid ""
+", the release you are\n"
+"on ("
+msgstr ""
 
 msgid ""
 ", the signed APKv3 repository for UFLinux apps, system packages and kernels."
@@ -5688,8 +6920,16 @@ msgstr ""
 ", UFLinux uygulamaları, sistem paketleri ve çekirdek için imzalanmış APKv3 "
 "deposu."
 
+msgid ""
+", the System map, the module certificate and, on\n"
+"board targets, a "
+msgstr ""
+
 msgid ", the tool behind "
 msgstr ", arkasındaki araç "
+
+msgid ", the value of "
+msgstr ""
 
 msgid ""
 ", the VideoCore firmware, and the device-tree overlays, all\n"
@@ -5730,6 +6970,9 @@ msgstr ""
 "çünkü abuild bunları uid 1000'e, 640 moduyla bırakır ve bir önbellek "
 "dizinini arşivleyen veya geri yükleyen ana bilgisayar kullanıcısı aksi "
 "takdirde bunları okuyamazdı."
+
+msgid ", together with the package cache."
+msgstr ""
 
 msgid ""
 ", trained on\n"
@@ -5785,6 +7028,11 @@ msgstr ""
 "yükleyin "
 
 msgid ""
+", where a program has a part that needs different privileges or a\n"
+"different set of libraries than its window does."
+msgstr ""
+
+msgid ""
 ", which\n"
 "does need root. "
 msgstr ""
@@ -5798,11 +7046,39 @@ msgstr ""
 ", ki\n"
 "genel "
 
+#, fuzzy
+msgid ""
+", which carries the\n"
+"boot files, and "
+msgstr ", gerçek olanı çalıştırır "
+
+msgid ""
+", which carries the module tree. The\n"
+"kernel package depends on the modules package at exactly its own release, so "
+"install\n"
+"the two together and the dependency keeps them together afterwards. The boot "
+"files\n"
+"are named after the flavour — "
+msgstr ""
+
 msgid ", which invokes "
 msgstr ", ki çağrır "
 
+msgid ""
+", which is why\n"
+"Store asks for your password the first time. To install without any "
+"authentication,\n"
+"change "
+msgstr ""
+
+msgid ", which is why the first Flatpak install asks for your password.\n"
+msgstr ""
+
 msgid ", which needs the "
 msgstr ", ki ihtiyaç duyar "
+
+msgid ", which only recommends the programs above."
+msgstr ""
 
 msgid ""
 ", which only ships in the Arrow\n"
@@ -5857,6 +7133,15 @@ msgstr ""
 "belirttiği; ayrı\n"
 
 msgid ""
+", which write a saved copy of a\n"
+"whole drive to a device, or save a device to a file."
+msgstr ""
+
+#, fuzzy
+msgid ", whichever scope you choose."
+msgstr " canlı masaüstünde veya seç "
+
+msgid ""
 ", whose firmware reads an uncompressed or gzip\n"
 "initramfs. See "
 msgstr ""
@@ -5884,6 +7169,15 @@ msgstr ""
 msgid ", with\n"
 msgstr ", ile\n"
 
+#, fuzzy
+msgid ", with "
+msgstr " ile "
+
+msgid ""
+", with a choice of file system and an\n"
+"optional name. Formatting erases what is on it, so check the drive first."
+msgstr ""
+
 msgid ", with its modules in "
 msgstr ", modülleriyle "
 
@@ -5897,8 +7191,15 @@ msgstr ""
 msgid ", writing below\n"
 msgstr ", aşağıda yazıyor\n"
 
+msgid "; a source that is switched off in "
+msgstr ""
+
 msgid "; each has its own "
 msgstr "; her birinin kendine ait "
+
+#, fuzzy
+msgid "; for the network,\n"
+msgstr "Ağları tara"
 
 msgid ""
 "; hardware encoding requires a supported GPU and driver. The desktop "
@@ -5920,6 +7221,11 @@ msgid ""
 msgstr ""
 "; service\n"
 "bağımlılıkları hâlâ sıralamayı belirler. Ayarla "
+
+msgid ""
+"; the layout you choose there is the one the greeter\n"
+"uses."
+msgstr ""
 
 msgid ""
 "; the packaged schema override is what keeps the theme, icons, cursor and\n"
@@ -5986,6 +7292,10 @@ msgstr ""
 "yalnızca çekirdeği kirletir. Bu, katılık karşılığında bir\n"
 "sürücüyü kendiniz derleme yeteneği için kasıtlı olarak yapılan bir takasır."
 
+#, fuzzy
+msgid ": a system whose "
+msgstr "Yüklü sistem şunu ayarlar: "
+
 msgid ""
 ": Alpine annotations can contain non-SPDX strings or omit\n"
 "boolean operators, and the inventory does not guess how to reinterpret them."
@@ -6022,12 +7332,27 @@ msgstr ""
 "disk, sıkıştırmadan önce yeniden okunur ve geometri, tanımlayıcılar, "
 "önyükleme dosyaları ile initramfs sıkıştırması açısından kontrol edilir."
 
+msgid ": log out to end it. See "
+msgstr ""
+
+msgid ""
+": most recipes build with Clang and link-time optimisation,\n"
+"and the busiest ones use profile-guided optimisation on the native "
+"architectures,\n"
+"where the training run can be measured rather than emulated."
+msgstr ""
+
 msgid ""
 ": Papirus and\n"
 "GNOME's "
 msgstr ""
 ": Papirus ve\n"
 "GNOME'nin "
+
+msgid ""
+": reallocated or\n"
+"pending sectors and a failing verdict mean the drive, not the software.\n"
+msgstr ""
 
 msgid ""
 ": screenshot format and\n"
@@ -6062,6 +7387,13 @@ msgstr ""
 ", sabitlenmiş sürümün main ve community depolarında değildir ve Alpine'in 49 "
 "şeması\n"
 "alt paketleri boşa harcanmış alan olurdu. Variant kendi başına gönderilir "
+
+msgid ""
+": the upstream source, pinned to one commit or release, with its\n"
+"checksum. A pin is a commit, not a branch, so a rebuild months later "
+"produces the\n"
+"same binary."
+msgstr ""
 
 msgid ""
 ": those APKs are built, signed and published so device disk images can\n"
@@ -6266,6 +7598,12 @@ msgid ""
 msgstr ". İki boş alan rakamı "
 
 msgid ""
+".\n"
+"Those applications land in your own folder and only you can see or update "
+"them."
+msgstr ""
+
+msgid ""
 ". A\n"
 "live image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The "
 "PowerPC\n"
@@ -6278,11 +7616,45 @@ msgstr ""
 "görüntüleri sıkıştırılmış swap'ı etkinleştirir. Bkz.\n"
 
 msgid ""
+". A drive that appears there but will not mount\n"
+"usually has a file system the machine does not know."
+msgstr ""
+
+msgid ""
+". A package that cannot\n"
+"build on an emulated architecture says so here rather than failing the "
+"release."
+msgstr ""
+
+msgid ""
 ". A regular installation creates the account during\n"
 "installation and goes straight to sign-in on the next boot."
 msgstr ""
 ". Normal bir kurulum, hesabı \n"
 "kurulum sırasında oluşturur ve bir sonraki başlatmada doğrudan oturuma geçer."
+
+msgid ""
+". A remote session is not locked by that key, because ending\n"
+"the session is the way to leave it. See\n"
+msgstr ""
+
+msgid ""
+". A software path means the driver was not usable; the graphics driver is "
+"then the thing to look at."
+msgstr ""
+
+msgid ""
+". A UFLinux desktop is\n"
+"configured to open that with UFLinux Software, so the link opens the "
+"application's own\n"
+"page in the Store on your machine, and the install runs there with your "
+"source and\n"
+"scope choices. It is a handoff rather than a download: on a machine without "
+"the\n"
+"Store, or an operating system that is not UFLinux, the link has nothing to "
+"hand the\n"
+"application to and nothing happens."
+msgstr ""
 
 msgid ""
 ". Adding a board is a\n"
@@ -6411,6 +7783,11 @@ msgstr ""
 "build karşılaştırmaları, imzalanmamış\n"
 "APK kontrolünü ve veri yüklerini kapsar; bayt düzeyinde birebir aynı tüm "
 "ISO'ları veya imzalama akışlarını değil."
+
+msgid ""
+". If that works, the driver is the place to\n"
+"look; "
+msgstr ""
 
 msgid ""
 ". Images also ship an SPDX inventory of what is\n"
@@ -6547,8 +7924,18 @@ msgstr ""
 "tmpfs köküne paketlenir. Canlı görüntü testleri dört mimaride de 8 GiB RAM "
 "kullanır. PowerPC görüntüsü varsayılan olarak Adwaita simgelerine sahiptir."
 
+msgid ""
+". Local and Moonlight sign-in then\n"
+"ask for a username and password. "
+msgstr ""
+
 msgid ". Mount the boot filesystem at "
 msgstr ". Önyükleme dosya sistemini şu konuma bağlayın "
+
+msgid ""
+". Move that folder\n"
+"away and log in again for a fresh session;\n"
+msgstr ""
 
 msgid ""
 ". No\n"
@@ -6583,6 +7970,10 @@ msgstr ""
 msgid ". Old repository addresses have no redirects."
 msgstr "Eski depo adreslerinin yönlendirmesi yoktur."
 
+#, fuzzy
+msgid ". Old repository addresses have no redirects.\n"
+msgstr "Eski depo adreslerinin yönlendirmesi yoktur."
+
 msgid ". On a serial console, use\n"
 msgstr ". Seri konsolda, kullan\n"
 
@@ -6595,6 +7986,10 @@ msgstr ""
 
 msgid ". On device images, create your account on first boot."
 msgstr ". Cihaz görüntülerinde, ilk açılışta hesabınızı oluşturun."
+
+#, fuzzy
+msgid ". On the "
+msgstr " üzerinde "
 
 msgid ". On the desktop, pick "
 msgstr ". Masaüstünde, seçin "
@@ -6645,6 +8040,11 @@ msgstr ""
 "seçin."
 
 msgid ""
+". Reallocated or pending sectors mean the drive is\n"
+"failing, not the software."
+msgstr ""
+
+msgid ""
 ". Record immutable commits and actual archive hashes — avoid\n"
 "moving branches and tags as build inputs."
 msgstr ""
@@ -6680,6 +8080,10 @@ msgid ""
 msgstr ""
 ". Parça işlemleri ve önbellek dizinleri, \n"
 "eşzamanlı derlemeler için ayrı kalmalıdır. Parçalar yalnızca "
+
+#, fuzzy
+msgid ". Signing in runs "
+msgstr "Oturum açma"
 
 msgid ""
 ". Some actions in\n"
@@ -6755,8 +8159,18 @@ msgstr ""
 msgid ". The configuration is generated by\n"
 msgstr ". Yapılandırma şu tarafından oluşturulur:\n"
 
+msgid ""
+". The desktop itself is not part of the application set: the\n"
+"session needs "
+msgstr ""
+
 msgid ". The everyday commands:"
 msgstr ". Günlük komutlar:"
+
+msgid ""
+". The first list has to be assembled from the enabled sources before it can "
+"be searched."
+msgstr ""
 
 msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, "
@@ -6765,6 +8179,12 @@ msgid ""
 msgstr ""
 "Biçimlendiriciler dosya sistemi UUID'i de kök bölüm GUID'sine ayarlar ve\n"
 "Alpine'in initramfs'i root'u BusyBox'a aktarır "
+
+#, fuzzy
+msgid ". The four panels are "
+msgstr ""
+".\n"
+"Varsayılanlar "
 
 msgid ""
 ". The full matrix\n"
@@ -6955,11 +8375,25 @@ msgid ". This one switch does four things:"
 msgstr ". Bu tek anahtar dört iş yapar:"
 
 msgid ""
+". This page\n"
+"is the reference for where those packages come from and how the machine "
+"trusts\n"
+"them. For the everyday tasks, see\n"
+msgstr ""
+
+msgid ""
 ". UFlinux is already installed.\n"
 "You can complete setup without internet access."
 msgstr ""
 ". UFlinux zaten yüklü.\n"
 "İnternet bağlantısı olmadan kurulumu tamamlayabilirsiniz."
+
+msgid ""
+". UFLinux supplies the translations\n"
+"for its own tools and for the launchers whose upstream ships none, so the "
+"menu\n"
+"reads in one language rather than a mixture."
+msgstr ""
 
 msgid ""
 ". Uncommenting a value\n"
@@ -6972,6 +8406,17 @@ msgstr ""
 
 msgid ". Use "
 msgstr ". Kullan "
+
+#, fuzzy
+msgid ""
+". What the\n"
+"entries are for is in "
+msgstr "initramfs'in neler taşıdığı"
+
+msgid ""
+". Wi-Fi and networking behave the same way from the\n"
+"network panel."
+msgstr ""
 
 msgid ". You can also install from a fresh image."
 msgstr ". Yeni bir disk görüntüsünden de kurulum yapabilirsiniz."
@@ -6996,6 +8441,10 @@ msgid ""
 msgstr ""
 "Buradaki \"Destekleniyor\", hedefin normal derlemenin bir parçası olduğu ve "
 "sürüm matrisinde deneysel olarak işaretlenmediği anlamına gelir. Şunu yapar "
+
+#, fuzzy
+msgid "(standard kernel)"
+msgstr "Zstandard seviye 12"
 
 msgid ""
 ")\n"
@@ -7031,6 +8480,11 @@ msgstr ""
 
 msgid ") and type "
 msgstr ") ekleyin ve "
+
+msgid ""
+") and type your own\n"
+"password. Your account was added to the "
+msgstr ""
 
 msgid ") had "
 msgstr ") vardı "
@@ -7077,6 +8531,10 @@ msgstr ""
 "ucuzdur ve bu, gönderilen modüllerin çekirdeği bozmak yerine gerçek bir "
 "imzalayıcı taşıdığı anlamına gelir. Eşleşen sertifika her çekirdek paketinde "
 "şu adreste gelir "
+
+#, fuzzy
+msgid "), and a "
+msgstr ", ve bir "
 
 msgid ""
 "), and caps the writeback backlog\n"
@@ -7279,6 +8737,24 @@ msgstr "942,00 MiB"
 msgid "945.00 MiB"
 msgstr "945,00 MiB"
 
+msgid "a"
+msgstr ""
+
+msgid "A "
+msgstr ""
+
+#, fuzzy
+msgid "A built package is published to the "
+msgstr ""
+"\n"
+"paket ve şu yerde etkinleştirilmiştir: "
+
+msgid "A change to a display undid itself."
+msgstr ""
+
+msgid "A checklist for proposing one"
+msgstr ""
+
 msgid ""
 "a claim that overstates what upstream actually claims — the project is "
 "careful about hedging,\n"
@@ -7289,6 +8765,10 @@ msgstr ""
 "konusunda dikkatli,\n"
 " ve upstream \"oluşturuldu ama hiç başlatılmadı\" derken \"destekleniyor\" "
 "yazan bir sayfa bir hata;"
+
+#, fuzzy
+msgid "A command line in the desktop; "
+msgstr "Masaüstünü kaydet"
 
 msgid ""
 "A controlled ConnMan D-Bus fixture for credentials, cancellation, network "
@@ -7312,8 +8792,40 @@ msgstr ""
 "erişimi, root ayrıcalıkları ve en az 10 GiB boş alan sunan tek kullanımlık "
 "bir Linux ana bilgisayarı — birkaç derleme saklarsanız daha fazlası."
 
+msgid "A drive can say more than one thing about itself:"
+msgstr ""
+
 msgid "A few UFLinux commands are handy on their own:"
 msgstr "Bazı UFlinux komutları tek başına da yararlıdır:"
+
+#, fuzzy
+msgid "A file in "
+msgstr " dosya:"
+
+msgid ""
+"A Flatpak can be installed for everyone on the machine or for you alone. "
+"The\n"
+"choice is "
+msgstr ""
+
+msgid ""
+"A Flatpak from a catalogue that is not the project's own repository is not "
+"built\n"
+"or signed by UFLinux. Store says which catalogue an entry came from."
+msgstr ""
+
+msgid ""
+"A Flatpak is larger, because it brings its own runtimes, and updates on its "
+"own\n"
+"schedule. It is often the only way to get an application that no repository\n"
+"packages."
+msgstr ""
+
+msgid "A FlatPark entry has no description or screenshots."
+msgstr ""
+
+msgid "A flavour is published as two packages: "
+msgstr ""
 
 msgid ""
 "A freshly installed or updated machine normally shows the login screen on "
@@ -7326,6 +8838,16 @@ msgstr ""
 "kendisi gösterir. Grafik donanımını ya da sürücüleri değiştirdiyseniz ve "
 "ekran boş kalıyor ya da temel görünüme düşüyorsa, "
 
+msgid "A group of notification banners above the taskbar clock"
+msgstr ""
+
+msgid "A keyboard layout that is wrong at the sign-in screen is set in\n"
+msgstr ""
+
+msgid ""
+"A line in the Store's alias file, so the application is findable by name."
+msgstr ""
+
 msgid "A lock means the suite needs a connection to download."
 msgstr ""
 "Kilit, paketin indirilmek için bir bağlantıya ihtiyaç duyduğu anlamına gelir."
@@ -7337,14 +8859,44 @@ msgstr ""
 "Bir lockfile değişikliği\n"
 "yeni bir çalışma dizini gerektirir"
 
+msgid "A maintainer bumps by hand to pin something "
+msgstr ""
+
 msgid "a missing step or wrong flag in a procedure;"
 msgstr "bir prosedürde eksik bir adım veya yanlış bir bayrak;"
+
+#, fuzzy
+msgid "A name in "
+msgstr " isimler "
+
+msgid "A network will not join."
+msgstr ""
+
+msgid "A new account starts with the usual "
+msgstr ""
 
 msgid "a new regular user with password-authenticated "
 msgstr "parola ile kimlik doğrulaması yapan yeni normal kullanıcı "
 
 msgid "A notification fades away on its own, but it is not gone. Open the "
 msgstr "Bildirim kendiliğinden solar ama kaybolmuş olmaz. "
+
+msgid ""
+"A package that installs a binary is not yet an application a person can "
+"find. Four\n"
+"files decide what a user sees:"
+msgstr ""
+
+msgid ""
+"A publication is checked before it goes out: the core packages must be "
+"present for\n"
+"every architecture, the applications UFLinux ships must all be there, the "
+"NVIDIA\n"
+"package must exist on "
+msgstr ""
+
+msgid "A remote session is not locked by "
+msgstr ""
 
 msgid ""
 "A repository that is down, unplugged or behind a captive portal is a fact "
@@ -7394,8 +8946,44 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Küçük bir sistem. Fikirleriniz için yer."
 
+msgid "A smaller catalogue maintained by the Flatpak community itself."
+msgstr ""
+
+msgid "A submenu with the entries below. Press "
+msgstr ""
+
+msgid ""
+"A UFLinux desktop arrives with a small set of applications that covers "
+"everyday\n"
+"work, plus the UFLinux tools that run the desktop itself. They are installed "
+"as\n"
+"separate packages, so removing one never pulls the desktop away and adding\n"
+"another never replaces what is already there."
+msgstr ""
+
+msgid ""
+"A UFLinux terminal has the ordinary Alpine and POSIX tools in it, plus one "
+"group\n"
+"of programs that carry the "
+msgstr ""
+
+msgid "A USB stick, memory card or phone shows up in the sidebar of "
+msgstr ""
+
+msgid ""
+"A useful report says: what you expected, what happened instead, the output "
+"of\n"
+msgstr ""
+
 msgid "A Wayland desktop"
 msgstr "Bir Wayland masaüstü"
+
+msgid "A window is placed badly and stays that way."
+msgstr ""
+
+#, fuzzy
+msgid "A year, unchanged."
+msgstr " ayarlar değişmemiştir."
 
 msgid "aarch64"
 msgstr "aarch64"
@@ -7440,6 +9028,12 @@ msgstr ""
 "siz tıklayınca başarısız olmak yerine soluk gösterilir. Fiziksel güç "
 "düğmesinin davranışı ayrı bir ayardır: "
 
+msgid "Add a line to "
+msgstr ""
+
+msgid "Add a mail account to start reading and writing your email."
+msgstr ""
+
 msgid ""
 "Add any of these to the kernel command line to disable the splash and keep "
 "normal boot\n"
@@ -7465,11 +9059,23 @@ msgstr ""
 " gir. Moonlight Qt komut satırı\n"
 " için, seç "
 
+#, fuzzy
+msgid "Add User"
+msgstr "Ekle "
+
 msgid "Add-ons and themes"
 msgstr "Eklentiler ve temalar"
 
 msgid "Adding a printer"
 msgstr "Yazıcı ekleme"
+
+#, fuzzy
+msgid "Adding an application"
+msgstr " uygulaması,"
+
+#, fuzzy
+msgid "Adding another source"
+msgstr "Sabitlenmiş bir kaynağı güncelleme"
 
 msgid "Additional requirements"
 msgstr "Ek gereksinimler"
@@ -7483,8 +9089,16 @@ msgstr "Ses ve gücü ayarla"
 msgid "Administration goes through a named user with "
 msgstr "Yönetim, isimli bir kullanıcı aracılığıyla gerçekleşir "
 
+#, fuzzy
+msgid "Administrator password."
+msgstr " şifre olmadan."
+
 msgid "Adopting a fork"
 msgstr "Bir fork benimsemek"
+
+#, fuzzy
+msgid "Advanced options"
+msgstr "Daha fazla seçenek"
 
 msgid "Adwaita"
 msgstr "Adwaita"
@@ -7544,6 +9158,9 @@ msgstr "Her iki dosya sistemi de bağlandıktan sonra, OpenRC hizmeti "
 msgid "After upgrading, review "
 msgstr "Yükseltmeden sonra gözden geçir "
 
+msgid "Algorithm"
+msgstr ""
+
 msgid "All"
 msgstr "Tümü"
 
@@ -7555,6 +9172,12 @@ msgstr "Tüm Uygulamalar"
 
 msgid "All desktops"
 msgstr "Tüm masaüstleri"
+
+msgid "All users"
+msgstr ""
+
+msgid "All users or only you"
+msgstr ""
 
 msgid "Alpine"
 msgstr "Alpine"
@@ -7601,6 +9224,39 @@ msgstr "Alt+Up"
 msgid "Amberol"
 msgstr "Amberol"
 
+msgid "An application appears twice in the Start menu."
+msgstr ""
+
+msgid "An application is not in the list at all."
+msgstr ""
+
+msgid "An application reaches a UFLinux desktop by one of two routes. It is "
+msgstr ""
+
+msgid ""
+"An application that no repository packages can still be installed, because "
+"Flathub and\n"
+"FlatPark are configured on every desktop. That route costs the vendor one "
+"upload and\n"
+"no recipe, and the application arrives with its own libraries, which is also "
+"its\n"
+"drawback: it is larger, it updates on its own schedule, and it is not built "
+"or signed\n"
+"by the project. Where an application matters to the desktop itself — the "
+"file manager,\n"
+"the Store, the browser — it is packaged. Where it is a game or a vendor's "
+"own tool,\n"
+"Flatpak is usually the better deal for everyone.\n"
+msgstr ""
+
+msgid ""
+"An application's own settings and cache always go to your home folder, "
+"under\n"
+msgstr ""
+
+msgid "An AppStream "
+msgstr ""
+
 msgid ""
 "An architecture name does not guarantee an ISO can boot every board using "
 "that CPU.\n"
@@ -7644,6 +9300,9 @@ msgstr ""
 msgid "An installation from an earlier release has an "
 msgstr "Daha önceki bir sürümden yapılan kurulumun bir "
 
+msgid "an installed Flatpak application's own settings and data"
+msgstr ""
+
 msgid ""
 "An installed machine lists no boot menu. It goes from the firmware straight "
 "to the startup\n"
@@ -7669,6 +9328,14 @@ msgstr "Kurulu bir sistem geliştirilir ve kabul edilir "
 msgid "An unpacked package gets no triggers and "
 msgstr "Paket açılmadığında tetikleyici alınmaz ve "
 
+msgid ""
+"An update never silently replaces a file you edited. It writes the packaged\n"
+"version beside it with an "
+msgstr ""
+
+msgid "An update stopped halfway."
+msgstr ""
+
 msgid "and every installed musl split package in one transaction"
 msgstr "ve tek bir işlemdeki her kurulu musl bölünmüş paketi"
 
@@ -7693,6 +9360,12 @@ msgstr ""
 "sessizce sistemin kurulduğu deposun önüne koymaz."
 
 msgid ""
+"Anything you had to patch is a patch with a comment, and a link to the "
+"upstream\n"
+"issue where it was sent."
+msgstr ""
+
+msgid ""
 "Anything you install can notify you. Out of the box you will most often see "
 "them from\n"
 msgstr ""
@@ -7708,8 +9381,25 @@ msgstr "Görünüm ve temalar"
 msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
 msgstr "Karanlık seçiliyken ve Karanlık Ivy duvar kağıdıyla görünüm ayarları"
 
+#, fuzzy
+msgid "Application"
+msgstr "Uygulamalar"
+
+msgid ""
+"Application names, descriptions and search keywords are translated for the "
+"whole\n"
+"preinstalled set and shown in the display language you chose in\n"
+msgstr ""
+
+#, fuzzy
+msgid "applications"
+msgstr "Uygulamalar"
+
 msgid "Applications"
 msgstr "Uygulamalar"
+
+msgid "Applications and their data live under "
+msgstr ""
 
 msgid "Apply"
 msgstr "Uygula"
@@ -7723,6 +9413,9 @@ msgstr "Değiştiren bir yapılandırmanın uygulanması "
 
 msgid "Apps"
 msgstr "Uygulamalar"
+
+msgid "Apps post notifications as banners in the corner of the screen."
+msgstr ""
 
 msgid "Architecture"
 msgstr "Mimari"
@@ -7739,8 +9432,15 @@ msgstr ""
 msgid "Architectures and boot"
 msgstr "Mimariler ve önyükleme"
 
+#, fuzzy
+msgid "Archive Manager"
+msgstr "Dosya yöneticisi"
+
 msgid "Area"
 msgstr "Alan"
+
+msgid "Arithmetic, units and programming modes"
+msgstr ""
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr "Arrow Dragon Q6A ve benzerleri"
@@ -7759,6 +9459,12 @@ msgstr "Sanat eseri ve lisanslar"
 
 msgid "Artwork and licenses"
 msgstr "Tasarım çalışmaları ve lisanslar"
+
+msgid "Ask for a fresh list of networks."
+msgstr ""
+
+msgid "Asking for help"
+msgstr ""
 
 msgid "Aspect"
 msgstr "Yön"
@@ -7787,6 +9493,10 @@ msgstr "Ses ve parlaklık"
 
 msgid "Audio controls speak the PulseAudio client protocol to "
 msgstr "Ses kontrolleri, PulseAudio istemci protokolünü "
+
+#, fuzzy
+msgid "Authentication"
+msgstr "Dokümantasyon"
 
 msgid "Authorized helper, its D-Bus service and polkit rules"
 msgstr "Yetkili yardımcıya, onun D-Bus hizmetine ve polkit kurallarına söyler"
@@ -7834,6 +9544,19 @@ msgid "BBRv3 as the default congestion control"
 msgstr "Varsayılan tıkanıklık kontrolü olarak BBRv3"
 
 msgid ""
+"Because a package file is named after its checksum, a new version can never\n"
+"overwrite a file a machine already has, and a partially downloaded package "
+"cannot\n"
+"look like a complete one. Each publication is a directory of its own and "
+"the\n"
+"server switches to it atomically; the current generation and the two before "
+"it\n"
+"stay available, so a machine that is mid-download during a publication "
+"finishes\n"
+"against the copy it started from."
+msgstr ""
+
+msgid ""
 "Before release, review PSS, idle CPU, mapped-frame latency, binary and ISO "
 "size, and physical\n"
 "hardware coverage separately. The x86_64 BIOS job exercises simulated Wi-Fi "
@@ -7867,6 +9590,13 @@ msgstr "Dağıtımı değiştirmeden önce"
 msgid "Before your first upgrade"
 msgstr "İlk yükseltmesinden önce"
 
+msgid "below"
+msgstr ""
+
+#, fuzzy
+msgid "Benchmark"
+msgstr "Benchmark Çalıştır"
+
 msgid ""
 "Beside the Start button, application buttons come from the pinned favourites "
 "in\n"
@@ -7887,6 +9617,10 @@ msgstr "BIOS (yalnızca PC imajları)"
 
 msgid "BIOS and UEFI"
 msgstr "BIOS ve UEFI"
+
+#, fuzzy
+msgid "BitTorrent Client"
+msgstr " BitTorrent istemcisi"
 
 msgid "Bluetooth"
 msgstr "Bluetooth"
@@ -7943,6 +9677,9 @@ msgid "Boot an ISO that matches your architecture and firmware. Prebuilt\n"
 msgstr ""
 "Mimarin ve firmware'inle eşleşen bir ISO'yu başlat. Önceden oluşturulmuş\n"
 
+msgid "Boot Console only"
+msgstr ""
+
 msgid "Boot files"
 msgstr "Önyükleme dosyaları"
 
@@ -7978,11 +9715,33 @@ msgstr "Önyükleme imajı sıkıştırması"
 msgid "Booting"
 msgstr "Önyükleme"
 
+msgid "Booting and recovery"
+msgstr ""
+
+msgid ""
+"Boots with every kernel message on screen and no animation, so you can read "
+"what happened."
+msgstr ""
+
 msgid "both "
 msgstr "her ikisi "
 
+msgid ""
+"Both appear in the Start menu once an image file is selected in Files, and "
+"both\n"
+"ask which drive to write to before they touch anything."
+msgstr ""
+
 msgid "Both images ship "
 msgstr "Her iki imaj da paketlenir "
+
+msgid ""
+"Both sites are generated from the published repository rather than written "
+"by hand,\n"
+"which is why they agree with the machine: what is in the feed is on the "
+"sites, and\n"
+"what is not in the feed is not."
+msgstr ""
 
 msgid "Both XFS volumes automatically expand to share the card."
 msgstr "Her iki XFS hacmi de kartı paylaşmak için otomatik olarak genişler."
@@ -8045,6 +9804,9 @@ msgstr "Tüm mimarileri oluştur ve test et"
 msgid "Build device images"
 msgstr "Cihaz görüntüleri oluştur"
 
+msgid "Build the catalogue now"
+msgstr ""
+
 msgid "Build-signed APKs and their public key"
 msgstr "İmzalı APK'lar ve bunların genel anahtarını oluştur"
 
@@ -8060,6 +9822,9 @@ msgstr "Pila oluşturma"
 msgid "Built from"
 msgstr "Şundan oluşturuldu"
 
+msgid "By default a Flatpak is installed "
+msgstr ""
+
 msgid "byte"
 msgstr "bayt"
 
@@ -8068,6 +9833,23 @@ msgstr "bayt-bayt yeniden üretilebilirlik iddia edilmez"
 
 msgid "Byte-identical whole-ISO rebuild"
 msgstr "Bayt düzeyinde özdeş tüm ISO yeniden oluşturma"
+
+#, fuzzy
+msgid "Calculator"
+msgstr "Hesap Makinesi (GNOME)"
+
+#, fuzzy
+msgid "Calendar"
+msgstr "Standart"
+
+msgid "Camera"
+msgstr ""
+
+msgid "Can I install software the Store does not list?"
+msgstr ""
+
+msgid "Can I see the boot menu again?"
+msgstr ""
 
 msgid "Can I use my own panel configuration?"
 msgstr "Kendi panel yapılandırmamı kullanabilir miyim?"
@@ -8078,6 +9860,16 @@ msgstr "İptal"
 msgid "cannot be upgraded with "
 msgstr "şeyle yükseltilemez "
 
+msgid "Capture folder, format and recording settings."
+msgstr ""
+
+#, fuzzy
+msgid "Capturing the screen"
+msgstr "Ekranı kilitleme"
+
+msgid "Catalogue"
+msgstr ""
+
 msgid "CC BY-SA 3.0"
 msgstr "CC BY-SA 3.0"
 
@@ -8087,8 +9879,21 @@ msgstr "CC0"
 msgid "Celluloid"
 msgstr "Celluloid"
 
+msgid "Certificate Viewer"
+msgstr ""
+
+#, fuzzy
+msgid "Change Password"
+msgstr " parolanızı yazın:"
+
 msgid "Change repositories or roll back on the command line"
 msgstr "Depoları komut satırından değiştirin ya da paketi geri alın"
+
+#, fuzzy
+msgid "Change the display language, region and keyboard layout here."
+msgstr ""
+" gösterim dilini,\n"
+"bölgesel biçimleri veya klavye düzenini değiştirmek için."
 
 msgid "Change the search control and file options in "
 msgstr "Aramanın kontrolünü ve dosya seçeneklerini değiştir "
@@ -8096,14 +9901,31 @@ msgstr "Aramanın kontrolünü ve dosya seçeneklerini değiştir "
 msgid "Changes are written to "
 msgstr "Değişiklikler şuna yazılır "
 
+msgid ""
+"Changing power, network, time, users, printing, Bluetooth or the NVIDIA "
+"driver"
+msgstr ""
+
 msgid "Changing the choice"
 msgstr "Seçimi değiştirme"
 
 msgid "Changing the theme"
 msgstr "Temayı değiştirme"
 
+#, fuzzy
+msgid "Characters"
+msgstr "Karakterler (GNOME)"
+
 msgid "Check again"
 msgstr "Tekrar Kontrol Et"
+
+msgid ""
+"Check drive health, format a stick, open an encrypted drive and write a disk "
+"image from the UFLinux desktop."
+msgstr ""
+
+msgid "Check for updates"
+msgstr ""
 
 msgid "Check GTK and compositor window buttons against the "
 msgstr "GTK ve kompozitör pencere düğmelerini şeyle karşılaştır "
@@ -8173,6 +9995,9 @@ msgstr ""
 "Hangi görev çubuğu denetimlerinin gösterileceğini ve sanal masaüstlerinin "
 "nasıl yönetileceğini seçin."
 
+msgid "Choose your account and enter your password to sign in."
+msgstr ""
+
 msgid ""
 "Choose your language and keyboard, then install UFlinux or try the desktop."
 msgstr ""
@@ -8180,6 +10005,10 @@ msgstr ""
 
 msgid "Choose your time zone using the map or search for a nearby city."
 msgstr "Haritayı kullanarak saat dilimini seç veya yakındaki bir şehir ara."
+
+#, fuzzy
+msgid "Choosing where an app comes from"
+msgstr "Her varlığın nereden geldiği"
 
 msgid "CI and publishing"
 msgstr "CI ve yayımlama"
@@ -8193,6 +10022,9 @@ msgstr ""
 
 msgid "Clamp"
 msgstr "Sınırla"
+
+msgid "Clean up network shares left behind by a dead connection."
+msgstr ""
 
 msgid "clear them all at once,"
 msgstr "hepsini tek seferde temizleyin,"
@@ -8275,6 +10107,10 @@ msgstr "Renkler"
 # Matched against installed GNOME translation catalogs.
 msgid "Command"
 msgstr "Komut"
+
+#, fuzzy
+msgid "Command line reference"
+msgstr "Komut satırı yükleyicisi"
 
 msgid "Command-line installer"
 msgstr "Komut satırı yükleyicisi"
@@ -8379,6 +10215,9 @@ msgstr "Sunucuya Bağlan"
 msgid "Connect to Wi-Fi or Bluetooth"
 msgstr "Wi-Fi veya Bluetooth'ye bağlan"
 
+msgid "Connected, but nothing loads."
+msgstr ""
+
 msgid "ConnMan"
 msgstr "ConnMan"
 
@@ -8431,6 +10270,9 @@ msgstr ""
 msgid "ConnMan's SNTP client only"
 msgstr "Yalnızca ConnMan'ın SNTP istemcisi"
 
+msgid "Console only"
+msgstr ""
+
 msgid "Contents"
 msgstr "İçerik"
 
@@ -8449,6 +10291,10 @@ msgstr "Katkıda Bulunan olarak bildirdiğinde devam edin"
 msgid "Control a running MPRIS-compatible player"
 msgstr "Çalışan MPRIS uyumlu bir oynatıcıyı kontrol edin"
 
+#, fuzzy
+msgid "Controlling the desktop"
+msgstr "Yerleşik süreci kontrol etmek"
+
 msgid "Controlling the resident process"
 msgstr "Yerleşik süreci kontrol etmek"
 
@@ -8461,6 +10307,9 @@ msgstr ""
 "duraklatmak, devam ettirmek veya iptal etmek için başlıkta yer alan ilerleme "
 "göstergesini aç."
 
+msgid "Copy symbols and emoji"
+msgstr ""
+
 msgid "Covers the ISOs"
 msgstr "ISO'ları kapsar"
 
@@ -8470,8 +10319,15 @@ msgstr "CPU sınıfı"
 msgid "CPU vulnerability workarounds"
 msgstr "CPU güvenlik açığı çözümleri"
 
+#, fuzzy
+msgid "CPU vulnerability workarounds are off by default."
+msgstr "CPU güvenlik açığı çözümleri"
+
 msgid "Create Desktop Shortcut"
 msgstr "Masaüstü Kısayolu Oluştur"
+
+msgid "Create Disk Image"
+msgstr ""
 
 msgid "Create your account"
 msgstr "Hesabınızı oluşturun"
@@ -8582,6 +10438,14 @@ msgstr ""
 "Garrett LeSage tarafından Dark Ivy; Jakub Steiner tarafından Sonsuz Şekiller "
 "ve Sembolizm görselleri —\n"
 
+msgid ""
+"Debug\n"
+"mode"
+msgstr ""
+
+msgid "Debug mode"
+msgstr ""
+
 msgid "Decides"
 msgstr "Karar verir"
 
@@ -8605,6 +10469,9 @@ msgid ""
 msgstr ""
 "UFLinux masaüstündeki varsayılan tuş atamaları ve ses ile parlaklık "
 "tuşlarının nasıl bağlandığı."
+
+msgid "Delete home folder"
+msgstr ""
 
 msgid ""
 "Deleting the cache directory costs one round of downloads and loses nothing "
@@ -8681,6 +10548,10 @@ msgstr "Aygıt kontrol toplamları"
 
 msgid "Device disk images ("
 msgstr "Aygıt disk görüntüleri ("
+
+#, fuzzy
+msgid "Device firmware versions are listed by "
+msgstr "Cihaz görüntüleri şurada listelenmemiştir: "
 
 msgid "device image"
 msgstr "aygıt görüntüsü"
@@ -8773,8 +10644,23 @@ msgstr ""
 msgid "Disk"
 msgstr "Disk"
 
+#, fuzzy
+msgid "Disk Image Mounter"
+msgstr "Disk düzeni"
+
+msgid "Disk Image Writer"
+msgstr ""
+
 msgid "Disk layout"
 msgstr "Disk düzeni"
+
+#, fuzzy
+msgid "Disks"
+msgstr "Disk"
+
+#, fuzzy
+msgid "Disks and storage"
+msgstr "Sürücüler ve ağ paylaşımları"
 
 msgid "dismiss one notification with its close button,"
 msgstr "bir bildirimi kendi kapatma düğmesiyle kaldırın,"
@@ -8784,6 +10670,9 @@ msgstr "Menüyü kapat"
 
 msgid "Display language"
 msgstr "Görüntüleme dili"
+
+msgid "Display language and regional formats."
+msgstr ""
 
 msgid "Display manager"
 msgstr "Görüntü yöneticisi"
@@ -8813,6 +10702,9 @@ msgstr ""
 "gerektirir ve zaman aşımında, çağrı kaybında veya çıktı\n"
 "kaybında önceki düzeni geri yükler. Nihai görüntünün devre dışı bırakılması "
 "reddedilir."
+
+msgid "Display settings with the scale slider"
+msgstr ""
 
 msgid "Displays"
 msgstr "Ekranlar"
@@ -8845,6 +10737,10 @@ msgstr ""
 msgid "Document Scanner"
 msgstr "Belge Tarayıcı"
 
+#, fuzzy
+msgid "Document Viewer"
+msgstr "Belge Tarayıcı"
+
 msgid "Documentation"
 msgstr "Dokümantasyon"
 
@@ -8853,6 +10749,13 @@ msgstr "DOCUMENTATION"
 
 msgid "Documentation contributions"
 msgstr "Dokümantasyon katkıları"
+
+#, fuzzy
+msgid "Documents"
+msgstr "Dokümantasyon"
+
+msgid "does"
+msgstr ""
 
 msgid "Does UFLinux use systemd?"
 msgstr "UFLinux systemd kullanıyor mu?"
@@ -8905,6 +10808,18 @@ msgstr "Sürücüler ve ağ paylaşımları"
 msgid "Dynamic"
 msgstr "Devimsel"
 
+msgid "e"
+msgstr ""
+
+msgid "Each card carries at most one badge, saying "
+msgstr ""
+
+msgid ""
+"Each entry boots the same kernel with a different set of arguments, so "
+"nothing is\n"
+"installed or configured by choosing one:"
+msgstr ""
+
 msgid ""
 "Each panel has a gear that opens its full Settings page. Short lists fit "
 "their\n"
@@ -8935,6 +10850,9 @@ msgstr "Bu board'a özgü erken başlatma ayrıntıları"
 
 msgid "EC NIST P-384 key and SHA-384"
 msgstr "EC NIST P-384 anahtarı ve SHA-384"
+
+msgid "Edit Profile"
+msgstr ""
 
 msgid "Editing this site"
 msgstr "Bu siteyi düzenleme"
@@ -8976,6 +10894,14 @@ msgstr ""
 "dışından hiçbir şeye ulaşılamaz, yazdırmayı yeniden kapatmak bağlantı "
 "noktasını kapatır ve görevliyi durdurur."
 
+msgid "Encrypted drives"
+msgstr ""
+
+# Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Encryption"
+msgstr "Eylem"
+
 msgid "End the process explicitly"
 msgstr "Süreci açıkça sonlandır"
 
@@ -9001,6 +10927,9 @@ msgstr ""
 msgid "Enterprise Wi-Fi"
 msgstr "Kurumsal Wi-Fi"
 
+msgid "Entry"
+msgstr ""
+
 msgid "Esc"
 msgstr "Esc"
 
@@ -9009,6 +10938,11 @@ msgstr "Escape"
 
 msgid "ESP"
 msgstr "ESP"
+
+msgid ""
+"Every application that comes with UFLinux, what each one is for, and how to "
+"add or remove programs."
+msgstr ""
 
 msgid "Every firmware class boots "
 msgstr "Her firmware sınıfı başlatılır "
@@ -9052,6 +10986,12 @@ msgid "Every knob lives in "
 msgstr "Her düğme şurada yaşar "
 
 msgid ""
+"Every one of these is a polkit action owned by the program that offers it, "
+"so a\n"
+"script cannot quietly do any of them without the same check."
+msgstr ""
+
+msgid ""
 "Every size scales with installed RAM and is clamped, so a 1 GiB board and a "
 "64 GiB machine\n"
 "both get something sensible:"
@@ -9063,17 +11003,36 @@ msgstr ""
 msgid "Every target runs the Settings workspace unit tests ("
 msgstr "Her hedef Ayarlar çalışma alanı birim testlerini çalıştırır ("
 
+msgid "Every UFLinux system names its repository in a single line:"
+msgstr ""
+
+#, fuzzy
+msgid "Everyday applications"
+msgstr " uygulaması,"
+
+msgid ""
+"Everything a user changes is in the home folder, and removing the file "
+"resets that\n"
+"one thing to its default."
+msgstr ""
+
 msgid "Everything reachable by mouse is reachable by keyboard, and the\n"
 msgstr "Fareyle erişilen her şey klavyeyle de erişilebilir, ve\n"
 
 msgid "Everything that has a bootloader of its own uses "
 msgstr "Kendi yükleme programına sahip olan her şey kullanır "
 
+msgid "Everything the session knows about itself, as text."
+msgstr ""
+
 msgid "exact upstream bytes in the artwork lock"
 msgstr "sanat eseri kilidindeki tam üst akış baytlarını"
 
 msgid "except"
 msgstr "hariç"
+
+msgid "Expected: FlatPark publishes less metadata than Flathub. See "
+msgstr ""
 
 msgid "experimental"
 msgstr "deneysel"
@@ -9098,6 +11057,10 @@ msgstr "UFLinux Yazılımı keşfet"
 
 msgid "Explore UFLinux Web Browser"
 msgstr "UFLinux Web Tarayıcısını keşfet"
+
+#, fuzzy
+msgid "Extra files in "
+msgstr "Detaylar "
 
 msgid "F2"
 msgstr "F2"
@@ -9126,6 +11089,10 @@ msgstr ""
 msgid "fetched and unpacked"
 msgstr "alındı ve açıldı"
 
+#, fuzzy
+msgid "File"
+msgstr "Dosyalar"
+
 msgid "File manager"
 msgstr "Dosya yöneticisi"
 
@@ -9141,11 +11108,28 @@ msgstr "Dosyalar"
 msgid "Files (UFLinux Files)"
 msgstr "Dosyalar (UFLinux Dosyalar)"
 
+msgid "Files can read the format but has not mounted it yet. Click "
+msgstr ""
+
+msgid "Files the packager did not want to overwrite"
+msgstr ""
+
+msgid "Files, Store and reports"
+msgstr ""
+
+msgid "Files' administrator mode"
+msgstr ""
+
 msgid "Filesystem"
 msgstr "Dosya Sistemi"
 
 msgid "Filesystem under "
 msgstr "İçindeki dosya sistemi "
+
+#, fuzzy
+msgid ""
+"Filter by repository, Alpine branch, architecture or maintainer, and tick "
+msgstr " depo adını, her mimarinin kullanabileceği hedefleri ve "
 
 msgid "Final signed APKs and "
 msgstr "Nihai imzalı APK'lar ve "
@@ -9161,6 +11145,13 @@ msgstr "Tarayıcı kontrollerini bul"
 
 msgid "FIND YOUR WAY"
 msgstr "YOLUNU BUL"
+
+#, fuzzy
+msgid "Find, install and update applications"
+msgstr "Yüklü uygulamalar"
+
+msgid "Fingerprint"
+msgstr ""
 
 msgid "Finish setup"
 msgstr "Kurulumu tamamla"
@@ -9195,6 +11186,30 @@ msgstr "düzeltildi"
 msgid "Flathub"
 msgstr "Flathub"
 
+#, fuzzy
+msgid "Flatpak"
+msgstr "FlatPark"
+
+msgid "Flatpak applications installed for all users"
+msgstr ""
+
+msgid "Flatpak applications installed for you alone"
+msgstr ""
+
+msgid ""
+"Flatpak applications share their runtimes, so Store updates all of them in "
+"one\n"
+"transaction — the same "
+msgstr ""
+
+#, fuzzy
+msgid "Flatpak apps"
+msgstr ", Flatpak uygulamaları için."
+
+#, fuzzy
+msgid "Flatpak installs"
+msgstr "Grafiksel kurulum aracı"
+
 msgid "FlatPark"
 msgstr "FlatPark"
 
@@ -9215,6 +11230,14 @@ msgstr "Uçuş PSS"
 
 msgid "Folder actions"
 msgstr "Klasör eylemleri"
+
+#, fuzzy
+msgid "Folders, archives, drives and network shares"
+msgstr "Sürücüler ve ağ paylaşımları"
+
+#, fuzzy
+msgid "Fonts"
+msgstr "Yazı Tipleri (GNOME)"
 
 msgid "Footer links"
 msgstr "Türkçe için normal yazı tipini kullan ve işaretleyicileri koru:"
@@ -9241,8 +11264,24 @@ msgstr ""
 "Anahtarın döndürülmesi için, paketleri kaynaktan yeni revizyonlarla yeniden "
 "inşa edin. Geri alma için eski snapshot'ları çevrimdışı olarak saklayın."
 
+msgid "for all users of this computer"
+msgstr ""
+
+msgid ""
+"For an encrypted volume that used to open, check the keyboard layout: the\n"
+"passphrase is typed exactly as it looks."
+msgstr ""
+
+#, fuzzy
+msgid "For anything further, "
+msgstr "eşleşen sürücü yok"
+
 msgid "For contributors"
 msgstr "Katkıda bulunanlar için"
+
+#, fuzzy
+msgid "For packages, see "
+msgstr " alt paketler "
 
 msgid ""
 "For the details of how the page is wired — the command-line tools it calls, "
@@ -9253,8 +11292,21 @@ msgstr ""
 "araçları, her işlemin ardındaki polkit eylemi ve yönettiği tarayıcı görünümü "
 "— için\n"
 
+#, fuzzy
+msgid "Force a second window."
+msgstr ""
+"\n"
+"kırılan pencereyi onarır."
+
 msgid "Forget"
 msgstr "Unut"
+
+msgid "Format Disk"
+msgstr ""
+
+#, fuzzy
+msgid "Format Partition"
+msgstr "Bölüm"
 
 msgid ""
 "Format, folder, clipboard, flash, cursor capture, delay, recording target, "
@@ -9264,6 +11316,17 @@ msgstr ""
 "Biçim, klasör, panoya kopyala, flaş, imleç yakalama, gecikme, kayıt hedefi, "
 "kalite önceden ayarı, ses kaynağı ve kare hızı hepsi şunun içinde "
 "yapılandırılır\n"
+
+msgid "Formatting a drive or changing partitions"
+msgstr ""
+
+msgid ""
+"Formatting a drive, or anything that changes a partition table, asks for "
+"your\n"
+"password first. The same rules protect the system partition, so a mistake "
+"in\n"
+"Files cannot make the machine unbootable."
+msgstr ""
 
 msgid "Formula"
 msgstr "Formül"
@@ -9280,11 +11343,18 @@ msgstr "Fragments"
 msgid "Frequently asked questions"
 msgstr "Sıkça sorulan sorular"
 
+msgid "From a script, the store answers to "
+msgstr ""
+
 msgid "From a terminal, "
 msgstr "Bir terminalden, "
 
 msgid "From a terminal, without the GUI:"
 msgstr "GUI olmadan bir terminalden:"
+
+#, fuzzy
+msgid "From the project"
+msgstr " ve projenin\n"
 
 msgid "From your first boot to your own build."
 msgstr "İlk açılışınızdan kendi derlemenize kadar."
@@ -9307,6 +11377,17 @@ msgstr ""
 "aarch64 ve ppc64le XFS kullanır. riscv64 XFS kullanır ve UEFI GRUB menüsünü "
 "kontrol eder."
 
+msgid "G"
+msgstr ""
+
+#, fuzzy
+msgid "Games"
+msgstr " isimler "
+
+#, fuzzy
+msgid "Gaming"
+msgstr "İsimlendirme"
+
 msgid "Generic ISO"
 msgstr "Genel ISO"
 
@@ -9328,6 +11409,22 @@ msgstr ""
 
 msgid "Get the ISO for your machine and its "
 msgstr "Makineniz için ISO'yu alın ve onun "
+
+#, fuzzy
+msgid "Getting help"
+msgstr "GSettings varsayımları"
+
+#, fuzzy
+msgid "Getting into the repository"
+msgstr " uygulamalar deposundan e-posta"
+
+#, fuzzy
+msgid "Getting more applications"
+msgstr "Ayarlar → Varsayılan Uygulamalar"
+
+#, fuzzy
+msgid "Getting software"
+msgstr "Yazılım seç"
 
 msgid ""
 "GitHub schedules eleven independent package jobs for x86_64 and ten for each "
@@ -9382,14 +11479,14 @@ msgstr "GPL-3.0-only"
 msgid "gpu-screen-recorder"
 msgstr "gpu-screen-recorder"
 
+msgid "gpu-unlock"
+msgstr ""
+
 msgid "Graphical installer"
 msgstr "Grafiksel kurulum aracı"
 
 msgid "Graphics"
 msgstr "Ekran Kartı"
-
-msgid "Greeter"
-msgstr "Karşılama ekranı"
 
 msgid "Group"
 msgstr "Grup"
@@ -9425,8 +11522,9 @@ msgstr "GTK3 ve GTK4"
 msgid "GTK3 and GTK4 read XDG "
 msgstr "GTK3 ve GTK4 XDG'yi okur "
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.\n"
+"GTK3, GTK4 and Mako select the architecture's default icon theme.\n"
 "The desktop shell takes its application icons from the configured GTK icon "
 "theme."
 msgstr ""
@@ -9434,9 +11532,9 @@ msgstr ""
 "Masaüstü kabuğu, uygulama simgelerini yapılandırılmış GTK simge temasından "
 "alır."
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the packaged theme for the "
-"architecture.\n"
+"GTK3, GTK4 and Mako select the packaged theme for the architecture.\n"
 "Adwaita supplies fallback icons, and personal preferences override defaults. "
 "The pointer uses the\n"
 "Adwaita dark scheme of the "
@@ -9464,6 +11562,9 @@ msgstr ""
 msgid "H.264 is for native clients such as mstsc, FreeRDP and Remmina. "
 msgstr "H.264, mstsc, FreeRDP ve Remmina gibi yerel istemciler içindir. "
 
+msgid "Hands over to the firmware's own setup screen. Modern PCs only."
+msgstr ""
+
 msgid "hardinfo2"
 msgstr "hardinfo2"
 
@@ -9488,6 +11589,9 @@ msgstr ""
 "— yakalama tamponu, kodlayıcıya ulaşmadan önce 128 × 32'ye hizalanır; bu da\n"
 "o cihazın gerektirdiği şeydir ve her çözünürlükte kayıt kenarlarının temiz "
 "kalmasını sağlar."
+
+msgid "Hardware inventory, live sensors, and an export for support"
+msgstr ""
 
 msgid ""
 "Hardware support, available apps, and installer options vary by image. See\n"
@@ -9521,6 +11625,9 @@ msgstr ""
 "derleme kimliğini, arşiv hash'lerini ve yerel yeniden üretilebilirlik "
 "raporlarını kontrol eder; ayrıca birleştirilmiş arşivlerin ekstra yüklenmesi "
 "ve indirilmesinden kaçınmak için derleme artefaktlarını doğrudan indirir."
+
+msgid "Hide user accounts on the sign-in screen"
+msgstr ""
 
 msgid "Historical artifacts"
 msgstr "Tarihi eserler"
@@ -9558,6 +11665,14 @@ msgid "Hover over a tile to preview where the window will snap."
 msgstr ""
 "Pencerenin nereye oturacağını önizlemek için bir karo üzerine imleci getir."
 
+msgid ""
+"How a program becomes an application on UFLinux — the recipe, the pin, the "
+"metadata that makes it appear, and how it reaches a user's Store."
+msgstr ""
+
+msgid "How do I know a drive is about to fail?"
+msgstr ""
+
 msgid "How do I report a problem?"
 msgstr "Bir sorunu nasıl bildirebilirim?"
 
@@ -9572,6 +11687,10 @@ msgstr "Sıradan Alpine'den nasıl farklıdır"
 msgid "How it is built"
 msgstr "Nasıl derlenir"
 
+#, fuzzy
+msgid "How it is compiled"
+msgstr "Nasıl derlenir"
+
 msgid "How it is put together"
 msgstr "Nasıl bir araya getirilir"
 
@@ -9584,6 +11703,9 @@ msgstr "Tüm sistemi nasıl okur"
 msgid "How it works"
 msgstr "Nasıl çalışır"
 
+msgid "How long a copy may be cached"
+msgstr ""
+
 msgid "How much memory do I need?"
 msgstr "Ne kadar belleğe ihtiyacım var?"
 
@@ -9592,6 +11714,9 @@ msgstr "Yazılım kaynak seçme yöntemi"
 
 msgid "How solid is this?"
 msgstr "Bu ne kadar sağlam?"
+
+msgid "How the server answers"
+msgstr ""
 
 msgid "how the swapfile is created"
 msgstr "swapfile'in nasıl oluşturulduğu"
@@ -9612,6 +11737,11 @@ msgid ""
 msgstr ""
 "UFLinux ile nasıl etkileşime geçilir; belgeleme sorunlarını bildirmekten "
 "paket değişikliği göndermeye kadar."
+
+msgid ""
+"How UFLinux handles the root account, passwords, polkit prompts, network "
+"exposure and the choices a desktop makes for privacy."
+msgstr ""
 
 msgid ""
 "How UFLinux images are built locally, the build stages, and what lands in "
@@ -9664,6 +11794,9 @@ msgstr "Simgeler"
 msgid "Id"
 msgstr "Kimlik"
 
+msgid "If a drive stops answering"
+msgstr ""
+
 msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it "
 "unmodified and\n"
@@ -9701,6 +11834,15 @@ msgstr ""
 msgid "If the desktop does not appear"
 msgstr "Masaüstü görünmezse"
 
+msgid ""
+"If the desktop now starts, the old folder holds the setting that broke it."
+msgstr ""
+
+msgid ""
+"If things are right now, the setting that caused it is in the folder you "
+"moved.\n"
+msgstr ""
+
 msgid "If you are the owner, go straight to the language selection below."
 msgstr "Eğer sahipseniz, doğrudan aşağıdaki dil seçimine gidin."
 
@@ -9715,6 +11857,13 @@ msgstr ""
 
 msgid "Image compatibility"
 msgstr "Görüntü uyumluluğu"
+
+#, fuzzy
+msgid "Image Viewer"
+msgstr " görsel görüntüleyici ve "
+
+msgid "Images are not served from the package repository. They come from\n"
+msgstr ""
 
 msgid "Images are published with Zstandard level 12 compression. See\n"
 msgstr "Görseller Zstandard seviye 12 sıkıştırmasıyla yayımlanır. Bkz.\n"
@@ -9740,6 +11889,10 @@ msgstr ""
 msgid "In "
 msgstr "İçinde "
 
+#, fuzzy
+msgid "In a terminal, prefix the command with "
+msgstr " terminal, ile açıldı "
+
 msgid "In Files, select local files and choose "
 msgstr "Dosyalar'da yerel dosyaları seçin ve şunu belirleyin "
 
@@ -9753,11 +11906,27 @@ msgstr ""
 "klavyeden gelen girdileri engeller; bu nedenle Kilit, RDP üzerinden "
 "kullanılamaz."
 
+msgid ""
+"In the desktop, an action that needs privilege asks for the same password "
+"through\n"
+"polkit. Nothing runs as root permanently on your behalf: a helper starts, "
+"does the\n"
+"one job, and exits."
+msgstr ""
+
 msgid "In the installer, use the network button or choose "
 msgstr "Yükleyicide ağ düğmesini kullanın veya seçin "
 
+msgid "In your home folder, under "
+msgstr ""
+
 msgid "Inactivity"
 msgstr "Etkinlik yok"
+
+msgid ""
+"Include\n"
+"older versions"
+msgstr ""
 
 msgid "Include a PReP boot partition."
 msgstr "PReP bir önyükleme bölümü ekleyin."
@@ -9819,6 +11988,10 @@ msgstr "Kurulum"
 msgid "Installation defaults"
 msgstr "Kurulum varsayılanları"
 
+#, fuzzy
+msgid "Installation images"
+msgstr "Kurulum"
+
 msgid "installed"
 msgstr "yüklendi"
 
@@ -9847,8 +12020,29 @@ msgstr "RAM yüklendi"
 msgid "Installed XFS roots have "
 msgstr "Yüklü XFS kökleri şunlara sahiptir "
 
+#, fuzzy
+msgid "Installing"
+msgstr "Kur"
+
+msgid "Installing a package that is not signed by a key you trust"
+msgstr ""
+
+msgid ""
+"Installing a server package, of course. There is no firewall enabled by "
+"default,\n"
+"because there is nothing behind it to protect; if you install a listening "
+"service,\n"
+"add the filtering you want with it."
+msgstr ""
+
 msgid "Installing and updating software"
 msgstr "Yazılım kurma ve güncelleme"
+
+msgid "Installing for everyone or just for you"
+msgstr ""
+
+msgid "Installing or removing an application from an official source"
+msgstr ""
 
 msgid ""
 "Installs the custom packages through apk, tests a headless desktop and "
@@ -9875,6 +12069,10 @@ msgstr "Bluetooth destekleniyor mu?"
 
 msgid "Is GNOME or KDE required?"
 msgstr "GNOME veya KDE gerekli mi?"
+
+#, fuzzy
+msgid "Is there a firewall?"
+msgstr "VPN var mı?"
 
 msgid "Is there a VPN?"
 msgstr "VPN var mı?"
@@ -9916,8 +12114,22 @@ msgstr ""
 msgid "issue tracker of the documentation repo"
 msgstr "dokümantasyon deposunun sorun izleyicisi"
 
+msgid "It builds and runs on all four architectures, or explains why not."
+msgstr ""
+
 msgid "It is disabled by default."
 msgstr "Varsayılan olarak devre dışıdır."
+
+msgid ""
+"It may only exist as a Flatpak, or as a package Store hides because it is a "
+"system tool. Turn on "
+msgstr ""
+
+msgid ""
+"It takes the target disk, the account to create, a hostname and any number "
+"of\n"
+"optional suites, and it refuses to touch a disk you have not named.\n"
+msgstr ""
 
 msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
 msgstr ""
@@ -9956,11 +12168,20 @@ msgstr ""
 "veya CA ve sunucu\n"
 "doğrulaması atlanmamalıdır. Paketin D-Bus kurallarını koru: grup "
 
+msgid "Its runtime dependencies are the tools its features actually use."
+msgstr ""
+
 msgid "iwd"
 msgstr "iwd"
 
 msgid "Keep the Alpine branch on a currently supported release with "
 msgstr "Alpine dalını şu anda desteklenen bir sürümde tutmak ile "
+
+msgid "Keeping Flatpaks up to date"
+msgstr ""
+
+msgid "Keeping it current"
+msgstr ""
 
 msgid ""
 "Keeping the Alpine base current, upgrading pinned inputs, signing keys and "
@@ -9969,14 +12190,27 @@ msgstr ""
 "Alpine tabanını güncel tutmak, sabitlenmiş girdileri yükseltmek, imza "
 "anahtarlarını ve anahtar döndürmesini yapmak."
 
+msgid "Keeping the machine honest"
+msgstr ""
+
 msgid "Kernel"
 msgstr "Çekirdek"
 
 msgid "Kernel and system tuning"
 msgstr "Çekirdek ve sistem ayarlaması"
 
+#, fuzzy
+msgid "Kernel arguments it adds"
+msgstr "Çekirdekler yerleşik\n"
+
 msgid "kernel is not one of these origins."
 msgstr "çekirdek bu kökenlerden biri değildir."
+
+msgid ""
+"Kernel modules are signed by a UFLinux key, so a module that did not come "
+"from a\n"
+"UFLinux package is not loaded without a policy change. See\n"
+msgstr ""
 
 msgid "Kernel names are UFLinux "
 msgstr "Çekirdek adları UFLinux "
@@ -10005,6 +12239,10 @@ msgstr "Tuşlar"
 msgid "Language & Region"
 msgstr "Dil ve Bölge"
 
+#, fuzzy
+msgid "Language & Region settings with the display language selected"
+msgstr "UFlinux ekran dil seçicisini gösteren Kurulum"
+
 msgid "Language, keyboard and time"
 msgstr "Dil, klavye ve zaman"
 
@@ -10026,6 +12264,9 @@ msgstr ""
 
 msgid "Layer"
 msgstr "Katman"
+
+msgid "Layout, rotation and scale of each display."
+msgstr ""
 
 msgid "Leaf logo"
 msgstr "Leaf logosu"
@@ -10068,6 +12309,12 @@ msgstr ""
 "Her yapılandırılmış çalıştırmada canlı önyükleme, kurulum ve kurulu sistemde "
 "yeniden başlatma. BIOS ayrıca hwsim aracılığıyla Wi-Fi'yi uygular."
 
+#, fuzzy
+msgid "Live CPU, memory, disk, network and process activity"
+msgstr ""
+"Mission Center'da işlemci, bellek, disk, ağ ve süreç etkinliğini canlı "
+"izleyin."
+
 msgid "live image"
 msgstr "canlı kalıp"
 
@@ -10089,6 +12336,10 @@ msgstr "Canlı seri numaralı giriş"
 msgid "Live session credentials"
 msgstr "Canlı oturum kimlik bilgileri"
 
+#, fuzzy
+msgid "Local audio"
+msgstr "Yerel"
+
 msgid "locale implementation notes"
 msgstr "locale uygulama notları"
 
@@ -10100,6 +12351,10 @@ msgstr "Kilitle"
 
 msgid "Lock the screen"
 msgstr "Ekranı kilitle"
+
+#, fuzzy
+msgid "Locked"
+msgstr "Kilitle"
 
 msgid "locked root"
 msgstr "Kilidli root"
@@ -10116,11 +12371,21 @@ msgstr "Çıkış yap, Yeniden başlat ve Kapat onay isteyin ile "
 msgid "Logging in and locking"
 msgstr "Oturum açma ve kilitleme"
 
+msgid "Logical Volumes"
+msgstr ""
+
 msgid "login screen"
 msgstr "oturum açma ekranı"
 
+#, fuzzy
+msgid "Look at the drive in "
+msgstr "Bir sürücü seçin "
+
 msgid "Loupe"
 msgstr "Loupe"
+
+msgid "Low space"
+msgstr ""
 
 msgid "LVM"
 msgstr "LVM"
@@ -10133,6 +12398,10 @@ msgstr "m"
 
 msgid "Machines and boards"
 msgstr "Makineler ve kartlar"
+
+#, fuzzy
+msgid "Mail, with a "
+msgstr ", her biri bir "
 
 msgid "Main navigation"
 msgstr "Ana navigasyon"
@@ -10161,6 +12430,9 @@ msgstr "Varsayılan yap"
 msgid "Make default"
 msgstr "Varsayılan yap"
 
+msgid "Making it look right"
+msgstr ""
+
 msgid "Mako"
 msgstr "Mako"
 
@@ -10175,6 +12447,13 @@ msgstr "Yönet → Tercihler"
 
 msgid "Manage → Repositories"
 msgstr "Yönet → Depolar"
+
+msgid "Manage → Sign-in background"
+msgstr ""
+
+#, fuzzy
+msgid "Manage → Sign-in screen"
+msgstr "Yönet → Tercihler"
 
 msgid "Manage → Updates"
 msgstr "Yönet → Güncellemeler"
@@ -10243,6 +12522,14 @@ msgstr ""
 "olarak kalır. Bu yüzden grafikler, tüm arayüzü yönetici olarak çalıştırmadan "
 "tüm makineyi kapsar."
 
+msgid ""
+"Mission Center lists CPU, memory and disk activity and lets you end a "
+"process."
+msgstr ""
+
+msgid "Mission Center showing CPU graphs with process and memory details"
+msgstr ""
+
 msgid "Models"
 msgstr "Modeller"
 
@@ -10282,6 +12569,10 @@ msgstr "Çoğu masaüstü makine şunu ister "
 msgid "Motion"
 msgstr "Hareket"
 
+#, fuzzy
+msgid "Mount"
+msgstr "Şuraya monte et "
+
 msgid "Mount at "
 msgstr "Şuraya monte et "
 
@@ -10289,6 +12580,9 @@ msgid ""
 "Mount two distinct, writable, empty XFS thin volumes from the same pool at\n"
 msgstr ""
 "Aynı havuzdan iki ayrı, yazılabilir, boş XFS ince hacmi şu konuma bağlayın:\n"
+
+msgid "Mounting your own USB stick or card"
+msgstr ""
 
 msgid "Move the window to an adjacent display"
 msgstr "Pencereyi bitişik bir ekrana taşı"
@@ -10302,11 +12596,24 @@ msgstr "labwc'den Pila'ya geçiş"
 msgid "Multiple monitors"
 msgstr "Çoklu monitörler"
 
+msgid "Music"
+msgstr ""
+
+msgid "Music Player"
+msgstr ""
+
 msgid "Mute"
 msgstr "Sustur"
 
+#, fuzzy
+msgid "My Account"
+msgstr " hesap;"
+
 msgid "n"
 msgstr "n"
+
+msgid "Names in your language"
+msgstr ""
 
 msgid "Naming"
 msgstr "İsimlendirme"
@@ -10363,6 +12670,9 @@ msgstr ""
 "UFLinux Dosyalar'da klasörlerde gezin, sekmeleri ve bölünmüş görünümleri "
 "kullan, sürücüler ve ağ paylaşımları bağla."
 
+msgid "needs a reboot afterwards"
+msgstr ""
+
 msgid "Neither. The session is Pila, the "
 msgstr "Hiçbiri. Oturum Pila'dır, "
 
@@ -10371,6 +12681,9 @@ msgstr "Ağ"
 
 msgid "Network setup with example Wi-Fi and the option to continue offline"
 msgstr "Örnek Wi-Fi ile ağ kurulumu ve çevrimdışı devam etme seçeneği"
+
+msgid "Network, Bluetooth, sound, power, displays, users and the desktop"
+msgstr ""
 
 msgid "Networking"
 msgstr "Ağ"
@@ -10411,11 +12724,22 @@ msgstr "Yeni Düzen"
 msgid "New Shortcut…"
 msgstr "Yeni Kısayol…"
 
+#, fuzzy
+msgid "NIST P-384, SHA-384"
+msgstr "EC NIST P-384 anahtarı ve SHA-384"
+
 msgid "No artificial delay is added to a normal boot either way."
 msgstr "Normal bir başlatmaya her iki durumda da yapay gecikme eklenmez."
 
 msgid "no automatic filesystem snapshots"
 msgstr "otomatik dosya sistemi anlık görüntüleri yok"
+
+msgid ""
+"No firewall is enabled, because the desktop installs no listening services "
+"for one to\n"
+"protect. What that means for a machine on a shared network, and what changes "
+"it, is in\n"
+msgstr ""
 
 msgid "No global "
 msgstr "Küresel yok "
@@ -10432,6 +12756,14 @@ msgstr "Dil bulunamadı."
 
 msgid "no matching driver"
 msgstr "eşleşen sürücü yok"
+
+msgid ""
+"No sound usually means the wrong output is selected, not that audio is "
+"broken. Open\n"
+msgstr ""
+
+msgid "No tool on this machine can read that format."
+msgstr ""
 
 msgid ""
 "No. It is OpenRC, as Alpine is. Boot services run in parallel where "
@@ -10452,6 +12784,9 @@ msgstr ""
 msgid "Non-native architectures need QEMU user emulation and "
 msgstr "Yerli olmayan mimariler QEMU kullanıcı emülasyonuna ihtiyaç duyar ve "
 
+msgid "None"
+msgstr ""
+
 msgid ""
 "None of this is a fork of Alpine. UFLinux builds a set of custom packages on "
 "top of a\n"
@@ -10467,6 +12802,9 @@ msgstr "yok, GRUB BIOS önyükleme bölümü"
 msgid "not"
 msgstr "değil"
 
+msgid "Not mounted"
+msgstr ""
+
 msgid "Not supported. UEFI images boot with Secure Boot "
 msgstr "Desteklenmiyor. UEFI imajlar Secure Boot ile önyüklenir "
 
@@ -10478,6 +12816,15 @@ msgstr "Notlar"
 
 msgid "Notes for Pi users"
 msgstr "Pi kullanıcıları için notlar"
+
+msgid "Nothing after the firmware logo."
+msgstr ""
+
+msgid "Nothing happens when I press Print Screen."
+msgstr ""
+
+msgid "Nothing in your own session; the first system change asks."
+msgstr ""
 
 msgid ""
 "Nothing is read from a board table. The service looks at the machine it is "
@@ -10500,6 +12847,10 @@ msgstr ""
 "onlardan\n"
 "çevrimdışı olarak yeniden oluşturulur."
 
+#, fuzzy
+msgid "Nothing."
+msgstr "Hiçbir şey yapma"
+
 msgid "notification centre"
 msgstr "bildirim merkezi"
 
@@ -10514,6 +12865,9 @@ msgstr "postmarketOS dağıtımı olan Nura artık kullanılıyor "
 
 msgid "NVIDIA Graphics"
 msgstr "NVIDIA Ekran Kartı"
+
+msgid "NVIDIA machines and gpu-unlock"
+msgstr ""
 
 msgid "NVIDIA-enabled x86_64 installations"
 msgstr "NVIDIA-etkinleştirilmiş x86_64 kurulumlar"
@@ -10549,6 +12903,10 @@ msgstr "Seri konsolda, kullan "
 
 msgid "On a "
 msgstr "Bir "
+
+#, fuzzy
+msgid "On a machine that runs the NVIDIA driver, "
+msgstr "), ve NVIDIA sürücüsünü yüklemek veya kaldırmak ("
 
 msgid "On an Ubuntu 26.04 build host, install "
 msgstr "Bir Ubuntu 26.04 derleme sunucusunda yükle "
@@ -10598,6 +12956,10 @@ msgstr ""
 "ve\n"
 " logotipi, ACPI "
 
+#, fuzzy
+msgid "On the "
+msgstr "Açın "
+
 msgid "On the live image, the desktop logs in automatically as "
 msgstr "Canlı görüntüde masaüstü otomatik olarak oturum açar "
 
@@ -10642,8 +13004,18 @@ msgstr ""
 msgid "One disk, both firmware classes"
 msgstr "Bir disk, her iki firmware sınıfı"
 
+msgid "One line, two publishers"
+msgstr ""
+
+msgid "One package, addressed by its own checksum."
+msgstr ""
+
 msgid "One sidecar per image"
 msgstr "Her görüntü için bir sidecar"
+
+#, fuzzy
+msgid "One source did not answer."
+msgstr "bir depo yanıt vermediğinde"
 
 msgid "only"
 msgstr "yalnızca"
@@ -10665,6 +13037,9 @@ msgstr ""
 "zswap bulunmayan bir kart yine de sıkıştırılmış swap ile başlatılır\n"
 "ve bir "
 
+msgid "Only me"
+msgstr ""
+
 msgid ""
 "Only one screen can control setup at a time. To switch screens, return to\n"
 msgstr ""
@@ -10677,12 +13052,19 @@ msgstr "Sadece PowerPC, Alpine'in genel çekirdeğini kullanır."
 msgid "Open "
 msgstr "Aç "
 
+#, fuzzy
+msgid "Open a "
+msgstr "Aç "
+
 msgid ""
 "Open a destination folder and a source folder in two tabs. Right-click the\n"
 "second tab and choose "
 msgstr ""
 "İki sekmede bir hedef klasör ve bir kaynak klasör aç. \n"
 "ikinci sekme üzerine sağ tıkla ve seç "
+
+msgid "Open a folder in Files, or a new tab in a running window."
+msgstr ""
 
 msgid ""
 "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, "
@@ -10721,8 +13103,15 @@ msgstr "Belge Tarayıcıyı Aç"
 msgid "Open Live Shell"
 msgstr "Canlı Kabuğu Aç"
 
+#, fuzzy
+msgid "Open one application's page."
+msgstr "Uygulamaları aç ve sabitle"
+
 msgid "Open taskbar Search"
 msgstr "Görev çubuğunu aç"
+
+msgid "Open that page and press its install button."
+msgstr ""
 
 msgid "Open the "
 msgstr "Açın "
@@ -10730,11 +13119,17 @@ msgstr "Açın "
 msgid "Open the app page. If it has more than one offer, use "
 msgstr "Uygulama sayfasını açın. Birden fazla teklifi varsa, kullanın "
 
+msgid "Open the clock to see the calendar and everything you have missed."
+msgstr ""
+
 msgid "Open the overlay and select recording mode."
 msgstr "Örtüyü açın ve kayıt modunu seçin."
 
 msgid "Open the Start menu"
 msgstr "Başlat menüsünü açın"
+
+msgid "Open, create and extract archives"
+msgstr ""
 
 msgid "Opening a terminal"
 msgstr "Terminal açma"
@@ -10827,6 +13222,11 @@ msgid "out of process"
 msgstr "süreç dışı"
 
 # Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Output"
+msgstr "Çıktılar"
+
+# Matched against installed GNOME translation catalogs.
 msgid "Outputs"
 msgstr "Çıktılar"
 
@@ -10866,11 +13266,29 @@ msgstr "paket kataloğu"
 msgid "Package repository"
 msgstr "Paket deposu"
 
+#, fuzzy
+msgid "packaged"
+msgstr "Paket"
+
+#, fuzzy
+msgid "Packaged applications live in the "
+msgstr ""
+"\n"
+"paket ve şu yerde etkinleştirilmiştir: "
+
 msgid "Packaged desktop defaults"
 msgstr "Paketlenmiş masaüstü varsayılanları"
 
+#, fuzzy
+msgid "packages"
+msgstr "Paketler"
+
 msgid "Packages"
 msgstr "Paketler"
+
+#, fuzzy
+msgid "Packages and repositories"
+msgstr "Paket deposu"
 
 msgid "Packages catalog"
 msgstr "Paket kataloğu"
@@ -10916,11 +13334,28 @@ msgstr ""
 msgid "Partition"
 msgstr "Bölüm"
 
+msgid "Partitions, file systems, encryption, health checks and disk images"
+msgstr ""
+
+msgid ""
+"Passwords you type into the desktop are kept where a desktop should keep "
+"them:\n"
+"Email uses the system keyring, and Files keeps network-share credentials in\n"
+msgstr ""
+
 msgid "patched ConnMan: runtime, OpenRC, dev, docs, debug (seven)"
 msgstr "düzeltilmiş ConnMan: çalışma zamanı, OpenRC, dev, docs, debug (yedi)"
 
 msgid "patched recorder: runtime, dev, docs, debug (four)"
 msgstr "düzeltilmiş kaydedici: çalışma zamanı, dev, docs, debug (dört)"
+
+msgid ""
+"Patches are downstream changes that upstream does not have yet, kept as a "
+"series\n"
+"rather than a fork. Each one carries a comment saying what it does and why "
+"UFLinux\n"
+"wants it, and the goal is always to send it upstream and delete the file."
+msgstr ""
 
 msgid "Path"
 msgstr "Yol"
@@ -10987,6 +13422,13 @@ msgstr ""
 " geçişleri ile askıya alma/yeniden başlatma ayrı donanım testlerine ihtiyaç "
 "duyar — bkz.\n"
 
+#, fuzzy
+msgid "Pictures"
+msgstr "Mimari"
+
+msgid "Pictures, with rotation and zoom"
+msgstr ""
+
 msgid "Pictures/Screenshots"
 msgstr "Pictures/Screenshots"
 
@@ -11018,6 +13460,12 @@ msgstr ""
 "varsayılan olarak kapalıdır. Pila, SDR çıkışını destekler. Dokunmatik "
 "ekranlar ve çizim tabletleri bu sürümde desteklenmez."
 
+msgid "Pinned applications and the panel's position."
+msgstr ""
+
+msgid "Pins are re-checked once a day by a script per package: "
+msgstr ""
+
 msgid "PipeWire and WirePlumber, with "
 msgstr "PipeWire ve WirePlumber, ile "
 
@@ -11036,8 +13484,15 @@ msgstr "pipewire-pulse"
 msgid "pkgs.uflinux.org"
 msgstr "pkgs.uflinux.org"
 
+msgid "Plain text and source files"
+msgstr ""
+
 msgid "Playback controls"
 msgstr "Oynatma kontrolleri"
+
+#, fuzzy
+msgid "Plugging something in"
+msgstr "Bir şey başarısız olduğunda"
 
 msgid "Pointer"
 msgstr "İşaretçi"
@@ -11059,6 +13514,10 @@ msgstr "Güç eylemleri"
 
 msgid "Power management"
 msgstr "Güç yönetimi"
+
+#, fuzzy
+msgid "power profile"
+msgstr "), güç profili ("
 
 msgid "Power profile drop-ins"
 msgstr "Güç profili eklentileri"
@@ -11087,8 +13546,26 @@ msgstr "Bas "
 msgid "Press Print Screen to choose the part of the desktop to capture."
 msgstr "Yakalayacak masaüstü bölümünü seçmek için Print Screen'e bas."
 
+#, fuzzy
+msgid "Preview and install fonts"
+msgstr "Bir uygulama bul ve kur"
+
 msgid "Previous gzip/XZ image"
 msgstr "Önceki gzip/XZ görüntüsü"
+
+#, fuzzy
+msgid ""
+"Print\n"
+"Screen"
+msgstr "Print Screen"
+
+#, fuzzy
+msgid "Print "
+msgstr "Yazdırma"
+
+#, fuzzy
+msgid "Print Preview"
+msgstr "Print Screen"
 
 msgid "Print Screen"
 msgstr "Print Screen"
@@ -11111,6 +13588,9 @@ msgstr "Yazdırma ve tarama her UFlinux sisteminde kuruludur ama "
 msgid "Printing and scanning ship "
 msgstr "Yazdırma ve tarama gemisi "
 
+msgid "Printing shows no printers."
+msgstr ""
+
 msgid "Privacy and video playback"
 msgstr "Gizlilik ve video oynatma"
 
@@ -11126,11 +13606,27 @@ msgstr "Sorun"
 msgid "Process"
 msgstr "Süreç"
 
+#, fuzzy
+msgid "Process Viewer"
+msgstr "Süreçler"
+
 msgid "Processes"
 msgstr "Süreçler"
 
+#, fuzzy
+msgid "Processes in a terminal"
+msgstr "Terminal açma"
+
 msgid "Processor"
 msgstr "İşlemci"
+
+#, fuzzy
+msgid "Project"
+msgstr "Çıkart"
+
+#, fuzzy
+msgid "Prompt"
+msgstr " istemler"
 
 msgid "Provenance control"
 msgstr "Köken kontrolü"
@@ -11152,6 +13648,9 @@ msgstr ""
 "işinin tamamı için boot raporlarını\n"
 "gerektirir. Belirli bir derlemenin sonucunu\n"
 "görmek için iş akışı sonuçlarını ve ekli raporları kontrol edin."
+
+msgid "published by its upstream"
+msgstr ""
 
 msgid "Pull requests, pushes to "
 msgstr "Pull request'ler, "
@@ -11193,6 +13692,17 @@ msgstr "Kapat"
 msgid "R"
 msgstr "R"
 
+msgid "Radio state and paired devices. The other verbs drive pairing."
+msgstr ""
+
+#, fuzzy
+msgid "Radios and the whole stack."
+msgstr "Tüm sistemi nasıl okur"
+
+msgid ""
+"Raise the scale to make text and icons larger on a high-resolution display."
+msgstr ""
+
 msgid "RAM / 2"
 msgstr "RAM / 2"
 
@@ -11217,11 +13727,41 @@ msgstr ""
 "yeniden çalıştır. Masaüstü, test edilen sürümü sabitler; böylece\n"
 "ilişkisiz bir resmî paket düzeltmeyi sessizce kaldıramaz."
 
+msgid "Read "
+msgstr ""
+
+#, fuzzy
+msgid "Read a PDF, with a "
+msgstr ", her biri bir "
+
 msgid "Read and send mail with the Email application on UFLinux."
 msgstr "UFlinux'taki Posta uygulamasıyla posta okuma ve gönderme."
 
+#, fuzzy
+msgid "Read one JSON request on standard input and run it."
+msgstr ""
+" isteğini standart\n"
+"girdiden okur; "
+
+msgid ""
+"Read the two versions side by side, keep what you need, then delete the\n"
+msgstr ""
+
+msgid "Read what the machine has to say."
+msgstr ""
+
+#, fuzzy
+msgid "Read-only"
+msgstr "yalnızca"
+
 msgid "Reading notifications later"
 msgstr "Bildirimleri sonra okuma"
+
+msgid ""
+"Reading the index needs a package manager that understands its compression. "
+"That\n"
+"is the capability "
+msgstr ""
 
 msgid "Real "
 msgstr "Gerçek "
@@ -11297,24 +13837,6 @@ msgstr "Yenile"
 msgid "Regional formats"
 msgstr "Bölgesel biçimler"
 
-msgid "ReGreet (one)"
-msgstr "Selamla (bir)"
-
-msgid ""
-"ReGreet as the greeter, using the adw-gtk3 dark theme, starting the UFLinux "
-"desktop\n"
-"directly with no session selector;"
-msgstr ""
-"Karşılama arayüzü olarak ReGreet'i, adw-gtk3 koyu temasını kullanarak, "
-"oturum seçici olmadan doğrudan UFLinux masaüstü\n"
-" başlat;"
-
-msgid "ReGreet with the adw-gtk3 dark theme"
-msgstr "adw-gtk3 koyu temasıyla yeniden karşılama"
-
-msgid "ReGreet, adw-gtk3 dark, no session picker"
-msgstr "Yeniden karşılama, adw-gtk3 koyu, oturum seçici yok"
-
 msgid "Relationship to Settings"
 msgstr "Ayarlarla ilişki"
 
@@ -11355,6 +13877,20 @@ msgstr "Uzak Masaüstü Hizmetleri yapılandırması"
 msgid "Remove"
 msgstr "Kaldır"
 
+#, fuzzy
+msgid "Remove an app in "
+msgstr "Bir uygulamayı kaldırmak için onu "
+
+msgid ""
+"Removing a catalogue in Store does not remove the applications installed "
+"from it:\n"
+"they stay and keep working, they simply stop offering updates."
+msgstr ""
+
+#, fuzzy
+msgid "Removing an application"
+msgstr "Uygulamaları aç ve sabitle"
+
 msgid "Renderer selection"
 msgstr "Renderleyici seçimi"
 
@@ -11391,6 +13927,9 @@ msgstr "Tekrarlanabilirlik ve regresyon incelemesi"
 msgid "Require separate hardware tests"
 msgstr "Ayrı donanım testleri gerektir"
 
+msgid "Resize"
+msgstr ""
+
 msgid "resolved-package inventory"
 msgstr "resolved-package envanteri"
 
@@ -11400,11 +13939,27 @@ msgstr "Yeniden başlat"
 msgid "Restart now"
 msgstr "Şimdi yeniden başlat"
 
+#, fuzzy
+msgid ""
+"Restore default\n"
+"wallpaper"
+msgstr "Varsayılan duvar kağıdını geri yükle"
+
 msgid "Restore default wallpaper"
 msgstr "Varsayılan duvar kağıdını geri yükle"
 
 msgid "Restore Defaults"
 msgstr "Varsayılanları Geri Yükle"
+
+#, fuzzy
+msgid ""
+"Restore Disk\n"
+"Image"
+msgstr "Onu geri yükle"
+
+#, fuzzy
+msgid "Restore Disk Image"
+msgstr "Onu geri yükle"
 
 msgid "Restore it"
 msgstr "Onu geri yükle"
@@ -11421,8 +13976,18 @@ msgstr "Saklama ve sınırlar"
 msgid "Retry"
 msgstr "Tekrar Dene"
 
+msgid "Revalidated constantly, so "
+msgstr ""
+
+msgid "Revalidated constantly."
+msgstr ""
+
 msgid "reveals the "
 msgstr "şunu görünür kılar: "
+
+#, fuzzy
+msgid "Review a downloaded package or bundle."
+msgstr "İndirilen bir şeyi gözden geçirmek için "
 
 msgid "Review and finish"
 msgstr "İnceleme ve tamamlama"
@@ -11486,11 +14051,20 @@ msgstr "Root dosya sistemi"
 msgid "Root installs recipe dependencies with "
 msgstr "Root, tarif bağımlılıklarını şu ile kurar: "
 
+msgid "Rule out the graphics driver."
+msgstr ""
+
+msgid "Rule out your own settings."
+msgstr ""
+
 msgid "Run "
 msgstr "Çalıştır "
 
 msgid "Run Benchmark"
 msgstr "Benchmark Çalıştır"
+
+msgid "Run commands in the terminal to inspect and control your computer."
+msgstr ""
 
 msgid ""
 "Run privileged builds on a machine you are willing to destroy. The build "
@@ -11511,6 +14085,10 @@ msgstr ""
 
 msgid "Running the UFLinux device image on Raspberry Pi 3, 4 and 5."
 msgstr "UFLinux cihaz görüntüsünü Raspberry Pi 3, 4 ve 5'te çalıştırma."
+
+msgid ""
+"Runs a memory test instead of booting. Appears when the test is installed."
+msgstr ""
 
 msgid "S"
 msgstr "S"
@@ -11533,13 +14111,27 @@ msgstr "Ölçekle"
 msgid "Scan"
 msgstr "Tara"
 
+msgid "Scan on a local or network scanner; appears once printing is on"
+msgstr ""
+
 msgid "Scanning"
 msgstr "Tarama"
+
+msgid "Scope"
+msgstr ""
 
 msgid "Screen"
 msgstr "Ekran"
 
+#, fuzzy
+msgid "Screen blanking and suspend timers."
+msgstr " dosyaları eşleştirmek ve göndermek için."
+
 msgid "Screen capture"
+msgstr "Ekran yakalama"
+
+#, fuzzy
+msgid "Screen Capture"
 msgstr "Ekran yakalama"
 
 msgid "Screen capture guide"
@@ -11547,6 +14139,9 @@ msgstr "Ekran yakalama kılavuzu"
 
 msgid "Screen capture settings"
 msgstr "Ekran yakalama ayarları"
+
+msgid "Screen lock is on "
+msgstr ""
 
 msgid "Screenshot and recording overlay"
 msgstr "Ekran görüntüsü ve kayıt üst örtüsü"
@@ -11558,6 +14153,10 @@ msgid "Screenshot to be added"
 msgstr "Ekran görüntüsü eklenmeli"
 
 msgid "Screenshots and recording"
+msgstr "Ekran görüntüleri ve kayıt"
+
+#, fuzzy
+msgid "Screenshots and short screen recordings"
 msgstr "Ekran görüntüleri ve kayıt"
 
 msgid "Search"
@@ -11579,8 +14178,15 @@ msgstr ""
 "Ara, dosyaların üzerindeki eşleşen uygulamaları listeler ve seçilen sonuç "
 "için eylemleri gösterir."
 
+#, fuzzy
+msgid "Searching the web Store"
+msgstr "Web Dükkânı"
+
 msgid "Secure Boot"
 msgstr "Secure Boot"
+
+msgid "Security and privileges"
+msgstr ""
 
 msgid "See "
 msgstr "Gör "
@@ -11590,6 +14196,9 @@ msgstr "şunu gör "
 
 msgid "Select "
 msgstr "Seç "
+
+msgid "Select a copy to manage it."
+msgstr ""
 
 msgid ""
 "Select a display in the preview or its matching tab. Drag it into place or\n"
@@ -11709,6 +14318,10 @@ msgstr "Hesap kurulumu"
 msgid "Settings"
 msgstr "Ayarlar"
 
+#, fuzzy
+msgid "Settings → About"
+msgstr "Ayarlar → Güç"
+
 msgid "Settings → Appearance"
 msgstr "Ayarlar → Görünüm"
 
@@ -11717,6 +14330,10 @@ msgstr "Ayarlar → Görünüm → Pencere önizlemeleri"
 
 msgid "Settings → Bluetooth"
 msgstr "Ayarlar → Bluetooth"
+
+#, fuzzy
+msgid "Settings → Date & Time"
+msgstr "Ayarlar → Sayfalar"
 
 msgid "Settings → Default Applications"
 msgstr "Ayarlar → Varsayılan Uygulamalar"
@@ -11739,6 +14356,10 @@ msgstr "Ayarlar → Dil ve Bölge"
 msgid "Settings → Network"
 msgstr "Ayarlar → Ağ"
 
+#, fuzzy
+msgid "Settings → Network → Enterprise Wi-Fi"
+msgstr "Ayarlar → Ağ"
+
 msgid "Settings → NVIDIA Graphics"
 msgstr "Ayarlar → NVIDIA Görüntüleme"
 
@@ -11759,6 +14380,18 @@ msgstr "Ayarlar → Ekran yakalama"
 
 msgid "Settings → Screen Capture"
 msgstr "Ayarlar → Ekran Yakalama"
+
+#, fuzzy
+msgid "Settings → Sound"
+msgstr "Ayarlar → Güç"
+
+#, fuzzy
+msgid "Settings → Users"
+msgstr "Ayarlar → Güç"
+
+#, fuzzy
+msgid "Settings → Users → Manage → Sign-in screen"
+msgstr "Ayarlar → Görünüm → Pencere önizlemeleri"
 
 msgid "Settings → Window Tiling"
 msgstr "Ayarlar → Pencere Döşeme"
@@ -11818,6 +14451,10 @@ msgstr "Kurulum, "
 msgid "shared XFS root and home"
 msgstr "paylaşılan XFS kök ve ev"
 
+#, fuzzy
+msgid "Shift+Print Screen"
+msgstr "Print Screen"
+
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
 "and release status."
@@ -11856,6 +14493,10 @@ msgstr "Önyükleme menüsünü göster."
 msgid "Show the desktop"
 msgstr "Masaüstünü göster"
 
+#, fuzzy
+msgid "Show the GRUB menu again. See "
+msgstr "Önyükleme menüsünü göster."
+
 msgid "Show the virtual desktop Overview"
 msgstr "Sanal masaüstü genelini göster"
 
@@ -11864,6 +14505,18 @@ msgstr "Kapat"
 
 msgid "Shut Down"
 msgstr "Kapat"
+
+msgid ""
+"Sign the user out before removing their account. By default, Settings moves "
+"their\n"
+"home folder to a protected location under "
+msgstr ""
+
+msgid "Sign-in screen and desktop lock"
+msgstr ""
+
+msgid "Sign-in screen and desktop lock (one)"
+msgstr ""
 
 msgid "Signed APKs plus "
 msgstr "İmzalı APK'lar artı "
@@ -11881,6 +14534,10 @@ msgid ""
 msgstr ""
 "Oturum açma küçük bir oturum başlatıcı çalıştırır; bu, masaüstü ortamınızı "
 "kurar ve sonra bileştiriciyi başlatır. Sesi, yazdırma yardımcısını ve "
+
+#, fuzzy
+msgid "Signing key"
+msgstr "İmzalama anahtarları"
 
 msgid "Signing keys"
 msgstr "İmzalama anahtarları"
@@ -11932,6 +14589,9 @@ msgstr "ÖZDE KÜÇÜK. KEŞFETMEN İÇİN SENİNDİR."
 msgid "Small footprint."
 msgstr "Küçük ayak izi."
 
+msgid "SMART attributes"
+msgstr ""
+
 msgid "Snap the focused window to that screen edge"
 msgstr "Odaklanmış pencereyi o ekran kenarına sürükle"
 
@@ -11940,6 +14600,15 @@ msgstr "Yazılım"
 
 msgid "Software centre"
 msgstr "Yazılım merkezi"
+
+msgid ""
+"Software comes from one signed repository, and every package file is "
+"addressed by\n"
+"its own checksum. See "
+msgstr ""
+
+msgid "Software on UFLinux is installed, updated and removed as "
+msgstr ""
 
 msgid "Software suites with downloads unavailable offline"
 msgstr "Çevrimdışı indirmelerin kullanılamadığı yazılım paketleri"
@@ -11960,6 +14629,10 @@ msgid "Sound"
 msgstr "Ses"
 
 msgid "Sound and audio"
+msgstr "Ses ve audio"
+
+#, fuzzy
+msgid "Sound and input"
 msgstr "Ses ve audio"
 
 msgid "Source"
@@ -12048,8 +14721,23 @@ msgstr "Gizli yerleşik süreci başlat veya sağla"
 msgid "Start service"
 msgstr "Hizmeti başlat"
 
+#, fuzzy
+msgid "Start services one at a time."
+msgstr "Hizmeti başlat"
+
+#, fuzzy
+msgid "Start UFlinux"
+msgstr "UFlinux'ı dene"
+
 msgid "Start with the essentials."
 msgstr "Temel öğelerle başla."
+
+msgid "Start with the two lines that tell you most of what a report needs:"
+msgstr ""
+
+msgid ""
+"Starts the machine without the desktop: a text login, with the network up."
+msgstr ""
 
 msgid "starts the print scheduler and the network discovery service,"
 msgstr "yazdırma zamanlayıcısını ve ağ keşif hizmetini başlatır,"
@@ -12085,6 +14773,9 @@ msgstr "Desteklenen bir tabanda kalma"
 msgid "Staying on a supported combination"
 msgstr "Desteklenen bir kombinasyonda kalma"
 
+msgid "Steps of five, in either direction."
+msgstr ""
+
 msgid "Still open"
 msgstr "Hâlâ açık"
 
@@ -12097,8 +14788,25 @@ msgstr "Mağaza"
 msgid "Store → Discover"
 msgstr "Depo → Keşfet"
 
+#, fuzzy
+msgid "Store → Manage → Installed"
+msgstr "Yönet → Yüklü"
+
+#, fuzzy
+msgid "Store → Manage → Preferences"
+msgstr "Yönet → Tercihler"
+
 msgid "Store and package catalog online"
 msgstr "Çevrimiçi dükkân ve paket kataloğu"
+
+msgid "Store says the catalogue has not been built yet."
+msgstr ""
+
+msgid "Store sources, refresh interval, install scope."
+msgstr ""
+
+msgid "Store still shows the rest. Check the connection, then "
+msgstr ""
 
 msgid "Store the same PEM pair as "
 msgstr "Aynı PEM çiftini şu şekilde depola "
@@ -12108,6 +14816,10 @@ msgstr "store.uflinux.org"
 
 msgid "Stripped executables: "
 msgstr "Sökülmüş yürütülebilir dosyalar: "
+
+#, fuzzy
+msgid "Subpackages"
+msgstr " alt paketler "
 
 msgid "Super+Down"
 msgstr "Super+Down"
@@ -12143,7 +14855,14 @@ msgstr "Destekleniyor"
 msgid "Suspend"
 msgstr "Askıya al"
 
+msgid "Switch the power profile without opening a panel."
+msgstr ""
+
 msgid "Switch to "
+msgstr "'a geç' "
+
+#, fuzzy
+msgid "Switch user"
 msgstr "'a geç' "
 
 msgid "Switch workspace"
@@ -12152,7 +14871,24 @@ msgstr "Çalışma alanı değiştir"
 msgid "switched off by default"
 msgstr "varsayılan olarak kapalı"
 
+msgid "Symptom"
+msgstr ""
+
+#, fuzzy
+msgid "System"
+msgstr "Dosya Sistemi"
+
 msgid "System Information"
+msgstr "Sistem Bilgileri"
+
+msgid ""
+"System Information lists every storage device the kernel found, with its "
+"model,\n"
+"capacity and driver, and exports the list as a report — see\n"
+msgstr ""
+
+#, fuzzy
+msgid "System Monitor"
 msgstr "Sistem Bilgileri"
 
 msgid ""
@@ -12161,14 +14897,25 @@ msgstr ""
 "Sistem paketleri, çekirdek, uygulamalar ve tarayıcı bir P-384 anahtarı "
 "paylaşıyor. "
 
+#, fuzzy
+msgid "System tools"
+msgstr "Sistem araçları ve bileşenleri"
+
 msgid "System tools and components"
 msgstr "Sistem araçları ve bileşenleri"
+
+#, fuzzy
+msgid "System-wide defaults live under "
+msgstr "Kullanıcı tercihleri "
 
 msgid "Systems obtain kernel updates from "
 msgstr "Sistemler çekirdek güncellemelerini şuradan alır: "
 
 msgid "Tab"
 msgstr "Tab"
+
+msgid "Take a picture with the machine's camera"
+msgstr ""
 
 msgid ""
 "Take screenshots or record part of your UFLinux desktop using the Print "
@@ -12201,6 +14948,10 @@ msgstr "Görev çubuğu arama eşleşen uygulamaları ve bir dosya gösterir"
 msgid "Tasks"
 msgstr "Görevler"
 
+#, fuzzy
+msgid "Templates"
+msgstr "Güncellemeler"
+
 msgid ""
 "Ten package origins run independently on each architecture. They include "
 msgstr ""
@@ -12212,6 +14963,9 @@ msgstr "Uçbirim"
 
 msgid "Terminal (Ptyxis)"
 msgstr "Terminal (Ptyxis)"
+
+msgid "Test memory (Memtest86+)"
+msgstr ""
 
 msgid ""
 "Test-only hostapd and dnsmasq packages are not desktop dependencies, and the "
@@ -12226,6 +14980,14 @@ msgstr ""
 "bağımlılığı değildir. Eksik test\n"
 "altyapıları, sessizce kapsam iddia etmek yerine kapıyı başarısız kılar."
 
+#, fuzzy
+msgid "Text Editor"
+msgstr "GNOME Metin Düzenleyici"
+
+#, fuzzy
+msgid "Text installer"
+msgstr "Metin tabanlı yükleyici"
+
 msgid "text setup wizard"
 msgstr "metin kurulum sihirbazı"
 
@@ -12234,6 +14996,11 @@ msgstr "Metin tabanlı yükleyici"
 
 msgid "Text-based Installer"
 msgstr "Metin tabanlı Yükleyici"
+
+msgid ""
+"That control talks to the monitor over DDC/CI, and some monitors ignore it. "
+"Use the monitor's own menu."
+msgstr ""
 
 msgid ""
 "That device tree describes the display pipeline and its HDMI output, so a "
@@ -12249,12 +15016,22 @@ msgid "That driver is "
 msgstr "O sürücü "
 
 msgid ""
+"That is the fifteen-second rollback: a mode the panel cannot confirm is "
+"reverted, so a monitor that cannot show it does not leave you blind. Try a "
+"lower resolution or a smaller scale."
+msgstr ""
+
+msgid ""
 "That is why two of the six targets are labelled experimental and why release "
 "notes describe\n"
 "device images as a preview."
 msgstr ""
 "İşte bu yüzden altı hedeften ikisi deneysel olarak işaretlenmiş ve yayın "
 "notlarında cihaz görüntüleri önizleme olarak tanımlanmıştır."
+
+#, fuzzy
+msgid "That third package also carries "
+msgstr "Masaüstü paketi ayrıca kurar "
 
 msgid "the "
 msgstr "şey "
@@ -12278,10 +15055,20 @@ msgstr ""
 "barındırılan runner'ları sağlamaz; workflow\n"
 "GitHub tarafından barındırılan runner'ları talep etmeye devam eder."
 
+msgid ""
+"The actions that ask, and what they are allowed to do, are listed below."
+msgstr ""
+
 msgid "The Adreno GPU firmware is in the initramfs too."
 msgstr "Adreno GPU yazılımı da initramfs içinde."
 
 msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"Kurulu uygulamaları gösteren UFlinux Dosyalar uygulamasındaki Uygulamalar "
+"sayfası"
+
+#, fuzzy
+msgid "The applications UFLinux builds or republishes itself."
 msgstr ""
 "Kurulu uygulamaları gösteren UFlinux Dosyalar uygulamasındaki Uygulamalar "
 "sayfası"
@@ -12310,6 +15097,9 @@ msgstr ""
 "nedenle derleme, küçük bir yama\n"
 " ile GRUB'u derler ve bağımsız bir imaj yazar "
 
+msgid "The brightness slider does nothing on an external monitor."
+msgstr ""
+
 msgid "The browser client"
 msgstr "Tarayıcı istemcisi"
 
@@ -12326,6 +15116,9 @@ msgstr "Derleme şunları ayarlar "
 msgid "The build uses Clang, ThinLTO where supported, and "
 msgstr "Derleme, desteklendiği yerlerde Clang ve ThinLTO kullanır ve "
 
+msgid "The button is a link of the form "
+msgstr ""
+
 msgid ""
 "The card waits briefly for its first images and shows icons for windows it "
 "cannot capture\n"
@@ -12341,6 +15134,21 @@ msgstr ""
 " yapılmasına izin verir ve her kart için en fazla 64 küçük resim tutar; "
 "bunların her biri en fazla 320 × 180 pikseldir.\n"
 
+msgid ""
+"The catalogue is downloaded once and searched inside your browser, so "
+"results appear\n"
+"while you type and no search term is sent anywhere. The site is a snapshot "
+"of the\n"
+"repositories, rebuilt once a day, so something published in the last few "
+"hours may\n"
+"not be listed yet — the Store on the machine reads the live repository and "
+"will see\n"
+"it first. The web Store is deliberately not indexed by search engines, so\n"
+"searching the web for a UFLinux package usually finds this documentation "
+"rather than\n"
+"the catalog."
+msgstr ""
+
 msgid "the catalogue, the search index, the downloaded indexes and the icons"
 msgstr "katalog, arama dizini, indirilen dizinler ve simgeler"
 
@@ -12350,6 +15158,14 @@ msgid ""
 msgstr ""
 "Saat, ConnMan'in kendi SNTP istemcisiyle doğru tutulur, bu yüzden ayrı bir "
 "zaman görevlisi çalıştırmazsınız."
+
+msgid ""
+"The clock matters here: certificates are only as good as the time they are "
+"checked\n"
+"against, and UFLinux keeps the clock in step with public time servers "
+"through\n"
+"ConnMan. See "
+msgstr ""
 
 msgid ""
 "The clock opens a popover with a month-navigable calendar and a notification "
@@ -12365,6 +15181,14 @@ msgstr ""
 "sunan bir bildirim merkezine sahip bir popover açar. Mako'nun kendisi ise "
 "özetlere göre gruplanmış koyu renkli yuvarlak kartlar şeklinde tasarlanmış "
 "olup görev çubuğunun hemen sağ altında sabitlenmiştir."
+
+msgid "The clock popover with a calendar and the notification list"
+msgstr ""
+
+msgid ""
+"The commands UFLinux adds to a standard Alpine system, what each one takes, "
+"and where your own settings are stored."
+msgstr ""
 
 msgid "the compressor"
 msgstr "kompresör"
@@ -12463,6 +15287,16 @@ msgstr ""
 "hızlı yoldur. UFlinux\n"
 
 msgid ""
+"The desktop image installs no SSH server, no web server and no print server "
+"of its\n"
+"own, so a machine sitting on a network listens to almost nothing: it asks "
+"for\n"
+"outgoing connections — DNS, time, updates — and does not accept incoming "
+"ones.\n"
+"Two things change that, and both are your decision:"
+msgstr ""
+
+msgid ""
 "The desktop includes Files, Software, System Information, Mission Center, "
 "Ptyxis,\n"
 "and media tools. Try the Firefox ESR-based UFLinux Web Browser from the "
@@ -12481,6 +15315,10 @@ msgstr ""
 "video ile gelir. Küçük resimleri veya önizlemeyi denemek için Dosyalar'da "
 "bir örnek açın, veya bir dizin içinde sağ tıklayarak paketlenmiş bir şemadan "
 "bir belge oluşturun. Gördün mü? "
+
+#, fuzzy
+msgid "The desktop itself"
+msgstr "Tüm masaüstleri"
 
 msgid "The desktop meta package pulls in "
 msgstr "Masaüstü meta paketi içeri çeker "
@@ -12522,6 +15360,12 @@ msgstr ""
 "Sabitlenmiş görev çubuğu\n"
 "favorileri şurada bulunur: "
 
+msgid "The desktop starts, but animations stutter or a window is garbled."
+msgstr ""
+
+msgid "The desktop, its settings, the session, defaults, installer and tools."
+msgstr ""
+
 msgid ""
 "The device build stage has tests for disk geometry, identifiers, package "
 "set, boot\n"
@@ -12534,6 +15378,13 @@ msgstr ""
 "yapılandırması ve derleme sonrası disk doğrulamasına yönelik testler "
 "bulunur; ayrıca her paket adı\n"
 "canlı Alpine ve sabitlenmiş Nura dizinleriyle karşılaştırılır."
+
+msgid "The Email app asking you to add your first account"
+msgstr ""
+
+#, fuzzy
+msgid "The entries"
+msgstr "Aşamalar"
 
 msgid "The ESP carries both boot chains, and both read the same generated "
 msgstr ""
@@ -12568,6 +15419,21 @@ msgstr "Orange Pi RV2 gibi SpacemiT K1 kartları için deneysel riscv64 imajı."
 
 msgid "The Files index also powers "
 msgstr "Dosyalar indeksi de güçlendirir "
+
+msgid "The files that begin "
+msgstr ""
+
+msgid ""
+"The first is what the session thinks it is running, the second is the "
+"graphics path\n"
+"the compositor chose. "
+msgstr ""
+
+msgid "The first plain launch of "
+msgstr ""
+
+msgid "The Flatpak route"
+msgstr ""
 
 msgid ""
 "The flyout is a grid of square icons above the panel, four to eight columns "
@@ -12640,9 +15506,6 @@ msgstr ""
 "hizmeti\n"
 "masaüstü meta'sında yer alır ancak yalnızca fixture düzeyinde doğrulamaya "
 "sahiptir."
-
-msgid "The greeter is ReGreet, running inside "
-msgstr "Karşılama birimi içeride çalışan ReGreet'tir. "
 
 msgid ""
 "The GRUB package installs a trigger that regenerates the bootloader "
@@ -12817,6 +15680,27 @@ msgstr ""
 "Örnek diskleri ve bölüm seçeneklerini listelenen yükleyici depolama sayfası"
 
 msgid ""
+"The installer turns the menu off when it finishes, because the machine boots "
+"the\n"
+"same way every time and the countdown only slows it down. To bring it back, "
+"open\n"
+msgstr ""
+
+msgid ""
+"The installer writes the system unencrypted, which is what makes a system "
+"that\n"
+"boots everywhere also boot on a machine with an unusual controller. Encrypt "
+"the\n"
+"data that leaves the machine: "
+msgstr ""
+
+msgid ""
+"The installer's optional suites — Office, Graphics, Development, HTPC,\n"
+"Virtualization and Gaming — add larger collections in one step. Choose them\n"
+"while installing, or install the same packages later from Store."
+msgstr ""
+
+msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
 "browser client, codecs, and how to enable it."
 msgstr ""
@@ -12828,6 +15712,9 @@ msgstr "ISO derlemesi, seçtiği çekirdekte bu yetenekleri kontrol eder.\n"
 
 msgid "The kernel command line uses "
 msgstr "Çekirdek komut satırı şunu kullanır "
+
+msgid "The kernel flavours, their modules and the NVIDIA driver pair."
+msgstr ""
 
 msgid ""
 "The kernel is installed from an APK and its version is pinned on the device "
@@ -12848,6 +15735,10 @@ msgstr ""
 "Çekirdek burada derlenmez. Bir çalıştırmanın ilk adımı, çekirdek deposunun "
 "en yeni sürümünü çözer ve bu etiketi şu şekilde dışa aktarır: "
 
+#, fuzzy
+msgid "The key is installed by the "
+msgstr "Yüklü çekirdek şudur: "
+
 msgid "the layout, and every size"
 msgstr "düzeni ve her boyutu"
 
@@ -12857,6 +15748,13 @@ msgstr "Yaprak, değiştirilmeden şurdan kopyalanmış basitleştirilmiş logod
 msgid "The leaf logo"
 msgstr "Yaprak logosu"
 
+msgid ""
+"The line that tells the Store this package is an application and which "
+"component it is. Alpine publishes no application metadata of its own, so "
+"without this line a program is a package with a name, not an entry in a "
+"catalogue."
+msgstr ""
+
 msgid "The live image includes the "
 msgstr "Canlı görüntü şunları içerir "
 
@@ -12865,6 +15763,9 @@ msgstr "Canlı görüntü kök dosya sistemini RAM'e yükler ve Alpine'in "
 
 msgid "The live media carries "
 msgstr "Yayınlanan medya "
+
+msgid "The live media shows its own menu for thirty seconds on every boot: "
+msgstr ""
 
 msgid ""
 "The live root unpacks the desktop into tmpfs, whose default capacity is 75% "
@@ -12897,6 +15798,13 @@ msgstr ""
 "Canlı oturum tamamen medyadan çalışır ve masaüstüne\n"
 "ulaşmak için ağ bağlantısına ihtiyaç duymaz. Bilinmesi gereken iki şey:"
 
+#, fuzzy
+msgid "The local greeter runs inside "
+msgstr "Karşılama birimi içeride çalışan ReGreet'tir. "
+
+msgid "The local sign-in screen selects the last user. Choose "
+msgstr ""
+
 msgid ""
 "The login form posts to the gateway, which authenticates through the same "
 "PAM service, mints\n"
@@ -12915,8 +15823,17 @@ msgstr ""
 "gerçek RDP'yi kullanır. Oturumla ilgili jetonun dışında sunucu tarafında "
 "hiçbir şey saklanmaz."
 
+msgid "The main Flatpak site. Most vendors publish here first."
+msgstr ""
+
 msgid "The mapping is handled by "
 msgstr "Eşleştirme şunun tarafından işlenir "
+
+msgid "The media is write-protected or mounted read-only."
+msgstr ""
+
+msgid "The menu then waits five seconds. "
+msgstr ""
 
 msgid "The module index is regenerated for the installed kernel."
 msgstr "Modül indeksi yüklü çekirdek için yeniden oluşturulur."
@@ -12938,6 +15855,16 @@ msgstr ""
 "atanmıştır\n"
 
 msgid ""
+"The name UFLinux shows, when the upstream name is a project name rather than "
+"what the program is. "
+msgstr ""
+
+msgid ""
+"The name, icon, comment, categories and search keywords in the Start menu, "
+"the panel and Files."
+msgstr ""
+
+msgid ""
 "The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, "
 "and the total\n"
 "barely moved. These measurements do "
@@ -12956,8 +15883,15 @@ msgstr ""
 "7.4 serisinin en yeni sürümü, sürüm adayı dahil, çünkü yama kümesi 7.4 için "
 "yazılmış, ayrıca Orange Pi RV2 yama kümesi ve ağaca gömülü bir "
 
+msgid "The normal boot: graphical desktop, quiet messages, startup animation."
+msgstr ""
+
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr "Gövde üzerindeki AIC USB Wi-Fi cihazı ("
+
+#, fuzzy
+msgid "The optional "
+msgstr " ops\n"
 
 msgid ""
 "The optional Nura repository is a separate distribution. When the Alpine "
@@ -13026,8 +15960,22 @@ msgstr "Paket kataloğu"
 msgid "The package manager is "
 msgstr "Paket yöneticisi şudur: "
 
+msgid "The package manager is too old for the repository format. Follow the "
+msgstr ""
+
 msgid "The package set is the desktop meta plus the UFLinux "
 msgstr "Paket kümesi masaüstü meta'sı ile birlikte UFLinux "
+
+msgid ""
+"The packaged copy is smaller, uses the system libraries, and updates with\n"
+"everything else."
+msgstr ""
+
+#, fuzzy
+msgid "The page names are "
+msgstr ""
+". Suite adları\n"
+"şunlardır "
 
 msgid ""
 "The page tells you the truth in words: whether printing is off, enabled at "
@@ -13063,6 +16011,9 @@ msgstr ""
 "temizlenmez. Mevcut IPv4 ve IPv6\n"
 "yolları arayüzde görünür."
 
+msgid "The panel, Start menu or desktop icons stopped behaving."
+msgstr ""
+
 msgid "The physical power button"
 msgstr "Fiziksel güç düğmesi"
 
@@ -13096,6 +16047,9 @@ msgstr ""
 "x86_64 makineler için önceden yüklenmiş UFLinux disk imajları; BIOS ve UEFI "
 "bir diskte önyükleme yapar."
 
+msgid "The Printing page in Settings with the enable switch"
+msgstr ""
+
 msgid ""
 "The progress bar shows the current installation stage. You can retry or "
 "skip\n"
@@ -13112,8 +16066,18 @@ msgstr ""
 ". Masaüstü sürümünde pencereyi kapatabilir\n"
 "ve ilerlemeyi görmek için yeniden açabilirsin."
 
+msgid "The Ptyxis terminal running a few commands"
+msgstr ""
+
+msgid "The radio is off until you ask."
+msgstr ""
+
 msgid "The real BusyBox "
 msgstr "Gerçek BusyBox "
+
+#, fuzzy
+msgid "The recipe"
+msgstr "Tarayıcı istemcisi"
 
 msgid ""
 "The recorder reads state and metadata; it does not change hardware settings "
@@ -13154,6 +16118,9 @@ msgstr ""
 msgid "the repositories themselves, which stay the system's"
 msgstr "depoların kendileri, bunlar sistemin"
 
+msgid "The root account exists but has no usable password, so "
+msgstr ""
+
 msgid ""
 "The root partition grows to fill the virtual disk on first boot, so "
 "enlarging the image\n"
@@ -13169,6 +16136,12 @@ msgstr ""
 
 msgid "the same "
 msgstr "aynısı "
+
+#, fuzzy
+msgid "The same address serves four architectures — "
+msgstr ""
+". Her bir\n"
+"mimari için imzalanmış indeks "
 
 msgid "The same menu, for keyboards with only one Super key"
 msgstr "Yalnızca bir Super tuşuna sahip klavyeler için aynı menü"
@@ -13189,6 +16162,13 @@ msgid ""
 msgstr ""
 "aynısı, ayrıca en yeni NVIDIA açık GPU çekirdek modülleri üçüncü bir paket "
 "olarak"
+
+#, fuzzy
+msgid "The screen"
+msgstr "Ekranı kilitle"
+
+msgid "The screen locks me out when I connect remotely."
+msgstr ""
 
 msgid ""
 "The search field takes focus when available. Arrow keys move through results "
@@ -13242,6 +16222,16 @@ msgid ""
 msgstr ""
 "sistem paketleri, çekirdek ve uygulamalar için imzalı UFLinux deposu, ek "
 "olarak eşleşen Alpine "
+
+#, fuzzy
+msgid "The signed, compressed index for one architecture."
+msgstr ""
+". Her bir\n"
+"mimari için imzalanmış indeks "
+
+#, fuzzy
+msgid "The signing key."
+msgstr "İmzalama anahtarları"
 
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
 msgstr "Simp1e şeması ve onun Adwaita-dark varyantı (iki) ile yayımlar"
@@ -13317,8 +16307,17 @@ msgstr ""
 "bileşenleri uygulama\n"
 "gezintisinden gizler. Seç "
 
+msgid ""
+"The Store page: summary, description, screenshots, licence, homepage, "
+"categories."
+msgstr ""
+
 msgid "The store's source is "
 msgstr "Mağazanın kaynağı "
+
+#, fuzzy
+msgid "The swap file "
+msgstr "swapfile"
 
 msgid "The swapfile"
 msgstr "swapfile"
@@ -13364,6 +16363,11 @@ msgid "The two "
 msgstr "İki "
 
 msgid ""
+"The UFLinux boot menu, what each entry does, and how to get a machine back "
+"when the desktop will not start."
+msgstr ""
+
+msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
 msgstr ""
 "UFLinux C kütüphanesi: runtime, dev, debug, utils, libintl (beş) — bakınız "
@@ -13393,6 +16397,9 @@ msgstr ""
 "varsayılan CPU hafifletme politikası ve sistemin uyguladığı G/Ç ile bellek "
 "ayarlamaları."
 
+msgid "The UFLinux login screen with one account selected and a Login button"
+msgstr ""
+
 msgid ""
 "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\n"
 "with the taskbar panels, which use plain GTK4 inside the desktop shell."
@@ -13407,6 +16414,9 @@ msgstr "Ağ menüsü açık olan UFLinux görev çubuğu"
 msgid "The UFLinux Web Browser in its dark appearance"
 msgstr "UFLinux Web Tarayıcısı koyu görünümünde"
 
+msgid "The UFLinux web Store front page with featured apps"
+msgstr ""
+
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
 msgstr "Sıkıştırılmamış görüntü 6144 MiB'dir, ya da  için 5120 MiB "
 
@@ -13419,8 +16429,27 @@ msgstr "Birleşik masaüstü varsayılan oturumdur: "
 msgid "The upstream bootloader splash is kept unaltered as "
 msgstr "Üst akış önyükleme programı açılış ekranı değiştirilmeden korunur "
 
+msgid "The upstream source is pinned to a release or commit with a checksum."
+msgstr ""
+
 msgid "The USB RTL8153 Ethernet device ("
 msgstr "USB RTL8153 Ethernet cihazı ("
+
+msgid "The volume is encrypted. Enter its passphrase to open it."
+msgstr ""
+
+msgid "The volume is nearly full, so a copy into it may fail."
+msgstr ""
+
+msgid ""
+"The volume, brightness and mute verbs are what the keyboard's media keys "
+"run, so\n"
+"a binding you add yourself can use exactly the same command. A script that "
+"needs\n"
+"a password-free action passes JSON on standard input; the password is never "
+"an\n"
+"argument, so it cannot appear in a process list."
+msgstr ""
 
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
 msgstr "Duvar kağıdı seçici, birlikte verilen koleksiyonla başlar ve\n"
@@ -13435,6 +16464,15 @@ msgstr ""
 
 msgid "The web Store"
 msgstr "Web Dükkânı"
+
+msgid "The web Store lists apps you can install on UFLinux."
+msgstr ""
+
+msgid "The web, with uBlock Origin and a codec filter"
+msgstr ""
+
+msgid "The window layouts you saved."
+msgstr ""
 
 msgid ""
 "The wizard offers the same disk choices and software suites as the "
@@ -13484,6 +16522,10 @@ msgstr "Sonra derleme sertifikasını ile doğrula "
 msgid "There is no "
 msgstr "Yoktur "
 
+#, fuzzy
+msgid "There is no root password"
+msgstr "Yoktur "
+
 msgid ""
 "These are QEMU software-rendering measurements. Background figures include "
 "the session service\n"
@@ -13505,12 +16547,22 @@ msgstr ""
 msgid "These controls help reproducibility, but "
 msgstr "Bu kontroller tekrarlanabilirliğe yardımcı olur, ancak "
 
+msgid ""
+"These names are the ones the Start menu, the taskbar and Files show. The "
+"name in\n"
+"brackets is the upstream project, which is what a repository calls the same "
+"app."
+msgstr ""
+
 msgid "These pages are a reader-facing rewrite of the developer notes in "
 msgstr ""
 "Bu sayfalar, geliştirici notlarının okuyucuya yönelik yeniden yazımıdır "
 
 msgid "These steps describe the current installer. See "
 msgstr "Bu adımlar mevcut yükleyiciyi açıklar. Bakınız "
+
+msgid "third"
+msgstr ""
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr ""
@@ -13631,8 +16683,26 @@ msgstr ""
 "destek araçları tekil uygulamalarla çalışabilir, ama temel kalıbın parçası "
 "değildir."
 
+msgid "Toggle the output and the input."
+msgstr ""
+
 msgid "Toggle the virtual desktop Overview"
 msgstr "Sanal masaüstünü değiştir"
+
+msgid "Torrents and magnet links"
+msgstr ""
+
+msgid ""
+"Translations come from the application when it ships them. Where it does "
+"not, UFLinux\n"
+"supplies the launcher wording, which is why the Start menu reads in one "
+"language\n"
+"instead of a mixture. Icons come from the installed icon theme, with Adwaita "
+"as the\n"
+"fallback; an application that ships no usable icon is the one case where a "
+"UFLinux\n"
+"recipe adds artwork of its own, and\n"
+msgstr ""
 
 msgid "Trash"
 msgstr "Çöp"
@@ -13643,8 +16713,25 @@ msgstr "Çöp ve Bluetooth"
 msgid "Tray icons"
 msgstr "Sepet simgeleri"
 
+msgid "Troubleshooting"
+msgstr ""
+
+msgid "Trust"
+msgstr ""
+
 msgid "Try again"
 msgstr "Tekrar dene"
+
+msgid ""
+"Try another port, and for an external drive another cable: most\n"
+"\"dead\" drives are a cable."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Try or\n"
+"install UFlinux"
+msgstr "UFlinux kurulsun"
 
 msgid "Try the keys you plan to use in your password."
 msgstr "Şifrenizde kullanmak istediğiniz anahtarları deneyin."
@@ -13659,11 +16746,30 @@ msgstr ""
 "UFlinux'ta yazdırma ve taramayı açın, bir yazıcı ekleyin ve Belge "
 "Tarayıcı'yı kullanın."
 
+#, fuzzy
+msgid "Turn printing on to add a printer and share jobs on your network."
+msgstr ""
+"UFlinux'ta yazdırma ve taramayı açın, bir yazıcı ekleyin ve Belge "
+"Tarayıcı'yı kullanın."
+
+#, fuzzy
+msgid "Turn the CPU vulnerability workarounds back on from the next boot."
+msgstr "CPU güvenlik açığı çözümleri"
+
+#, fuzzy
+msgid "Turning a repository source on or off"
+msgstr "bir depo yanıt vermediğinde"
+
 msgid "Turning it off"
 msgstr "Kapatmak"
 
 msgid "Turning printing on"
 msgstr "Yazdırmayı açma"
+
+msgid ""
+"Two app stores come ready to use on UFLinux. Where Flatpak apps come from, "
+"where they are installed, and how they update."
+msgstr ""
 
 msgid "Two consequences follow:"
 msgstr "İki sonuç ortaya çıkar:"
@@ -13671,8 +16777,31 @@ msgstr "İki sonuç ortaya çıkar:"
 msgid "Two decisions, both about what happens before the desktop appears."
 msgstr "İki karar, her ikisi de masaüstü görünmeden önce ne olacağına ilişkin."
 
+msgid "Two deliberate trade-offs"
+msgstr ""
+
 msgid "Two levers make the desktop easier to read:"
 msgstr "İki şey masaüstünü daha okunur kılar:"
+
+msgid ""
+"Two more choices are readable from a running machine. Transparent huge pages "
+"default\n"
+"to "
+msgstr ""
+
+msgid "Two small tools come with Disks for the same job from the other end:"
+msgstr ""
+
+msgid "Two things that look like bugs and are not"
+msgstr ""
+
+msgid "Two things worth knowing about the session"
+msgstr ""
+
+msgid ""
+"Two ways to\n"
+"install"
+msgstr ""
 
 msgid "Two websites cover the same software from two points of view: the "
 msgstr "İki web sitesi aynı yazılımı iki açıdan kapsar: "
@@ -13743,6 +16872,10 @@ msgstr ""
 "misafiri çalıştır. APK ve modloop imzaları ayrı mekanizmalardır ve\n"
 "etkilenmezler."
 
+#, fuzzy
+msgid "UEFI firmware"
+msgstr "Aygıt Yazılımı"
+
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr "UEFI GRUB menüsü, seri kurulum ve kurulu XFS yeniden başlatma"
 
@@ -13763,6 +16896,14 @@ msgstr "UFLinux"
 
 msgid "UFLinux "
 msgstr "UFLinux "
+
+msgid ""
+"UFLinux boots through GRUB, which offers a small menu before the system "
+"starts.\n"
+"The installation writes the menu once and keeps it out of the way "
+"afterwards, so\n"
+"an ordinary restart shows the startup animation and then the sign-in screen."
+msgstr ""
 
 msgid "UFLinux boots with "
 msgstr "UFLinux ile başlatır "
@@ -13842,6 +16983,14 @@ msgid ""
 msgstr ""
 "UFLinux, kendi Wayland masaüstüne sahip olarak Alpine Linux üzerine inşa "
 "edilmiş bağımsız, hafif bir Linux dağıtımıdır."
+
+msgid ""
+"UFLinux is built on Alpine and keeps its security model, with two changes "
+"you will\n"
+"notice straight away: the root account is locked, and almost everything that "
+"needs\n"
+"it happens through a prompt for "
+msgstr ""
 
 msgid "UFLinux ISO initramfs and signed modloop images use "
 msgstr "UFLinux ISO initramfs ve imzalı modloop görüntüleri kullanır "
@@ -14027,6 +17176,12 @@ msgstr "UFlinux-project/store"
 msgid "UFLinux's own code and packages are "
 msgstr "UFLinux'in kendi kodu ve paketleri "
 
+#, fuzzy
+msgid "Under "
+msgstr ""
+"\n"
+"alt "
+
 msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls "
 "the stock\n"
@@ -14034,6 +17189,9 @@ msgid ""
 msgstr ""
 "Altta, oturum hizmeti ne libcups'e ne de libsane'e bağlanır: yerleşik\n"
 "komut satırı araçlarını çağırır ("
+
+msgid "Undo the last change."
+msgstr ""
 
 msgid "Unmount"
 msgstr "Ayır"
@@ -14044,6 +17202,14 @@ msgid ""
 msgstr ""
 "Yüklü sistemi başlatmadan önce hedef dosya sistemlerini sökün ve medyayı "
 "çıkarın."
+
+#, fuzzy
+msgid "Unsupported"
+msgstr "destekleniyor"
+
+#, fuzzy
+msgid "Update All"
+msgstr "Güncellemeler"
 
 msgid "Update the "
 msgstr "Güncelle "
@@ -14136,6 +17302,9 @@ msgstr "user / user"
 msgid "User preferences live under "
 msgstr "Kullanıcı tercihleri "
 
+msgid "Users"
+msgstr ""
+
 msgid ""
 "userspace for the open NVIDIA kernel modules: driver, libraries, utilities, "
 "firmware, OpenCL (five)"
@@ -14181,6 +17350,12 @@ msgstr "Bir indirmeyi doğrulama"
 msgid "Verifying published artifacts"
 msgstr "Yayımlanmış artefaktları doğrulama"
 
+msgid "Video files and streams"
+msgstr ""
+
+msgid "Video Player"
+msgstr ""
+
 msgid "VideoCore firmware"
 msgstr "VideoCore yazılımı"
 
@@ -14189,6 +17364,9 @@ msgstr "ile VideoCore yazılımı "
 
 msgid "VideoCore firmware, which loads the kernel directly"
 msgstr "Çekirdeği doğrudan yükleyen VideoCore yazılımı"
+
+msgid "Videos"
+msgstr ""
 
 msgid "View and sort"
 msgstr "Görüntüle ve sırala"
@@ -14219,6 +17397,9 @@ msgstr ""
 "çıktı başına tercihlerle birlikte 32 MiB'e ve 16 megapiksele kadar yerel "
 "dosyaları kabul eder. Yerleşik masaüstü kabuğu bunları arka plan\n"
 "yüzeylerine kendisi çizer — ayrı bir duvar kağıdı arka plan süreci yoktur."
+
+msgid "Wallpaper, theme choice, sign-in picture."
+msgstr ""
 
 msgid "Wallpapers"
 msgstr "Duvar kağıtları"
@@ -14259,11 +17440,19 @@ msgstr "Bir oturumun maliyeti nedir"
 msgid "What about Secure Boot?"
 msgstr "Peki ya Güvenli Başlat?"
 
+#, fuzzy
+msgid "What asks for a password"
+msgstr "şifre olmadan"
+
 msgid "What enabling does to the network"
 msgstr "Açmak ağa ne yapar"
 
 msgid "What every target does get checked"
 msgstr "Her hedefin neyin kontrol edildiğini alması"
+
+#, fuzzy
+msgid "What Files says"
+msgstr "Nedir"
 
 msgid "What gets written"
 msgstr "Ne yazılır"
@@ -14272,6 +17461,10 @@ msgid ""
 "What has actually been tested, with the measured numbers — and what has not."
 msgstr ""
 "Gerçekte ne test edilmiştir, ölçülen sayılarla — ve ne test edilmemiştir."
+
+#, fuzzy
+msgid "What is built"
+msgstr "Nasıl derlenir"
 
 msgid "What is covered"
 msgstr "Neler kapsanır"
@@ -14282,17 +17475,41 @@ msgstr "Görüntüde neler vardır"
 msgid "What is in the library"
 msgstr "Kütüphanede neler vardır"
 
+#, fuzzy
+msgid "What is reachable from the network"
+msgstr "Açmak ağa ne yapar"
+
 msgid "What is UFLinux?"
 msgstr "UFLinux nedir?"
 
+#, fuzzy
+msgid "What it decides"
+msgstr "Ne yapar"
+
 msgid "What it does"
+msgstr "Ne yapar"
+
+#, fuzzy
+msgid "What it holds"
 msgstr "Ne yapar"
 
 msgid "What it is"
 msgstr "Nedir"
 
+#, fuzzy
+msgid "What it is for"
+msgstr "Kimler için"
+
+#, fuzzy
+msgid "What it means"
+msgstr "Ne ölçtü"
+
 msgid "What it measured"
 msgstr "Ne ölçtü"
+
+#, fuzzy
+msgid "What it needs at runtime"
+msgstr "Görüntüde neler vardır"
 
 msgid "What lives there"
 msgstr "Orada ne yaşar"
@@ -14306,11 +17523,29 @@ msgstr "Bildirimleri ne gönderir"
 msgid "What starts when you sign in"
 msgstr "Oturum açtığınızda ne başlar"
 
+msgid "What the browser does by default"
+msgstr ""
+
+#, fuzzy
+msgid "What the entries actually change"
+msgstr "testlerin gerçekte neleri çalıştırdığı"
+
+msgid "What the feed holds, per package and architecture."
+msgstr ""
+
 msgid "What the initramfs carries"
 msgstr "initramfs'in neler taşıdığı"
 
+#, fuzzy
+msgid "What the Install button does"
+msgstr "Her çalıştırmanın ne yaptığı"
+
 msgid "What the lockfile pins"
 msgstr "lockfile'in neleri sabitlediği"
+
+#, fuzzy
+msgid "What the repository holds"
+msgstr "Pages deposu sağlar "
 
 msgid "What the test suite checks"
 msgstr "test paketinin neleri kontrol ettiği"
@@ -14324,6 +17559,15 @@ msgid ""
 msgstr ""
 "UFLinux oturumun nelerden oluştuğu — Pila, uflinux-desktop kabuğu, oturum "
 "hizmeti ve birlikte dağıtılan uygulamalar."
+
+#, fuzzy
+msgid "What to do"
+msgstr "Ne yapar"
+
+msgid ""
+"What to do when something on a UFLinux desktop does not behave — by symptom, "
+"with the commands that answer the question."
+msgstr ""
 
 msgid "What to expect on unusual hardware"
 msgstr "alışılmadık donanımda neler beklenmesi gerektiği"
@@ -14380,8 +17624,21 @@ msgstr ""
 msgid "When installation finishes, choose "
 msgstr "Kurulum bittiğinde, seç "
 
+msgid ""
+"When several sources offer one application, Store shows one page for it and "
+"lists\n"
+"the copies under "
+msgstr ""
+
 msgid "When something fails"
 msgstr "Bir şey başarısız olduğunda"
+
+#, fuzzy
+msgid "When the desktop will not start"
+msgstr "Masaüstü görünmezse"
+
+msgid "When the machine feels slow"
+msgstr ""
 
 msgid "When to use a PC image instead of the ISO"
 msgstr "ISO yerine bir PC imajı ne zaman kullanılır"
@@ -14395,17 +17652,32 @@ msgstr "Nerede"
 msgid "Where configuration lives"
 msgstr "Yapılandırmanın nerede bulunduğu"
 
+msgid "Where do my desktop settings live, and how do I start over?"
+msgstr ""
+
 msgid "Where each asset comes from"
 msgstr "Her varlığın nereden geldiği"
 
 msgid "Where is "
 msgstr "Nerede "
 
+#, fuzzy
+msgid "Where it runs"
+msgstr "Nerede "
+
 msgid "Where the files are"
+msgstr "Dosyaların nerede olduğu"
+
+#, fuzzy
+msgid "Where the files go"
 msgstr "Dosyaların nerede olduğu"
 
 msgid "Where the kernel comes from"
 msgstr "Çekirdeğin nereden geldiği"
+
+#, fuzzy
+msgid "Where things take space"
+msgstr "Ayarlar çalışma alanı"
 
 msgid "Where to file things"
 msgstr "Şeyleri nereye kaydetmek"
@@ -14428,11 +17700,20 @@ msgstr ""
 "ve nasıl temizleyeceğiniz."
 
 msgid ""
+"Where UFLinux software comes from: the signed repository, its signing key, "
+"what the server keeps, and how apk reads it."
+msgstr ""
+
+msgid ""
 "Where UFLinux's icons, wallpapers and logo come from, and what licences "
 "apply."
 msgstr ""
 "UFLinux'in simgelerinin, duvar kağıtlarının ve logosunun nereden geldiği ve "
 "hangi lisansların geçerli olduğu."
+
+#, fuzzy
+msgid "Where your own settings are"
+msgstr "Kendi ayarlarınız şu başlığın altında: "
 
 msgid "Which artifact to trust most"
 msgstr "En çok hangi artifact'e güvenilmeli"
@@ -14446,6 +17727,9 @@ msgid ""
 msgstr ""
 "UFLinux hangi CPU mimarileri için ISO oluşturuyor ve bunun ne kadarı "
 "gerçekte boot testinden geçmiş durumda."
+
+msgid "Which graphics path the compositor is using."
+msgstr ""
 
 msgid "Which layout"
 msgstr "Hangi düzen"
@@ -14477,6 +17761,12 @@ msgid ""
 msgstr ""
 "UFLinux ISO'ların initramfs ve modloop için Zstandard neden kullandığı ve "
 "bunun imaj boyutlarında neyi değiştirdiği."
+
+msgid "Why you may not see the menu"
+msgstr ""
+
+msgid "Wi-Fi is blocked."
+msgstr ""
 
 # Matched against installed GNOME translation catalogs.
 msgid "Window"
@@ -14523,6 +17813,9 @@ msgstr "Arşivlerle çalışma"
 msgid "Workarounds for CPU vulnerabilities."
 msgstr "CPU güvenlik açıkları için çözümler."
 
+msgid "Write a hardware report without running any benchmark."
+msgstr ""
+
 msgid "Write the "
 msgstr "Yaz "
 
@@ -14530,6 +17823,10 @@ msgid "Write the ISO to a USB stick with GNOME Disks, "
 msgstr "ISO'yu GNOME Disks ile bir USB belleğe yaz, "
 
 msgid "Writing an image"
+msgstr "Bir imaj yazma"
+
+#, fuzzy
+msgid "Writing an image to a stick"
 msgstr "Bir imaj yazma"
 
 msgid "Writing it"
@@ -14553,6 +17850,9 @@ msgstr "XFS"
 msgid "XFS on thin LVM"
 msgstr "ince LVM üzerinde XFS"
 
+msgid "Yes — "
+msgstr ""
+
 msgid ""
 "Yes — put a file in the right place and it replaces the packaged default "
 "rather than\n"
@@ -14563,6 +17863,13 @@ msgstr ""
 
 msgid "Yes. The "
 msgstr "Evet. "
+
+#, fuzzy
+msgid "Yes. The Store hides libraries and system tools from browsing, so "
+msgstr ""
+"Mağaza, varsayılan olarak sistem araçlarını, kütüphaneleri ve diğer "
+"bileşenleri uygulama\n"
+"gezintisinden gizler. Seç "
 
 msgid "You can change these preferences later in "
 msgstr "Bu tercihleri daha sonra "
@@ -14589,6 +17896,14 @@ msgstr "Bunların hepsini görsel olarak şu araçla yapabilirsiniz: "
 
 msgid "You can finish setup without a network connection."
 msgstr "Ağ bağlantısı olmadan kurulumu tamamlayabilirsiniz."
+
+msgid "You can type the same words yourself. Highlight an entry, press "
+msgstr ""
+
+msgid ""
+"You edited that file and the update would have overwritten it. Compare the "
+"two and keep one. See "
+msgstr ""
 
 msgid ""
 "you want a re-flashable golden image: a known-good disk state you can put "
@@ -14630,8 +17945,33 @@ msgstr "senin seçimin"
 msgid "Your installed system is unaffected"
 msgstr "Kurulu sistemin etkilenmez"
 
+#, fuzzy
+msgid "Your own compositor settings, if you added any."
+msgstr "Kendi ayarlarınız şu başlığın altında: "
+
+#, fuzzy
+msgid "Your own files live in "
+msgstr "Kendi ayarlarınız şu başlığın altında: "
+
+msgid "Your own files, ready to open"
+msgstr ""
+
 msgid "Your own settings live under "
 msgstr "Kendi ayarlarınız şu başlığın altında: "
+
+#, fuzzy
+msgid "Your password"
+msgstr " parolanızı yazın:"
+
+msgid "Your password, for that one tab."
+msgstr ""
+
+msgid "Your password, from the panel that changes it."
+msgstr ""
+
+#, fuzzy
+msgid "Your password."
+msgstr " parolanızı yazın:"
 
 msgid ""
 "your preferences, including the source order and per-application choices"
@@ -14666,6 +18006,25 @@ msgstr "zswap"
 
 msgid "zswap "
 msgstr "zswap "
+
+#~ msgid ""
+#~ " — a single-window compositor used only for the\n"
+#~ "login screen, not for the desktop. Signing in runs "
+#~ msgstr ""
+#~ " — yalnızca oturum açma ekranı için kullanılan, masaüstü için olmayan tek "
+#~ "pencere kompozitörü. Oturum açma çalışır "
+
+#~ msgid " option. Pila uses the "
+#~ msgstr " seçenek. Pila, "
+
+#~ msgid "Greeter"
+#~ msgstr "Karşılama ekranı"
+
+#~ msgid "ReGreet (one)"
+#~ msgstr "Selamla (bir)"
+
+#~ msgid "ReGreet with the adw-gtk3 dark theme"
+#~ msgstr "adw-gtk3 koyu temasıyla yeniden karşılama"
 
 #~ msgid ""
 #~ "\n"
@@ -14886,9 +18245,6 @@ msgstr "zswap "
 #~ msgid " DNS record (a "
 #~ msgstr " DNS kaydı (bir "
 
-#~ msgid " elsewhere — "
-#~ msgstr " başka yerde — "
-
 #~ msgid " environment to allow deployment from version tags such as "
 #~ msgstr " sürüm etiketlerinden dağıtımı sağlamak için ortam, örneğin "
 
@@ -14944,9 +18300,6 @@ msgstr "zswap "
 
 #~ msgid " for what else changes when you take over a fork."
 #~ msgstr " Bir fork'u ele geçirdiğinde başka ne değişir ki?"
-
-#~ msgid " from "
-#~ msgstr " şundan "
 
 #~ msgid ""
 #~ " from a plain public-key PEM, so an X.509 certificate is not accepted\n"
@@ -15120,9 +18473,6 @@ msgstr "zswap "
 #~ " özel APK'lerin.\n"
 #~ "Bir sonraki yayın, geçmişini mevcut Pages deposundan alır. Üst akış\n"
 #~ "paketleri ve ISO'lar Pages'te barındırılmaz."
-
-#~ msgid " on "
-#~ msgstr " üzerinde "
 
 #~ msgid ""
 #~ " on every architecture. Only x86_64 and aarch64 install a UFLinux kernel\n"
@@ -15437,9 +18787,6 @@ msgstr "zswap "
 #~ msgid ", from the apps repository)"
 #~ msgstr ", uygulamalar deposundan)"
 
-#~ msgid ", label "
-#~ msgstr ", etiket "
-
 #~ msgid ", pinned in the "
 #~ msgstr ", 'de sabitlenmiş "
 
@@ -15611,9 +18958,6 @@ msgstr "zswap "
 #~ "Bir sürüm etiketi dağıtım paketi kümesini oluşturur ve anahtarı yalnızca "
 #~ "güvenilir imzalama,\n"
 #~ "derleme ve yayımlama işlerine açar."
-
-#~ msgid "Add the "
-#~ msgstr "Ekle "
 
 #~ msgid ""
 #~ "An installed UFLinux system is an Alpine system. Updates are ordinary "
@@ -15994,9 +19338,6 @@ msgstr "zswap "
 #~ msgid "separate"
 #~ msgstr "ayır"
 
-#~ msgid "Settings → Pages"
-#~ msgstr "Ayarlar → Sayfalar"
-
 #~ msgid "Settings → Secrets and variables → Actions"
 #~ msgstr "Ayarlar → Sırlar ve değişkenler → Eylemler"
 
@@ -16033,14 +19374,6 @@ msgstr "zswap "
 #~ msgid "The distribution repository uses a custom Pages domain:"
 #~ msgstr "Dağıtım deposu özel bir Pages alanı kullanır:"
 
-#~ msgid ""
-#~ "the full stable update repository list — the signed UFLinux repository, "
-#~ "the matching\n"
-#~ "Alpine "
-#~ msgstr ""
-#~ "tam istikrar güncelleme deposu listesi — imzalı UFLinux depo, eşleşen\n"
-#~ "Alpine "
-
 #~ msgid "The kernel repository is signed with its "
 #~ msgstr "Çekirdek deposu kendi "
 
@@ -16066,9 +19399,6 @@ msgstr "zswap "
 #~ msgid ""
 #~ "the package project URL, which should point at your actual repository."
 #~ msgstr "gerçek deposunuza işaret etmesi gereken paket projesi URL'si."
-
-#~ msgid "The Pages repository provides "
-#~ msgstr "Pages deposu sağlar "
 
 #~ msgid "The repository keeps the current generation and "
 #~ msgstr "Depo mevcut nesli saklar ve "
@@ -16165,9 +19495,6 @@ msgstr "zswap "
 #~ "Gelen geliştirme imzalarını doğrular, yalnızca APK v2 imza akışını "
 #~ "değiştirir, dizinleri imzalar ve sonuçları doğrular."
 
-#~ msgid "What each run does"
-#~ msgstr "Her çalıştırmanın ne yaptığı"
-
 #~ msgid "What they are"
 #~ msgstr "Bunların ne olduğu"
 
@@ -16252,9 +19579,6 @@ msgstr "zswap "
 #~ " yayın meta verilerine sahip olduğu yayımlanmış varlıkları listeler. "
 #~ "v0.3.0 görüntüleri labwc ve Alpine'in Firefox ESR'sini kullanır. "
 
-#~ msgid " mail from the apps repository"
-#~ msgstr " uygulamalar deposundan e-posta"
-
 #~ msgid ""
 #~ " on the graphical or text welcome screen to prepare a\n"
 #~ "computer for another person. Select the storage layout, review the disk "
@@ -16265,9 +19589,6 @@ msgstr "zswap "
 #~ "bilgisayarı hazırlamak üzere grafiksel veya metinli hoş geldiniz "
 #~ "ekranında. Depolama düzenini seç, disk değişikliklerini incele\n"
 #~ "ve kurulumu onayla. Seç "
-
-#~ msgid " root at "
-#~ msgstr " şuna kök sal "
 
 #~ msgid ""
 #~ " to\n"
@@ -16347,9 +19668,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ ".\n"
 #~ "Seç "
-
-#~ msgid ". Leave space for the installed files and package cache."
-#~ msgstr ". Yüklü dosyalar ve paket önbelleği için boşluk bırak."
 
 #~ msgid ""
 #~ ". Live images unpack into a tmpfs root whose default capacity is 75% of "
@@ -16439,9 +19757,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ "Bir klasörü yeni sekme veya panelde açma gibi işlemler için üzerine sağ "
 #~ "tıkla."
-
-#~ msgid "Scan for networks"
-#~ msgstr "Ağları tara"
 
 #~ msgid "Search key"
 #~ msgstr "Arama tuşu"

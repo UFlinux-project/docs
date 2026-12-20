@@ -8,6 +8,8 @@ source: docs/installing.md
 
 import UpstreamSource from '../../components/UpstreamSource.astro';
 
+import Screenshot from '../../components/Screenshot.astro';
+
 **Before your first upgrade**, verify the new key and install Zstandard-enabled apk-tools using the [migration guide](https://github.com/UFlinux-project/uflinux/blob/main/docs/apkv3.md). You can also install from a fresh image.
 
 UFLinux publishes applications, system packages, GPU drivers and kernels together.
@@ -22,8 +24,12 @@ v3 https://repo.uflinux.org/apk/v3.25/uflinux
 Check the signing keys in `/etc/apk/keys` against the distribution source before
 running `doas apk update` and `doas apk upgrade`. The signed index for each
 architecture is `Packages.adb`. Old repository addresses have no redirects.
+[Packages and repositories](reference/packages.md) gives the key fingerprint, the
+layout of the repository and the host the installation images are served from.
 
 ## Staying on a supported combination
+
+<Screenshot name="software-updates" />
 
 UFLinux pins one Alpine release. **Do not mix edge packages or another Alpine release
 branch into the system** — the desktop stack is built and tested against one branch, and

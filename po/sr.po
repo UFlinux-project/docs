@@ -39,6 +39,13 @@ msgstr ""
 
 msgid ""
 "\n"
+"and asks for your password, because changing what a machine installs from is "
+"a\n"
+"system change."
+msgstr ""
+
+msgid ""
+"\n"
 "and is a setting in "
 msgstr ""
 "\n"
@@ -83,6 +90,13 @@ msgstr ""
 "\n"
 "дугмићи вам омогућавају да зауставите планер не мењајући подешавање при "
 "покретању."
+
+msgid ""
+"\n"
+"by the project, built from source for four architectures and published to "
+"the same\n"
+"signed repository as the system itself, or it is "
+msgstr ""
 
 msgid ""
 "\n"
@@ -195,6 +209,16 @@ msgstr ""
 "у менију са три тачке или га отворите из Датотека. АПК чији се потпис не "
 "може\n"
 "потврдити захтева засебну потврду и нову ауторизацију администратора."
+
+msgid ""
+"\n"
+"installs anything in the enabled repositories, including Alpine's, and\n"
+msgstr ""
+
+msgid ""
+"\n"
+"installs them, verifies the key digest above and "
+msgstr ""
 
 msgid ""
 "\n"
@@ -330,6 +354,12 @@ msgstr ""
 "\n"
 "подршка"
 
+#, fuzzy
+msgid ""
+"\n"
+"tab, choose "
+msgstr ", изабери "
+
 msgid ""
 "\n"
 "the image writes "
@@ -462,6 +492,11 @@ msgstr ""
 "снимање у десктопском харнесу."
 
 msgid ""
+"\n"
+"will tell you when an update is available for a device that supports it."
+msgstr ""
+
+msgid ""
 " — a compressed cache in front of a compressed device would compress\n"
 "the same page twice. Above 4 GiB, the service can add disk swap at priority "
 "10 in the background.\n"
@@ -479,18 +514,16 @@ msgstr ""
 " — списак процеса који се извршавају, које можете сортирати по било којој "
 "колони."
 
-msgid ""
-" — a single-window compositor used only for the\n"
-"login screen, not for the desktop. Signing in runs "
-msgstr ""
-" — композитор са једним прозором који се користи само за\n"
-"екран за пријављивање, а не за радни сто. Пријављивање се извршава "
-
 msgid " — Alpine's collection minus the Snapdragon-only\n"
 msgstr " — Алпинова збирка без оне само са лептиром\n"
 
 msgid " — and Alpine's "
 msgstr " — и Алпинов "
+
+msgid ""
+" — and three kinds of content, recorded per package so a catalog can\n"
+"filter on them:"
+msgstr ""
 
 msgid ""
 " — apply exact advertised refresh modes, scaling, rotation and arrangement; "
@@ -559,6 +592,13 @@ msgstr ""
 "поставка наставља да ради. Ако\n"
 "обично сепаратно флешујете U-Boot, тај корак остаје непромењен."
 
+msgid ""
+" — empty it from Files, because deleted\n"
+"files still occupy the disk until you do — then remove applications you no "
+"longer\n"
+"use in "
+msgstr ""
+
 msgid " — how much is in use, cached, and swapped, including the "
 msgstr " — колико се користи, у остави и у размени, укључујући "
 
@@ -608,6 +648,11 @@ msgstr ""
 "ваше сопствене програме. Укључивање их је управо оно што заиста жели "
 "заједнички сервер за пријављивање, или машина која директно отвара "
 "непоуздане веб-сајтове."
+
+msgid ""
+" — or a comma-separated list of PCI\n"
+"addresses — on the kernel command line or in a file under "
+msgstr ""
 
 msgid ""
 " — or it will not appear in the\n"
@@ -712,6 +757,16 @@ msgstr ""
 " — сам root налог остаје закључан. Екран за пријаву користи распоред "
 "тастатуре изабран током "
 
+msgid ""
+" — the source order, the choices you\n"
+"made per application, how often to refresh (hourly by default), whether to "
+"treat the\n"
+"connection as metered, which then hides screenshots and asks before a large\n"
+"download, and the size above which a download is confirmed. That file is "
+"where those\n"
+"are changed."
+msgstr ""
+
 msgid " — traffic per interface."
 msgstr " — саобраћај на сваком сучељу."
 
@@ -748,17 +803,64 @@ msgstr ""
 " (4 ГиБ подразумевано) сервис подешава само зрам, са приоритетом 100,\n"
 "и оставља зсвап "
 
+#, fuzzy
+msgid " (Amberol)"
+msgstr "Amberol"
+
+#, fuzzy
+msgid " (Celluloid)"
+msgstr "Celluloid"
+
 msgid " (default "
 msgstr " (подразумевано "
 
 msgid " (eleven)"
 msgstr " (једанаест)"
 
+#, fuzzy
+msgid " (File Roller)"
+msgstr "File Roller"
+
+msgid " (Firefox ESR)"
+msgstr ""
+
+#, fuzzy
+msgid " (Fragments)"
+msgstr "Fragments"
+
+#, fuzzy
+msgid " (GNOME Text Editor)"
+msgstr "GNOME Уређивач текста"
+
 msgid " (HardInfo2),\n"
 msgstr " (ХардИнфо2),\n"
 
+#, fuzzy
+msgid " (htop)"
+msgstr "htop"
+
+#, fuzzy
+msgid " (Hylki)"
+msgstr "Hylki"
+
+#, fuzzy
+msgid " (Loupe)"
+msgstr "Loupe"
+
+#, fuzzy
+msgid " (Mission Center)"
+msgstr "Mission Center"
+
 msgid " (or "
 msgstr " (или "
+
+#, fuzzy
+msgid " (Papers)"
+msgstr "GNOME Папири"
+
+#, fuzzy
+msgid " (Ptyxis)"
+msgstr "Ptyxis"
 
 msgid " (RDP) ships in the image too, but "
 msgstr " (РДП) бродови и на слици, али "
@@ -766,8 +868,20 @@ msgstr " (РДП) бродови и на слици, али "
 msgid " (released)"
 msgstr " (објављено)"
 
+#, fuzzy
+msgid " (Snapshot)"
+msgstr "Камера (GNOME Snapshot)"
+
 msgid " (the application is\n"
 msgstr " (апликација је\n"
+
+#, fuzzy
+msgid " (UFLinux Files)"
+msgstr "UFLinux Датотеке"
+
+#, fuzzy
+msgid " (UFLinux Software)"
+msgstr "UFLinux Софтвер"
 
 msgid " (verbose logging, splash off) and "
 msgstr " (детаљно логовање, сплаш оф) и "
@@ -796,6 +910,11 @@ msgid " 989,176 B, "
 msgstr " 989,176 Б, "
 
 msgid ""
+" A new installation starts with Bluetooth\n"
+"switched off, so a machine in a café is not discoverable until you open\n"
+msgstr ""
+
+msgid ""
 " a release\n"
 "approval. The collector does not measure interactive frame latency, widget "
 "or D-Bus subscription\n"
@@ -810,6 +929,11 @@ msgstr ""
 
 msgid " accepts "
 msgstr " прихвата "
+
+msgid ""
+" accepts up to thirty\n"
+"seconds, and "
+msgstr ""
 
 msgid " account can run "
 msgstr " налог може да ради "
@@ -860,6 +984,12 @@ msgstr " након исправљања узрока."
 msgid " after restoring the UFLinux Files search service."
 msgstr " после враћања сервиса за претрагу UFLinux фајлова."
 
+msgid " again can finish an interrupted one.\n"
+msgstr ""
+
+msgid " again. The package manager picks up where it stopped."
+msgstr ""
+
 msgid ""
 " against a\n"
 "fake "
@@ -893,6 +1023,10 @@ msgstr ""
 msgid " also open Start. Use "
 msgstr " такође отворити Почиње. Use "
 
+#, fuzzy
+msgid " also opens "
+msgstr " такође отворити Почиње. Use "
+
 msgid ""
 " also starts or stops the listeners — that is\n"
 "what the Settings switch promises — while any other field is adopted without "
@@ -910,6 +1044,12 @@ msgid ""
 msgstr ""
 " увек је потребан root, јер померају обе половине\n"
 "главног прекидача — подразумевани ниво извршавања и "
+
+msgid ""
+" always shows the current user,\n"
+"the desktop background and a password field. Network status is read-only "
+"while locked."
+msgstr ""
 
 msgid ""
 " An installed machine draws no menu at all: the firmware's own picture\n"
@@ -979,6 +1119,10 @@ msgstr ""
 msgid " and a fresh "
 msgstr " и свеж "
 
+#, fuzzy
+msgid " and a short video in "
+msgstr " и компајлирају се у "
+
 msgid ""
 " and accepts\n"
 "power-key press events only, with a bounded, debounced root hook. The hook "
@@ -1026,6 +1170,9 @@ msgstr ""
 "наведени\n"
 "засебно."
 
+msgid " and confirm."
+msgstr ""
+
 msgid ""
 " and drag a window to another\n"
 "desktop. The optional hot corner starts off and can be set to any corner "
@@ -1037,6 +1184,9 @@ msgstr ""
 
 msgid " and enables MTU probing, and it deliberately does\n"
 msgstr " и омогућава испитивање MTU-а, и намерно чини\n"
+
+msgid " and enter your current password to set a new one."
+msgstr ""
 
 msgid " and find the result in\n"
 msgstr " и пронађи резултат у\n"
@@ -1059,6 +1209,10 @@ msgstr ""
 "PEAP/MSCHAPv2, TTLS/PAP и EAP-TLS, са DHCP-ом, поновним повезивањем и "
 "заборављањем, плус обнова руте\n"
 ", очување нерелевантне руте и одбацивање неусклађености сервер-домена."
+
+#, fuzzy
+msgid " and in its\n"
+msgstr " и "
 
 msgid ""
 " and is published beside the\n"
@@ -1086,6 +1240,13 @@ msgid " and keep the computer powered on. If a download fails, choose\n"
 msgstr " и оставите рачунар укључен. Ако преузимање не успе, изаберите\n"
 
 msgid ""
+" and look at which of CPU, memory, disk or network is\n"
+"actually busy before changing anything. A machine that swaps constantly "
+"usually\n"
+"wants a different "
+msgstr ""
+
+msgid ""
 " and never receive release\n"
 "keys."
 msgstr ""
@@ -1107,6 +1268,15 @@ msgid ""
 msgstr ""
 " и нема резидентног скрипта политике. ТЛП-ов стартап ОпенРЦ\n"
 " и хукови удев примењују изабрану политику."
+
+msgid ""
+" and nowhere else, and each architecture must carry\n"
+"exactly the kernel set that belongs to it. A release that fails that check "
+"is not\n"
+"published, which is why a half-updated mirror is not a state a machine "
+"normally\n"
+"sees."
+msgstr ""
 
 msgid ""
 " and pass both microcode images to the boot\n"
@@ -1148,6 +1318,24 @@ msgstr ""
 "сесије\n"
 "пролазе кроз "
 
+#, fuzzy
+msgid " and read "
+msgstr " и "
+
+msgid ""
+" and reboot: OpenRC then\n"
+"starts services in order and stops at the one that fails, instead of hiding "
+"it\n"
+"behind three others. Put the line back when you are done."
+msgstr ""
+
+msgid " and reboot."
+msgstr ""
+
+#, fuzzy
+msgid " and regenerates the initramfs."
+msgstr ", и регенериши профиле БОЛТ-а."
+
 msgid ""
 " and remove the installation\n"
 "media before handing over the computer. The mounted-target CLI accepts "
@@ -1161,6 +1349,10 @@ msgid ""
 msgstr ""
 " и уклоните медиј за инсталацију. Следећа\n"
 "особа која покрене рачунар креира налог администратора."
+
+msgid ""
+" and save to return to Dark Ivy. Unlock still uses the desktop background."
+msgstr ""
 
 msgid ""
 " and search for your language. The wizard changes\n"
@@ -1197,17 +1389,38 @@ msgstr ""
 "компајлирање, а не\n"
 "граница безбедности за непријатељски извор."
 
-msgid " and sign in to a UFLinux account in ReGreet."
+msgid ""
+" and shows its\n"
+"path. To permanently delete their files, turn on "
+msgstr ""
+
+#, fuzzy
+msgid " and sign in to a UFLinux account."
 msgstr " и пријави се на UFLinux налог у ReGreet-у."
+
+msgid ""
+" and sign in with your own\n"
+"account. Everything still works from there: the disk, the network, the\n"
+"package manager."
+msgstr ""
 
 msgid " and the board's "
 msgstr " и органа управе "
+
+msgid ""
+" and the compressed memory that sits in front of it\n"
+"belong to the system, not to you. Both are described in\n"
+msgstr ""
 
 msgid " and the profile writes them into the initramfs."
 msgstr " и профил их уписује у initramfs."
 
 msgid " and the project’s\n"
 msgstr " и пројектов\n"
+
+#, fuzzy
+msgid " and then "
+msgstr " на "
 
 msgid ""
 " and then rerun the command without that flag.\n"
@@ -1229,6 +1442,9 @@ msgstr ""
 
 msgid " and turn on "
 msgstr " и укључите "
+
+msgid " and turn the boot menu on, or run:"
+msgstr ""
 
 msgid " and upgrade transactions retain\n"
 msgstr " а трансакције надоградње задржавају\n"
@@ -1253,6 +1469,11 @@ msgstr ""
 
 msgid " and, on x86_64,\n"
 msgstr " и, на x86_64,\n"
+
+msgid ""
+" appear in Start, in taskbar search and in Files'\n"
+"Applications page exactly like packaged ones."
+msgstr ""
 
 msgid " appears beside Network."
 msgstr " појављује се поред Мреже."
@@ -1279,6 +1500,10 @@ msgstr ""
 msgid " are in the image, "
 msgstr " су у слици, "
 
+#, fuzzy
+msgid " are labelled "
+msgstr ", ознака "
+
 msgid ""
 " are on\n"
 "the same list, carried as Zstandard-compressed files. Without them the "
@@ -1287,6 +1512,42 @@ msgstr ""
 " налазе се\n"
 "на истој листи, преносе се као Zstandard-компресовани фајлови. Без њих "
 "језгро може да пријави\n"
+
+msgid ""
+" are read as if they were written\n"
+"in the same file, which is how "
+msgstr ""
+
+#, fuzzy
+msgid ""
+" are the ones to\n"
+"include. See "
+msgstr ""
+" у менију са три тачке да\n"
+"их укључиш у "
+
+msgid ""
+" are written by the\n"
+"session from your Settings. Edit "
+msgstr ""
+
+msgid ""
+" as a\n"
+"backup host, and each file is named after the release it belongs to. A "
+"release\n"
+"that has been retired redirects to its GitHub tag page, where the notes "
+"explain\n"
+"what replaced it. See "
+msgstr ""
+
+msgid ""
+" as a\n"
+"Flatpak and simply offered alongside the packaged ones. Both routes end at "
+"the same\n"
+"Start menu entry. This page is about the first, harder route, and about the "
+"metadata\n"
+"both need."
+msgstr ""
 
 msgid " as a separate process."
 msgstr " као засебан процес."
@@ -1305,6 +1566,11 @@ msgstr ""
 "траци задатака и, приказано у својој нативној величини, као\n"
 
 msgid ""
+" as two logical volumes in one thin pool, so this is where you\n"
+"can see and grow them. See "
+msgstr ""
+
+msgid ""
 " ask a running broker to open or close its listeners and therefore work\n"
 "without root; with no broker answering they fall back to "
 msgstr ""
@@ -1313,6 +1579,9 @@ msgstr ""
 
 msgid " ask for confirmation first, with "
 msgstr " прво траже потврду, изабраним "
+
+msgid " asks for the passphrase when it finds one. See\n"
+msgstr ""
 
 msgid ""
 " at\n"
@@ -1377,6 +1646,10 @@ msgstr ""
 " јер ниједан UFLinux слика не креира свап\n"
 "партицију. Сервис креира датотеку једном, означава је "
 
+#, fuzzy
+msgid " becomes "
+msgstr " називи "
+
 msgid " before checking it."
 msgstr " пре провере."
 
@@ -1437,6 +1710,11 @@ msgstr ""
 msgid " but disables "
 msgstr " али онемогућава "
 
+msgid ""
+" button that updates packaged software.\n"
+"On the command line:"
+msgstr ""
+
 msgid " button."
 msgstr " дугме."
 
@@ -1481,11 +1759,24 @@ msgstr ""
 "апликација у позадини налазе се иза једног вилообразног знака, тако да не "
 "могу да истисну сат са уског панела."
 
+msgid ""
+" can enable or\n"
+"disable a source without editing yours."
+msgstr ""
+
+msgid ""
+" can store a partition as an encrypted device, protected by a\n"
+"passphrase. The drive then appears in Files as "
+msgstr ""
+
 msgid " can undo the most recent supported file operation."
 msgstr " може да поништи најновију подржану операцију са датотеком."
 
 msgid " cancels and "
 msgstr " отказује и "
+
+msgid " cannot read an index."
+msgstr ""
 
 msgid ""
 " carefully before confirming. The\n"
@@ -1498,6 +1789,13 @@ msgstr ""
 
 msgid " certify wireless association."
 msgstr " Потврдити бежично повезивање."
+
+msgid ""
+" Check the clock. A clock that is far out makes\n"
+"every certificate look invalid, and a network that has just come up can be "
+"slow to\n"
+"reach a time server. "
+msgstr ""
 
 msgid ""
 " checks for\n"
@@ -1536,12 +1834,27 @@ msgid " clock synchronizer — no "
 msgstr " синхронизатор сата — не "
 
 msgid ""
+" Close it and open it again; a\n"
+"window's last size and position are remembered per application."
+msgstr ""
+
+msgid ""
 " closes the session and returns to the login screen, where you can sign in "
 "again or\n"
 "choose another account."
 msgstr ""
 " завршава сесију и враћа вас на екран за пријаву, где се можете поново "
 "пријавити или изабрати други налог."
+
+msgid ""
+" collects the hardware inventory, kernel, driver and sensor\n"
+"readings into one file you can attach to a report: press "
+msgstr ""
+
+msgid ""
+" collects the same kind of detail as a\n"
+"file you can attach: "
+msgstr ""
 
 msgid ""
 " colour scheme, and the\n"
@@ -1585,6 +1898,11 @@ msgstr ""
 
 msgid " configuration. See\n"
 msgstr " конфигурација. Види\n"
+
+msgid ""
+" confirms — the\n"
+"elevator on a solid-state drive is whatever the kernel chose."
+msgstr ""
 
 msgid ""
 " connection the lock screen\n"
@@ -1635,11 +1953,34 @@ msgid " covering Pi 3, 4 and 5"
 msgstr " покривањем Пи 3, 4 и 5"
 
 msgid ""
+" covers a machine that does not\n"
+"reach the desktop at all."
+msgstr ""
+
+msgid ""
 " covers all three installer entry points. You can\n"
 "also use a preinstalled "
 msgstr ""
 " покрива сва три улазна тачке инсталатора. Можете\n"
 "такође да користите претходно инсталиран "
+
+msgid ""
+" covers everything that is not a file: partitions, formats, health\n"
+"checks and whole-drive images. "
+msgstr ""
+
+msgid ""
+" covers the everyday half of the same\n"
+"subject — mounting a stick, ejecting a card and seeing how much room is left."
+msgstr ""
+
+msgid " covers the pipeline, and\n"
+msgstr ""
+
+msgid ""
+" covers what the server then\n"
+"serves."
+msgstr ""
 
 msgid ""
 " creates the standard folders at login\n"
@@ -1682,12 +2023,29 @@ msgid " device tree."
 msgstr " дрво уређаја."
 
 msgid ""
+" directory — so two flavours can be installed\n"
+"side by side and you can point the bootloader at either while keeping the "
+"entry that\n"
+"works."
+msgstr ""
+
+msgid ""
 " disables animations when the renderer is software\n"
 "or unknown. Choose "
 msgstr " искључује анимације када је рендерер софтвер или непознат. "
 
 msgid " disables H.264 entirely. The frame rate is capped by "
 msgstr " потпуно онемогућава Х.264. Брзина фрејмова је ограничена на "
+
+#, fuzzy
+msgid ""
+" documents the graphical path and what the\n"
+"installer writes."
+msgstr " у графичком или текстуалном инсталатору.\n"
+
+#, fuzzy
+msgid " does the same thing from "
+msgstr " чини исто:"
 
 msgid " does the same:"
 msgstr " чини исто:"
@@ -1756,6 +2114,23 @@ msgid " encoder, which needs the optional\n"
 msgstr " енкодер, који захтева опционални\n"
 
 msgid ""
+" ending, and it is your decision whether to\n"
+"look at it:"
+msgstr ""
+
+msgid " entry"
+msgstr ""
+
+msgid ""
+" entry and an AppStream component are installed, with a licence and a\n"
+"homepage that match the recipe."
+msgstr ""
+
+#, fuzzy
+msgid " entry beside it"
+msgstr " појављује се поред Мреже."
+
+msgid ""
 " environment of all four projects. Compilation uses temporary keys. Back up "
 "the private key separately and keep it out of source control and off the "
 "nginx server."
@@ -1779,6 +2154,9 @@ msgstr ""
 " догађај. Само један трај-мени је\n"
 "отворен у једном тренутку, а излазни прозор остаје отворен док је један од "
 "његових менија приказан."
+
+msgid " explains the rest of that screen."
+msgstr ""
 
 msgid ""
 " extracts\n"
@@ -1812,8 +2190,19 @@ msgstr ""
 msgid " feature verifies native renderer takeover; and\n"
 msgstr " функција верификује преузимање нативног рендерера; и\n"
 
+msgid " file and read what it says"
+msgstr ""
+
+msgid ""
+" file to a USB stick, which is\n"
+"how you make installation media."
+msgstr ""
+
 msgid " file:"
 msgstr " фајл:"
+
+msgid " file. Leaving them alone is safe: the system keeps using your copy."
+msgstr ""
 
 msgid ""
 " files and matching GSettings schema defaults.\n"
@@ -1839,6 +2228,9 @@ msgstr ""
 "је уграђен\n"
 "у језгро нема "
 
+msgid " files: choosing "
+msgstr ""
+
 msgid ""
 " filters. Use Up and Down to\n"
 "select a result and see its details, then press Enter to open it. On narrow\n"
@@ -1858,6 +2250,17 @@ msgstr ""
 " застава. На\n"
 "Ubuntu ранерима:"
 
+msgid ""
+" FlatPark publishes a\n"
+"short list of its applications rather than the full metadata Flathub does, "
+"so\n"
+"Store can show what an application is called and where it came from, but not "
+"a\n"
+"gallery. Opening the application's own homepage from its page usually "
+"answers the\n"
+"question."
+msgstr ""
+
 msgid " flavour"
 msgstr " укус"
 
@@ -1870,6 +2273,10 @@ msgid ""
 msgstr ""
 " варијанта (најновије 7.4 издање, укључујући release candidate, плус скуп "
 "закрпа RV2)"
+
+#, fuzzy
+msgid " flavour adds a "
+msgstr " укус"
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
@@ -1896,11 +2303,37 @@ msgid ""
 msgstr " имиџ језгра укуса и initramfs са те две путање. Уз "
 
 msgid ""
+" folder holds blank documents — text, Markdown, web page, CSV\n"
+"table, JSON, shell script and the three OpenDocument formats — in your own "
+"language.\n"
+"That is what Files offers when you right-click an empty folder and choose a "
+"new\n"
+"document, so the first thing you create is already a file you can open."
+msgstr ""
+
+msgid ""
+" folder, which\n"
+"already holds a few sample tracks so the player has something to show. The\n"
+"samples are yours to delete."
+msgstr ""
+
+msgid ""
+" folders, and Files offers them in its sidebar from the\n"
+"first login. Three of them already hold something: a picture in "
+msgstr ""
+
+msgid ""
 " for\n"
 "live CPU, memory, or process activity, and\n"
 msgstr ""
 " за\n"
 "активност ЦПУ-а, меморије или процеса у реалном времену, и\n"
+
+#, fuzzy
+msgid ""
+" for\n"
+"the file manager, "
+msgstr "Управљач датотекама"
 
 msgid ""
 " for\n"
@@ -1961,6 +2394,9 @@ msgstr " за компатибилност са сликама."
 msgid " for images and archives"
 msgstr " за слике и архиве"
 
+msgid " for machine policy,\n"
+msgstr ""
+
 msgid ""
 " for measured\n"
 "numbers."
@@ -2002,6 +2438,15 @@ msgstr " за PowerPC ако се режим експлицитно бира. П
 msgid " for screenshots and "
 msgstr " за снимке екрана и "
 
+#, fuzzy
+msgid ""
+" for sign-in and locking, starting the UFLinux desktop\n"
+"directly with no session selector;"
+msgstr ""
+"Регрит као гритер, користећи тамну тему adw-gtk3, покретање UFLinux радне "
+"површине\n"
+" директно без селектора сесије;"
+
 msgid ""
 " for SMB, NFS, SFTP, WebDAV\n"
 "or FTP. Manual SMB and NFS mounts ask for your local account password.\n"
@@ -2030,8 +2475,20 @@ msgstr ""
 " за саму\n"
 "дистрибуцију. Види "
 
+#, fuzzy
+msgid ""
+" for the animation\n"
+"itself."
+msgstr ""
+" за саму\n"
+"дистрибуцију. Види "
+
 msgid " for the architecture — "
 msgstr " за архитектуру — "
+
+#, fuzzy
+msgid " for the compositor defaults and\n"
+msgstr " за детаље повезивања и\n"
 
 msgid " for the configured coverage."
 msgstr " за конфигурисано покривање."
@@ -2055,6 +2512,21 @@ msgstr " за конфигурацију репозиторијума."
 
 msgid " for the stages and work-directory rules, and\n"
 msgstr " за правила фаза и радног директоријума, и\n"
+
+msgid ""
+" for the Store, and so on. Each script\n"
+"knows what its upstream publishes and how to recognise a real release, "
+"rewrites the\n"
+"version and the checksums it owns, and leaves everything else alone. Run one "
+"with\n"
+msgstr ""
+
+msgid ""
+" for the theme. Copy a file to your own\n"
+"configuration rather than editing the packaged one, or the next update will "
+"leave\n"
+"it behind as an "
+msgstr ""
 
 msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
@@ -2081,11 +2553,18 @@ msgstr ""
 "тестови морају поново да прођу — неуспешни циљеви нису означени као "
 "опционални како би дошло до издања."
 
+#, fuzzy
+msgid " for what an update does."
+msgstr " за детаље о бекенду и хардверу."
+
 msgid " for x86_64 legacy BIOS or\n"
 msgstr " за x86_64 наслеђе BIOS или\n"
 
 msgid " freeze those repositories."
 msgstr " замрзни те репозиторијуме."
+
+msgid " from "
+msgstr " од "
 
 msgid ""
 " from an\n"
@@ -2093,6 +2572,11 @@ msgid ""
 msgstr ""
 " из\n"
 "интерактивне конзоле уживо."
+
+msgid ""
+" from Flathub or FlatPark install alongside\n"
+"packaged software. A downloaded "
+msgstr ""
 
 msgid ""
 " from Start. The overview lists the processor,\n"
@@ -2115,6 +2599,13 @@ msgid ""
 " from the Start menu to\n"
 "see what your machine is doing right now. Where "
 msgstr " из Старт менија да видите шта ваш рачунар баш сада ради. Док је "
+
+msgid ""
+" from the Start menu. Pick a drive on the left and Disks shows its\n"
+"partitions, its size and what is stored in them. The menu over a drive and "
+"the\n"
+"menu over a partition between them offer:"
+msgstr ""
 
 msgid " from the taskbar or press "
 msgstr " са траке задатака или притисните "
@@ -2158,6 +2649,15 @@ msgstr ""
 "следи тему ваших икона."
 
 msgid ""
+" gives the key fingerprint, the\n"
+"layout of the repository and the host the installation images are served "
+"from."
+msgstr ""
+
+msgid " goes to the end. Boot "
+msgstr ""
+
+msgid ""
 " GPT disk images for specific\n"
 "machines and boards. A device image is written straight to the disk, SD card "
 "or eMMC, boots\n"
@@ -2174,14 +2674,35 @@ msgstr ""
 "средство за складиштење при првом покретању. Не\n"
 "постоји squashfs modloop, нема "
 
+msgid ""
+" group during installation, which\n"
+"is what makes you an administrator."
+msgstr ""
+
 msgid " GRUB is installed as "
 msgstr " ГРУБ је инсталиран као "
 
 msgid " GRUB's "
 msgstr " ГРУБ-ов "
 
+msgid ""
+" handles everything that is not a file: partitions, formats, swap,\n"
+"SMART health, and writing or mounting a saved image of a whole drive. It "
+"talks to\n"
+"the same "
+msgstr ""
+
 msgid " hands the screen to the\n"
 msgstr " предаје екран\n"
+
+#, fuzzy
+msgid " has an "
+msgstr " отказује и "
+
+msgid ""
+" has not been migrated, and the migration removes\n"
+"them."
+msgstr ""
 
 msgid ""
 " has Output and Input tabs. Select a device name to change the default.\n"
@@ -2201,6 +2722,10 @@ msgid ""
 msgstr ""
 " има засебне тестове инсталације и поновног покретања који контролишу\n"
 "објављивање."
+
+#, fuzzy
+msgid " helper beside it"
+msgstr " појављује се поред Мреже."
 
 msgid ""
 " holds the APKBUILD and the\n"
@@ -2233,6 +2758,22 @@ msgstr ""
 
 msgid " identifying device, method and observation. Then run:"
 msgstr " уређај за идентификацију, метод и посматрање. Затим покрени:"
+
+msgid " If the machine hangs during boot, set\n"
+msgstr ""
+
+msgid " If the trouble began with an update,\n"
+msgstr ""
+
+msgid ""
+" if the upstream name is not what a person would\n"
+"call it."
+msgstr ""
+
+msgid ""
+" if you want to set something the\n"
+"panels do not offer: the session adds its own layers "
+msgstr ""
 
 msgid " image"
 msgstr " слика"
@@ -2324,11 +2865,26 @@ msgstr " у\n"
 
 msgid ""
 " in\n"
+"its menu often finds the thing on the first try. Beyond that, "
+msgstr ""
+
+msgid ""
+" in\n"
 "Start. Select "
 msgstr " у Покрету. "
 
 msgid " in "
 msgstr " у "
+
+msgid ""
+" in a terminal gives the same numbers for the whole machine. To make room,\n"
+"start with "
+msgstr ""
+
+msgid ""
+" in its menu before\n"
+"you unplug it. Mounting your own removable media needs no password."
+msgstr ""
 
 msgid ""
 " in one LVM thin pool.\n"
@@ -2384,6 +2940,10 @@ msgstr " у Подешавањима → Енергија: изабери "
 
 msgid " in Settings and run "
 msgstr " у Подешавањима и покрени "
+
+#, fuzzy
+msgid " in that application.\n"
+msgstr " (апликација је\n"
 
 msgid ""
 " in that file when\n"
@@ -2449,6 +3009,9 @@ msgstr ""
 
 msgid " in the MBR, "
 msgstr " у МБР-у, "
+
+msgid " in the menu and search again."
+msgstr ""
 
 msgid ""
 " in the Nura\n"
@@ -2521,11 +3084,29 @@ msgstr ""
 "верификује стварне ТЛП\n"
 " прелазе и физички тастери — понашање „Ништа не ради“ и „Искључи“."
 
+msgid " inside "
+msgstr ""
+
 msgid " installed, turn on "
 msgstr " инсталирано, укључи "
 
+msgid ""
+" installs into your own folder with no authentication at all, and hides\n"
+"those applications from other accounts. See\n"
+msgstr ""
+
 msgid " installs three configuration drop-ins."
 msgstr " инсталира три конфигурационе дроп-инове."
+
+msgid " instead to watch the same messages during startup."
+msgstr ""
+
+msgid ""
+" instead: a self-contained bundle that carries its own\n"
+"libraries, so the same file runs on any Linux desktop. Two Flatpak "
+"catalogues are\n"
+"configured before you log in for the first time, and "
+msgstr ""
 
 msgid " into "
 msgstr " у "
@@ -2574,6 +3155,11 @@ msgstr ""
 "архитектуру, прочитајте шта пакет јесте и идите везом право на "
 
 msgid ""
+" is also where you\n"
+"turn the CPU vulnerability workarounds back on; see\n"
+msgstr ""
+
+msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
 "exits after its last window closes — no shell processes poll for status."
 msgstr ""
@@ -2592,6 +3178,24 @@ msgstr ""
 "објављени само за ту архитектуру; матрица, корак спајања и репозиторијум сви "
 "га\n"
 "прескачу на другим местима."
+
+msgid " is cheap."
+msgstr ""
+
+msgid ""
+" is configured before you first start\n"
+"it: HTTPS-Only mode, tracking protection with cryptomining and "
+"fingerprinting\n"
+"blocked, uBlock Origin installed, telemetry and studies off, no sponsored "
+"content\n"
+"on the home page, no account or sync asked for at startup, and no third-"
+"party\n"
+"DNS override — the browser uses the network the machine uses."
+msgstr ""
+
+#, fuzzy
+msgid " is described in "
+msgstr " смештено је у\n"
 
 msgid " is dropped."
 msgstr " испуштено је."
@@ -2612,6 +3216,10 @@ msgid ""
 msgstr ""
 " потребан је само приликом изградње. Спинер је 24 фрејма\n"
 "у корацима од 15 степени, анимиран од стране "
+
+#, fuzzy
+msgid " is not used here — "
+msgstr " на другом месту — "
 
 msgid ""
 " is on by\n"
@@ -2645,11 +3253,33 @@ msgid " is set in\n"
 msgstr " смештено је у\n"
 
 msgid ""
+" is the installer without the window — the same engine the\n"
+"graphical installer drives, and the one to use for a machine you will not "
+"sit at."
+msgstr ""
+
+msgid ""
 " is the normal way in:\n"
 "it turns the service on and off, and every change it makes goes through the\n"
 msgstr ""
 " је нормалан начин уласка:\n"
 "укључује и искључује сервис, а свака промена коју изврши пролази кроз\n"
+
+#, fuzzy
+msgid ""
+" is the normal way in. It offers the signed UFLinux\n"
+"repository, Alpine's "
+msgstr ""
+"пуни списак репозиторијума за ажурирање стабилне верзије — потписани UFLinux "
+"репозиторијум, одговарајући\n"
+"Alpine "
+
+msgid ""
+" is the normal way to install software on UFLinux, and most\n"
+"programs it offers come from the UFLinux package repository. Some "
+"applications are\n"
+"published as "
+msgstr ""
 
 msgid " is the online storefront for the same catalogue\n"
 msgstr " је онлајн излог истог каталога који\n"
@@ -2662,6 +3292,14 @@ msgstr ""
 ". Неколико уобичајених вредности такође се може поставити у синтакси шела у "
 
 msgid ""
+" is the UFLinux way to reach a text\n"
+"session. See "
+msgstr ""
+
+msgid " is the user-facing half of this."
+msgstr ""
+
+msgid ""
 " is what bounds the RAM zram actually consumes: once it is reached, further "
 "writes\n"
 "fail instead of pushing the system deeper into memory pressure. "
@@ -2669,6 +3307,17 @@ msgstr ""
 " то је оно што ограничава колико РАМ зрам заправо троши: када се достигне, "
 "даљи записи\n"
 "пропадају уместо да систем дубље гурају у притисак меморије. "
+
+msgid ""
+" is what skips\n"
+"them. See "
+msgstr ""
+
+#, fuzzy
+msgid " is where that is recorded."
+msgstr ""
+"\n"
+"казује где се остало чува."
 
 msgid ""
 " ISO, tested in QEMU with legacy BIOS and UEFI.\n"
@@ -2781,14 +3430,31 @@ msgstr ""
 "прегледача у односу на\n"
 "блокаду компајловања и инсталирају их под истим именима као "
 
+msgid ""
+" lists which\n"
+"file holds which setting, so you can put back the parts you want."
+msgstr ""
+
 msgid " load the required modules first."
 msgstr " прво учитај потребне модуле."
 
 msgid " loads "
 msgstr " учитава "
 
+msgid ""
+" locks the screen. Inside a remote session it tells you the screen\n"
+"is not locked instead of locking you out, because that session ends when you "
+"log\n"
+"out of it."
+msgstr ""
+
 msgid " mail"
 msgstr " пошта"
+
+msgid ""
+" makes for you. Two things the driver needs are worth\n"
+"knowing when a machine has the package but no picture: "
+msgstr ""
 
 msgid ""
 " may control\n"
@@ -2806,6 +3472,14 @@ msgstr ""
 
 msgid " media player and "
 msgstr " медијски плејер и "
+
+msgid " Messages go to "
+msgstr ""
+
+msgid ""
+" mixes\n"
+"their applications into the same list as packaged ones."
+msgstr ""
 
 msgid ""
 " mkinitfs collects firmware by\n"
@@ -2855,6 +3529,11 @@ msgstr ""
 
 msgid " module with "
 msgstr " модул са "
+
+msgid ""
+" Move your desktop\n"
+"configuration away and log in again; the session writes a fresh copy:"
+msgstr ""
 
 msgid " moves focus between panes."
 msgstr " премешта фокус између панела."
@@ -2910,6 +3589,16 @@ msgstr ""
 "сваком клијенту на који пређете."
 
 msgid ""
+" offers two choices: who Flatpak applications are installed\n"
+"for, and whether the store checks for updates in the background when you log "
+"in and\n"
+"come online. The rest of its behaviour is recorded in\n"
+msgstr ""
+
+msgid " on "
+msgstr " на "
+
+msgid ""
 " on 17 November 2026. It appears on the\n"
 "taskbar Start button and as the "
 msgstr ""
@@ -2934,6 +3623,11 @@ msgid " on all four targets"
 msgstr " на сва четири циља"
 
 msgid ""
+" On an NVIDIA machine, start the entry\n"
+"labelled "
+msgstr ""
+
+msgid ""
 " on every architecture and target, including the live image\n"
 "and device images. The reasoning is that this is a single-user desktop, and "
 "speculative-execution\n"
@@ -2954,6 +3648,15 @@ msgstr ""
 
 msgid " on it rather than trusting the shipped "
 msgstr " на њему уместо да се верује у дистрибутивски "
+
+#, fuzzy
+msgid " on its own "
+msgstr " отвара на "
+
+msgid ""
+" on one of those decompresses while it writes, so a downloaded image does\n"
+"not have to be unpacked first."
+msgstr ""
 
 msgid ""
 " on release tags. Release builds use Cargo's default\n"
@@ -3030,6 +3733,13 @@ msgstr ""
 "рачунар за другу особу. Изаберите циљни диск, прегледајте промене на диску\n"
 "и потврдите инсталацију. Изаберите "
 
+msgid ""
+" on the kernel command line overrides it for\n"
+"one boot. And the queue discipline on a rotating disk is BFQ with low "
+"latency and\n"
+"128 KiB read-ahead, which "
+msgstr ""
+
 msgid " on the live desktop or choose "
 msgstr " на живом радном столу или изабери "
 
@@ -3102,12 +3812,23 @@ msgstr ""
 " отвара шел као твој нови корисник. Каснији пријављивања захтевају лозинку."
 
 msgid ""
+" opens an image file as a folder, so you can look inside\n"
+"it without writing anything."
+msgstr ""
+
+msgid " opens an RDP listener, and it is "
+msgstr ""
+
+msgid ""
 " opens first on live ISO\n"
 "boots. Choose "
 msgstr " отвара се прво на живим ISO покретањима. Изаберите "
 
 msgid " opens hidden and enterprise Wi-Fi setup."
 msgstr " отвара сакривено и предузећско Wi-Fi подешавање."
+
+msgid " opens in the Store for review."
+msgstr ""
 
 msgid " opens on "
 msgstr " отвара на "
@@ -3142,8 +3863,24 @@ msgstr ""
 msgid " opens the selection. "
 msgstr " отвара избор. "
 
+msgid " opens the Settings window, and is useful from a launcher:"
+msgstr ""
+
+msgid ""
+" opens the Start menu from a script, which is how a\n"
+"keybinding outside the compositor can reach it."
+msgstr ""
+
+#, fuzzy
+msgid " opens them and "
+msgstr " отвара на "
+
 msgid " opens when you first start a new "
 msgstr " се отвара када први пут покренете нови "
+
+#, fuzzy
+msgid " opens your "
+msgstr " отвара на "
 
 msgid " opens your first session. Use your new password on later boots."
 msgstr ""
@@ -3163,9 +3900,6 @@ msgstr ""
 
 msgid " option in\n"
 msgstr " опција у\n"
-
-msgid " option. Pila uses the "
-msgstr " опција. Пила користи "
 
 msgid " or\n"
 msgstr " или\n"
@@ -3198,9 +3932,10 @@ msgstr " или у "
 msgid " or inspect published APKs in the "
 msgstr " или прегледајте објављене APK-ове у "
 
+#, fuzzy
 msgid ""
 " or log out\n"
-"to end the desktop. The next launch opens ReGreet for account selection."
+"to end the desktop. The next launch asks you to sign in again."
 msgstr ""
 " или се искључи\n"
 "да би се завршио радни сто. Следећи покретање отвара ReGreet за избор налога."
@@ -3332,11 +4067,11 @@ msgstr " пакет се увек инсталира."
 msgid " package is what an installed system gets, and it pulls in:"
 msgstr " пакет је оно што инсталирани систем добија, и он преузима:"
 
+#, fuzzy
 msgid ""
 " package so that selecting the variant\n"
 "also pulls the scheme it extends. GTK and GSettings pick it up from the drop-"
-"ins below,\n"
-"ReGreet from its "
+"ins below. Pila uses the "
 msgstr ""
 " пакет тако да избор варијанте\n"
 "такође привуче шему коју проширује. GTK и GSettings га преузимају из дроп-"
@@ -3360,6 +4095,15 @@ msgid ""
 msgstr ""
 " верзија пакета и подразумевана верзија дистрибуције. Повећај\n"
 "погођене оригине "
+
+#, fuzzy
+msgid " package, "
+msgstr " пакет. "
+
+msgid ""
+" package, and every index is signed\n"
+"with it. Older UFLinux keys are retired: a system that still carries\n"
+msgstr ""
 
 msgid ""
 " package, and falls back to software OpenH264 and then RemoteFX. The web\n"
@@ -3444,11 +4188,24 @@ msgstr ""
 "и промена радних површина све имају своје пречице. У самим Подешавањима "
 "можете претраживати са "
 
+#, fuzzy
+msgid " page, and\n"
+msgstr ", и\n"
+
+msgid ""
+" page, where each drive reports what it holds and how much of it is\n"
+"free. Click a drive to open it; use "
+msgstr ""
+
 msgid " page."
 msgstr " страна."
 
 msgid " panel to find more controls."
 msgstr " панел за проналажење више контрола."
+
+#, fuzzy
+msgid " password rather than a separate one."
+msgstr " као засебан процес."
 
 msgid " password:"
 msgstr " лозинка:"
@@ -3481,11 +4238,11 @@ msgstr ""
 "преузела пре него што\n"
 "инсталира било шта."
 
+#, fuzzy
 msgid ""
 " pins minirootfs hashes, commit archive hashes for the vendored\n"
-"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the\n"
-"Pila and ReGreet), feature choices, and the default source epoch. Downloaded "
-"files are\n"
+"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and\n"
+"Pila), feature choices, and the default source epoch. Downloaded files are\n"
 "re-checked on every reuse."
 msgstr ""
 " пинује хешеве миниrootfs-а, хешеве архива комитовања за вендороване\n"
@@ -3550,11 +4307,27 @@ msgstr ""
 msgid " prefers the out-of-process "
 msgstr " преферира ванпроцесни "
 
+msgid ""
+" prefix. Those are the ones this page lists:\n"
+"they are the command-line face of things you can also do in\n"
+msgstr ""
+
 msgid " prepares a computer for someone else to set up on first boot."
 msgstr " припрема рачунар да га неко други подеси приликом првог покретања."
 
 msgid " printers and\n"
 msgstr " штампачи и\n"
+
+#, fuzzy
+msgid " Printing is off until you turn it on:\n"
+msgstr ""
+", тако да ништа не слуша на било ком порту док га\n"
+"не укључиш — види "
+
+msgid ""
+" prints the graphics path the compositor settled on. It\n"
+"is the first line to include in a graphics bug report."
+msgstr ""
 
 msgid " process"
 msgstr " процес"
@@ -3576,6 +4349,14 @@ msgstr ""
 "се мени\n"
 "одмах појављује, а GTK и композитор цртају бафере само када је прозор\n"
 "мапиран."
+
+msgid ""
+" project of the UFLinux feed, next\n"
+"to the system packages and under the same signing key. Publication checks "
+"that every\n"
+"application the release is supposed to ship is actually present for every\n"
+"architecture, so a release either has an application or does not exist.\n"
+msgstr ""
 
 msgid " prompts"
 msgstr " промпти"
@@ -3614,11 +4395,23 @@ msgstr ""
 "."
 
 msgid ""
+" Re-enter the key with the keyboard layout you think\n"
+"you are using: a wrong layout turns a right key into a wrong one. "
+"Enterprise\n"
+"networks need the identity and method the network expects, in\n"
+msgstr ""
+
+msgid ""
 " reads its request from standard\n"
 "input; "
 msgstr ""
 " чита свој захтев са стандардног\n"
 "улаза; "
+
+msgid ""
+" recipe plus any downstream patches.\n"
+"A recipe names:"
+msgstr ""
 
 msgid ""
 " records\n"
@@ -3642,6 +4435,10 @@ msgid ""
 msgstr ""
 " освежава тај приказ приликом пријављивања, тако да скенер који се касније "
 "укључи појави се без поновног покретања."
+
+#, fuzzy
+msgid " reinstalls the files of one package."
+msgstr ". Остави простор за инсталиране фајлове и кеш пакета."
 
 msgid " release references"
 msgstr " ослободи референце"
@@ -3679,6 +4476,11 @@ msgstr ""
 "поново да се отвори из Мреже након пријављивања."
 
 msgid ""
+" Rename your desktop configuration and log in\n"
+"again; the session writes a fresh copy:"
+msgstr ""
+
+msgid ""
 " renders the\n"
 "simplified website SVG into the fallback image at its native 220 × 220 size, "
 "keeping the white\n"
@@ -3703,6 +4505,17 @@ msgstr ""
 "истовремено у оба\n"
 "репозиторијума. Нура се никада не наводи у "
 
+msgid ""
+" report. If the problem is in\n"
+"a log, the lines around the failure from "
+msgstr ""
+
+msgid ""
+" reports that it cannot\n"
+"read an index is a system that has not been given the current package tools. "
+"The\n"
+msgstr ""
+
 msgid " repositories (see "
 msgstr " Репозитори (види "
 
@@ -3712,6 +4525,9 @@ msgid ""
 msgstr ""
 " репозиторијуми остају\n"
 "активирани, тако да обични Alpine пакети раде као и обично."
+
+msgid " repository, one directory per package under\n"
+msgstr ""
 
 msgid " requests and "
 msgstr " захтеви и "
@@ -3741,6 +4557,10 @@ msgstr ""
 " Правило бира БФК са ниском латенцијом када је доступан и\n"
 "128 КиБ унапред читања на ротирајућим дисковима. ССД-ови задржавају свој "
 "подразумевани шедулер."
+
+#, fuzzy
+msgid " run the benchmarks first; "
+msgstr "Прво покрени провере репозиторијума:"
 
 msgid ""
 " runlevel after\n"
@@ -3772,11 +4592,42 @@ msgstr " покреће се у "
 msgid " runs on version tags and on manual runs with both "
 msgstr " покреће се на верзијским ознакама и на ручним покретањима са оба "
 
+#, fuzzy
+msgid " runs the first form with the chooser; "
+msgstr " на живом радном столу или изабери "
+
+msgid ""
+" say what the\n"
+"network stack can see. See "
+msgstr ""
+
+msgid ""
+" says the repository publishes the current index format. Alpine's own\n"
+"repositories are listed next to it, under their own trust root, so a package "
+"from\n"
+"Alpine is verified by Alpine's key and a package from UFLinux by UFLinux's:"
+msgstr ""
+
+msgid ""
+" says whether the backend is\n"
+"installed and what it can do."
+msgstr ""
+
+msgid ""
+" says which\n"
+"file holds what."
+msgstr ""
+
 msgid " scanners."
 msgstr " скенера."
 
 msgid " scans for 30 seconds. Select "
 msgstr " скенира 30 секунди. Изабери "
+
+msgid ""
+" Screen capture needs the recorder\n"
+"package for video. "
+msgstr ""
 
 msgid " secret. Configure\n"
 msgstr " тајна. Конфигурирај\n"
@@ -3837,6 +4688,11 @@ msgstr " серијска конзола."
 
 msgid " serves a login page and the wasm client on port "
 msgstr " служи страницом за пријаву и WASM клијентом на порту "
+
+msgid ""
+" service that Files uses for automounting, so a drive you\n"
+"format there shows up straight away. See\n"
+msgstr ""
 
 msgid ""
 " session — its own compositor, session bus and autostart —\n"
@@ -3913,6 +4769,31 @@ msgstr ""
 "Где су режими напајања доступни, листа бира Режим уштеде енергије, скале\n"
 "бирају Уравнотежен, а спидометар бира Перформансе."
 
+msgid " shows free space on every drive in its "
+msgstr ""
+
+#, fuzzy
+msgid " shows the setting, and\n"
+msgstr " отвара избор. "
+
+#, fuzzy
+msgid " shows what is installed."
+msgstr " пакет се увек инсталира."
+
+#, fuzzy
+msgid " shows what the session can see."
+msgstr " — од чега се сесија састоји."
+
+msgid ""
+" shows which accounts are administrators and which are\n"
+"standard. A standard account can do everything except change the system."
+msgstr ""
+
+msgid ""
+" shows which time server the machine\n"
+"uses."
+msgstr ""
+
 msgid ""
 " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\n"
 "are available. The switch in the Wi-Fi tab controls that radio. "
@@ -3934,6 +4815,9 @@ msgstr ""
 " сајдкар.\n"
 "Преузми ресурсе наведене у "
 
+msgid " skips the startup animation on one boot, and\n"
+msgstr ""
+
 msgid ""
 " slider steps from 50%\n"
 "to 400% in increments of 25 percentage points and includes the display's\n"
@@ -3951,11 +4835,24 @@ msgstr ""
 " па се исти диск бутира на машини без променљиве за бутовање, и\n"
 "запис за "
 
+msgid ""
+" Some machines have a hardware switch or a function key that\n"
+"turns the radio off in the firmware; the panel says so, and no software "
+"setting\n"
+"overrides it. Otherwise "
+msgstr ""
+
 msgid " stack for printing and scanning"
 msgstr " стек за штампање и скенирање"
 
 msgid " starts\n"
 msgstr " почиње\n"
+
+#, fuzzy
+msgid ""
+" starts a\n"
+"recording. See "
+msgstr "Почни снимање одмах"
 
 msgid ""
 " starts a screen recording directly when Screen is the mode selected here.\n"
@@ -3975,6 +4872,9 @@ msgstr ""
 " почиње инсталацију без учитавања радне површине. Изабери\n"
 "своје регионалне формате, тестирај тастатуру и изабери временску зону."
 
+msgid " starts the service and then shows what it found. See\n"
+msgstr ""
+
 msgid " step uses the same controls as "
 msgstr " корак користи исте контроле као "
 
@@ -3989,6 +4889,11 @@ msgid ""
 msgstr ""
 " још увек бира фирмвер за драјвере initramfs\n"
 ", а лајв рут укључује "
+
+msgid ""
+" stores a partition as an encrypted device\n"
+"and "
+msgstr ""
 
 msgid " subpackages "
 msgstr " подпакети "
@@ -4011,6 +4916,15 @@ msgstr ""
 " претплате. Непознати поља и\n"
 "захтеви већи од 256 KiB се одбацују — ово је интерфејс пројекта, а не општа\n"
 "API за прослеђивање команди. "
+
+msgid ""
+" suite offered during installation is a Flatpak suite: it\n"
+"installs Steam and Discord from Flathub. On a machine with an NVIDIA card, "
+"the\n"
+"installer puts the driver in place first, so those applications see the "
+"graphics\n"
+"driver they were meant to run against."
+msgstr ""
 
 msgid " supports both BIOS and UEFI."
 msgstr " подржава и BIOS и UEFI."
@@ -4060,6 +4974,10 @@ msgstr " Прекидач ради четири ствари одједном: �
 msgid " tab manages "
 msgstr " картица управља "
 
+#, fuzzy
+msgid " tab, choose "
+msgstr ", изабери "
+
 msgid ""
 " take\n"
 "precedence over the drop-in and may override the saved boot selection; the "
@@ -4073,6 +4991,17 @@ msgstr ""
 
 msgid " take precedence."
 msgstr " има приоритет."
+
+msgid " takes "
+msgstr ""
+
+msgid " takes the shot without the flash or the sound. "
+msgstr ""
+
+msgid ""
+" talks to the running session. It changes the same settings\n"
+"the panels do, and it prints what it did."
+msgstr ""
 
 msgid ""
 " tap is a\n"
@@ -4123,6 +5052,12 @@ msgid ""
 msgstr " који држи Старт мени и "
 
 msgid ""
+" That happens when a packaged\n"
+"copy and a Flatpak copy are both installed. They are separate programs with\n"
+"separate settings. Remove the one you do not use in "
+msgstr ""
+
+msgid ""
 " that signs\n"
 "those packages, and a build resolves one exact release tag ("
 msgstr ""
@@ -4135,6 +5070,11 @@ msgid ""
 msgstr ""
 " Адрено драјвер је уграђен као\n"
 "добро, па "
+
+msgid ""
+" The choice is yours and it is\n"
+"remembered for that application:"
+msgstr ""
 
 msgid ""
 " the HDMI output stayed black — which is what prompted giving the\n"
@@ -4160,6 +5100,11 @@ msgid ""
 msgstr ""
 " језгро остаје на сопственом нивоу оптимизације Кбилда јер му је модул\n"
 "линк пропао проверу заштићеног читања при "
+
+msgid ""
+" the newest release, or to ship a\n"
+"fix without waiting for the daily run."
+msgstr ""
 
 msgid ""
 " The page says\n"
@@ -4211,8 +5156,16 @@ msgstr ""
 msgid " theme, which ships as its own\n"
 msgstr " тема, која се испоручује као засебна\n"
 
+msgid " then tells you in one line whether the new index verifies.\n"
+msgstr ""
+
 msgid " therefore sets\n"
 msgstr " стога поставља\n"
+
+msgid ""
+" They cost performance on\n"
+"machines whose threat model does not need them, and the choice is yours:\n"
+msgstr ""
 
 msgid " thresholds rather than percentages — "
 msgstr " прагови уместо процената — "
@@ -4242,6 +5195,13 @@ msgid ""
 " to\n"
 "request another check. In a live session, use "
 msgstr " затражити још једну проверу. У живој сесији, користећи "
+
+msgid ""
+" to\n"
+"require a username and password at local and Moonlight sign-in. Unlocking a "
+"desktop\n"
+"still shows the current user."
+msgstr ""
 
 msgid ""
 " to\n"
@@ -4285,6 +5245,11 @@ msgstr ""
 
 msgid " to advance and "
 msgstr " да напредује и "
+
+msgid ""
+" to be passed as a module option, and the GPU firmware comes from the\n"
+"ordinary firmware package rather than from the driver."
+msgstr ""
 
 msgid ""
 " to bookmark it. To keep individual files handy,\n"
@@ -4364,6 +5329,15 @@ msgid " to continue without that suite."
 msgstr " да се настави без тог сета."
 
 msgid ""
+" to create a Standard account or an\n"
+"Administrator. Select another user to reset their password, edit their "
+"display\n"
+"name, change their role or remove their account. Settings asks for "
+"administrator\n"
+"approval when you save protected changes."
+msgstr ""
+
+msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
 "("
 msgstr ""
@@ -4375,6 +5349,11 @@ msgstr " да се одвоји том или "
 
 msgid " to edit or select."
 msgstr " да се уређује или изабере."
+
+msgid ""
+" to edit your full name or review your account type.\n"
+"Choose "
+msgstr ""
 
 msgid " to enter a path or URI and "
 msgstr " да се унесе путања или URI и "
@@ -4438,6 +5417,9 @@ msgstr ""
 " да га инсталирате. Системи са картицама NVIDIA које нису подржане користе "
 "стандардни графички стек. Страна наводи детектоване картице и њихов статус "
 "подршке."
+
+msgid " to jump to it."
+msgstr ""
 
 msgid ""
 " to keep the desktop available for five minutes. The same\n"
@@ -4531,6 +5513,13 @@ msgid " to pair a device or receive files."
 msgstr " за спајање уређаја или примање датотека."
 
 msgid ""
+" to preview a wallpaper or select a local\n"
+"PNG, JPEG or WebP picture. When you save with administrator approval, "
+"Settings\n"
+"stores a public copy for local and Moonlight sign-in. Choose "
+msgstr ""
+
+msgid ""
 " to preview Dark and Light with your wallpaper or a solid colour.\n"
 "The managed GTK theme, Pila decorations, and taskbar follow the selected "
 "colour scheme.\n"
@@ -4602,6 +5591,11 @@ msgstr ""
 "и покрените "
 
 msgid ""
+" to root does not\n"
+"work and a forgotten password cannot lock you out of administration. Instead:"
+msgstr ""
+
+msgid ""
 " to search\n"
 "the index. Press "
 msgstr ""
@@ -4621,6 +5615,22 @@ msgstr " да се претражи тренутна табела."
 
 msgid " to see the installed extensions. See\n"
 msgstr " да видите инсталиране екстензије. Видети\n"
+
+msgid ""
+" to see versions a release no longer offers. A quoted phrase searches\n"
+"for that exact wording; the package name itself is matched exactly. Every "
+"filter and\n"
+"search is kept in the address, so a catalog page can be bookmarked or pasted "
+"to\n"
+"someone else and shows them the same list. A package page gives the download "
+"size and\n"
+"the installed size, the build date, licence and maintainer, its "
+"dependencies, what it\n"
+"provides, and every version indexed so far."
+msgstr ""
+
+msgid " to see what it would change without changing it:"
+msgstr ""
 
 msgid ""
 " to see where\n"
@@ -4681,6 +5691,10 @@ msgstr " да покренете сесију површине као "
 msgid " to take a screenshot or start a recording."
 msgstr " да се направи снимак екрана или покрене снимање."
 
+#, fuzzy
+msgid " to the features list in\n"
+msgstr " и пронађи резултат у\n"
+
 msgid ""
 " to the path above before upgrading the kernel, or the\n"
 "board will not boot after it."
@@ -4713,6 +5727,12 @@ msgstr ""
 "шкољке."
 
 msgid ""
+" to use a\n"
+"different account. The network button shows wired status and lets you scan,\n"
+"join or disconnect Wi-Fi. Moonlight has no network or power controls."
+msgstr ""
+
+msgid ""
 " to view the system's repositories and Flatpak\n"
 "remotes or add a source. The store puts its own APK entries in\n"
 msgstr ""
@@ -4723,17 +5743,45 @@ msgstr ""
 msgid " turns the stack on."
 msgstr " укључује стек."
 
+msgid " turns them on for the next boot. See\n"
+msgstr ""
+
+msgid " twin."
+msgstr ""
+
 msgid " UFLinux boots with them "
 msgstr " UFLinux покреће са њима "
 
 msgid " UFLinux sets up."
 msgstr " које подешава UFLinux."
 
+msgid ""
+" until you turn it on\n"
+"in Settings. Clients pair with a PIN you read out to them.\n"
+"See "
+msgstr ""
+
+msgid ""
+" until you type that\n"
+"passphrase, and it locks again on unmount or restart. Nothing reads the "
+"contents\n"
+"without the passphrase, which is what makes a lost stick survivable. Keep a\n"
+"copy of the data elsewhere: a forgotten passphrase has no recovery path."
+msgstr ""
+
+msgid " URIs:"
+msgstr ""
+
 msgid " use "
 msgstr " користи "
 
 msgid " user, and no live session."
 msgstr " корисник, и без активне сесије."
+
+msgid ""
+" uses that driver and\n"
+"the entries inside "
+msgstr ""
 
 msgid ""
 " using\n"
@@ -4765,6 +5813,9 @@ msgstr " префикс верзије"
 
 msgid " wallpaper. See\n"
 msgstr " тапета. Види\n"
+
+msgid " wants\n"
+msgstr ""
 
 msgid ""
 " was selected for\n"
@@ -4833,6 +5884,9 @@ msgstr ""
 "крипто\n"
 " и оне за UDP тунел. Регенерација обнавља зависности, па и mkinitfs и\n"
 "инсталирани "
+
+msgid " will stay missing until it is switched on."
+msgstr ""
 
 msgid ""
 " WireGuard tunnels. Import a client configuration\n"
@@ -5000,8 +6054,17 @@ msgstr ""
 "одмах затвара. Затварање ресетује претрагу, избор и потврде, али не уништава "
 "каталог."
 
+#, fuzzy
+msgid " writes an "
+msgstr " штампачи и\n"
+
 msgid " you are signed in automatically as "
 msgstr " аутоматски се пријављујете као "
+
+msgid ""
+" your file, so your\n"
+"wording always wins."
+msgstr ""
 
 msgid ""
 "-compressed rather than Zstandard, because that is what this\n"
@@ -5022,6 +6085,18 @@ msgid ""
 msgstr ""
 ",\n"
 "и омогућава га са нижим приоритетом тако да се zram увек прво попуни."
+
+msgid ""
+",\n"
+"because the package manager runs from memory during the upgrade."
+msgstr ""
+
+msgid ""
+",\n"
+"holding the open GPU kernel modules. Installing the kernel package does not "
+"pull it:\n"
+"the driver version is a separate decision, and it is the one\n"
+msgstr ""
 
 msgid ""
 ",\n"
@@ -5068,6 +6143,11 @@ msgstr ""
 
 msgid ""
 ", a\n"
+"couple of audio tracks in "
+msgstr ""
+
+msgid ""
+", a\n"
 "device problem can never leave a release half published."
 msgstr ""
 ", а\n"
@@ -5104,6 +6184,9 @@ msgstr ""
 ". Трака задатака обезбеђује засебне панеле за мрежу, Bluetooth, звук и "
 "напајање."
 
+msgid ", a read and write speed measurement for that partition."
+msgstr ""
+
 msgid ", a resident GTK4 process written for UFLinux"
 msgstr ", резидентни GTK4 процес написан за UFLinux"
 
@@ -5114,8 +6197,16 @@ msgstr ""
 ", самостална ГРУБ слика чија уграђена рана конфиг\n"
 "локационира ЕСП помоћу датотеке маркера, а затим учитава "
 
+msgid ""
+", add them to\n"
+"the line that starts with "
+msgstr ""
+
 msgid ", adds your account to the "
 msgstr ", додаје твој налог у "
+
+msgid ", an administrator can enable\n"
+msgstr ""
 
 msgid ""
 ", an outside click, or a repeated taskbar click dismisses it. The taskbar "
@@ -5143,6 +6234,11 @@ msgid ", and a "
 msgstr ", и један "
 
 msgid ""
+", and a machine that needs the unlock before the root\n"
+"filesystem mounts adds "
+msgstr ""
+
+msgid ""
 ", and Banana Pi\n"
 "F3 with "
 msgstr ""
@@ -5150,11 +6246,26 @@ msgstr ""
 "F3 са "
 
 msgid ""
+", and check the mute\n"
+"key: the microphone mute has its own state and its own light on some "
+"keyboards.\n"
+msgstr ""
+
+msgid ""
 ", and default manual runs build x86_64. Version tags\n"
 "and manual runs with "
 msgstr ""
 ", а подразумеване ручне извршне сесије граде x86_64. Тагови верзија\n"
 " и ручне извршне сесије са "
+
+msgid ""
+", and it\n"
+"loads ahead of the NVIDIA driver. Its firmware lives under\n"
+msgstr ""
+
+#, fuzzy
+msgid ", and it defaults to\n"
+msgstr "Подразумевана GTK и GSettings"
 
 msgid ", and its packaged configuration is\n"
 msgstr ", а његова пакетирана конфигурација је\n"
@@ -5183,6 +6294,14 @@ msgstr ", и фиксирани омиљени елементи траке за�
 
 msgid ", and press "
 msgstr ", и притисни "
+
+msgid ""
+", and press the key the screen offers to boot.\n"
+"Two are worth knowing: "
+msgstr ""
+
+msgid ", and put the publisher's key in "
+msgstr ""
 
 msgid ", and regenerate the BOLT profiles."
 msgstr ", и регенериши профиле БОЛТ-а."
@@ -5217,6 +6336,16 @@ msgstr ""
 
 msgid ", and the board vendor's tree for "
 msgstr ", и дрво произвођача плоче за "
+
+msgid ", and the display blanks on the timers in\n"
+msgstr ""
+
+msgid ""
+", and the Flathub and FlatPark\n"
+"Flatpak remotes, and shows one page per application even when several "
+"sources\n"
+"offer it."
+msgstr ""
 
 msgid ""
 ", and the image also provides\n"
@@ -5260,6 +6389,11 @@ msgstr ""
 ", а инвентари извора и изградње бележе политику компресије\n"
 " и чексум патча."
 
+msgid ""
+", and they are what a script or a keyboard shortcut\n"
+"uses."
+msgstr ""
+
 msgid ", and used a "
 msgstr ", и користио је "
 
@@ -5285,12 +6419,13 @@ msgstr ""
 ", јер\n"
 "изградња генерише "
 
+#, fuzzy
 msgid ""
 ", because the package is not in\n"
 "the pinned release's main and community repositories and Alpine's 49 scheme "
 "subpackages would be\n"
-"wasted space. GTK and GSettings pick the theme up from packaged drop-ins, "
-"ReGreet from its\n"
+"wasted space. GTK and GSettings pick the theme up from packaged drop-ins. "
+"Pila uses the "
 msgstr ""
 ", јер пакет није\n"
 "у главним и заједничким репозиторијумима фиксираног издања, а подпакети "
@@ -5344,6 +6479,12 @@ msgstr ""
 msgid ", choose "
 msgstr ", изабери "
 
+#, fuzzy
+msgid ""
+", choose a\n"
+"format and save. See "
+msgstr ", изабери формат слике и "
+
 msgid ", choose the image format and "
 msgstr ", изабери формат слике и "
 
@@ -5376,6 +6517,9 @@ msgstr ""
 "и копира је у\n"
 " буфер за копирање према вашим подешавањима."
 
+msgid ", each holding an Alpine "
+msgstr ""
+
 msgid ", each with a "
 msgstr ", сваки са једним "
 
@@ -5391,6 +6535,10 @@ msgstr ""
 "Подешавања, инсталатор и подешавање при првом покретању омогућавају fat LTO. "
 "Изгради инсталатор\n"
 "независно са "
+
+#, fuzzy
+msgid ", enable "
+msgstr ", чији је са ПАМ-ом омогућен "
 
 msgid ""
 ", fat LTO,\n"
@@ -5413,6 +6561,9 @@ msgstr ", за алпске пакете."
 msgid ", for Flatpak apps."
 msgstr ", за Флатпак апликације."
 
+msgid ", for growing or shrinking a partition into free space."
+msgstr ""
+
 msgid ", from the separate "
 msgstr ", из одвојеног "
 
@@ -5421,6 +6572,9 @@ msgstr ", из потписаног UFLinux складишта)"
 
 msgid ", GTK4 and libadwaita"
 msgstr ", GTK4 и libadwaita"
+
+msgid ", in your own folder."
+msgstr ""
 
 msgid ""
 ", launched on demand. Screenshots are saved as WebP\n"
@@ -5448,6 +6602,10 @@ msgid ""
 msgstr ""
 ", пријавите се својим налогом и систем проверите одатле. На рачунару без "
 "радног локалног екрана "
+
+#, fuzzy
+msgid ", look at "
+msgstr " корен у "
 
 msgid ""
 ", matching the repository\n"
@@ -5477,8 +6635,22 @@ msgstr ""
 msgid ", no NetworkManager, and no "
 msgstr ", без NetworkManager-а, и без "
 
+#, fuzzy
+msgid ", no session picker"
+msgstr "Поздрав, adw-gtk3 тамна, без изборника сесије"
+
 msgid ", normally under "
 msgstr ", обично под "
+
+msgid ""
+", not a new component; memory compression is\n"
+"documented in "
+msgstr ""
+
+msgid ""
+", on a logical volume of its own, so reinstalling\n"
+"the system does not have to touch them."
+msgstr ""
 
 msgid ", OpenRC service, PAM and D-Bus/polkit data"
 msgstr ", OpenRC сервис, ПАМ и Д-Бус/полкит подаци"
@@ -5488,6 +6660,9 @@ msgstr ", или\n"
 
 msgid ", or "
 msgstr ", или "
+
+msgid ", or a file of your own under\n"
+msgstr ""
 
 msgid ", or another resolver alongside ConnMan."
 msgstr ", или други резолвер поред ConnMan-а."
@@ -5505,6 +6680,9 @@ msgstr ""
 msgid ", or open the Start menu and choose "
 msgstr " или отворите Старт мени и изаберите "
 
+msgid ", or packaged software with\n"
+msgstr ""
+
 msgid ""
 ", or pair the current tab\n"
 "with the most recently used tab by pressing "
@@ -5514,6 +6692,13 @@ msgstr ""
 
 msgid ", or run "
 msgstr ", или покрени "
+
+msgid ""
+", or the hub the entry came from. Download sizes are shown for packaged\n"
+"software only: the Flatpak hubs do not publish a size, so a Flatpak offer "
+"shows what\n"
+"it can."
+msgstr ""
 
 msgid ", or:"
 msgstr ", или:"
@@ -5535,6 +6720,15 @@ msgstr ""
 "Страну се може у потпуности деактивирати, пребацити на обичан HTTP или јој "
 "дати ваш сопствени сертификат\n"
 "уместо самопотписаног који генерише при првој употреби."
+
+msgid ""
+", package by package. The dependency list is treated as\n"
+"a description of advertised features: an application that offers per-process "
+"network\n"
+"usage depends on the tool that measures it, because otherwise the feature is "
+"a blank\n"
+"row rather than a program."
+msgstr ""
 
 msgid ""
 ", Pila chooses the monitor that received the keyboard activation;\n"
@@ -5585,6 +6779,10 @@ msgstr ""
 
 msgid ", runs "
 msgstr ", покреће "
+
+#, fuzzy
+msgid ", select the drive and read its "
+msgstr "Изаберите драјв у "
 
 msgid ""
 ", select your access point,\n"
@@ -5660,6 +6858,16 @@ msgstr ""
 "два укуса су инсталирана један поред другог."
 
 msgid ""
+", so a player or\n"
+"a viewer has something to show before you have copied anything over. They "
+"are yours\n"
+"to delete."
+msgstr ""
+
+msgid ", so a program has to ask for them rather than get them by default;\n"
+msgstr ""
+
+msgid ""
 ", so from a serial console you can log in with your account, stop\n"
 "greetd if needed, and run "
 msgstr ""
@@ -5717,6 +6925,11 @@ msgstr ""
 "Планирајте\n"
 "управљање плочом преко серијске конзоле ("
 
+msgid ""
+", so you\n"
+"can start without the driver when it is the thing that broke."
+msgstr ""
+
 msgid ", so you can find a setting by name instead of hunting for it."
 msgstr ", тако да подешавање налазите по имену уместо да га тражите."
 
@@ -5739,16 +6952,46 @@ msgstr ""
 msgid ", the "
 msgstr ", то "
 
+msgid ""
+", the drive's own health report: temperature, reallocated\n"
+"sectors, power-on hours and the drive's own verdict. A failing report is "
+"worth\n"
+"acting on while the machine still boots."
+msgstr ""
+
 msgid ", the IronRDP-based server that ships\n"
 msgstr ", сервер заснован на IronRDP који се испоручује\n"
+
+msgid ""
+", the module that lets a data-centre\n"
+"Tesla or Quadro card use the desktop features its firmware locks. It is "
+"inert until\n"
+"you ask for it: put "
+msgstr ""
+
+msgid ", the partitions inside a volume group. UFLinux installs\n"
+msgstr ""
+
+msgid ""
+", the release you are\n"
+"on ("
+msgstr ""
 
 msgid ""
 ", the signed APKv3 repository for UFLinux apps, system packages and kernels."
 msgstr ""
 ", потписани APKv3 складиште за UFLinux апликације, системске пакете и језгра."
 
+msgid ""
+", the System map, the module certificate and, on\n"
+"board targets, a "
+msgstr ""
+
 msgid ", the tool behind "
 msgstr ", алат који стоји иза "
+
+msgid ", the value of "
+msgstr ""
 
 msgid ""
 ", the VideoCore firmware, and the device-tree overlays, all\n"
@@ -5791,6 +7034,9 @@ msgstr ""
 "поседује uid 1000 са режимом 640, а хост корисник који архивира или обнавља "
 "директоријум кеша\n"
 "инаце не би могао да их прочита."
+
+msgid ", together with the package cache."
+msgstr ""
 
 msgid ""
 ", trained on\n"
@@ -5844,6 +7090,11 @@ msgstr ""
 ", проверите нови кључ и инсталирајте Zstandard-омогућене apk-tools користећи "
 
 msgid ""
+", where a program has a part that needs different privileges or a\n"
+"different set of libraries than its window does."
+msgstr ""
+
+msgid ""
 ", which\n"
 "does need root. "
 msgstr ""
@@ -5857,11 +7108,39 @@ msgstr ""
 ", који\n"
 "генерички "
 
+#, fuzzy
+msgid ""
+", which carries the\n"
+"boot files, and "
+msgstr ", које покреће прави "
+
+msgid ""
+", which carries the module tree. The\n"
+"kernel package depends on the modules package at exactly its own release, so "
+"install\n"
+"the two together and the dependency keeps them together afterwards. The boot "
+"files\n"
+"are named after the flavour — "
+msgstr ""
+
 msgid ", which invokes "
 msgstr ", које позива "
 
+msgid ""
+", which is why\n"
+"Store asks for your password the first time. To install without any "
+"authentication,\n"
+"change "
+msgstr ""
+
+msgid ", which is why the first Flatpak install asks for your password.\n"
+msgstr ""
+
 msgid ", which needs the "
 msgstr ", којем је потребно "
+
+msgid ", which only recommends the programs above."
+msgstr ""
 
 msgid ""
 ", which only ships in the Arrow\n"
@@ -5918,6 +7197,15 @@ msgstr ""
 "Одвојено\n"
 
 msgid ""
+", which write a saved copy of a\n"
+"whole drive to a device, or save a device to a file."
+msgstr ""
+
+#, fuzzy
+msgid ", whichever scope you choose."
+msgstr " на живом радном столу или изабери "
+
+msgid ""
 ", whose firmware reads an uncompressed or gzip\n"
 "initramfs. See "
 msgstr ""
@@ -5945,6 +7233,15 @@ msgstr ""
 msgid ", with\n"
 msgstr ", са\n"
 
+#, fuzzy
+msgid ", with "
+msgstr " са "
+
+msgid ""
+", with a choice of file system and an\n"
+"optional name. Formatting erases what is on it, so check the drive first."
+msgstr ""
+
 msgid ", with its modules in "
 msgstr ", са својим модулима у "
 
@@ -5958,8 +7255,15 @@ msgstr ""
 msgid ", writing below\n"
 msgstr ", пише испод\n"
 
+msgid "; a source that is switched off in "
+msgstr ""
+
 msgid "; each has its own "
 msgstr "; сваки има свој "
+
+#, fuzzy
+msgid "; for the network,\n"
+msgstr "Скенирај мреже"
 
 msgid ""
 "; hardware encoding requires a supported GPU and driver. The desktop "
@@ -5982,6 +7286,11 @@ msgid ""
 msgstr ""
 "; зависности сервиса\n"
 " и даље одређују редослед. Скуп "
+
+msgid ""
+"; the layout you choose there is the one the greeter\n"
+"uses."
+msgstr ""
 
 msgid ""
 "; the packaged schema override is what keeps the theme, icons, cursor and\n"
@@ -6048,6 +7357,10 @@ msgstr ""
 "сам изградиш\n"
 "драјвер."
 
+#, fuzzy
+msgid ": a system whose "
+msgstr "Инсталирани систем поставља "
+
 msgid ""
 ": Alpine annotations can contain non-SPDX strings or omit\n"
 "boolean operators, and the inventory does not guess how to reinterpret them."
@@ -6083,12 +7396,27 @@ msgstr ""
 "геометрије, идентификатора, фајлова за покретање и компресије initramfs-а "
 "пре компресије."
 
+msgid ": log out to end it. See "
+msgstr ""
+
+msgid ""
+": most recipes build with Clang and link-time optimisation,\n"
+"and the busiest ones use profile-guided optimisation on the native "
+"architectures,\n"
+"where the training run can be measured rather than emulated."
+msgstr ""
+
 msgid ""
 ": Papirus and\n"
 "GNOME's "
 msgstr ""
 ": Папирус и\n"
 "ГНОМЕ-ов "
+
+msgid ""
+": reallocated or\n"
+"pending sectors and a failing verdict mean the drive, not the software.\n"
+msgstr ""
 
 msgid ""
 ": screenshot format and\n"
@@ -6123,6 +7451,13 @@ msgstr ""
 "није у главном и заједничком репозиторијуму фиксног издања, а подпакети "
 "схеме\n"
 "49 Алпина би били расипан простор. Варијанта се испоручује као засебна "
+
+msgid ""
+": the upstream source, pinned to one commit or release, with its\n"
+"checksum. A pin is a commit, not a branch, so a rebuild months later "
+"produces the\n"
+"same binary."
+msgstr ""
 
 msgid ""
 ": those APKs are built, signed and published so device disk images can\n"
@@ -6331,6 +7666,12 @@ msgstr ""
 "Две бројке слободног простора из "
 
 msgid ""
+".\n"
+"Those applications land in your own folder and only you can see or update "
+"them."
+msgstr ""
+
+msgid ""
 ". A\n"
 "live image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The "
 "PowerPC\n"
@@ -6344,11 +7685,45 @@ msgstr ""
 "компримовани свап. Видети\n"
 
 msgid ""
+". A drive that appears there but will not mount\n"
+"usually has a file system the machine does not know."
+msgstr ""
+
+msgid ""
+". A package that cannot\n"
+"build on an emulated architecture says so here rather than failing the "
+"release."
+msgstr ""
+
+msgid ""
 ". A regular installation creates the account during\n"
 "installation and goes straight to sign-in on the next boot."
 msgstr ""
 "Редовна инсталација креира налог током\n"
 "инсталације и одмах прелази на пријављивање при следећем покретању."
+
+msgid ""
+". A remote session is not locked by that key, because ending\n"
+"the session is the way to leave it. See\n"
+msgstr ""
+
+msgid ""
+". A software path means the driver was not usable; the graphics driver is "
+"then the thing to look at."
+msgstr ""
+
+msgid ""
+". A UFLinux desktop is\n"
+"configured to open that with UFLinux Software, so the link opens the "
+"application's own\n"
+"page in the Store on your machine, and the install runs there with your "
+"source and\n"
+"scope choices. It is a handoff rather than a download: on a machine without "
+"the\n"
+"Store, or an operating system that is not UFLinux, the link has nothing to "
+"hand the\n"
+"application to and nothing happens."
+msgstr ""
 
 msgid ""
 ". Adding a board is a\n"
@@ -6478,6 +7853,11 @@ msgstr ""
 "изградњи обухватају непотписане\n"
 "АПК контролне и податковне пејлоаде, а не бајт-идентичне целе ИСО-фајлове "
 "нити стримове потписивања."
+
+msgid ""
+". If that works, the driver is the place to\n"
+"look; "
+msgstr ""
 
 msgid ""
 ". Images also ship an SPDX inventory of what is\n"
@@ -6611,8 +7991,18 @@ msgstr ""
 "75% RAM-а. Тестови живих слика користе 8 GiB RAM-а на све четири "
 "архитектуре. PowerPC слика је подразумевано за Adwaita иконе."
 
+msgid ""
+". Local and Moonlight sign-in then\n"
+"ask for a username and password. "
+msgstr ""
+
 msgid ". Mount the boot filesystem at "
 msgstr ". Мапирати boot датотечни систем на "
+
+msgid ""
+". Move that folder\n"
+"away and log in again for a fresh session;\n"
+msgstr ""
 
 msgid ""
 ". No\n"
@@ -6648,6 +8038,10 @@ msgstr ""
 msgid ". Old repository addresses have no redirects."
 msgstr "Старе адресе репозиторијума немају преусмеравања."
 
+#, fuzzy
+msgid ". Old repository addresses have no redirects.\n"
+msgstr "Старе адресе репозиторијума немају преусмеравања."
+
 msgid ". On a serial console, use\n"
 msgstr "На серијској конзоли, користи\n"
 
@@ -6660,6 +8054,10 @@ msgstr ""
 
 msgid ". On device images, create your account on first boot."
 msgstr ". На сликама уређаја, креирајте свој налог при првом покретању."
+
+#, fuzzy
+msgid ". On the "
+msgstr " на "
 
 msgid ". On the desktop, pick "
 msgstr ". На радној површини, изаберите "
@@ -6709,6 +8107,11 @@ msgstr ""
 "изабрали други уређај."
 
 msgid ""
+". Reallocated or pending sectors mean the drive is\n"
+"failing, not the software."
+msgstr ""
+
+msgid ""
 ". Record immutable commits and actual archive hashes — avoid\n"
 "moving branches and tags as build inputs."
 msgstr ""
@@ -6743,6 +8146,10 @@ msgid ""
 msgstr ""
 ". Рад са шардовима и директоријуми кеша морају остати одвојени за\n"
 "конкурентне изградње. Шардови подржавају само "
+
+#, fuzzy
+msgid ". Signing in runs "
+msgstr "Пријављивање"
 
 msgid ""
 ". Some actions in\n"
@@ -6818,8 +8225,18 @@ msgstr ""
 msgid ". The configuration is generated by\n"
 msgstr ". Конфигурација се генерише помоћу\n"
 
+msgid ""
+". The desktop itself is not part of the application set: the\n"
+"session needs "
+msgstr ""
+
 msgid ". The everyday commands:"
 msgstr ". Свакодневне наредбе:"
+
+msgid ""
+". The first list has to be assembled from the enabled sources before it can "
+"be searched."
+msgstr ""
 
 msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, "
@@ -6828,6 +8245,12 @@ msgid ""
 msgstr ""
 "Форматери такође постављају фајл систем UUID на GUID коренске партиције, а\n"
 "Алинпинов initramfs прослеђује root на BusyBox "
+
+#, fuzzy
+msgid ". The four panels are "
+msgstr ""
+".\n"
+"Подразумеване вредности су "
 
 msgid ""
 ". The full matrix\n"
@@ -7021,11 +8444,25 @@ msgid ". This one switch does four things:"
 msgstr ". Овај један прекидач ради четири ствари:"
 
 msgid ""
+". This page\n"
+"is the reference for where those packages come from and how the machine "
+"trusts\n"
+"them. For the everyday tasks, see\n"
+msgstr ""
+
+msgid ""
 ". UFlinux is already installed.\n"
 "You can complete setup without internet access."
 msgstr ""
 ". UFlinux већ је инсталиран.\n"
 "Можете да завршите подешавање без приступа интернету."
+
+msgid ""
+". UFLinux supplies the translations\n"
+"for its own tools and for the launchers whose upstream ships none, so the "
+"menu\n"
+"reads in one language rather than a mixture."
+msgstr ""
 
 msgid ""
 ". Uncommenting a value\n"
@@ -7038,6 +8475,17 @@ msgstr ""
 
 msgid ". Use "
 msgstr ". Користи "
+
+#, fuzzy
+msgid ""
+". What the\n"
+"entries are for is in "
+msgstr "Шта носи initramfs"
+
+msgid ""
+". Wi-Fi and networking behave the same way from the\n"
+"network panel."
+msgstr ""
 
 msgid ". You can also install from a fresh image."
 msgstr ". Можете такође инсталирати са нове слике."
@@ -7061,6 +8509,10 @@ msgid ""
 msgstr ""
 "„Подржано“ овде значи да је циљ део редовне изградње и да није означен\n"
 "као експерименталан у матрици издања. Оно "
+
+#, fuzzy
+msgid "(standard kernel)"
+msgstr "Ниво Zstandard 12"
 
 msgid ""
 ")\n"
@@ -7098,6 +8550,11 @@ msgstr ""
 
 msgid ") and type "
 msgstr ") и откуцајте "
+
+msgid ""
+") and type your own\n"
+"password. Your account was added to the "
+msgstr ""
 
 msgid ") had "
 msgstr ") је имао "
@@ -7144,6 +8601,10 @@ msgstr ""
 "модули носе правог потписивача уместо да контаминирају језгро. Одговарајући "
 "сертификат се испоручује у\n"
 "сваком пакету језгра на "
+
+#, fuzzy
+msgid "), and a "
+msgstr ", и један "
 
 msgid ""
 "), and caps the writeback backlog\n"
@@ -7350,6 +8811,24 @@ msgstr "942,00 МиБ"
 msgid "945.00 MiB"
 msgstr "945,00 МиБ"
 
+msgid "a"
+msgstr ""
+
+msgid "A "
+msgstr ""
+
+#, fuzzy
+msgid "A built package is published to the "
+msgstr ""
+"\n"
+"пакет и омогућен је у "
+
+msgid "A change to a display undid itself."
+msgstr ""
+
+msgid "A checklist for proposing one"
+msgstr ""
+
 msgid ""
 "a claim that overstates what upstream actually claims — the project is "
 "careful about hedging,\n"
@@ -7360,6 +8839,10 @@ msgstr ""
 "са хеджирањем,\n"
 "а страница на којој пише „подржано“ док upstream каже „изграђено али никада "
 "не покренуто“ је грешка;"
+
+#, fuzzy
+msgid "A command line in the desktop; "
+msgstr "Сними радну површину"
 
 msgid ""
 "A controlled ConnMan D-Bus fixture for credentials, cancellation, network "
@@ -7384,8 +8867,40 @@ msgstr ""
 "access, правима root-а и најмање 10 GiB слободног простора — више ако држите "
 "неколико изградњи при руци."
 
+msgid "A drive can say more than one thing about itself:"
+msgstr ""
+
 msgid "A few UFLinux commands are handy on their own:"
 msgstr "Неке UFLinux наредбе су корисне саме по себи:"
+
+#, fuzzy
+msgid "A file in "
+msgstr " фајл:"
+
+msgid ""
+"A Flatpak can be installed for everyone on the machine or for you alone. "
+"The\n"
+"choice is "
+msgstr ""
+
+msgid ""
+"A Flatpak from a catalogue that is not the project's own repository is not "
+"built\n"
+"or signed by UFLinux. Store says which catalogue an entry came from."
+msgstr ""
+
+msgid ""
+"A Flatpak is larger, because it brings its own runtimes, and updates on its "
+"own\n"
+"schedule. It is often the only way to get an application that no repository\n"
+"packages."
+msgstr ""
+
+msgid "A FlatPark entry has no description or screenshots."
+msgstr ""
+
+msgid "A flavour is published as two packages: "
+msgstr ""
 
 msgid ""
 "A freshly installed or updated machine normally shows the login screen on "
@@ -7398,6 +8913,16 @@ msgstr ""
 "Ако сте мењали графички хардвер или управљачке програме и екран остаје "
 "празан или се враћа на основни приказ, пребаците се на текстуалну конзолу са "
 
+msgid "A group of notification banners above the taskbar clock"
+msgstr ""
+
+msgid "A keyboard layout that is wrong at the sign-in screen is set in\n"
+msgstr ""
+
+msgid ""
+"A line in the Store's alias file, so the application is findable by name."
+msgstr ""
+
 msgid "A lock means the suite needs a connection to download."
 msgstr "Блокирање значи да сету је потребна веза за преузимање."
 
@@ -7408,14 +8933,44 @@ msgstr ""
 "Промена локфајла\n"
 "захтева нови радни директоријум"
 
+msgid "A maintainer bumps by hand to pin something "
+msgstr ""
+
 msgid "a missing step or wrong flag in a procedure;"
 msgstr "недостајући корак или погрешна заставица у поступку;"
+
+#, fuzzy
+msgid "A name in "
+msgstr " називи "
+
+msgid "A network will not join."
+msgstr ""
+
+msgid "A new account starts with the usual "
+msgstr ""
 
 msgid "a new regular user with password-authenticated "
 msgstr "нови редовни корисник са аутентификацијом помоћу лозинке "
 
 msgid "A notification fades away on its own, but it is not gone. Open the "
 msgstr "Обавештење само избледи, али није нестало. Отворите "
+
+msgid ""
+"A package that installs a binary is not yet an application a person can "
+"find. Four\n"
+"files decide what a user sees:"
+msgstr ""
+
+msgid ""
+"A publication is checked before it goes out: the core packages must be "
+"present for\n"
+"every architecture, the applications UFLinux ships must all be there, the "
+"NVIDIA\n"
+"package must exist on "
+msgstr ""
+
+msgid "A remote session is not locked by "
+msgstr ""
 
 msgid ""
 "A repository that is down, unplugged or behind a captive portal is a fact "
@@ -7460,8 +9015,44 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Мали систем. Простор за твоје идеје."
 
+msgid "A smaller catalogue maintained by the Flatpak community itself."
+msgstr ""
+
+msgid "A submenu with the entries below. Press "
+msgstr ""
+
+msgid ""
+"A UFLinux desktop arrives with a small set of applications that covers "
+"everyday\n"
+"work, plus the UFLinux tools that run the desktop itself. They are installed "
+"as\n"
+"separate packages, so removing one never pulls the desktop away and adding\n"
+"another never replaces what is already there."
+msgstr ""
+
+msgid ""
+"A UFLinux terminal has the ordinary Alpine and POSIX tools in it, plus one "
+"group\n"
+"of programs that carry the "
+msgstr ""
+
+msgid "A USB stick, memory card or phone shows up in the sidebar of "
+msgstr ""
+
+msgid ""
+"A useful report says: what you expected, what happened instead, the output "
+"of\n"
+msgstr ""
+
 msgid "A Wayland desktop"
 msgstr "Wayland радна површина"
+
+msgid "A window is placed badly and stays that way."
+msgstr ""
+
+#, fuzzy
+msgid "A year, unchanged."
+msgstr " подешавања остају непромењена."
 
 msgid "aarch64"
 msgstr "aarch64"
@@ -7506,6 +9097,12 @@ msgstr ""
 "нема, приказане су сиво, а не да не успеју након клика. Понашање физичког "
 "дугмета за напајање је посебно подешавање у "
 
+msgid "Add a line to "
+msgstr ""
+
+msgid "Add a mail account to start reading and writing your email."
+msgstr ""
+
 msgid ""
 "Add any of these to the kernel command line to disable the splash and keep "
 "normal boot\n"
@@ -7531,11 +9128,23 @@ msgstr ""
 "Qt\n"
 ", изабери "
 
+#, fuzzy
+msgid "Add User"
+msgstr "Додај "
+
 msgid "Add-ons and themes"
 msgstr "Додаци и теме"
 
 msgid "Adding a printer"
 msgstr "Додавање штампача"
+
+#, fuzzy
+msgid "Adding an application"
+msgstr " апликације,"
+
+#, fuzzy
+msgid "Adding another source"
+msgstr "Ажурирање фиксираног извора"
 
 msgid "Additional requirements"
 msgstr "Додатни захтеви"
@@ -7549,8 +9158,18 @@ msgstr "Подешавање звука и снаге"
 msgid "Administration goes through a named user with "
 msgstr "Администрација се врши преко именованог корисника са "
 
+#, fuzzy
+msgid "Administrator password."
+msgstr ""
+" без\n"
+"лазинке."
+
 msgid "Adopting a fork"
 msgstr "Усвајање форка"
+
+#, fuzzy
+msgid "Advanced options"
+msgstr "Више опција"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Adwaita"
@@ -7609,6 +9228,9 @@ msgstr "Након мапирања оба датотечна система, Op
 msgid "After upgrading, review "
 msgstr "Након надоградње, прегледај "
 
+msgid "Algorithm"
+msgstr ""
+
 msgid "All"
 msgstr "Све"
 
@@ -7620,6 +9242,12 @@ msgstr "Све апликације"
 
 msgid "All desktops"
 msgstr "Све радне површи"
+
+msgid "All users"
+msgstr ""
+
+msgid "All users or only you"
+msgstr ""
 
 msgid "Alpine"
 msgstr "Alpine"
@@ -7668,6 +9296,39 @@ msgstr "Alt+Up"
 msgid "Amberol"
 msgstr "Amberol"
 
+msgid "An application appears twice in the Start menu."
+msgstr ""
+
+msgid "An application is not in the list at all."
+msgstr ""
+
+msgid "An application reaches a UFLinux desktop by one of two routes. It is "
+msgstr ""
+
+msgid ""
+"An application that no repository packages can still be installed, because "
+"Flathub and\n"
+"FlatPark are configured on every desktop. That route costs the vendor one "
+"upload and\n"
+"no recipe, and the application arrives with its own libraries, which is also "
+"its\n"
+"drawback: it is larger, it updates on its own schedule, and it is not built "
+"or signed\n"
+"by the project. Where an application matters to the desktop itself — the "
+"file manager,\n"
+"the Store, the browser — it is packaged. Where it is a game or a vendor's "
+"own tool,\n"
+"Flatpak is usually the better deal for everyone.\n"
+msgstr ""
+
+msgid ""
+"An application's own settings and cache always go to your home folder, "
+"under\n"
+msgstr ""
+
+msgid "An AppStream "
+msgstr ""
+
 msgid ""
 "An architecture name does not guarantee an ISO can boot every board using "
 "that CPU.\n"
@@ -7712,6 +9373,9 @@ msgstr ""
 msgid "An installation from an earlier release has an "
 msgstr "Инсталација из ранијег издања има "
 
+msgid "an installed Flatpak application's own settings and data"
+msgstr ""
+
 msgid ""
 "An installed machine lists no boot menu. It goes from the firmware straight "
 "to the startup\n"
@@ -7733,6 +9397,14 @@ msgstr "Инсталирани систем се развија и прихва�
 
 msgid "An unpacked package gets no triggers and "
 msgstr "Непакован пакет не добија тригере и "
+
+msgid ""
+"An update never silently replaces a file you edited. It writes the packaged\n"
+"version beside it with an "
+msgstr ""
+
+msgid "An update stopped halfway."
+msgstr ""
 
 msgid "and every installed musl split package in one transaction"
 msgstr "и сваки инсталирани мусл сплит пакет у једној трансакцији"
@@ -7760,6 +9432,12 @@ msgstr ""
 "из кога је систем изграђен."
 
 msgid ""
+"Anything you had to patch is a patch with a comment, and a link to the "
+"upstream\n"
+"issue where it was sent."
+msgstr ""
+
+msgid ""
 "Anything you install can notify you. Out of the box you will most often see "
 "them from\n"
 msgstr ""
@@ -7775,8 +9453,25 @@ msgstr "Изглед и теме"
 msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
 msgstr "Подешавања изгледа са изабраним Тамним режимом и тапетом Dark Ivy"
 
+#, fuzzy
+msgid "Application"
+msgstr "Програми"
+
+msgid ""
+"Application names, descriptions and search keywords are translated for the "
+"whole\n"
+"preinstalled set and shown in the display language you chose in\n"
+msgstr ""
+
+#, fuzzy
+msgid "applications"
+msgstr "Програми"
+
 msgid "Applications"
 msgstr "Програми"
+
+msgid "Applications and their data live under "
+msgstr ""
 
 msgid "Apply"
 msgstr "Примени"
@@ -7791,6 +9486,9 @@ msgstr "Примена конфигурације која мења "
 
 msgid "Apps"
 msgstr "Програми"
+
+msgid "Apps post notifications as banners in the corner of the screen."
+msgstr ""
 
 msgid "Architecture"
 msgstr "Архитектура"
@@ -7807,8 +9505,15 @@ msgstr ""
 msgid "Architectures and boot"
 msgstr "Архитектуре и бут"
 
+#, fuzzy
+msgid "Archive Manager"
+msgstr "Управљач датотекама"
+
 msgid "Area"
 msgstr "Површина"
+
+msgid "Arithmetic, units and programming modes"
+msgstr ""
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr "Ароу Драгон Q6A и слично"
@@ -7827,6 +9532,12 @@ msgstr "Уметнички радови и лиценце"
 
 msgid "Artwork and licenses"
 msgstr "Графички материјал и лиценце"
+
+msgid "Ask for a fresh list of networks."
+msgstr ""
+
+msgid "Asking for help"
+msgstr ""
 
 msgid "Aspect"
 msgstr "Аспект"
@@ -7855,6 +9566,10 @@ msgstr "Звук и осветљеност"
 
 msgid "Audio controls speak the PulseAudio client protocol to "
 msgstr "Контроле звука користе PulseAudio клијентски протокол за "
+
+#, fuzzy
+msgid "Authentication"
+msgstr "Документација"
 
 msgid "Authorized helper, its D-Bus service and polkit rules"
 msgstr "Овлашћени помоћник, његов D-Bus сервис и политике Polkit"
@@ -7902,6 +9617,19 @@ msgid "BBRv3 as the default congestion control"
 msgstr "BBRv3 као подразумевана контрола гужве"
 
 msgid ""
+"Because a package file is named after its checksum, a new version can never\n"
+"overwrite a file a machine already has, and a partially downloaded package "
+"cannot\n"
+"look like a complete one. Each publication is a directory of its own and "
+"the\n"
+"server switches to it atomically; the current generation and the two before "
+"it\n"
+"stay available, so a machine that is mid-download during a publication "
+"finishes\n"
+"against the copy it started from."
+msgstr ""
+
+msgid ""
 "Before release, review PSS, idle CPU, mapped-frame latency, binary and ISO "
 "size, and physical\n"
 "hardware coverage separately. The x86_64 BIOS job exercises simulated Wi-Fi "
@@ -7932,6 +9660,13 @@ msgstr "Пре него што промените дистрибуцију"
 msgid "Before your first upgrade"
 msgstr "Пре првог ажурирања"
 
+msgid "below"
+msgstr ""
+
+#, fuzzy
+msgid "Benchmark"
+msgstr "Покрени Бенчмарк"
+
 msgid ""
 "Beside the Start button, application buttons come from the pinned favourites "
 "in\n"
@@ -7952,6 +9687,10 @@ msgstr "BIOS (само PC имиџеви)"
 
 msgid "BIOS and UEFI"
 msgstr "BIOS и UEFI"
+
+#, fuzzy
+msgid "BitTorrent Client"
+msgstr " Клијент БитТорент"
 
 msgid "Bluetooth"
 msgstr "Блутут"
@@ -8007,6 +9746,9 @@ msgstr "Чизма "
 msgid "Boot an ISO that matches your architecture and firmware. Prebuilt\n"
 msgstr "Покрени ИСО који одговара твојој архитектури и фирмверу. Предурађено\n"
 
+msgid "Boot Console only"
+msgstr ""
+
 msgid "Boot files"
 msgstr "Фајлови за покретање"
 
@@ -8042,11 +9784,33 @@ msgstr "Компресија имиџа за покретање"
 msgid "Booting"
 msgstr "Покретање"
 
+msgid "Booting and recovery"
+msgstr ""
+
+msgid ""
+"Boots with every kernel message on screen and no animation, so you can read "
+"what happened."
+msgstr ""
+
 msgid "both "
 msgstr "оба "
 
+msgid ""
+"Both appear in the Start menu once an image file is selected in Files, and "
+"both\n"
+"ask which drive to write to before they touch anything."
+msgstr ""
+
 msgid "Both images ship "
 msgstr "Оба имиџа се испоручују "
+
+msgid ""
+"Both sites are generated from the published repository rather than written "
+"by hand,\n"
+"which is why they agree with the machine: what is in the feed is on the "
+"sites, and\n"
+"what is not in the feed is not."
+msgstr ""
 
 msgid "Both XFS volumes automatically expand to share the card."
 msgstr "Оба XFS тома се аутоматски проширују како би делили картицу."
@@ -8109,6 +9873,9 @@ msgstr "Изгради и тестирај све архитектуре"
 msgid "Build device images"
 msgstr "Изгради имиџеве уређаја"
 
+msgid "Build the catalogue now"
+msgstr ""
+
 msgid "Build-signed APKs and their public key"
 msgstr "Изгради потписане APK-ове и њихов јавни кључ"
 
@@ -8124,6 +9891,9 @@ msgstr "Изградња Пила"
 msgid "Built from"
 msgstr "Изграђено из"
 
+msgid "By default a Flatpak is installed "
+msgstr ""
+
 msgid "byte"
 msgstr "бајт"
 
@@ -8132,6 +9902,23 @@ msgstr "репродуктивност бајт-по-бајт се не тврд
 
 msgid "Byte-identical whole-ISO rebuild"
 msgstr "Поновна изградња целог ISO-а бајт-идентична"
+
+#, fuzzy
+msgid "Calculator"
+msgstr "Калкулатор (GNOME)"
+
+#, fuzzy
+msgid "Calendar"
+msgstr "Стандардно"
+
+msgid "Camera"
+msgstr ""
+
+msgid "Can I install software the Store does not list?"
+msgstr ""
+
+msgid "Can I see the boot menu again?"
+msgstr ""
 
 msgid "Can I use my own panel configuration?"
 msgstr "Могу ли да користим сопствену конфигурацију панела?"
@@ -8142,6 +9929,16 @@ msgstr "От_кажи"
 msgid "cannot be upgraded with "
 msgstr "не може се надоградити са "
 
+msgid "Capture folder, format and recording settings."
+msgstr ""
+
+#, fuzzy
+msgid "Capturing the screen"
+msgstr "Закључавање екрана"
+
+msgid "Catalogue"
+msgstr ""
+
 msgid "CC BY-SA 3.0"
 msgstr "CC BY-SA 3.0"
 
@@ -8151,8 +9948,21 @@ msgstr "CC0"
 msgid "Celluloid"
 msgstr "Celluloid"
 
+msgid "Certificate Viewer"
+msgstr ""
+
+#, fuzzy
+msgid "Change Password"
+msgstr " лозинка:"
+
 msgid "Change repositories or roll back on the command line"
 msgstr "Промените ризнице или се вратите на командну линију"
+
+#, fuzzy
+msgid "Change the display language, region and keyboard layout here."
+msgstr ""
+" да се промени језик приказа,\n"
+"регионални формати или распоред тастатуре."
 
 msgid "Change the search control and file options in "
 msgstr "Измени контролу претраге и опције фајлова у "
@@ -8160,14 +9970,31 @@ msgstr "Измени контролу претраге и опције фајл�
 msgid "Changes are written to "
 msgstr "Промене се уписују у "
 
+msgid ""
+"Changing power, network, time, users, printing, Bluetooth or the NVIDIA "
+"driver"
+msgstr ""
+
 msgid "Changing the choice"
 msgstr "Мењање избора"
 
 msgid "Changing the theme"
 msgstr "Мењање теме"
 
+#, fuzzy
+msgid "Characters"
+msgstr "Таблица знакова (GNOME)"
+
 msgid "Check again"
 msgstr "Провери поново"
+
+msgid ""
+"Check drive health, format a stick, open an encrypted drive and write a disk "
+"image from the UFLinux desktop."
+msgstr ""
+
+msgid "Check for updates"
+msgstr ""
 
 msgid "Check GTK and compositor window buttons against the "
 msgstr "Проверите дугмада прозора GTK и композитора у односу на "
@@ -8237,6 +10064,9 @@ msgstr ""
 "Изаберите које контроле траке задатака да се прикажу и како се управља "
 "виртуелним радним површима."
 
+msgid "Choose your account and enter your password to sign in."
+msgstr ""
+
 msgid ""
 "Choose your language and keyboard, then install UFlinux or try the desktop."
 msgstr ""
@@ -8245,6 +10075,10 @@ msgstr ""
 
 msgid "Choose your time zone using the map or search for a nearby city."
 msgstr "Изаберите свој временски појас помоћу мапе или потражите оближњи град."
+
+#, fuzzy
+msgid "Choosing where an app comes from"
+msgstr "Одакле долази сваки ресурс"
 
 msgid "CI and publishing"
 msgstr "CI и објављивање"
@@ -8258,6 +10092,9 @@ msgstr ""
 
 msgid "Clamp"
 msgstr "Кламп"
+
+msgid "Clean up network shares left behind by a dead connection."
+msgstr ""
 
 msgid "clear them all at once,"
 msgstr "обришете све одједном,"
@@ -8339,6 +10176,10 @@ msgstr "Боје"
 # Matched against installed GNOME translation catalogs.
 msgid "Command"
 msgstr "Наредба"
+
+#, fuzzy
+msgid "Command line reference"
+msgstr "Инсталатор преко командне линије"
 
 msgid "Command-line installer"
 msgstr "Инсталатор преко командне линије"
@@ -8442,6 +10283,9 @@ msgstr "Повежи се са сервером"
 msgid "Connect to Wi-Fi or Bluetooth"
 msgstr "Повежи се са Wi-Fi или Bluetooth"
 
+msgid "Connected, but nothing loads."
+msgstr ""
+
 msgid "ConnMan"
 msgstr "ConnMan"
 
@@ -8495,6 +10339,9 @@ msgstr ""
 msgid "ConnMan's SNTP client only"
 msgstr "Само SNTP клијент ConnMan-а"
 
+msgid "Console only"
+msgstr ""
+
 msgid "Contents"
 msgstr "Садржаји"
 
@@ -8513,6 +10360,10 @@ msgstr "Доприносећи"
 msgid "Control a running MPRIS-compatible player"
 msgstr "Контролиши покренути плејер компатибилан са MPRIS-ом"
 
+#, fuzzy
+msgid "Controlling the desktop"
+msgstr "Контролисање резидентног процеса"
+
 msgid "Controlling the resident process"
 msgstr "Контролисање резидентног процеса"
 
@@ -8525,6 +10376,9 @@ msgstr ""
 "време,\n"
 "отвори индикатор напретка у заглављу да би га паузирао, наставио или отказао."
 
+msgid "Copy symbols and emoji"
+msgstr ""
+
 msgid "Covers the ISOs"
 msgstr "Обухвата ИСО-ове"
 
@@ -8534,8 +10388,15 @@ msgstr "Класа ЦПУ-а"
 msgid "CPU vulnerability workarounds"
 msgstr "Решења за ранљивости ЦПУ-а"
 
+#, fuzzy
+msgid "CPU vulnerability workarounds are off by default."
+msgstr "Решења за ранљивости ЦПУ-а"
+
 msgid "Create Desktop Shortcut"
 msgstr "Креирај пречицу на радној површини"
+
+msgid "Create Disk Image"
+msgstr ""
 
 msgid "Create your account"
 msgstr "Направите свој налог"
@@ -8646,6 +10507,14 @@ msgstr ""
 "Тамна плетеница од Гарета ЛеСејџа; Слике Бескрајни облици и симболика од "
 "Јакуба Штајнера —\n"
 
+msgid ""
+"Debug\n"
+"mode"
+msgstr ""
+
+msgid "Debug mode"
+msgstr ""
+
 msgid "Decides"
 msgstr "Одлучује"
 
@@ -8668,6 +10537,9 @@ msgid ""
 msgstr ""
 "Подразумеване везе тастера на UFLinux радној површини, и како су повезани "
 "тастери за звук и осветљеност."
+
+msgid "Delete home folder"
+msgstr ""
 
 msgid ""
 "Deleting the cache directory costs one round of downloads and loses nothing "
@@ -8745,6 +10617,10 @@ msgstr "Чексуми уређаја"
 
 msgid "Device disk images ("
 msgstr "Дискови слике уређаја ("
+
+#, fuzzy
+msgid "Device firmware versions are listed by "
+msgstr "Слике уређаја нису наведене у "
 
 msgid "device image"
 msgstr "слика уређаја"
@@ -8839,8 +10715,23 @@ msgstr ""
 msgid "Disk"
 msgstr "Дискови"
 
+#, fuzzy
+msgid "Disk Image Mounter"
+msgstr "Распоред диска"
+
+msgid "Disk Image Writer"
+msgstr ""
+
 msgid "Disk layout"
 msgstr "Распоред диска"
+
+#, fuzzy
+msgid "Disks"
+msgstr "Дискови"
+
+#, fuzzy
+msgid "Disks and storage"
+msgstr "Драјвери и мрежни ресурси"
 
 msgid "dismiss one notification with its close button,"
 msgstr "одбаците обавештење његовим дугметом за затварање,"
@@ -8850,6 +10741,9 @@ msgstr "Затвори мени"
 
 msgid "Display language"
 msgstr "Језик приказа"
+
+msgid "Display language and regional formats."
+msgstr ""
 
 msgid "Display manager"
 msgstr "Менаџер приказа"
@@ -8879,6 +10773,9 @@ msgstr ""
 "у року од 15 секунди и враћа претходни распоред при истеку времена, губитку "
 "позиваоца или губитку излаза\n"
 ". Онемогућавање коначног приказа се одбија."
+
+msgid "Display settings with the scale slider"
+msgstr ""
 
 msgid "Displays"
 msgstr "Екрани"
@@ -8913,6 +10810,10 @@ msgstr ""
 msgid "Document Scanner"
 msgstr "Document Scanner"
 
+#, fuzzy
+msgid "Document Viewer"
+msgstr "Document Scanner"
+
 msgid "Documentation"
 msgstr "Документација"
 
@@ -8921,6 +10822,13 @@ msgstr "DOCUMENTATION"
 
 msgid "Documentation contributions"
 msgstr "Доприноси документацији"
+
+#, fuzzy
+msgid "Documents"
+msgstr "Документација"
+
+msgid "does"
+msgstr ""
 
 msgid "Does UFLinux use systemd?"
 msgstr "Да ли UFLinux користи systemd?"
@@ -8973,6 +10881,18 @@ msgstr "Драјвери и мрежни ресурси"
 msgid "Dynamic"
 msgstr "Динамика"
 
+msgid "e"
+msgstr ""
+
+msgid "Each card carries at most one badge, saying "
+msgstr ""
+
+msgid ""
+"Each entry boots the same kernel with a different set of arguments, so "
+"nothing is\n"
+"installed or configured by choosing one:"
+msgstr ""
+
 msgid ""
 "Each panel has a gear that opens its full Settings page. Short lists fit "
 "their\n"
@@ -9004,6 +10924,9 @@ msgstr "Детаљи о раном покретању специфични за 
 
 msgid "EC NIST P-384 key and SHA-384"
 msgstr "Кључ EC NIST P-384 и SHA-384"
+
+msgid "Edit Profile"
+msgstr ""
 
 msgid "Editing this site"
 msgstr "Уређивање овог сајта"
@@ -9045,6 +10968,14 @@ msgstr ""
 "није доступно споља локалне мреже, а искључивање штампања затвара порту и "
 "зауставља демона."
 
+msgid "Encrypted drives"
+msgstr ""
+
+# Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Encryption"
+msgstr "Радња"
+
 msgid "End the process explicitly"
 msgstr "Експлицитно заврши процес"
 
@@ -9070,6 +11001,9 @@ msgstr ""
 msgid "Enterprise Wi-Fi"
 msgstr "Привредни Wi-Fi"
 
+msgid "Entry"
+msgstr ""
+
 msgid "Esc"
 msgstr "Esc"
 
@@ -9078,6 +11012,11 @@ msgstr "Escape"
 
 msgid "ESP"
 msgstr "ESP"
+
+msgid ""
+"Every application that comes with UFLinux, what each one is for, and how to "
+"add or remove programs."
+msgstr ""
 
 msgid "Every firmware class boots "
 msgstr "Свака класа фирмвера се покреће "
@@ -9120,6 +11059,12 @@ msgid "Every knob lives in "
 msgstr "Сваки држач живи у "
 
 msgid ""
+"Every one of these is a polkit action owned by the program that offers it, "
+"so a\n"
+"script cannot quietly do any of them without the same check."
+msgstr ""
+
+msgid ""
 "Every size scales with installed RAM and is clamped, so a 1 GiB board and a "
 "64 GiB machine\n"
 "both get something sensible:"
@@ -9131,17 +11076,36 @@ msgstr ""
 msgid "Every target runs the Settings workspace unit tests ("
 msgstr "Сваки циљ покреће јединичне тестове радног простора Settings ("
 
+msgid "Every UFLinux system names its repository in a single line:"
+msgstr ""
+
+#, fuzzy
+msgid "Everyday applications"
+msgstr " апликације,"
+
+msgid ""
+"Everything a user changes is in the home folder, and removing the file "
+"resets that\n"
+"one thing to its default."
+msgstr ""
+
 msgid "Everything reachable by mouse is reachable by keyboard, and the\n"
 msgstr "Све што је доступно мишем доступно је и тастатуром, а\n"
 
 msgid "Everything that has a bootloader of its own uses "
 msgstr "Све што има сопствени бутлоадер користи "
 
+msgid "Everything the session knows about itself, as text."
+msgstr ""
+
 msgid "exact upstream bytes in the artwork lock"
 msgstr "тачне бајтове из извора у заклјучавању графике"
 
 msgid "except"
 msgstr "осим"
+
+msgid "Expected: FlatPark publishes less metadata than Flathub. See "
+msgstr ""
 
 msgid "experimental"
 msgstr "експерименталног"
@@ -9166,6 +11130,10 @@ msgstr "Истражи UFLinux софтвер"
 
 msgid "Explore UFLinux Web Browser"
 msgstr "Истражи UFLinux веб прегледач"
+
+#, fuzzy
+msgid "Extra files in "
+msgstr "Детаљи у "
 
 msgid "F2"
 msgstr "F2"
@@ -9195,6 +11163,10 @@ msgstr ""
 msgid "fetched and unpacked"
 msgstr "преузето и распаковано"
 
+#, fuzzy
+msgid "File"
+msgstr "Датотеке"
+
 msgid "File manager"
 msgstr "Управљач датотекама"
 
@@ -9210,11 +11182,30 @@ msgstr "Датотеке"
 msgid "Files (UFLinux Files)"
 msgstr "Датотеке (UFLinux Датотеке)"
 
+msgid "Files can read the format but has not mounted it yet. Click "
+msgstr ""
+
+msgid "Files the packager did not want to overwrite"
+msgstr ""
+
+msgid "Files, Store and reports"
+msgstr ""
+
+msgid "Files' administrator mode"
+msgstr ""
+
 msgid "Filesystem"
 msgstr "Фајл систем"
 
 msgid "Filesystem under "
 msgstr "Фајл систем под "
+
+#, fuzzy
+msgid ""
+"Filter by repository, Alpine branch, architecture or maintainer, and tick "
+msgstr ""
+" назива\n"
+"репозиторијум, циљеве које свака архитектура може да користи, и "
 
 msgid "Final signed APKs and "
 msgstr "Коначни потписани APK-ови и "
@@ -9230,6 +11221,13 @@ msgstr "Пронађи контроле прегледача"
 
 msgid "FIND YOUR WAY"
 msgstr "НАЋИ СВОЈ ПУТ"
+
+#, fuzzy
+msgid "Find, install and update applications"
+msgstr "Инсталиране апликације"
+
+msgid "Fingerprint"
+msgstr ""
 
 msgid "Finish setup"
 msgstr "Доврши подешавање"
@@ -9264,6 +11262,30 @@ msgstr "фиксирано"
 msgid "Flathub"
 msgstr "Flathub"
 
+#, fuzzy
+msgid "Flatpak"
+msgstr "FlatPark"
+
+msgid "Flatpak applications installed for all users"
+msgstr ""
+
+msgid "Flatpak applications installed for you alone"
+msgstr ""
+
+msgid ""
+"Flatpak applications share their runtimes, so Store updates all of them in "
+"one\n"
+"transaction — the same "
+msgstr ""
+
+#, fuzzy
+msgid "Flatpak apps"
+msgstr ", за Флатпак апликације."
+
+#, fuzzy
+msgid "Flatpak installs"
+msgstr "Графички инсталатор"
+
 msgid "FlatPark"
 msgstr "FlatPark"
 
@@ -9284,6 +11306,14 @@ msgstr "Флајаут ПСС"
 
 msgid "Folder actions"
 msgstr "Акције фолдера"
+
+#, fuzzy
+msgid "Folders, archives, drives and network shares"
+msgstr "Драјвери и мрежни ресурси"
+
+#, fuzzy
+msgid "Fonts"
+msgstr "Фонтови (GNOME)"
 
 msgid "Footer links"
 msgstr "Линкови у дну"
@@ -9311,8 +11341,24 @@ msgstr ""
 "За ротацију кључа, поново изградите пакете из извора са новим ревизијама. "
 "Задржите старе снимке за опоравак."
 
+msgid "for all users of this computer"
+msgstr ""
+
+msgid ""
+"For an encrypted volume that used to open, check the keyboard layout: the\n"
+"passphrase is typed exactly as it looks."
+msgstr ""
+
+#, fuzzy
+msgid "For anything further, "
+msgstr "ниједан одговарајући драјвер"
+
 msgid "For contributors"
 msgstr "За доприносиоце"
+
+#, fuzzy
+msgid "For packages, see "
+msgstr " подпакети "
 
 msgid ""
 "For the details of how the page is wired — the command-line tools it calls, "
@@ -9323,8 +11369,21 @@ msgstr ""
 "зове, polkit радњу иза сваке операције и приказ скенера који одржава — "
 "видите\n"
 
+#, fuzzy
+msgid "Force a second window."
+msgstr ""
+"\n"
+"обнавља покиднуто прозор."
+
 msgid "Forget"
 msgstr "Заборави"
+
+msgid "Format Disk"
+msgstr ""
+
+#, fuzzy
+msgid "Format Partition"
+msgstr "Партиција"
 
 msgid ""
 "Format, folder, clipboard, flash, cursor capture, delay, recording target, "
@@ -9334,6 +11393,17 @@ msgstr ""
 "Формат, фолдер, клипборд, флеш, снимање курсора, кашњење, циљ снимања, "
 "претходно подешен квалитет,\n"
 "извор аудија и брзина фрејмова сви су конфигурисани у\n"
+
+msgid "Formatting a drive or changing partitions"
+msgstr ""
+
+msgid ""
+"Formatting a drive, or anything that changes a partition table, asks for "
+"your\n"
+"password first. The same rules protect the system partition, so a mistake "
+"in\n"
+"Files cannot make the machine unbootable."
+msgstr ""
 
 msgid "Formula"
 msgstr "Формула"
@@ -9350,11 +11420,18 @@ msgstr "Fragments"
 msgid "Frequently asked questions"
 msgstr "Често постављана питања"
 
+msgid "From a script, the store answers to "
+msgstr ""
+
 msgid "From a terminal, "
 msgstr "Из терминала, "
 
 msgid "From a terminal, without the GUI:"
 msgstr "Из терминала, без ГУИ-ја:"
+
+#, fuzzy
+msgid "From the project"
+msgstr " и пројектов\n"
 
 msgid "From your first boot to your own build."
 msgstr "Од првог покретања до вашег сопственог изградње."
@@ -9377,6 +11454,17 @@ msgstr ""
 "покретање. aarch64 и ppc64le користе XFS. riscv64 користи XFS и проверава "
 "UEFI GRUB мени."
 
+msgid "G"
+msgstr ""
+
+#, fuzzy
+msgid "Games"
+msgstr " називи "
+
+#, fuzzy
+msgid "Gaming"
+msgstr "Именовање"
+
 msgid "Generic ISO"
 msgstr "Генерички ISO"
 
@@ -9398,6 +11486,22 @@ msgstr ""
 
 msgid "Get the ISO for your machine and its "
 msgstr "Преузмите ISO за ваш рачунар и његов "
+
+#, fuzzy
+msgid "Getting help"
+msgstr "Подразумеване поставке"
+
+#, fuzzy
+msgid "Getting into the repository"
+msgstr " рекорд који показује на репозиторијумов\n"
+
+#, fuzzy
+msgid "Getting more applications"
+msgstr "Подешавања → Подразумеване апликације"
+
+#, fuzzy
+msgid "Getting software"
+msgstr "Изаберите софтвер"
 
 msgid ""
 "GitHub schedules eleven independent package jobs for x86_64 and ten for each "
@@ -9452,14 +11556,14 @@ msgstr "GPL-3.0-only"
 msgid "gpu-screen-recorder"
 msgstr "gpu-screen-recorder"
 
+msgid "gpu-unlock"
+msgstr ""
+
 msgid "Graphical installer"
 msgstr "Графички инсталатор"
 
 msgid "Graphics"
 msgstr "Графика"
-
-msgid "Greeter"
-msgstr "Гритер"
 
 msgid "Group"
 msgstr "Група"
@@ -9495,17 +11599,18 @@ msgstr "GTK3 и GTK4"
 msgid "GTK3 and GTK4 read XDG "
 msgstr "GTK3 и GTK4 читају XDG "
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.\n"
+"GTK3, GTK4 and Mako select the architecture's default icon theme.\n"
 "The desktop shell takes its application icons from the configured GTK icon "
 "theme."
 msgstr ""
 "GTK3, GTK4, ReGreet и Mako бирају подразумевану тему икона архитектуре.\n"
 "Шел радне површине узима иконе апликација из конфигурисане GTK теме икона."
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the packaged theme for the "
-"architecture.\n"
+"GTK3, GTK4 and Mako select the packaged theme for the architecture.\n"
 "Adwaita supplies fallback icons, and personal preferences override defaults. "
 "The pointer uses the\n"
 "Adwaita dark scheme of the "
@@ -9535,6 +11640,9 @@ msgid "H.264 is for native clients such as mstsc, FreeRDP and Remmina. "
 msgstr ""
 "Х.264 је намењен нативним клијентима као што су мстсц, ФриРДП и Реммина. "
 
+msgid "Hands over to the firmware's own setup screen. Modern PCs only."
+msgstr ""
+
 msgid "hardinfo2"
 msgstr "hardinfo2"
 
@@ -9560,6 +11668,9 @@ msgstr ""
 "што\n"
 "је оно што тај уређај захтева и што одржава ивице снимка чистима на било "
 "којој резолуцији."
+
+msgid "Hardware inventory, live sensors, and an export for support"
+msgstr ""
 
 msgid ""
 "Hardware support, available apps, and installer options vary by image. See\n"
@@ -9597,6 +11708,9 @@ msgstr ""
 "преузима артефакте компајлирања директно како би се избегло додатно "
 "отпремање и преузимање комбинованих\n"
 "архива."
+
+msgid "Hide user accounts on the sign-in screen"
+msgstr ""
 
 msgid "Historical artifacts"
 msgstr "Историјски артефакти"
@@ -9637,6 +11751,14 @@ msgstr ""
 "Превуците курсор преко плочице да бисте унапред видели где ће се прозор "
 "фиксирати."
 
+msgid ""
+"How a program becomes an application on UFLinux — the recipe, the pin, the "
+"metadata that makes it appear, and how it reaches a user's Store."
+msgstr ""
+
+msgid "How do I know a drive is about to fail?"
+msgstr ""
+
 msgid "How do I report a problem?"
 msgstr "Како да пријавим проблем?"
 
@@ -9648,6 +11770,10 @@ msgid "How it differs from plain Alpine"
 msgstr "Како се разликује од обичног Alpine-а"
 
 msgid "How it is built"
+msgstr "Како се изграђује"
+
+#, fuzzy
+msgid "How it is compiled"
 msgstr "Како се изграђује"
 
 msgid "How it is put together"
@@ -9662,6 +11788,9 @@ msgstr "Како чита цео систем"
 msgid "How it works"
 msgstr "Како функционише"
 
+msgid "How long a copy may be cached"
+msgstr ""
+
 msgid "How much memory do I need?"
 msgstr "Колико меморије ми је потребно?"
 
@@ -9670,6 +11799,9 @@ msgstr "Како софтвер бира извор"
 
 msgid "How solid is this?"
 msgstr "Колико је ово поуздано?"
+
+msgid "How the server answers"
+msgstr ""
 
 msgid "how the swapfile is created"
 msgstr "како се креира swapfile"
@@ -9690,6 +11822,11 @@ msgid ""
 msgstr ""
 "Како се укључити у UFLinux, од пријављивања проблема са документацијом до "
 "слања промене пакета."
+
+msgid ""
+"How UFLinux handles the root account, passwords, polkit prompts, network "
+"exposure and the choices a desktop makes for privacy."
+msgstr ""
 
 msgid ""
 "How UFLinux images are built locally, the build stages, and what lands in "
@@ -9741,6 +11878,9 @@ msgstr "Иконе"
 msgid "Id"
 msgstr "Ид"
 
+msgid "If a drive stops answering"
+msgstr ""
+
 msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it "
 "unmodified and\n"
@@ -9780,6 +11920,15 @@ msgstr ""
 msgid "If the desktop does not appear"
 msgstr "Ако се радно окружење не појави"
 
+msgid ""
+"If the desktop now starts, the old folder holds the setting that broke it."
+msgstr ""
+
+msgid ""
+"If things are right now, the setting that caused it is in the folder you "
+"moved.\n"
+msgstr ""
+
 msgid "If you are the owner, go straight to the language selection below."
 msgstr "Ако сте власник, одмах пређите на избор језика испод."
 
@@ -9794,6 +11943,13 @@ msgstr ""
 
 msgid "Image compatibility"
 msgstr "Компатибилност са сликама"
+
+#, fuzzy
+msgid "Image Viewer"
+msgstr " прегледач слика и "
+
+msgid "Images are not served from the package repository. They come from\n"
+msgstr ""
 
 msgid "Images are published with Zstandard level 12 compression. See\n"
 msgstr "Слике се објављују са компресијом Zstandard нивоа 12. Видети\n"
@@ -9822,6 +11978,10 @@ msgstr ""
 msgid "In "
 msgstr "У "
 
+#, fuzzy
+msgid "In a terminal, prefix the command with "
+msgstr " терминал, отворен са "
+
 msgid "In Files, select local files and choose "
 msgstr "У датотекама, изаберите локалне датотеке и изаберите "
 
@@ -9834,11 +11994,27 @@ msgstr ""
 "виртуелног\n"
 "тастатура на закључаном екрану, па Лок није доступан преко РДП-а."
 
+msgid ""
+"In the desktop, an action that needs privilege asks for the same password "
+"through\n"
+"polkit. Nothing runs as root permanently on your behalf: a helper starts, "
+"does the\n"
+"one job, and exits."
+msgstr ""
+
 msgid "In the installer, use the network button or choose "
 msgstr "У инсталатору, користите дугме за мрежу или изаберите "
 
+msgid "In your home folder, under "
+msgstr ""
+
 msgid "Inactivity"
 msgstr "Неактивност"
+
+msgid ""
+"Include\n"
+"older versions"
+msgstr ""
 
 msgid "Include a PReP boot partition."
 msgstr "Укључите PReP партицију за покретање."
@@ -9901,6 +12077,10 @@ msgstr "Инсталација"
 msgid "Installation defaults"
 msgstr "Подразумеване поставке инсталације"
 
+#, fuzzy
+msgid "Installation images"
+msgstr "Инсталација"
+
 msgid "installed"
 msgstr "инсталирано"
 
@@ -9929,8 +12109,29 @@ msgstr "Инсталиран је РАМ"
 msgid "Installed XFS roots have "
 msgstr "Инсталирани су коренски дискови ХФС-а имају "
 
+#, fuzzy
+msgid "Installing"
+msgstr "Инсталирај"
+
+msgid "Installing a package that is not signed by a key you trust"
+msgstr ""
+
+msgid ""
+"Installing a server package, of course. There is no firewall enabled by "
+"default,\n"
+"because there is nothing behind it to protect; if you install a listening "
+"service,\n"
+"add the filtering you want with it."
+msgstr ""
+
 msgid "Installing and updating software"
 msgstr "Инсталирање и ажурирање софтвера"
+
+msgid "Installing for everyone or just for you"
+msgstr ""
+
+msgid "Installing or removing an application from an official source"
+msgstr ""
 
 msgid ""
 "Installs the custom packages through apk, tests a headless desktop and "
@@ -9957,6 +12158,10 @@ msgstr "Да ли је Bluetooth подржан?"
 
 msgid "Is GNOME or KDE required?"
 msgstr "Да ли је потребан ГНОМ или КДЕ?"
+
+#, fuzzy
+msgid "Is there a firewall?"
+msgstr "Да ли постоји ВПН?"
 
 msgid "Is there a VPN?"
 msgstr "Да ли постоји ВПН?"
@@ -9998,8 +12203,22 @@ msgstr ""
 msgid "issue tracker of the documentation repo"
 msgstr "тракер проблема репозиторијума документације"
 
+msgid "It builds and runs on all four architectures, or explains why not."
+msgstr ""
+
 msgid "It is disabled by default."
 msgstr "Подразумевано је онемогућено."
+
+msgid ""
+"It may only exist as a Flatpak, or as a package Store hides because it is a "
+"system tool. Turn on "
+msgstr ""
+
+msgid ""
+"It takes the target disk, the account to create, a hostname and any number "
+"of\n"
+"optional suites, and it refuses to touch a disk you have not named.\n"
+msgstr ""
 
 msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
 msgstr ""
@@ -10038,11 +12257,20 @@ msgstr ""
 "аутентификација или верификација CA и сервера\n"
 " не сме се заобилазити. Задржи правила D-Bus пакета: група "
 
+msgid "Its runtime dependencies are the tools its features actually use."
+msgstr ""
+
 msgid "iwd"
 msgstr "iwd"
 
 msgid "Keep the Alpine branch on a currently supported release with "
 msgstr "Држи Алпин грану на тренутно подржаној верзији са "
+
+msgid "Keeping Flatpaks up to date"
+msgstr ""
+
+msgid "Keeping it current"
+msgstr ""
 
 msgid ""
 "Keeping the Alpine base current, upgrading pinned inputs, signing keys and "
@@ -10051,14 +12279,27 @@ msgstr ""
 "Држање Алпин базе ажурираном, надоградња фиксираних улаза, потписивање "
 "кључева и ротација кључева."
 
+msgid "Keeping the machine honest"
+msgstr ""
+
 msgid "Kernel"
 msgstr "Језгро"
 
 msgid "Kernel and system tuning"
 msgstr "Подешавање језгра и система"
 
+#, fuzzy
+msgid "Kernel arguments it adds"
+msgstr "Језгра су уграђена\n"
+
 msgid "kernel is not one of these origins."
 msgstr "језгро није један од ових извора."
+
+msgid ""
+"Kernel modules are signed by a UFLinux key, so a module that did not come "
+"from a\n"
+"UFLinux package is not loaded without a policy change. See\n"
+msgstr ""
 
 msgid "Kernel names are UFLinux "
 msgstr "Имена језгара су UFLinux "
@@ -10087,6 +12328,10 @@ msgstr "Тастери"
 msgid "Language & Region"
 msgstr "Језик и регион"
 
+#, fuzzy
+msgid "Language & Region settings with the display language selected"
+msgstr "UFlinux Подешавање које приказује селектор језика екрана"
+
 msgid "Language, keyboard and time"
 msgstr "Језик, тастатура и време"
 
@@ -10110,6 +12355,9 @@ msgstr ""
 
 msgid "Layer"
 msgstr "Слој"
+
+msgid "Layout, rotation and scale of each display."
+msgstr ""
 
 msgid "Leaf logo"
 msgstr "Лого Leaf"
@@ -10151,6 +12399,12 @@ msgstr ""
 "Live покретање, инсталација и ребутовање након инсталације на сваком "
 "конфигурисаном покретању. BIOS такође вежба Wi-Fi кроз hwsim."
 
+#, fuzzy
+msgid "Live CPU, memory, disk, network and process activity"
+msgstr ""
+"Пратите у реалном времену активност процесора, меморије, диска, мреже и "
+"процеса у Mission Center."
+
 msgid "live image"
 msgstr "живу слику"
 
@@ -10172,6 +12426,10 @@ msgstr "Живи серијски пријављивање"
 msgid "Live session credentials"
 msgstr "Креденцијали живе сесије"
 
+#, fuzzy
+msgid "Local audio"
+msgstr "Путања"
+
 msgid "locale implementation notes"
 msgstr "Белешке о имплементацији locale-а"
 
@@ -10183,6 +12441,10 @@ msgstr "Закључај"
 
 msgid "Lock the screen"
 msgstr "Закључај екран"
+
+#, fuzzy
+msgid "Locked"
+msgstr "Закључај"
 
 msgid "locked root"
 msgstr "закључани root"
@@ -10201,11 +12463,21 @@ msgstr ""
 msgid "Logging in and locking"
 msgstr "Пријављивање и закључавање"
 
+msgid "Logical Volumes"
+msgstr ""
+
 msgid "login screen"
 msgstr "екран за пријаву"
 
+#, fuzzy
+msgid "Look at the drive in "
+msgstr "Изаберите драјв у "
+
 msgid "Loupe"
 msgstr "Loupe"
+
+msgid "Low space"
+msgstr ""
 
 msgid "LVM"
 msgstr "LVM"
@@ -10218,6 +12490,10 @@ msgstr "м"
 
 msgid "Machines and boards"
 msgstr "Машине и плоче"
+
+#, fuzzy
+msgid "Mail, with a "
+msgstr ", сваки са једним "
 
 msgid "Main navigation"
 msgstr "Главно навигационо стабло"
@@ -10248,6 +12524,9 @@ msgstr ""
 msgid "Make default"
 msgstr "Направи подразумеваним"
 
+msgid "Making it look right"
+msgstr ""
+
 msgid "Mako"
 msgstr "Mako"
 
@@ -10262,6 +12541,13 @@ msgstr "Управљај → Подешавања"
 
 msgid "Manage → Repositories"
 msgstr "Управљај → Репозиторијуми"
+
+msgid "Manage → Sign-in background"
+msgstr ""
+
+#, fuzzy
+msgid "Manage → Sign-in screen"
+msgstr "Управљај → Подешавања"
 
 msgid "Manage → Updates"
 msgstr "Управљај → Ажурирања"
@@ -10330,6 +12616,14 @@ msgstr ""
 "Зато графици покривају целу машину, а да цело сучеље не покрећете као "
 "администратор."
 
+msgid ""
+"Mission Center lists CPU, memory and disk activity and lets you end a "
+"process."
+msgstr ""
+
+msgid "Mission Center showing CPU graphs with process and memory details"
+msgstr ""
+
 msgid "Models"
 msgstr "Модели"
 
@@ -10369,6 +12663,10 @@ msgstr "Већина десктоп машина жели "
 msgid "Motion"
 msgstr "Кретање"
 
+#, fuzzy
+msgid "Mount"
+msgstr "Монтирај на "
+
 msgid "Mount at "
 msgstr "Монтирај на "
 
@@ -10376,6 +12674,9 @@ msgid ""
 "Mount two distinct, writable, empty XFS thin volumes from the same pool at\n"
 msgstr ""
 "Маунтујте два различита, писана, празна XFS thin тома из истог пула на\n"
+
+msgid "Mounting your own USB stick or card"
+msgstr ""
 
 msgid "Move the window to an adjacent display"
 msgstr "Премести прозор на суседни дисплеј"
@@ -10389,11 +12690,24 @@ msgstr "Премештање из labwc у Pila"
 msgid "Multiple monitors"
 msgstr "Више монитора"
 
+msgid "Music"
+msgstr ""
+
+msgid "Music Player"
+msgstr ""
+
 msgid "Mute"
 msgstr "Искључи звук"
 
+#, fuzzy
+msgid "My Account"
+msgstr " налог;"
+
 msgid "n"
 msgstr "н"
+
+msgid "Names in your language"
+msgstr ""
 
 msgid "Naming"
 msgstr "Именовање"
@@ -10451,6 +12765,9 @@ msgstr ""
 "Навигирајте кроз фолдере, користите картице и подељене приказе, као и "
 "повежите дискове и мрежне ресурсе у UFLinux Фајловима."
 
+msgid "needs a reboot afterwards"
+msgstr ""
+
 msgid "Neither. The session is Pila, the "
 msgstr "Ни једно ни друго. Сесија је Пила, "
 
@@ -10459,6 +12776,9 @@ msgstr "Мрежа"
 
 msgid "Network setup with example Wi-Fi and the option to continue offline"
 msgstr "Поставка мреже са примером Wi-Fi и опцијом за наставак без везе"
+
+msgid "Network, Bluetooth, sound, power, displays, users and the desktop"
+msgstr ""
 
 msgid "Networking"
 msgstr "Мреже"
@@ -10500,12 +12820,23 @@ msgstr "Нови распоред"
 msgid "New Shortcut…"
 msgstr "Нови пречица…"
 
+#, fuzzy
+msgid "NIST P-384, SHA-384"
+msgstr "Кључ EC NIST P-384 и SHA-384"
+
 msgid "No artificial delay is added to a normal boot either way."
 msgstr ""
 "Ни у једном случају се на нормално покретање не додаје вештачко кашњење."
 
 msgid "no automatic filesystem snapshots"
 msgstr "без аутоматских снимака фајл система"
+
+msgid ""
+"No firewall is enabled, because the desktop installs no listening services "
+"for one to\n"
+"protect. What that means for a machine on a shared network, and what changes "
+"it, is in\n"
+msgstr ""
 
 msgid "No global "
 msgstr "Ниједан глобални "
@@ -10522,6 +12853,14 @@ msgstr "Ниједан језик није пронађен."
 
 msgid "no matching driver"
 msgstr "ниједан одговарајући драјвер"
+
+msgid ""
+"No sound usually means the wrong output is selected, not that audio is "
+"broken. Open\n"
+msgstr ""
+
+msgid "No tool on this machine can read that format."
+msgstr ""
 
 msgid ""
 "No. It is OpenRC, as Alpine is. Boot services run in parallel where "
@@ -10542,6 +12881,9 @@ msgstr ""
 msgid "Non-native architectures need QEMU user emulation and "
 msgstr "Архитектуре које нису матичне захтевају корисничку емулацију QEMU-а и "
 
+msgid "None"
+msgstr ""
+
 msgid ""
 "None of this is a fork of Alpine. UFLinux builds a set of custom packages on "
 "top of a\n"
@@ -10557,6 +12899,9 @@ msgstr "ниједан, ГРУБ BIOS партиција за покретање
 msgid "not"
 msgstr "не"
 
+msgid "Not mounted"
+msgstr ""
+
 msgid "Not supported. UEFI images boot with Secure Boot "
 msgstr "Није подржано. UEFI имиџеви се покрећу са Секјур Бутом "
 
@@ -10568,6 +12913,15 @@ msgstr "Белешке"
 
 msgid "Notes for Pi users"
 msgstr "Белешке за кориснике Пи-а"
+
+msgid "Nothing after the firmware logo."
+msgstr ""
+
+msgid "Nothing happens when I press Print Screen."
+msgstr ""
+
+msgid "Nothing in your own session; the first system change asks."
+msgstr ""
 
 msgid ""
 "Nothing is read from a board table. The service looks at the machine it is "
@@ -10591,6 +12945,12 @@ msgstr ""
 "граде\n"
 "офлајн ако затражите."
 
+#, fuzzy
+msgid "Nothing."
+msgstr ""
+"Не чини\n"
+"ништа"
+
 msgid "notification centre"
 msgstr "центар за обавештења"
 
@@ -10605,6 +12965,9 @@ msgstr "Нура, дистрибуција постмаркетОС, сада с
 
 msgid "NVIDIA Graphics"
 msgstr "NVIDIA графика"
+
+msgid "NVIDIA machines and gpu-unlock"
+msgstr ""
 
 msgid "NVIDIA-enabled x86_64 installations"
 msgstr "NVIDIA-омогућене x86_64 инсталације"
@@ -10641,6 +13004,10 @@ msgstr ""
 
 msgid "On a "
 msgstr "На "
+
+#, fuzzy
+msgid "On a machine that runs the NVIDIA driver, "
+msgstr "), и инсталирање или уклањање драјвера NVIDIA ("
 
 msgid "On an Ubuntu 26.04 build host, install "
 msgstr "На хосту за изградњу Ubuntu 26.04, инсталирај "
@@ -10691,6 +13058,10 @@ msgstr ""
 "На системима са употребљивим дисплејом, Плимут поставља UFLinux спинер и\n"
 " логотип испод логоа фирмвера када ACPI "
 
+#, fuzzy
+msgid "On the "
+msgstr "Отвори "
+
 msgid "On the live image, the desktop logs in automatically as "
 msgstr "На лајв слици, радни сто се аутоматски пријављује као "
 
@@ -10736,8 +13107,18 @@ msgstr ""
 msgid "One disk, both firmware classes"
 msgstr "Један диск, обе класе фирмвера"
 
+msgid "One line, two publishers"
+msgstr ""
+
+msgid "One package, addressed by its own checksum."
+msgstr ""
+
 msgid "One sidecar per image"
 msgstr "Један сајдкар по имиџу"
+
+#, fuzzy
+msgid "One source did not answer."
+msgstr "Када репозиторијум не одговара"
 
 msgid "only"
 msgstr "само"
@@ -10759,6 +13140,9 @@ msgstr ""
 "језгру недостаје zswap и даље се покреће\n"
 "са компримованим swap-ом и један "
 
+msgid "Only me"
+msgstr ""
+
 msgid ""
 "Only one screen can control setup at a time. To switch screens, return to\n"
 msgstr ""
@@ -10771,6 +13155,10 @@ msgstr "Само PowerPC користи Alpine-ов генерички керн�
 msgid "Open "
 msgstr "Отвори "
 
+#, fuzzy
+msgid "Open a "
+msgstr "Отвори "
+
 msgid ""
 "Open a destination folder and a source folder in two tabs. Right-click the\n"
 "second tab and choose "
@@ -10778,6 +13166,9 @@ msgstr ""
 "Отвори фолдер одредишта и фолдер извора у две картице. Кликни десним "
 "тастером миша на\n"
 "другу картицу и изабери "
+
+msgid "Open a folder in Files, or a new tab in a running window."
+msgstr ""
 
 msgid ""
 "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, "
@@ -10816,8 +13207,15 @@ msgstr "Отвори Скенер докумената"
 msgid "Open Live Shell"
 msgstr "Отвори живу шкољку"
 
+#, fuzzy
+msgid "Open one application's page."
+msgstr "Отварање и закачиње програма"
+
 msgid "Open taskbar Search"
 msgstr "Отвори траку задатака"
+
+msgid "Open that page and press its install button."
+msgstr ""
 
 msgid "Open the "
 msgstr "Отвори "
@@ -10825,11 +13223,17 @@ msgstr "Отвори "
 msgid "Open the app page. If it has more than one offer, use "
 msgstr "Отвори страницу апликације. Ако има више од једне понуде, користи "
 
+msgid "Open the clock to see the calendar and everything you have missed."
+msgstr ""
+
 msgid "Open the overlay and select recording mode."
 msgstr "Отвори преклопни прозор и изабери режим снимања."
 
 msgid "Open the Start menu"
 msgstr "Отвори мени Старт"
+
+msgid "Open, create and extract archives"
+msgstr ""
 
 msgid "Opening a terminal"
 msgstr "Отварање терминала"
@@ -10920,6 +13324,11 @@ msgid "out of process"
 msgstr "ван процеса"
 
 # Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Output"
+msgstr "Излази"
+
+# Matched against installed GNOME translation catalogs.
 msgid "Outputs"
 msgstr "Излази"
 
@@ -10958,11 +13367,29 @@ msgstr "каталог пакета"
 msgid "Package repository"
 msgstr "Репозиторијум пакета"
 
+#, fuzzy
+msgid "packaged"
+msgstr "Пакет"
+
+#, fuzzy
+msgid "Packaged applications live in the "
+msgstr ""
+"\n"
+"пакет и омогућен је у "
+
 msgid "Packaged desktop defaults"
 msgstr "подразумеване поставке пакетираног десктопа"
 
+#, fuzzy
+msgid "packages"
+msgstr "Пакети"
+
 msgid "Packages"
 msgstr "Пакети"
+
+#, fuzzy
+msgid "Packages and repositories"
+msgstr "Репозиторијум пакета"
 
 msgid "Packages catalog"
 msgstr "Каталог пакета"
@@ -11007,11 +13434,28 @@ msgstr ""
 msgid "Partition"
 msgstr "Партиција"
 
+msgid "Partitions, file systems, encryption, health checks and disk images"
+msgstr ""
+
+msgid ""
+"Passwords you type into the desktop are kept where a desktop should keep "
+"them:\n"
+"Email uses the system keyring, and Files keeps network-share credentials in\n"
+msgstr ""
+
 msgid "patched ConnMan: runtime, OpenRC, dev, docs, debug (seven)"
 msgstr "поправљени КонМан: рунтајм, ОпенРЦ, дев, докс, дебаг (седам)"
 
 msgid "patched recorder: runtime, dev, docs, debug (four)"
 msgstr "поправљени рекордер: рунтајм, дев, докс, дебаг (четири)"
+
+msgid ""
+"Patches are downstream changes that upstream does not have yet, kept as a "
+"series\n"
+"rather than a fork. Each one carries a comment saying what it does and why "
+"UFLinux\n"
+"wants it, and the goal is always to send it upstream and delete the file."
+msgstr ""
 
 msgid "Path"
 msgstr "Путања"
@@ -11079,6 +13523,13 @@ msgstr ""
 " и стање суспензије/наставка рада захтевају засебне хардверске тестове — "
 "видети\n"
 
+#, fuzzy
+msgid "Pictures"
+msgstr "Архитектура"
+
+msgid "Pictures, with rotation and zoom"
+msgstr ""
+
 msgid "Pictures/Screenshots"
 msgstr "Pictures/Screenshots"
 
@@ -11112,6 +13563,12 @@ msgstr ""
 "Pila подржава SDR излаз.\n"
 "Додирни екрани и таблете за цртање нису подржани у овој верзији."
 
+msgid "Pinned applications and the panel's position."
+msgstr ""
+
+msgid "Pins are re-checked once a day by a script per package: "
+msgstr ""
+
 msgid "PipeWire and WirePlumber, with "
 msgstr "PipeWire и WirePlumber, са "
 
@@ -11130,8 +13587,15 @@ msgstr "pipewire-pulse"
 msgid "pkgs.uflinux.org"
 msgstr "pkgs.uflinux.org"
 
+msgid "Plain text and source files"
+msgstr ""
+
 msgid "Playback controls"
 msgstr "Контроле репродукције"
+
+#, fuzzy
+msgid "Plugging something in"
+msgstr "Када нешто пропадне"
 
 msgid "Pointer"
 msgstr "Показивач"
@@ -11153,6 +13617,10 @@ msgstr "Акције енергије"
 
 msgid "Power management"
 msgstr "Управљање енергијом"
+
+#, fuzzy
+msgid "power profile"
+msgstr "), профил напајања ("
 
 msgid "Power profile drop-ins"
 msgstr "Додаци профилима енергије"
@@ -11183,8 +13651,26 @@ msgstr ""
 "Притисните Print Screen да бисте изабрали део радне површине који ће се "
 "снимити."
 
+#, fuzzy
+msgid "Preview and install fonts"
+msgstr "Пронађи и инсталирај апликацију"
+
 msgid "Previous gzip/XZ image"
 msgstr "Претходна gzip/XZ слика"
+
+#, fuzzy
+msgid ""
+"Print\n"
+"Screen"
+msgstr "Print Screen"
+
+#, fuzzy
+msgid "Print "
+msgstr "Штампање"
+
+#, fuzzy
+msgid "Print Preview"
+msgstr "Print Screen"
 
 msgid "Print Screen"
 msgstr "Print Screen"
@@ -11207,6 +13693,9 @@ msgstr "Штампање и скенирање су инсталирани на 
 msgid "Printing and scanning ship "
 msgstr "Штампање и скенирање шаљу "
 
+msgid "Printing shows no printers."
+msgstr ""
+
 msgid "Privacy and video playback"
 msgstr "Приватност и пуштање видеа"
 
@@ -11222,11 +13711,27 @@ msgstr "Проблем"
 msgid "Process"
 msgstr "Процес"
 
+#, fuzzy
+msgid "Process Viewer"
+msgstr "Процеси"
+
 msgid "Processes"
 msgstr "Процеси"
 
+#, fuzzy
+msgid "Processes in a terminal"
+msgstr "Отварање терминала"
+
 msgid "Processor"
 msgstr "Процесор"
+
+#, fuzzy
+msgid "Project"
+msgstr "Избаци"
+
+#, fuzzy
+msgid "Prompt"
+msgstr " промпти"
 
 msgid "Provenance control"
 msgstr "Контрола порекла"
@@ -11249,6 +13754,9 @@ msgstr ""
 "за свих пет задатака фирмвера. Проверите резултате радног тока и приложене "
 "извештаје ради исхода\n"
 "одређене изградње."
+
+msgid "published by its upstream"
+msgstr ""
 
 msgid "Pull requests, pushes to "
 msgstr "Пул реквести, пушови на "
@@ -11290,6 +13798,17 @@ msgstr "Изађи"
 msgid "R"
 msgstr "R"
 
+msgid "Radio state and paired devices. The other verbs drive pairing."
+msgstr ""
+
+#, fuzzy
+msgid "Radios and the whole stack."
+msgstr "Како чита цео систем"
+
+msgid ""
+"Raise the scale to make text and icons larger on a high-resolution display."
+msgstr ""
+
 msgid "RAM / 2"
 msgstr "RAM / 2"
 
@@ -11315,11 +13834,41 @@ msgstr ""
 "тако да\n"
 "неповезани званични пакет не може неприметно да уклони исправку."
 
+msgid "Read "
+msgstr ""
+
+#, fuzzy
+msgid "Read a PDF, with a "
+msgstr ", сваки са једним "
+
 msgid "Read and send mail with the Email application on UFLinux."
 msgstr "Читајте и шаљите пошту са Email апликацијом на UFLinux."
 
+#, fuzzy
+msgid "Read one JSON request on standard input and run it."
+msgstr ""
+" чита свој захтев са стандардног\n"
+"улаза; "
+
+msgid ""
+"Read the two versions side by side, keep what you need, then delete the\n"
+msgstr ""
+
+msgid "Read what the machine has to say."
+msgstr ""
+
+#, fuzzy
+msgid "Read-only"
+msgstr "само"
+
 msgid "Reading notifications later"
 msgstr "Касније читање обавештења"
+
+msgid ""
+"Reading the index needs a package manager that understands its compression. "
+"That\n"
+"is the capability "
+msgstr ""
 
 msgid "Real "
 msgstr "Реалан "
@@ -11396,24 +13945,6 @@ msgstr "Освежи"
 msgid "Regional formats"
 msgstr "Регионални формати"
 
-msgid "ReGreet (one)"
-msgstr "Поздрави (један)"
-
-msgid ""
-"ReGreet as the greeter, using the adw-gtk3 dark theme, starting the UFLinux "
-"desktop\n"
-"directly with no session selector;"
-msgstr ""
-"Регрит као гритер, користећи тамну тему adw-gtk3, покретање UFLinux радне "
-"површине\n"
-" директно без селектора сесије;"
-
-msgid "ReGreet with the adw-gtk3 dark theme"
-msgstr "Поздрав са тамном темом adw-gtk3"
-
-msgid "ReGreet, adw-gtk3 dark, no session picker"
-msgstr "Поздрав, adw-gtk3 тамна, без изборника сесије"
-
 msgid "Relationship to Settings"
 msgstr "Однос према подешавањима"
 
@@ -11454,6 +13985,20 @@ msgstr "Конфигурација услуга удаљеног радног с
 msgid "Remove"
 msgstr "Уклони"
 
+#, fuzzy
+msgid "Remove an app in "
+msgstr "Да бисте уклонили апликацију, отворите је из "
+
+msgid ""
+"Removing a catalogue in Store does not remove the applications installed "
+"from it:\n"
+"they stay and keep working, they simply stop offering updates."
+msgstr ""
+
+#, fuzzy
+msgid "Removing an application"
+msgstr "Отварање и закачиње програма"
+
 msgid "Renderer selection"
 msgstr "Избор рендерера"
 
@@ -11490,6 +14035,9 @@ msgstr "Репродуктивност и преглед регресије"
 msgid "Require separate hardware tests"
 msgstr "Захтевати засебне хардверске тестове"
 
+msgid "Resize"
+msgstr ""
+
 msgid "resolved-package inventory"
 msgstr "инвентар решених пакета"
 
@@ -11499,11 +14047,27 @@ msgstr "Поново покрени"
 msgid "Restart now"
 msgstr "Поново покрени одмах"
 
+#, fuzzy
+msgid ""
+"Restore default\n"
+"wallpaper"
+msgstr "Врати подразумевану позадину"
+
 msgid "Restore default wallpaper"
 msgstr "Врати подразумевану позадину"
 
 msgid "Restore Defaults"
 msgstr "Врати подразумевано"
+
+#, fuzzy
+msgid ""
+"Restore Disk\n"
+"Image"
+msgstr "Обнови га"
+
+#, fuzzy
+msgid "Restore Disk Image"
+msgstr "Обнови га"
 
 msgid "Restore it"
 msgstr "Обнови га"
@@ -11520,8 +14084,18 @@ msgstr "Задржавање и ограничења"
 msgid "Retry"
 msgstr "Покушај поново"
 
+msgid "Revalidated constantly, so "
+msgstr ""
+
+msgid "Revalidated constantly."
+msgstr ""
+
 msgid "reveals the "
 msgstr "приказује апликацију "
+
+#, fuzzy
+msgid "Review a downloaded package or bundle."
+msgstr "Да бисте прегледали преузето "
 
 msgid "Review and finish"
 msgstr "Преглед и завршетак"
@@ -11584,11 +14158,20 @@ msgstr "Коренски ФС"
 msgid "Root installs recipe dependencies with "
 msgstr "Root инсталира зависности рецепта са "
 
+msgid "Rule out the graphics driver."
+msgstr ""
+
+msgid "Rule out your own settings."
+msgstr ""
+
 msgid "Run "
 msgstr "Покрени "
 
 msgid "Run Benchmark"
 msgstr "Покрени Бенчмарк"
+
+msgid "Run commands in the terminal to inspect and control your computer."
+msgstr ""
 
 msgid ""
 "Run privileged builds on a machine you are willing to destroy. The build "
@@ -11611,6 +14194,10 @@ msgstr ""
 msgid "Running the UFLinux device image on Raspberry Pi 3, 4 and 5."
 msgstr "Покретање UFLinux слике уређаја на Raspberry Pi 3, 4 и 5."
 
+msgid ""
+"Runs a memory test instead of booting. Appears when the test is installed."
+msgstr ""
+
 msgid "S"
 msgstr "S"
 
@@ -11632,13 +14219,27 @@ msgstr "Размера"
 msgid "Scan"
 msgstr "Скенирај"
 
+msgid "Scan on a local or network scanner; appears once printing is on"
+msgstr ""
+
 msgid "Scanning"
 msgstr "Скенирање"
+
+msgid "Scope"
+msgstr ""
 
 msgid "Screen"
 msgstr "Екран"
 
+#, fuzzy
+msgid "Screen blanking and suspend timers."
+msgstr " за спајање и слање датотека."
+
 msgid "Screen capture"
+msgstr "Снимак екрана"
+
+#, fuzzy
+msgid "Screen Capture"
 msgstr "Снимак екрана"
 
 msgid "Screen capture guide"
@@ -11646,6 +14247,9 @@ msgstr "Водич за снимање екрана"
 
 msgid "Screen capture settings"
 msgstr "Подешавања снимања екрана"
+
+msgid "Screen lock is on "
+msgstr ""
 
 msgid "Screenshot and recording overlay"
 msgstr "Преклоп снимка екрана и снимања"
@@ -11657,6 +14261,10 @@ msgid "Screenshot to be added"
 msgstr "Слика екрана за додавање"
 
 msgid "Screenshots and recording"
+msgstr "Снимци екрана и снимање"
+
+#, fuzzy
+msgid "Screenshots and short screen recordings"
 msgstr "Снимци екрана и снимање"
 
 msgid "Search"
@@ -11678,8 +14286,15 @@ msgstr ""
 "Претрага приказује листу апликација које се поклапају са датотекама и "
 "показује акције за изабране резултате."
 
+#, fuzzy
+msgid "Searching the web Store"
+msgstr "Веб продавница"
+
 msgid "Secure Boot"
 msgstr "Secure Boot"
+
+msgid "Security and privileges"
+msgstr ""
 
 msgid "See "
 msgstr "Погледај "
@@ -11689,6 +14304,9 @@ msgstr "Погледај "
 
 msgid "Select "
 msgstr "Изабери "
+
+msgid "Select a copy to manage it."
+msgstr ""
 
 msgid ""
 "Select a display in the preview or its matching tab. Drag it into place or\n"
@@ -11814,6 +14432,10 @@ msgstr "Подешавање налога"
 msgid "Settings"
 msgstr "Подешавања"
 
+#, fuzzy
+msgid "Settings → About"
+msgstr "Подешавања → Енергија"
+
 msgid "Settings → Appearance"
 msgstr "Подешавања → Изглед"
 
@@ -11822,6 +14444,10 @@ msgstr "Подешавања → Изглед → Прегледи прозор�
 
 msgid "Settings → Bluetooth"
 msgstr "Подешавања → Bluetooth"
+
+#, fuzzy
+msgid "Settings → Date & Time"
+msgstr "Подешавања → Стране"
 
 msgid "Settings → Default Applications"
 msgstr "Подешавања → Подразумеване апликације"
@@ -11844,6 +14470,10 @@ msgstr "Подешавања → Језик и регион"
 msgid "Settings → Network"
 msgstr "Подешавања → Мрежа"
 
+#, fuzzy
+msgid "Settings → Network → Enterprise Wi-Fi"
+msgstr "Подешавања → Мрежа"
+
 msgid "Settings → NVIDIA Graphics"
 msgstr "Подешавања → NVIDIA Графика"
 
@@ -11864,6 +14494,18 @@ msgstr "Подешавања → Снимање екрана"
 
 msgid "Settings → Screen Capture"
 msgstr "Подешавања → Снимање екрана"
+
+#, fuzzy
+msgid "Settings → Sound"
+msgstr "Подешавања → Енергија"
+
+#, fuzzy
+msgid "Settings → Users"
+msgstr "Подешавања → Енергија"
+
+#, fuzzy
+msgid "Settings → Users → Manage → Sign-in screen"
+msgstr "Подешавања → Изглед → Прегледи прозора"
 
 msgid "Settings → Window Tiling"
 msgstr "Подешавања → Постављање прозора у слојеве"
@@ -11924,6 +14566,10 @@ msgstr "Инсталација користи "
 msgid "shared XFS root and home"
 msgstr "заједнички XFS root и home"
 
+#, fuzzy
+msgid "Shift+Print Screen"
+msgstr "Print Screen"
+
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
 "and release status."
@@ -11961,6 +14607,10 @@ msgstr "Прикажи мени за покретање."
 msgid "Show the desktop"
 msgstr "Прикажи радну површину"
 
+#, fuzzy
+msgid "Show the GRUB menu again. See "
+msgstr "Прикажи мени за покретање."
+
 msgid "Show the virtual desktop Overview"
 msgstr "Прикажи виртуелну површину"
 
@@ -11969,6 +14619,18 @@ msgstr "Искључи"
 
 msgid "Shut Down"
 msgstr "Искључи"
+
+msgid ""
+"Sign the user out before removing their account. By default, Settings moves "
+"their\n"
+"home folder to a protected location under "
+msgstr ""
+
+msgid "Sign-in screen and desktop lock"
+msgstr ""
+
+msgid "Sign-in screen and desktop lock (one)"
+msgstr ""
 
 msgid "Signed APKs plus "
 msgstr "Потписани APK-ови плус "
@@ -11986,6 +14648,10 @@ msgid ""
 msgstr ""
 "Пријава покреће мали покретач сесије који вам подешава радно окружење и "
 "затим покреће композитор. Он диже звук, помоћника за штампање и "
+
+#, fuzzy
+msgid "Signing key"
+msgstr "Кључеви за потписивање"
 
 msgid "Signing keys"
 msgstr "Кључеви за потписивање"
@@ -12035,6 +14701,9 @@ msgstr "МАЛО У СРЖИ. ТВОЈЕ ДА ИСТРАЖИШ."
 msgid "Small footprint."
 msgstr "Мали отисак."
 
+msgid "SMART attributes"
+msgstr ""
+
 msgid "Snap the focused window to that screen edge"
 msgstr "Привучи фокусирани прозор до те ивице екрана"
 
@@ -12043,6 +14712,15 @@ msgstr "Апликације"
 
 msgid "Software centre"
 msgstr "Центар софтвера"
+
+msgid ""
+"Software comes from one signed repository, and every package file is "
+"addressed by\n"
+"its own checksum. See "
+msgstr ""
+
+msgid "Software on UFLinux is installed, updated and removed as "
+msgstr ""
 
 msgid "Software suites with downloads unavailable offline"
 msgstr "Пакети софтвера чији су преузимања недоступна офлајн"
@@ -12062,6 +14740,10 @@ msgid "Sound"
 msgstr "Звук"
 
 msgid "Sound and audio"
+msgstr "Звук и аудио"
+
+#, fuzzy
+msgid "Sound and input"
 msgstr "Звук и аудио"
 
 msgid "Source"
@@ -12149,8 +14831,23 @@ msgstr "Покрени или обезбеди скривени резидент
 msgid "Start service"
 msgstr "Покрени услугу"
 
+#, fuzzy
+msgid "Start services one at a time."
+msgstr "Покрени услугу"
+
+#, fuzzy
+msgid "Start UFlinux"
+msgstr "Пробај UFlinux"
+
 msgid "Start with the essentials."
 msgstr "Почни са основним стварима."
+
+msgid "Start with the two lines that tell you most of what a report needs:"
+msgstr ""
+
+msgid ""
+"Starts the machine without the desktop: a text login, with the network up."
+msgstr ""
 
 msgid "starts the print scheduler and the network discovery service,"
 msgstr "покреће планер штампања и услугу откривања на мрежи,"
@@ -12186,6 +14883,9 @@ msgstr "Остајање на подржаној основи"
 msgid "Staying on a supported combination"
 msgstr "Остајање на подржаној комбинацији"
 
+msgid "Steps of five, in either direction."
+msgstr ""
+
 msgid "Still open"
 msgstr "Још увек отворено"
 
@@ -12198,8 +14898,25 @@ msgstr "Продавница"
 msgid "Store → Discover"
 msgstr "Магацин → Откриј"
 
+#, fuzzy
+msgid "Store → Manage → Installed"
+msgstr "Управљај → Инсталирано"
+
+#, fuzzy
+msgid "Store → Manage → Preferences"
+msgstr "Управљај → Подешавања"
+
 msgid "Store and package catalog online"
 msgstr "Онлајн продавница и каталог пакета"
+
+msgid "Store says the catalogue has not been built yet."
+msgstr ""
+
+msgid "Store sources, refresh interval, install scope."
+msgstr ""
+
+msgid "Store still shows the rest. Check the connection, then "
+msgstr ""
 
 msgid "Store the same PEM pair as "
 msgstr "Спреми исти ПЕМ пар као "
@@ -12209,6 +14926,10 @@ msgstr "store.uflinux.org"
 
 msgid "Stripped executables: "
 msgstr "Одузети извршни фајлови: "
+
+#, fuzzy
+msgid "Subpackages"
+msgstr " подпакети "
 
 msgid "Super+Down"
 msgstr "Super+Down"
@@ -12244,7 +14965,14 @@ msgstr "Подржано"
 msgid "Suspend"
 msgstr "Обустави"
 
+msgid "Switch the power profile without opening a panel."
+msgstr ""
+
 msgid "Switch to "
+msgstr "Пређи на "
+
+#, fuzzy
+msgid "Switch user"
 msgstr "Пређи на "
 
 msgid "Switch workspace"
@@ -12253,7 +14981,24 @@ msgstr "Промени радни простор"
 msgid "switched off by default"
 msgstr "подразумевано искључени"
 
+msgid "Symptom"
+msgstr ""
+
+#, fuzzy
+msgid "System"
+msgstr "Фајл систем"
+
 msgid "System Information"
+msgstr "Информације о систему"
+
+msgid ""
+"System Information lists every storage device the kernel found, with its "
+"model,\n"
+"capacity and driver, and exports the list as a report — see\n"
+msgstr ""
+
+#, fuzzy
+msgid "System Monitor"
 msgstr "Информације о систему"
 
 msgid ""
@@ -12261,14 +15006,25 @@ msgid ""
 msgstr ""
 "Системски пакети, језгро, апликације и прегледач деле један P-384 кључ, "
 
+#, fuzzy
+msgid "System tools"
+msgstr "Системски алати и компоненте"
+
 msgid "System tools and components"
 msgstr "Системски алати и компоненте"
+
+#, fuzzy
+msgid "System-wide defaults live under "
+msgstr "Предпочитања корисника се налазе под "
 
 msgid "Systems obtain kernel updates from "
 msgstr "Системи добијају ажурирања језгра од "
 
 msgid "Tab"
 msgstr "Tab"
+
+msgid "Take a picture with the machine's camera"
+msgstr ""
 
 msgid ""
 "Take screenshots or record part of your UFLinux desktop using the Print "
@@ -12302,6 +15058,10 @@ msgstr ""
 msgid "Tasks"
 msgstr "Задаци"
 
+#, fuzzy
+msgid "Templates"
+msgstr "Ажурирања"
+
 msgid ""
 "Ten package origins run independently on each architecture. They include "
 msgstr ""
@@ -12312,6 +15072,9 @@ msgstr "Терминал"
 
 msgid "Terminal (Ptyxis)"
 msgstr "Терминал (Ptyxis)"
+
+msgid "Test memory (Memtest86+)"
+msgstr ""
 
 msgid ""
 "Test-only hostapd and dnsmasq packages are not desktop dependencies, and the "
@@ -12326,6 +15089,14 @@ msgstr ""
 "тестне\n"
 "фасилитете не прођу гејт, уместо да тихо тврде покриће."
 
+#, fuzzy
+msgid "Text Editor"
+msgstr "GNOME Уређивач текста"
+
+#, fuzzy
+msgid "Text installer"
+msgstr "инсталатор заснован на тексту"
+
 msgid "text setup wizard"
 msgstr "чаробњак за подешавање текста"
 
@@ -12334,6 +15105,11 @@ msgstr "инсталатор заснован на тексту"
 
 msgid "Text-based Installer"
 msgstr "инсталатор заснован на тексту"
+
+msgid ""
+"That control talks to the monitor over DDC/CI, and some monitors ignore it. "
+"Use the monitor's own menu."
+msgstr ""
 
 msgid ""
 "That device tree describes the display pipeline and its HDMI output, so a "
@@ -12349,6 +15125,12 @@ msgid "That driver is "
 msgstr "Тај драјвер је "
 
 msgid ""
+"That is the fifteen-second rollback: a mode the panel cannot confirm is "
+"reverted, so a monitor that cannot show it does not leave you blind. Try a "
+"lower resolution or a smaller scale."
+msgstr ""
+
+msgid ""
 "That is why two of the six targets are labelled experimental and why release "
 "notes describe\n"
 "device images as a preview."
@@ -12356,6 +15138,10 @@ msgstr ""
 "Зато су две од шест мета означене као експерименталне и зато белешке о "
 "објави описују\n"
 "слике уређаја као преглед."
+
+#, fuzzy
+msgid "That third package also carries "
+msgstr "Пакет за десктоп такође инсталира "
 
 msgid "the "
 msgstr "те "
@@ -12379,10 +15165,19 @@ msgstr ""
 "самохостоване ранере; радни ток\n"
 "наставља да тражи ранере које хостује GitHub."
 
+msgid ""
+"The actions that ask, and what they are allowed to do, are listed below."
+msgstr ""
+
 msgid "The Adreno GPU firmware is in the initramfs too."
 msgstr "Фирмвер Адрено ГПУ-а се такође налази у инитрамфс-у."
 
 msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"Страница Програми у UFLinux Датотеке која приказује инсталиране програме"
+
+#, fuzzy
+msgid "The applications UFLinux builds or republishes itself."
 msgstr ""
 "Страница Програми у UFLinux Датотеке која приказује инсталиране програме"
 
@@ -12410,6 +15205,9 @@ msgstr ""
 "патчем\n"
 "и пише самосталну имагу на "
 
+msgid "The brightness slider does nothing on an external monitor."
+msgstr ""
+
 msgid "The browser client"
 msgstr "Клијент прегледача"
 
@@ -12426,6 +15224,9 @@ msgstr "Компајлирање поставља "
 msgid "The build uses Clang, ThinLTO where supported, and "
 msgstr "Компајлирање користи Clang, ThinLTO где је подржано, и "
 
+msgid "The button is a link of the form "
+msgstr ""
+
 msgid ""
 "The card waits briefly for its first images and shows icons for windows it "
 "cannot capture\n"
@@ -12441,6 +15242,21 @@ msgstr ""
 "по ролинг секунди и задржава до 64 минијатуре по картици, при чему свака има "
 "највише 320 × 180 пиксела.\n"
 
+msgid ""
+"The catalogue is downloaded once and searched inside your browser, so "
+"results appear\n"
+"while you type and no search term is sent anywhere. The site is a snapshot "
+"of the\n"
+"repositories, rebuilt once a day, so something published in the last few "
+"hours may\n"
+"not be listed yet — the Store on the machine reads the live repository and "
+"will see\n"
+"it first. The web Store is deliberately not indexed by search engines, so\n"
+"searching the web for a UFLinux package usually finds this documentation "
+"rather than\n"
+"the catalog."
+msgstr ""
+
 msgid "the catalogue, the search index, the downloaded indexes and the icons"
 msgstr "каталог, индекс претраге, преузети индекси и иконе"
 
@@ -12450,6 +15266,14 @@ msgid ""
 msgstr ""
 "Сат усклађује сам ConnMan-ов SNTP клијент, зато не покрећете посебног демона "
 "времена."
+
+msgid ""
+"The clock matters here: certificates are only as good as the time they are "
+"checked\n"
+"against, and UFLinux keeps the clock in step with public time servers "
+"through\n"
+"ConnMan. See "
+msgstr ""
 
 msgid ""
 "The clock opens a popover with a month-navigable calendar and a notification "
@@ -12467,6 +15291,14 @@ msgstr ""
 "заједно. Сам Мак је стилски обликован као тамне заобљене картице груписане "
 "по сажетку, причвршћене\n"
 "у доњем десном углу изнад траке задатака."
+
+msgid "The clock popover with a calendar and the notification list"
+msgstr ""
+
+msgid ""
+"The commands UFLinux adds to a standard Alpine system, what each one takes, "
+"and where your own settings are stored."
+msgstr ""
 
 msgid "the compressor"
 msgstr "компресор"
@@ -12567,6 +15399,16 @@ msgstr ""
 "дневника. UFLinux доноси\n"
 
 msgid ""
+"The desktop image installs no SSH server, no web server and no print server "
+"of its\n"
+"own, so a machine sitting on a network listens to almost nothing: it asks "
+"for\n"
+"outgoing connections — DNS, time, updates — and does not accept incoming "
+"ones.\n"
+"Two things change that, and both are your decision:"
+msgstr ""
+
+msgid ""
 "The desktop includes Files, Software, System Information, Mission Center, "
 "Ptyxis,\n"
 "and media tools. Try the Firefox ESR-based UFLinux Web Browser from the "
@@ -12585,6 +15427,10 @@ msgstr ""
 "фотографији и фотографији. Отворите примерак у Фајловима да бисте испробали "
 "слике или преглед, или десни клик унутар папке да бисте креирали документ из "
 "пакета предлога. Види "
+
+#, fuzzy
+msgid "The desktop itself"
+msgstr "Све радне површи"
 
 msgid "The desktop meta package pulls in "
 msgstr "Метапакет за десктоп увлачи "
@@ -12623,6 +15469,12 @@ msgstr ""
 "корисничког фајла, па лична конфигурација замењује упаковани распоред панела "
 "уместо да га проширује. Фаворити траке задатака закачени су у "
 
+msgid "The desktop starts, but animations stutter or a window is garbled."
+msgstr ""
+
+msgid "The desktop, its settings, the session, defaults, installer and tools."
+msgstr ""
+
 msgid ""
 "The device build stage has tests for disk geometry, identifiers, package "
 "set, boot\n"
@@ -12635,6 +15487,13 @@ msgstr ""
 " и верификацију диска након изградње, а свако име пакета се проверава у "
 "односу\n"
 " на индексе live Alpine и pinned Nura."
+
+msgid "The Email app asking you to add your first account"
+msgstr ""
+
+#, fuzzy
+msgid "The entries"
+msgstr "Фазе"
 
 msgid "The ESP carries both boot chains, and both read the same generated "
 msgstr "ESP носи обе ланце покретања, и оба читају исти генерисани "
@@ -12667,6 +15526,21 @@ msgstr ""
 
 msgid "The Files index also powers "
 msgstr "Индекс датотека такође поседује "
+
+msgid "The files that begin "
+msgstr ""
+
+msgid ""
+"The first is what the session thinks it is running, the second is the "
+"graphics path\n"
+"the compositor chose. "
+msgstr ""
+
+msgid "The first plain launch of "
+msgstr ""
+
+msgid "The Flatpak route"
+msgstr ""
 
 msgid ""
 "The flyout is a grid of square icons above the panel, four to eight columns "
@@ -12742,9 +15616,6 @@ msgstr ""
 " хардверско тестирање. Bluetooth (BlueZ) и сервис WireGuard VPN-а из ConnMan-"
 "а испоручују се у\n"
 " десктоп мети, али имају само верификацију на нивоу фикстуре."
-
-msgid "The greeter is ReGreet, running inside "
-msgstr "Рецепционер је ReGreet, који се извршава унутар "
 
 msgid ""
 "The GRUB package installs a trigger that regenerates the bootloader "
@@ -12922,6 +15793,27 @@ msgstr ""
 "партиционисања"
 
 msgid ""
+"The installer turns the menu off when it finishes, because the machine boots "
+"the\n"
+"same way every time and the countdown only slows it down. To bring it back, "
+"open\n"
+msgstr ""
+
+msgid ""
+"The installer writes the system unencrypted, which is what makes a system "
+"that\n"
+"boots everywhere also boot on a machine with an unusual controller. Encrypt "
+"the\n"
+"data that leaves the machine: "
+msgstr ""
+
+msgid ""
+"The installer's optional suites — Office, Graphics, Development, HTPC,\n"
+"Virtualization and Gaming — add larger collections in one step. Choose them\n"
+"while installing, or install the same packages later from Store."
+msgstr ""
+
+msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
 "browser client, codecs, and how to enable it."
 msgstr ""
@@ -12933,6 +15825,9 @@ msgstr "ISO изградња проверава ове могућности на
 
 msgid "The kernel command line uses "
 msgstr "Командна линија језгра користи "
+
+msgid "The kernel flavours, their modules and the NVIDIA driver pair."
+msgstr ""
 
 msgid ""
 "The kernel is installed from an APK and its version is pinned on the device "
@@ -12956,6 +15851,10 @@ msgstr ""
 "репозиторијума језгра\n"
 " и експортује тај таг као "
 
+#, fuzzy
+msgid "The key is installed by the "
+msgstr "Инсталирани језгро је "
+
 msgid "the layout, and every size"
 msgstr "распоред, и свака величина"
 
@@ -12965,6 +15864,13 @@ msgstr "Лист је поједностављени лого копиран н�
 msgid "The leaf logo"
 msgstr "Лого на листу"
 
+msgid ""
+"The line that tells the Store this package is an application and which "
+"component it is. Alpine publishes no application metadata of its own, so "
+"without this line a program is a package with a name, not an entry in a "
+"catalogue."
+msgstr ""
+
 msgid "The live image includes the "
 msgstr "Живи слика укључује "
 
@@ -12973,6 +15879,9 @@ msgstr "Живи слика учитава свој коренски фајл с
 
 msgid "The live media carries "
 msgstr "Живи медији носе "
+
+msgid "The live media shows its own menu for thirty seconds on every boot: "
+msgstr ""
 
 msgid ""
 "The live root unpacks the desktop into tmpfs, whose default capacity is 75% "
@@ -13006,6 +15915,13 @@ msgstr ""
 "би\n"
 "достигла радну површину. Две ствари које треба знати:"
 
+#, fuzzy
+msgid "The local greeter runs inside "
+msgstr "Рецепционер је ReGreet, који се извршава унутар "
+
+msgid "The local sign-in screen selects the last user. Choose "
+msgstr ""
+
 msgid ""
 "The login form posts to the gateway, which authenticates through the same "
 "PAM service, mints\n"
@@ -13023,8 +15939,17 @@ msgstr ""
 "прегледач комуницира\n"
 "правим РДП-ом. Ништа из сесије се не чува на страни сервера осим токена."
 
+msgid "The main Flatpak site. Most vendors publish here first."
+msgstr ""
+
 msgid "The mapping is handled by "
 msgstr "Мапирање обрађује "
+
+msgid "The media is write-protected or mounted read-only."
+msgstr ""
+
+msgid "The menu then waits five seconds. "
+msgstr ""
 
 msgid "The module index is regenerated for the installed kernel."
 msgstr "Индекс модула се регенерише за инсталирани језгро."
@@ -13047,6 +15972,16 @@ msgstr ""
 "повезано са истим\n"
 
 msgid ""
+"The name UFLinux shows, when the upstream name is a project name rather than "
+"what the program is. "
+msgstr ""
+
+msgid ""
+"The name, icon, comment, categories and search keywords in the Start menu, "
+"the panel and Files."
+msgstr ""
+
+msgid ""
 "The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, "
 "and the total\n"
 "barely moved. These measurements do "
@@ -13067,8 +16002,15 @@ msgstr ""
 "скуп закрпа написан према 7.4, плус скуп закрпа за Orange Pi RV2 и у стаблу "
 "укључен "
 
+msgid "The normal boot: graphical desktop, quiet messages, startup animation."
+msgstr ""
+
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr "Уграђени AIC USB Wi-Fi уређај ("
+
+#, fuzzy
+msgid "The optional "
+msgstr " опција у\n"
 
 msgid ""
 "The optional Nura repository is a separate distribution. When the Alpine "
@@ -13138,8 +16080,22 @@ msgstr "Каталог пакета"
 msgid "The package manager is "
 msgstr "Управник пакета је "
 
+msgid "The package manager is too old for the repository format. Follow the "
+msgstr ""
+
 msgid "The package set is the desktop meta plus the UFLinux "
 msgstr "Скуп пакета је десктоп мета плус UFLinux "
+
+msgid ""
+"The packaged copy is smaller, uses the system libraries, and updates with\n"
+"everything else."
+msgstr ""
+
+#, fuzzy
+msgid "The page names are "
+msgstr ""
+". Имена скупова\n"
+"су "
 
 msgid ""
 "The page tells you the truth in words: whether printing is off, enabled at "
@@ -13177,6 +16133,9 @@ msgstr ""
 "Тренутни IPv4 и IPv6\n"
 "рутеви видљиви су у корисничком интерфејсу."
 
+msgid "The panel, Start menu or desktop icons stopped behaving."
+msgstr ""
+
 msgid "The physical power button"
 msgstr "Физичко дугме за напајање"
 
@@ -13210,6 +16169,9 @@ msgstr ""
 "Унапред инсталиране UFLinux слике диска за x86_64 машине, са BIOS и UEFI "
 "покретањем на једном диску."
 
+msgid "The Printing page in Settings with the enable switch"
+msgstr ""
+
 msgid ""
 "The progress bar shows the current installation stage. You can retry or "
 "skip\n"
@@ -13227,8 +16189,18 @@ msgstr ""
 "затворити прозор\n"
 "и поново га отворити да бисте видели напредак."
 
+msgid "The Ptyxis terminal running a few commands"
+msgstr ""
+
+msgid "The radio is off until you ask."
+msgstr ""
+
 msgid "The real BusyBox "
 msgstr "Прави BusyBox "
+
+#, fuzzy
+msgid "The recipe"
+msgstr "Клијент прегледача"
 
 msgid ""
 "The recorder reads state and metadata; it does not change hardware settings "
@@ -13269,6 +16241,9 @@ msgstr ""
 msgid "the repositories themselves, which stay the system's"
 msgstr "сами репозиторијуми, који остају системски"
 
+msgid "The root account exists but has no usable password, so "
+msgstr ""
+
 msgid ""
 "The root partition grows to fill the virtual disk on first boot, so "
 "enlarging the image\n"
@@ -13283,6 +16258,12 @@ msgstr "Заобљени контекстуални мени Фајлова са
 
 msgid "the same "
 msgstr "исти "
+
+#, fuzzy
+msgid "The same address serves four architectures — "
+msgstr ""
+"Потписани индекс за сваку\n"
+"архитектуру је "
 
 msgid "The same menu, for keyboards with only one Super key"
 msgstr "Исти мени, за тастатуре са само једним Супер тастером"
@@ -13302,6 +16283,13 @@ msgid ""
 "the same, plus the latest NVIDIA open GPU kernel modules as a third package"
 msgstr ""
 "исти, плус најновији NVIDIA отворени језгрени модули ГПУ као трећи пакет"
+
+#, fuzzy
+msgid "The screen"
+msgstr "Закључај екран"
+
+msgid "The screen locks me out when I connect remotely."
+msgstr ""
 
 msgid ""
 "The search field takes focus when available. Arrow keys move through results "
@@ -13355,6 +16343,16 @@ msgid ""
 msgstr ""
 "потврђено UFLinux складиште за системске пакете, језгро и апликације, плус "
 "одговарајући Alpine "
+
+#, fuzzy
+msgid "The signed, compressed index for one architecture."
+msgstr ""
+"Потписани индекс за сваку\n"
+"архитектуру је "
+
+#, fuzzy
+msgid "The signing key."
+msgstr "Кључеви за потписивање"
 
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
 msgstr "шемом Simp1e и њеном варијантом Adwaita-dark (два)"
@@ -13428,8 +16426,17 @@ msgstr ""
 "компоненте од прегледа апликација\n"
 ". Изабери "
 
+msgid ""
+"The Store page: summary, description, screenshots, licence, homepage, "
+"categories."
+msgstr ""
+
 msgid "The store's source is "
 msgstr "Извор продавнице је "
+
+#, fuzzy
+msgid "The swap file "
+msgstr "Свапфајл"
 
 msgid "The swapfile"
 msgstr "Свапфајл"
@@ -13475,6 +16482,11 @@ msgid "The two "
 msgstr "Два "
 
 msgid ""
+"The UFLinux boot menu, what each entry does, and how to get a machine back "
+"when the desktop will not start."
+msgstr ""
+
+msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
 msgstr ""
 "UFLinux библиотека C: runtime, dev, debug, utils, libintl (пет) — види "
@@ -13503,6 +16515,9 @@ msgstr ""
 "UFLinux варијанте језгра, како се граде и потписују, подразумевана политика "
 "ублажавања за ЦПУ, као и подешавања И/О и меморије која систем примењује."
 
+msgid "The UFLinux login screen with one account selected and a Login button"
+msgstr ""
+
 msgid ""
 "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\n"
 "with the taskbar panels, which use plain GTK4 inside the desktop shell."
@@ -13517,6 +16532,9 @@ msgstr "UFLinux трака задатака са отвореним меније
 msgid "The UFLinux Web Browser in its dark appearance"
 msgstr "Веб прегледач UFLinux у свом тамном изгледу"
 
+msgid "The UFLinux web Store front page with featured apps"
+msgstr ""
+
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
 msgstr "Некомпресована слика је 6144 MiB, или 5120 MiB за "
 
@@ -13529,8 +16547,27 @@ msgstr "Уједињени радни сто је подразумевана с�
 msgid "The upstream bootloader splash is kept unaltered as "
 msgstr "Почетни екран упстрим бутлоадера остаје непромењен као "
 
+msgid "The upstream source is pinned to a release or commit with a checksum."
+msgstr ""
+
 msgid "The USB RTL8153 Ethernet device ("
 msgstr "УСБ RTL8153 Етернет уређај ("
+
+msgid "The volume is encrypted. Enter its passphrase to open it."
+msgstr ""
+
+msgid "The volume is nearly full, so a copy into it may fail."
+msgstr ""
+
+msgid ""
+"The volume, brightness and mute verbs are what the keyboard's media keys "
+"run, so\n"
+"a binding you add yourself can use exactly the same command. A script that "
+"needs\n"
+"a password-free action passes JSON on standard input; the password is never "
+"an\n"
+"argument, so it cannot appear in a process list."
+msgstr ""
 
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
 msgstr "Изборник тапета почиње у укљученој збирци, и\n"
@@ -13544,6 +16581,15 @@ msgstr ""
 
 msgid "The web Store"
 msgstr "Веб продавница"
+
+msgid "The web Store lists apps you can install on UFLinux."
+msgstr ""
+
+msgid "The web, with uBlock Origin and a codec filter"
+msgstr ""
+
+msgid "The window layouts you saved."
+msgstr ""
 
 msgid ""
 "The wizard offers the same disk choices and software suites as the "
@@ -13595,6 +16641,10 @@ msgstr "Затим провери потврду компајлирања са "
 msgid "There is no "
 msgstr "Нема "
 
+#, fuzzy
+msgid "There is no root password"
+msgstr "Нема "
+
 msgid ""
 "These are QEMU software-rendering measurements. Background figures include "
 "the session service\n"
@@ -13616,11 +16666,21 @@ msgstr ""
 msgid "These controls help reproducibility, but "
 msgstr "Ови контроли помажу репродуктивности, али "
 
+msgid ""
+"These names are the ones the Start menu, the taskbar and Files show. The "
+"name in\n"
+"brackets is the upstream project, which is what a repository calls the same "
+"app."
+msgstr ""
+
 msgid "These pages are a reader-facing rewrite of the developer notes in "
 msgstr "Ове странице су препис белешки за програмере намењен читаоцима у "
 
 msgid "These steps describe the current installer. See "
 msgstr "Ови кораци описују тренутни инсталатор. Погледајте "
+
+msgid "third"
+msgstr ""
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr "Овај сајт документације потиче из белешки програмера у\n"
@@ -13741,8 +16801,26 @@ msgstr ""
 "приступачности могу радити са појединачним апликацијама, али нису део "
 "основне слике."
 
+msgid "Toggle the output and the input."
+msgstr ""
+
 msgid "Toggle the virtual desktop Overview"
 msgstr "Прекидач виртуелне површине"
+
+msgid "Torrents and magnet links"
+msgstr ""
+
+msgid ""
+"Translations come from the application when it ships them. Where it does "
+"not, UFLinux\n"
+"supplies the launcher wording, which is why the Start menu reads in one "
+"language\n"
+"instead of a mixture. Icons come from the installed icon theme, with Adwaita "
+"as the\n"
+"fallback; an application that ships no usable icon is the one case where a "
+"UFLinux\n"
+"recipe adds artwork of its own, and\n"
+msgstr ""
 
 msgid "Trash"
 msgstr "Корпа"
@@ -13753,8 +16831,25 @@ msgstr "Корпа и Bluetooth"
 msgid "Tray icons"
 msgstr "Иконе на трају"
 
+msgid "Troubleshooting"
+msgstr ""
+
+msgid "Trust"
+msgstr ""
+
 msgid "Try again"
 msgstr "Покушај поново"
+
+msgid ""
+"Try another port, and for an external drive another cable: most\n"
+"\"dead\" drives are a cable."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Try or\n"
+"install UFlinux"
+msgstr "Инсталирај UFlinux"
 
 msgid "Try the keys you plan to use in your password."
 msgstr "Испробајте кључеве које планирате да користите у својој лозинки."
@@ -13769,11 +16864,30 @@ msgstr ""
 "Укључите штампање и скенирање на UFLinux, додајте штампач и користите "
 "Document Scanner."
 
+#, fuzzy
+msgid "Turn printing on to add a printer and share jobs on your network."
+msgstr ""
+"Укључите штампање и скенирање на UFLinux, додајте штампач и користите "
+"Document Scanner."
+
+#, fuzzy
+msgid "Turn the CPU vulnerability workarounds back on from the next boot."
+msgstr "Решења за ранљивости ЦПУ-а"
+
+#, fuzzy
+msgid "Turning a repository source on or off"
+msgstr "Када репозиторијум не одговара"
+
 msgid "Turning it off"
 msgstr "Искључивање"
 
 msgid "Turning printing on"
 msgstr "Укључивање штампања"
+
+msgid ""
+"Two app stores come ready to use on UFLinux. Where Flatpak apps come from, "
+"where they are installed, and how they update."
+msgstr ""
 
 msgid "Two consequences follow:"
 msgstr "Следе две последице:"
@@ -13782,8 +16896,31 @@ msgid "Two decisions, both about what happens before the desktop appears."
 msgstr ""
 "Две одлуке, обе о томе шта се дешава пре него што се појави радна површина."
 
+msgid "Two deliberate trade-offs"
+msgstr ""
+
 msgid "Two levers make the desktop easier to read:"
 msgstr "Две полуге чине радно окружење лакшим за читање:"
+
+msgid ""
+"Two more choices are readable from a running machine. Transparent huge pages "
+"default\n"
+"to "
+msgstr ""
+
+msgid "Two small tools come with Disks for the same job from the other end:"
+msgstr ""
+
+msgid "Two things that look like bugs and are not"
+msgstr ""
+
+msgid "Two things worth knowing about the session"
+msgstr ""
+
+msgid ""
+"Two ways to\n"
+"install"
+msgstr ""
 
 msgid "Two websites cover the same software from two points of view: the "
 msgstr "Два сајта покривају исти софтвер из две тачке гледишта: "
@@ -13854,6 +16991,10 @@ msgstr ""
 "механизми и\n"
 " нису погођени."
 
+#, fuzzy
+msgid "UEFI firmware"
+msgstr "Фирмвер"
+
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr ""
 "UEFI GRUB мени, серијска инсталација и поновно покретање инсталираног XFS"
@@ -13875,6 +17016,14 @@ msgstr "UFLinux"
 
 msgid "UFLinux "
 msgstr "UFLinux "
+
+msgid ""
+"UFLinux boots through GRUB, which offers a small menu before the system "
+"starts.\n"
+"The installation writes the menu once and keeps it out of the way "
+"afterwards, so\n"
+"an ordinary restart shows the startup animation and then the sign-in screen."
+msgstr ""
 
 msgid "UFLinux boots with "
 msgstr "UFLinux покреће се са "
@@ -13952,6 +17101,14 @@ msgid ""
 msgstr ""
 "UFLinux је независна, лагана Линукс дистрибуција изграђена на Алпајн Линуксу "
 "са сопственим Wayland десктопом."
+
+msgid ""
+"UFLinux is built on Alpine and keeps its security model, with two changes "
+"you will\n"
+"notice straight away: the root account is locked, and almost everything that "
+"needs\n"
+"it happens through a prompt for "
+msgstr ""
 
 msgid "UFLinux ISO initramfs and signed modloop images use "
 msgstr "UFLinux ISO initramfs и потписани модлуп сликови користе "
@@ -14140,6 +17297,12 @@ msgstr "UFlinux-project/store"
 msgid "UFLinux's own code and packages are "
 msgstr "UFLinux'ов сопствени код и пакети су "
 
+#, fuzzy
+msgid "Under "
+msgstr ""
+"\n"
+"испод "
+
 msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls "
 "the stock\n"
@@ -14147,6 +17310,9 @@ msgid ""
 msgstr ""
 "Испод, сервис сесије не повезује ни libcups ни libsane: позива стандардне\n"
 "алате командне линије ("
+
+msgid "Undo the last change."
+msgstr ""
 
 msgid "Unmount"
 msgstr "Откачи"
@@ -14157,6 +17323,14 @@ msgid ""
 msgstr ""
 "Демонтирај циљне фајл системе и уклони медиј пре покретања инсталираног "
 "система."
+
+#, fuzzy
+msgid "Unsupported"
+msgstr "подржано"
+
+#, fuzzy
+msgid "Update All"
+msgstr "Ажурирања"
 
 msgid "Update the "
 msgstr "Ажурирај "
@@ -14249,6 +17423,9 @@ msgstr "user / user"
 msgid "User preferences live under "
 msgstr "Предпочитања корисника се налазе под "
 
+msgid "Users"
+msgstr ""
+
 msgid ""
 "userspace for the open NVIDIA kernel modules: driver, libraries, utilities, "
 "firmware, OpenCL (five)"
@@ -14294,6 +17471,12 @@ msgstr "Верификација преузимања"
 msgid "Verifying published artifacts"
 msgstr "Верификација објављених артефаката"
 
+msgid "Video files and streams"
+msgstr ""
+
+msgid "Video Player"
+msgstr ""
+
 msgid "VideoCore firmware"
 msgstr "Фирмвер VideoCore"
 
@@ -14302,6 +17485,9 @@ msgstr "Фирмвер VideoCore са "
 
 msgid "VideoCore firmware, which loads the kernel directly"
 msgstr "Фирмвер VideoCore, који директно учитава језгро"
+
+msgid "Videos"
+msgstr ""
 
 msgid "View and sort"
 msgstr "Приказ и сортирање"
@@ -14332,6 +17518,9 @@ msgstr ""
 "мегапиксела, са преференцијама за прилагођавање, боју и\n"
 "по излазу. Резидентни шел радне површине сам их црта на позадинским\n"
 "површинама — нема засебног демона за шаре за позадину."
+
+msgid "Wallpaper, theme choice, sign-in picture."
+msgstr ""
 
 msgid "Wallpapers"
 msgstr "Позадине"
@@ -14372,11 +17561,19 @@ msgstr "Колико кошта сесија"
 msgid "What about Secure Boot?"
 msgstr "А шта је са Secure Boot-ом?"
 
+#, fuzzy
+msgid "What asks for a password"
+msgstr "без лозинке"
+
 msgid "What enabling does to the network"
 msgstr "Шта укључивање чини мрежи"
 
 msgid "What every target does get checked"
 msgstr "Шта се проверава за сваку циљну системску архитектуру"
+
+#, fuzzy
+msgid "What Files says"
+msgstr "Шта је"
 
 msgid "What gets written"
 msgstr "Шта се пише"
@@ -14384,6 +17581,10 @@ msgstr "Шта се пише"
 msgid ""
 "What has actually been tested, with the measured numbers — and what has not."
 msgstr "Шта је заправо тестирано, са измереним бројевима — а шта није."
+
+#, fuzzy
+msgid "What is built"
+msgstr "Како се изграђује"
 
 msgid "What is covered"
 msgstr "Шта је обухваћено"
@@ -14394,17 +17595,41 @@ msgstr "Шта је у слици"
 msgid "What is in the library"
 msgstr "Шта је у библиотеци"
 
+#, fuzzy
+msgid "What is reachable from the network"
+msgstr "Шта укључивање чини мрежи"
+
 msgid "What is UFLinux?"
 msgstr "Шта је UFLinux?"
 
+#, fuzzy
+msgid "What it decides"
+msgstr "Шта ради"
+
 msgid "What it does"
+msgstr "Шта ради"
+
+#, fuzzy
+msgid "What it holds"
 msgstr "Шта ради"
 
 msgid "What it is"
 msgstr "Шта је"
 
+#, fuzzy
+msgid "What it is for"
+msgstr "За кога је намењено"
+
+#, fuzzy
+msgid "What it means"
+msgstr "Шта је измерило"
+
 msgid "What it measured"
 msgstr "Шта је измерило"
+
+#, fuzzy
+msgid "What it needs at runtime"
+msgstr "Шта је у слици"
 
 msgid "What lives there"
 msgstr "Шта тамо живи"
@@ -14418,11 +17643,29 @@ msgstr "Шта шаље обавештења"
 msgid "What starts when you sign in"
 msgstr "Шта се покреће када се пријавите"
 
+msgid "What the browser does by default"
+msgstr ""
+
+#, fuzzy
+msgid "What the entries actually change"
+msgstr "Шта тестови заправо тестирају"
+
+msgid "What the feed holds, per package and architecture."
+msgstr ""
+
 msgid "What the initramfs carries"
 msgstr "Шта носи initramfs"
 
+#, fuzzy
+msgid "What the Install button does"
+msgstr "Шта сваки покрет ради"
+
 msgid "What the lockfile pins"
 msgstr "Шта локфајл фиксира"
+
+#, fuzzy
+msgid "What the repository holds"
+msgstr "Репозиторијум Pages обезбеђује "
 
 msgid "What the test suite checks"
 msgstr "Шта скуп тестова проверава"
@@ -14436,6 +17679,15 @@ msgid ""
 msgstr ""
 "Од чега се састоји UFLinux сесија — Пила, uflinux-desktop шел, сервис за "
 "сесије и апликације које се испоручују."
+
+#, fuzzy
+msgid "What to do"
+msgstr "Шта ради"
+
+msgid ""
+"What to do when something on a UFLinux desktop does not behave — by symptom, "
+"with the commands that answer the question."
+msgstr ""
 
 msgid "What to expect on unusual hardware"
 msgstr "Шта да очекујете на неуобичајеној хардверској конфигурацији"
@@ -14493,8 +17745,21 @@ msgstr ""
 msgid "When installation finishes, choose "
 msgstr "Када се инсталација заврши, изабери "
 
+msgid ""
+"When several sources offer one application, Store shows one page for it and "
+"lists\n"
+"the copies under "
+msgstr ""
+
 msgid "When something fails"
 msgstr "Када нешто пропадне"
+
+#, fuzzy
+msgid "When the desktop will not start"
+msgstr "Ако се радно окружење не појави"
+
+msgid "When the machine feels slow"
+msgstr ""
 
 msgid "When to use a PC image instead of the ISO"
 msgstr "Када користити ИМЕЈЛ Рачунара уместо ИСО-а"
@@ -14508,17 +17773,32 @@ msgstr "Где"
 msgid "Where configuration lives"
 msgstr "Где се налази конфигурација"
 
+msgid "Where do my desktop settings live, and how do I start over?"
+msgstr ""
+
 msgid "Where each asset comes from"
 msgstr "Одакле долази сваки ресурс"
 
 msgid "Where is "
 msgstr "Где је "
 
+#, fuzzy
+msgid "Where it runs"
+msgstr "Где је "
+
 msgid "Where the files are"
+msgstr "Где се налазе датотеке"
+
+#, fuzzy
+msgid "Where the files go"
 msgstr "Где се налазе датотеке"
 
 msgid "Where the kernel comes from"
 msgstr "Одакле долази језгро"
+
+#, fuzzy
+msgid "Where things take space"
+msgstr "Радни простор Подешавања"
 
 msgid "Where to file things"
 msgstr "Где архивирати ствари"
@@ -14540,11 +17820,20 @@ msgstr ""
 "Где UFLinux приказује обавештења, како их читати касније и како их очистити."
 
 msgid ""
+"Where UFLinux software comes from: the signed repository, its signing key, "
+"what the server keeps, and how apk reads it."
+msgstr ""
+
+msgid ""
 "Where UFLinux's icons, wallpapers and logo come from, and what licences "
 "apply."
 msgstr ""
 "Одакле потичу UFLinux-ови икони, позадински слици и лого, и које лиценце "
 "важе."
+
+#, fuzzy
+msgid "Where your own settings are"
+msgstr "Ваша лична подешавања налазе се у "
 
 msgid "Which artifact to trust most"
 msgstr "Коме артефакту највише веровати"
@@ -14558,6 +17847,9 @@ msgid ""
 msgstr ""
 "За које архитектуре ЦПУ-а UFLinux прави ISO-ове, и колико од тога је заправо "
 "тестирано за покретање."
+
+msgid "Which graphics path the compositor is using."
+msgstr ""
 
 msgid "Which layout"
 msgstr "Који распоред"
@@ -14589,6 +17881,12 @@ msgid ""
 msgstr ""
 "Зашто UFLinux ISO-ови користе Zstandard за initramfs и modloop, и шта је то "
 "променило у величинама имиџа."
+
+msgid "Why you may not see the menu"
+msgstr ""
+
+msgid "Wi-Fi is blocked."
+msgstr ""
 
 # Matched against installed GNOME translation catalogs.
 msgid "Window"
@@ -14637,6 +17935,9 @@ msgstr "Рад са архивима"
 msgid "Workarounds for CPU vulnerabilities."
 msgstr "Обилазна решења за рањивости ЦПУ-а."
 
+msgid "Write a hardware report without running any benchmark."
+msgstr ""
+
 msgid "Write the "
 msgstr "Запишите "
 
@@ -14644,6 +17945,10 @@ msgid "Write the ISO to a USB stick with GNOME Disks, "
 msgstr "Запиши ИСО на УСБ меморију помоћу GNOME Disks, "
 
 msgid "Writing an image"
+msgstr "Писање имиџа"
+
+#, fuzzy
+msgid "Writing an image to a stick"
 msgstr "Писање имиџа"
 
 msgid "Writing it"
@@ -14667,6 +17972,9 @@ msgstr "XFS"
 msgid "XFS on thin LVM"
 msgstr "XFS на танком LVM"
 
+msgid "Yes — "
+msgstr ""
+
 msgid ""
 "Yes — put a file in the right place and it replaces the packaged default "
 "rather than\n"
@@ -14678,6 +17986,13 @@ msgstr ""
 
 msgid "Yes. The "
 msgstr "Да. "
+
+#, fuzzy
+msgid "Yes. The Store hides libraries and system tools from browsing, so "
+msgstr ""
+"Продавница подразумевано крије системске алате, библиотеке и друге "
+"компоненте од прегледа апликација\n"
+". Изабери "
 
 msgid "You can change these preferences later in "
 msgstr "Можете касније да промените ове преференције у "
@@ -14706,6 +18021,14 @@ msgstr "Све ово можете учинити графички, у "
 
 msgid "You can finish setup without a network connection."
 msgstr "Можете завршити подешавање без везе са мрежом."
+
+msgid "You can type the same words yourself. Highlight an entry, press "
+msgstr ""
+
+msgid ""
+"You edited that file and the update would have overwritten it. Compare the "
+"two and keep one. See "
+msgstr ""
 
 msgid ""
 "you want a re-flashable golden image: a known-good disk state you can put "
@@ -14749,8 +18072,33 @@ msgstr "твој избор"
 msgid "Your installed system is unaffected"
 msgstr "Твој инсталирани систем није погођен"
 
+#, fuzzy
+msgid "Your own compositor settings, if you added any."
+msgstr "Ваша лична подешавања налазе се у "
+
+#, fuzzy
+msgid "Your own files live in "
+msgstr "Ваша лична подешавања налазе се у "
+
+msgid "Your own files, ready to open"
+msgstr ""
+
 msgid "Your own settings live under "
 msgstr "Ваша лична подешавања налазе се у "
+
+#, fuzzy
+msgid "Your password"
+msgstr " лозинка:"
+
+msgid "Your password, for that one tab."
+msgstr ""
+
+msgid "Your password, from the panel that changes it."
+msgstr ""
+
+#, fuzzy
+msgid "Your password."
+msgstr " лозинка:"
 
 msgid ""
 "your preferences, including the source order and per-application choices"
@@ -14785,6 +18133,25 @@ msgstr "zswap"
 
 msgid "zswap "
 msgstr "зсвап "
+
+#~ msgid ""
+#~ " — a single-window compositor used only for the\n"
+#~ "login screen, not for the desktop. Signing in runs "
+#~ msgstr ""
+#~ " — композитор са једним прозором који се користи само за\n"
+#~ "екран за пријављивање, а не за радни сто. Пријављивање се извршава "
+
+#~ msgid " option. Pila uses the "
+#~ msgstr " опција. Пила користи "
+
+#~ msgid "Greeter"
+#~ msgstr "Гритер"
+
+#~ msgid "ReGreet (one)"
+#~ msgstr "Поздрави (један)"
+
+#~ msgid "ReGreet with the adw-gtk3 dark theme"
+#~ msgstr "Поздрав са тамном темом adw-gtk3"
 
 #~ msgid ""
 #~ "\n"
@@ -15001,9 +18368,6 @@ msgstr "зсвап "
 #~ msgid " DNS record (a "
 #~ msgstr " запис ДНС-а (један "
 
-#~ msgid " elsewhere — "
-#~ msgstr " на другом месту — "
-
 #~ msgid " environment to allow deployment from version tags such as "
 #~ msgstr ""
 #~ " окружење за омогућавање имплементације из тагова верзија као што су "
@@ -15059,9 +18423,6 @@ msgstr "зсвап "
 
 #~ msgid " for what else changes when you take over a fork."
 #~ msgstr " јер шта друго се мења кад преузмеш виљушку?"
-
-#~ msgid " from "
-#~ msgstr " од "
 
 #~ msgid ""
 #~ " from a plain public-key PEM, so an X.509 certificate is not accepted\n"
@@ -15236,9 +18597,6 @@ msgstr "зсвап "
 #~ "Пеџес. Пакети\n"
 #~ "и ИСО-фајлови из претходног тока нису хостовани на Пеџесу."
 
-#~ msgid " on "
-#~ msgstr " на "
-
 #~ msgid ""
 #~ " on every architecture. Only x86_64 and aarch64 install a UFLinux kernel\n"
 #~ "flavour; ppc64le and riscv64 install Alpine's "
@@ -15310,9 +18668,6 @@ msgstr "зсвап "
 #~ "уписује назад у исти\n"
 #~ "фајл, а непрочитив фајл се враћа на подразумеване поставке уместо да "
 #~ "блокира панел."
-
-#~ msgid " record pointing at the repository's\n"
-#~ msgstr " рекорд који показује на репозиторијумов\n"
 
 #~ msgid " release secrets."
 #~ msgstr " ослободи тајне."
@@ -15567,9 +18922,6 @@ msgstr "зсвап "
 #~ msgid ", from the apps repository)"
 #~ msgstr ", из репозиторијума апликација)"
 
-#~ msgid ", label "
-#~ msgstr ", ознака "
-
 #~ msgid ", pinned in the "
 #~ msgstr ", закачено у "
 
@@ -15757,9 +19109,6 @@ msgstr "зсвап "
 #~ "Ознака верзије формира скуп пакета издања и омогућава приступ кључу само "
 #~ "поузданим задацима потписивања,\n"
 #~ "састављања и објављивања."
-
-#~ msgid "Add the "
-#~ msgstr "Додај "
 
 #~ msgid ""
 #~ "An installed UFLinux system is an Alpine system. Updates are ordinary "
@@ -16145,9 +19494,6 @@ msgstr "зсвап "
 #~ msgid "separate"
 #~ msgstr "одвојити"
 
-#~ msgid "Settings → Pages"
-#~ msgstr "Подешавања → Стране"
-
 #~ msgid "Settings → Secrets and variables → Actions"
 #~ msgstr "Подешавања → Тајне и променљиве → Акције"
 
@@ -16185,15 +19531,6 @@ msgstr "зсвап "
 #~ msgid "The distribution repository uses a custom Pages domain:"
 #~ msgstr "Репозиторијум за дистрибуцију користи прилагођени домен Pages:"
 
-#~ msgid ""
-#~ "the full stable update repository list — the signed UFLinux repository, "
-#~ "the matching\n"
-#~ "Alpine "
-#~ msgstr ""
-#~ "пуни списак репозиторијума за ажурирање стабилне верзије — потписани "
-#~ "UFLinux репозиторијум, одговарајући\n"
-#~ "Alpine "
-
 #~ msgid "The kernel repository is signed with its "
 #~ msgstr "Репозиторијум језгра је потписан својим "
 
@@ -16221,9 +19558,6 @@ msgstr "зсвап "
 #~ "the package project URL, which should point at your actual repository."
 #~ msgstr ""
 #~ "URL пројекта пакета, који треба да упућује на ваш стварни репозиторијум."
-
-#~ msgid "The Pages repository provides "
-#~ msgstr "Репозиторијум Pages обезбеђује "
 
 #~ msgid "The repository keeps the current generation and "
 #~ msgstr "Репозиторијум чува тренутну генерацију и "
@@ -16318,9 +19652,6 @@ msgstr "зсвап "
 #~ msgstr ""
 #~ "Верификује долазне потписе развоја, замењује само стрим потписа APK v2, "
 #~ "потписује индексе и верификује резултате."
-
-#~ msgid "What each run does"
-#~ msgstr "Шта сваки покрет ради"
 
 #~ msgid "What they are"
 #~ msgstr "Шта су"
@@ -16422,9 +19753,6 @@ msgstr "зсвап "
 #~ "на диску\n"
 #~ "и потврдите инсталацију. Изаберите "
 
-#~ msgid " root at "
-#~ msgstr " корен у "
-
 #~ msgid ""
 #~ " to\n"
 #~ "request another check."
@@ -16503,9 +19831,6 @@ msgstr "зсвап "
 #~ msgstr ""
 #~ ".\n"
 #~ "Изабери "
-
-#~ msgid ". Leave space for the installed files and package cache."
-#~ msgstr ". Остави простор за инсталиране фајлове и кеш пакета."
 
 #~ msgid ""
 #~ ". Live images unpack into a tmpfs root whose default capacity is 75% of "
@@ -16597,9 +19922,6 @@ msgstr "зсвап "
 #~ msgstr ""
 #~ "Кликните десним тастером миша на фолдер ради радњи као што је отварање у "
 #~ "новој картици или панелу."
-
-#~ msgid "Scan for networks"
-#~ msgstr "Скенирај мреже"
 
 #~ msgid "Search key"
 #~ msgstr "Кључ за претрагу"

@@ -1,0 +1,108 @@
+---
+title: Troubleshooting
+description: What to do when something on a UFLinux desktop does not behave — by symptom, with the commands that answer the question.
+---
+
+Start with the two lines that tell you most of what a report needs:
+
+```sh
+uflinux-settingsctl status
+echo "$UFLINUX_RENDERER"
+```
+
+The first is what the session thinks it is running, the second is the graphics path
+the compositor chose. **System Information** collects the same kind of detail as a
+file you can attach: **Ctrl+S** in that application.
+[Booting and recovery](./boot-and-recovery.md) covers a machine that does not
+reach the desktop at all.
+
+## The screen
+
+| Symptom | What to do |
+| --- | --- |
+| Nothing after the firmware logo. | Boot **Console only** and read `/var/log/messages`. See [Booting and recovery](./boot-and-recovery.md#when-the-desktop-will-not-start). |
+| The desktop starts, but animations stutter or a window is garbled. | Print `$UFLINUX_RENDERER`. A software path means the driver was not usable; the graphics driver is then the thing to look at. |
+| A change to a display undid itself. | That is the fifteen-second rollback: a mode the panel cannot confirm is reverted, so a monitor that cannot show it does not leave you blind. Try a lower resolution or a smaller scale. |
+| The brightness slider does nothing on an external monitor. | That control talks to the monitor over DDC/CI, and some monitors ignore it. Use the monitor's own menu. |
+| The screen locks me out when I connect remotely. | A remote session is not locked by **Super+L**: log out to end it. See [Remote Desktop](../desktop/remote-desktop.md). |
+
+## Sound and input
+
+No sound usually means the wrong output is selected, not that audio is broken. Open
+**Settings → Sound**, look at **Output** and **Applications**, and check the mute
+key: the microphone mute has its own state and its own light on some keyboards.
+`uflinux-settingsctl status` shows what the session can see.
+
+A keyboard layout that is wrong at the sign-in screen is set in
+**Settings → Language & Region**; the layout you choose there is the one the greeter
+uses.
+
+## Networking
+
+**Wi-Fi is blocked.** Some machines have a hardware switch or a function key that
+turns the radio off in the firmware; the panel says so, and no software setting
+overrides it. Otherwise `uflinux-settingsctl wifi on` and then `scan`.
+
+**A network will not join.** Re-enter the key with the keyboard layout you think
+you are using: a wrong layout turns a right key into a wrong one. Enterprise
+networks need the identity and method the network expects, in
+**Settings → Network → Enterprise Wi-Fi**.
+
+**Connected, but nothing loads.** Check the clock. A clock that is far out makes
+every certificate look invalid, and a network that has just come up can be slow to
+reach a time server. **Settings → Date & Time** shows which time server the machine
+uses.
+
+For anything further, `connmanctl state` and `connmanctl technologies` say what the
+network stack can see. See [Using the terminal](../desktop/terminal.md#checking-the-network).
+
+## Getting software
+
+| What you see | What it means |
+| --- | --- |
+| Store says the catalogue has not been built yet. | Press **Build the catalogue now**. The first list has to be assembled from the enabled sources before it can be searched. |
+| One source did not answer. | Store still shows the rest. Check the connection, then **Check for updates**; a source that is switched off in **Manage → Repositories** will stay missing until it is switched on. |
+| An application is not in the list at all. | It may only exist as a Flatpak, or as a package Store hides because it is a system tool. Turn on **Show Packages** in the menu and search again. |
+| A FlatPark entry has no description or screenshots. | Expected: FlatPark publishes less metadata than Flathub. See [Flatpak apps](../desktop/flatpak.md#two-things-that-look-like-bugs-and-are-not). |
+| `apk update` cannot read an index. | The package manager is too old for the repository format. Follow the [migration guide](https://github.com/UFlinux-project/uflinux/blob/main/docs/apkv3.md) and reboot. |
+| An update stopped halfway. | `doas apk update && doas apk upgrade` again. The package manager picks up where it stopped. |
+| A file in `/etc` has an `.apk-new` twin. | You edited that file and the update would have overwritten it. Compare the two and keep one. See [Packages and repositories](./packages.md#files-the-packager-did-not-want-to-overwrite). |
+
+## The desktop itself
+
+**The panel, Start menu or desktop icons stopped behaving.** Move your desktop
+configuration away and log in again; the session writes a fresh copy:
+
+```sh
+mv ~/.config/uflinux ~/.config/uflinux.bak
+```
+
+If things are right now, the setting that caused it is in the folder you moved.
+[Command line reference](./command-line.md#where-your-own-settings-are) lists which
+file holds which setting, so you can put back the parts you want.
+
+**A window is placed badly and stays that way.** Close it and open it again; a
+window's last size and position are remembered per application.
+
+**Nothing happens when I press Print Screen.** Screen capture needs the recorder
+package for video. **Settings → Screen Capture** says whether the backend is
+installed and what it can do.
+
+**Printing shows no printers.** Printing is off until you turn it on:
+**Settings → Printing** starts the service and then shows what it found. See
+[Printing and scanning](../desktop/printing.md).
+
+## When the machine feels slow
+
+Open **System Monitor** and look at which of CPU, memory, disk or network is
+actually busy before changing anything. A machine that swaps constantly usually
+wants a different **power profile**, not a new component; memory compression is
+documented in [Memory compression](./memory-compression.md).
+
+## Asking for help
+
+A useful report says: what you expected, what happened instead, the output of
+`uflinux-settingsctl status`, the value of `$UFLINUX_RENDERER`, the release you are
+on (**Settings → About**), and a **System Information** report. If the problem is in
+a log, the lines around the failure from `/var/log/messages` are the ones to
+include. See [Frequently asked questions](./faq.md#how-do-i-report-a-problem).

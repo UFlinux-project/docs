@@ -38,6 +38,13 @@ msgstr ""
 
 msgid ""
 "\n"
+"and asks for your password, because changing what a machine installs from is "
+"a\n"
+"system change."
+msgstr ""
+
+msgid ""
+"\n"
 "and is a setting in "
 msgstr ""
 "\n"
@@ -83,6 +90,13 @@ msgstr ""
 "\n"
 "Hnapparnir gera þér kleift að setja tímastjórann í hlé án þess að breyta "
 "stillingu við ræsingu."
+
+msgid ""
+"\n"
+"by the project, built from source for four architectures and published to "
+"the same\n"
+"signed repository as the system itself, or it is "
+msgstr ""
 
 msgid ""
 "\n"
@@ -196,6 +210,16 @@ msgstr ""
 "að\n"
 "staðfesta undirskriftina á krefst sérstakrar staðfestingar og nýrrar "
 "heimildar stjórnanda."
+
+msgid ""
+"\n"
+"installs anything in the enabled repositories, including Alpine's, and\n"
+msgstr ""
+
+msgid ""
+"\n"
+"installs them, verifies the key digest above and "
+msgstr ""
 
 msgid ""
 "\n"
@@ -329,6 +353,12 @@ msgid ""
 msgstr ""
 "\n"
 "stuðningur"
+
+#, fuzzy
+msgid ""
+"\n"
+"tab, choose "
+msgstr ", veldu "
 
 msgid ""
 "\n"
@@ -464,6 +494,11 @@ msgstr ""
 "fyrir upprunalega skjáinn í tökutólinu inni í skjáborðsharnessinu."
 
 msgid ""
+"\n"
+"will tell you when an update is available for a device that supports it."
+msgstr ""
+
+msgid ""
 " — a compressed cache in front of a compressed device would compress\n"
 "the same page twice. Above 4 GiB, the service can add disk swap at priority "
 "10 in the background.\n"
@@ -480,18 +515,16 @@ msgstr ""
 msgid " — a running list you can sort by any column."
 msgstr " — keyrandi listi sem þú getur raðað eftir hvaða dálki sem er."
 
-msgid ""
-" — a single-window compositor used only for the\n"
-"login screen, not for the desktop. Signing in runs "
-msgstr ""
-" — samsetningartæki með einu glugga sem er aðeins notað fyrir\n"
-"innskráningarskjáinn, ekki fyrir skjáborðið. Innskráning fer fram "
-
 msgid " — Alpine's collection minus the Snapdragon-only\n"
 msgstr " — Safn Alpine að frádregnu því sem er eingöngu Snapdragon\n"
 
 msgid " — and Alpine's "
 msgstr " — og Alpine's "
+
+msgid ""
+" — and three kinds of content, recorded per package so a catalog can\n"
+"filter on them:"
+msgstr ""
 
 msgid ""
 " — apply exact advertised refresh modes, scaling, rotation and arrangement; "
@@ -559,6 +592,13 @@ msgstr ""
 "heldur áfram að virka. Ef þú\n"
 "venjulega flýtur U-Boot sérstaklega, þá er þessi skref óbreytt."
 
+msgid ""
+" — empty it from Files, because deleted\n"
+"files still occupy the disk until you do — then remove applications you no "
+"longer\n"
+"use in "
+msgstr ""
+
 msgid " — how much is in use, cached, and swapped, including the "
 msgstr " — hversu mikið er í notkun, í biðminni og í swap, að meðtöldum "
 
@@ -607,6 +647,11 @@ msgstr ""
 "keyrslu kosta raunverulegan hraða á vél sem keyrir aðeins þín eigin forrit. "
 "Að kveikja á þeim er það sem sameiginleg innskráningarþjónn, eða vél sem "
 "opnar ótraustar vefsíður beint, vill í staðinn."
+
+msgid ""
+" — or a comma-separated list of PCI\n"
+"addresses — on the kernel command line or in a file under "
+msgstr ""
 
 msgid ""
 " — or it will not appear in the\n"
@@ -714,6 +759,16 @@ msgstr ""
 "læstur. Innskráningarskjárinn notar lyklaborðsuppsetninguna sem þú valdir "
 "við "
 
+msgid ""
+" — the source order, the choices you\n"
+"made per application, how often to refresh (hourly by default), whether to "
+"treat the\n"
+"connection as metered, which then hides screenshots and asks before a large\n"
+"download, and the size above which a download is confirmed. That file is "
+"where those\n"
+"are changed."
+msgstr ""
+
 msgid " — traffic per interface."
 msgstr " — umferð per viðmót."
 
@@ -750,17 +805,64 @@ msgstr ""
 " (4 GiB sjálfgefið) þjónustan setur upp aðeins zram, með forgangi 100,\n"
 "og skilur eftir zswap "
 
+#, fuzzy
+msgid " (Amberol)"
+msgstr "Amberol"
+
+#, fuzzy
+msgid " (Celluloid)"
+msgstr "Celluloid"
+
 msgid " (default "
 msgstr " (sjálfgefið "
 
 msgid " (eleven)"
 msgstr " (ellefta)"
 
+#, fuzzy
+msgid " (File Roller)"
+msgstr "File Roller"
+
+msgid " (Firefox ESR)"
+msgstr ""
+
+#, fuzzy
+msgid " (Fragments)"
+msgstr "Fragments"
+
+#, fuzzy
+msgid " (GNOME Text Editor)"
+msgstr "GNOME Textaritill"
+
 msgid " (HardInfo2),\n"
 msgstr " (HardInfo2),\n"
 
+#, fuzzy
+msgid " (htop)"
+msgstr "htop"
+
+#, fuzzy
+msgid " (Hylki)"
+msgstr "Hylki"
+
+#, fuzzy
+msgid " (Loupe)"
+msgstr "Loupe"
+
+#, fuzzy
+msgid " (Mission Center)"
+msgstr "Mission Center"
+
 msgid " (or "
 msgstr " (eða "
+
+#, fuzzy
+msgid " (Papers)"
+msgstr "GNOME Pappír"
+
+#, fuzzy
+msgid " (Ptyxis)"
+msgstr "Ptyxis"
 
 msgid " (RDP) ships in the image too, but "
 msgstr " (RDP) skip í myndinni líka, en "
@@ -768,8 +870,20 @@ msgstr " (RDP) skip í myndinni líka, en "
 msgid " (released)"
 msgstr " (útgefið)"
 
+#, fuzzy
+msgid " (Snapshot)"
+msgstr "Myndavél (GNOME Snapshot)"
+
 msgid " (the application is\n"
 msgstr " (forritið er\n"
+
+#, fuzzy
+msgid " (UFLinux Files)"
+msgstr "UFLinux Skrár"
+
+#, fuzzy
+msgid " (UFLinux Software)"
+msgstr "UFLinux Hugbúnaður"
 
 msgid " (verbose logging, splash off) and "
 msgstr " (ítarleg skráning, splash off) og "
@@ -798,6 +912,11 @@ msgid " 989,176 B, "
 msgstr " 989.176 B, "
 
 msgid ""
+" A new installation starts with Bluetooth\n"
+"switched off, so a machine in a café is not discoverable until you open\n"
+msgstr ""
+
+msgid ""
 " a release\n"
 "approval. The collector does not measure interactive frame latency, widget "
 "or D-Bus subscription\n"
@@ -812,6 +931,11 @@ msgstr ""
 
 msgid " accepts "
 msgstr " samþykkir "
+
+msgid ""
+" accepts up to thirty\n"
+"seconds, and "
+msgstr ""
 
 msgid " account can run "
 msgstr " reikningur getur keyrt "
@@ -863,6 +987,12 @@ msgstr " eftir að orsök hefur verið leiðrétt."
 msgid " after restoring the UFLinux Files search service."
 msgstr " Eftir að hafa endurheimt UFLinux Files leitarþjónustuna."
 
+msgid " again can finish an interrupted one.\n"
+msgstr ""
+
+msgid " again. The package manager picks up where it stopped."
+msgstr ""
+
 msgid ""
 " against a\n"
 "fake "
@@ -898,6 +1028,10 @@ msgstr ""
 msgid " also open Start. Use "
 msgstr " Opnaðu einnig Start. Nota "
 
+#, fuzzy
+msgid " also opens "
+msgstr " Opnaðu einnig Start. Nota "
+
 msgid ""
 " also starts or stops the listeners — that is\n"
 "what the Settings switch promises — while any other field is adopted without "
@@ -915,6 +1049,12 @@ msgid ""
 msgstr ""
 " Þarf alltaf rót, því þau hreyfa báðar helminga\n"
 "aðalrofans — sjálfgefna keyrslustigið og "
+
+msgid ""
+" always shows the current user,\n"
+"the desktop background and a password field. Network status is read-only "
+"while locked."
+msgstr ""
 
 msgid ""
 " An installed machine draws no menu at all: the firmware's own picture\n"
@@ -983,6 +1123,10 @@ msgstr ""
 msgid " and a fresh "
 msgstr " og ferskt "
 
+#, fuzzy
+msgid " and a short video in "
+msgstr " og eru þýdd í "
+
 msgid ""
 " and accepts\n"
 "power-key press events only, with a bounded, debounced root hook. The hook "
@@ -1030,6 +1174,9 @@ msgstr ""
 "skráð\n"
 "sérstaklega."
 
+msgid " and confirm."
+msgstr ""
+
 msgid ""
 " and drag a window to another\n"
 "desktop. The optional hot corner starts off and can be set to any corner "
@@ -1041,6 +1188,9 @@ msgstr ""
 
 msgid " and enables MTU probing, and it deliberately does\n"
 msgstr " og gerir MTU-könnun mögulega, og það gerir það viljandi\n"
+
+msgid " and enter your current password to set a new one."
+msgstr ""
 
 msgid " and find the result in\n"
 msgstr " og finndu niðurstöðuna í\n"
@@ -1063,6 +1213,10 @@ msgstr ""
 "MSCHAPv2, TTLS/PAP og EAP-TLS, með DHCP, endurtengingu og gleymingu, auk "
 "endurheimtu leiða, varðveislu ótengdra leiða og hafnun vegna ósamræmis milli "
 "þjóns og léns."
+
+#, fuzzy
+msgid " and in its\n"
+msgstr " og eina "
 
 msgid ""
 " and is published beside the\n"
@@ -1090,6 +1244,13 @@ msgid " and keep the computer powered on. If a download fails, choose\n"
 msgstr " og hafðu tölvuna í gangi. Ef niðurhali mistekst, veldu\n"
 
 msgid ""
+" and look at which of CPU, memory, disk or network is\n"
+"actually busy before changing anything. A machine that swaps constantly "
+"usually\n"
+"wants a different "
+msgstr ""
+
+msgid ""
 " and never receive release\n"
 "keys."
 msgstr ""
@@ -1113,6 +1274,15 @@ msgid ""
 msgstr ""
 " og engin staðbundin stefnuskripta. OpenRC-ræsing TLP\n"
 " og udev-krókar beita valinni stefnu."
+
+msgid ""
+" and nowhere else, and each architecture must carry\n"
+"exactly the kernel set that belongs to it. A release that fails that check "
+"is not\n"
+"published, which is why a half-updated mirror is not a state a machine "
+"normally\n"
+"sees."
+msgstr ""
 
 msgid ""
 " and pass both microcode images to the boot\n"
@@ -1152,6 +1322,24 @@ msgstr ""
 "lifandi lotur. Að virkja þjónustuna, ræsa hana og aftengja lotu fara í "
 "gegnum "
 
+#, fuzzy
+msgid " and read "
+msgstr " og eina "
+
+msgid ""
+" and reboot: OpenRC then\n"
+"starts services in order and stops at the one that fails, instead of hiding "
+"it\n"
+"behind three others. Put the line back when you are done."
+msgstr ""
+
+msgid " and reboot."
+msgstr ""
+
+#, fuzzy
+msgid " and regenerates the initramfs."
+msgstr ", og endurskapaðu BOLT-prófílana."
+
 msgid ""
 " and remove the installation\n"
 "media before handing over the computer. The mounted-target CLI accepts "
@@ -1165,6 +1353,10 @@ msgid ""
 msgstr ""
 " og fjarlægja uppsetningarmiðilinn. Næsti\n"
 "aðili sem ræsir tölvuna býr til stjórnandareikninginn."
+
+msgid ""
+" and save to return to Dark Ivy. Unlock still uses the desktop background."
+msgstr ""
 
 msgid ""
 " and search for your language. The wizard changes\n"
@@ -1200,17 +1392,38 @@ msgstr ""
 " og völd tækjatengi en ekki sysfs hýsilins — það er byggingarumhverfi, ekki\n"
 "öryggismörk fyrir óvinveittan uppruna."
 
-msgid " and sign in to a UFLinux account in ReGreet."
+msgid ""
+" and shows its\n"
+"path. To permanently delete their files, turn on "
+msgstr ""
+
+#, fuzzy
+msgid " and sign in to a UFLinux account."
 msgstr " og skráðu þig inn í UFLinux reikning í ReGreet."
+
+msgid ""
+" and sign in with your own\n"
+"account. Everything still works from there: the disk, the network, the\n"
+"package manager."
+msgstr ""
 
 msgid " and the board's "
 msgstr " og stjórnarborðsins "
+
+msgid ""
+" and the compressed memory that sits in front of it\n"
+"belong to the system, not to you. Both are described in\n"
+msgstr ""
 
 msgid " and the profile writes them into the initramfs."
 msgstr " og prófíllinn skrifar þau inn í initramfs."
 
 msgid " and the project’s\n"
 msgstr " og verkefnisins\n"
+
+#, fuzzy
+msgid " and then "
+msgstr " á "
 
 msgid ""
 " and then rerun the command without that flag.\n"
@@ -1232,6 +1445,9 @@ msgstr ""
 
 msgid " and turn on "
 msgstr " og kveiktu á "
+
+msgid " and turn the boot menu on, or run:"
+msgstr ""
 
 msgid " and upgrade transactions retain\n"
 msgstr " og uppfærsluaðgerðir varðveita\n"
@@ -1258,6 +1474,11 @@ msgstr ""
 msgid " and, on x86_64,\n"
 msgstr " og, á x86_64,\n"
 
+msgid ""
+" appear in Start, in taskbar search and in Files'\n"
+"Applications page exactly like packaged ones."
+msgstr ""
+
 msgid " appears beside Network."
 msgstr " birtist við hlið Network."
 
@@ -1283,6 +1504,10 @@ msgstr ""
 msgid " are in the image, "
 msgstr " eru í myndinni, "
 
+#, fuzzy
+msgid " are labelled "
+msgstr ", merki "
+
 msgid ""
 " are on\n"
 "the same list, carried as Zstandard-compressed files. Without them the "
@@ -1291,6 +1516,42 @@ msgstr ""
 " eru á\n"
 "sömu listanum, flutt sem Zstandard-þjappaðir skrár. Án þeirra getur kjarninn "
 "tilkynnt\n"
+
+msgid ""
+" are read as if they were written\n"
+"in the same file, which is how "
+msgstr ""
+
+#, fuzzy
+msgid ""
+" are the ones to\n"
+"include. See "
+msgstr ""
+" í þriggja punkta valmyndinni til að\n"
+"fela þau inn í "
+
+msgid ""
+" are written by the\n"
+"session from your Settings. Edit "
+msgstr ""
+
+msgid ""
+" as a\n"
+"backup host, and each file is named after the release it belongs to. A "
+"release\n"
+"that has been retired redirects to its GitHub tag page, where the notes "
+"explain\n"
+"what replaced it. See "
+msgstr ""
+
+msgid ""
+" as a\n"
+"Flatpak and simply offered alongside the packaged ones. Both routes end at "
+"the same\n"
+"Start menu entry. This page is about the first, harder route, and about the "
+"metadata\n"
+"both need."
+msgstr ""
 
 msgid " as a separate process."
 msgstr " sem sérstakt ferli."
@@ -1309,6 +1570,11 @@ msgstr ""
 "verkefnastikunni og, birt í upprunalegri stærð sinni, sem\n"
 
 msgid ""
+" as two logical volumes in one thin pool, so this is where you\n"
+"can see and grow them. See "
+msgstr ""
+
+msgid ""
 " ask a running broker to open or close its listeners and therefore work\n"
 "without root; with no broker answering they fall back to "
 msgstr ""
@@ -1317,6 +1583,9 @@ msgstr ""
 
 msgid " ask for confirmation first, with "
 msgstr " biðja fyrst um staðfestingu, með "
+
+msgid " asks for the passphrase when it finds one. See\n"
+msgstr ""
 
 msgid ""
 " at\n"
@@ -1381,6 +1650,10 @@ msgstr ""
 " því engin UFLinux-mynd býr til swap\n"
 "skiptingu. Þjónustan býr til skrána einu sinni, merkir hana "
 
+#, fuzzy
+msgid " becomes "
+msgstr " nöfn "
+
 msgid " before checking it."
 msgstr " áður en það er athugað."
 
@@ -1440,6 +1713,11 @@ msgstr ""
 msgid " but disables "
 msgstr " en gerir óvirk "
 
+msgid ""
+" button that updates packaged software.\n"
+"On the command line:"
+msgstr ""
+
 msgid " button."
 msgstr " hnappur."
 
@@ -1484,11 +1762,24 @@ msgstr ""
 "StatusNotifier-tákn frá bakgrunnsforritum standa fyrir aftan eina örvarpi "
 "þannig að þau geti ekki ýtt klukkunni af þröngu spjaldi."
 
+msgid ""
+" can enable or\n"
+"disable a source without editing yours."
+msgstr ""
+
+msgid ""
+" can store a partition as an encrypted device, protected by a\n"
+"passphrase. The drive then appears in Files as "
+msgstr ""
+
 msgid " can undo the most recent supported file operation."
 msgstr " getur afturkallað nýjustu studda skráaaðgerðina."
 
 msgid " cancels and "
 msgstr " hæfir og ⟦1⟧ "
+
+msgid " cannot read an index."
+msgstr ""
 
 msgid ""
 " carefully before confirming. The\n"
@@ -1501,6 +1792,13 @@ msgstr ""
 
 msgid " certify wireless association."
 msgstr " staðfesta þráðlausa tengingu."
+
+msgid ""
+" Check the clock. A clock that is far out makes\n"
+"every certificate look invalid, and a network that has just come up can be "
+"slow to\n"
+"reach a time server. "
+msgstr ""
 
 msgid ""
 " checks for\n"
@@ -1539,6 +1837,11 @@ msgid " clock synchronizer — no "
 msgstr " klukkusamstillingartæki — nei "
 
 msgid ""
+" Close it and open it again; a\n"
+"window's last size and position are remembered per application."
+msgstr ""
+
+msgid ""
 " closes the session and returns to the login screen, where you can sign in "
 "again or\n"
 "choose another account."
@@ -1546,6 +1849,16 @@ msgstr ""
 " lokar setunni og vísar þér aftur á innskráningarskjáinn, þar sem þú getur "
 "skráð\n"
 "þig inn aftur eða valið annan notanda."
+
+msgid ""
+" collects the hardware inventory, kernel, driver and sensor\n"
+"readings into one file you can attach to a report: press "
+msgstr ""
+
+msgid ""
+" collects the same kind of detail as a\n"
+"file you can attach: "
+msgstr ""
 
 msgid ""
 " colour scheme, and the\n"
@@ -1590,6 +1903,11 @@ msgstr ""
 
 msgid " configuration. See\n"
 msgstr " stilling. Sjá\n"
+
+msgid ""
+" confirms — the\n"
+"elevator on a solid-state drive is whatever the kernel chose."
+msgstr ""
 
 msgid ""
 " connection the lock screen\n"
@@ -1642,11 +1960,34 @@ msgid " covering Pi 3, 4 and 5"
 msgstr " því að ná yfir Pi 3, 4 og 5"
 
 msgid ""
+" covers a machine that does not\n"
+"reach the desktop at all."
+msgstr ""
+
+msgid ""
 " covers all three installer entry points. You can\n"
 "also use a preinstalled "
 msgstr ""
 " náð yfir öll þrjú inngangspunkta uppsetningarforritsins. Þú getur\n"
 "einnig notað fyriruppsett "
+
+msgid ""
+" covers everything that is not a file: partitions, formats, health\n"
+"checks and whole-drive images. "
+msgstr ""
+
+msgid ""
+" covers the everyday half of the same\n"
+"subject — mounting a stick, ejecting a card and seeing how much room is left."
+msgstr ""
+
+msgid " covers the pipeline, and\n"
+msgstr ""
+
+msgid ""
+" covers what the server then\n"
+"serves."
+msgstr ""
 
 msgid ""
 " creates the standard folders at login\n"
@@ -1689,6 +2030,13 @@ msgid " device tree."
 msgstr " tækjabók."
 
 msgid ""
+" directory — so two flavours can be installed\n"
+"side by side and you can point the bootloader at either while keeping the "
+"entry that\n"
+"works."
+msgstr ""
+
+msgid ""
 " disables animations when the renderer is software\n"
 "or unknown. Choose "
 msgstr ""
@@ -1697,6 +2045,16 @@ msgstr ""
 
 msgid " disables H.264 entirely. The frame rate is capped by "
 msgstr " gerir H.264 alveg óvirkt. Rammahraðinn er takmarkaður af "
+
+#, fuzzy
+msgid ""
+" documents the graphical path and what the\n"
+"installer writes."
+msgstr " í grafísku eða textauppsetningarforritinu.\n"
+
+#, fuzzy
+msgid " does the same thing from "
+msgstr " gerir það sama:"
 
 msgid " does the same:"
 msgstr " gerir það sama:"
@@ -1765,6 +2123,23 @@ msgid " encoder, which needs the optional\n"
 msgstr " kóðari, sem þarf valfrjálsta\n"
 
 msgid ""
+" ending, and it is your decision whether to\n"
+"look at it:"
+msgstr ""
+
+msgid " entry"
+msgstr ""
+
+msgid ""
+" entry and an AppStream component are installed, with a licence and a\n"
+"homepage that match the recipe."
+msgstr ""
+
+#, fuzzy
+msgid " entry beside it"
+msgstr " birtist við hlið Network."
+
+msgid ""
 " environment of all four projects. Compilation uses temporary keys. Back up "
 "the private key separately and keep it out of source control and off the "
 "nginx server."
@@ -1787,6 +2162,9 @@ msgstr ""
 " viðburður. Aðeins eitt bakkavalmyndarval er\n"
 "opnað í einu, og flugglugginn helst opinn á meðan eitt af valmyndunum hans "
 "er sýnt."
+
+msgid " explains the rest of that screen."
+msgstr ""
 
 msgid ""
 " extracts\n"
@@ -1820,8 +2198,19 @@ msgstr ""
 msgid " feature verifies native renderer takeover; and\n"
 msgstr " eiginleikinn staðfestir yfirtöku innbyggðs renderara; og\n"
 
+msgid " file and read what it says"
+msgstr ""
+
+msgid ""
+" file to a USB stick, which is\n"
+"how you make installation media."
+msgstr ""
+
 msgid " file:"
 msgstr " skrá:"
+
+msgid " file. Leaving them alone is safe: the system keeps using your copy."
+msgstr ""
 
 msgid ""
 " files and matching GSettings schema defaults.\n"
@@ -1846,6 +2235,9 @@ msgstr ""
 " skrár sem það afritar inn, svo fastbúnaður sem drifur sem er byggður inn í\n"
 "kjarnann þarf hefur engar "
 
+msgid " files: choosing "
+msgstr ""
+
 msgid ""
 " filters. Use Up and Down to\n"
 "select a result and see its details, then press Enter to open it. On narrow\n"
@@ -1865,6 +2257,17 @@ msgstr ""
 " fána. Á\n"
 "Ubuntu keyrslum:"
 
+msgid ""
+" FlatPark publishes a\n"
+"short list of its applications rather than the full metadata Flathub does, "
+"so\n"
+"Store can show what an application is called and where it came from, but not "
+"a\n"
+"gallery. Opening the application's own homepage from its page usually "
+"answers the\n"
+"question."
+msgstr ""
+
 msgid " flavour"
 msgstr " bragð"
 
@@ -1877,6 +2280,10 @@ msgid ""
 msgstr ""
 " bragð (nýjasta 7.4 útgáfan, útgáfufrumvarpið meðtaldið, plús RV2 plagna "
 "settið)"
+
+#, fuzzy
+msgid " flavour adds a "
+msgstr " bragð"
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
@@ -1902,11 +2309,37 @@ msgid ""
 msgstr " kjarnamynd bragðsins og initramfs úr þessum tveimur slóðum. Ásamt "
 
 msgid ""
+" folder holds blank documents — text, Markdown, web page, CSV\n"
+"table, JSON, shell script and the three OpenDocument formats — in your own "
+"language.\n"
+"That is what Files offers when you right-click an empty folder and choose a "
+"new\n"
+"document, so the first thing you create is already a file you can open."
+msgstr ""
+
+msgid ""
+" folder, which\n"
+"already holds a few sample tracks so the player has something to show. The\n"
+"samples are yours to delete."
+msgstr ""
+
+msgid ""
+" folders, and Files offers them in its sidebar from the\n"
+"first login. Three of them already hold something: a picture in "
+msgstr ""
+
+msgid ""
 " for\n"
 "live CPU, memory, or process activity, and\n"
 msgstr ""
 " fyrir\n"
 "lifandi örgjörva-, minni- eða ferlavirkni, og\n"
+
+#, fuzzy
+msgid ""
+" for\n"
+"the file manager, "
+msgstr "Skráastjóri"
 
 msgid ""
 " for\n"
@@ -1969,6 +2402,9 @@ msgstr " fyrir samhæfni mynda."
 msgid " for images and archives"
 msgstr " fyrir myndir og skjalasöfn"
 
+msgid " for machine policy,\n"
+msgstr ""
+
 msgid ""
 " for measured\n"
 "numbers."
@@ -2013,6 +2449,14 @@ msgstr " til PowerPC ef hamur er valinn beint. Endurtaktu "
 msgid " for screenshots and "
 msgstr " fyrir skjáskot og "
 
+#, fuzzy
+msgid ""
+" for sign-in and locking, starting the UFLinux desktop\n"
+"directly with no session selector;"
+msgstr ""
+"ReGreet sem móttakari, með adw-gtk3 dökkum þema, hefja UFLinux skjáborð\n"
+" beint án lotuvals;"
+
 msgid ""
 " for SMB, NFS, SFTP, WebDAV\n"
 "or FTP. Manual SMB and NFS mounts ask for your local account password.\n"
@@ -2042,8 +2486,20 @@ msgstr ""
 " fyrir sjálfa\n"
 "dreifinguna. Sjá "
 
+#, fuzzy
+msgid ""
+" for the animation\n"
+"itself."
+msgstr ""
+" fyrir sjálfa\n"
+"dreifinguna. Sjá "
+
 msgid " for the architecture — "
 msgstr " fyrir arkitektúrinn — "
+
+#, fuzzy
+msgid " for the compositor defaults and\n"
+msgstr " fyrir tengingarupplýsingar og\n"
 
 msgid " for the configured coverage."
 msgstr " fyrir stilltu yfirhöfnina."
@@ -2069,6 +2525,21 @@ msgid " for the stages and work-directory rules, and\n"
 msgstr " fyrir stigin og reglurnar um vinnumöppu, og\n"
 
 msgid ""
+" for the Store, and so on. Each script\n"
+"knows what its upstream publishes and how to recognise a real release, "
+"rewrites the\n"
+"version and the checksums it owns, and leaves everything else alone. Run one "
+"with\n"
+msgstr ""
+
+msgid ""
+" for the theme. Copy a file to your own\n"
+"configuration rather than editing the packaged one, or the next update will "
+"leave\n"
+"it behind as an "
+msgstr ""
+
+msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
 "which bounds per-block decompression memory, and XZ-specific BCJ filters are "
 "removed."
@@ -2092,11 +2563,18 @@ msgstr ""
 "þýðir að viðeigandi próf verða að standast aftur — markmið sem mistókust eru "
 "ekki merkt sem valfrjáls til að útgáfa geti komið út."
 
+#, fuzzy
+msgid " for what an update does."
+msgstr " fyrir bakenda- og vélbúnaðarupplýsingar."
+
 msgid " for x86_64 legacy BIOS or\n"
 msgstr " fyrir x86_64 arfleifð BIOS eða\n"
 
 msgid " freeze those repositories."
 msgstr " frysta þessi geymslur."
+
+msgid " from "
+msgstr " frá "
 
 msgid ""
 " from an\n"
@@ -2104,6 +2582,11 @@ msgid ""
 msgstr ""
 " frá\n"
 "gagnvirkri beinni stjórnborði."
+
+msgid ""
+" from Flathub or FlatPark install alongside\n"
+"packaged software. A downloaded "
+msgstr ""
 
 msgid ""
 " from Start. The overview lists the processor,\n"
@@ -2128,6 +2611,13 @@ msgid ""
 msgstr ""
 " úr Start-valmyndinni til að sjá hvað\n"
 "tölvan er að gera akkúrat núna. Meðan "
+
+msgid ""
+" from the Start menu. Pick a drive on the left and Disks shows its\n"
+"partitions, its size and what is stored in them. The menu over a drive and "
+"the\n"
+"menu over a partition between them offer:"
+msgstr ""
 
 msgid " from the taskbar or press "
 msgstr " frá verkefnastikunni eða ýttu "
@@ -2171,6 +2661,15 @@ msgstr ""
 " þess fylgir táknþema þínu."
 
 msgid ""
+" gives the key fingerprint, the\n"
+"layout of the repository and the host the installation images are served "
+"from."
+msgstr ""
+
+msgid " goes to the end. Boot "
+msgstr ""
+
+msgid ""
 " GPT disk images for specific\n"
 "machines and boards. A device image is written straight to the disk, SD card "
 "or eMMC, boots\n"
@@ -2187,14 +2686,35 @@ msgstr ""
 "geymslumiðilinn við fyrstu ræsingu. Það\n"
 "er engin squashfs modloop, engin "
 
+msgid ""
+" group during installation, which\n"
+"is what makes you an administrator."
+msgstr ""
+
 msgid " GRUB is installed as "
 msgstr " GRUB er uppsett sem "
 
 msgid " GRUB's "
 msgstr " GRUBs "
 
+msgid ""
+" handles everything that is not a file: partitions, formats, swap,\n"
+"SMART health, and writing or mounting a saved image of a whole drive. It "
+"talks to\n"
+"the same "
+msgstr ""
+
 msgid " hands the screen to the\n"
 msgstr " gefur skjáinn til\n"
+
+#, fuzzy
+msgid " has an "
+msgstr " hæfir og ⟦1⟧ "
+
+msgid ""
+" has not been migrated, and the migration removes\n"
+"them."
+msgstr ""
 
 msgid ""
 " has Output and Input tabs. Select a device name to change the default.\n"
@@ -2214,6 +2734,10 @@ msgid ""
 msgstr ""
 " hefur aðskilda uppsetningar- og endurræsingarprófanir sem stýra\n"
 "útgáfu."
+
+#, fuzzy
+msgid " helper beside it"
+msgstr " birtist við hlið Network."
 
 msgid ""
 " holds the APKBUILD and the\n"
@@ -2245,6 +2769,22 @@ msgstr ""
 
 msgid " identifying device, method and observation. Then run:"
 msgstr " auðkenningartæki, aðferð og athugun. Keyrðu síðan:"
+
+msgid " If the machine hangs during boot, set\n"
+msgstr ""
+
+msgid " If the trouble began with an update,\n"
+msgstr ""
+
+msgid ""
+" if the upstream name is not what a person would\n"
+"call it."
+msgstr ""
+
+msgid ""
+" if you want to set something the\n"
+"panels do not offer: the session adds its own layers "
+msgstr ""
 
 msgid " image"
 msgstr " mynd"
@@ -2336,11 +2876,26 @@ msgstr " í\n"
 
 msgid ""
 " in\n"
+"its menu often finds the thing on the first try. Beyond that, "
+msgstr ""
+
+msgid ""
+" in\n"
 "Start. Select "
 msgstr " í Start. Veldu "
 
 msgid " in "
 msgstr " í "
+
+msgid ""
+" in a terminal gives the same numbers for the whole machine. To make room,\n"
+"start with "
+msgstr ""
+
+msgid ""
+" in its menu before\n"
+"you unplug it. Mounting your own removable media needs no password."
+msgstr ""
 
 msgid ""
 " in one LVM thin pool.\n"
@@ -2398,6 +2953,10 @@ msgstr " í Stillingar → Orka: veldu "
 
 msgid " in Settings and run "
 msgstr " í Stillingum og keyrðu "
+
+#, fuzzy
+msgid " in that application.\n"
+msgstr " (forritið er\n"
 
 msgid ""
 " in that file when\n"
@@ -2463,6 +3022,9 @@ msgstr ""
 
 msgid " in the MBR, "
 msgstr " í MBR, "
+
+msgid " in the menu and search again."
+msgstr ""
 
 msgid ""
 " in the Nura\n"
@@ -2535,11 +3097,29 @@ msgstr ""
 "staðfestir raunverulegar TLP-skiptingar og hegðun líkamlegra lykla: gera "
 "ekkert og slökkva."
 
+msgid " inside "
+msgstr ""
+
 msgid " installed, turn on "
 msgstr " uppsett, kveiktu á "
 
+msgid ""
+" installs into your own folder with no authentication at all, and hides\n"
+"those applications from other accounts. See\n"
+msgstr ""
+
 msgid " installs three configuration drop-ins."
 msgstr " setur upp þrjá stillingardrop-in."
+
+msgid " instead to watch the same messages during startup."
+msgstr ""
+
+msgid ""
+" instead: a self-contained bundle that carries its own\n"
+"libraries, so the same file runs on any Linux desktop. Two Flatpak "
+"catalogues are\n"
+"configured before you log in for the first time, and "
+msgstr ""
 
 msgid " into "
 msgstr " í "
@@ -2594,6 +3174,11 @@ msgstr ""
 "beint á "
 
 msgid ""
+" is also where you\n"
+"turn the CPU vulnerability workarounds back on; see\n"
+msgstr ""
+
+msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
 "exits after its last window closes — no shell processes poll for status."
 msgstr ""
@@ -2614,6 +3199,24 @@ msgstr ""
 "sleppa öll\n"
 "því annars staðar."
 
+msgid " is cheap."
+msgstr ""
+
+msgid ""
+" is configured before you first start\n"
+"it: HTTPS-Only mode, tracking protection with cryptomining and "
+"fingerprinting\n"
+"blocked, uBlock Origin installed, telemetry and studies off, no sponsored "
+"content\n"
+"on the home page, no account or sync asked for at startup, and no third-"
+"party\n"
+"DNS override — the browser uses the network the machine uses."
+msgstr ""
+
+#, fuzzy
+msgid " is described in "
+msgstr " er staðsett í\n"
+
 msgid " is dropped."
 msgstr " er sleppt."
 
@@ -2633,6 +3236,10 @@ msgid ""
 msgstr ""
 " er aðeins þörf á við smíðitíma. Snúningurinn er 24 ramma\n"
 " í 15 gráðu skrefum, hreyfður af "
+
+#, fuzzy
+msgid " is not used here — "
+msgstr " annars staðar — "
 
 msgid ""
 " is on by\n"
@@ -2664,12 +3271,34 @@ msgid " is set in\n"
 msgstr " er staðsett í\n"
 
 msgid ""
+" is the installer without the window — the same engine the\n"
+"graphical installer drives, and the one to use for a machine you will not "
+"sit at."
+msgstr ""
+
+msgid ""
 " is the normal way in:\n"
 "it turns the service on and off, and every change it makes goes through the\n"
 msgstr ""
 " er venjulegi leiðin inn:\n"
 "hún kveikir á og slökkir á þjónustunni, og hver breyting sem hún gerir fer í "
 "gegnum\n"
+
+#, fuzzy
+msgid ""
+" is the normal way in. It offers the signed UFLinux\n"
+"repository, Alpine's "
+msgstr ""
+"Heildarlistinn yfir geymslur fyrir stöðugleikaaðuppfærslur — undirritaða "
+"UFLinux geymsluna, samsvarandi\n"
+" Alpine "
+
+msgid ""
+" is the normal way to install software on UFLinux, and most\n"
+"programs it offers come from the UFLinux package repository. Some "
+"applications are\n"
+"published as "
+msgstr ""
 
 msgid " is the online storefront for the same catalogue\n"
 msgstr " er netverslunin fyrir sömu pakkaskrá\n"
@@ -2682,6 +3311,14 @@ msgstr ""
 " breytir. Nokkrir algengir gildi er einnig hægt að setja í skeljasyntax í "
 
 msgid ""
+" is the UFLinux way to reach a text\n"
+"session. See "
+msgstr ""
+
+msgid " is the user-facing half of this."
+msgstr ""
+
+msgid ""
 " is what bounds the RAM zram actually consumes: once it is reached, further "
 "writes\n"
 "fail instead of pushing the system deeper into memory pressure. "
@@ -2689,6 +3326,17 @@ msgstr ""
 " er það sem takmarkar það magn af RAM sem zram eyðir í raun: þegar það er "
 "náð mistakast frekari skrif\n"
 " í stað þess að ýta kerfinu dýpra í minnisþrýsting. "
+
+msgid ""
+" is what skips\n"
+"them. See "
+msgstr ""
+
+#, fuzzy
+msgid " is where that is recorded."
+msgstr ""
+"\n"
+"upptalir hvar allt hitt er geymt."
 
 msgid ""
 " ISO, tested in QEMU with legacy BIOS and UEFI.\n"
@@ -2798,14 +3446,31 @@ msgstr ""
 "vefvafransins miðað við\n"
 "byggingarlásinn og setja þau upp undir sömu nöfnum og "
 
+msgid ""
+" lists which\n"
+"file holds which setting, so you can put back the parts you want."
+msgstr ""
+
 msgid " load the required modules first."
 msgstr " hlaða nauðsynlegum einingum fyrst."
 
 msgid " loads "
 msgstr " hleður "
 
+msgid ""
+" locks the screen. Inside a remote session it tells you the screen\n"
+"is not locked instead of locking you out, because that session ends when you "
+"log\n"
+"out of it."
+msgstr ""
+
 msgid " mail"
 msgstr " póstur"
+
+msgid ""
+" makes for you. Two things the driver needs are worth\n"
+"knowing when a machine has the package but no picture: "
+msgstr ""
 
 msgid ""
 " may control\n"
@@ -2823,6 +3488,14 @@ msgstr ""
 
 msgid " media player and "
 msgstr " miðlaspilari og "
+
+msgid " Messages go to "
+msgstr ""
+
+msgid ""
+" mixes\n"
+"their applications into the same list as packaged ones."
+msgstr ""
 
 msgid ""
 " mkinitfs collects firmware by\n"
@@ -2871,6 +3544,11 @@ msgstr ""
 
 msgid " module with "
 msgstr " eining með "
+
+msgid ""
+" Move your desktop\n"
+"configuration away and log in again; the session writes a fresh copy:"
+msgstr ""
 
 msgid " moves focus between panes."
 msgstr " færir athyglina á milli glugga."
@@ -2925,6 +3603,16 @@ msgstr ""
 "það virkar í hvaða viðtaka sem þú ferð yfir í."
 
 msgid ""
+" offers two choices: who Flatpak applications are installed\n"
+"for, and whether the store checks for updates in the background when you log "
+"in and\n"
+"come online. The rest of its behaviour is recorded in\n"
+msgstr ""
+
+msgid " on "
+msgstr " á "
+
+msgid ""
 " on 17 November 2026. It appears on the\n"
 "taskbar Start button and as the "
 msgstr ""
@@ -2950,6 +3638,11 @@ msgid " on all four targets"
 msgstr " á öllum fjórum skotmörkunum"
 
 msgid ""
+" On an NVIDIA machine, start the entry\n"
+"labelled "
+msgstr ""
+
+msgid ""
 " on every architecture and target, including the live image\n"
 "and device images. The reasoning is that this is a single-user desktop, and "
 "speculative-execution\n"
@@ -2970,6 +3663,15 @@ msgstr ""
 
 msgid " on it rather than trusting the shipped "
 msgstr " á því frekar en að treysta því sem fylgir með "
+
+#, fuzzy
+msgid " on its own "
+msgstr " opnar á "
+
+msgid ""
+" on one of those decompresses while it writes, so a downloaded image does\n"
+"not have to be unpacked first."
+msgstr ""
 
 msgid ""
 " on release tags. Release builds use Cargo's default\n"
@@ -3048,6 +3750,13 @@ msgstr ""
 "notanda. Veldu markdiskinn, skoðaðu breytingar á disknum og staðfestu "
 "uppsetninguna. Veldu "
 
+msgid ""
+" on the kernel command line overrides it for\n"
+"one boot. And the queue discipline on a rotating disk is BFQ with low "
+"latency and\n"
+"128 KiB read-ahead, which "
+msgstr ""
+
 msgid " on the live desktop or choose "
 msgstr " á beinni skjáborðinu eða veldu "
 
@@ -3120,12 +3829,23 @@ msgstr ""
 " opnar skel sem nýr notandi þinn. Síðari innskráningar krefjast lykilorðsins."
 
 msgid ""
+" opens an image file as a folder, so you can look inside\n"
+"it without writing anything."
+msgstr ""
+
+msgid " opens an RDP listener, and it is "
+msgstr ""
+
+msgid ""
 " opens first on live ISO\n"
 "boots. Choose "
 msgstr " Opnast fyrst á lifandi ISO stígvélum. Veldu "
 
 msgid " opens hidden and enterprise Wi-Fi setup."
 msgstr " opnar falið og enterprise Wi-Fi uppsetningu."
+
+msgid " opens in the Store for review."
+msgstr ""
 
 msgid " opens on "
 msgstr " opnar á "
@@ -3160,8 +3880,24 @@ msgstr ""
 msgid " opens the selection. "
 msgstr " opnar valið. "
 
+msgid " opens the Settings window, and is useful from a launcher:"
+msgstr ""
+
+msgid ""
+" opens the Start menu from a script, which is how a\n"
+"keybinding outside the compositor can reach it."
+msgstr ""
+
+#, fuzzy
+msgid " opens them and "
+msgstr " opnar á "
+
 msgid " opens when you first start a new "
 msgstr " opnast þegar þú byrjar fyrst á nýju "
+
+#, fuzzy
+msgid " opens your "
+msgstr " opnar á "
 
 msgid " opens your first session. Use your new password on later boots."
 msgstr ""
@@ -3180,9 +3916,6 @@ msgstr ""
 
 msgid " option in\n"
 msgstr " Valkostur í\n"
-
-msgid " option. Pila uses the "
-msgstr " valkostur. Pila notar "
 
 msgid " or\n"
 msgstr " eða\n"
@@ -3215,9 +3948,10 @@ msgstr " eða í "
 msgid " or inspect published APKs in the "
 msgstr " eða skoða birta APK-skrár í "
 
+#, fuzzy
 msgid ""
 " or log out\n"
-"to end the desktop. The next launch opens ReGreet for account selection."
+"to end the desktop. The next launch asks you to sign in again."
 msgstr ""
 " eða skrá þig út\n"
 "til að loka skjáborðinu. Næsta ræsing opnar ReGreet til að velja reikning."
@@ -3352,11 +4086,11 @@ msgstr " pakki er alltaf settur upp."
 msgid " package is what an installed system gets, and it pulls in:"
 msgstr " pakki er það sem uppsett kerfi fær, og hann drægir inn:"
 
+#, fuzzy
 msgid ""
 " package so that selecting the variant\n"
 "also pulls the scheme it extends. GTK and GSettings pick it up from the drop-"
-"ins below,\n"
-"ReGreet from its "
+"ins below. Pila uses the "
 msgstr ""
 " pakki þannig að þegar valið er á afbrigðinu\n"
 "drægist einnig skemað sem það útvíkkar með sér. GTK og GSettings taka það "
@@ -3379,6 +4113,15 @@ msgid ""
 msgstr ""
 " útgáfa pakka og sjálfgefin útgáfa dreifingarinnar. Hækka\n"
 "hinar raskaðu uppruna "
+
+#, fuzzy
+msgid " package, "
+msgstr " pakki. "
+
+msgid ""
+" package, and every index is signed\n"
+"with it. Older UFLinux keys are retired: a system that still carries\n"
+msgstr ""
 
 msgid ""
 " package, and falls back to software OpenH264 and then RemoteFX. The web\n"
@@ -3463,11 +4206,24 @@ msgstr ""
 "lyklahamla. Stillingar sjálfar eru\n"
 "leilanlegar með "
 
+#, fuzzy
+msgid " page, and\n"
+msgstr ", og\n"
+
+msgid ""
+" page, where each drive reports what it holds and how much of it is\n"
+"free. Click a drive to open it; use "
+msgstr ""
+
 msgid " page."
 msgstr " síða."
 
 msgid " panel to find more controls."
 msgstr " spjald til að finna fleiri stýringar."
+
+#, fuzzy
+msgid " password rather than a separate one."
+msgstr " sem sérstakt ferli."
 
 msgid " password:"
 msgstr " lykilorð:"
@@ -3500,11 +4256,11 @@ msgstr ""
 "hlaði niður áður en hún\n"
 "setur eitthvað upp."
 
+#, fuzzy
 msgid ""
 " pins minirootfs hashes, commit archive hashes for the vendored\n"
-"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the\n"
-"Pila and ReGreet), feature choices, and the default source epoch. Downloaded "
-"files are\n"
+"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and\n"
+"Pila), feature choices, and the default source epoch. Downloaded files are\n"
 "re-checked on every reuse."
 msgstr ""
 " Stimplar minirootfs-högg, setur inn safnhögg fyrir innfelldu\n"
@@ -3569,11 +4325,27 @@ msgstr ""
 msgid " prefers the out-of-process "
 msgstr " kýs út fyrir ferlið "
 
+msgid ""
+" prefix. Those are the ones this page lists:\n"
+"they are the command-line face of things you can also do in\n"
+msgstr ""
+
 msgid " prepares a computer for someone else to set up on first boot."
 msgstr " undirbýr tölvu svo annar geti sett hana upp við fyrstu ræsingu."
 
 msgid " printers and\n"
 msgstr " prentarar og\n"
+
+#, fuzzy
+msgid " Printing is off until you turn it on:\n"
+msgstr ""
+", svo ekkert hlustar á neinn gátt fyrr en þú\n"
+"kveikir á henni — sjá "
+
+msgid ""
+" prints the graphics path the compositor settled on. It\n"
+"is the first line to include in a graphics bug report."
+msgstr ""
 
 msgid " process"
 msgstr " ferli"
@@ -3596,6 +4368,14 @@ msgstr ""
 "birtist strax, og GTK og samsetningarvélin teikna biðminni aðeins þegar "
 "glugginn er\n"
 "kortlagður."
+
+msgid ""
+" project of the UFLinux feed, next\n"
+"to the system packages and under the same signing key. Publication checks "
+"that every\n"
+"application the release is supposed to ship is actually present for every\n"
+"architecture, so a release either has an application or does not exist.\n"
+msgstr ""
 
 msgid " prompts"
 msgstr " hvatir"
@@ -3634,11 +4414,23 @@ msgstr ""
 "röð."
 
 msgid ""
+" Re-enter the key with the keyboard layout you think\n"
+"you are using: a wrong layout turns a right key into a wrong one. "
+"Enterprise\n"
+"networks need the identity and method the network expects, in\n"
+msgstr ""
+
+msgid ""
 " reads its request from standard\n"
 "input; "
 msgstr ""
 " les beiðni sína úr staðlaðri\n"
 "inntaki; "
+
+msgid ""
+" recipe plus any downstream patches.\n"
+"A recipe names:"
+msgstr ""
 
 msgid ""
 " records\n"
@@ -3661,6 +4453,10 @@ msgid ""
 msgstr ""
 " Endurnýjar þá sýn við innskráningu þannig að skanni sem tengist síðar "
 "birtist án endurræsingu."
+
+#, fuzzy
+msgid " reinstalls the files of one package."
+msgstr ". Skilðu eftir pláss fyrir uppsettu skrárnar og pakkaþjöppuna."
 
 msgid " release references"
 msgstr " losa tilvísanir"
@@ -3697,6 +4493,11 @@ msgstr ""
 "opna aftur úr Network eftir innskráningu."
 
 msgid ""
+" Rename your desktop configuration and log in\n"
+"again; the session writes a fresh copy:"
+msgstr ""
+
+msgid ""
 " renders the\n"
 "simplified website SVG into the fallback image at its native 220 × 220 size, "
 "keeping the white\n"
@@ -3721,6 +4522,17 @@ msgstr ""
 "báða\n"
 "gagnasöfnin í einu. Nura er aldrei skráð í "
 
+msgid ""
+" report. If the problem is in\n"
+"a log, the lines around the failure from "
+msgstr ""
+
+msgid ""
+" reports that it cannot\n"
+"read an index is a system that has not been given the current package tools. "
+"The\n"
+msgstr ""
+
 msgid " repositories (see "
 msgstr " Skráarsöfn (sjá "
 
@@ -3730,6 +4542,9 @@ msgid ""
 msgstr ""
 " Geymslur eru\n"
 "í virkri stöðu, svo venjuleg Alpine-pakkningar virka eins og venjulega."
+
+msgid " repository, one directory per package under\n"
+msgstr ""
 
 msgid " requests and "
 msgstr " beiðnir og "
@@ -3760,6 +4575,10 @@ msgstr ""
 "fyrirlestri fyrirfram á snúningsdiskum. SSD-diskar halda sjálfgefna "
 "skipulagara sínum."
 
+#, fuzzy
+msgid " run the benchmarks first; "
+msgstr "Keyrðu geymslueftirlitið fyrst:"
+
 msgid ""
 " runlevel after\n"
 "hardware discovery, and "
@@ -3789,11 +4608,42 @@ msgstr " keyrir í "
 msgid " runs on version tags and on manual runs with both "
 msgstr " keyrir á útgáfumerkjum og á handvirku keyrslum með báðum "
 
+#, fuzzy
+msgid " runs the first form with the chooser; "
+msgstr " á beinni skjáborðinu eða veldu "
+
+msgid ""
+" say what the\n"
+"network stack can see. See "
+msgstr ""
+
+msgid ""
+" says the repository publishes the current index format. Alpine's own\n"
+"repositories are listed next to it, under their own trust root, so a package "
+"from\n"
+"Alpine is verified by Alpine's key and a package from UFLinux by UFLinux's:"
+msgstr ""
+
+msgid ""
+" says whether the backend is\n"
+"installed and what it can do."
+msgstr ""
+
+msgid ""
+" says which\n"
+"file holds what."
+msgstr ""
+
 msgid " scanners."
 msgstr " skannurum."
 
 msgid " scans for 30 seconds. Select "
 msgstr " skannar í 30 sekúndur. Veldu "
+
+msgid ""
+" Screen capture needs the recorder\n"
+"package for video. "
+msgstr ""
 
 msgid " secret. Configure\n"
 msgstr " leyndarmál. Stilla\n"
@@ -3855,6 +4705,11 @@ msgstr " raðtengd stjórnborð."
 
 msgid " serves a login page and the wasm client on port "
 msgstr " þjónar innskráningar síðu og wasm-þjóninum á gátt "
+
+msgid ""
+" service that Files uses for automounting, so a drive you\n"
+"format there shows up straight away. See\n"
+msgstr ""
 
 msgid ""
 " session — its own compositor, session bus and autostart —\n"
@@ -3930,6 +4785,31 @@ msgstr ""
 "Þar sem orkumynstur eru í boði velur blaðið Orkusparnað, mælikvarnarinnar\n"
 "velja Jafnvægi og hraðamælirinn velur Afköst."
 
+msgid " shows free space on every drive in its "
+msgstr ""
+
+#, fuzzy
+msgid " shows the setting, and\n"
+msgstr " opnar valið. "
+
+#, fuzzy
+msgid " shows what is installed."
+msgstr " pakki er alltaf settur upp."
+
+#, fuzzy
+msgid " shows what the session can see."
+msgstr " — hvað lotan samanstendur af."
+
+msgid ""
+" shows which accounts are administrators and which are\n"
+"standard. A standard account can do everything except change the system."
+msgstr ""
+
+msgid ""
+" shows which time server the machine\n"
+"uses."
+msgstr ""
+
 msgid ""
 " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\n"
 "are available. The switch in the Wi-Fi tab controls that radio. "
@@ -3951,6 +4831,9 @@ msgstr ""
 " hliðarbíll.\n"
 "Sækja efnin sem nefnd eru í "
 
+msgid " skips the startup animation on one boot, and\n"
+msgstr ""
+
 msgid ""
 " slider steps from 50%\n"
 "to 400% in increments of 25 percentage points and includes the display's\n"
@@ -3968,11 +4851,24 @@ msgstr ""
 " svo sama diskurinn ræsir á vél án ræsingarbreytu, og\n"
 "færsla fyrir "
 
+msgid ""
+" Some machines have a hardware switch or a function key that\n"
+"turns the radio off in the firmware; the panel says so, and no software "
+"setting\n"
+"overrides it. Otherwise "
+msgstr ""
+
 msgid " stack for printing and scanning"
 msgstr " stafla fyrir prentun og skönnun"
 
 msgid " starts\n"
 msgstr " byrjar\n"
+
+#, fuzzy
+msgid ""
+" starts a\n"
+"recording. See "
+msgstr "Byrja upptöku strax"
 
 msgid ""
 " starts a screen recording directly when Screen is the mode selected here.\n"
@@ -3992,6 +4888,9 @@ msgstr ""
 " byrjar uppsetninguna án þess að hlaða skjáborðinu. Veldu\n"
 "svæðissniðin þín, prófaðu lyklaborðið og veldu tímabelti."
 
+msgid " starts the service and then shows what it found. See\n"
+msgstr ""
+
 msgid " step uses the same controls as "
 msgstr " skrefið notar sömu stýriatriði og "
 
@@ -4008,6 +4907,11 @@ msgid ""
 msgstr ""
 " velur enn hugbúnað fyrir initramfs\n"
 "drif, og lifandi rótin inniheldur "
+
+msgid ""
+" stores a partition as an encrypted device\n"
+"and "
+msgstr ""
 
 msgid " subpackages "
 msgstr " undirpakkar "
@@ -4031,6 +4935,15 @@ msgstr ""
 "beiðnir sem eru stærri en 256 KiB eru hafnaðar — þetta er verkefnaviðmót, "
 "ekki almenn \n"
 "API fyrir skipanamiðlun. "
+
+msgid ""
+" suite offered during installation is a Flatpak suite: it\n"
+"installs Steam and Discord from Flathub. On a machine with an NVIDIA card, "
+"the\n"
+"installer puts the driver in place first, so those applications see the "
+"graphics\n"
+"driver they were meant to run against."
+msgstr ""
 
 msgid " supports both BIOS and UEFI."
 msgstr " styður bæði BIOS og UEFI."
@@ -4080,6 +4993,10 @@ msgstr " rofið gerir fjóra hluti í einu: byrjar "
 msgid " tab manages "
 msgstr " flipinn stýrir "
 
+#, fuzzy
+msgid " tab, choose "
+msgstr ", veldu "
+
 msgid ""
 " take\n"
 "precedence over the drop-in and may override the saved boot selection; the "
@@ -4093,6 +5010,17 @@ msgstr ""
 
 msgid " take precedence."
 msgstr " hafa forgang."
+
+msgid " takes "
+msgstr ""
+
+msgid " takes the shot without the flash or the sound. "
+msgstr ""
+
+msgid ""
+" talks to the running session. It changes the same settings\n"
+"the panels do, and it prints what it did."
+msgstr ""
 
 msgid ""
 " tap is a\n"
@@ -4144,6 +5072,12 @@ msgstr ""
 "hýsir Start-valmyndina og "
 
 msgid ""
+" That happens when a packaged\n"
+"copy and a Flatpak copy are both installed. They are separate programs with\n"
+"separate settings. Remove the one you do not use in "
+msgstr ""
+
+msgid ""
 " that signs\n"
 "those packages, and a build resolves one exact release tag ("
 msgstr ""
@@ -4156,6 +5090,11 @@ msgid ""
 msgstr ""
 " Adreno-rekillinn er innbyggður\n"
 "jafnvel, svo "
+
+msgid ""
+" The choice is yours and it is\n"
+"remembered for that application:"
+msgstr ""
 
 msgid ""
 " the HDMI output stayed black — which is what prompted giving the\n"
@@ -4180,6 +5119,11 @@ msgid ""
 msgstr ""
 " kjarninn helst á eigin hagræðingarstigi Kbuild vegna þess að module\n"
 "tenging hans mistókst í styrktu-lestrarprófi við "
+
+msgid ""
+" the newest release, or to ship a\n"
+"fix without waiting for the daily run."
+msgstr ""
 
 msgid ""
 " The page says\n"
@@ -4234,8 +5178,16 @@ msgstr ""
 msgid " theme, which ships as its own\n"
 msgstr " þema, sem kemur út sem sjálfstætt\n"
 
+msgid " then tells you in one line whether the new index verifies.\n"
+msgstr ""
+
 msgid " therefore sets\n"
 msgstr " því setur\n"
+
+msgid ""
+" They cost performance on\n"
+"machines whose threat model does not need them, and the choice is yours:\n"
+msgstr ""
 
 msgid " thresholds rather than percentages — "
 msgstr " þröskuldar fremur en prósentur — "
@@ -4263,6 +5215,13 @@ msgid ""
 " to\n"
 "request another check. In a live session, use "
 msgstr " Í beinni lotu skaltu nota "
+
+msgid ""
+" to\n"
+"require a username and password at local and Moonlight sign-in. Unlocking a "
+"desktop\n"
+"still shows the current user."
+msgstr ""
 
 msgid ""
 " to\n"
@@ -4308,6 +5267,11 @@ msgstr ""
 
 msgid " to advance and "
 msgstr " að halda áfram og "
+
+msgid ""
+" to be passed as a module option, and the GPU firmware comes from the\n"
+"ordinary firmware package rather than from the driver."
+msgstr ""
 
 msgid ""
 " to bookmark it. To keep individual files handy,\n"
@@ -4387,6 +5351,15 @@ msgid " to continue without that suite."
 msgstr " að halda áfram án þessarar safnsins."
 
 msgid ""
+" to create a Standard account or an\n"
+"Administrator. Select another user to reset their password, edit their "
+"display\n"
+"name, change their role or remove their account. Settings asks for "
+"administrator\n"
+"approval when you save protected changes."
+msgstr ""
+
+msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
 "("
 msgstr ""
@@ -4398,6 +5371,11 @@ msgstr " að aftengja bindi eða "
 
 msgid " to edit or select."
 msgstr " að breyta eða velja."
+
+msgid ""
+" to edit your full name or review your account type.\n"
+"Choose "
+msgstr ""
 
 msgid " to enter a path or URI and "
 msgstr " að slá inn slóð eða URI og "
@@ -4461,6 +5439,9 @@ msgstr ""
 " til að setja það upp. Kerfi með \n"
 " óstuddar NVIDIA kort nota sjálfgefna grafíkstöfluna. Síðan listar yfir \n"
 " greind kort og stuðningsstaða þeirra."
+
+msgid " to jump to it."
+msgstr ""
 
 msgid ""
 " to keep the desktop available for five minutes. The same\n"
@@ -4555,6 +5536,13 @@ msgid " to pair a device or receive files."
 msgstr " til að para tæki eða taka við skrám."
 
 msgid ""
+" to preview a wallpaper or select a local\n"
+"PNG, JPEG or WebP picture. When you save with administrator approval, "
+"Settings\n"
+"stores a public copy for local and Moonlight sign-in. Choose "
+msgstr ""
+
+msgid ""
 " to preview Dark and Light with your wallpaper or a solid colour.\n"
 "The managed GTK theme, Pila decorations, and taskbar follow the selected "
 "colour scheme.\n"
@@ -4623,6 +5611,11 @@ msgstr ""
 "diskuppsetningu og keyra "
 
 msgid ""
+" to root does not\n"
+"work and a forgotten password cannot lock you out of administration. Instead:"
+msgstr ""
+
+msgid ""
 " to search\n"
 "the index. Press "
 msgstr ""
@@ -4642,6 +5635,22 @@ msgstr " til að leita í núverandi töflu."
 
 msgid " to see the installed extensions. See\n"
 msgstr " til að sjá uppsettu viðbætin. Sjá\n"
+
+msgid ""
+" to see versions a release no longer offers. A quoted phrase searches\n"
+"for that exact wording; the package name itself is matched exactly. Every "
+"filter and\n"
+"search is kept in the address, so a catalog page can be bookmarked or pasted "
+"to\n"
+"someone else and shows them the same list. A package page gives the download "
+"size and\n"
+"the installed size, the build date, licence and maintainer, its "
+"dependencies, what it\n"
+"provides, and every version indexed so far."
+msgstr ""
+
+msgid " to see what it would change without changing it:"
+msgstr ""
 
 msgid ""
 " to see where\n"
@@ -4702,6 +5711,10 @@ msgstr " til að hefja skjáborðssetuna sem "
 msgid " to take a screenshot or start a recording."
 msgstr " að taka skjámynd eða hefja upptöku."
 
+#, fuzzy
+msgid " to the features list in\n"
+msgstr " og finndu niðurstöðuna í\n"
+
 msgid ""
 " to the path above before upgrading the kernel, or the\n"
 "board will not boot after it."
@@ -4733,6 +5746,12 @@ msgstr ""
 "skjáborðsskipti, yfirlit og skeljasprettiglugga."
 
 msgid ""
+" to use a\n"
+"different account. The network button shows wired status and lets you scan,\n"
+"join or disconnect Wi-Fi. Moonlight has no network or power controls."
+msgstr ""
+
+msgid ""
 " to view the system's repositories and Flatpak\n"
 "remotes or add a source. The store puts its own APK entries in\n"
 msgstr ""
@@ -4742,17 +5761,45 @@ msgstr ""
 msgid " turns the stack on."
 msgstr " kveikir á staflanum."
 
+msgid " turns them on for the next boot. See\n"
+msgstr ""
+
+msgid " twin."
+msgstr ""
+
 msgid " UFLinux boots with them "
 msgstr " UFLinux ræsir með þeim "
 
 msgid " UFLinux sets up."
 msgstr " sem UFLinux setur upp."
 
+msgid ""
+" until you turn it on\n"
+"in Settings. Clients pair with a PIN you read out to them.\n"
+"See "
+msgstr ""
+
+msgid ""
+" until you type that\n"
+"passphrase, and it locks again on unmount or restart. Nothing reads the "
+"contents\n"
+"without the passphrase, which is what makes a lost stick survivable. Keep a\n"
+"copy of the data elsewhere: a forgotten passphrase has no recovery path."
+msgstr ""
+
+msgid " URIs:"
+msgstr ""
+
 msgid " use "
 msgstr " nota "
 
 msgid " user, and no live session."
 msgstr " notandi, og engin lifandi lota."
+
+msgid ""
+" uses that driver and\n"
+"the entries inside "
+msgstr ""
 
 msgid ""
 " using\n"
@@ -4783,6 +5830,9 @@ msgstr " útgáfuforseti"
 
 msgid " wallpaper. See\n"
 msgstr " veggfóður. Sjá\n"
+
+msgid " wants\n"
+msgstr ""
 
 msgid ""
 " was selected for\n"
@@ -4851,6 +5901,9 @@ msgstr ""
 "skilgreini þær fyrir crypto\n"
 " og UDP-göng. Endursköpun endurheimtir háðin, svo bæði mkinitfs og það\n"
 " sem er uppsett "
+
+msgid " will stay missing until it is switched on."
+msgstr ""
 
 msgid ""
 " WireGuard tunnels. Import a client configuration\n"
@@ -5017,8 +6070,17 @@ msgstr ""
 "það strax. Ef lokað er endurstillir það leit, val og staðfestingar en eyðir "
 "ekki skránni."
 
+#, fuzzy
+msgid " writes an "
+msgstr " prentarar og\n"
+
 msgid " you are signed in automatically as "
 msgstr " ert skráður sjálfkrafa sem "
+
+msgid ""
+" your file, so your\n"
+"wording always wins."
+msgstr ""
 
 msgid ""
 "-compressed rather than Zstandard, because that is what this\n"
@@ -5040,6 +6102,18 @@ msgid ""
 msgstr ""
 ",\n"
 "og gerir það mögulegt með lægri forgangi svo að zram fyllist alltaf fyrst."
+
+msgid ""
+",\n"
+"because the package manager runs from memory during the upgrade."
+msgstr ""
+
+msgid ""
+",\n"
+"holding the open GPU kernel modules. Installing the kernel package does not "
+"pull it:\n"
+"the driver version is a separate decision, and it is the one\n"
+msgstr ""
 
 msgid ""
 ",\n"
@@ -5088,6 +6162,11 @@ msgstr ""
 
 msgid ""
 ", a\n"
+"couple of audio tracks in "
+msgstr ""
+
+msgid ""
+", a\n"
 "device problem can never leave a release half published."
 msgstr ""
 ", a\n"
@@ -5123,6 +6202,9 @@ msgstr ""
 "flísun. Verkefnastikin býður upp á aðskilda spjöld fyrir net, Bluetooth, "
 "hljóð og orku."
 
+msgid ", a read and write speed measurement for that partition."
+msgstr ""
+
 msgid ", a resident GTK4 process written for UFLinux"
 msgstr ", íbúandi GTK4-ferli skrifað fyrir UFLinux"
 
@@ -5133,8 +6215,16 @@ msgstr ""
 ", sjálfstætt GRUB-mynd sem innbyggða snemmbúna stilling\n"
 " hennar staðsetur ESP með merkjaskrá og hleður síðan "
 
+msgid ""
+", add them to\n"
+"the line that starts with "
+msgstr ""
+
 msgid ", adds your account to the "
 msgstr ", bætir reikningnum þínum við "
+
+msgid ", an administrator can enable\n"
+msgstr ""
 
 msgid ""
 ", an outside click, or a repeated taskbar click dismisses it. The taskbar "
@@ -5162,9 +6252,20 @@ msgid ", and a "
 msgstr ", og einn "
 
 msgid ""
+", and a machine that needs the unlock before the root\n"
+"filesystem mounts adds "
+msgstr ""
+
+msgid ""
 ", and Banana Pi\n"
 "F3 with "
 msgstr ", og Banana Pi F3 með "
+
+msgid ""
+", and check the mute\n"
+"key: the microphone mute has its own state and its own light on some "
+"keyboards.\n"
+msgstr ""
 
 msgid ""
 ", and default manual runs build x86_64. Version tags\n"
@@ -5172,6 +6273,15 @@ msgid ""
 msgstr ""
 ", og sjálfgefnar handvirkar keyrslur byggja x86_64. Útgáfamerki\n"
 " og handvirkar keyrslur með "
+
+msgid ""
+", and it\n"
+"loads ahead of the NVIDIA driver. Its firmware lives under\n"
+msgstr ""
+
+#, fuzzy
+msgid ", and it defaults to\n"
+msgstr "GTK og GSettings sjálfgefið"
 
 msgid ", and its packaged configuration is\n"
 msgstr ", og pakkaða uppsetningin þess er\n"
@@ -5201,6 +6311,14 @@ msgstr ", og festu uppáhaldsatriði í verkefnastikunni í "
 
 msgid ", and press "
 msgstr ", og ýttu á "
+
+msgid ""
+", and press the key the screen offers to boot.\n"
+"Two are worth knowing: "
+msgstr ""
+
+msgid ", and put the publisher's key in "
+msgstr ""
 
 msgid ", and regenerate the BOLT profiles."
 msgstr ", og endurskapaðu BOLT-prófílana."
@@ -5233,6 +6351,16 @@ msgstr ""
 
 msgid ", and the board vendor's tree for "
 msgstr ", og tré birgja borðsins fyrir "
+
+msgid ", and the display blanks on the timers in\n"
+msgstr ""
+
+msgid ""
+", and the Flathub and FlatPark\n"
+"Flatpak remotes, and shows one page per application even when several "
+"sources\n"
+"offer it."
+msgstr ""
 
 msgid ""
 ", and the image also provides\n"
@@ -5275,6 +6403,11 @@ msgstr ""
 ", og uppruna- og byggingarskrárnar skrá þjöppunar\n"
 "stefnuna og samstillingarstaðfestinguna fyrir uppfærslu."
 
+msgid ""
+", and they are what a script or a keyboard shortcut\n"
+"uses."
+msgstr ""
+
 msgid ", and used a "
 msgstr ", og notaði "
 
@@ -5300,12 +6433,13 @@ msgstr ""
 ", vegna þess að\n"
 "byggingin myndar "
 
+#, fuzzy
 msgid ""
 ", because the package is not in\n"
 "the pinned release's main and community repositories and Alpine's 49 scheme "
 "subpackages would be\n"
-"wasted space. GTK and GSettings pick the theme up from packaged drop-ins, "
-"ReGreet from its\n"
+"wasted space. GTK and GSettings pick the theme up from packaged drop-ins. "
+"Pila uses the "
 msgstr ""
 ", vegna þess að pakkið er ekki í\n"
 "aðal- og samfélagsgeymslum pinned útgáfunnar og undirpakkar 49-skemansins "
@@ -5359,6 +6493,12 @@ msgstr ""
 msgid ", choose "
 msgstr ", veldu "
 
+#, fuzzy
+msgid ""
+", choose a\n"
+"format and save. See "
+msgstr ", veldu myndsniðið og "
+
 msgid ", choose the image format and "
 msgstr ", veldu myndsniðið og "
 
@@ -5391,6 +6531,9 @@ msgstr ""
 "afritað hana í\n"
 "klippiborðið samkvæmt þínum stillingum."
 
+msgid ", each holding an Alpine "
+msgstr ""
+
 msgid ", each with a "
 msgstr ", hvert með einu "
 
@@ -5406,6 +6549,10 @@ msgstr ""
 "Stillingar, uppsetningarforritið og uppsetning við fyrstu ræsingu gera fat "
 "LTO mögulegt. Byggðu uppsetningarforritið\n"
 "sjálfstætt með "
+
+#, fuzzy
+msgid ", enable "
+msgstr ", sem er með PAM-stuðning "
 
 msgid ""
 ", fat LTO,\n"
@@ -5427,6 +6574,9 @@ msgstr ", fyrir Alpine pakka."
 msgid ", for Flatpak apps."
 msgstr ", fyrir Flatpak forrit."
 
+msgid ", for growing or shrinking a partition into free space."
+msgstr ""
+
 msgid ", from the separate "
 msgstr ", úr aðskildu "
 
@@ -5435,6 +6585,9 @@ msgstr ", frá undirrituðu UFLinux geymslu)"
 
 msgid ", GTK4 and libadwaita"
 msgstr ", GTK4 og libadwaita"
+
+msgid ", in your own folder."
+msgstr ""
 
 msgid ""
 ", launched on demand. Screenshots are saved as WebP\n"
@@ -5463,6 +6616,10 @@ msgstr ""
 ", skráðu þig inn með eigin notanda og\n"
 "skoðaðu kerfið þaðan. Á vél sem hefur engan virkan staðbundin skjá, "
 
+#, fuzzy
+msgid ", look at "
+msgstr " rót í "
+
 msgid ""
 ", matching the repository\n"
 "licence."
@@ -5489,8 +6646,22 @@ msgstr ", hreyfðu þig með örvarnalyklunum eða "
 msgid ", no NetworkManager, and no "
 msgstr ", enginn NetworkManager, og enginn "
 
+#, fuzzy
+msgid ", no session picker"
+msgstr "Endurkveðja, adw-gtk3 dökkt, enginn lotuvalkostur"
+
 msgid ", normally under "
 msgstr ", venjulega undir "
+
+msgid ""
+", not a new component; memory compression is\n"
+"documented in "
+msgstr ""
+
+msgid ""
+", on a logical volume of its own, so reinstalling\n"
+"the system does not have to touch them."
+msgstr ""
 
 msgid ", OpenRC service, PAM and D-Bus/polkit data"
 msgstr ", OpenRC-þjónusta, PAM og D-Bus/polkit-gögn"
@@ -5500,6 +6671,9 @@ msgstr ", eða\n"
 
 msgid ", or "
 msgstr ", eða "
+
+msgid ", or a file of your own under\n"
+msgstr ""
 
 msgid ", or another resolver alongside ConnMan."
 msgstr ", eða annar resolver við hlið ConnMan."
@@ -5516,6 +6690,9 @@ msgstr ""
 msgid ", or open the Start menu and choose "
 msgstr ", eða opnaðu Start-valmyndina og veldu "
 
+msgid ", or packaged software with\n"
+msgstr ""
+
 msgid ""
 ", or pair the current tab\n"
 "with the most recently used tab by pressing "
@@ -5525,6 +6702,13 @@ msgstr ""
 
 msgid ", or run "
 msgstr ", eða keyra "
+
+msgid ""
+", or the hub the entry came from. Download sizes are shown for packaged\n"
+"software only: the Flatpak hubs do not publish a size, so a Flatpak offer "
+"shows what\n"
+"it can."
+msgstr ""
 
 msgid ", or:"
 msgstr ", eða:"
@@ -5546,6 +6730,15 @@ msgstr ""
 "Hægt er að óvirkja síðuna algjörlega, skipta yfir í venjulega HTTP eða gefa "
 "henni þitt eigið skírteini\n"
 " í stað sjálfsskrifaðs skírteinisins sem hún býr til við fyrstu notkun."
+
+msgid ""
+", package by package. The dependency list is treated as\n"
+"a description of advertised features: an application that offers per-process "
+"network\n"
+"usage depends on the tool that measures it, because otherwise the feature is "
+"a blank\n"
+"row rather than a program."
+msgstr ""
 
 msgid ""
 ", Pila chooses the monitor that received the keyboard activation;\n"
@@ -5596,6 +6789,10 @@ msgstr ""
 
 msgid ", runs "
 msgstr ", keyrir "
+
+#, fuzzy
+msgid ", select the drive and read its "
+msgstr "Veldu drif í "
 
 msgid ""
 ", select your access point,\n"
@@ -5673,6 +6870,16 @@ msgstr ""
 "tvær bragðtegundir eru settar upp hlið við hlið."
 
 msgid ""
+", so a player or\n"
+"a viewer has something to show before you have copied anything over. They "
+"are yours\n"
+"to delete."
+msgstr ""
+
+msgid ", so a program has to ask for them rather than get them by default;\n"
+msgstr ""
+
+msgid ""
 ", so from a serial console you can log in with your account, stop\n"
 "greetd if needed, and run "
 msgstr ""
@@ -5730,6 +6937,11 @@ msgstr ""
 ", svo það er engin 3D hröðun og skjáborðið keyrir á hugbúnaðarrofni. Áætla "
 "að stjórna borðinu yfir seríutölvu ("
 
+msgid ""
+", so you\n"
+"can start without the driver when it is the thing that broke."
+msgstr ""
+
 msgid ", so you can find a setting by name instead of hunting for it."
 msgstr ""
 ", svo að þú getir fundið stillingu eftir heiti í stað þess að leita að henni."
@@ -5753,16 +6965,46 @@ msgstr ""
 msgid ", the "
 msgstr ", hinn "
 
+msgid ""
+", the drive's own health report: temperature, reallocated\n"
+"sectors, power-on hours and the drive's own verdict. A failing report is "
+"worth\n"
+"acting on while the machine still boots."
+msgstr ""
+
 msgid ", the IronRDP-based server that ships\n"
 msgstr ", þjónninn sem byggir á IronRDP og kemur út\n"
+
+msgid ""
+", the module that lets a data-centre\n"
+"Tesla or Quadro card use the desktop features its firmware locks. It is "
+"inert until\n"
+"you ask for it: put "
+msgstr ""
+
+msgid ", the partitions inside a volume group. UFLinux installs\n"
+msgstr ""
+
+msgid ""
+", the release you are\n"
+"on ("
+msgstr ""
 
 msgid ""
 ", the signed APKv3 repository for UFLinux apps, system packages and kernels."
 msgstr ""
 ", undirritaður APKv3 geymsla fyrir UFLinux forrit, kerfi pakkar og kjarna."
 
+msgid ""
+", the System map, the module certificate and, on\n"
+"board targets, a "
+msgstr ""
+
 msgid ", the tool behind "
 msgstr ", tólið á bak við "
+
+msgid ", the value of "
+msgstr ""
 
 msgid ""
 ", the VideoCore firmware, and the device-tree overlays, all\n"
@@ -5802,6 +7044,9 @@ msgstr ""
 "skyndiminni Cargo og þýðandans gerð aðgengileg öllum, vegna þess að abuild "
 "skilur eftir þau í eigu uid 1000 með ham 640 og hýsilnotandinn sem skráar "
 "skyndiminnisskráar möppu eða endurheimtir hana gæti annars ekki lesið þau."
+
+msgid ", together with the package cache."
+msgstr ""
 
 msgid ""
 ", trained on\n"
@@ -5859,6 +7104,11 @@ msgstr ""
 "nota "
 
 msgid ""
+", where a program has a part that needs different privileges or a\n"
+"different set of libraries than its window does."
+msgstr ""
+
+msgid ""
 ", which\n"
 "does need root. "
 msgstr ""
@@ -5872,11 +7122,39 @@ msgstr ""
 ", sem\n"
 "hinn almenni "
 
+#, fuzzy
+msgid ""
+", which carries the\n"
+"boot files, and "
+msgstr ", sem keyrir hið raunverulega "
+
+msgid ""
+", which carries the module tree. The\n"
+"kernel package depends on the modules package at exactly its own release, so "
+"install\n"
+"the two together and the dependency keeps them together afterwards. The boot "
+"files\n"
+"are named after the flavour — "
+msgstr ""
+
 msgid ", which invokes "
 msgstr ", sem kallar á "
 
+msgid ""
+", which is why\n"
+"Store asks for your password the first time. To install without any "
+"authentication,\n"
+"change "
+msgstr ""
+
+msgid ", which is why the first Flatpak install asks for your password.\n"
+msgstr ""
+
 msgid ", which needs the "
 msgstr ", sem þarf hina "
+
+msgid ", which only recommends the programs above."
+msgstr ""
 
 msgid ""
 ", which only ships in the Arrow\n"
@@ -5931,6 +7209,15 @@ msgstr ""
 ", sem síðan segir svo að vantar skannari sé ekki lesinn sem bilun. Aðskilið\n"
 
 msgid ""
+", which write a saved copy of a\n"
+"whole drive to a device, or save a device to a file."
+msgstr ""
+
+#, fuzzy
+msgid ", whichever scope you choose."
+msgstr " á beinni skjáborðinu eða veldu "
+
+msgid ""
 ", whose firmware reads an uncompressed or gzip\n"
 "initramfs. See "
 msgstr ""
@@ -5958,6 +7245,15 @@ msgstr ""
 msgid ", with\n"
 msgstr ", með\n"
 
+#, fuzzy
+msgid ", with "
+msgstr " með "
+
+msgid ""
+", with a choice of file system and an\n"
+"optional name. Formatting erases what is on it, so check the drive first."
+msgstr ""
+
 msgid ", with its modules in "
 msgstr ", með einingum sínum í "
 
@@ -5971,8 +7267,15 @@ msgstr ""
 msgid ", writing below\n"
 msgstr ", skrifar hér fyrir neðan\n"
 
+msgid "; a source that is switched off in "
+msgstr ""
+
 msgid "; each has its own "
 msgstr "; hvert hefur sitt eigið "
+
+#, fuzzy
+msgid "; for the network,\n"
+msgstr "Leita að netkerfum"
 
 msgid ""
 "; hardware encoding requires a supported GPU and driver. The desktop "
@@ -5993,6 +7296,11 @@ msgid ""
 msgstr ""
 "; þjónustu\n"
 "háðir þættir ákvarða enn röðunina. Setja "
+
+msgid ""
+"; the layout you choose there is the one the greeter\n"
+"uses."
+msgstr ""
 
 msgid ""
 "; the packaged schema override is what keeps the theme, icons, cursor and\n"
@@ -6059,6 +7367,10 @@ msgstr ""
 "möguleikann til að smíða rekill\n"
 "sjálfur."
 
+#, fuzzy
+msgid ": a system whose "
+msgstr "Uppsett kerfi stillir "
+
 msgid ""
 ": Alpine annotations can contain non-SPDX strings or omit\n"
 "boolean operators, and the inventory does not guess how to reinterpret them."
@@ -6093,12 +7405,27 @@ msgstr ""
 "tenginga. Samsetta diskinum er lesið aftur og athugað hvað varðar rúmfræði, "
 "auðkenni, ræsiskrár og þjöppun initramfs áður en þjöppuð er."
 
+msgid ": log out to end it. See "
+msgstr ""
+
+msgid ""
+": most recipes build with Clang and link-time optimisation,\n"
+"and the busiest ones use profile-guided optimisation on the native "
+"architectures,\n"
+"where the training run can be measured rather than emulated."
+msgstr ""
+
 msgid ""
 ": Papirus and\n"
 "GNOME's "
 msgstr ""
 ": Pappýrus og\n"
 "GNOME's "
+
+msgid ""
+": reallocated or\n"
+"pending sectors and a failing verdict mean the drive, not the software.\n"
+msgstr ""
 
 msgid ""
 ": screenshot format and\n"
@@ -6132,6 +7459,13 @@ msgstr ""
 "er ekki í aðal- og samfélagsgagnasöfnum festuútgáfunnar, og undirpakkar 49-"
 "skema\n"
 "Alpine myndu vera sóað pláss. Afbrigðið kemur út sem sitt eigið "
+
+msgid ""
+": the upstream source, pinned to one commit or release, with its\n"
+"checksum. A pin is a commit, not a branch, so a rebuild months later "
+"produces the\n"
+"same binary."
+msgstr ""
 
 msgid ""
 ": those APKs are built, signed and published so device disk images can\n"
@@ -6334,6 +7668,12 @@ msgstr ""
 "Tvö tölustafir um laust rými frá "
 
 msgid ""
+".\n"
+"Those applications land in your own folder and only you can see or update "
+"them."
+msgstr ""
+
+msgid ""
 ". A\n"
 "live image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The "
 "PowerPC\n"
@@ -6347,11 +7687,45 @@ msgstr ""
 "þjappað swap mögulegt. Sjá\n"
 
 msgid ""
+". A drive that appears there but will not mount\n"
+"usually has a file system the machine does not know."
+msgstr ""
+
+msgid ""
+". A package that cannot\n"
+"build on an emulated architecture says so here rather than failing the "
+"release."
+msgstr ""
+
+msgid ""
 ". A regular installation creates the account during\n"
 "installation and goes straight to sign-in on the next boot."
 msgstr ""
 "Venjuleg uppsetning býr til reikninginn við\n"
 "uppsetningu og fer beint í innskráningu við næsta ræsingu."
+
+msgid ""
+". A remote session is not locked by that key, because ending\n"
+"the session is the way to leave it. See\n"
+msgstr ""
+
+msgid ""
+". A software path means the driver was not usable; the graphics driver is "
+"then the thing to look at."
+msgstr ""
+
+msgid ""
+". A UFLinux desktop is\n"
+"configured to open that with UFLinux Software, so the link opens the "
+"application's own\n"
+"page in the Store on your machine, and the install runs there with your "
+"source and\n"
+"scope choices. It is a handoff rather than a download: on a machine without "
+"the\n"
+"Store, or an operating system that is not UFLinux, the link has nothing to "
+"hand the\n"
+"application to and nothing happens."
+msgstr ""
 
 msgid ""
 ". Adding a board is a\n"
@@ -6477,6 +7851,11 @@ msgstr ""
 "hreinbygginga ná yfir óundirritaða\n"
 "APK-stýringu og gagnahleðslur, ekki bætisamstæð ISO-skráa sem eru bæti eins "
 "eða undirritunarstrauma."
+
+msgid ""
+". If that works, the driver is the place to\n"
+"look; "
+msgstr ""
 
 msgid ""
 ". Images also ship an SPDX inventory of what is\n"
@@ -6615,8 +7994,18 @@ msgstr ""
 "vinnsluminni. Live-image prófanir nota 8 GiB af RAM á öllum fjórum "
 "arkitektúr. PowerPC myndin er sjálfgefið Adwaita táknmyndir."
 
+msgid ""
+". Local and Moonlight sign-in then\n"
+"ask for a username and password. "
+msgstr ""
+
 msgid ". Mount the boot filesystem at "
 msgstr ". Fæsta ræsi skráarkerfið á "
+
+msgid ""
+". Move that folder\n"
+"away and log in again for a fresh session;\n"
+msgstr ""
 
 msgid ""
 ". No\n"
@@ -6654,6 +8043,10 @@ msgstr ""
 msgid ". Old repository addresses have no redirects."
 msgstr "Gömlir geymsluaðrir hafa engar endirvísanir."
 
+#, fuzzy
+msgid ". Old repository addresses have no redirects.\n"
+msgstr "Gömlir geymsluaðrir hafa engar endirvísanir."
+
 msgid ". On a serial console, use\n"
 msgstr "Á raðtengdu skjáborði, notaðu\n"
 
@@ -6666,6 +8059,10 @@ msgstr ""
 
 msgid ". On device images, create your account on first boot."
 msgstr ". Á tækjamyndum skaltu búa til reikninginn þinn við fyrstu ræsingu."
+
+#, fuzzy
+msgid ". On the "
+msgstr " á "
 
 msgid ". On the desktop, pick "
 msgstr ". Á skjáborðinu skaltu velja "
@@ -6715,6 +8112,11 @@ msgstr ""
 "tæki."
 
 msgid ""
+". Reallocated or pending sectors mean the drive is\n"
+"failing, not the software."
+msgstr ""
+
+msgid ""
 ". Record immutable commits and actual archive hashes — avoid\n"
 "moving branches and tags as build inputs."
 msgstr ""
@@ -6750,6 +8152,10 @@ msgstr ""
 ". Skerfavinnsla og skyndiminnisskráarverkferðir verða að vera aðskildar "
 "fyrir \n"
 " samhliða byggingar. Skerfi styðja aðeins "
+
+#, fuzzy
+msgid ". Signing in runs "
+msgstr "Innskráning"
 
 msgid ""
 ". Some actions in\n"
@@ -6828,8 +8234,18 @@ msgstr ""
 msgid ". The configuration is generated by\n"
 msgstr "Stillingin er búin til af\n"
 
+msgid ""
+". The desktop itself is not part of the application set: the\n"
+"session needs "
+msgstr ""
+
 msgid ". The everyday commands:"
 msgstr ". Daglegu skipanirnar:"
+
+msgid ""
+". The first list has to be assembled from the enabled sources before it can "
+"be searched."
+msgstr ""
 
 msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, "
@@ -6839,6 +8255,12 @@ msgstr ""
 "Sniðsetjendurnir stilla skráarkerfið UUID einnig á GUID "
 "rótardreifingarinnar, og\n"
 "initramfs Alpine sendir rótina til BusyBox "
+
+#, fuzzy
+msgid ". The four panels are "
+msgstr ""
+".\n"
+"Sjálfgefnu gildin eru "
 
 msgid ""
 ". The full matrix\n"
@@ -7031,11 +8453,25 @@ msgid ". This one switch does four things:"
 msgstr ". Þessi einn rof gerir fjóra hluti:"
 
 msgid ""
+". This page\n"
+"is the reference for where those packages come from and how the machine "
+"trusts\n"
+"them. For the everyday tasks, see\n"
+msgstr ""
+
+msgid ""
 ". UFlinux is already installed.\n"
 "You can complete setup without internet access."
 msgstr ""
 ". UFlinux er þegar uppsett.\n"
 "Þú getur lokið uppsetningunni án nettengingar."
+
+msgid ""
+". UFLinux supplies the translations\n"
+"for its own tools and for the launchers whose upstream ships none, so the "
+"menu\n"
+"reads in one language rather than a mixture."
+msgstr ""
 
 msgid ""
 ". Uncommenting a value\n"
@@ -7048,6 +8484,17 @@ msgstr ""
 
 msgid ". Use "
 msgstr ". Notaðu "
+
+#, fuzzy
+msgid ""
+". What the\n"
+"entries are for is in "
+msgstr "Það sem initramfs ber"
+
+msgid ""
+". Wi-Fi and networking behave the same way from the\n"
+"network panel."
+msgstr ""
 
 msgid ". You can also install from a fresh image."
 msgstr ". Þú getur einnig sett upp frá nýrri mynd."
@@ -7074,6 +8521,10 @@ msgstr ""
 "„Stutt“ hér þýðir að skotmarkið er hluti af venjulegu byggingunni og er ekki "
 "merkt\n"
 "tilraunakennt í útgáfumatrísinu. Það gerir "
+
+#, fuzzy
+msgid "(standard kernel)"
+msgstr "Zstandard-stig 12"
 
 msgid ""
 ")\n"
@@ -7109,6 +8560,11 @@ msgstr ""
 
 msgid ") and type "
 msgstr ") og skrifaðu "
+
+msgid ""
+") and type your own\n"
+"password. Your account was added to the "
+msgstr ""
 
 msgid ") had "
 msgstr ") hafði "
@@ -7155,6 +8611,10 @@ msgstr ""
 "einingar innihalda raunverulegan undirskrifanda í stað þess að menga "
 "kjarnann. Samsvörunarskírteinið kemur með í\n"
 "hverjum kjarna-pakka á "
+
+#, fuzzy
+msgid "), and a "
+msgstr ", og einn "
 
 msgid ""
 "), and caps the writeback backlog\n"
@@ -7357,6 +8817,24 @@ msgstr "942,00 MiB"
 msgid "945.00 MiB"
 msgstr "945,00 MiB"
 
+msgid "a"
+msgstr ""
+
+msgid "A "
+msgstr ""
+
+#, fuzzy
+msgid "A built package is published to the "
+msgstr ""
+"\n"
+"pakki og er virkt í "
+
+msgid "A change to a display undid itself."
+msgstr ""
+
+msgid "A checklist for proposing one"
+msgstr ""
+
 msgid ""
 "a claim that overstates what upstream actually claims — the project is "
 "careful about hedging,\n"
@@ -7367,6 +8845,10 @@ msgstr ""
 "varkár með áhættustýringu,\n"
 "og síða sem segir „studd“ þar sem upstream segir „byggð en aldrei ræst“ er "
 "villa;"
+
+#, fuzzy
+msgid "A command line in the desktop; "
+msgstr "Taka upp skjáborðið"
 
 msgid ""
 "A controlled ConnMan D-Bus fixture for credentials, cancellation, network "
@@ -7390,8 +8872,40 @@ msgstr ""
 "aðgangi、root-réttindum og að minnsta kosti 10 GiB lausu plássi — meira ef "
 "þú heldur nokkrum útgáfum til."
 
+msgid "A drive can say more than one thing about itself:"
+msgstr ""
+
 msgid "A few UFLinux commands are handy on their own:"
 msgstr "Sumar UFLinux skipanir eru gagnlegar í sjálfu sér:"
+
+#, fuzzy
+msgid "A file in "
+msgstr " skrá:"
+
+msgid ""
+"A Flatpak can be installed for everyone on the machine or for you alone. "
+"The\n"
+"choice is "
+msgstr ""
+
+msgid ""
+"A Flatpak from a catalogue that is not the project's own repository is not "
+"built\n"
+"or signed by UFLinux. Store says which catalogue an entry came from."
+msgstr ""
+
+msgid ""
+"A Flatpak is larger, because it brings its own runtimes, and updates on its "
+"own\n"
+"schedule. It is often the only way to get an application that no repository\n"
+"packages."
+msgstr ""
+
+msgid "A FlatPark entry has no description or screenshots."
+msgstr ""
+
+msgid "A flavour is published as two packages: "
+msgstr ""
 
 msgid ""
 "A freshly installed or updated machine normally shows the login screen on "
@@ -7406,6 +8920,16 @@ msgstr ""
 "aftur á grunn skjá, skiptu\n"
 "yfir á textatarmíl með "
 
+msgid "A group of notification banners above the taskbar clock"
+msgstr ""
+
+msgid "A keyboard layout that is wrong at the sign-in screen is set in\n"
+msgstr ""
+
+msgid ""
+"A line in the Store's alias file, so the application is findable by name."
+msgstr ""
+
 msgid "A lock means the suite needs a connection to download."
 msgstr "Lás þýðir að svítan þarf tengingu til niðurhals."
 
@@ -7416,14 +8940,44 @@ msgstr ""
 "Breyting á lockfile\n"
 "krefst nýs vinnumöppu"
 
+msgid "A maintainer bumps by hand to pin something "
+msgstr ""
+
 msgid "a missing step or wrong flag in a procedure;"
 msgstr "vantar skref eða röng fána í verklagi;"
+
+#, fuzzy
+msgid "A name in "
+msgstr " nöfn "
+
+msgid "A network will not join."
+msgstr ""
+
+msgid "A new account starts with the usual "
+msgstr ""
 
 msgid "a new regular user with password-authenticated "
 msgstr "nýr venjulegur notandi með lykilorðsstaðfestingu "
 
 msgid "A notification fades away on its own, but it is not gone. Open the "
 msgstr "Tilkynning dofnar sjálf, en hún er ekki horfin. Opnaðu "
+
+msgid ""
+"A package that installs a binary is not yet an application a person can "
+"find. Four\n"
+"files decide what a user sees:"
+msgstr ""
+
+msgid ""
+"A publication is checked before it goes out: the core packages must be "
+"present for\n"
+"every architecture, the applications UFLinux ships must all be there, the "
+"NVIDIA\n"
+"package must exist on "
+msgstr ""
+
+msgid "A remote session is not locked by "
+msgstr ""
 
 msgid ""
 "A repository that is down, unplugged or behind a captive portal is a fact "
@@ -7470,8 +9024,44 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Lítið kerfi. Pláss fyrir hugmyndir þínar."
 
+msgid "A smaller catalogue maintained by the Flatpak community itself."
+msgstr ""
+
+msgid "A submenu with the entries below. Press "
+msgstr ""
+
+msgid ""
+"A UFLinux desktop arrives with a small set of applications that covers "
+"everyday\n"
+"work, plus the UFLinux tools that run the desktop itself. They are installed "
+"as\n"
+"separate packages, so removing one never pulls the desktop away and adding\n"
+"another never replaces what is already there."
+msgstr ""
+
+msgid ""
+"A UFLinux terminal has the ordinary Alpine and POSIX tools in it, plus one "
+"group\n"
+"of programs that carry the "
+msgstr ""
+
+msgid "A USB stick, memory card or phone shows up in the sidebar of "
+msgstr ""
+
+msgid ""
+"A useful report says: what you expected, what happened instead, the output "
+"of\n"
+msgstr ""
+
 msgid "A Wayland desktop"
 msgstr "Skjáborð Wayland"
+
+msgid "A window is placed badly and stays that way."
+msgstr ""
+
+#, fuzzy
+msgid "A year, unchanged."
+msgstr " stillingarnar eru óbreyttar."
 
 msgid "aarch64"
 msgstr "aarch64"
@@ -7518,6 +9108,12 @@ msgstr ""
 "sérstök\n"
 "stilling í "
 
+msgid "Add a line to "
+msgstr ""
+
+msgid "Add a mail account to start reading and writing your email."
+msgstr ""
+
 msgid ""
 "Add any of these to the kernel command line to disable the splash and keep "
 "normal boot\n"
@@ -7543,11 +9139,23 @@ msgstr ""
 " samsvarandi pörunarbeiðninni í Stillingum. Fyrir Moonlight Qt skipanalínu\n"
 " skaltu velja "
 
+#, fuzzy
+msgid "Add User"
+msgstr "Bæta við "
+
 msgid "Add-ons and themes"
 msgstr "Viðbætur og þemu"
 
 msgid "Adding a printer"
 msgstr "Að bæta prentara við"
+
+#, fuzzy
+msgid "Adding an application"
+msgstr " forritið,"
+
+#, fuzzy
+msgid "Adding another source"
+msgstr "Að uppfæra festa uppruna"
 
 msgid "Additional requirements"
 msgstr "Viðbótarkröfur"
@@ -7561,8 +9169,18 @@ msgstr "Stilla hljóð og orku"
 msgid "Administration goes through a named user with "
 msgstr "Stjórnun fer fram í gegnum nafngreinda notanda með "
 
+#, fuzzy
+msgid "Administrator password."
+msgstr ""
+" án\n"
+"lykilorðs."
+
 msgid "Adopting a fork"
 msgstr "Að taka upp grein"
+
+#, fuzzy
+msgid "Advanced options"
+msgstr "Fleiri valkostir"
 
 msgid "Adwaita"
 msgstr "Adwaita"
@@ -7623,6 +9241,9 @@ msgstr "Eftir að bæði skráarkerfi eru fæst, OpenRC þjónusta "
 msgid "After upgrading, review "
 msgstr "Eftir uppfærslu, farðu yfir "
 
+msgid "Algorithm"
+msgstr ""
+
 msgid "All"
 msgstr "Allt"
 
@@ -7634,6 +9255,12 @@ msgstr "Öll forrit"
 
 msgid "All desktops"
 msgstr "Öll skjáborð"
+
+msgid "All users"
+msgstr ""
+
+msgid "All users or only you"
+msgstr ""
 
 msgid "Alpine"
 msgstr "Alpine"
@@ -7682,6 +9309,39 @@ msgstr "Alt+Up"
 msgid "Amberol"
 msgstr "Amberol"
 
+msgid "An application appears twice in the Start menu."
+msgstr ""
+
+msgid "An application is not in the list at all."
+msgstr ""
+
+msgid "An application reaches a UFLinux desktop by one of two routes. It is "
+msgstr ""
+
+msgid ""
+"An application that no repository packages can still be installed, because "
+"Flathub and\n"
+"FlatPark are configured on every desktop. That route costs the vendor one "
+"upload and\n"
+"no recipe, and the application arrives with its own libraries, which is also "
+"its\n"
+"drawback: it is larger, it updates on its own schedule, and it is not built "
+"or signed\n"
+"by the project. Where an application matters to the desktop itself — the "
+"file manager,\n"
+"the Store, the browser — it is packaged. Where it is a game or a vendor's "
+"own tool,\n"
+"Flatpak is usually the better deal for everyone.\n"
+msgstr ""
+
+msgid ""
+"An application's own settings and cache always go to your home folder, "
+"under\n"
+msgstr ""
+
+msgid "An AppStream "
+msgstr ""
+
 msgid ""
 "An architecture name does not guarantee an ISO can boot every board using "
 "that CPU.\n"
@@ -7725,6 +9385,9 @@ msgstr ""
 msgid "An installation from an earlier release has an "
 msgstr "Uppsetning frá eldri útgáfu hefur "
 
+msgid "an installed Flatpak application's own settings and data"
+msgstr ""
+
 msgid ""
 "An installed machine lists no boot menu. It goes from the firmware straight "
 "to the startup\n"
@@ -7749,6 +9412,14 @@ msgstr "Uppsett kerfi er þróað og samþykkt á "
 
 msgid "An unpacked package gets no triggers and "
 msgstr "Ópakkað pakki fær engar kveikjur og "
+
+msgid ""
+"An update never silently replaces a file you edited. It writes the packaged\n"
+"version beside it with an "
+msgstr ""
+
+msgid "An update stopped halfway."
+msgstr ""
 
 msgid "and every installed musl split package in one transaction"
 msgstr "og hvert uppsett musl-split-pakki í einni færslu"
@@ -7776,6 +9447,12 @@ msgstr ""
 "sem kerfið var byggt úr."
 
 msgid ""
+"Anything you had to patch is a patch with a comment, and a link to the "
+"upstream\n"
+"issue where it was sent."
+msgstr ""
+
+msgid ""
 "Anything you install can notify you. Out of the box you will most often see "
 "them from\n"
 msgstr ""
@@ -7790,8 +9467,25 @@ msgstr "Útlit og þemu"
 msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
 msgstr "Útlitsstillingar með Dark valið og Dark Ivy veggfóðrinu"
 
+#, fuzzy
+msgid "Application"
+msgstr "Forrit"
+
+msgid ""
+"Application names, descriptions and search keywords are translated for the "
+"whole\n"
+"preinstalled set and shown in the display language you chose in\n"
+msgstr ""
+
+#, fuzzy
+msgid "applications"
+msgstr "Forrit"
+
 msgid "Applications"
 msgstr "Forrit"
+
+msgid "Applications and their data live under "
+msgstr ""
 
 msgid "Apply"
 msgstr "Beita"
@@ -7804,6 +9498,9 @@ msgstr "Að beita stillingu sem breytir "
 
 msgid "Apps"
 msgstr "Forrit"
+
+msgid "Apps post notifications as banners in the corner of the screen."
+msgstr ""
 
 msgid "Architecture"
 msgstr "Arkitektúr"
@@ -7820,8 +9517,15 @@ msgstr ""
 msgid "Architectures and boot"
 msgstr "Arkitektúrar og ræsing"
 
+#, fuzzy
+msgid "Archive Manager"
+msgstr "Skráastjóri"
+
 msgid "Area"
 msgstr "Svæði"
+
+msgid "Arithmetic, units and programming modes"
+msgstr ""
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr "Arrow Dragon Q6A og svipað"
@@ -7840,6 +9544,12 @@ msgstr "Listaverk og leyfi"
 
 msgid "Artwork and licenses"
 msgstr "Listaverk og leyfi"
+
+msgid "Ask for a fresh list of networks."
+msgstr ""
+
+msgid "Asking for help"
+msgstr ""
 
 msgid "Aspect"
 msgstr "Þáttur"
@@ -7868,6 +9578,10 @@ msgstr "Hljóð og birtustig"
 
 msgid "Audio controls speak the PulseAudio client protocol to "
 msgstr "Stýringar hljóðs tala PulseAudio-þjónustusamskiptareglurnar við "
+
+#, fuzzy
+msgid "Authentication"
+msgstr "Skjölun"
 
 msgid "Authorized helper, its D-Bus service and polkit rules"
 msgstr "Viðurkennda aðstoðara, D-Bus-þjónustu hans og polkit-reglur"
@@ -7914,6 +9628,19 @@ msgid "BBRv3 as the default congestion control"
 msgstr "BBRv3 sem sjálfgefin umferðarstjórnun"
 
 msgid ""
+"Because a package file is named after its checksum, a new version can never\n"
+"overwrite a file a machine already has, and a partially downloaded package "
+"cannot\n"
+"look like a complete one. Each publication is a directory of its own and "
+"the\n"
+"server switches to it atomically; the current generation and the two before "
+"it\n"
+"stay available, so a machine that is mid-download during a publication "
+"finishes\n"
+"against the copy it started from."
+msgstr ""
+
+msgid ""
 "Before release, review PSS, idle CPU, mapped-frame latency, binary and ISO "
 "size, and physical\n"
 "hardware coverage separately. The x86_64 BIOS job exercises simulated Wi-Fi "
@@ -7946,6 +9673,13 @@ msgstr "Áður en þú breytir dreifingunni"
 msgid "Before your first upgrade"
 msgstr "Áður en þú uppfærir í fyrsta sinn"
 
+msgid "below"
+msgstr ""
+
+#, fuzzy
+msgid "Benchmark"
+msgstr "Keyra viðmiðun"
+
 msgid ""
 "Beside the Start button, application buttons come from the pinned favourites "
 "in\n"
@@ -7967,6 +9701,10 @@ msgstr "BIOS (aðeins PC-myndir)"
 
 msgid "BIOS and UEFI"
 msgstr "BIOS og UEFI"
+
+#, fuzzy
+msgid "BitTorrent Client"
+msgstr " BitTorrent-þjónn"
 
 msgid "Bluetooth"
 msgstr "Bluetooth"
@@ -8022,6 +9760,9 @@ msgstr "Stígvél "
 msgid "Boot an ISO that matches your architecture and firmware. Prebuilt\n"
 msgstr "Ræstu ISO sem passar við arkitektúr og firmware þitt. Fyrirframbyggt\n"
 
+msgid "Boot Console only"
+msgstr ""
+
 msgid "Boot files"
 msgstr "Ræsingarskrár"
 
@@ -8057,11 +9798,33 @@ msgstr "Þjöppun ræsingarmyndar"
 msgid "Booting"
 msgstr "Ræsing"
 
+msgid "Booting and recovery"
+msgstr ""
+
+msgid ""
+"Boots with every kernel message on screen and no animation, so you can read "
+"what happened."
+msgstr ""
+
 msgid "both "
 msgstr "bæði "
 
+msgid ""
+"Both appear in the Start menu once an image file is selected in Files, and "
+"both\n"
+"ask which drive to write to before they touch anything."
+msgstr ""
+
 msgid "Both images ship "
 msgstr "Báðar myndirnar eru sendar með "
+
+msgid ""
+"Both sites are generated from the published repository rather than written "
+"by hand,\n"
+"which is why they agree with the machine: what is in the feed is on the "
+"sites, and\n"
+"what is not in the feed is not."
+msgstr ""
 
 msgid "Both XFS volumes automatically expand to share the card."
 msgstr "Báðir XFS rúmin stækka sjálfkrafa til að deila kortinu."
@@ -8124,6 +9887,9 @@ msgstr "Byggðu og prófaðu allar arkitektúrur"
 msgid "Build device images"
 msgstr "Byggðu tækjamyndir"
 
+msgid "Build the catalogue now"
+msgstr ""
+
 msgid "Build-signed APKs and their public key"
 msgstr "Byggðu undirritaða APK-skrár og opinbera lykilinn þeirra"
 
@@ -8139,6 +9905,9 @@ msgstr "Bygging Pila"
 msgid "Built from"
 msgstr "Byggt úr"
 
+msgid "By default a Flatpak is installed "
+msgstr ""
+
 msgid "byte"
 msgstr "bæti"
 
@@ -8149,6 +9918,23 @@ msgstr ""
 msgid "Byte-identical whole-ISO rebuild"
 msgstr "Endurbýting alls ISO-skrár sem er bæta-í-bæta eins"
 
+#, fuzzy
+msgid "Calculator"
+msgstr "Reiknivél (GNOME)"
+
+#, fuzzy
+msgid "Calendar"
+msgstr "Staðall"
+
+msgid "Camera"
+msgstr ""
+
+msgid "Can I install software the Store does not list?"
+msgstr ""
+
+msgid "Can I see the boot menu again?"
+msgstr ""
+
 msgid "Can I use my own panel configuration?"
 msgstr "Má ég nota mína eigin spjaldstillingu?"
 
@@ -8157,6 +9943,16 @@ msgstr "Hætta við"
 
 msgid "cannot be upgraded with "
 msgstr "ekki er hægt að uppfæra með "
+
+msgid "Capture folder, format and recording settings."
+msgstr ""
+
+#, fuzzy
+msgid "Capturing the screen"
+msgstr "Að læsa á skjánum"
+
+msgid "Catalogue"
+msgstr ""
 
 msgid "CC BY-SA 3.0"
 msgstr "CC BY-SA 3.0"
@@ -8167,8 +9963,21 @@ msgstr "CC0"
 msgid "Celluloid"
 msgstr "Celluloid"
 
+msgid "Certificate Viewer"
+msgstr ""
+
+#, fuzzy
+msgid "Change Password"
+msgstr " lykilorð:"
+
 msgid "Change repositories or roll back on the command line"
 msgstr "Breyttu söfnum eða felltu aftur útgáfu frá skipanalínu"
+
+#, fuzzy
+msgid "Change the display language, region and keyboard layout here."
+msgstr ""
+" til að breyta skjátungumáli,\n"
+"svæðisbundnum sniðum eða lyklaborðsuppsetningu."
 
 msgid "Change the search control and file options in "
 msgstr "Breyta leitarstýringu og skráarvalkostum í "
@@ -8176,14 +9985,31 @@ msgstr "Breyta leitarstýringu og skráarvalkostum í "
 msgid "Changes are written to "
 msgstr "Breytingar eru skrifaðar í "
 
+msgid ""
+"Changing power, network, time, users, printing, Bluetooth or the NVIDIA "
+"driver"
+msgstr ""
+
 msgid "Changing the choice"
 msgstr "Að breyta valinu"
 
 msgid "Changing the theme"
 msgstr "Að breyta þemunni"
 
+#, fuzzy
+msgid "Characters"
+msgstr "Stafir (GNOME)"
+
 msgid "Check again"
 msgstr "Athuga aftur"
+
+msgid ""
+"Check drive health, format a stick, open an encrypted drive and write a disk "
+"image from the UFLinux desktop."
+msgstr ""
+
+msgid "Check for updates"
+msgstr ""
 
 msgid "Check GTK and compositor window buttons against the "
 msgstr "Athugaðu GTK- og compositor-gluggahnappa samkvæmt "
@@ -8250,6 +10076,9 @@ msgstr ""
 "Veldu hvaða stýringar á verkfærastiku á að birta og hvernig sýndarskjáborðum "
 "er stýrt."
 
+msgid "Choose your account and enter your password to sign in."
+msgstr ""
+
 msgid ""
 "Choose your language and keyboard, then install UFlinux or try the desktop."
 msgstr ""
@@ -8258,6 +10087,10 @@ msgstr ""
 
 msgid "Choose your time zone using the map or search for a nearby city."
 msgstr "Veldu tímabeltið þitt með kortinu eða leitaðu að nærliggjandi borg."
+
+#, fuzzy
+msgid "Choosing where an app comes from"
+msgstr "Hvaðan hver auðlind kemur"
 
 msgid "CI and publishing"
 msgstr "CI og útgáfa"
@@ -8271,6 +10104,9 @@ msgstr ""
 
 msgid "Clamp"
 msgstr "Takmarka"
+
+msgid "Clean up network shares left behind by a dead connection."
+msgstr ""
 
 msgid "clear them all at once,"
 msgstr "hreinsaðu þær allar í einu,"
@@ -8352,6 +10188,10 @@ msgstr "Litur"
 # Matched against installed GNOME translation catalogs.
 msgid "Command"
 msgstr "Skipun"
+
+#, fuzzy
+msgid "Command line reference"
+msgstr "Setjari í skipanalínu"
 
 msgid "Command-line installer"
 msgstr "Setjari í skipanalínu"
@@ -8456,6 +10296,9 @@ msgstr "Tengjast þjóni"
 msgid "Connect to Wi-Fi or Bluetooth"
 msgstr "Tengdu við Wi-Fi eða Bluetooth"
 
+msgid "Connected, but nothing loads."
+msgstr ""
+
 msgid "ConnMan"
 msgstr "ConnMan"
 
@@ -8509,6 +10352,9 @@ msgstr ""
 msgid "ConnMan's SNTP client only"
 msgstr "Aðeins SNTP-þjónn ConnMan"
 
+msgid "Console only"
+msgstr ""
+
 msgid "Contents"
 msgstr "Innihald"
 
@@ -8527,6 +10373,10 @@ msgstr "Að leggja sitt af mörkum"
 msgid "Control a running MPRIS-compatible player"
 msgstr "Stýra keyrandi MPRIS-samhæfum spilara"
 
+#, fuzzy
+msgid "Controlling the desktop"
+msgstr "Stýring á staðbundinni ferli"
+
 msgid "Controlling the resident process"
 msgstr "Stýring á staðbundinni ferli"
 
@@ -8540,6 +10390,9 @@ msgstr ""
 "opnaðu framvindumælinn í hausinum til að setja hann í bið, halda áfram eða "
 "hætta við hann."
 
+msgid "Copy symbols and emoji"
+msgstr ""
+
 msgid "Covers the ISOs"
 msgstr "Náð yfir ISO-skrárnar"
 
@@ -8549,8 +10402,15 @@ msgstr "Örgjörvaklasi"
 msgid "CPU vulnerability workarounds"
 msgstr "Lausnir við viðkvæmni í örgjörva"
 
+#, fuzzy
+msgid "CPU vulnerability workarounds are off by default."
+msgstr "Lausnir við viðkvæmni í örgjörva"
+
 msgid "Create Desktop Shortcut"
 msgstr "Búa til skjáborðshraðflutning"
+
+msgid "Create Disk Image"
+msgstr ""
 
 msgid "Create your account"
 msgstr "Búðu til aðganginn þinn"
@@ -8661,6 +10521,14 @@ msgstr ""
 "Dark Ivy eftir Garrett LeSage; Myndirnar Endless Shapes and the Symbolics "
 "eftir Jakub Steiner —\n"
 
+msgid ""
+"Debug\n"
+"mode"
+msgstr ""
+
+msgid "Debug mode"
+msgstr ""
+
 msgid "Decides"
 msgstr "Ákveður"
 
@@ -8682,6 +10550,9 @@ msgid ""
 msgstr ""
 "Sjálfgefnar lyklatengingar á skjáborðinu UFLinux, og hvernig hljóð- og "
 "birtustýringarlyklar eru tengdir."
+
+msgid "Delete home folder"
+msgstr ""
 
 msgid ""
 "Deleting the cache directory costs one round of downloads and loses nothing "
@@ -8759,6 +10630,10 @@ msgstr "Tölvaathugunarmörk tækja"
 
 msgid "Device disk images ("
 msgstr "Diskmyndir tækja ("
+
+#, fuzzy
+msgid "Device firmware versions are listed by "
+msgstr "Tækjamyndir eru ekki skráðar í "
 
 msgid "device image"
 msgstr "tækimynd"
@@ -8852,8 +10727,23 @@ msgstr ""
 msgid "Disk"
 msgstr "Diskur"
 
+#, fuzzy
+msgid "Disk Image Mounter"
+msgstr "Diskulag"
+
+msgid "Disk Image Writer"
+msgstr ""
+
 msgid "Disk layout"
 msgstr "Diskulag"
+
+#, fuzzy
+msgid "Disks"
+msgstr "Diskur"
+
+#, fuzzy
+msgid "Disks and storage"
+msgstr "Drif og netdeilingar"
 
 msgid "dismiss one notification with its close button,"
 msgstr "hafna einni tilkynningu með lokunarhnapp hennar,"
@@ -8863,6 +10753,9 @@ msgstr "Loka valmyndinni"
 
 msgid "Display language"
 msgstr "Tungumál skjás"
+
+msgid "Display language and regional formats."
+msgstr ""
 
 msgid "Display manager"
 msgstr "Skjástjóri"
@@ -8893,6 +10786,9 @@ msgstr ""
 "innan 15 sekúndna og endurheimtir fyrri uppsetningu við tímamörk, tap á "
 "kallanda eða úttakstap\n"
 ". Að slökkva á lokaskjánum er hafnað."
+
+msgid "Display settings with the scale slider"
+msgstr ""
 
 msgid "Displays"
 msgstr "Skjáir"
@@ -8927,6 +10823,10 @@ msgstr ""
 msgid "Document Scanner"
 msgstr "Document Scanner"
 
+#, fuzzy
+msgid "Document Viewer"
+msgstr "Document Scanner"
+
 msgid "Documentation"
 msgstr "Skjölun"
 
@@ -8935,6 +10835,13 @@ msgstr "DOCUMENTATION"
 
 msgid "Documentation contributions"
 msgstr "Framlög til skjölunar"
+
+#, fuzzy
+msgid "Documents"
+msgstr "Skjölun"
+
+msgid "does"
+msgstr ""
 
 msgid "Does UFLinux use systemd?"
 msgstr "Notar UFLinux systemd?"
@@ -8986,6 +10893,18 @@ msgstr "Drif og netdeilingar"
 msgid "Dynamic"
 msgstr "Dýnamískt"
 
+msgid "e"
+msgstr ""
+
+msgid "Each card carries at most one badge, saying "
+msgstr ""
+
+msgid ""
+"Each entry boots the same kernel with a different set of arguments, so "
+"nothing is\n"
+"installed or configured by choosing one:"
+msgstr ""
+
 msgid ""
 "Each panel has a gear that opens its full Settings page. Short lists fit "
 "their\n"
@@ -9015,6 +10934,9 @@ msgstr "Upphafs-ræsingarupplýsingar sem eru sérstakar fyrir þessa borð"
 
 msgid "EC NIST P-384 key and SHA-384"
 msgstr "EC NIST P-384 lykill og SHA-384"
+
+msgid "Edit Profile"
+msgstr ""
 
 msgid "Editing this site"
 msgstr "Að breyta þessari síðu"
@@ -9058,6 +10980,14 @@ msgstr ""
 "staðarnetsins,\n"
 "og að slökkva aftur á prentun lokar pörtunum og stöðvar daemon-ið."
 
+msgid "Encrypted drives"
+msgstr ""
+
+# Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Encryption"
+msgstr "Aðgerð"
+
 msgid "End the process explicitly"
 msgstr "Ljúka ferlinu beinlínis"
 
@@ -9083,6 +11013,9 @@ msgstr ""
 msgid "Enterprise Wi-Fi"
 msgstr "Fyrirtæki Wi-Fi"
 
+msgid "Entry"
+msgstr ""
+
 msgid "Esc"
 msgstr "Esc"
 
@@ -9091,6 +11024,11 @@ msgstr "Escape"
 
 msgid "ESP"
 msgstr "ESP"
+
+msgid ""
+"Every application that comes with UFLinux, what each one is for, and how to "
+"add or remove programs."
+msgstr ""
 
 msgid "Every firmware class boots "
 msgstr "Sérhver firmware-flokkur ræsir "
@@ -9135,6 +11073,12 @@ msgid "Every knob lives in "
 msgstr "Sérhver hnappur býr í "
 
 msgid ""
+"Every one of these is a polkit action owned by the program that offers it, "
+"so a\n"
+"script cannot quietly do any of them without the same check."
+msgstr ""
+
+msgid ""
 "Every size scales with installed RAM and is clamped, so a 1 GiB board and a "
 "64 GiB machine\n"
 "both get something sensible:"
@@ -9146,17 +11090,36 @@ msgstr ""
 msgid "Every target runs the Settings workspace unit tests ("
 msgstr "Hvert skotmark keyrir einingaprófin í Settings-vinnusvæðinu ("
 
+msgid "Every UFLinux system names its repository in a single line:"
+msgstr ""
+
+#, fuzzy
+msgid "Everyday applications"
+msgstr " forritið,"
+
+msgid ""
+"Everything a user changes is in the home folder, and removing the file "
+"resets that\n"
+"one thing to its default."
+msgstr ""
+
 msgid "Everything reachable by mouse is reachable by keyboard, and the\n"
 msgstr "Allt sem náð er með mús er náð með lyklaborði, og\n"
 
 msgid "Everything that has a bootloader of its own uses "
 msgstr "Allt sem hefur sinn eigin ræsir nota "
 
+msgid "Everything the session knows about itself, as text."
+msgstr ""
+
 msgid "exact upstream bytes in the artwork lock"
 msgstr "nákvæm upprunaleg bæti í artwork-lockinu"
 
 msgid "except"
 msgstr "að undanskildu"
+
+msgid "Expected: FlatPark publishes less metadata than Flathub. See "
+msgstr ""
 
 msgid "experimental"
 msgstr "tilraunakennt"
@@ -9181,6 +11144,10 @@ msgstr "Kanna UFLinux hugbúnað"
 
 msgid "Explore UFLinux Web Browser"
 msgstr "Kanna UFLinux vefvafrann"
+
+#, fuzzy
+msgid "Extra files in "
+msgstr "Upplýsingar í "
 
 msgid "F2"
 msgstr "F2"
@@ -9209,6 +11176,10 @@ msgstr ""
 msgid "fetched and unpacked"
 msgstr "sótt og afþjappað"
 
+#, fuzzy
+msgid "File"
+msgstr "Skrár"
+
 msgid "File manager"
 msgstr "Skráastjóri"
 
@@ -9224,11 +11195,30 @@ msgstr "Skrár"
 msgid "Files (UFLinux Files)"
 msgstr "Skrár (UFLinux Skrár)"
 
+msgid "Files can read the format but has not mounted it yet. Click "
+msgstr ""
+
+msgid "Files the packager did not want to overwrite"
+msgstr ""
+
+msgid "Files, Store and reports"
+msgstr ""
+
+msgid "Files' administrator mode"
+msgstr ""
+
 msgid "Filesystem"
 msgstr "Skráarkerfi"
 
 msgid "Filesystem under "
 msgstr "Skráakerfi undir "
+
+#, fuzzy
+msgid ""
+"Filter by repository, Alpine branch, architecture or maintainer, and tick "
+msgstr ""
+" nefnir gagnasafnið\n"
+", skotmörkin sem hver arkitektúr getur notað, og "
 
 msgid "Final signed APKs and "
 msgstr "Lokaðir undirritaðir APK-skrár og "
@@ -9244,6 +11234,13 @@ msgstr "Finna stjórntæki vafrans"
 
 msgid "FIND YOUR WAY"
 msgstr "FINNDU ÞIG"
+
+#, fuzzy
+msgid "Find, install and update applications"
+msgstr "Uppsett forrit"
+
+msgid "Fingerprint"
+msgstr ""
 
 msgid "Finish setup"
 msgstr "Ljúka uppsetningu"
@@ -9278,6 +11275,30 @@ msgstr "lagað"
 msgid "Flathub"
 msgstr "Flathub"
 
+#, fuzzy
+msgid "Flatpak"
+msgstr "FlatPark"
+
+msgid "Flatpak applications installed for all users"
+msgstr ""
+
+msgid "Flatpak applications installed for you alone"
+msgstr ""
+
+msgid ""
+"Flatpak applications share their runtimes, so Store updates all of them in "
+"one\n"
+"transaction — the same "
+msgstr ""
+
+#, fuzzy
+msgid "Flatpak apps"
+msgstr ", fyrir Flatpak forrit."
+
+#, fuzzy
+msgid "Flatpak installs"
+msgstr "Myndrænn uppsetningarforritari"
+
 msgid "FlatPark"
 msgstr "FlatPark"
 
@@ -9298,6 +11319,14 @@ msgstr "Flugútsetning PSS"
 
 msgid "Folder actions"
 msgstr "Móttök fyrir möppur"
+
+#, fuzzy
+msgid "Folders, archives, drives and network shares"
+msgstr "Drif og netdeilingar"
+
+#, fuzzy
+msgid "Fonts"
+msgstr "Letur (GNOME)"
 
 msgid "Footer links"
 msgstr "Tenglar í botninn"
@@ -9325,8 +11354,24 @@ msgstr ""
 "Til að skipta um lykil, endurbyggðu pakkana frá upprunalegu útgáfunni með "
 "nýjum útgáfum. Geymdu gömlu myndirnar án nettengingar til að endurheimta."
 
+msgid "for all users of this computer"
+msgstr ""
+
+msgid ""
+"For an encrypted volume that used to open, check the keyboard layout: the\n"
+"passphrase is typed exactly as it looks."
+msgstr ""
+
+#, fuzzy
+msgid "For anything further, "
+msgstr "enginn samsvarandi rekjari"
+
 msgid "For contributors"
 msgstr "Fyrir framlagsgjafa"
+
+#, fuzzy
+msgid "For packages, see "
+msgstr " undirpakkar "
 
 msgid ""
 "For the details of how the page is wired — the command-line tools it calls, "
@@ -9337,8 +11382,21 @@ msgstr ""
 "kallar í, polkit aðgerðina á bakvið\n"
 "hverja aðgerð og skanna-sýnina sem hún heldur — sjá\n"
 
+#, fuzzy
+msgid "Force a second window."
+msgstr ""
+"\n"
+"endurheimtir brotnað glugga."
+
 msgid "Forget"
 msgstr "Gleyma"
+
+msgid "Format Disk"
+msgstr ""
+
+#, fuzzy
+msgid "Format Partition"
+msgstr "Skipting"
 
 msgid ""
 "Format, folder, clipboard, flash, cursor capture, delay, recording target, "
@@ -9347,6 +11405,17 @@ msgid ""
 msgstr ""
 "Snið, möppa, klippiborð, flash, bendillögn, seinkun, upptökumarkmið, "
 "gæðaforsnilling, hljóðuppspretta og rammahraði eru allir stilltir í\n"
+
+msgid "Formatting a drive or changing partitions"
+msgstr ""
+
+msgid ""
+"Formatting a drive, or anything that changes a partition table, asks for "
+"your\n"
+"password first. The same rules protect the system partition, so a mistake "
+"in\n"
+"Files cannot make the machine unbootable."
+msgstr ""
 
 msgid "Formula"
 msgstr "Formúla"
@@ -9363,11 +11432,18 @@ msgstr "Fragments"
 msgid "Frequently asked questions"
 msgstr "Algengar spurningar"
 
+msgid "From a script, the store answers to "
+msgstr ""
+
 msgid "From a terminal, "
 msgstr "Frá terminali, "
 
 msgid "From a terminal, without the GUI:"
 msgstr "Frá terminali, án viðmóts:"
+
+#, fuzzy
+msgid "From the project"
+msgstr " og verkefnisins\n"
 
 msgid "From your first boot to your own build."
 msgstr "Frá fyrstu ræsingu þinni til þinnar eigin smíðar."
@@ -9388,6 +11464,17 @@ msgid ""
 msgstr ""
 "Full-matrix keyrir athugun á seríulögn og endurræsing. aarch64 og ppc64le "
 "nota XFS. riscv64 notar XFS og athugar UEFI GRUB-valmyndina."
+
+msgid "G"
+msgstr ""
+
+#, fuzzy
+msgid "Games"
+msgstr " nöfn "
+
+#, fuzzy
+msgid "Gaming"
+msgstr "Nafngift"
 
 msgid "Generic ISO"
 msgstr "Almenn ISO"
@@ -9410,6 +11497,22 @@ msgstr ""
 
 msgid "Get the ISO for your machine and its "
 msgstr "Sækja ISO-skrána fyrir tölvuna þína og hennar "
+
+#, fuzzy
+msgid "Getting help"
+msgstr "Sjálfgefin GSettings"
+
+#, fuzzy
+msgid "Getting into the repository"
+msgstr " skrá sem bendir á gagnageymsluna\n"
+
+#, fuzzy
+msgid "Getting more applications"
+msgstr "Stillingar → Sjálfgefnar forritanir"
+
+#, fuzzy
+msgid "Getting software"
+msgstr "Veldu hugbúnað"
 
 msgid ""
 "GitHub schedules eleven independent package jobs for x86_64 and ten for each "
@@ -9464,14 +11567,14 @@ msgstr "GPL-3.0-only"
 msgid "gpu-screen-recorder"
 msgstr "gpu-screen-recorder"
 
+msgid "gpu-unlock"
+msgstr ""
+
 msgid "Graphical installer"
 msgstr "Myndrænn uppsetningarforritari"
 
 msgid "Graphics"
 msgstr "Myndefni"
-
-msgid "Greeter"
-msgstr "Velkomuborð"
 
 msgid "Group"
 msgstr "Hópur"
@@ -9505,17 +11608,18 @@ msgstr "GTK3 og GTK4"
 msgid "GTK3 and GTK4 read XDG "
 msgstr "GTK3 og GTK4 lesa XDG "
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.\n"
+"GTK3, GTK4 and Mako select the architecture's default icon theme.\n"
 "The desktop shell takes its application icons from the configured GTK icon "
 "theme."
 msgstr ""
 "GTK3, GTK4, ReGreet og Mako velja sjálfgefna táknþema arkitektúrsins.\n"
 "Skjáborðshýsilinn tekur forritatákni sín úr stilltu GTK-táknþemanu."
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the packaged theme for the "
-"architecture.\n"
+"GTK3, GTK4 and Mako select the packaged theme for the architecture.\n"
 "Adwaita supplies fallback icons, and personal preferences override defaults. "
 "The pointer uses the\n"
 "Adwaita dark scheme of the "
@@ -9543,6 +11647,9 @@ msgstr ""
 msgid "H.264 is for native clients such as mstsc, FreeRDP and Remmina. "
 msgstr "H.264 er fyrir innbyggða biðla eins og mstsc, FreeRDP og Remmina. "
 
+msgid "Hands over to the firmware's own setup screen. Modern PCs only."
+msgstr ""
+
 msgid "hardinfo2"
 msgstr "hardinfo2"
 
@@ -9568,6 +11675,9 @@ msgstr ""
 "sem\n"
 "er það sem það tæki krefst og það sem heldur brúnum upptöku hreinum við "
 "hvaða upplausn sem er."
+
+msgid "Hardware inventory, live sensors, and an export for support"
+msgstr ""
 
 msgid ""
 "Hardware support, available apps, and installer options vary by image. See\n"
@@ -9601,6 +11711,9 @@ msgstr ""
 "byggingarauðkenni, hash-gildi skjalasafna og skýrslur um endurtekningarhæfni "
 "í natively-forritun áður en undirritað er, og sækir þýðingarafurðir beint "
 "til að forðast auka-uppsetningu og niðurhalið á sameinaða skjalasöfunum."
+
+msgid "Hide user accounts on the sign-in screen"
+msgstr ""
 
 msgid "Historical artifacts"
 msgstr "Söguleg minjagripir"
@@ -9640,6 +11753,14 @@ msgstr ""
 "Færðu músarhnappinn yfir flís til að fá forskoðun á því hvar glugginn "
 "festist."
 
+msgid ""
+"How a program becomes an application on UFLinux — the recipe, the pin, the "
+"metadata that makes it appear, and how it reaches a user's Store."
+msgstr ""
+
+msgid "How do I know a drive is about to fail?"
+msgstr ""
+
 msgid "How do I report a problem?"
 msgstr "Hvernig tilkynni ég vandamál?"
 
@@ -9654,6 +11775,10 @@ msgstr "Hvernig það er frábrugðið venjulegu Alpine"
 msgid "How it is built"
 msgstr "Hvernig það er byggt"
 
+#, fuzzy
+msgid "How it is compiled"
+msgstr "Hvernig það er byggt"
+
 msgid "How it is put together"
 msgstr "Hvernig það er sett saman"
 
@@ -9666,6 +11791,9 @@ msgstr "Hvernig það les allt kerfið"
 msgid "How it works"
 msgstr "Hvernig það virkar"
 
+msgid "How long a copy may be cached"
+msgstr ""
+
 msgid "How much memory do I need?"
 msgstr "Hversu mikið minni þarf ég?"
 
@@ -9674,6 +11802,9 @@ msgstr "Hvernig Software velur uppspretta"
 
 msgid "How solid is this?"
 msgstr "Hversu traust er þetta?"
+
+msgid "How the server answers"
+msgstr ""
 
 msgid "how the swapfile is created"
 msgstr "hvernig swapfile-ið er búið til"
@@ -9694,6 +11825,11 @@ msgid ""
 msgstr ""
 "Hvernig á að taka þátt í UFLinux, allt frá því að tilkynna vandamál með "
 "skjölun til þess að senda pakkabreytingu."
+
+msgid ""
+"How UFLinux handles the root account, passwords, polkit prompts, network "
+"exposure and the choices a desktop makes for privacy."
+msgstr ""
 
 msgid ""
 "How UFLinux images are built locally, the build stages, and what lands in "
@@ -9746,6 +11882,9 @@ msgstr "Tákn"
 msgid "Id"
 msgstr "Auðkenni"
 
+msgid "If a drive stops answering"
+msgstr ""
+
 msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it "
 "unmodified and\n"
@@ -9784,6 +11923,15 @@ msgstr ""
 msgid "If the desktop does not appear"
 msgstr "Ef skrifborðið birtist ekki"
 
+msgid ""
+"If the desktop now starts, the old folder holds the setting that broke it."
+msgstr ""
+
+msgid ""
+"If things are right now, the setting that caused it is in the folder you "
+"moved.\n"
+msgstr ""
+
 msgid "If you are the owner, go straight to the language selection below."
 msgstr "Ef þú ert eigandi, farðu beint í tungumálasöfnunina hér fyrir neðan."
 
@@ -9797,6 +11945,13 @@ msgstr ""
 
 msgid "Image compatibility"
 msgstr "Samhæfni mynda"
+
+#, fuzzy
+msgid "Image Viewer"
+msgstr " myndskoðari og "
+
+msgid "Images are not served from the package repository. They come from\n"
+msgstr ""
 
 msgid "Images are published with Zstandard level 12 compression. See\n"
 msgstr "Myndir eru birtar með Zstandard þjöppun á stigi 12. Sjá\n"
@@ -9825,6 +11980,10 @@ msgstr ""
 msgid "In "
 msgstr "Í "
 
+#, fuzzy
+msgid "In a terminal, prefix the command with "
+msgstr " endastöð, opnuð með "
+
 msgid "In Files, select local files and choose "
 msgstr "Í skrám skaltu velja staðbundnar skrár og velja "
 
@@ -9837,11 +11996,27 @@ msgstr ""
 "frá sýndar\n"
 "lyklaborðinu á læstum skjá, svo Læsa er ekki í boði yfir RDP."
 
+msgid ""
+"In the desktop, an action that needs privilege asks for the same password "
+"through\n"
+"polkit. Nothing runs as root permanently on your behalf: a helper starts, "
+"does the\n"
+"one job, and exits."
+msgstr ""
+
 msgid "In the installer, use the network button or choose "
 msgstr "Í uppsetningarforritinu skaltu nota nethnappinn eða velja "
 
+msgid "In your home folder, under "
+msgstr ""
+
 msgid "Inactivity"
 msgstr "Óvirkni"
+
+msgid ""
+"Include\n"
+"older versions"
+msgstr ""
 
 msgid "Include a PReP boot partition."
 msgstr "Hafa með PReP ræsingardeild."
@@ -9902,6 +12077,10 @@ msgstr "Uppsetning"
 msgid "Installation defaults"
 msgstr "Sjálfgefnar stillingar fyrir uppsetningu"
 
+#, fuzzy
+msgid "Installation images"
+msgstr "Uppsetning"
+
 msgid "installed"
 msgstr "uppsett"
 
@@ -9930,8 +12109,29 @@ msgstr "Uppsett RAM"
 msgid "Installed XFS roots have "
 msgstr "Uppsett XFS-rótir hafa "
 
+#, fuzzy
+msgid "Installing"
+msgstr "Setja inn"
+
+msgid "Installing a package that is not signed by a key you trust"
+msgstr ""
+
+msgid ""
+"Installing a server package, of course. There is no firewall enabled by "
+"default,\n"
+"because there is nothing behind it to protect; if you install a listening "
+"service,\n"
+"add the filtering you want with it."
+msgstr ""
+
 msgid "Installing and updating software"
 msgstr "Að setja upp og uppfæra hugbúnað"
+
+msgid "Installing for everyone or just for you"
+msgstr ""
+
+msgid "Installing or removing an application from an official source"
+msgstr ""
 
 msgid ""
 "Installs the custom packages through apk, tests a headless desktop and "
@@ -9958,6 +12158,10 @@ msgstr "Er Bluetooth stutt?"
 
 msgid "Is GNOME or KDE required?"
 msgstr "Er GNOME eða KDE nauðsynlegt?"
+
+#, fuzzy
+msgid "Is there a firewall?"
+msgstr "Er VPN til staðar?"
 
 msgid "Is there a VPN?"
 msgstr "Er VPN til staðar?"
@@ -9999,8 +12203,22 @@ msgstr ""
 msgid "issue tracker of the documentation repo"
 msgstr "vandamálaskrá skjölunargeymslunnar"
 
+msgid "It builds and runs on all four architectures, or explains why not."
+msgstr ""
+
 msgid "It is disabled by default."
 msgstr "Það er óvirkt sjálfgefið."
+
+msgid ""
+"It may only exist as a Flatpak, or as a package Store hides because it is a "
+"system tool. Turn on "
+msgstr ""
+
+msgid ""
+"It takes the target disk, the account to create, a hostname and any number "
+"of\n"
+"optional suites, and it refuses to touch a disk you have not named.\n"
+msgstr ""
 
 msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
 msgstr "Það notar XFS, sjálfgefið fyrir ISO-uppsetningar á x86_64 og aarch64."
@@ -10037,11 +12255,20 @@ msgstr ""
 "framhjá auðkenningu eða CA- og server\n"
 "staðfestingu. Haltu D-Bus-reglum pakkans: hópur "
 
+msgid "Its runtime dependencies are the tools its features actually use."
+msgstr ""
+
 msgid "iwd"
 msgstr "iwd"
 
 msgid "Keep the Alpine branch on a currently supported release with "
 msgstr "Haltu Alpine-áganum á nú studdri útgáfu með "
+
+msgid "Keeping Flatpaks up to date"
+msgstr ""
+
+msgid "Keeping it current"
+msgstr ""
 
 msgid ""
 "Keeping the Alpine base current, upgrading pinned inputs, signing keys and "
@@ -10050,14 +12277,27 @@ msgstr ""
 "Að halda Alpine-grunninum núverandi, uppfæra fest inntök, skrifa undir lykla "
 "og lykilrota."
 
+msgid "Keeping the machine honest"
+msgstr ""
+
 msgid "Kernel"
 msgstr "Kjarni"
 
 msgid "Kernel and system tuning"
 msgstr "Kjarna- og kerfisstillingar"
 
+#, fuzzy
+msgid "Kernel arguments it adds"
+msgstr "Kjarnar eru innbyggðir\n"
+
 msgid "kernel is not one of these origins."
 msgstr "kjarninn er ekki einn af þessum upprunum."
+
+msgid ""
+"Kernel modules are signed by a UFLinux key, so a module that did not come "
+"from a\n"
+"UFLinux package is not loaded without a policy change. See\n"
+msgstr ""
 
 msgid "Kernel names are UFLinux "
 msgstr "Nöfn kjarna eru UFLinux "
@@ -10086,6 +12326,10 @@ msgstr "Lyklar"
 msgid "Language & Region"
 msgstr "Tungumál og svæði"
 
+#, fuzzy
+msgid "Language & Region settings with the display language selected"
+msgstr "UFlinux Uppsetning sem sýnir valkostinn fyrir skjátungumál"
+
 msgid "Language, keyboard and time"
 msgstr "Tungumál, lyklaborð og tími"
 
@@ -10107,6 +12351,9 @@ msgstr "nýjasta stöðuga útgáfa kernel.org, stöðug almenn stilling Alpine"
 
 msgid "Layer"
 msgstr "Lag"
+
+msgid "Layout, rotation and scale of each display."
+msgstr ""
 
 msgid "Leaf logo"
 msgstr "Leaf-merki"
@@ -10148,6 +12395,12 @@ msgstr ""
 "Lifandi ræsing, uppsetning og endurræsing eftir uppsetningu í hverri stilltu "
 "keyrslu. BIOS æfir einnig Wi-Fi í gegnum hwsim."
 
+#, fuzzy
+msgid "Live CPU, memory, disk, network and process activity"
+msgstr ""
+"Fylgstu með virkni CPU, minnis, disks, nets og ferla í beinni í Mission "
+"Center."
+
 msgid "live image"
 msgstr "live mynd"
 
@@ -10169,6 +12422,10 @@ msgstr "Lifandi raðtengingarskilríki"
 msgid "Live session credentials"
 msgstr "Lifandi lotuskilríki"
 
+#, fuzzy
+msgid "Local audio"
+msgstr "Staðsetning"
+
 msgid "locale implementation notes"
 msgstr "Athugasemdir um útfærslu locale"
 
@@ -10180,6 +12437,10 @@ msgstr "Læsa"
 
 msgid "Lock the screen"
 msgstr "Læsa skjáinn"
+
+#, fuzzy
+msgid "Locked"
+msgstr "Læsa"
 
 msgid "locked root"
 msgstr "læst root"
@@ -10196,11 +12457,21 @@ msgstr "Biðja um staðfestingu við að skrá sig út, endurræsa og slökkva �
 msgid "Logging in and locking"
 msgstr "Innskráning og læsing"
 
+msgid "Logical Volumes"
+msgstr ""
+
 msgid "login screen"
 msgstr "innskráningarskjár"
 
+#, fuzzy
+msgid "Look at the drive in "
+msgstr "Veldu drif í "
+
 msgid "Loupe"
 msgstr "Loupe"
+
+msgid "Low space"
+msgstr ""
 
 msgid "LVM"
 msgstr "LVM"
@@ -10213,6 +12484,10 @@ msgstr "m"
 
 msgid "Machines and boards"
 msgstr "Vélar og borð"
+
+#, fuzzy
+msgid "Mail, with a "
+msgstr ", hvert með einu "
 
 msgid "Main navigation"
 msgstr "Aðalnavigering"
@@ -10243,6 +12518,9 @@ msgstr ""
 msgid "Make default"
 msgstr "Gera að sjálfgefnu"
 
+msgid "Making it look right"
+msgstr ""
+
 msgid "Mako"
 msgstr "Mako"
 
@@ -10257,6 +12535,13 @@ msgstr "Stjórna → Stillingar"
 
 msgid "Manage → Repositories"
 msgstr "Stjórna → Geymslur"
+
+msgid "Manage → Sign-in background"
+msgstr ""
+
+#, fuzzy
+msgid "Manage → Sign-in screen"
+msgstr "Stjórna → Stillingar"
 
 msgid "Manage → Updates"
 msgstr "Stjórna → Uppfærslur"
@@ -10326,6 +12611,14 @@ msgstr ""
 "án þess að keyra allt\n"
 "viðmótið sem kerfisstjóri."
 
+msgid ""
+"Mission Center lists CPU, memory and disk activity and lets you end a "
+"process."
+msgstr ""
+
+msgid "Mission Center showing CPU graphs with process and memory details"
+msgstr ""
+
 msgid "Models"
 msgstr "Líkön"
 
@@ -10363,12 +12656,19 @@ msgstr "Flestir skrifborðstölvur vilja "
 msgid "Motion"
 msgstr "Hreyfing"
 
+#, fuzzy
+msgid "Mount"
+msgstr "Festu við "
+
 msgid "Mount at "
 msgstr "Festu við "
 
 msgid ""
 "Mount two distinct, writable, empty XFS thin volumes from the same pool at\n"
 msgstr "Festa tvö ólík, ritanleg, tóm XFS þunn rúm úr sama púlni á\n"
+
+msgid "Mounting your own USB stick or card"
+msgstr ""
 
 msgid "Move the window to an adjacent display"
 msgstr "Færðu gluggann yfir á aðliggjandi skjá"
@@ -10382,12 +12682,25 @@ msgstr "Að flytja frá labwc yfir í Pila"
 msgid "Multiple monitors"
 msgstr "Margir skjáir"
 
+msgid "Music"
+msgstr ""
+
+msgid "Music Player"
+msgstr ""
+
 # Matched against installed GNOME translation catalogs.
 msgid "Mute"
 msgstr "Þagga niður"
 
+#, fuzzy
+msgid "My Account"
+msgstr " reikningur;"
+
 msgid "n"
 msgstr "n"
+
+msgid "Names in your language"
+msgstr ""
 
 msgid "Naming"
 msgstr "Nafngift"
@@ -10445,6 +12758,9 @@ msgstr ""
 "Farðu í möppur, notaðu flipa og skiptaðu skoðunum, og tengdu drif og "
 "netdeilingar í UFLinux Files."
 
+msgid "needs a reboot afterwards"
+msgstr ""
+
 msgid "Neither. The session is Pila, the "
 msgstr "Hvorki. Settið er Pila, the "
 
@@ -10455,6 +12771,9 @@ msgid "Network setup with example Wi-Fi and the option to continue offline"
 msgstr ""
 "Netkerfisuppsetning með dæmi um Wi-Fi og valkostur um að halda áfram án "
 "nettengingar"
+
+msgid "Network, Bluetooth, sound, power, displays, users and the desktop"
+msgstr ""
 
 msgid "Networking"
 msgstr "Netkerfi"
@@ -10497,11 +12816,22 @@ msgstr "Ný raðan"
 msgid "New Shortcut…"
 msgstr "Ný flýtileið…"
 
+#, fuzzy
+msgid "NIST P-384, SHA-384"
+msgstr "EC NIST P-384 lykill og SHA-384"
+
 msgid "No artificial delay is added to a normal boot either way."
 msgstr "Engin gerviseinkun er bætt við venjulega ræsingu hvort sem er."
 
 msgid "no automatic filesystem snapshots"
 msgstr "engar sjálfvirkar skráarkerfissnímyndir"
+
+msgid ""
+"No firewall is enabled, because the desktop installs no listening services "
+"for one to\n"
+"protect. What that means for a machine on a shared network, and what changes "
+"it, is in\n"
+msgstr ""
 
 msgid "No global "
 msgstr "Engin alhliða "
@@ -10518,6 +12848,14 @@ msgstr "Engin tungumál fundust."
 
 msgid "no matching driver"
 msgstr "enginn samsvarandi rekjari"
+
+msgid ""
+"No sound usually means the wrong output is selected, not that audio is "
+"broken. Open\n"
+msgstr ""
+
+msgid "No tool on this machine can read that format."
+msgstr ""
 
 msgid ""
 "No. It is OpenRC, as Alpine is. Boot services run in parallel where "
@@ -10538,6 +12876,9 @@ msgstr ""
 msgid "Non-native architectures need QEMU user emulation and "
 msgstr "Ófrumbyggjararkitektúrar þurfa QEMU-notendaeftirlíkingu og "
 
+msgid "None"
+msgstr ""
+
 msgid ""
 "None of this is a fork of Alpine. UFLinux builds a set of custom packages on "
 "top of a\n"
@@ -10553,6 +12894,9 @@ msgstr "ekkert, GRUB BIOS ræsingardeild"
 msgid "not"
 msgstr "ekki"
 
+msgid "Not mounted"
+msgstr ""
+
 msgid "Not supported. UEFI images boot with Secure Boot "
 msgstr "Stutt ekki. UEFI myndir ræsa með Secure Boot "
 
@@ -10564,6 +12908,15 @@ msgstr "Athugasemdir"
 
 msgid "Notes for Pi users"
 msgstr "Athugasemdir fyrir Pi-notendur"
+
+msgid "Nothing after the firmware logo."
+msgstr ""
+
+msgid "Nothing happens when I press Print Screen."
+msgstr ""
+
+msgid "Nothing in your own session; the first system change asks."
+msgstr ""
 
 msgid ""
 "Nothing is read from a board table. The service looks at the machine it is "
@@ -10585,6 +12938,12 @@ msgstr ""
 " eru geymdar eins og þær bárust, og skyndiminnin eru endurbyggð úr þeim\n"
 " án nettengingar ef þú biður um."
 
+#, fuzzy
+msgid "Nothing."
+msgstr ""
+"Gerðu\n"
+"ekkert"
+
 msgid "notification centre"
 msgstr "tilkynningamiðstöð"
 
@@ -10599,6 +12958,9 @@ msgstr "Nura, postmarketOS dreifingin, er nú notuð "
 
 msgid "NVIDIA Graphics"
 msgstr "NVIDIA Myndefni"
+
+msgid "NVIDIA machines and gpu-unlock"
+msgstr ""
 
 msgid "NVIDIA-enabled x86_64 installations"
 msgstr "NVIDIA-virkar x86_64 uppsetningar"
@@ -10635,6 +12997,10 @@ msgstr ""
 
 msgid "On a "
 msgstr "Á einni "
+
+#, fuzzy
+msgid "On a machine that runs the NVIDIA driver, "
+msgstr "), og að setja upp eða fjarlægja NVIDIA drifinn ("
 
 msgid "On an Ubuntu 26.04 build host, install "
 msgstr "Á Ubuntu 26.04-byggingarhýsi, settu upp "
@@ -10685,6 +13051,10 @@ msgstr ""
 "Á kerfum með nothæfan skjá setur Plymouth UFLinux snúningstákinn og \n"
 " lógóið fyrir neðan vélbúnaðarlógóið þegar ACPI "
 
+#, fuzzy
+msgid "On the "
+msgstr "Opnaðu "
+
 msgid "On the live image, the desktop logs in automatically as "
 msgstr "Á lifandi myndinni skráir skjáborðið sig inn sjálfkrafa sem "
 
@@ -10730,8 +13100,18 @@ msgstr ""
 msgid "One disk, both firmware classes"
 msgstr "Einn diskur, báðar firmware-flokkar"
 
+msgid "One line, two publishers"
+msgstr ""
+
+msgid "One package, addressed by its own checksum."
+msgstr ""
+
 msgid "One sidecar per image"
 msgstr "Eitt sidecar fyrir hvert mynd"
+
+#, fuzzy
+msgid "One source did not answer."
+msgstr "Þegar geymsla svarar ekki"
 
 msgid "only"
 msgstr "aðeins"
@@ -10753,6 +13133,9 @@ msgstr ""
 "zswap ræsist samt\n"
 "með þjappaðri swap og einn "
 
+msgid "Only me"
+msgstr ""
+
 msgid ""
 "Only one screen can control setup at a time. To switch screens, return to\n"
 msgstr ""
@@ -10765,12 +13148,19 @@ msgstr "Aðeins PowerPC notar almenna kjarna Alpíns."
 msgid "Open "
 msgstr "Opna "
 
+#, fuzzy
+msgid "Open a "
+msgstr "Opna "
+
 msgid ""
 "Open a destination folder and a source folder in two tabs. Right-click the\n"
 "second tab and choose "
 msgstr ""
 "Opnaðu áfangamöppu og upprunamöppu í tveimur flipum. Hægrismelltu á\n"
 "annan flipann og veldu "
+
+msgid "Open a folder in Files, or a new tab in a running window."
+msgstr ""
 
 msgid ""
 "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, "
@@ -10809,8 +13199,15 @@ msgstr "Opna skanneið skjala"
 msgid "Open Live Shell"
 msgstr "Opna Live Shell"
 
+#, fuzzy
+msgid "Open one application's page."
+msgstr "Opna og festa forrit"
+
 msgid "Open taskbar Search"
 msgstr "Opna verkstiku Leita"
+
+msgid "Open that page and press its install button."
+msgstr ""
 
 msgid "Open the "
 msgstr "Opnaðu "
@@ -10818,11 +13215,17 @@ msgstr "Opnaðu "
 msgid "Open the app page. If it has more than one offer, use "
 msgstr "Opnaðu forritasíðuna. Ef það er meira en eitt tilboð, notaðu "
 
+msgid "Open the clock to see the calendar and everything you have missed."
+msgstr ""
+
 msgid "Open the overlay and select recording mode."
 msgstr "Opnaðu yfirlagið og veldu upptökuham."
 
 msgid "Open the Start menu"
 msgstr "Opnaðu Start-valmyndina"
+
+msgid "Open, create and extract archives"
+msgstr ""
 
 msgid "Opening a terminal"
 msgstr "Að opna termínal"
@@ -10916,6 +13319,10 @@ msgstr "Önnur skipanalínutól"
 msgid "out of process"
 msgstr "utan ferlisins"
 
+#, fuzzy
+msgid "Output"
+msgstr "Úttak"
+
 msgid "Outputs"
 msgstr "Úttak"
 
@@ -10954,11 +13361,29 @@ msgstr "pakkaskrá"
 msgid "Package repository"
 msgstr "Pakkageymsla"
 
+#, fuzzy
+msgid "packaged"
+msgstr "Pakki"
+
+#, fuzzy
+msgid "Packaged applications live in the "
+msgstr ""
+"\n"
+"pakki og er virkt í "
+
 msgid "Packaged desktop defaults"
 msgstr "Sjálfgefnar stillingar skjáborðs í pakkaðri mynd"
 
+#, fuzzy
+msgid "packages"
+msgstr "Pakkar"
+
 msgid "Packages"
 msgstr "Pakkar"
+
+#, fuzzy
+msgid "Packages and repositories"
+msgstr "Pakkageymsla"
 
 msgid "Packages catalog"
 msgstr "Pakkaskrá"
@@ -11003,11 +13428,28 @@ msgstr ""
 msgid "Partition"
 msgstr "Skipting"
 
+msgid "Partitions, file systems, encryption, health checks and disk images"
+msgstr ""
+
+msgid ""
+"Passwords you type into the desktop are kept where a desktop should keep "
+"them:\n"
+"Email uses the system keyring, and Files keeps network-share credentials in\n"
+msgstr ""
+
 msgid "patched ConnMan: runtime, OpenRC, dev, docs, debug (seven)"
 msgstr "lagað ConnMan: keyrslutími, OpenRC, þróun, skjöl, villuleit (sjö)"
 
 msgid "patched recorder: runtime, dev, docs, debug (four)"
 msgstr "lagaður upptökutæki: keyrslutími, þróun, skjöl, villuleit (fjórir)"
+
+msgid ""
+"Patches are downstream changes that upstream does not have yet, kept as a "
+"series\n"
+"rather than a fork. Each one carries a comment saying what it does and why "
+"UFLinux\n"
+"wants it, and the goal is always to send it upstream and delete the file."
+msgstr ""
 
 msgid "Path"
 msgstr "Slóð"
@@ -11074,6 +13516,13 @@ msgstr ""
 "fartölvna, rafhlöðu\n"
 "skipti og dvala/endurupptaka þurfa aðskilda vélbúnaðarprófanir — sjá\n"
 
+#, fuzzy
+msgid "Pictures"
+msgstr "Arkitektúr"
+
+msgid "Pictures, with rotation and zoom"
+msgstr ""
+
 msgid "Pictures/Screenshots"
 msgstr "Pictures/Screenshots"
 
@@ -11106,6 +13555,12 @@ msgstr ""
 "Pila styður SDR úttak.\n"
 "Snertiskjáir og teiknitöflur eru ekki studdar í þessari útgáfu."
 
+msgid "Pinned applications and the panel's position."
+msgstr ""
+
+msgid "Pins are re-checked once a day by a script per package: "
+msgstr ""
+
 msgid "PipeWire and WirePlumber, with "
 msgstr "PipeWire og WirePlumber, með "
 
@@ -11124,8 +13579,15 @@ msgstr "pipewire-pulse"
 msgid "pkgs.uflinux.org"
 msgstr "pkgs.uflinux.org"
 
+msgid "Plain text and source files"
+msgstr ""
+
 msgid "Playback controls"
 msgstr "Spilunarstýringar"
+
+#, fuzzy
+msgid "Plugging something in"
+msgstr "Þegar eitthvað fer úrskeiðis"
 
 msgid "Pointer"
 msgstr "bendinum"
@@ -11147,6 +13609,10 @@ msgstr "aðgerðir orku"
 
 msgid "Power management"
 msgstr "stjórnun orku"
+
+#, fuzzy
+msgid "power profile"
+msgstr "), orkuprófíllinn ("
 
 msgid "Power profile drop-ins"
 msgstr "viðbætur orkuprófíla"
@@ -11176,8 +13642,26 @@ msgid "Press Print Screen to choose the part of the desktop to capture."
 msgstr ""
 "Ýttu á Print Screen til að velja þann hluta skjáborðsins sem á að taka upp."
 
+#, fuzzy
+msgid "Preview and install fonts"
+msgstr "Finna og setja upp forrit"
+
 msgid "Previous gzip/XZ image"
 msgstr "Fyrra gzip/XZ-mynd"
+
+#, fuzzy
+msgid ""
+"Print\n"
+"Screen"
+msgstr "Print Screen"
+
+#, fuzzy
+msgid "Print "
+msgstr "Prentun"
+
+#, fuzzy
+msgid "Print Preview"
+msgstr "Print Screen"
 
 msgid "Print Screen"
 msgstr "Print Screen"
@@ -11200,6 +13684,9 @@ msgstr "Prentun og skönnun eru sett upp á hverju UFLinux kerfi, en "
 msgid "Printing and scanning ship "
 msgstr "Prentun og skönnun senda "
 
+msgid "Printing shows no printers."
+msgstr ""
+
 msgid "Privacy and video playback"
 msgstr "Persónuvernd og myndbandsspilun"
 
@@ -11215,11 +13702,27 @@ msgstr "Vandamál"
 msgid "Process"
 msgstr "Ferli"
 
+#, fuzzy
+msgid "Process Viewer"
+msgstr "Ferlar"
+
 msgid "Processes"
 msgstr "Ferlar"
 
+#, fuzzy
+msgid "Processes in a terminal"
+msgstr "Að opna termínal"
+
 msgid "Processor"
 msgstr "Örgjörvi"
+
+#, fuzzy
+msgid "Project"
+msgstr "Spýta út"
+
+#, fuzzy
+msgid "Prompt"
+msgstr " hvatir"
 
 msgid "Provenance control"
 msgstr "Upprunastýring"
@@ -11242,6 +13745,9 @@ msgstr ""
 "fyrir öll fimm firmware-verkefnin. Athugaðu niðurstöður vinnuflæðisins og "
 "viðfengnar skýrslur fyrir útkomu\n"
 "tiltekins build."
+
+msgid "published by its upstream"
+msgstr ""
 
 msgid "Pull requests, pushes to "
 msgstr "Pull requests, pushes til "
@@ -11283,6 +13789,17 @@ msgstr "Hætta"
 msgid "R"
 msgstr "R"
 
+msgid "Radio state and paired devices. The other verbs drive pairing."
+msgstr ""
+
+#, fuzzy
+msgid "Radios and the whole stack."
+msgstr "Hvernig það les allt kerfið"
+
+msgid ""
+"Raise the scale to make text and icons larger on a high-resolution display."
+msgstr ""
+
 msgid "RAM / 2"
 msgstr "RAM / 2"
 
@@ -11309,11 +13826,41 @@ msgstr ""
 "ótengdur opinberur pakki geti ekki látið lagaða útgáfuna hverfa án "
 "athugasemda."
 
+msgid "Read "
+msgstr ""
+
+#, fuzzy
+msgid "Read a PDF, with a "
+msgstr ", hvert með einu "
+
 msgid "Read and send mail with the Email application on UFLinux."
 msgstr "Lestu og sendu póst með Email forritinu á UFLinux."
 
+#, fuzzy
+msgid "Read one JSON request on standard input and run it."
+msgstr ""
+" les beiðni sína úr staðlaðri\n"
+"inntaki; "
+
+msgid ""
+"Read the two versions side by side, keep what you need, then delete the\n"
+msgstr ""
+
+msgid "Read what the machine has to say."
+msgstr ""
+
+#, fuzzy
+msgid "Read-only"
+msgstr "aðeins"
+
 msgid "Reading notifications later"
 msgstr "Að lesa tilkynningar síðar"
+
+msgid ""
+"Reading the index needs a package manager that understands its compression. "
+"That\n"
+"is the capability "
+msgstr ""
 
 msgid "Real "
 msgstr "Raunverulegt "
@@ -11390,23 +13937,6 @@ msgstr "Endurlesa"
 msgid "Regional formats"
 msgstr "Svæðisform"
 
-msgid "ReGreet (one)"
-msgstr "ReGreet (eitt)"
-
-msgid ""
-"ReGreet as the greeter, using the adw-gtk3 dark theme, starting the UFLinux "
-"desktop\n"
-"directly with no session selector;"
-msgstr ""
-"ReGreet sem móttakari, með adw-gtk3 dökkum þema, hefja UFLinux skjáborð\n"
-" beint án lotuvals;"
-
-msgid "ReGreet with the adw-gtk3 dark theme"
-msgstr "Endurkveðja með adw-gtk3 dökkum þema"
-
-msgid "ReGreet, adw-gtk3 dark, no session picker"
-msgstr "Endurkveðja, adw-gtk3 dökkt, enginn lotuvalkostur"
-
 msgid "Relationship to Settings"
 msgstr "Tengsl við Stillingar"
 
@@ -11447,6 +13977,20 @@ msgstr "Stillingar fjarstýringarskjárrþjónustu"
 msgid "Remove"
 msgstr "Fjarlægja"
 
+#, fuzzy
+msgid "Remove an app in "
+msgstr "Til að fjarlægja forrit skaltu opna það frá "
+
+msgid ""
+"Removing a catalogue in Store does not remove the applications installed "
+"from it:\n"
+"they stay and keep working, they simply stop offering updates."
+msgstr ""
+
+#, fuzzy
+msgid "Removing an application"
+msgstr "Opna og festa forrit"
+
 msgid "Renderer selection"
 msgstr "Val renderara"
 
@@ -11483,6 +14027,9 @@ msgstr "Endurframleiðanleiki og endurskoðun bakfara"
 msgid "Require separate hardware tests"
 msgstr "Krefjast aðskilinna vélbúnaðarprófa"
 
+msgid "Resize"
+msgstr ""
+
 msgid "resolved-package inventory"
 msgstr "uppfærður lista yfir pakka"
 
@@ -11492,11 +14039,27 @@ msgstr "Endurræsa"
 msgid "Restart now"
 msgstr "Endurræsa núna"
 
+#, fuzzy
+msgid ""
+"Restore default\n"
+"wallpaper"
+msgstr "Endurheimta sjálfgefið veggspjald"
+
 msgid "Restore default wallpaper"
 msgstr "Endurheimta sjálfgefið veggspjald"
 
 msgid "Restore Defaults"
 msgstr "Endurstilla sjálfgefið"
+
+#, fuzzy
+msgid ""
+"Restore Disk\n"
+"Image"
+msgstr "Endurheimta það"
+
+#, fuzzy
+msgid "Restore Disk Image"
+msgstr "Endurheimta það"
 
 msgid "Restore it"
 msgstr "Endurheimta það"
@@ -11513,8 +14076,18 @@ msgstr "Geymsla og takmörk"
 msgid "Retry"
 msgstr "Reyna aftur"
 
+msgid "Revalidated constantly, so "
+msgstr ""
+
+msgid "Revalidated constantly."
+msgstr ""
+
 msgid "reveals the "
 msgstr "birtir "
+
+#, fuzzy
+msgid "Review a downloaded package or bundle."
+msgstr "Til að fara yfir niðurhalað "
 
 msgid "Review and finish"
 msgstr "Yfirferð og lokið"
@@ -11578,11 +14151,20 @@ msgstr "Root-kerfið"
 msgid "Root installs recipe dependencies with "
 msgstr "Root setur upp háðni uppskrifta með "
 
+msgid "Rule out the graphics driver."
+msgstr ""
+
+msgid "Rule out your own settings."
+msgstr ""
+
 msgid "Run "
 msgstr "Keyra "
 
 msgid "Run Benchmark"
 msgstr "Keyra viðmiðun"
+
+msgid "Run commands in the terminal to inspect and control your computer."
+msgstr ""
 
 msgid ""
 "Run privileged builds on a machine you are willing to destroy. The build "
@@ -11605,6 +14187,10 @@ msgstr ""
 msgid "Running the UFLinux device image on Raspberry Pi 3, 4 and 5."
 msgstr "Keyra UFLinux tækjamyndina á Raspberry Pi 3, 4 og 5."
 
+msgid ""
+"Runs a memory test instead of booting. Appears when the test is installed."
+msgstr ""
+
 msgid "S"
 msgstr "S"
 
@@ -11626,13 +14212,27 @@ msgstr "Kvarði"
 msgid "Scan"
 msgstr "Skoða"
 
+msgid "Scan on a local or network scanner; appears once printing is on"
+msgstr ""
+
 msgid "Scanning"
 msgstr "Skönnun"
+
+msgid "Scope"
+msgstr ""
 
 msgid "Screen"
 msgstr "Skjár"
 
+#, fuzzy
+msgid "Screen blanking and suspend timers."
+msgstr " til að para og senda skrár."
+
 msgid "Screen capture"
+msgstr "Skjáskot"
+
+#, fuzzy
+msgid "Screen Capture"
 msgstr "Skjáskot"
 
 msgid "Screen capture guide"
@@ -11640,6 +14240,9 @@ msgstr "Leiðbeiningar um skjáskot"
 
 msgid "Screen capture settings"
 msgstr "Stillingar fyrir skjáskot"
+
+msgid "Screen lock is on "
+msgstr ""
 
 msgid "Screenshot and recording overlay"
 msgstr "Oflag fyrir skjámynd og upptöku"
@@ -11651,6 +14254,10 @@ msgid "Screenshot to be added"
 msgstr "Skjáskot á að bæta við"
 
 msgid "Screenshots and recording"
+msgstr "Skjámyndir og upptökur"
+
+#, fuzzy
+msgid "Screenshots and short screen recordings"
 msgstr "Skjámyndir og upptökur"
 
 msgid "Search"
@@ -11672,8 +14279,15 @@ msgstr ""
 "Leitarlisti sýnir passa forrit fyrir ofan skrár og sýnir aðgerðir fyrir "
 "valið niðurstöðu."
 
+#, fuzzy
+msgid "Searching the web Store"
+msgstr "Netverslunin"
+
 msgid "Secure Boot"
 msgstr "Secure Boot"
+
+msgid "Security and privileges"
+msgstr ""
 
 msgid "See "
 msgstr "Sjá "
@@ -11683,6 +14297,9 @@ msgstr "Sjá það "
 
 msgid "Select "
 msgstr "Veldu "
+
+msgid "Select a copy to manage it."
+msgstr ""
 
 msgid ""
 "Select a display in the preview or its matching tab. Drag it into place or\n"
@@ -11808,6 +14425,10 @@ msgstr "Að setja upp notanda"
 msgid "Settings"
 msgstr "Stillingar"
 
+#, fuzzy
+msgid "Settings → About"
+msgstr "Stillingar → Orka"
+
 msgid "Settings → Appearance"
 msgstr "Stillingar → Útlit"
 
@@ -11816,6 +14437,10 @@ msgstr "Stillingar → Útlit → Forskoðanir glugga"
 
 msgid "Settings → Bluetooth"
 msgstr "Stillingar → Bluetooth"
+
+#, fuzzy
+msgid "Settings → Date & Time"
+msgstr "Stillingar → Síður"
 
 msgid "Settings → Default Applications"
 msgstr "Stillingar → Sjálfgefnar forritanir"
@@ -11838,6 +14463,10 @@ msgstr "Stillingar → Tungumál og svæði"
 msgid "Settings → Network"
 msgstr "Stillingar → Net"
 
+#, fuzzy
+msgid "Settings → Network → Enterprise Wi-Fi"
+msgstr "Stillingar → Net"
+
 msgid "Settings → NVIDIA Graphics"
 msgstr "Stillingar → NVIDIA Grafík"
 
@@ -11858,6 +14487,18 @@ msgstr "Stillingar → Skjáskot"
 
 msgid "Settings → Screen Capture"
 msgstr "Stillingar → Skjáskot"
+
+#, fuzzy
+msgid "Settings → Sound"
+msgstr "Stillingar → Orka"
+
+#, fuzzy
+msgid "Settings → Users"
+msgstr "Stillingar → Orka"
+
+#, fuzzy
+msgid "Settings → Users → Manage → Sign-in screen"
+msgstr "Stillingar → Útlit → Forskoðanir glugga"
 
 msgid "Settings → Window Tiling"
 msgstr "Stillingar → Gluggasniðning"
@@ -11916,6 +14557,10 @@ msgstr "Uppsetningin notar "
 msgid "shared XFS root and home"
 msgstr "deilt XFS rót og heim"
 
+#, fuzzy
+msgid "Shift+Print Screen"
+msgstr "Print Screen"
+
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
 "and release status."
@@ -11954,6 +14599,10 @@ msgstr "Sýna ræsingarvalmyndina."
 msgid "Show the desktop"
 msgstr "Sýna skjáborðið"
 
+#, fuzzy
+msgid "Show the GRUB menu again. See "
+msgstr "Sýna ræsingarvalmyndina."
+
 msgid "Show the virtual desktop Overview"
 msgstr "Sýna sýndarskjáborðið Yfirlit"
 
@@ -11962,6 +14611,18 @@ msgstr "Slökkva á"
 
 msgid "Shut Down"
 msgstr "Slökkva"
+
+msgid ""
+"Sign the user out before removing their account. By default, Settings moves "
+"their\n"
+"home folder to a protected location under "
+msgstr ""
+
+msgid "Sign-in screen and desktop lock"
+msgstr ""
+
+msgid "Sign-in screen and desktop lock (one)"
+msgstr ""
 
 msgid "Signed APKs plus "
 msgstr "Undirritaðir APK-skrár plús "
@@ -11980,6 +14641,10 @@ msgstr ""
 "Innskráning keyrir lítinn seturæsir sem setur upp skrifborðs-\n"
 "umhverfið og ræsir svo samsetjarann. Hann vekur upp hljóð, "
 "prentunarhjálparforritið og "
+
+#, fuzzy
+msgid "Signing key"
+msgstr "Undirritunarlyklar"
 
 msgid "Signing keys"
 msgstr "Undirritunarlyklar"
@@ -12029,6 +14694,9 @@ msgstr "LÍTIL Í KJARNANUM. ÞITT TIL AÐ Kanna."
 msgid "Small footprint."
 msgstr "Lítil fótspor."
 
+msgid "SMART attributes"
+msgstr ""
+
 msgid "Snap the focused window to that screen edge"
 msgstr "Snappa einbeittu glugganum að þeim skjárbrún"
 
@@ -12037,6 +14705,15 @@ msgstr "Software"
 
 msgid "Software centre"
 msgstr "Hugbúnaðarmiðstöð"
+
+msgid ""
+"Software comes from one signed repository, and every package file is "
+"addressed by\n"
+"its own checksum. See "
+msgstr ""
+
+msgid "Software on UFLinux is installed, updated and removed as "
+msgstr ""
 
 msgid "Software suites with downloads unavailable offline"
 msgstr "Hugbúnaðarpakkar þar sem niðurhal er ekki í boði utan nettengingar"
@@ -12056,6 +14733,10 @@ msgid "Sound"
 msgstr "Hljóð"
 
 msgid "Sound and audio"
+msgstr "Hljóð og hljóðupptökur"
+
+#, fuzzy
+msgid "Sound and input"
 msgstr "Hljóð og hljóðupptökur"
 
 msgid "Source"
@@ -12141,8 +14822,23 @@ msgstr "Ræsa eða tryggja falinn fastbúinn ferli"
 msgid "Start service"
 msgstr "Ræsa þjónustu"
 
+#, fuzzy
+msgid "Start services one at a time."
+msgstr "Ræsa þjónustu"
+
+#, fuzzy
+msgid "Start UFlinux"
+msgstr "Prófa UFlinux"
+
 msgid "Start with the essentials."
 msgstr "Byrja með því nauðsynlegasta."
+
+msgid "Start with the two lines that tell you most of what a report needs:"
+msgstr ""
+
+msgid ""
+"Starts the machine without the desktop: a text login, with the network up."
+msgstr ""
 
 msgid "starts the print scheduler and the network discovery service,"
 msgstr "ræsir prentunar-tímastjórann og netuppgötvunarþjónustuna,"
@@ -12177,6 +14873,9 @@ msgstr "Að vera á studdri grunni"
 msgid "Staying on a supported combination"
 msgstr "Að vera á studdri samsetningu"
 
+msgid "Steps of five, in either direction."
+msgstr ""
+
 msgid "Still open"
 msgstr "Enn opið"
 
@@ -12189,8 +14888,25 @@ msgstr "Verslun"
 msgid "Store → Discover"
 msgstr "Geyma → Uppgötva"
 
+#, fuzzy
+msgid "Store → Manage → Installed"
+msgstr "Stjórna → Uppsett"
+
+#, fuzzy
+msgid "Store → Manage → Preferences"
+msgstr "Stjórna → Stillingar"
+
 msgid "Store and package catalog online"
 msgstr "Netverslun og pakkaskrá á netinu"
+
+msgid "Store says the catalogue has not been built yet."
+msgstr ""
+
+msgid "Store sources, refresh interval, install scope."
+msgstr ""
+
+msgid "Store still shows the rest. Check the connection, then "
+msgstr ""
 
 msgid "Store the same PEM pair as "
 msgstr "Geyma sama PEM par sem "
@@ -12200,6 +14916,10 @@ msgstr "store.uflinux.org"
 
 msgid "Stripped executables: "
 msgstr "Afhýddar keyranlegar skrár: "
+
+#, fuzzy
+msgid "Subpackages"
+msgstr " undirpakkar "
 
 msgid "Super+Down"
 msgstr "Super+Down"
@@ -12235,7 +14955,14 @@ msgstr "Með stuðning"
 msgid "Suspend"
 msgstr "Setja í bið"
 
+msgid "Switch the power profile without opening a panel."
+msgstr ""
+
 msgid "Switch to "
+msgstr "Skipta yfir í "
+
+#, fuzzy
+msgid "Switch user"
 msgstr "Skipta yfir í "
 
 msgid "Switch workspace"
@@ -12244,21 +14971,49 @@ msgstr "Skipta vinnusvæði"
 msgid "switched off by default"
 msgstr "slökkt með sjálfgildi"
 
+msgid "Symptom"
+msgstr ""
+
+#, fuzzy
+msgid "System"
+msgstr "Skráarkerfi"
+
 msgid "System Information"
+msgstr "Kerfisupplýsingar"
+
+msgid ""
+"System Information lists every storage device the kernel found, with its "
+"model,\n"
+"capacity and driver, and exports the list as a report — see\n"
+msgstr ""
+
+#, fuzzy
+msgid "System Monitor"
 msgstr "Kerfisupplýsingar"
 
 msgid ""
 "System packages, kernels, applications and the browser share one P-384 key, "
 msgstr "Kerfi pakkar, kjarna, forrit og vafrinn deila einum P-384 lykli, "
 
+#, fuzzy
+msgid "System tools"
+msgstr "Kerfistól og -íhlutir"
+
 msgid "System tools and components"
 msgstr "Kerfistól og -íhlutir"
+
+#, fuzzy
+msgid "System-wide defaults live under "
+msgstr "Notandavildir eru undir "
 
 msgid "Systems obtain kernel updates from "
 msgstr "Kerfi fá kjarnaaðuppfærslur frá "
 
 msgid "Tab"
 msgstr "Tab"
+
+msgid "Take a picture with the machine's camera"
+msgstr ""
 
 msgid ""
 "Take screenshots or record part of your UFLinux desktop using the Print "
@@ -12291,6 +15046,10 @@ msgstr "Leit á verkfærastiku sem sýnir passa forrit og skrá"
 msgid "Tasks"
 msgstr "Verkefni"
 
+#, fuzzy
+msgid "Templates"
+msgstr "Uppfærslur"
+
 msgid ""
 "Ten package origins run independently on each architecture. They include "
 msgstr "Tíu pakkjaaðir keyra sjálfstætt á hverri arkitektúr. Þær fela í sér "
@@ -12300,6 +15059,9 @@ msgstr "Lýsigátt"
 
 msgid "Terminal (Ptyxis)"
 msgstr "Endapunktur (Ptyxis)"
+
+msgid "Test memory (Memtest86+)"
+msgstr ""
 
 msgid ""
 "Test-only hostapd and dnsmasq packages are not desktop dependencies, and the "
@@ -12314,6 +15076,14 @@ msgstr ""
 "aðstöðu veldur því að hliðin fellur niður í stað þess að fullyrða umhulun "
 "hljóðlaust."
 
+#, fuzzy
+msgid "Text Editor"
+msgstr "GNOME Textaritill"
+
+#, fuzzy
+msgid "Text installer"
+msgstr "textabundinn uppsetningarforritari"
+
 msgid "text setup wizard"
 msgstr "leiðsögumaður fyrir textauppsetningu"
 
@@ -12322,6 +15092,11 @@ msgstr "textabundinn uppsetningarforritari"
 
 msgid "Text-based Installer"
 msgstr "textabundinn uppsetningarforritari"
+
+msgid ""
+"That control talks to the monitor over DDC/CI, and some monitors ignore it. "
+"Use the monitor's own menu."
+msgstr ""
 
 msgid ""
 "That device tree describes the display pipeline and its HDMI output, so a "
@@ -12338,6 +15113,12 @@ msgid "That driver is "
 msgstr "Sá rekjari er "
 
 msgid ""
+"That is the fifteen-second rollback: a mode the panel cannot confirm is "
+"reverted, so a monitor that cannot show it does not leave you blind. Try a "
+"lower resolution or a smaller scale."
+msgstr ""
+
+msgid ""
 "That is why two of the six targets are labelled experimental and why release "
 "notes describe\n"
 "device images as a preview."
@@ -12345,6 +15126,10 @@ msgstr ""
 "Þess vegna eru tveir af sex skotmörkunum merktir tilrauna og þess vegna lýsa "
 "útgáfuskrár\n"
 "tækjamyndum sem forskoðun."
+
+#, fuzzy
+msgid "That third package also carries "
+msgstr "Skjáborðspakkinn setur einnig upp "
 
 msgid "the "
 msgstr "það "
@@ -12368,10 +15153,18 @@ msgstr ""
 "sjálfhýsta runnera; workflow\n"
 "heldur áfram að biðja um GitHub-hýsta runnera."
 
+msgid ""
+"The actions that ask, and what they are allowed to do, are listed below."
+msgstr ""
+
 msgid "The Adreno GPU firmware is in the initramfs too."
 msgstr "Adreno GPU-kerfisforritið er líka í initramfs."
 
 msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "Forritasíðan í UFLinux Skrár sem sýnir uppsett forrit"
+
+#, fuzzy
+msgid "The applications UFLinux builds or republishes itself."
 msgstr "Forritasíðan í UFLinux Skrár sem sýnir uppsett forrit"
 
 msgid ""
@@ -12399,6 +15192,9 @@ msgstr ""
 "litlum viðbót\n"
 "og skrifar sjálfstætt mynd til "
 
+msgid "The brightness slider does nothing on an external monitor."
+msgstr ""
+
 msgid "The browser client"
 msgstr "Vafraviðskiptavinurinn"
 
@@ -12415,6 +15211,9 @@ msgstr "Byggingin stillir "
 msgid "The build uses Clang, ThinLTO where supported, and "
 msgstr "Byggingin notar Clang, ThinLTO þar sem það er stutt, og "
 
+msgid "The button is a link of the form "
+msgstr ""
+
 msgid ""
 "The card waits briefly for its first images and shows icons for windows it "
 "cannot capture\n"
@@ -12430,6 +15229,21 @@ msgstr ""
 "á hverri rúllandi sekúndu og geymir allt að 64 smámyndir á hverju korti, "
 "hver um sig að hámarki 320 × 180 pixlar.\n"
 
+msgid ""
+"The catalogue is downloaded once and searched inside your browser, so "
+"results appear\n"
+"while you type and no search term is sent anywhere. The site is a snapshot "
+"of the\n"
+"repositories, rebuilt once a day, so something published in the last few "
+"hours may\n"
+"not be listed yet — the Store on the machine reads the live repository and "
+"will see\n"
+"it first. The web Store is deliberately not indexed by search engines, so\n"
+"searching the web for a UFLinux package usually finds this documentation "
+"rather than\n"
+"the catalog."
+msgstr ""
+
 msgid "the catalogue, the search index, the downloaded indexes and the icons"
 msgstr "safnlistinn, leitarvísirinn, niðurhalaðu vísarnir og táknin"
 
@@ -12439,6 +15253,14 @@ msgid ""
 msgstr ""
 "Klukkuna heldur í takt SNTP viðtakinn sem ConnMan er með, svo enginn "
 "sérstakur tíma-daemon keyrir."
+
+msgid ""
+"The clock matters here: certificates are only as good as the time they are "
+"checked\n"
+"against, and UFLinux keeps the clock in step with public time servers "
+"through\n"
+"ConnMan. See "
+msgstr ""
 
 msgid ""
 "The clock opens a popover with a month-navigable calendar and a notification "
@@ -12456,6 +15278,14 @@ msgstr ""
 "í einu. Mako sjálft er útfært sem dökk, afmölluð spjöld flokkuð eftir "
 "samantekt, fest\n"
 "neðst til hægri fyrir ofan verkefnastikuna."
+
+msgid "The clock popover with a calendar and the notification list"
+msgstr ""
+
+msgid ""
+"The commands UFLinux adds to a standard Alpine system, what each one takes, "
+"and where your own settings are stored."
+msgstr ""
 
 msgid "the compressor"
 msgstr "þjöppinn"
@@ -12562,6 +15392,16 @@ msgstr ""
 "atburðaskrá. UFLinux kemur með\n"
 
 msgid ""
+"The desktop image installs no SSH server, no web server and no print server "
+"of its\n"
+"own, so a machine sitting on a network listens to almost nothing: it asks "
+"for\n"
+"outgoing connections — DNS, time, updates — and does not accept incoming "
+"ones.\n"
+"Two things change that, and both are your decision:"
+msgstr ""
+
+msgid ""
 "The desktop includes Files, Software, System Information, Mission Center, "
 "Ptyxis,\n"
 "and media tools. Try the Firefox ESR-based UFLinux Web Browser from the "
@@ -12580,6 +15420,10 @@ msgstr ""
 "myndum, sögu, sögu og myndskeiði. Opnaðu sýnishorn í Skráum til að prófa "
 "smámyndir eða forskoðun, eða hægrismelltu í möppu til að búa til skjal úr "
 "bundnu sniðmáli. Sjá "
+
+#, fuzzy
+msgid "The desktop itself"
+msgstr "Öll skjáborð"
 
 msgid "The desktop meta package pulls in "
 msgstr "Skjáborðs-meta-pakkinn tekur inn "
@@ -12619,6 +15463,12 @@ msgstr ""
 "útvíkka hana. Fest\n"
 "úthlutunarpallsvinsælir eru í "
 
+msgid "The desktop starts, but animations stutter or a window is garbled."
+msgstr ""
+
+msgid "The desktop, its settings, the session, defaults, installer and tools."
+msgstr ""
+
 msgid ""
 "The device build stage has tests for disk geometry, identifiers, package "
 "set, boot\n"
@@ -12631,6 +15481,13 @@ msgstr ""
 "stillingu og staðfestingu rafdisa eftir byggingu, og hver pakkanafn er "
 "athugað gegn\n"
 "lifandi Alpine- og pinned Nura-vísitölunum."
+
+msgid "The Email app asking you to add your first account"
+msgstr ""
+
+#, fuzzy
+msgid "The entries"
+msgstr "Þrepin"
 
 msgid "The ESP carries both boot chains, and both read the same generated "
 msgstr "ESP-ið ber báðar ræsingarkeðjurnar, og báðar lesa sömu búna "
@@ -12661,6 +15518,21 @@ msgstr "Tilraunamyndin riscv64 fyrir SpacemiT K1-borð eins og Orange Pi RV2."
 
 msgid "The Files index also powers "
 msgstr "Skráavísitalan hefur einnig vald "
+
+msgid "The files that begin "
+msgstr ""
+
+msgid ""
+"The first is what the session thinks it is running, the second is the "
+"graphics path\n"
+"the compositor chose. "
+msgstr ""
+
+msgid "The first plain launch of "
+msgstr ""
+
+msgid "The Flatpak route"
+msgstr ""
 
 msgid ""
 "The flyout is a grid of square icons above the panel, four to eight columns "
@@ -12736,9 +15608,6 @@ msgstr ""
 "allir aðskilda vélbúnaðarprófanir. Bluetooth (BlueZ) og WireGuard VPN-"
 "þjónusta ConnMan kemur með í skjáborðsmetanum en hefur aðeins staðfestingu á "
 "festistigi."
-
-msgid "The greeter is ReGreet, running inside "
-msgstr "Velkomustjórinn er ReGreet, keyrir inni "
 
 msgid ""
 "The GRUB package installs a trigger that regenerates the bootloader "
@@ -12916,6 +15785,27 @@ msgstr ""
 "skiptingarmöguleika"
 
 msgid ""
+"The installer turns the menu off when it finishes, because the machine boots "
+"the\n"
+"same way every time and the countdown only slows it down. To bring it back, "
+"open\n"
+msgstr ""
+
+msgid ""
+"The installer writes the system unencrypted, which is what makes a system "
+"that\n"
+"boots everywhere also boot on a machine with an unusual controller. Encrypt "
+"the\n"
+"data that leaves the machine: "
+msgstr ""
+
+msgid ""
+"The installer's optional suites — Office, Graphics, Development, HTPC,\n"
+"Virtualization and Gaming — add larger collections in one step. Choose them\n"
+"while installing, or install the same packages later from Store."
+msgstr ""
+
+msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
 "browser client, codecs, and how to enable it."
 msgstr ""
@@ -12928,6 +15818,9 @@ msgstr ""
 
 msgid "The kernel command line uses "
 msgstr "Kernel skipanalínan notar "
+
+msgid "The kernel flavours, their modules and the NVIDIA driver pair."
+msgstr ""
 
 msgid ""
 "The kernel is installed from an APK and its version is pinned on the device "
@@ -12950,6 +15843,10 @@ msgstr ""
 "útgáfu\n"
 "geymslu kjarnans og flytur þá merkingu út sem "
 
+#, fuzzy
+msgid "The key is installed by the "
+msgstr "Uppsett kjarni er "
+
 msgid "the layout, and every size"
 msgstr "uppsetninguna, og hverja stærð"
 
@@ -12958,6 +15855,13 @@ msgstr "Laufið er einfaldaða merkið sem afritað var óbreytt frá\n"
 
 msgid "The leaf logo"
 msgstr "Laufmerkið"
+
+msgid ""
+"The line that tells the Store this package is an application and which "
+"component it is. Alpine publishes no application metadata of its own, so "
+"without this line a program is a package with a name, not an entry in a "
+"catalogue."
+msgstr ""
 
 msgid "The live image includes the "
 msgstr "Beinmyndin inniheldur "
@@ -12968,6 +15872,9 @@ msgstr ""
 
 msgid "The live media carries "
 msgstr "The lifandi fjölmiðlar ber "
+
+msgid "The live media shows its own menu for thirty seconds on every boot: "
+msgstr ""
 
 msgid ""
 "The live root unpacks the desktop into tmpfs, whose default capacity is 75% "
@@ -13000,6 +15907,13 @@ msgstr ""
 "að\n"
 "ná í skjáborðið. Tvær atriði sem þarf að vita:"
 
+#, fuzzy
+msgid "The local greeter runs inside "
+msgstr "Velkomustjórinn er ReGreet, keyrir inni "
+
+msgid "The local sign-in screen selects the last user. Choose "
+msgstr ""
+
 msgid ""
 "The login form posts to the gateway, which authenticates through the same "
 "PAM service, mints\n"
@@ -13018,8 +15932,17 @@ msgstr ""
 "raunverulegt RDP. Ekkert varðandi lotuna er geymt á þjónustuhliðinni fyrir "
 "utan lykilinn."
 
+msgid "The main Flatpak site. Most vendors publish here first."
+msgstr ""
+
 msgid "The mapping is handled by "
 msgstr "Mótunin er meðhöndluð af "
+
+msgid "The media is write-protected or mounted read-only."
+msgstr ""
+
+msgid "The menu then waits five seconds. "
+msgstr ""
 
 msgid "The module index is regenerated for the installed kernel."
 msgstr "Einingavísirinn er endurskapaður fyrir uppsetta kjarna."
@@ -13042,6 +15965,16 @@ msgstr ""
 "sama\n"
 
 msgid ""
+"The name UFLinux shows, when the upstream name is a project name rather than "
+"what the program is. "
+msgstr ""
+
+msgid ""
+"The name, icon, comment, categories and search keywords in the Start menu, "
+"the panel and Files."
+msgstr ""
+
+msgid ""
 "The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, "
 "and the total\n"
 "barely moved. These measurements do "
@@ -13062,8 +15995,15 @@ msgstr ""
 "nýjasta útgáfan í 7.4-línunni, útgáfukanddi meðtöldum, þar sem reðurnar eru "
 "skrifaðar gegn 7.4, plús Orange Pi RV2 reðurnar og ein í trénu "
 
+msgid "The normal boot: graphical desktop, quiet messages, startup animation."
+msgstr ""
+
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr "Innbyggða AIC USB Wi-Fi tækið ("
+
+#, fuzzy
+msgid "The optional "
+msgstr " Valkostur í\n"
 
 msgid ""
 "The optional Nura repository is a separate distribution. When the Alpine "
@@ -13129,8 +16069,22 @@ msgstr "Pakkaskráin"
 msgid "The package manager is "
 msgstr "Pakkastjórinn er "
 
+msgid "The package manager is too old for the repository format. Follow the "
+msgstr ""
+
 msgid "The package set is the desktop meta plus the UFLinux "
 msgstr "Pakkasafnið er skjáborðsmetað auk UFLinux "
+
+msgid ""
+"The packaged copy is smaller, uses the system libraries, and updates with\n"
+"everything else."
+msgstr ""
+
+#, fuzzy
+msgid "The page names are "
+msgstr ""
+". Nöfn svítanna\n"
+" eru "
 
 msgid ""
 "The page tells you the truth in words: whether printing is off, enabled at "
@@ -13164,6 +16118,9 @@ msgstr ""
 "í eigu UFLinux. Leiðatöflur eru aldrei hreinsaðar. Núverandi IPv4- og IPv6-"
 "leiðir eru sýnilegar í notendaviðmótinu."
 
+msgid "The panel, Start menu or desktop icons stopped behaving."
+msgstr ""
+
 msgid "The physical power button"
 msgstr "Líkamlega aflhnappurinn"
 
@@ -13196,6 +16153,9 @@ msgstr ""
 "Fyrirframuppsettar UFLinux diskmyndir fyrir x86_64 vélar, með BIOS og UEFI "
 "ræsingu á einum diski."
 
+msgid "The Printing page in Settings with the enable switch"
+msgstr ""
+
 msgid ""
 "The progress bar shows the current installation stage. You can retry or "
 "skip\n"
@@ -13213,8 +16173,18 @@ msgstr ""
 "geturðu lokað glugganum\n"
 "og opnað hann aftur til að sjá framvinduna."
 
+msgid "The Ptyxis terminal running a few commands"
+msgstr ""
+
+msgid "The radio is off until you ask."
+msgstr ""
+
 msgid "The real BusyBox "
 msgstr "Hinn raunverulegi BusyBox "
+
+#, fuzzy
+msgid "The recipe"
+msgstr "Vafraviðskiptavinurinn"
 
 msgid ""
 "The recorder reads state and metadata; it does not change hardware settings "
@@ -13255,6 +16225,9 @@ msgstr ""
 msgid "the repositories themselves, which stay the system's"
 msgstr "geymslurnar sjálfar, sem eru kerfisins"
 
+msgid "The root account exists but has no usable password, so "
+msgstr ""
+
 msgid ""
 "The root partition grows to fill the virtual disk on first boot, so "
 "enlarging the image\n"
@@ -13269,6 +16242,12 @@ msgstr "Hin núðuð Files samhengisvalmynd með aðgerðum fyrir valda möppu"
 
 msgid "the same "
 msgstr "það sama "
+
+#, fuzzy
+msgid "The same address serves four architectures — "
+msgstr ""
+". Undirritaði vísir fyrir hvert\n"
+"arkitektúr er "
 
 msgid "The same menu, for keyboards with only one Super key"
 msgstr "Sama valmyndin, fyrir lyklaborð með aðeins einn Super-lykil"
@@ -13288,6 +16267,13 @@ msgstr "sama uppspretta, stöðuga VirtIO-gestastilling Alpine"
 msgid ""
 "the same, plus the latest NVIDIA open GPU kernel modules as a third package"
 msgstr "það sama, auk nýjustu NVIDIA opnu GPU-kjarnamóðula sem þriðja pakkans"
+
+#, fuzzy
+msgid "The screen"
+msgstr "Læsa skjáinn"
+
+msgid "The screen locks me out when I connect remotely."
+msgstr ""
 
 msgid ""
 "The search field takes focus when available. Arrow keys move through results "
@@ -13339,6 +16325,16 @@ msgid ""
 msgstr ""
 "undirritaða UFLinux geymslu fyrir kerfispakka, kjarna og forrit, auk "
 "samsvarandi Alpine "
+
+#, fuzzy
+msgid "The signed, compressed index for one architecture."
+msgstr ""
+". Undirritaði vísir fyrir hvert\n"
+"arkitektúr er "
+
+#, fuzzy
+msgid "The signing key."
+msgstr "Undirritunarlyklar"
 
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
 msgstr "Simp1e-skemaðinu og Adwaita-dark-afbrigðinu þess (tvö)"
@@ -13410,8 +16406,17 @@ msgstr ""
 "Búðin felur kerfisverkfæri, bókasöfn og aðra íhluti fyrir vafrun í forrit\n"
 " sjálfgefið. Veldu "
 
+msgid ""
+"The Store page: summary, description, screenshots, licence, homepage, "
+"categories."
+msgstr ""
+
 msgid "The store's source is "
 msgstr "Uppruni verslunarinnar er "
+
+#, fuzzy
+msgid "The swap file "
+msgstr "Swapskráin"
 
 msgid "The swapfile"
 msgstr "Swapskráin"
@@ -13457,6 +16462,11 @@ msgid "The two "
 msgstr "Hin tvö "
 
 msgid ""
+"The UFLinux boot menu, what each entry does, and how to get a machine back "
+"when the desktop will not start."
+msgstr ""
+
+msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
 msgstr ""
 "UFLinux C-bókasafnið: keyrslutími, þróun, villuleit, hjálpartól, libintl "
@@ -13487,6 +16497,9 @@ msgstr ""
 "sjálfgefin stefna um CPU-mitigation og I/O- og minnisstillingarnar sem "
 "kerfið beitir."
 
+msgid "The UFLinux login screen with one account selected and a Login button"
+msgstr ""
+
 msgid ""
 "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\n"
 "with the taskbar panels, which use plain GTK4 inside the desktop shell."
@@ -13502,6 +16515,9 @@ msgstr "UFLinux verkefnastikan með Network-valmyndinni opinni"
 msgid "The UFLinux Web Browser in its dark appearance"
 msgstr "Vefvafrinn UFLinux í dökku útliti sínu"
 
+msgid "The UFLinux web Store front page with featured apps"
+msgstr ""
+
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
 msgstr "Óþjappaði myndin er 6144 MiB, eða 5120 MiB fyrir "
 
@@ -13514,8 +16530,27 @@ msgstr "Sameinaði skjáborðið er sjálfgefinn lota: "
 msgid "The upstream bootloader splash is kept unaltered as "
 msgstr "Uppstreymisræsingarforritsins upphafsmynd er haldin óbreytt sem "
 
+msgid "The upstream source is pinned to a release or commit with a checksum."
+msgstr ""
+
 msgid "The USB RTL8153 Ethernet device ("
 msgstr "USB RTL8153 Ethernet-tækið ("
+
+msgid "The volume is encrypted. Enter its passphrase to open it."
+msgstr ""
+
+msgid "The volume is nearly full, so a copy into it may fail."
+msgstr ""
+
+msgid ""
+"The volume, brightness and mute verbs are what the keyboard's media keys "
+"run, so\n"
+"a binding you add yourself can use exactly the same command. A script that "
+"needs\n"
+"a password-free action passes JSON on standard input; the password is never "
+"an\n"
+"argument, so it cannot appear in a process list."
+msgstr ""
 
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
 msgstr "Veggfóðurvalið byrjar í innifaldaða safninu, og\n"
@@ -13531,6 +16566,15 @@ msgstr ""
 
 msgid "The web Store"
 msgstr "Netverslunin"
+
+msgid "The web Store lists apps you can install on UFLinux."
+msgstr ""
+
+msgid "The web, with uBlock Origin and a codec filter"
+msgstr ""
+
+msgid "The window layouts you saved."
+msgstr ""
 
 msgid ""
 "The wizard offers the same disk choices and software suites as the "
@@ -13582,6 +16626,10 @@ msgstr "Staðfestu þá byggingarvottorðið með "
 msgid "There is no "
 msgstr "Það er ekkert "
 
+#, fuzzy
+msgid "There is no root password"
+msgstr "Það er ekkert "
+
 msgid ""
 "These are QEMU software-rendering measurements. Background figures include "
 "the session service\n"
@@ -13603,6 +16651,13 @@ msgstr ""
 msgid "These controls help reproducibility, but "
 msgstr "Þessir stýribúnaðar hjálpa til við endurtekjanleika, en "
 
+msgid ""
+"These names are the ones the Start menu, the taskbar and Files show. The "
+"name in\n"
+"brackets is the upstream project, which is what a repository calls the same "
+"app."
+msgstr ""
+
 msgid "These pages are a reader-facing rewrite of the developer notes in "
 msgstr ""
 "Þessar síður eru yfirskrifað útgáfa fyrir lesendur af "
@@ -13610,6 +16665,9 @@ msgstr ""
 
 msgid "These steps describe the current installer. See "
 msgstr "Þessir skref lýsa núverandi uppsetningarforriti. Sjá "
+
+msgid "third"
+msgstr ""
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr "Þessi skjölunarsíða er unnin úr athugasemdum forritarans í\n"
@@ -13733,8 +16791,26 @@ msgstr ""
 "hluti af\n"
 "grunnmyndinni."
 
+msgid "Toggle the output and the input."
+msgstr ""
+
 msgid "Toggle the virtual desktop Overview"
 msgstr "Skipta um sýndarskjáborð Yfirlit"
+
+msgid "Torrents and magnet links"
+msgstr ""
+
+msgid ""
+"Translations come from the application when it ships them. Where it does "
+"not, UFLinux\n"
+"supplies the launcher wording, which is why the Start menu reads in one "
+"language\n"
+"instead of a mixture. Icons come from the installed icon theme, with Adwaita "
+"as the\n"
+"fallback; an application that ships no usable icon is the one case where a "
+"UFLinux\n"
+"recipe adds artwork of its own, and\n"
+msgstr ""
 
 msgid "Trash"
 msgstr "Ruslið"
@@ -13745,8 +16821,25 @@ msgstr "Ruslið og Bluetooth"
 msgid "Tray icons"
 msgstr "Táknum í skúffunni"
 
+msgid "Troubleshooting"
+msgstr ""
+
+msgid "Trust"
+msgstr ""
+
 msgid "Try again"
 msgstr "Reyna aftur"
+
+msgid ""
+"Try another port, and for an external drive another cable: most\n"
+"\"dead\" drives are a cable."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Try or\n"
+"install UFlinux"
+msgstr "Setja inn UFlinux"
 
 msgid "Try the keys you plan to use in your password."
 msgstr "Prófaðu lyklana sem þú ætlar að nota í lykilorðinu þínu."
@@ -13761,11 +16854,30 @@ msgstr ""
 "Kveiktu á prentun og skönnun í UFLinux, bættu prentara við og notaðu "
 "Document Scanner."
 
+#, fuzzy
+msgid "Turn printing on to add a printer and share jobs on your network."
+msgstr ""
+"Kveiktu á prentun og skönnun í UFLinux, bættu prentara við og notaðu "
+"Document Scanner."
+
+#, fuzzy
+msgid "Turn the CPU vulnerability workarounds back on from the next boot."
+msgstr "Lausnir við viðkvæmni í örgjörva"
+
+#, fuzzy
+msgid "Turning a repository source on or off"
+msgstr "Þegar geymsla svarar ekki"
+
 msgid "Turning it off"
 msgstr "Að slökkva á því"
 
 msgid "Turning printing on"
 msgstr "Að kveikja á prentun"
+
+msgid ""
+"Two app stores come ready to use on UFLinux. Where Flatpak apps come from, "
+"where they are installed, and how they update."
+msgstr ""
 
 msgid "Two consequences follow:"
 msgstr "Tvær afleiðingar fylgja:"
@@ -13773,8 +16885,31 @@ msgstr "Tvær afleiðingar fylgja:"
 msgid "Two decisions, both about what happens before the desktop appears."
 msgstr "Tvær ákvarðanir, báðar um hvað gerist áður en skjáborðið birtist."
 
+msgid "Two deliberate trade-offs"
+msgstr ""
+
 msgid "Two levers make the desktop easier to read:"
 msgstr "Tveir stillingar gera skrifborðið auðlesanlegra:"
+
+msgid ""
+"Two more choices are readable from a running machine. Transparent huge pages "
+"default\n"
+"to "
+msgstr ""
+
+msgid "Two small tools come with Disks for the same job from the other end:"
+msgstr ""
+
+msgid "Two things that look like bugs and are not"
+msgstr ""
+
+msgid "Two things worth knowing about the session"
+msgstr ""
+
+msgid ""
+"Two ways to\n"
+"install"
+msgstr ""
 
 msgid "Two websites cover the same software from two points of view: the "
 msgstr "Tvær vefsíður ná yfir sama hugbúnað frá tveimur hliðum: "
@@ -13846,6 +16981,10 @@ msgstr ""
 "kerfi og\n"
 "verða ekki fyrir áhrifum."
 
+#, fuzzy
+msgid "UEFI firmware"
+msgstr "Vélbúnaður"
+
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr "UEFI GRUB valmynd, seríuuppsetning og uppsett XFS endurræsing"
 
@@ -13866,6 +17005,14 @@ msgstr "UFLinux"
 
 msgid "UFLinux "
 msgstr "UFLinux "
+
+msgid ""
+"UFLinux boots through GRUB, which offers a small menu before the system "
+"starts.\n"
+"The installation writes the menu once and keeps it out of the way "
+"afterwards, so\n"
+"an ordinary restart shows the startup animation and then the sign-in screen."
+msgstr ""
 
 msgid "UFLinux boots with "
 msgstr "UFLinux ræsir með "
@@ -13944,6 +17091,14 @@ msgid ""
 msgstr ""
 "UFLinux er sjálfstæð, léttvæg Linux-útgáfa byggð á Alpine Linux með eigin "
 "Wayland skjáborði."
+
+msgid ""
+"UFLinux is built on Alpine and keeps its security model, with two changes "
+"you will\n"
+"notice straight away: the root account is locked, and almost everything that "
+"needs\n"
+"it happens through a prompt for "
+msgstr ""
 
 msgid "UFLinux ISO initramfs and signed modloop images use "
 msgstr "UFLinux ISO initramfs og undirritaðar modloop-myndir nota "
@@ -14130,6 +17285,12 @@ msgstr "UFlinux-project/store"
 msgid "UFLinux's own code and packages are "
 msgstr "UFLinux eigin kóði og pakkar eru "
 
+#, fuzzy
+msgid "Under "
+msgstr ""
+"\n"
+"undir "
+
 msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls "
 "the stock\n"
@@ -14138,6 +17299,9 @@ msgstr ""
 "Neðan við tengir lotuþjónustan hvorki libcups né libsane: hún kallar "
 "staðlaða\n"
 " skipanalínutólin ("
+
+msgid "Undo the last change."
+msgstr ""
 
 msgid "Unmount"
 msgstr "Aftengja"
@@ -14148,6 +17312,14 @@ msgid ""
 msgstr ""
 "Afmontaðu markskráakerfin og fjarlægðu miðilinn áður en uppsett kerfi er "
 "ræst."
+
+#, fuzzy
+msgid "Unsupported"
+msgstr "studd"
+
+#, fuzzy
+msgid "Update All"
+msgstr "Uppfærslur"
 
 msgid "Update the "
 msgstr "Uppfærðu "
@@ -14239,6 +17411,9 @@ msgstr "user / user"
 msgid "User preferences live under "
 msgstr "Notandavildir eru undir "
 
+msgid "Users"
+msgstr ""
+
 msgid ""
 "userspace for the open NVIDIA kernel modules: driver, libraries, utilities, "
 "firmware, OpenCL (five)"
@@ -14284,6 +17459,12 @@ msgstr "Að sannreyna niðurhalið"
 msgid "Verifying published artifacts"
 msgstr "Að sannreyna birtaða artifacts"
 
+msgid "Video files and streams"
+msgstr ""
+
+msgid "Video Player"
+msgstr ""
+
 msgid "VideoCore firmware"
 msgstr "VideoCore-kerfi"
 
@@ -14292,6 +17473,9 @@ msgstr "VideoCore-kerfi með "
 
 msgid "VideoCore firmware, which loads the kernel directly"
 msgstr "VideoCore-kerfi, sem hleður kjarnanum beint"
+
+msgid "Videos"
+msgstr ""
 
 msgid "View and sort"
 msgstr "Skoða og raða"
@@ -14323,6 +17507,9 @@ msgstr ""
 "úttak á hverju úttaki. Staðbundna skjáborðshýlin dregur þau sjálft á "
 "bakgrunn\n"
 "yfirborð — enginn sérstakur veggfóðisdæmon er til."
+
+msgid "Wallpaper, theme choice, sign-in picture."
+msgstr ""
 
 msgid "Wallpapers"
 msgstr "Veggfóður"
@@ -14363,11 +17550,19 @@ msgstr "Hvað lota kostar"
 msgid "What about Secure Boot?"
 msgstr "Hvað með Secure Boot?"
 
+#, fuzzy
+msgid "What asks for a password"
+msgstr "án lykilorðs"
+
 msgid "What enabling does to the network"
 msgstr "Hvað virkjun gerir við netið"
 
 msgid "What every target does get checked"
 msgstr "Hvað allir markmið eru skoðuð"
+
+#, fuzzy
+msgid "What Files says"
+msgstr "Hvað það er"
 
 msgid "What gets written"
 msgstr "Það sem er skrifað"
@@ -14378,6 +17573,10 @@ msgstr ""
 "Það sem raunverulega hefur verið prófað, með mældu tölunum — og það sem ekki "
 "hefur."
 
+#, fuzzy
+msgid "What is built"
+msgstr "Hvernig það er byggt"
+
 msgid "What is covered"
 msgstr "Það sem er fjallað um"
 
@@ -14387,17 +17586,41 @@ msgstr "Það sem er í myndinni"
 msgid "What is in the library"
 msgstr "Það sem er í bókasafninu"
 
+#, fuzzy
+msgid "What is reachable from the network"
+msgstr "Hvað virkjun gerir við netið"
+
 msgid "What is UFLinux?"
 msgstr "Hvað er UFLinux?"
 
+#, fuzzy
+msgid "What it decides"
+msgstr "Hvað það gerir"
+
 msgid "What it does"
+msgstr "Hvað það gerir"
+
+#, fuzzy
+msgid "What it holds"
 msgstr "Hvað það gerir"
 
 msgid "What it is"
 msgstr "Hvað það er"
 
+#, fuzzy
+msgid "What it is for"
+msgstr "Fyrir hvern þetta er"
+
+#, fuzzy
+msgid "What it means"
+msgstr "Það sem það mældi"
+
 msgid "What it measured"
 msgstr "Það sem það mældi"
+
+#, fuzzy
+msgid "What it needs at runtime"
+msgstr "Það sem er í myndinni"
 
 msgid "What lives there"
 msgstr "Það sem lifir þar"
@@ -14411,11 +17634,29 @@ msgstr "Hvað sendir tilkynningar"
 msgid "What starts when you sign in"
 msgstr "Hvað ræist þegar þú skráir þig inn"
 
+msgid "What the browser does by default"
+msgstr ""
+
+#, fuzzy
+msgid "What the entries actually change"
+msgstr "Hvað prófunirnar raunverulega prófa"
+
+msgid "What the feed holds, per package and architecture."
+msgstr ""
+
 msgid "What the initramfs carries"
 msgstr "Það sem initramfs ber"
 
+#, fuzzy
+msgid "What the Install button does"
+msgstr "Hvað hver keyrsla gerir"
+
 msgid "What the lockfile pins"
 msgstr "Hvað lockfile festir"
+
+#, fuzzy
+msgid "What the repository holds"
+msgstr "Pages-geymslan veitir "
 
 msgid "What the test suite checks"
 msgstr "Hvað prófunarsafnið athugar"
@@ -14429,6 +17670,15 @@ msgid ""
 msgstr ""
 "Það sem UFLinux lotan samanstendur af — Pila, uflinux-desktop skelinni, "
 "lotuþjónustunni og forritunum sem eru send með."
+
+#, fuzzy
+msgid "What to do"
+msgstr "Hvað það gerir"
+
+msgid ""
+"What to do when something on a UFLinux desktop does not behave — by symptom, "
+"with the commands that answer the question."
+msgstr ""
 
 msgid "What to expect on unusual hardware"
 msgstr "Hvað búast má við á óvenjulegri vélbúnaði"
@@ -14485,8 +17735,21 @@ msgstr ""
 msgid "When installation finishes, choose "
 msgstr "Þegar uppsetningin er lokið, veldu "
 
+msgid ""
+"When several sources offer one application, Store shows one page for it and "
+"lists\n"
+"the copies under "
+msgstr ""
+
 msgid "When something fails"
 msgstr "Þegar eitthvað fer úrskeiðis"
+
+#, fuzzy
+msgid "When the desktop will not start"
+msgstr "Ef skrifborðið birtist ekki"
+
+msgid "When the machine feels slow"
+msgstr ""
 
 msgid "When to use a PC image instead of the ISO"
 msgstr "Hvenær á að nota PC-mynd í stað ISO-skrárinnar"
@@ -14500,17 +17763,32 @@ msgstr "Hvar"
 msgid "Where configuration lives"
 msgstr "Hvar stillingarnar eru"
 
+msgid "Where do my desktop settings live, and how do I start over?"
+msgstr ""
+
 msgid "Where each asset comes from"
 msgstr "Hvaðan hver auðlind kemur"
 
 msgid "Where is "
 msgstr "Hvar er "
 
+#, fuzzy
+msgid "Where it runs"
+msgstr "Hvar er "
+
 msgid "Where the files are"
+msgstr "Hvar skrárnar eru"
+
+#, fuzzy
+msgid "Where the files go"
 msgstr "Hvar skrárnar eru"
 
 msgid "Where the kernel comes from"
 msgstr "Hvaðan kjarninn kemur"
+
+#, fuzzy
+msgid "Where things take space"
+msgstr "Stillingarvinnusvæðið"
 
 msgid "Where to file things"
 msgstr "Hvar á að geyma hluti"
@@ -14533,10 +17811,19 @@ msgstr ""
 "að hreinsa þær."
 
 msgid ""
+"Where UFLinux software comes from: the signed repository, its signing key, "
+"what the server keeps, and how apk reads it."
+msgstr ""
+
+msgid ""
 "Where UFLinux's icons, wallpapers and logo come from, and what licences "
 "apply."
 msgstr ""
 "Hvaðan táknið, veggfóðrið og merkið hjá UFLinux koma, og hvaða leyfi gilda."
+
+#, fuzzy
+msgid "Where your own settings are"
+msgstr "Eigin stillingar búa undir "
 
 msgid "Which artifact to trust most"
 msgstr "Hvaða artifact má treysta mest"
@@ -14550,6 +17837,9 @@ msgid ""
 msgstr ""
 "Fyrir hvaða örgjörvakerfi UFLinux býr til ISO-skrár, og hversu mikið af því "
 "hefur í raun verið prófað við ræsingu."
+
+msgid "Which graphics path the compositor is using."
+msgstr ""
 
 msgid "Which layout"
 msgstr "Hvaða uppsetning"
@@ -14581,6 +17871,12 @@ msgid ""
 msgstr ""
 "Hvers vegna UFLinux ISO-skrár nota Zstandard fyrir initramfs og modloop, og "
 "hvað það breytti varðandi myndastærðir."
+
+msgid "Why you may not see the menu"
+msgstr ""
+
+msgid "Wi-Fi is blocked."
+msgstr ""
 
 # Matched against installed GNOME translation catalogs.
 msgid "Window"
@@ -14628,6 +17924,9 @@ msgstr "Vinna með skjalasöfnum"
 msgid "Workarounds for CPU vulnerabilities."
 msgstr "Kringumferðir fyrir veikleika í örgjörva."
 
+msgid "Write a hardware report without running any benchmark."
+msgstr ""
+
 msgid "Write the "
 msgstr "Skrifaðu "
 
@@ -14635,6 +17934,10 @@ msgid "Write the ISO to a USB stick with GNOME Disks, "
 msgstr "Skrifa ISO-ið á USB-minnisstykki með GNOME Disks, "
 
 msgid "Writing an image"
+msgstr "Að skrifa mynd"
+
+#, fuzzy
+msgid "Writing an image to a stick"
 msgstr "Að skrifa mynd"
 
 msgid "Writing it"
@@ -14658,6 +17961,9 @@ msgstr "XFS"
 msgid "XFS on thin LVM"
 msgstr "XFS á þunnu LVM"
 
+msgid "Yes — "
+msgstr ""
+
 msgid ""
 "Yes — put a file in the right place and it replaces the packaged default "
 "rather than\n"
@@ -14669,6 +17975,12 @@ msgstr ""
 
 msgid "Yes. The "
 msgstr "Já. Það "
+
+#, fuzzy
+msgid "Yes. The Store hides libraries and system tools from browsing, so "
+msgstr ""
+"Búðin felur kerfisverkfæri, bókasöfn og aðra íhluti fyrir vafrun í forrit\n"
+" sjálfgefið. Veldu "
 
 msgid "You can change these preferences later in "
 msgstr "Þú getur breytt þessum stillingum síðar í "
@@ -14696,6 +18008,14 @@ msgstr "Þú getur gert allt þetta grafískt í "
 
 msgid "You can finish setup without a network connection."
 msgstr "Þú getur lokið uppsetningunni án nettengingar."
+
+msgid "You can type the same words yourself. Highlight an entry, press "
+msgstr ""
+
+msgid ""
+"You edited that file and the update would have overwritten it. Compare the "
+"two and keep one. See "
+msgstr ""
 
 msgid ""
 "you want a re-flashable golden image: a known-good disk state you can put "
@@ -14738,8 +18058,33 @@ msgstr "þín val"
 msgid "Your installed system is unaffected"
 msgstr "Uppsett kerfið þitt verður ekki fyrir áhrifum"
 
+#, fuzzy
+msgid "Your own compositor settings, if you added any."
+msgstr "Eigin stillingar búa undir "
+
+#, fuzzy
+msgid "Your own files live in "
+msgstr "Eigin stillingar búa undir "
+
+msgid "Your own files, ready to open"
+msgstr ""
+
 msgid "Your own settings live under "
 msgstr "Eigin stillingar búa undir "
+
+#, fuzzy
+msgid "Your password"
+msgstr " lykilorð:"
+
+msgid "Your password, for that one tab."
+msgstr ""
+
+msgid "Your password, from the panel that changes it."
+msgstr ""
+
+#, fuzzy
+msgid "Your password."
+msgstr " lykilorð:"
 
 msgid ""
 "your preferences, including the source order and per-application choices"
@@ -14774,6 +18119,25 @@ msgstr "zswap"
 
 msgid "zswap "
 msgstr "zswap "
+
+#~ msgid ""
+#~ " — a single-window compositor used only for the\n"
+#~ "login screen, not for the desktop. Signing in runs "
+#~ msgstr ""
+#~ " — samsetningartæki með einu glugga sem er aðeins notað fyrir\n"
+#~ "innskráningarskjáinn, ekki fyrir skjáborðið. Innskráning fer fram "
+
+#~ msgid " option. Pila uses the "
+#~ msgstr " valkostur. Pila notar "
+
+#~ msgid "Greeter"
+#~ msgstr "Velkomuborð"
+
+#~ msgid "ReGreet (one)"
+#~ msgstr "ReGreet (eitt)"
+
+#~ msgid "ReGreet with the adw-gtk3 dark theme"
+#~ msgstr "Endurkveðja með adw-gtk3 dökkum þema"
 
 #~ msgid ""
 #~ "\n"
@@ -14982,9 +18346,6 @@ msgstr "zswap "
 #~ msgid " DNS record (a "
 #~ msgstr " DNS-færsla (a "
 
-#~ msgid " elsewhere — "
-#~ msgstr " annars staðar — "
-
 #~ msgid " environment to allow deployment from version tags such as "
 #~ msgstr " umhverfi til að leyfa útfærslu frá útgáfumerkjum eins og "
 
@@ -15037,9 +18398,6 @@ msgstr "zswap "
 
 #~ msgid " for what else changes when you take over a fork."
 #~ msgstr " fyrir hvað annað breytist þegar þú tekur yfir gaffal?"
-
-#~ msgid " from "
-#~ msgstr " frá "
 
 #~ msgid ""
 #~ " from a plain public-key PEM, so an X.509 certificate is not accepted\n"
@@ -15218,9 +18576,6 @@ msgstr "zswap "
 #~ "Uppstreymis\n"
 #~ "pakkar og ISO-skrár eru ekki hýstir á Pages."
 
-#~ msgid " on "
-#~ msgstr " á "
-
 #~ msgid ""
 #~ " on every architecture. Only x86_64 and aarch64 install a UFLinux kernel\n"
 #~ "flavour; ppc64le and riscv64 install Alpine's "
@@ -15288,9 +18643,6 @@ msgstr "zswap "
 #~ "er að endurraða föstum hnöppum með því að draga einn yfir annan; nýja "
 #~ "röðin er skrifuð aftur í sama skrána, og ólesanleg skrá fellir sig aftur "
 #~ "á sjálfgefnar stillingar í stað þess að loka spjaldinu."
-
-#~ msgid " record pointing at the repository's\n"
-#~ msgstr " skrá sem bendir á gagnageymsluna\n"
 
 #~ msgid " release secrets."
 #~ msgstr " losa leyndarmál."
@@ -15542,9 +18894,6 @@ msgstr "zswap "
 #~ msgid ", from the apps repository)"
 #~ msgstr ", úr forritasafninu)"
 
-#~ msgid ", label "
-#~ msgstr ", merki "
-
 #~ msgid ", pinned in the "
 #~ msgstr ", fest í "
 
@@ -15715,9 +19064,6 @@ msgstr "zswap "
 #~ "Útgáfumerki myndar safn útgáfupakka og gerir lykilinn aðgengilegan aðeins "
 #~ "traustum undirskriftar-,\n"
 #~ "samsetningar- og birtingarverkefnum."
-
-#~ msgid "Add the "
-#~ msgstr "Bæta við "
 
 #~ msgid ""
 #~ "An installed UFLinux system is an Alpine system. Updates are ordinary "
@@ -16092,9 +19438,6 @@ msgstr "zswap "
 #~ msgid "separate"
 #~ msgstr "aðskilja"
 
-#~ msgid "Settings → Pages"
-#~ msgstr "Stillingar → Síður"
-
 #~ msgid "Settings → Secrets and variables → Actions"
 #~ msgstr "Stillingar → Leyndarmál og breytur → Aðgerðir"
 
@@ -16130,15 +19473,6 @@ msgstr "zswap "
 #~ msgid "The distribution repository uses a custom Pages domain:"
 #~ msgstr "Dreifingargeymslan notar sérsniðið Pages-lén:"
 
-#~ msgid ""
-#~ "the full stable update repository list — the signed UFLinux repository, "
-#~ "the matching\n"
-#~ "Alpine "
-#~ msgstr ""
-#~ "Heildarlistinn yfir geymslur fyrir stöðugleikaaðuppfærslur — undirritaða "
-#~ "UFLinux geymsluna, samsvarandi\n"
-#~ " Alpine "
-
 #~ msgid "The kernel repository is signed with its "
 #~ msgstr "Kernel-geymslan er undirritað með sínum "
 
@@ -16165,9 +19499,6 @@ msgstr "zswap "
 #~ "the package project URL, which should point at your actual repository."
 #~ msgstr ""
 #~ "vefslóð pakkaverkefnisins, sem ætti að vísa í raunverulega geymsluna þína."
-
-#~ msgid "The Pages repository provides "
-#~ msgstr "Pages-geymslan veitir "
 
 #~ msgid "The repository keeps the current generation and "
 #~ msgstr "Geymslan heldur núverandi kynslóð og "
@@ -16263,9 +19594,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ "Sannreynir innkomandi þróunarsignatur, skiptir aðeins út APK v2-"
 #~ "signatursstreymið, skrifar undir vísitölur og sannreynir niðurstöðurnar."
-
-#~ msgid "What each run does"
-#~ msgstr "Hvað hver keyrsla gerir"
 
 #~ msgid "What they are"
 #~ msgstr "Hvað þau eru"
@@ -16368,9 +19696,6 @@ msgstr "zswap "
 #~ "diskbreytingarnar\n"
 #~ "og staðfestu uppsetninguna. Veldu "
 
-#~ msgid " root at "
-#~ msgstr " rót í "
-
 #~ msgid ""
 #~ " to\n"
 #~ "request another check."
@@ -16446,9 +19771,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ ".\n"
 #~ "Veldu "
-
-#~ msgid ". Leave space for the installed files and package cache."
-#~ msgstr ". Skilðu eftir pláss fyrir uppsettu skrárnar og pakkaþjöppuna."
 
 #~ msgid ""
 #~ ". Live images unpack into a tmpfs root whose default capacity is 75% of "
@@ -16540,9 +19862,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ "Hægrismelltu á möppu til að framkvæma aðgerðir eins og að opna hana í "
 #~ "nýrri flipa eða glugga."
-
-#~ msgid "Scan for networks"
-#~ msgstr "Leita að netkerfum"
 
 #~ msgid "Search key"
 #~ msgstr "Leitarlykill"

@@ -64,6 +64,26 @@ To review a downloaded `.apk` or `.flatpakref`, choose **Install from File…**
 in the three-dot menu or open it from Files. An APK whose signature cannot be
 verified requires separate confirmation and fresh administrator authorization.
 
+### All users or only you
+
+A Flatpak can be installed for everyone on the machine or for you alone. The
+choice is **Flatpak installs** on **Manage → Preferences**, and it defaults to
+**All users**, which is why the first Flatpak install asks for your password.
+**Only me** installs into your own folder with no authentication at all, and hides
+those applications from other accounts. See
+[Flatpak apps](./flatpak.md#installing-for-everyone-or-just-for-you).
+
+### Preferences
+
+**Manage → Preferences** offers two choices: who Flatpak applications are installed
+for, and whether the store checks for updates in the background when you log in and
+come online. The rest of its behaviour is recorded in
+`~/.config/uflinux/software/preferences.json` — the source order, the choices you
+made per application, how often to refresh (hourly by default), whether to treat the
+connection as metered, which then hides screenshots and asks before a large
+download, and the size above which a download is confirmed. That file is where those
+are changed.
+
 ## System tools and components
 
 The store hides system tools, libraries and other components from app
@@ -106,9 +126,21 @@ offline if you ask.
 | `~/.config/uflinux/software/` | your preferences, including the source order and per-application choices |
 | `/etc/apk/repositories` | the repositories themselves, which stay the system's |
 | `/usr/share/uflinux/software/aliases.json` | maps APK packages from UFLinux to applications, including apps you have yet to install |
+| `/var/lib/flatpak` | Flatpak applications installed for all users |
+| `~/.local/share/flatpak` | Flatpak applications installed for you alone |
+| `~/.var/app/` | an installed Flatpak application's own settings and data |
 
 Deleting the cache directory costs one round of downloads and loses nothing else:
 it is a cache, and the store rebuilds it on the next refresh.
+
+From a script, the store answers to `appstream://` URIs:
+
+```sh
+uflinux-software --show org.gimp.GIMP        # open one application's page
+uflinux-software --install org.gimp.GIMP     # open it and install
+```
+
+See [Command line reference](../reference/command-line.md).
 
 See [Updates and packages](../updating.md) for system package management.
 

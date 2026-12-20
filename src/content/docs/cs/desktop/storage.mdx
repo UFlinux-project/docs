@@ -1,0 +1,105 @@
+---
+title: Disky a úložiště
+description: Zkontrolujte stav disku, naformátujte klíč, otevřete šifrovaný disk a zapište obraz disku z pracovního prostředí UFLinux.
+---
+
+import ScreenshotPlaceholder from '../../../../components/ScreenshotPlaceholder.astro';
+
+**Disky** se starají o všechno, co není soubor: oddíly, formáty, kontrolu stavu a
+obrazy celých disků. **Soubory** pokrývají každodenní polovinu stejného tématu —
+připojit klíč, vysunout kartu a vidět, kolik místa zbývá.
+
+<ScreenshotPlaceholder name="storage-disks" title="Disky s zobrazovaným USB zařízením, jeho jedním oddílem a otevřenou nabídkou" czech="Disky s zobrazovaným USB zařízením, jeho jedním oddílem a otevřenou nabídkou" />
+
+## Když něco zapojíte
+
+USB klíč, karta paměti nebo telefon se objeví v postranním panelu **Souborů** a na
+jejich stránce **Počítač**, kde každý disk říká, co obsahuje a kolik místa na něm
+zbývá. Disk otevřete kliknutím; než ho vytáhnete, použijte v jeho nabídce
+**Odpojit** nebo **Vysunout**. Připojení vašeho výměnného média nevyžaduje heslo.
+
+Disk o sobě může říct víc než jednu věc:
+
+| Co Soubory říkají | Co to znamená |
+| --- | --- |
+| **Jen pro čtení** | Médium je chráněno proti zápisu nebo připojeno jen pro čtení. |
+| **Uzamčeno** | Svazek je šifrovaný. Heslo zadejte pro otevření. |
+| **Nepřipojeno** | Formát přečíst umí, ale zatím nepřipojilo. Klikněte na **Připojit**. |
+| **Nepodporováno** | Žádný nástroj v tomto počítači tento formát nepřečte. |
+| **Málo místa** | Svazek je téměř plný, takže kopírování do něj může selhat. |
+
+Formátování disku nebo cokoli, co mění tabulku oddílů, se nejprve zeptá na heslo.
+Stejná pravidla chrání systémový oddíl, takže chyba v Souborech nedokáže udělat z
+počítače nbootovatelný stroj.
+
+## Disky
+
+Otevřete **Disky** z nabídky Start. Vlevo zvolte disk a Disky zobrazí jeho oddíly,
+velikost a to, co se v nich nachází. Nabídka nad diskem a nabídka nad oddílem mezi
+sebou nabízejí:
+
+- **Formátovat disk** a **Formátovat oddíl** s volbou souborového systému a
+  volitelným názvem. Formátování obsah smaže, takže nejprve zkontrolujte, který disk
+  je vybraný.
+- **Změnit velikost** pro zvětšení nebo zmenšení oddílu do volného místa.
+- **Rychlostní test**, měření čtecí a zapisovací rychlosti tohoto oddílu.
+- **SMART atributy**, vlastní hlášení stavu disku: teplota, přealokované sektory,
+  hodiny provozu a verdikt samotného disku. Stávající hlášení stojí za to řešit,
+  dokud počítač ještě startuje.
+- **Obnovit obraz disku** a **Vytvořit obraz disku**, které zapsanou kopii celého
+  disku zapišou na zařízení, nebo uloží zařízení do souboru.
+- **Logické svazky**, tedy oddíly uvnitř svazkové grupy. UFLinux instaluje `/` a
+  `/home` jako dva logické svazky v jednom tenkém fondu, takže tady je uvidíte a
+  můžete je zvětšit. Viz [Instalace](../installing.md).
+
+**Disky** otevírají i soubory `.img.zst` a `.iso.zst`: když na některém zvolíte
+**Obnovit obraz disku**, rozbaluje se při zápisu, takže stažený obraz nemusíte nejprve
+rozbalit.
+
+### Zápis obrazu na klíč
+
+Stejnou práci z druhého konce dělají dva malé nástroje, které jsou s Disky:
+
+- **Zápis obrazu disku** zapíše soubor `.iso` nebo `.img` na USB klíč; tak vzniká
+  instalační médium.
+- **Připojení obrazu disku** otevře soubor obrazu jako složku, takže se do něj
+  podíváte, aniž byste něco zapisovali.
+
+Oba se v nabídce Start objeví ve chvíli, kdy je v Souborech vybraný soubor obrazu, a
+oba se před čímkoli zeptají, na který disk mají zapisovat.
+
+## Šifrované disky
+
+**Disky** umí uložit oddíl jako šifrované zařízení chráněné heslem. Disk se pak v
+Souborech jeví jako **Uzamčeno**, dokud heslo nezadáte, a zamkne se znovu při
+odpojení nebo restartu. Bez hesla nikdo jeho obsah nepřečte, a proto je ztracený
+klíč přežitelný. Mějte kopii dat jinde: zapomenuté heslo nezná cestu zpět.
+
+## Kde se spotřebovává místo
+
+- Vaše soubory jsou v `/home`, na vlastním logickém svazku, takže přeinstalování
+  systému se jich nemusí dotknout.
+- Aplikace a jejich data jsou pod `/`, spolu s cache balíčků.
+- Odkládací soubor `/swapfile` a komprimovaná paměť před ním patří systému, ne vám.
+  Obojí popisuje [Komprese paměti](../reference/memory-compression.md).
+
+**Soubory** ukazují volné místo na každém disku na své stránce **Počítač** a
+`df -h` v terminálu dá stejná čísla pro celý počítač. Když potřebujete uvolnit
+místo, začněte ve složce **Stahování**, pak **Koš** — ten vysypte v Souborech,
+protože smazané soubory disk zabírají, dokud to neuděláte — a pak odeberte aplikace,
+které už nepoužíváte, v [Store](./software.md).
+
+## Když disk přestane odpovídat
+
+1. Zkuste jiný port a u externího disku i jiný kabel: většina „mrtvých" disků je
+   kabel.
+2. Podívejte se na disk v **Discích**. Disk, který se tam objeví, ale nechce se
+   připojit, má obvykle souborový systém, který počítač nezná.
+3. Přečtěte si **SMART atributy**. Přealokované nebo čekající sektory znamenají, že
+   umírá disk, ne software.
+4. U šifrovaného svazku, který šel dřív otevřít, zkontrolujte rozložení klávesnice:
+   heslo se zadává přesně tak, jak vypadá.
+
+Informace o systému vypíšou každé úložiště, které kernel našel, s modelem, kapacitou
+a ovladačem, a dovedou výčet exportovat jako hlášení — viz
+[Informace o systému](./system-information.md).

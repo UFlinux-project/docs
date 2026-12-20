@@ -1,0 +1,104 @@
+---
+title: Adding an application
+description: How a program becomes an application on UFLinux — the recipe, the pin, the metadata that makes it appear, and how it reaches a user's Store.
+---
+
+An application reaches a UFLinux desktop by one of two routes. It is **packaged**
+by the project, built from source for four architectures and published to the same
+signed repository as the system itself, or it is **published by its upstream** as a
+Flatpak and simply offered alongside the packaged ones. Both routes end at the same
+Start menu entry. This page is about the first, harder route, and about the metadata
+both need.
+
+## The recipe
+
+Packaged applications live in the `apps` repository, one directory per package under
+`aports/apps/`, each holding an Alpine `APKBUILD` recipe plus any downstream patches.
+A recipe names:
+
+- **What is built**: the upstream source, pinned to one commit or release, with its
+  checksum. A pin is a commit, not a branch, so a rebuild months later produces the
+  same binary.
+- **Where it runs**: `x86_64`, `aarch64`, `ppc64le`, `riscv64`. A package that cannot
+  build on an emulated architecture says so here rather than failing the release.
+- **How it is compiled**: most recipes build with Clang and link-time optimisation,
+  and the busiest ones use profile-guided optimisation on the native architectures,
+  where the training run can be measured rather than emulated.
+- **What it needs at runtime**, package by package. The dependency list is treated as
+  a description of advertised features: an application that offers per-process network
+  usage depends on the tool that measures it, because otherwise the feature is a blank
+  row rather than a program.
+- **Subpackages**, where a program has a part that needs different privileges or a
+  different set of libraries than its window does.
+
+Patches are downstream changes that upstream does not have yet, kept as a series
+rather than a fork. Each one carries a comment saying what it does and why UFLinux
+wants it, and the goal is always to send it upstream and delete the file.
+
+## Keeping it current
+
+Pins are re-checked once a day by a script per package: `scripts/update-files.py` for
+the file manager, `scripts/update-software.py` for the Store, and so on. Each script
+knows what its upstream publishes and how to recognise a real release, rewrites the
+version and the checksums it owns, and leaves everything else alone. Run one with
+`--check` to see what it would change without changing it:
+
+```sh
+python3 scripts/update-software.py --check
+```
+
+A maintainer bumps by hand to pin something *below* the newest release, or to ship a
+fix without waiting for the daily run.
+
+## Getting into the repository
+
+A built package is published to the **applications** project of the UFLinux feed, next
+to the system packages and under the same signing key. Publication checks that every
+application the release is supposed to ship is actually present for every
+architecture, so a release either has an application or does not exist.
+[CI and publishing](./ci-and-publishing.md) covers the pipeline, and
+[Packages and repositories](../reference/packages.md) covers what the server then
+serves.
+
+## Making it look right
+
+A package that installs a binary is not yet an application a person can find. Four
+files decide what a user sees:
+
+| File | What it decides |
+| --- | --- |
+| A `.desktop` entry | The name, icon, comment, categories and search keywords in the Start menu, the panel and Files. |
+| An AppStream `.metainfo.xml` | The Store page: summary, description, screenshots, licence, homepage, categories. |
+| `launcher-names.json` | The name UFLinux shows, when the upstream name is a project name rather than what the program is. `io.bassi.Amberol.desktop` becomes **Music Player**, `org.gnome.DiskUtility.desktop` becomes **Disks**. |
+| `aliases.json` | The line that tells the Store this package is an application and which component it is. Alpine publishes no application metadata of its own, so without this line a program is a package with a name, not an entry in a catalogue. |
+
+Translations come from the application when it ships them. Where it does not, UFLinux
+supplies the launcher wording, which is why the Start menu reads in one language
+instead of a mixture. Icons come from the installed icon theme, with Adwaita as the
+fallback; an application that ships no usable icon is the one case where a UFLinux
+recipe adds artwork of its own, and
+[Artwork and licenses](./artwork-and-licenses.md) is where that is recorded.
+
+## The Flatpak route
+
+An application that no repository packages can still be installed, because Flathub and
+FlatPark are configured on every desktop. That route costs the vendor one upload and
+no recipe, and the application arrives with its own libraries, which is also its
+drawback: it is larger, it updates on its own schedule, and it is not built or signed
+by the project. Where an application matters to the desktop itself — the file manager,
+the Store, the browser — it is packaged. Where it is a game or a vendor's own tool,
+Flatpak is usually the better deal for everyone.
+[Flatpak apps](../desktop/flatpak.md) is the user-facing half of this.
+
+## A checklist for proposing one
+
+1. It builds and runs on all four architectures, or explains why not.
+2. The upstream source is pinned to a release or commit with a checksum.
+3. A `.desktop` entry and an AppStream component are installed, with a licence and a
+   homepage that match the recipe.
+4. Its runtime dependencies are the tools its features actually use.
+5. A line in the Store's alias file, so the application is findable by name.
+6. A name in `launcher-names.json` if the upstream name is not what a person would
+   call it.
+7. Anything you had to patch is a patch with a comment, and a link to the upstream
+   issue where it was sent.

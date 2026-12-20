@@ -1,0 +1,96 @@
+---
+title: Booting and recovery
+description: The UFLinux boot menu, what each entry does, and how to get a machine back when the desktop will not start.
+---
+
+import ScreenshotPlaceholder from '../../../components/ScreenshotPlaceholder.astro';
+
+UFLinux boots through GRUB, which offers a small menu before the system starts.
+The installation writes the menu once and keeps it out of the way afterwards, so
+an ordinary restart shows the startup animation and then the sign-in screen.
+
+<ScreenshotPlaceholder name="boot-menu" title="The UFLinux boot menu with its entries and the timeout countdown" czech="Bootovací nabídka UFLinux s položkami a odpočtem časového limitu" />
+
+## The entries
+
+| Entry | What it does |
+| --- | --- |
+| **Start UFlinux** | The normal boot: graphical desktop, quiet messages, startup animation. |
+| **Advanced options** | A submenu with the entries below. Press **a** to jump to it. |
+| **Debug mode** | Boots with every kernel message on screen and no animation, so you can read what happened. |
+| **Console only** | Starts the machine without the desktop: a text login, with the network up. |
+| **Test memory (Memtest86+)** | Runs a memory test instead of booting. Appears when the test is installed. |
+| **UEFI firmware** | Hands over to the firmware's own setup screen. Modern PCs only. |
+
+On a machine that runs the NVIDIA driver, **Start UFlinux** uses that driver and
+the entries inside **Advanced options** are labelled **(standard kernel)**, so you
+can start without the driver when it is the thing that broke.
+
+The live media shows its own menu for thirty seconds on every boot: **Try or
+install UFlinux**, **Debug mode**, **Text installer** and **UEFI firmware**.
+
+## Why you may not see the menu
+
+The installer turns the menu off when it finishes, because the machine boots the
+same way every time and the countdown only slows it down. To bring it back, open
+**Settings → Performance** and turn the boot menu on, or run:
+
+```sh
+uflinux-settingsctl boot-menu show
+```
+
+The menu then waits five seconds. **Settings → Performance** is also where you
+turn the CPU vulnerability workarounds back on; see
+[Kernel and system tuning](./kernel.md#cpu-vulnerability-workarounds).
+
+## What the entries actually change
+
+Each entry boots the same kernel with a different set of arguments, so nothing is
+installed or configured by choosing one:
+
+| Entry | Kernel arguments it adds |
+| --- | --- |
+| **Start UFlinux** | `quiet splash vt.global_cursor_default=0` |
+| **Debug mode** | `loglevel=7 ignore_loglevel debug_init plymouth.enable=0` |
+| **Console only** | `plymouth.enable=0 rc_runlevel=tty` |
+
+You can type the same words yourself. Highlight an entry, press **e**, add them to
+the line that starts with `linux`, and press the key the screen offers to boot.
+Two are worth knowing: `splash=no` skips the startup animation on one boot, and
+`single` is not used here — **Console only** is the UFLinux way to reach a text
+session. See [Startup animation](../desktop/bootsplash.md) for the animation
+itself.
+
+## When the desktop will not start
+
+1. **Boot Console only** from **Advanced options** and sign in with your own
+   account. Everything still works from there: the disk, the network, the
+   package manager.
+2. **Read what the machine has to say.** Messages go to `/var/log/messages`;
+   `less /var/log/messages` opens them and **G** goes to the end. Boot **Debug
+   mode** instead to watch the same messages during startup.
+3. **Undo the last change.** If the trouble began with an update,
+   `doas apk update && doas apk upgrade` again can finish an interrupted one.
+   `doas apk fix NAME` reinstalls the files of one package.
+4. **Rule out your own settings.** Rename your desktop configuration and log in
+   again; the session writes a fresh copy:
+
+   ```sh
+   mv ~/.config/uflinux ~/.config/uflinux.bak
+   ```
+
+   If the desktop now starts, the old folder holds the setting that broke it.
+5. **Rule out the graphics driver.** On an NVIDIA machine, start the entry
+   labelled **(standard kernel)**. If that works, the driver is the place to
+   look; **Settings → NVIDIA Graphics** shows what is installed.
+6. **Start services one at a time.** If the machine hangs during boot, set
+   `rc_parallel="NO"` in `/etc/rc.conf.d/uflinux.conf` and reboot: OpenRC then
+   starts services in order and stops at the one that fails, instead of hiding it
+   behind three others. Put the line back when you are done.
+
+## Getting help
+
+**System Information** collects the hardware inventory, kernel, driver and sensor
+readings into one file you can attach to a report: press **Ctrl+S**, choose a
+format and save. See [System Information](../desktop/system-information.md) and
+[Frequently asked questions](./faq.md#how-do-i-report-a-problem).

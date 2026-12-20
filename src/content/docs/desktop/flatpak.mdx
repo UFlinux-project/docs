@@ -1,0 +1,84 @@
+---
+title: Flatpak apps
+description: Two app stores come ready to use on UFLinux. Where Flatpak apps come from, where they are installed, and how they update.
+---
+
+import ScreenshotPlaceholder from '../../../components/ScreenshotPlaceholder.astro';
+
+[Store](./software.md) is the normal way to install software on UFLinux, and most
+programs it offers come from the UFLinux package repository. Some applications are
+published as **Flatpak** instead: a self-contained bundle that carries its own
+libraries, so the same file runs on any Linux desktop. Two Flatpak catalogues are
+configured before you log in for the first time, and [Store](./software.md) mixes
+their applications into the same list as packaged ones.
+
+| Catalogue | What it holds |
+| --- | --- |
+| **Flathub** | The main Flatpak site. Most vendors publish here first. |
+| **FlatPark** | A smaller catalogue maintained by the Flatpak community itself. |
+
+<ScreenshotPlaceholder name="flatpak-application-page" title="A Store application page offering a packaged and a Flatpak copy of the same program" czech="Stránka aplikace v Obchodu nabízející balíčkovou i Flatpak kopii stejného programu" />
+
+## Choosing where an app comes from
+
+When several sources offer one application, Store shows one page for it and lists
+the copies under **Select a copy to manage it.** The choice is yours and it is
+remembered for that application:
+
+- The packaged copy is smaller, uses the system libraries, and updates with
+  everything else.
+- A Flatpak is larger, because it brings its own runtimes, and updates on its own
+  schedule. It is often the only way to get an application that no repository
+  packages.
+- A Flatpak from a catalogue that is not the project's own repository is not built
+  or signed by UFLinux. Store says which catalogue an entry came from.
+
+## Installing for everyone or just for you
+
+By default a Flatpak is installed **for all users of this computer**, which is why
+Store asks for your password the first time. To install without any authentication,
+change **Flatpak installs** to **Only me** in **Store → Manage → Preferences**.
+Those applications land in your own folder and only you can see or update them.
+
+| Scope | Where the files go | Authentication |
+| --- | --- | --- |
+| All users | `/var/lib/flatpak` | Your password |
+| Only me | `~/.local/share/flatpak` | None |
+
+An application's own settings and cache always go to your home folder, under
+`~/.var/app`, whichever scope you choose.
+
+## Keeping Flatpaks up to date
+
+Flatpak applications share their runtimes, so Store updates all of them in one
+transaction — the same **Update All** button that updates packaged software.
+On the command line:
+
+```sh
+flatpak remotes                    # the catalogues this machine uses
+flatpak list --app                 # what is installed
+flatpak update                     # everything, runtimes included
+flatpak uninstall --unused         # drop runtimes nothing needs any more
+```
+
+Removing a catalogue in Store does not remove the applications installed from it:
+they stay and keep working, they simply stop offering updates.
+
+## Two things that look like bugs and are not
+
+**A FlatPark entry has no description or screenshots.** FlatPark publishes a
+short list of its applications rather than the full metadata Flathub does, so
+Store can show what an application is called and where it came from, but not a
+gallery. Opening the application's own homepage from its page usually answers the
+question.
+
+**An application appears twice in the Start menu.** That happens when a packaged
+copy and a Flatpak copy are both installed. They are separate programs with
+separate settings. Remove the one you do not use in **Store → Manage → Installed**.
+
+## Games
+
+The optional **Gaming** suite offered during installation is a Flatpak suite: it
+installs Steam and Discord from Flathub. On a machine with an NVIDIA card, the
+installer puts the driver in place first, so those applications see the graphics
+driver they were meant to run against.

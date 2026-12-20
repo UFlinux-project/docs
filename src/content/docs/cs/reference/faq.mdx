@@ -89,6 +89,37 @@ WireGuard prostřednictvím VPN démona ConnMan (`connman-vpnd`, ze samostatnéh
 jej připojte, odpojte nebo odstraňte. Soukromé klíče zůstávají v démonu a nikdy nejsou vráceny
 zpět.
 
+## Lze nainstalovat software, který Obchod neuvádí?
+
+Ano. Obchod při procházení skrývá knihovny a systémové nástroje, takže **Zobrazit balíčky**
+v jeho nabídce tu věc často najde hned napoprvé. Krome toho `doas apk add NÁZEV`
+nainstaluje cokoliv v zapnutých repozitářích, včetně těch Alpine, a
+[aplikace Flatpak](../desktop/flatpak.md) z Flathubu nebo FlatParku se nainstalují vedle
+softwaru balíčkového. Stažený `.apk` se otevře v Obchodu k posouzení.
+
+## Kde je moje nastavení prostředí a jak začnu znovu od nuly?
+
+Ve vaší domovské složce, pod `~/.config/uflinux` a `~/.config/pila`. Přemístěte tu složku
+jinam a znovu se přihlaste; relace napíše čerstvou kopii. [Reference příkazového
+řádku](./command-line.md#where-your-own-settings-are) říká, který soubor co obsahuje.
+
+## Je tam firewall?
+
+Žádný není zapnutý, protože pracovní prostředí nenainstaluje žádné naslouchající služby,
+které by bylo čeho chránit. Co to znamená pro počítač ve sdílené síti a co to mění, je v
+[Zabezpečení a oprávnění](./security.md#what-is-reachable-from-the-network).
+
+## Poznám, že disku brzy dojdou síly?
+
+Otevřete **Disky**, zvolte disk a přečtěte jeho **atributy SMART**: přealokované nebo
+čekající sektory a rozsudek „selhávající“ znamenají disk, ne software. Zbytek té obrazovky
+vysvětluje [Disky a úložiště](../desktop/storage.md).
+
+## Můžu si znovu prohlédnout nabídku při startu?
+
+Ano — v **Nastavení → Výkon**, nebo příkazem `uflinux-settingsctl boot-menu show`. K čemu
+které položky slouží, je v [Bootování a obnova](./boot-and-recovery.md).
+
 ## Jak nahlásím problém?
 
 Použijte [sledování problémů repo dokumentace](https://github.com/UFlinux-project/docs/issues)

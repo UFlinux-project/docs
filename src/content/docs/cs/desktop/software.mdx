@@ -62,6 +62,24 @@ Stažené soubory `.apk` a `.flatpakref` otevřete z aplikace Soubory nebo
 volbou instalace ze souboru v nabídce se třemi tečkami. Pokud nelze ověřit
 podpis APK, instalace vyžaduje samostatné potvrzení a nové ověření správce.
 
+### Instalace všem, nebo jen vám
+
+Flatpak se dá nainstalovat všem na počítači, nebo jen vám. Ta volba je
+**Flatpak installs** na **Správa → Předvolby** a ve výchozím nastavení je
+**All users**, proto se první instalace Flatpak ptá na heslo. **Only me**
+instaluje do vaší vlastní složky bez jakéhokoliv ověření a aplikace v ní skryje
+před ostatními účty. Viz [Aplikace Flatpak](./flatpak.md#installing-for-everyone-or-just-for-you).
+
+### Předvolby
+
+**Správa → Předvolby** nabízí dvě rozhodnutí: komu se aplikace Flatpak instalují,
+a jestli obchod kontroluje aktualizace na pozadí, když se přihlásíte a připojíte k
+síti. Zbytek jeho chování je zapsaný v `~/.config/uflinux/software/preferences.json`
+— pořadí zdrojů, volby, které jste udělali pro jednotlivé aplikace, jak často
+obnovovat (výchozí je jednou za hodinu), jestli brát připojení jako zpoplatněné, což
+pak skryje obrázky a ptá se před velkým stáhnutím, a velikost, nad kterou se
+stahování potvrzuje. Tohle je ten soubor, kde se to mění.
+
 ## Systémové nástroje a komponenty
 
 Centrum ve výchozím nastavení při procházení aplikací skrývá systémové
@@ -101,9 +119,21 @@ Stažené indexy se uchovávají a katalog z nich lze znovu sestavit i bez sít�
 | `~/.config/uflinux/software/` | vaše předvolby, včetně pořadí zdrojů a voleb pro jednotlivé aplikace |
 | `/etc/apk/repositories` | repozitáře samotné, které zůstávají součástí systému |
 | `/usr/share/uflinux/software/aliases.json` | přiřazení balíčků APK z repozitáře UFLinux k aplikacím, včetně těch, které ještě nejsou nainstalované |
+| `/var/lib/flatpak` | aplikace Flatpak nainstalované pro všechny uživatele |
+| `~/.local/share/flatpak` | aplikace Flatpak nainstalované jen pro vás |
+| `~/.var/app/` | vlastní nastavení a data nainstalované aplikace Flatpak |
 
 Smazání adresáře s cache stojí jedno dotáhnutí dat a nic víc se neztratí: je to
 cache, příští obnovení ji postaví znovu.
+
+Z terminálu obchod odpovídá na odkazy `appstream://`:
+
+```sh
+uflinux-software --show org.gimp.GIMP        # otevře stránku jedné aplikace
+uflinux-software --install org.gimp.GIMP     # otevře ji a aplikaci nainstaluje
+```
+
+Viz [Reference příkazového řádku](../reference/command-line.md).
 
 Podrobnosti o balíčcích obecněji má stránka [Aktualizace a balíčky](../updating.md).
 

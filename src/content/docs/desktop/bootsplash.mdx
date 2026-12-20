@@ -6,10 +6,14 @@ source: docs/bootsplash.md
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
+import ScreenshotPlaceholder from '../../../components/ScreenshotPlaceholder.astro';
+
 On systems with a usable display, Plymouth places the UFLinux spinner and
 logotype below the firmware logo when the ACPI **BGRT** data is available.
 When it is unavailable, the simplified UFLinux leaf takes that position.
 The leaf and logotype use pinned artwork.
+
+<ScreenshotPlaceholder name="bootsplash-spinner" title="The UFLinux startup animation below a firmware logo" czech="Úvodní animace UFLinux pod logem firmwaru" width={960} height={540} />
 
 ## Turning it off
 

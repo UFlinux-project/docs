@@ -39,6 +39,13 @@ msgstr ""
 
 msgid ""
 "\n"
+"and asks for your password, because changing what a machine installs from is "
+"a\n"
+"system change."
+msgstr ""
+
+msgid ""
+"\n"
 "and is a setting in "
 msgstr ""
 "\n"
@@ -83,6 +90,13 @@ msgstr ""
 "\n"
 "tugann na cnaipí deis duit an t-sceidealóir a stopadh gan an socrú tosaithe "
 "a athrú."
+
+msgid ""
+"\n"
+"by the project, built from source for four architectures and published to "
+"the same\n"
+"signed repository as the system itself, or it is "
+msgstr ""
 
 msgid ""
 "\n"
@@ -195,6 +209,16 @@ msgstr ""
 "sa roghchlár trí phointe nó oscail é ó Comhaid. Teastaíonn deimhniú ar leith "
 "agus údarú úr ó riarthóir ó APK nach féidir a shínithe\n"
 "a fhíorú."
+
+msgid ""
+"\n"
+"installs anything in the enabled repositories, including Alpine's, and\n"
+msgstr ""
+
+msgid ""
+"\n"
+"installs them, verifies the key digest above and "
+msgstr ""
 
 msgid ""
 "\n"
@@ -330,6 +354,12 @@ msgstr ""
 "\n"
 "tacaíocht"
 
+#, fuzzy
+msgid ""
+"\n"
+"tab, choose "
+msgstr ", roghnaigh "
+
 msgid ""
 "\n"
 "the image writes "
@@ -462,6 +492,11 @@ msgstr ""
 "harness deisce."
 
 msgid ""
+"\n"
+"will tell you when an update is available for a device that supports it."
+msgstr ""
+
+msgid ""
 " — a compressed cache in front of a compressed device would compress\n"
 "the same page twice. Above 4 GiB, the service can add disk swap at priority "
 "10 in the background.\n"
@@ -478,19 +513,16 @@ msgstr ""
 msgid " — a running list you can sort by any column."
 msgstr " — liosta de na próisis atá ar siúl, in ordaithe de réir aon cholún."
 
-msgid ""
-" — a single-window compositor used only for the\n"
-"login screen, not for the desktop. Signing in runs "
-msgstr ""
-" — comhthionólóir aonfhuinneoige a úsáidtear ach amháin don scáileán logála "
-"isteach\n"
-", ní don deasc. Rithann logáil isteach "
-
 msgid " — Alpine's collection minus the Snapdragon-only\n"
 msgstr " — Bailiúchán Alpine lúide an ceann atá do Snapdragon amháin\n"
 
 msgid " — and Alpine's "
 msgstr " — agus Alpine's "
+
+msgid ""
+" — and three kinds of content, recorded per package so a catalog can\n"
+"filter on them:"
+msgstr ""
 
 msgid ""
 " — apply exact advertised refresh modes, scaling, rotation and arrangement; "
@@ -559,6 +591,13 @@ msgstr ""
 "socrú U-Boot atá ann cheana ag obair. Má\n"
 "fhraslaíonn tú U-Boot ar leith de ghnáth, ní athraíonn an céim sin."
 
+msgid ""
+" — empty it from Files, because deleted\n"
+"files still occupy the disk until you do — then remove applications you no "
+"longer\n"
+"use in "
+msgstr ""
+
 msgid " — how much is in use, cached, and swapped, including the "
 msgstr " — cé mhéad atá in úsáid, sa taisce agus sa spás malartaithe, agus "
 
@@ -608,6 +647,11 @@ msgstr ""
 "do chláir féin. Is é a theastaíonn ina ionad sin ó fhreastalaí logála "
 "comhroinnte, nó ó mheaisín a osclaíonn suíomhanna gréasáin neamhiontaofa go "
 "díreach, iad a chur ar siúl."
+
+msgid ""
+" — or a comma-separated list of PCI\n"
+"addresses — on the kernel command line or in a file under "
+msgstr ""
 
 msgid ""
 " — or it will not appear in the\n"
@@ -717,6 +761,16 @@ msgstr ""
 " — fanann an cuntas root féin faoi ghlas. Úsáideann an scáileán logála "
 "isteach an leagan amach méarchláir a roghnaigh tú le linn "
 
+msgid ""
+" — the source order, the choices you\n"
+"made per application, how often to refresh (hourly by default), whether to "
+"treat the\n"
+"connection as metered, which then hides screenshots and asks before a large\n"
+"download, and the size above which a download is confirmed. That file is "
+"where those\n"
+"are changed."
+msgstr ""
+
 msgid " — traffic per interface."
 msgstr " — trácht in aghaidh an chomhéadain."
 
@@ -755,17 +809,64 @@ msgstr ""
 "tosaíocht 100,\n"
 "agus fágann sí zswap "
 
+#, fuzzy
+msgid " (Amberol)"
+msgstr "Amberol"
+
+#, fuzzy
+msgid " (Celluloid)"
+msgstr "Celluloid"
+
 msgid " (default "
 msgstr " (réamhshocraithe "
 
 msgid " (eleven)"
 msgstr " (aon déag)"
 
+#, fuzzy
+msgid " (File Roller)"
+msgstr "File Roller"
+
+msgid " (Firefox ESR)"
+msgstr ""
+
+#, fuzzy
+msgid " (Fragments)"
+msgstr "Fragments"
+
+#, fuzzy
+msgid " (GNOME Text Editor)"
+msgstr "Eagarthóir Téacs GNOME"
+
 msgid " (HardInfo2),\n"
 msgstr " (HardInfo2),\n"
 
+#, fuzzy
+msgid " (htop)"
+msgstr "htop"
+
+#, fuzzy
+msgid " (Hylki)"
+msgstr "Hylki"
+
+#, fuzzy
+msgid " (Loupe)"
+msgstr "Loupe"
+
+#, fuzzy
+msgid " (Mission Center)"
+msgstr "Mission Center"
+
 msgid " (or "
 msgstr " (nó "
+
+#, fuzzy
+msgid " (Papers)"
+msgstr "Páipéir GNOME"
+
+#, fuzzy
+msgid " (Ptyxis)"
+msgstr "Ptyxis"
 
 msgid " (RDP) ships in the image too, but "
 msgstr " (RDP) longa sa íomhá freisin, ach "
@@ -773,8 +874,20 @@ msgstr " (RDP) longa sa íomhá freisin, ach "
 msgid " (released)"
 msgstr " (scaoilte)"
 
+#, fuzzy
+msgid " (Snapshot)"
+msgstr "Ceamara (GNOME Snapshot)"
+
 msgid " (the application is\n"
 msgstr " (tá an feidhmchlár\n"
+
+#, fuzzy
+msgid " (UFLinux Files)"
+msgstr "UFLinux Comhaid"
+
+#, fuzzy
+msgid " (UFLinux Software)"
+msgstr "UFLinux Bogearraí"
 
 msgid " (verbose logging, splash off) and "
 msgstr " (logáil mhionsonraithe, splancadh amach) agus "
@@ -803,6 +916,11 @@ msgid " 989,176 B, "
 msgstr " 989,176 B, "
 
 msgid ""
+" A new installation starts with Bluetooth\n"
+"switched off, so a machine in a café is not discoverable until you open\n"
+msgstr ""
+
+msgid ""
 " a release\n"
 "approval. The collector does not measure interactive frame latency, widget "
 "or D-Bus subscription\n"
@@ -817,6 +935,11 @@ msgstr ""
 
 msgid " accepts "
 msgstr " glactar leis "
+
+msgid ""
+" accepts up to thirty\n"
+"seconds, and "
+msgstr ""
 
 msgid " account can run "
 msgstr " féadfaidh an cuntas rith "
@@ -867,6 +990,12 @@ msgstr " tar éis an chúis a cheartú."
 msgid " after restoring the UFLinux Files search service."
 msgstr " tar éis an tseirbhís cuardaigh UFLinux Files a athbhunú."
 
+msgid " again can finish an interrupted one.\n"
+msgstr ""
+
+msgid " again. The package manager picks up where it stopped."
+msgstr ""
+
 msgid ""
 " against a\n"
 "fake "
@@ -900,6 +1029,10 @@ msgstr ""
 msgid " also open Start. Use "
 msgstr " oscail Tosaigh freisin. Úsáid "
 
+#, fuzzy
+msgid " also opens "
+msgstr " oscail Tosaigh freisin. Úsáid "
+
 msgid ""
 " also starts or stops the listeners — that is\n"
 "what the Settings switch promises — while any other field is adopted without "
@@ -917,6 +1050,12 @@ msgid ""
 msgstr ""
 " teastaíonn fréamh i gcónaí, mar go ngluaiseann siad an dá leath de\n"
 "an lasc mháistir — an leibhéal rith réamhshocraithe agus an "
+
+msgid ""
+" always shows the current user,\n"
+"the desktop background and a password field. Network status is read-only "
+"while locked."
+msgstr ""
 
 msgid ""
 " An installed machine draws no menu at all: the firmware's own picture\n"
@@ -993,6 +1132,10 @@ msgstr ""
 msgid " and a fresh "
 msgstr " agus ceann úr "
 
+#, fuzzy
+msgid " and a short video in "
+msgstr " agus comhdhlúntar iad ina "
+
 msgid ""
 " and accepts\n"
 "power-key press events only, with a bounded, debounced root hook. The hook "
@@ -1040,6 +1183,9 @@ msgstr ""
 "liostú\n"
 "ar leithligh."
 
+msgid " and confirm."
+msgstr ""
+
 msgid ""
 " and drag a window to another\n"
 "desktop. The optional hot corner starts off and can be set to any corner "
@@ -1051,6 +1197,9 @@ msgstr ""
 
 msgid " and enables MTU probing, and it deliberately does\n"
 msgstr " agus cumasaíonn sé taiscéalú MTU, agus déanann sé go hintinneach\n"
+
+msgid " and enter your current password to set a new one."
+msgstr ""
 
 msgid " and find the result in\n"
 msgstr " agus an toradh a fháil i\n"
@@ -1075,6 +1224,10 @@ msgstr ""
 "chomh maith le hathshlánú bealaigh\n"
 ", caomhnú bealaigh neamhbainteach agus diúltú do mhí-oiriúnacht idir "
 "freastalaí agus domhan."
+
+#, fuzzy
+msgid " and in its\n"
+msgstr " agus aon "
 
 msgid ""
 " and is published beside the\n"
@@ -1103,6 +1256,13 @@ msgstr ""
 "roghnaigh\n"
 
 msgid ""
+" and look at which of CPU, memory, disk or network is\n"
+"actually busy before changing anything. A machine that swaps constantly "
+"usually\n"
+"wants a different "
+msgstr ""
+
+msgid ""
 " and never receive release\n"
 "keys."
 msgstr ""
@@ -1126,6 +1286,15 @@ msgid ""
 msgstr ""
 " agus gan script beartais chónaitheach ar bith. Cuireann tosú OpenRC\n"
 "TLP agus crogaí udev an beartas roghnaithe i bhfeidhm."
+
+msgid ""
+" and nowhere else, and each architecture must carry\n"
+"exactly the kernel set that belongs to it. A release that fails that check "
+"is not\n"
+"published, which is why a half-updated mirror is not a state a machine "
+"normally\n"
+"sees."
+msgstr ""
 
 msgid ""
 " and pass both microcode images to the boot\n"
@@ -1166,6 +1335,24 @@ msgstr ""
 "iad deireadh le seisiúin bheo. Déantar cumasú an tseirbhíse, tosú air agus "
 "dícheangal seisiúin tríd "
 
+#, fuzzy
+msgid " and read "
+msgstr " agus aon "
+
+msgid ""
+" and reboot: OpenRC then\n"
+"starts services in order and stops at the one that fails, instead of hiding "
+"it\n"
+"behind three others. Put the line back when you are done."
+msgstr ""
+
+msgid " and reboot."
+msgstr ""
+
+#, fuzzy
+msgid " and regenerates the initramfs."
+msgstr ", agus athghiniúnaigh próifílí BOLT."
+
 msgid ""
 " and remove the installation\n"
 "media before handing over the computer. The mounted-target CLI accepts "
@@ -1179,6 +1366,10 @@ msgid ""
 msgstr ""
 " agus bain an meán suiteála. Cruthaíonn an chéad\n"
 "duine eile a thosaíonn an ríomhaire an cuntas riarthóra."
+
+msgid ""
+" and save to return to Dark Ivy. Unlock still uses the desktop background."
+msgstr ""
 
 msgid ""
 " and search for your language. The wizard changes\n"
@@ -1215,17 +1406,38 @@ msgstr ""
 "ní teorainn\n"
 "slándála do fhoinse naimhdeach."
 
-msgid " and sign in to a UFLinux account in ReGreet."
+msgid ""
+" and shows its\n"
+"path. To permanently delete their files, turn on "
+msgstr ""
+
+#, fuzzy
+msgid " and sign in to a UFLinux account."
 msgstr " agus logáil isteach i gcuntas UFLinux i ReGreet."
+
+msgid ""
+" and sign in with your own\n"
+"account. Everything still works from there: the disk, the network, the\n"
+"package manager."
+msgstr ""
 
 msgid " and the board's "
 msgstr " agus an bord "
+
+msgid ""
+" and the compressed memory that sits in front of it\n"
+"belong to the system, not to you. Both are described in\n"
+msgstr ""
 
 msgid " and the profile writes them into the initramfs."
 msgstr " agus scríobhann an próifíl isteach sa initramfs iad."
 
 msgid " and the project’s\n"
 msgstr " agus an tionscadail\n"
+
+#, fuzzy
+msgid " and then "
+msgstr " ar an "
 
 msgid ""
 " and then rerun the command without that flag.\n"
@@ -1247,6 +1459,9 @@ msgstr ""
 
 msgid " and turn on "
 msgstr " agus cuir ar siúl "
+
+msgid " and turn the boot menu on, or run:"
+msgstr ""
 
 msgid " and upgrade transactions retain\n"
 msgstr " agus coinníonn idirbhearta uasghrádaithe\n"
@@ -1273,6 +1488,11 @@ msgstr ""
 msgid " and, on x86_64,\n"
 msgstr " agus, ar x86_64,\n"
 
+msgid ""
+" appear in Start, in taskbar search and in Files'\n"
+"Applications page exactly like packaged ones."
+msgstr ""
+
 msgid " appears beside Network."
 msgstr " tagann sé chun solais in aice le Líonra."
 
@@ -1298,6 +1518,10 @@ msgstr ""
 msgid " are in the image, "
 msgstr " atá sa íomhá, "
 
+#, fuzzy
+msgid " are labelled "
+msgstr ", lipéad "
+
 msgid ""
 " are on\n"
 "the same list, carried as Zstandard-compressed files. Without them the "
@@ -1306,6 +1530,42 @@ msgstr ""
 " tá siad ar\n"
 "an liosta céanna, á n-iompar mar chomhaid atá comhbhrúite le Zstandard. Gan "
 "iad, is féidir leis an gcarnán tuairisciú\n"
+
+msgid ""
+" are read as if they were written\n"
+"in the same file, which is how "
+msgstr ""
+
+#, fuzzy
+msgid ""
+" are the ones to\n"
+"include. See "
+msgstr ""
+" sa roghchlár trí phointe chun\n"
+"iad a áireamh i "
+
+msgid ""
+" are written by the\n"
+"session from your Settings. Edit "
+msgstr ""
+
+msgid ""
+" as a\n"
+"backup host, and each file is named after the release it belongs to. A "
+"release\n"
+"that has been retired redirects to its GitHub tag page, where the notes "
+"explain\n"
+"what replaced it. See "
+msgstr ""
+
+msgid ""
+" as a\n"
+"Flatpak and simply offered alongside the packaged ones. Both routes end at "
+"the same\n"
+"Start menu entry. This page is about the first, harder route, and about the "
+"metadata\n"
+"both need."
+msgstr ""
 
 msgid " as a separate process."
 msgstr " mar phróiseas ar leith."
@@ -1324,6 +1584,11 @@ msgstr ""
 " agus, nuair a thaispeántar é ina mhéid dúchasach, mar an\n"
 
 msgid ""
+" as two logical volumes in one thin pool, so this is where you\n"
+"can see and grow them. See "
+msgstr ""
+
+msgid ""
 " ask a running broker to open or close its listeners and therefore work\n"
 "without root; with no broker answering they fall back to "
 msgstr ""
@@ -1333,6 +1598,9 @@ msgstr ""
 
 msgid " ask for confirmation first, with "
 msgstr " iarrann siad deimhniú ar dtús, le "
+
+msgid " asks for the passphrase when it finds one. See\n"
+msgstr ""
 
 msgid ""
 " at\n"
@@ -1397,6 +1665,10 @@ msgstr ""
 " mar nach gcruthaíonn aon íomhá UFLinux deighilt swap\n"
 ". Cruthaíonn an tseirbhís an comhad uair amháin, marcálann sí é "
 
+#, fuzzy
+msgid " becomes "
+msgstr " ainmneacha "
+
 msgid " before checking it."
 msgstr " sula ndéantar é a sheiceáil."
 
@@ -1458,6 +1730,11 @@ msgstr ""
 msgid " but disables "
 msgstr " ach díchumasaitheann "
 
+msgid ""
+" button that updates packaged software.\n"
+"On the command line:"
+msgstr ""
+
 msgid " button."
 msgstr " cnaipe."
 
@@ -1503,12 +1780,25 @@ msgstr ""
 "fógraí. Suíonn deilbh StatusNotifier ó aipí cúlra taobh thiar de chevron "
 "amháin, ionas nach féidir leo an clog a bhrú amach as painéal caol."
 
+msgid ""
+" can enable or\n"
+"disable a source without editing yours."
+msgstr ""
+
+msgid ""
+" can store a partition as an encrypted device, protected by a\n"
+"passphrase. The drive then appears in Files as "
+msgstr ""
+
 msgid " can undo the most recent supported file operation."
 msgstr ""
 " is féidir leis an oibríocht comhaid is déanaí atá tacaithe a chur ar ceal."
 
 msgid " cancels and "
 msgstr " cuireann sé ar ceal agus ⟦1⟧ "
+
+msgid " cannot read an index."
+msgstr ""
 
 msgid ""
 " carefully before confirming. The\n"
@@ -1521,6 +1811,13 @@ msgstr ""
 
 msgid " certify wireless association."
 msgstr " deimhnigh comhcheangal gan sreang."
+
+msgid ""
+" Check the clock. A clock that is far out makes\n"
+"every certificate look invalid, and a network that has just come up can be "
+"slow to\n"
+"reach a time server. "
+msgstr ""
 
 msgid ""
 " checks for\n"
@@ -1559,12 +1856,27 @@ msgid " clock synchronizer — no "
 msgstr " sioncronaitheoir cloig — níl "
 
 msgid ""
+" Close it and open it again; a\n"
+"window's last size and position are remembered per application."
+msgstr ""
+
+msgid ""
 " closes the session and returns to the login screen, where you can sign in "
 "again or\n"
 "choose another account."
 msgstr ""
 " dúnann sé an seisiún agus filleann sé ar an scáileán logála isteach, áit ar "
 "féidir leat logáil isteach arís nó cuntas eile a roghnú."
+
+msgid ""
+" collects the hardware inventory, kernel, driver and sensor\n"
+"readings into one file you can attach to a report: press "
+msgstr ""
+
+msgid ""
+" collects the same kind of detail as a\n"
+"file you can attach: "
+msgstr ""
 
 msgid ""
 " colour scheme, and the\n"
@@ -1609,6 +1921,11 @@ msgstr ""
 
 msgid " configuration. See\n"
 msgstr " cumraíocht. Féach\n"
+
+msgid ""
+" confirms — the\n"
+"elevator on a solid-state drive is whatever the kernel chose."
+msgstr ""
 
 msgid ""
 " connection the lock screen\n"
@@ -1663,11 +1980,34 @@ msgid " covering Pi 3, 4 and 5"
 msgstr " ag clúdach Pi 3, 4 agus 5"
 
 msgid ""
+" covers a machine that does not\n"
+"reach the desktop at all."
+msgstr ""
+
+msgid ""
 " covers all three installer entry points. You can\n"
 "also use a preinstalled "
 msgstr ""
 " clúdaíonn sé na trí phointe iontrála suiteála ar fad. Is féidir leat\n"
 "freisin úsáid a bhaint as réamhshuiteáilte "
+
+msgid ""
+" covers everything that is not a file: partitions, formats, health\n"
+"checks and whole-drive images. "
+msgstr ""
+
+msgid ""
+" covers the everyday half of the same\n"
+"subject — mounting a stick, ejecting a card and seeing how much room is left."
+msgstr ""
+
+msgid " covers the pipeline, and\n"
+msgstr ""
+
+msgid ""
+" covers what the server then\n"
+"serves."
+msgstr ""
 
 msgid ""
 " creates the standard folders at login\n"
@@ -1712,6 +2052,13 @@ msgid " device tree."
 msgstr " crann feiste."
 
 msgid ""
+" directory — so two flavours can be installed\n"
+"side by side and you can point the bootloader at either while keeping the "
+"entry that\n"
+"works."
+msgstr ""
+
+msgid ""
 " disables animations when the renderer is software\n"
 "or unknown. Choose "
 msgstr ""
@@ -1720,6 +2067,16 @@ msgstr ""
 
 msgid " disables H.264 entirely. The frame rate is capped by "
 msgstr " díchumasaithear H.264 go hiomlán. Tá an ráta fráma teoranta ag "
+
+#, fuzzy
+msgid ""
+" documents the graphical path and what the\n"
+"installer writes."
+msgstr " sa suiteálaí grafach nó téacsúil.\n"
+
+#, fuzzy
+msgid " does the same thing from "
+msgstr " déanann an rud céanna:"
 
 msgid " does the same:"
 msgstr " déanann an rud céanna:"
@@ -1788,6 +2145,23 @@ msgid " encoder, which needs the optional\n"
 msgstr " ionchódóir, a bhfuil gá aige leis an roghnach\n"
 
 msgid ""
+" ending, and it is your decision whether to\n"
+"look at it:"
+msgstr ""
+
+msgid " entry"
+msgstr ""
+
+msgid ""
+" entry and an AppStream component are installed, with a licence and a\n"
+"homepage that match the recipe."
+msgstr ""
+
+#, fuzzy
+msgid " entry beside it"
+msgstr " tagann sé chun solais in aice le Líonra."
+
+msgid ""
 " environment of all four projects. Compilation uses temporary keys. Back up "
 "the private key separately and keep it out of source control and off the "
 "nginx server."
@@ -1811,6 +2185,9 @@ msgstr ""
 " imeacht. Níl ach aon mhénu tráí amháin\n"
 "oscailte ag an am, agus fanann an fliút oscailte fad a bhíonn ceann dá "
 "mhéiní ar taispeáint."
+
+msgid " explains the rest of that screen."
+msgstr ""
 
 msgid ""
 " extracts\n"
@@ -1843,8 +2220,19 @@ msgstr ""
 msgid " feature verifies native renderer takeover; and\n"
 msgstr " deimhníonn an ghné gur glacadh leis an rindreálaí dúchasach; agus\n"
 
+msgid " file and read what it says"
+msgstr ""
+
+msgid ""
+" file to a USB stick, which is\n"
+"how you make installation media."
+msgstr ""
+
 msgid " file:"
 msgstr " comhad:"
+
+msgid " file. Leaving them alone is safe: the system keeps using your copy."
+msgstr ""
 
 msgid ""
 " files and matching GSettings schema defaults.\n"
@@ -1867,6 +2255,9 @@ msgid ""
 "the kernel has no "
 msgstr " comhaid a chóipeálann sé isteach, mar sin níl aon "
 
+msgid " files: choosing "
+msgstr ""
+
 msgid ""
 " filters. Use Up and Down to\n"
 "select a result and see its details, then press Enter to open it. On narrow\n"
@@ -1886,6 +2277,17 @@ msgstr ""
 " bratach. Ar riththeoirí Ubuntu\n"
 ":"
 
+msgid ""
+" FlatPark publishes a\n"
+"short list of its applications rather than the full metadata Flathub does, "
+"so\n"
+"Store can show what an application is called and where it came from, but not "
+"a\n"
+"gallery. Opening the application's own homepage from its page usually "
+"answers the\n"
+"question."
+msgstr ""
+
 msgid " flavour"
 msgstr " blas"
 
@@ -1898,6 +2300,10 @@ msgid ""
 msgstr ""
 " blas (an scaoileadh 7.4 is déanaí, iarrthóir scaoilte san áireamh, móide "
 "tacar paistí RV2)"
+
+#, fuzzy
+msgid " flavour adds a "
+msgstr " blas"
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
@@ -1923,11 +2329,37 @@ msgstr ""
 " íomhá croí an bhlas agus an initramfs ó na bealaí dhá sin. In éineacht le "
 
 msgid ""
+" folder holds blank documents — text, Markdown, web page, CSV\n"
+"table, JSON, shell script and the three OpenDocument formats — in your own "
+"language.\n"
+"That is what Files offers when you right-click an empty folder and choose a "
+"new\n"
+"document, so the first thing you create is already a file you can open."
+msgstr ""
+
+msgid ""
+" folder, which\n"
+"already holds a few sample tracks so the player has something to show. The\n"
+"samples are yours to delete."
+msgstr ""
+
+msgid ""
+" folders, and Files offers them in its sidebar from the\n"
+"first login. Three of them already hold something: a picture in "
+msgstr ""
+
+msgid ""
 " for\n"
 "live CPU, memory, or process activity, and\n"
 msgstr ""
 " le haghaidh\n"
 "gníomhaíocht CPU, cuimhne nó próisis bheo, agus\n"
+
+#, fuzzy
+msgid ""
+" for\n"
+"the file manager, "
+msgstr "Bainisteoir comhad"
 
 msgid ""
 " for\n"
@@ -1990,6 +2422,9 @@ msgstr " le haghaidh comhoiriúnachta íomhá."
 msgid " for images and archives"
 msgstr " le haghaidh íomhánna agus cartlann"
 
+msgid " for machine policy,\n"
+msgstr ""
+
 msgid ""
 " for measured\n"
 "numbers."
@@ -2032,6 +2467,15 @@ msgstr " le haghaidh PowerPC má roghnaítear mód go sainráite. Athraigh "
 msgid " for screenshots and "
 msgstr " le haghaidh scáileánghríosaithe agus "
 
+#, fuzzy
+msgid ""
+" for sign-in and locking, starting the UFLinux desktop\n"
+"directly with no session selector;"
+msgstr ""
+"ReGreet mar an tghlacadóir fáilte, ag baint úsáide as téama dorcha adw-gtk3, "
+"ag tosú ar an deasc UFLinux\n"
+" go díreach gan roghnóir seisiúin;"
+
 msgid ""
 " for SMB, NFS, SFTP, WebDAV\n"
 "or FTP. Manual SMB and NFS mounts ask for your local account password.\n"
@@ -2061,8 +2505,20 @@ msgstr ""
 " don dáileadh\n"
 "féin. Féach "
 
+#, fuzzy
+msgid ""
+" for the animation\n"
+"itself."
+msgstr ""
+" don dáileadh\n"
+"féin. Féach "
+
 msgid " for the architecture — "
 msgstr " don ailtireacht — "
+
+#, fuzzy
+msgid " for the compositor defaults and\n"
+msgstr " le haghaidh sonraí naisc agus\n"
 
 msgid " for the configured coverage."
 msgstr " don chlúdach cumraithe."
@@ -2086,6 +2542,21 @@ msgstr " le haghaidh cumraíocht an taiscumar."
 
 msgid " for the stages and work-directory rules, and\n"
 msgstr " do na céimeanna agus do na rialacha stiúiridh oibre, agus\n"
+
+msgid ""
+" for the Store, and so on. Each script\n"
+"knows what its upstream publishes and how to recognise a real release, "
+"rewrites the\n"
+"version and the checksums it owns, and leaves everything else alone. Run one "
+"with\n"
+msgstr ""
+
+msgid ""
+" for the theme. Copy a file to your own\n"
+"configuration rather than editing the packaged one, or the next update will "
+"leave\n"
+"it behind as an "
+msgstr ""
 
 msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
@@ -2113,11 +2584,18 @@ msgstr ""
 "tástálacha ábhartha dul tríd arís — ní mharcáiltear spriocanna teipthe mar "
 "roghnach chun eisiúint a tharlú."
 
+#, fuzzy
+msgid " for what an update does."
+msgstr " le haghaidh sonraí cúlra agus crua-earraí."
+
 msgid " for x86_64 legacy BIOS or\n"
 msgstr " do x86_64 oidhreacht BIOS nó\n"
 
 msgid " freeze those repositories."
 msgstr " reo na stórtha sin."
+
+msgid " from "
+msgstr " ó "
 
 msgid ""
 " from an\n"
@@ -2125,6 +2603,11 @@ msgid ""
 msgstr ""
 " ó chonsól beo idirghníomhach\n"
 "."
+
+msgid ""
+" from Flathub or FlatPark install alongside\n"
+"packaged software. A downloaded "
+msgstr ""
 
 msgid ""
 " from Start. The overview lists the processor,\n"
@@ -2149,6 +2632,13 @@ msgid ""
 msgstr ""
 " ón roghchlár Tosaigh chun a fheiceáil cad atá do mheaisín ag déanamh anois. "
 "Áit a "
+
+msgid ""
+" from the Start menu. Pick a drive on the left and Disks shows its\n"
+"partitions, its size and what is stored in them. The menu over a drive and "
+"the\n"
+"menu over a partition between them offer:"
+msgstr ""
 
 msgid " from the taskbar or press "
 msgstr " ón mbarr tasc nó brúigh "
@@ -2193,6 +2683,15 @@ msgstr ""
 "do théama íocón."
 
 msgid ""
+" gives the key fingerprint, the\n"
+"layout of the repository and the host the installation images are served "
+"from."
+msgstr ""
+
+msgid " goes to the end. Boot "
+msgstr ""
+
+msgid ""
 " GPT disk images for specific\n"
 "machines and boards. A device image is written straight to the disk, SD card "
 "or eMMC, boots\n"
@@ -2207,14 +2706,35 @@ msgstr ""
 "fréamha atá suiteáilte. Leathnaíonn gach íomhá chun an meán stórála a "
 "líonadh ar an gcéad tosach. Níl aon mholoop squashfs ann, gan "
 
+msgid ""
+" group during installation, which\n"
+"is what makes you an administrator."
+msgstr ""
+
 msgid " GRUB is installed as "
 msgstr " Tá GRUB suiteáilte mar "
 
 msgid " GRUB's "
 msgstr " GRUB's "
 
+msgid ""
+" handles everything that is not a file: partitions, formats, swap,\n"
+"SMART health, and writing or mounting a saved image of a whole drive. It "
+"talks to\n"
+"the same "
+msgstr ""
+
 msgid " hands the screen to the\n"
 msgstr " a fhágann an scáileán\n"
+
+#, fuzzy
+msgid " has an "
+msgstr " cuireann sé ar ceal agus ⟦1⟧ "
+
+msgid ""
+" has not been migrated, and the migration removes\n"
+"them."
+msgstr ""
 
 msgid ""
 " has Output and Input tabs. Select a device name to change the default.\n"
@@ -2234,6 +2754,10 @@ msgid ""
 msgstr ""
 " tá tástálacha suiteála agus aththosaithe ar leith aige a chuireann bac ar\n"
 "foilsiú."
+
+#, fuzzy
+msgid " helper beside it"
+msgstr " tagann sé chun solais in aice le Líonra."
 
 msgid ""
 " holds the APKBUILD and the\n"
@@ -2266,6 +2790,22 @@ msgstr ""
 
 msgid " identifying device, method and observation. Then run:"
 msgstr " gléas aitheantais, modh agus breathnóireacht. Ansin rith:"
+
+msgid " If the machine hangs during boot, set\n"
+msgstr ""
+
+msgid " If the trouble began with an update,\n"
+msgstr ""
+
+msgid ""
+" if the upstream name is not what a person would\n"
+"call it."
+msgstr ""
+
+msgid ""
+" if you want to set something the\n"
+"panels do not offer: the session adds its own layers "
+msgstr ""
 
 msgid " image"
 msgstr " íomhá"
@@ -2361,11 +2901,26 @@ msgstr " in\n"
 
 msgid ""
 " in\n"
+"its menu often finds the thing on the first try. Beyond that, "
+msgstr ""
+
+msgid ""
+" in\n"
 "Start. Select "
 msgstr " i dTosach. Roghnaigh "
 
 msgid " in "
 msgstr " i "
+
+msgid ""
+" in a terminal gives the same numbers for the whole machine. To make room,\n"
+"start with "
+msgstr ""
+
+msgid ""
+" in its menu before\n"
+"you unplug it. Mounting your own removable media needs no password."
+msgstr ""
 
 msgid ""
 " in one LVM thin pool.\n"
@@ -2421,6 +2976,10 @@ msgstr " in Socruithe → Cumhacht: roghnaigh "
 
 msgid " in Settings and run "
 msgstr " in Socruithe agus rith "
+
+#, fuzzy
+msgid " in that application.\n"
+msgstr " (tá an feidhmchlár\n"
 
 msgid ""
 " in that file when\n"
@@ -2487,6 +3046,9 @@ msgstr ""
 
 msgid " in the MBR, "
 msgstr " sa MBR, "
+
+msgid " in the menu and search again."
+msgstr ""
 
 msgid ""
 " in the Nura\n"
@@ -2561,11 +3123,29 @@ msgstr ""
 "neamhbainteacha. Fíoraíonn an VM suiteáilte fíor-aistrithe TLP\n"
 " agus iompar eochracha fisiceacha Ná déan aon rud agus Múch."
 
+msgid " inside "
+msgstr ""
+
 msgid " installed, turn on "
 msgstr " Suiteáilte, cuir ar siúl "
 
+msgid ""
+" installs into your own folder with no authentication at all, and hides\n"
+"those applications from other accounts. See\n"
+msgstr ""
+
 msgid " installs three configuration drop-ins."
 msgstr " suiteáiltear trí iontráil chumraíochta drop-in."
+
+msgid " instead to watch the same messages during startup."
+msgstr ""
+
+msgid ""
+" instead: a self-contained bundle that carries its own\n"
+"libraries, so the same file runs on any Linux desktop. Two Flatpak "
+"catalogues are\n"
+"configured before you log in for the first time, and "
+msgstr ""
 
 msgid " into "
 msgstr " isteach i "
@@ -2615,6 +3195,11 @@ msgstr ""
 "ailtireacht, léigh cad is pacáiste ann, agus lean nasc díreach go "
 
 msgid ""
+" is also where you\n"
+"turn the CPU vulnerability workarounds back on; see\n"
+msgstr ""
+
+msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
 "exits after its last window closes — no shell processes poll for status."
 msgstr ""
@@ -2633,6 +3218,24 @@ msgstr ""
 "an ailtireacht sin; seachnaíonn an mhaitrís, an chéim comhthála agus an t-"
 "iarlár é go léir in áiteanna eile\n"
 "."
+
+msgid " is cheap."
+msgstr ""
+
+msgid ""
+" is configured before you first start\n"
+"it: HTTPS-Only mode, tracking protection with cryptomining and "
+"fingerprinting\n"
+"blocked, uBlock Origin installed, telemetry and studies off, no sponsored "
+"content\n"
+"on the home page, no account or sync asked for at startup, and no third-"
+"party\n"
+"DNS override — the browser uses the network the machine uses."
+msgstr ""
+
+#, fuzzy
+msgid " is described in "
+msgstr " tá sé suite i\n"
 
 msgid " is dropped."
 msgstr " titeann sé."
@@ -2653,6 +3256,10 @@ msgid ""
 msgstr ""
 " ní gá é ach ag am an tógála. Tá an spinnéir 24 fráma\n"
 " ag céim 15 céim, á anamaithe ag an "
+
+#, fuzzy
+msgid " is not used here — "
+msgstr " in áit eile — "
 
 msgid ""
 " is on by\n"
@@ -2688,12 +3295,34 @@ msgid " is set in\n"
 msgstr " tá sé suite i\n"
 
 msgid ""
+" is the installer without the window — the same engine the\n"
+"graphical installer drives, and the one to use for a machine you will not "
+"sit at."
+msgstr ""
+
+msgid ""
 " is the normal way in:\n"
 "it turns the service on and off, and every change it makes goes through the\n"
 msgstr ""
 " is é an bealach gnáth isteach:\n"
 "cuireann sé an tseirbhís ar siúl agus as, agus téann gach athrú a dhéanann "
 "sé tríd an\n"
+
+#, fuzzy
+msgid ""
+" is the normal way in. It offers the signed UFLinux\n"
+"repository, Alpine's "
+msgstr ""
+"liosta iomlán na stór nuashonraithe seasmhach — an stór UFLinux sínithe, an "
+"Alpine\n"
+" mheaitseála "
+
+msgid ""
+" is the normal way to install software on UFLinux, and most\n"
+"programs it offers come from the UFLinux package repository. Some "
+"applications are\n"
+"published as "
+msgstr ""
 
 msgid " is the online storefront for the same catalogue\n"
 msgstr " is vitrín ar líne den chatalóg céanna\n"
@@ -2708,6 +3337,14 @@ msgstr ""
 "sintéis scail i "
 
 msgid ""
+" is the UFLinux way to reach a text\n"
+"session. See "
+msgstr ""
+
+msgid " is the user-facing half of this."
+msgstr ""
+
+msgid ""
 " is what bounds the RAM zram actually consumes: once it is reached, further "
 "writes\n"
 "fail instead of pushing the system deeper into memory pressure. "
@@ -2715,6 +3352,17 @@ msgstr ""
 " is é sin an teorainn a chuireann srian ar an méid a ídíonn RAM zram i "
 "ndáiríre: nuair a shroichtear é, theipeann ar scríbhinní breise\n"
 "in ionad an córas a bhrú níos doimhne faoi bhrú cuimhne. "
+
+msgid ""
+" is what skips\n"
+"them. See "
+msgstr ""
+
+#, fuzzy
+msgid " is where that is recorded."
+msgstr ""
+"\n"
+"liostálann sé cá bhfuil gach rud eile stóráilte."
 
 msgid ""
 " ISO, tested in QEMU with legacy BIOS and UEFI.\n"
@@ -2827,14 +3475,31 @@ msgstr ""
 "brabhsálaí gréasáin i gcoinne an ghlais tógála\n"
 " agus suiteálann siad iad faoi na hainmneacha céanna le "
 
+msgid ""
+" lists which\n"
+"file holds which setting, so you can put back the parts you want."
+msgstr ""
+
 msgid " load the required modules first."
 msgstr " Luchtaigh na modúil riachtanacha ar dtús."
 
 msgid " loads "
 msgstr " luchtaíonn "
 
+msgid ""
+" locks the screen. Inside a remote session it tells you the screen\n"
+"is not locked instead of locking you out, because that session ends when you "
+"log\n"
+"out of it."
+msgstr ""
+
 msgid " mail"
 msgstr " post"
+
+msgid ""
+" makes for you. Two things the driver needs are worth\n"
+"knowing when a machine has the package but no picture: "
+msgstr ""
 
 msgid ""
 " may control\n"
@@ -2852,6 +3517,14 @@ msgstr ""
 
 msgid " media player and "
 msgstr " imreoir meán agus "
+
+msgid " Messages go to "
+msgstr ""
+
+msgid ""
+" mixes\n"
+"their applications into the same list as packaged ones."
+msgstr ""
 
 msgid ""
 " mkinitfs collects firmware by\n"
@@ -2901,6 +3574,11 @@ msgstr ""
 
 msgid " module with "
 msgstr " modúl le "
+
+msgid ""
+" Move your desktop\n"
+"configuration away and log in again; the session writes a fresh copy:"
+msgstr ""
 
 msgid " moves focus between panes."
 msgstr " a aistríonn an fócas idir painéil."
@@ -2957,6 +3635,16 @@ msgstr ""
 "shocraíonn tú anseo — oibreoidh sé in aon chliant a aistríonn tú chuige."
 
 msgid ""
+" offers two choices: who Flatpak applications are installed\n"
+"for, and whether the store checks for updates in the background when you log "
+"in and\n"
+"come online. The rest of its behaviour is recorded in\n"
+msgstr ""
+
+msgid " on "
+msgstr " ar "
+
+msgid ""
 " on 17 November 2026. It appears on the\n"
 "taskbar Start button and as the "
 msgstr ""
@@ -2982,6 +3670,11 @@ msgid " on all four targets"
 msgstr " ar na ceithre sprioc uile"
 
 msgid ""
+" On an NVIDIA machine, start the entry\n"
+"labelled "
+msgstr ""
+
+msgid ""
 " on every architecture and target, including the live image\n"
 "and device images. The reasoning is that this is a single-user desktop, and "
 "speculative-execution\n"
@@ -3000,6 +3693,15 @@ msgstr ""
 
 msgid " on it rather than trusting the shipped "
 msgstr " air seachas muinín a chur sa chuid a sheoltar "
+
+#, fuzzy
+msgid " on its own "
+msgstr " osclaíonn sé ar "
+
+msgid ""
+" on one of those decompresses while it writes, so a downloaded image does\n"
+"not have to be unpacked first."
+msgstr ""
 
 msgid ""
 " on release tags. Release builds use Cargo's default\n"
@@ -3080,6 +3782,13 @@ msgstr ""
 "eile. Roghnaigh an diosca sprioc, athbhreithníoch ar na hathruithe diosca "
 "agus dearbhaigh an suiteáil. Roghnaigh "
 
+msgid ""
+" on the kernel command line overrides it for\n"
+"one boot. And the queue discipline on a rotating disk is BFQ with low "
+"latency and\n"
+"128 KiB read-ahead, which "
+msgstr ""
+
 msgid " on the live desktop or choose "
 msgstr " ar an deasc beo nó roghnaigh "
 
@@ -3157,12 +3866,23 @@ msgstr ""
 "haghaidh logáil isteach níos déanaí."
 
 msgid ""
+" opens an image file as a folder, so you can look inside\n"
+"it without writing anything."
+msgstr ""
+
+msgid " opens an RDP listener, and it is "
+msgstr ""
+
+msgid ""
 " opens first on live ISO\n"
 "boots. Choose "
 msgstr " osclaíonn ar dtús ar thosaitheoirí ISO beo. Roghnaigh "
 
 msgid " opens hidden and enterprise Wi-Fi setup."
 msgstr " osclaíonn sé socrú ceilte agus fiontair Wi-Fi."
+
+msgid " opens in the Store for review."
+msgstr ""
 
 msgid " opens on "
 msgstr " osclaíonn sé ar "
@@ -3197,8 +3917,24 @@ msgstr ""
 msgid " opens the selection. "
 msgstr " osclaíonn an roghnú. "
 
+msgid " opens the Settings window, and is useful from a launcher:"
+msgstr ""
+
+msgid ""
+" opens the Start menu from a script, which is how a\n"
+"keybinding outside the compositor can reach it."
+msgstr ""
+
+#, fuzzy
+msgid " opens them and "
+msgstr " osclaíonn sé ar "
+
 msgid " opens when you first start a new "
 msgstr " osclaíonn sé nuair a thosaíonn tú ar chéad uair le ceann nua "
+
+#, fuzzy
+msgid " opens your "
+msgstr " osclaíonn sé ar "
 
 msgid " opens your first session. Use your new password on later boots."
 msgstr ""
@@ -3219,9 +3955,6 @@ msgstr ""
 
 msgid " option in\n"
 msgstr " rogha in\n"
-
-msgid " option. Pila uses the "
-msgstr " rogha. Úsáideann Pila an "
 
 msgid " or\n"
 msgstr " nó\n"
@@ -3254,9 +3987,10 @@ msgstr " nó i "
 msgid " or inspect published APKs in the "
 msgstr " nó scrúdaigh APKanna foilsithe sa "
 
+#, fuzzy
 msgid ""
 " or log out\n"
-"to end the desktop. The next launch opens ReGreet for account selection."
+"to end the desktop. The next launch asks you to sign in again."
 msgstr ""
 " nó logáil amach\n"
 "chun deireadh a chur leis an deasc. Osclaíonn an chéad sheoladh eile ReGreet "
@@ -3392,11 +4126,11 @@ msgstr ""
 " is é an pacáiste an rud a fhaigheann córas atá suiteáilte, agus "
 "tarraingíonn sé isteach:"
 
+#, fuzzy
 msgid ""
 " package so that selecting the variant\n"
 "also pulls the scheme it extends. GTK and GSettings pick it up from the drop-"
-"ins below,\n"
-"ReGreet from its "
+"ins below. Pila uses the "
 msgstr ""
 " pacáiste ionas go dtarraingíonn roghnú an leagain\n"
 "an scéim a leathnaíonn sé freisin. Tógann GTK agus GSettings é ó na drop-ins "
@@ -3419,6 +4153,15 @@ msgid ""
 msgstr ""
 " leagan an phacáiste agus leagan réamhshocraithe an dáileacháin. Ardaigh\n"
 "na bunfoinsí faoi thionchar "
+
+#, fuzzy
+msgid " package, "
+msgstr " pacáiste. "
+
+msgid ""
+" package, and every index is signed\n"
+"with it. Older UFLinux keys are retired: a system that still carries\n"
+msgstr ""
 
 msgid ""
 " package, and falls back to software OpenH264 and then RemoteFX. The web\n"
@@ -3505,11 +4248,24 @@ msgstr ""
 "Cuardach, an Forbhreathnú, greim na fuinneoige agus malartú spás oibre. Is "
 "féidir na Socruithe féin a aimsiú le "
 
+#, fuzzy
+msgid " page, and\n"
+msgstr ", agus\n"
+
+msgid ""
+" page, where each drive reports what it holds and how much of it is\n"
+"free. Click a drive to open it; use "
+msgstr ""
+
 msgid " page."
 msgstr " leathanach."
 
 msgid " panel to find more controls."
 msgstr " painéal chun níos mó rialuithe a fháil."
+
+#, fuzzy
+msgid " password rather than a separate one."
+msgstr " mar phróiseas ar leith."
 
 msgid " password:"
 msgstr " focal faire:"
@@ -3544,11 +4300,11 @@ msgstr ""
 "ag an tógáil cad a íoslódáil sí sula\n"
 "shuiteálann sí aon rud."
 
+#, fuzzy
 msgid ""
 " pins minirootfs hashes, commit archive hashes for the vendored\n"
-"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the\n"
-"Pila and ReGreet), feature choices, and the default source epoch. Downloaded "
-"files are\n"
+"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and\n"
+"Pila), feature choices, and the default source epoch. Downloaded files are\n"
 "re-checked on every reuse."
 msgstr ""
 " piníonn sé hasanna minirootfs, comhdaíonn sé hasanna cartlainne do na "
@@ -3613,6 +4369,11 @@ msgstr ""
 msgid " prefers the out-of-process "
 msgstr " is fearr leis an rud lasmuigh den phróiseas "
 
+msgid ""
+" prefix. Those are the ones this page lists:\n"
+"they are the command-line face of things you can also do in\n"
+msgstr ""
+
 msgid " prepares a computer for someone else to set up on first boot."
 msgstr ""
 " ullmhaíonn sé ríomhaire le go gcuirfidh duine eile é ar bun ag an gcéad "
@@ -3620,6 +4381,17 @@ msgstr ""
 
 msgid " printers and\n"
 msgstr " priontálaithe agus\n"
+
+#, fuzzy
+msgid " Printing is off until you turn it on:\n"
+msgstr ""
+", mar sin ní éistíonn aon rud ar aon phort go dtí go\n"
+"nasctar é ar siúl — féach "
+
+msgid ""
+" prints the graphics path the compositor settled on. It\n"
+"is the first line to include in a graphics bug report."
+msgstr ""
 
 msgid " process"
 msgstr " próiseas"
@@ -3642,6 +4414,14 @@ msgstr ""
 "chun solais láithreach, agus ní tharraingíonn GTK agus an comhtháthóir "
 "maolán ach nuair a bhíonn an fhuinneog\n"
 "mapáilte."
+
+msgid ""
+" project of the UFLinux feed, next\n"
+"to the system packages and under the same signing key. Publication checks "
+"that every\n"
+"application the release is supposed to ship is actually present for every\n"
+"architecture, so a release either has an application or does not exist.\n"
+msgstr ""
 
 msgid " prompts"
 msgstr " spreagthaí"
@@ -3680,11 +4460,23 @@ msgstr ""
 "."
 
 msgid ""
+" Re-enter the key with the keyboard layout you think\n"
+"you are using: a wrong layout turns a right key into a wrong one. "
+"Enterprise\n"
+"networks need the identity and method the network expects, in\n"
+msgstr ""
+
+msgid ""
 " reads its request from standard\n"
 "input; "
 msgstr ""
 " léann sé a iarratas ó ionchur caighdeánach\n"
 "; "
+
+msgid ""
+" recipe plus any downstream patches.\n"
+"A recipe names:"
+msgstr ""
 
 msgid ""
 " records\n"
@@ -3709,6 +4501,10 @@ msgstr ""
 " Athnuachanann sé an dearcadh sin ag logáil isteach ionas go dtaispeánfar "
 "scanóir\n"
 "atá plugáilte isteach níos déanaí gan athsheoladh."
+
+#, fuzzy
+msgid " reinstalls the files of one package."
+msgstr ". Fág spás don chomhad suiteáilte agus do chaiséad an phacáiste."
 
 msgid " release references"
 msgstr " scaoil tagairtí"
@@ -3746,6 +4542,11 @@ msgstr ""
 "a athoscailt ón Líonra tar éis logála isteach."
 
 msgid ""
+" Rename your desktop configuration and log in\n"
+"again; the session writes a fresh copy:"
+msgstr ""
+
+msgid ""
 " renders the\n"
 "simplified website SVG into the fallback image at its native 220 × 220 size, "
 "keeping the white\n"
@@ -3772,6 +4573,17 @@ msgstr ""
 "riamh réiteach thar an dá\n"
 "taisceán ag an am céanna. Ní liostáiltear Nura riamh in "
 
+msgid ""
+" report. If the problem is in\n"
+"a log, the lines around the failure from "
+msgstr ""
+
+msgid ""
+" reports that it cannot\n"
+"read an index is a system that has not been given the current package tools. "
+"The\n"
+msgstr ""
+
 msgid " repositories (see "
 msgstr " stórtha (féach "
 
@@ -3781,6 +4593,9 @@ msgid ""
 msgstr ""
 " fanann na stóranna\n"
 "cumasaithe, mar sin oibríonn pacáistí Alpine gnáthúla mar is gnách."
+
+msgid " repository, one directory per package under\n"
+msgstr ""
 
 msgid " requests and "
 msgstr " iarratais agus "
@@ -3810,6 +4625,10 @@ msgstr ""
 " Roghnaíonn an riail BFQ le moill íseal nuair atá sé ar fáil agus\n"
 "128 KiB léamh chun tosaigh ar dhioscaí rothlacha. Coinníonn SSDanna a "
 "sceidealóir réamhshocraithe."
+
+#, fuzzy
+msgid " run the benchmarks first; "
+msgstr "Rith na seiceálacha stórais ar dtús:"
 
 msgid ""
 " runlevel after\n"
@@ -3841,11 +4660,42 @@ msgstr " ritheann sa "
 msgid " runs on version tags and on manual runs with both "
 msgstr " ritheann ar thaganna leagain agus ar rithí láimhe leis an dá "
 
+#, fuzzy
+msgid " runs the first form with the chooser; "
+msgstr " ar an deasc beo nó roghnaigh "
+
+msgid ""
+" say what the\n"
+"network stack can see. See "
+msgstr ""
+
+msgid ""
+" says the repository publishes the current index format. Alpine's own\n"
+"repositories are listed next to it, under their own trust root, so a package "
+"from\n"
+"Alpine is verified by Alpine's key and a package from UFLinux by UFLinux's:"
+msgstr ""
+
+msgid ""
+" says whether the backend is\n"
+"installed and what it can do."
+msgstr ""
+
+msgid ""
+" says which\n"
+"file holds what."
+msgstr ""
+
 msgid " scanners."
 msgstr " scanóirí."
 
 msgid " scans for 30 seconds. Select "
 msgstr " scanálann ar feadh 30 soicind. Roghnaigh "
+
+msgid ""
+" Screen capture needs the recorder\n"
+"package for video. "
+msgstr ""
 
 msgid " secret. Configure\n"
 msgstr " rúndiamhair. Cumraigh\n"
@@ -3908,6 +4758,11 @@ msgstr " consól sraitheach."
 
 msgid " serves a login page and the wasm client on port "
 msgstr " soláthraíonn leathanach logála isteach agus an cliant wasm ar phort "
+
+msgid ""
+" service that Files uses for automounting, so a drive you\n"
+"format there shows up straight away. See\n"
+msgstr ""
 
 msgid ""
 " session — its own compositor, session bus and autostart —\n"
@@ -3988,6 +4843,31 @@ msgstr ""
 "Cumhachta, roghnaíonn na scálaí\n"
 "Cothromaithe, agus roghnaíonn an spídóiméadar Feidhmíocht."
 
+msgid " shows free space on every drive in its "
+msgstr ""
+
+#, fuzzy
+msgid " shows the setting, and\n"
+msgstr " osclaíonn an roghnú. "
+
+#, fuzzy
+msgid " shows what is installed."
+msgstr " ní shuiteáiltear an pacáiste riamh."
+
+#, fuzzy
+msgid " shows what the session can see."
+msgstr " — cad as a bhfuil an seisiún comhdhéanta."
+
+msgid ""
+" shows which accounts are administrators and which are\n"
+"standard. A standard account can do everything except change the system."
+msgstr ""
+
+msgid ""
+" shows which time server the machine\n"
+"uses."
+msgstr ""
+
 msgid ""
 " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\n"
 "are available. The switch in the Wi-Fi tab controls that radio. "
@@ -4010,6 +4890,9 @@ msgstr ""
 " sidecar.\n"
 "Íoslódáil na hacmhainní a ainmnítear i "
 
+msgid " skips the startup animation on one boot, and\n"
+msgstr ""
+
 msgid ""
 " slider steps from 50%\n"
 "to 400% in increments of 25 percentage points and includes the display's\n"
@@ -4028,11 +4911,24 @@ msgstr ""
 "tosaithe, agus\n"
 "iontráil do "
 
+msgid ""
+" Some machines have a hardware switch or a function key that\n"
+"turns the radio off in the firmware; the panel says so, and no software "
+"setting\n"
+"overrides it. Otherwise "
+msgstr ""
+
 msgid " stack for printing and scanning"
 msgstr " stac le haghaidh priontála agus scanála"
 
 msgid " starts\n"
 msgstr " tosaíonn\n"
+
+#, fuzzy
+msgid ""
+" starts a\n"
+"recording. See "
+msgstr "Tosaigh taifeadadh láithreach"
 
 msgid ""
 " starts a screen recording directly when Screen is the mode selected here.\n"
@@ -4053,6 +4949,9 @@ msgstr ""
 " Tosaíonn sé ar an suiteáil gan an deasc a lódáil. Roghnaigh\n"
 "do fhoirmeacha réigiúnacha, tástáil an méarchlár agus roghnaigh crios ama."
 
+msgid " starts the service and then shows what it found. See\n"
+msgstr ""
+
 msgid " step uses the same controls as "
 msgstr " céim úsáideann na rialuithe céanna le "
 
@@ -4068,6 +4967,11 @@ msgid ""
 msgstr ""
 " roghnaíonn sé fós feirmwéar do thiománaithe initramfs\n"
 ", agus cuimsíonn an fréamh beo an "
+
+msgid ""
+" stores a partition as an encrypted device\n"
+"and "
+msgstr ""
 
 msgid " subpackages "
 msgstr " fophacáistí "
@@ -4091,6 +4995,15 @@ msgstr ""
 "iarratais atá níos mó ná 256 KiB — is comhéadan tionscadail é seo, ní API "
 "ginearálta\n"
 "chun orduithe a sheoladh ar aghaidh. "
+
+msgid ""
+" suite offered during installation is a Flatpak suite: it\n"
+"installs Steam and Discord from Flathub. On a machine with an NVIDIA card, "
+"the\n"
+"installer puts the driver in place first, so those applications see the "
+"graphics\n"
+"driver they were meant to run against."
+msgstr ""
 
 msgid " supports both BIOS and UEFI."
 msgstr " tacaíonn sé le BIOS agus UEFI araon."
@@ -4144,6 +5057,10 @@ msgstr " Déanann an lasc ceithre rud ag an am céanna: tosaíonn "
 msgid " tab manages "
 msgstr " bainistíonn an táb "
 
+#, fuzzy
+msgid " tab, choose "
+msgstr ", roghnaigh "
+
 msgid ""
 " take\n"
 "precedence over the drop-in and may override the saved boot selection; the "
@@ -4157,6 +5074,17 @@ msgstr ""
 
 msgid " take precedence."
 msgstr " tógann tosaíocht."
+
+msgid " takes "
+msgstr ""
+
+msgid " takes the shot without the flash or the sound. "
+msgstr ""
+
+msgid ""
+" talks to the running session. It changes the same settings\n"
+"the panels do, and it prints what it did."
+msgstr ""
 
 msgid ""
 " tap is a\n"
@@ -4209,6 +5137,12 @@ msgid ""
 msgstr " a óstálann an roghchlár Tosaigh agus an "
 
 msgid ""
+" That happens when a packaged\n"
+"copy and a Flatpak copy are both installed. They are separate programs with\n"
+"separate settings. Remove the one you do not use in "
+msgstr ""
+
+msgid ""
 " that signs\n"
 "those packages, and a build resolves one exact release tag ("
 msgstr ""
@@ -4221,6 +5155,11 @@ msgid ""
 msgstr ""
 " Tá tiománaí Adreno tógtha isteach freisin\n"
 ", mar sin "
+
+msgid ""
+" The choice is yours and it is\n"
+"remembered for that application:"
+msgstr ""
 
 msgid ""
 " the HDMI output stayed black — which is what prompted giving the\n"
@@ -4248,6 +5187,11 @@ msgstr ""
 " fanann an croí ag leibhéal optamaithe Kbuild féin toisc gur theip ar nasc a "
 "mhodúil\n"
 " ar sheiceáil léitheoireachta daingnithe ag "
+
+msgid ""
+" the newest release, or to ship a\n"
+"fix without waiting for the daily run."
+msgstr ""
 
 msgid ""
 " The page says\n"
@@ -4303,8 +5247,16 @@ msgstr ""
 msgid " theme, which ships as its own\n"
 msgstr " teama, a sheoltar mar aonán féin\n"
 
+msgid " then tells you in one line whether the new index verifies.\n"
+msgstr ""
+
 msgid " therefore sets\n"
 msgstr " dá bhrí sin socraíonn\n"
+
+msgid ""
+" They cost performance on\n"
+"machines whose threat model does not need them, and the choice is yours:\n"
+msgstr ""
 
 msgid " thresholds rather than percentages — "
 msgstr " tairseacha seachas céatadáin — "
@@ -4334,6 +5286,13 @@ msgid ""
 " to\n"
 "request another check. In a live session, use "
 msgstr " I seisiún beo, bain úsáid as an rogha "
+
+msgid ""
+" to\n"
+"require a username and password at local and Moonlight sign-in. Unlocking a "
+"desktop\n"
+"still shows the current user."
+msgstr ""
 
 msgid ""
 " to\n"
@@ -4380,6 +5339,11 @@ msgstr ""
 
 msgid " to advance and "
 msgstr " chun dul chun cinn agus "
+
+msgid ""
+" to be passed as a module option, and the GPU firmware comes from the\n"
+"ordinary firmware package rather than from the driver."
+msgstr ""
 
 msgid ""
 " to bookmark it. To keep individual files handy,\n"
@@ -4462,6 +5426,15 @@ msgid " to continue without that suite."
 msgstr " leanúint gan an tacar sin."
 
 msgid ""
+" to create a Standard account or an\n"
+"Administrator. Select another user to reset their password, edit their "
+"display\n"
+"name, change their role or remove their account. Settings asks for "
+"administrator\n"
+"approval when you save protected changes."
+msgstr ""
+
+msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
 "("
 msgstr ""
@@ -4473,6 +5446,11 @@ msgstr " imleabhar a scaradh nó "
 
 msgid " to edit or select."
 msgstr " a eagarthóireacht nó a roghnú."
+
+msgid ""
+" to edit your full name or review your account type.\n"
+"Choose "
+msgstr ""
 
 msgid " to enter a path or URI and "
 msgstr " cosán nó URI a iontráil agus "
@@ -4537,6 +5515,9 @@ msgstr ""
 " chun é a shuiteáil. Úsáideann córais a bhfuil cártaí NVIDIA\n"
 "neamhthacaíochta acu an taisc grafach bunaidh. Liostaíonn an leathanach\n"
 "cártaí a braitheadh agus a stádas tacaíochta."
+
+msgid " to jump to it."
+msgstr ""
 
 msgid ""
 " to keep the desktop available for five minutes. The same\n"
@@ -4633,6 +5614,13 @@ msgid " to pair a device or receive files."
 msgstr " chun gléas a phéireáil nó comhaid a fháil."
 
 msgid ""
+" to preview a wallpaper or select a local\n"
+"PNG, JPEG or WebP picture. When you save with administrator approval, "
+"Settings\n"
+"stores a public copy for local and Moonlight sign-in. Choose "
+msgstr ""
+
+msgid ""
 " to preview Dark and Light with your wallpaper or a solid colour.\n"
 "The managed GTK theme, Pila decorations, and taskbar follow the selected "
 "colour scheme.\n"
@@ -4704,6 +5692,11 @@ msgstr ""
 "an leagan amach diosca agus rith "
 
 msgid ""
+" to root does not\n"
+"work and a forgotten password cannot lock you out of administration. Instead:"
+msgstr ""
+
+msgid ""
 " to search\n"
 "the index. Press "
 msgstr ""
@@ -4723,6 +5716,22 @@ msgstr " chun an tábla reatha a chuardach."
 
 msgid " to see the installed extensions. See\n"
 msgstr " chun na síneadh suiteáilte a fheiceáil. Féach\n"
+
+msgid ""
+" to see versions a release no longer offers. A quoted phrase searches\n"
+"for that exact wording; the package name itself is matched exactly. Every "
+"filter and\n"
+"search is kept in the address, so a catalog page can be bookmarked or pasted "
+"to\n"
+"someone else and shows them the same list. A package page gives the download "
+"size and\n"
+"the installed size, the build date, licence and maintainer, its "
+"dependencies, what it\n"
+"provides, and every version indexed so far."
+msgstr ""
+
+msgid " to see what it would change without changing it:"
+msgstr ""
 
 msgid ""
 " to see where\n"
@@ -4785,6 +5794,10 @@ msgstr " chun seisiún deisce a thosú mar "
 msgid " to take a screenshot or start a recording."
 msgstr " scáthán scáileáin a ghlacadh nó tús a chur le taifeadadh."
 
+#, fuzzy
+msgid " to the features list in\n"
+msgstr " agus an toradh a fháil i\n"
+
 msgid ""
 " to the path above before upgrading the kernel, or the\n"
 "board will not boot after it."
@@ -4817,6 +5830,12 @@ msgstr ""
 "fhuinneoga, athrú deisce, preabfhuinneoga Forbhreathnaithe agus blaoisce."
 
 msgid ""
+" to use a\n"
+"different account. The network button shows wired status and lets you scan,\n"
+"join or disconnect Wi-Fi. Moonlight has no network or power controls."
+msgstr ""
+
+msgid ""
 " to view the system's repositories and Flatpak\n"
 "remotes or add a source. The store puts its own APK entries in\n"
 msgstr ""
@@ -4827,17 +5846,45 @@ msgstr ""
 msgid " turns the stack on."
 msgstr " cuireann sé an carn ar siúl."
 
+msgid " turns them on for the next boot. See\n"
+msgstr ""
+
+msgid " twin."
+msgstr ""
+
 msgid " UFLinux boots with them "
 msgstr " UFLinux tosaíonn sé leis na cinn sin "
 
 msgid " UFLinux sets up."
 msgstr " a shocraíonn UFLinux."
 
+msgid ""
+" until you turn it on\n"
+"in Settings. Clients pair with a PIN you read out to them.\n"
+"See "
+msgstr ""
+
+msgid ""
+" until you type that\n"
+"passphrase, and it locks again on unmount or restart. Nothing reads the "
+"contents\n"
+"without the passphrase, which is what makes a lost stick survivable. Keep a\n"
+"copy of the data elsewhere: a forgotten passphrase has no recovery path."
+msgstr ""
+
+msgid " URIs:"
+msgstr ""
+
 msgid " use "
 msgstr " úsáid "
 
 msgid " user, and no live session."
 msgstr " úsáideoir, agus gan seisiún beo."
+
+msgid ""
+" uses that driver and\n"
+"the entries inside "
+msgstr ""
 
 msgid ""
 " using\n"
@@ -4869,6 +5916,9 @@ msgstr " réamhfhocal leagan"
 
 msgid " wallpaper. See\n"
 msgstr " páipéar balla. Féach\n"
+
+msgid " wants\n"
+msgstr ""
 
 msgid ""
 " was selected for\n"
@@ -4936,6 +5986,9 @@ msgstr ""
 "agus UDP-tunnel ann. Athghiniúint athshlánóidh na spleáchais, mar sin idir "
 "mkinitfs agus an\n"
 "atá suiteáilte "
+
+msgid " will stay missing until it is switched on."
+msgstr ""
 
 msgid ""
 " WireGuard tunnels. Import a client configuration\n"
@@ -5105,8 +6158,17 @@ msgstr ""
 "roghchlár. Cliceáil taobh amuigh dún sé láithreach. Dúnadh athshocrú "
 "cuardaigh, roghnú agus dearbhuithe, ach ní scriosann an chatalóg."
 
+#, fuzzy
+msgid " writes an "
+msgstr " priontálaithe agus\n"
+
 msgid " you are signed in automatically as "
 msgstr " logálann tú isteach go huathoibríoch mar "
+
+msgid ""
+" your file, so your\n"
+"wording always wins."
+msgstr ""
 
 msgid ""
 "-compressed rather than Zstandard, because that is what this\n"
@@ -5129,6 +6191,18 @@ msgstr ""
 ",\n"
 "agus cumasaíonn sé ag an tosaíocht níos ísle ionas go líontar zram i gcónaí "
 "ar dtús."
+
+msgid ""
+",\n"
+"because the package manager runs from memory during the upgrade."
+msgstr ""
+
+msgid ""
+",\n"
+"holding the open GPU kernel modules. Installing the kernel package does not "
+"pull it:\n"
+"the driver version is a separate decision, and it is the one\n"
+msgstr ""
 
 msgid ""
 ",\n"
@@ -5175,6 +6249,11 @@ msgstr ""
 
 msgid ""
 ", a\n"
+"couple of audio tracks in "
+msgstr ""
+
+msgid ""
+", a\n"
 "device problem can never leave a release half published."
 msgstr ""
 ", ní féidir le fadhb feiste a\n"
@@ -5211,6 +6290,9 @@ msgstr ""
 ". Soláthraíonn an bar tasc painéil ar leith do Líonra, Bluetooth, Fuaime "
 "agus Cumhachta."
 
+msgid ", a read and write speed measurement for that partition."
+msgstr ""
+
 msgid ", a resident GTK4 process written for UFLinux"
 msgstr ", próiseas cónaitheach GTK4 a scríobhadh do UFLinux"
 
@@ -5221,8 +6303,16 @@ msgstr ""
 ", íomhá GRUB neamhspleách a bhfuil a cumraíocht luath ionsuite\n"
 "aici a aimsíonn an ESP trí fhaidhmchlár marcóra agus ansin a lódálann "
 
+msgid ""
+", add them to\n"
+"the line that starts with "
+msgstr ""
+
 msgid ", adds your account to the "
 msgstr ", cuireann sé do chuntas leis an "
+
+msgid ", an administrator can enable\n"
+msgstr ""
 
 msgid ""
 ", an outside click, or a repeated taskbar click dismisses it. The taskbar "
@@ -5250,9 +6340,20 @@ msgid ", and a "
 msgstr ", agus a "
 
 msgid ""
+", and a machine that needs the unlock before the root\n"
+"filesystem mounts adds "
+msgstr ""
+
+msgid ""
 ", and Banana Pi\n"
 "F3 with "
 msgstr ", agus Banana Pi F3 le "
+
+msgid ""
+", and check the mute\n"
+"key: the microphone mute has its own state and its own light on some "
+"keyboards.\n"
+msgstr ""
 
 msgid ""
 ", and default manual runs build x86_64. Version tags\n"
@@ -5260,6 +6361,15 @@ msgid ""
 msgstr ""
 ", agus tógann rithí láimhe réamhshocraithe x86_64. Bratacha leagain\n"
 "agus rithí láimhe le "
+
+msgid ""
+", and it\n"
+"loads ahead of the NVIDIA driver. Its firmware lives under\n"
+msgstr ""
+
+#, fuzzy
+msgid ", and it defaults to\n"
+msgstr "Réamhshocruithe GTK agus GSettings"
 
 msgid ", and its packaged configuration is\n"
 msgstr ", agus is é a chumraíocht phacáistithe\n"
@@ -5289,6 +6399,14 @@ msgstr ", agus is fearr leat bar tasc atá sáinnithe i "
 
 msgid ", and press "
 msgstr ", agus brúigh "
+
+msgid ""
+", and press the key the screen offers to boot.\n"
+"Two are worth knowing: "
+msgstr ""
+
+msgid ", and put the publisher's key in "
+msgstr ""
 
 msgid ", and regenerate the BOLT profiles."
 msgstr ", agus athghiniúnaigh próifílí BOLT."
@@ -5322,6 +6440,16 @@ msgstr ""
 
 msgid ", and the board vendor's tree for "
 msgstr ", agus crainn an soláthraí bord do "
+
+msgid ", and the display blanks on the timers in\n"
+msgstr ""
+
+msgid ""
+", and the Flathub and FlatPark\n"
+"Flatpak remotes, and shows one page per application even when several "
+"sources\n"
+"offer it."
+msgstr ""
 
 msgid ""
 ", and the image also provides\n"
@@ -5367,6 +6495,11 @@ msgstr ""
 ", agus taifeadann na stórais foinse agus tógála an polasaí comhbhrú\n"
 " agus seicshuim an phaicéid."
 
+msgid ""
+", and they are what a script or a keyboard shortcut\n"
+"uses."
+msgstr ""
+
 msgid ", and used a "
 msgstr ", agus d'úsáid "
 
@@ -5392,12 +6525,13 @@ msgstr ""
 ", mar go gineann an\n"
 "tógáil "
 
+#, fuzzy
 msgid ""
 ", because the package is not in\n"
 "the pinned release's main and community repositories and Alpine's 49 scheme "
 "subpackages would be\n"
-"wasted space. GTK and GSettings pick the theme up from packaged drop-ins, "
-"ReGreet from its\n"
+"wasted space. GTK and GSettings pick the theme up from packaged drop-ins. "
+"Pila uses the "
 msgstr ""
 ", mar nach bhfuil an pacáiste in\n"
 "príomh-riaracháin agus riaracháin phobail an tseachadta pinned, agus bheadh "
@@ -5452,6 +6586,12 @@ msgstr ""
 msgid ", choose "
 msgstr ", roghnaigh "
 
+#, fuzzy
+msgid ""
+", choose a\n"
+"format and save. See "
+msgstr ", roghnaigh an fhoirmáid íomhá agus "
+
 msgid ", choose the image format and "
 msgstr ", roghnaigh an fhoirmáid íomhá agus "
 
@@ -5484,6 +6624,9 @@ msgstr ""
 "íomhá a shábháil mar WebP agus í a chóipeáil go\n"
 "an greamán de réir do roghanna."
 
+msgid ", each holding an Alpine "
+msgstr ""
+
 msgid ", each with a "
 msgstr ", gach ceann le "
 
@@ -5499,6 +6642,10 @@ msgstr ""
 "Cumraíochtaí, an suiteálaí agus socruithe an chéad thosaithe cumasaíonn siad "
 "LTO trom. Tóg an suiteálaí\n"
 "go neamhspleách le "
+
+#, fuzzy
+msgid ", enable "
+msgstr ", a bhfuil PAM cumasaithe aige "
 
 msgid ""
 ", fat LTO,\n"
@@ -5519,6 +6666,9 @@ msgstr ", do phacáistí Alpach."
 msgid ", for Flatpak apps."
 msgstr ", le haghaidh feidhmchláir Flatpak."
 
+msgid ", for growing or shrinking a partition into free space."
+msgstr ""
+
 msgid ", from the separate "
 msgstr ", ón leithleach "
 
@@ -5527,6 +6677,9 @@ msgstr ", ón stór sínithe UFLinux)"
 
 msgid ", GTK4 and libadwaita"
 msgstr ", GTK4 agus libadwaita"
+
+msgid ", in your own folder."
+msgstr ""
 
 msgid ""
 ", launched on demand. Screenshots are saved as WebP\n"
@@ -5556,6 +6709,10 @@ msgstr ""
 ", logáil isteach le do chuntas féin agus seiceáil an córas as ansin. Ar "
 "mheaisín gan taispeáint áitiúil oibriúcháin, "
 
+#, fuzzy
+msgid ", look at "
+msgstr " fréamh ag "
+
 msgid ""
 ", matching the repository\n"
 "licence."
@@ -5584,8 +6741,22 @@ msgstr ""
 msgid ", no NetworkManager, and no "
 msgstr ", gan NetworkManager, agus gan "
 
+#, fuzzy
+msgid ", no session picker"
+msgstr "ReGreet, adw-gtk3 dorcha, gan roghnóir seisiúin"
+
 msgid ", normally under "
 msgstr ", de ghnáth faoi "
+
+msgid ""
+", not a new component; memory compression is\n"
+"documented in "
+msgstr ""
+
+msgid ""
+", on a logical volume of its own, so reinstalling\n"
+"the system does not have to touch them."
+msgstr ""
 
 msgid ", OpenRC service, PAM and D-Bus/polkit data"
 msgstr ", seirbhís OpenRC, sonraí PAM agus D-Bus/polkit"
@@ -5595,6 +6766,9 @@ msgstr ", nó\n"
 
 msgid ", or "
 msgstr ", nó "
+
+msgid ", or a file of your own under\n"
+msgstr ""
 
 msgid ", or another resolver alongside ConnMan."
 msgstr ", nó réiteoir eile in éineacht le ConnMan."
@@ -5612,6 +6786,9 @@ msgstr ""
 msgid ", or open the Start menu and choose "
 msgstr ", nó oscail an roghchlár Tosaigh agus roghnaigh "
 
+msgid ", or packaged software with\n"
+msgstr ""
+
 msgid ""
 ", or pair the current tab\n"
 "with the most recently used tab by pressing "
@@ -5621,6 +6798,13 @@ msgstr ""
 
 msgid ", or run "
 msgstr ", nó rith "
+
+msgid ""
+", or the hub the entry came from. Download sizes are shown for packaged\n"
+"software only: the Flatpak hubs do not publish a size, so a Flatpak offer "
+"shows what\n"
+"it can."
+msgstr ""
 
 msgid ", or:"
 msgstr ", nó:"
@@ -5642,6 +6826,15 @@ msgstr ""
 "Is féidir an leathanach a dhíchumasú go hiomlán, a aistriú go HTTP simplí, "
 "nó do dhearbhú féin a thabhairt dó\n"
 "in ionad an dearbhaithe féinsínithe a ghineann sé ar an gcéad úsáid."
+
+msgid ""
+", package by package. The dependency list is treated as\n"
+"a description of advertised features: an application that offers per-process "
+"network\n"
+"usage depends on the tool that measures it, because otherwise the feature is "
+"a blank\n"
+"row rather than a program."
+msgstr ""
 
 msgid ""
 ", Pila chooses the monitor that received the keyboard activation;\n"
@@ -5692,6 +6885,10 @@ msgstr ""
 
 msgid ", runs "
 msgstr ", ritheann "
+
+#, fuzzy
+msgid ", select the drive and read its "
+msgstr "Roghnaigh tiomántán i "
 
 msgid ""
 ", select your access point,\n"
@@ -5771,6 +6968,16 @@ msgstr ""
 "dhá bhlas taobh le taobh."
 
 msgid ""
+", so a player or\n"
+"a viewer has something to show before you have copied anything over. They "
+"are yours\n"
+"to delete."
+msgstr ""
+
+msgid ", so a program has to ask for them rather than get them by default;\n"
+msgstr ""
+
+msgid ""
 ", so from a serial console you can log in with your account, stop\n"
 "greetd if needed, and run "
 msgstr ""
@@ -5830,6 +7037,11 @@ msgstr ""
 ", mar sin níl aon luasghéarú 3D ann agus rith an deisce ar léirithe "
 "bogearraí. Pleanáil ar an mbord a thiomáint trí chonsól seicheamhach ("
 
+msgid ""
+", so you\n"
+"can start without the driver when it is the thing that broke."
+msgstr ""
+
 msgid ", so you can find a setting by name instead of hunting for it."
 msgstr ", mar sin gheobhaidh tú socrú de réir ainm in ionad é a riar."
 
@@ -5852,16 +7064,46 @@ msgstr ""
 msgid ", the "
 msgstr ", an "
 
+msgid ""
+", the drive's own health report: temperature, reallocated\n"
+"sectors, power-on hours and the drive's own verdict. A failing report is "
+"worth\n"
+"acting on while the machine still boots."
+msgstr ""
+
 msgid ", the IronRDP-based server that ships\n"
 msgstr ", an freastalaí bunaithe ar IronRDP a sheoltar\n"
+
+msgid ""
+", the module that lets a data-centre\n"
+"Tesla or Quadro card use the desktop features its firmware locks. It is "
+"inert until\n"
+"you ask for it: put "
+msgstr ""
+
+msgid ", the partitions inside a volume group. UFLinux installs\n"
+msgstr ""
+
+msgid ""
+", the release you are\n"
+"on ("
+msgstr ""
 
 msgid ""
 ", the signed APKv3 repository for UFLinux apps, system packages and kernels."
 msgstr ""
 ", an stór sínithe APKv3 d'iarratais UFLinux, pacáistí córais agus eithneáin."
 
+msgid ""
+", the System map, the module certificate and, on\n"
+"board targets, a "
+msgstr ""
+
 msgid ", the tool behind "
 msgstr ", an uirlis taobh thiar de "
+
+msgid ", the value of "
+msgstr ""
 
 msgid ""
 ", the VideoCore firmware, and the device-tree overlays, all\n"
@@ -5903,6 +7145,9 @@ msgstr ""
 "faoi úinéireacht uid 1000 le modh 640, agus ní bheadh an t-úsáideoir óstach "
 "a thaisceann nó a athshlánann cartlann\n"
 "dhíreach in ann iad a léamh ar shlí eile."
+
+msgid ", together with the package cache."
+msgstr ""
 
 msgid ""
 ", trained on\n"
@@ -5958,6 +7203,11 @@ msgstr ""
 "ag baint úsáide as an "
 
 msgid ""
+", where a program has a part that needs different privileges or a\n"
+"different set of libraries than its window does."
+msgstr ""
+
+msgid ""
 ", which\n"
 "does need root. "
 msgstr ""
@@ -5971,11 +7221,39 @@ msgstr ""
 ", a\n"
 "an cineálach "
 
+#, fuzzy
+msgid ""
+", which carries the\n"
+"boot files, and "
+msgstr ", a rithann an fíor "
+
+msgid ""
+", which carries the module tree. The\n"
+"kernel package depends on the modules package at exactly its own release, so "
+"install\n"
+"the two together and the dependency keeps them together afterwards. The boot "
+"files\n"
+"are named after the flavour — "
+msgstr ""
+
 msgid ", which invokes "
 msgstr ", a thugann cuireadh do "
 
+msgid ""
+", which is why\n"
+"Store asks for your password the first time. To install without any "
+"authentication,\n"
+"change "
+msgstr ""
+
+msgid ", which is why the first Flatpak install asks for your password.\n"
+msgstr ""
+
 msgid ", which needs the "
 msgstr ", a bhfuil gá leis an "
+
+msgid ", which only recommends the programs above."
+msgstr ""
 
 msgid ""
 ", which only ships in the Arrow\n"
@@ -6034,6 +7312,15 @@ msgstr ""
 "Ar leith\n"
 
 msgid ""
+", which write a saved copy of a\n"
+"whole drive to a device, or save a device to a file."
+msgstr ""
+
+#, fuzzy
+msgid ", whichever scope you choose."
+msgstr " ar an deasc beo nó roghnaigh "
+
+msgid ""
 ", whose firmware reads an uncompressed or gzip\n"
 "initramfs. See "
 msgstr ""
@@ -6062,6 +7349,15 @@ msgstr ""
 msgid ", with\n"
 msgstr ", le\n"
 
+#, fuzzy
+msgid ", with "
+msgstr " le "
+
+msgid ""
+", with a choice of file system and an\n"
+"optional name. Formatting erases what is on it, so check the drive first."
+msgstr ""
+
 msgid ", with its modules in "
 msgstr ", lena mhodúil i "
 
@@ -6075,8 +7371,15 @@ msgstr ""
 msgid ", writing below\n"
 msgstr ", ag scríobh thíos\n"
 
+msgid "; a source that is switched off in "
+msgstr ""
+
 msgid "; each has its own "
 msgstr "; tá a chuid féin ag gach ceann "
+
+#, fuzzy
+msgid "; for the network,\n"
+msgstr "Cuardaigh líonraí"
 
 msgid ""
 "; hardware encoding requires a supported GPU and driver. The desktop "
@@ -6098,6 +7401,11 @@ msgid ""
 msgstr ""
 "; spleáchais seirbhíse\n"
 " a chinneann ordú fós. Socrú "
+
+msgid ""
+"; the layout you choose there is the one the greeter\n"
+"uses."
+msgstr ""
 
 msgid ""
 "; the packaged schema override is what keeps the theme, icons, cursor and\n"
@@ -6166,6 +7474,10 @@ msgstr ""
 "cumas tiománaí\n"
 "a thógáil tú féin."
 
+#, fuzzy
+msgid ": a system whose "
+msgstr "Socraíonn an córas suiteáilte "
+
 msgid ""
 ": Alpine annotations can contain non-SPDX strings or omit\n"
 "boolean operators, and the inventory does not guess how to reinterpret them."
@@ -6202,12 +7514,27 @@ msgstr ""
 "aitheantóirí, comhaid túsaithe agus comhbhrú initramfs sula ndéantar "
 "comhbhrú."
 
+msgid ": log out to end it. See "
+msgstr ""
+
+msgid ""
+": most recipes build with Clang and link-time optimisation,\n"
+"and the busiest ones use profile-guided optimisation on the native "
+"architectures,\n"
+"where the training run can be measured rather than emulated."
+msgstr ""
+
 msgid ""
 ": Papirus and\n"
 "GNOME's "
 msgstr ""
 ": Páipírús agus\n"
 "GNOME's "
+
+msgid ""
+": reallocated or\n"
+"pending sectors and a failing verdict mean the drive, not the software.\n"
+msgstr ""
 
 msgid ""
 ": screenshot format and\n"
@@ -6243,6 +7570,13 @@ msgstr ""
 "i mbunstór agus i stór pobail an tseachadta phinnithe, agus bheadh fo-"
 "phacáistí scéime\n"
 "49 Alpine ina spás caillte. Seoltar an leagan mar aonán ar leith "
+
+msgid ""
+": the upstream source, pinned to one commit or release, with its\n"
+"checksum. A pin is a commit, not a branch, so a rebuild months later "
+"produces the\n"
+"same binary."
+msgstr ""
 
 msgid ""
 ": those APKs are built, signed and published so device disk images can\n"
@@ -6449,6 +7783,12 @@ msgstr ""
 "Na dhá fhigiúr saor-spás ó "
 
 msgid ""
+".\n"
+"Those applications land in your own folder and only you can see or update "
+"them."
+msgstr ""
+
+msgid ""
 ". A\n"
 "live image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The "
 "PowerPC\n"
@@ -6462,12 +7802,46 @@ msgstr ""
 "comhbhrúite. Féach\n"
 
 msgid ""
+". A drive that appears there but will not mount\n"
+"usually has a file system the machine does not know."
+msgstr ""
+
+msgid ""
+". A package that cannot\n"
+"build on an emulated architecture says so here rather than failing the "
+"release."
+msgstr ""
+
+msgid ""
 ". A regular installation creates the account during\n"
 "installation and goes straight to sign-in on the next boot."
 msgstr ""
 "Cruthaíonn suiteáil rialta an cuntas le linn\n"
 "an tsuiteála agus téann sí go díreach chuig logáil isteach ag an gcéad thosú "
 "eile."
+
+msgid ""
+". A remote session is not locked by that key, because ending\n"
+"the session is the way to leave it. See\n"
+msgstr ""
+
+msgid ""
+". A software path means the driver was not usable; the graphics driver is "
+"then the thing to look at."
+msgstr ""
+
+msgid ""
+". A UFLinux desktop is\n"
+"configured to open that with UFLinux Software, so the link opens the "
+"application's own\n"
+"page in the Store on your machine, and the install runs there with your "
+"source and\n"
+"scope choices. It is a handoff rather than a download: on a machine without "
+"the\n"
+"Store, or an operating system that is not UFLinux, the link has nothing to "
+"hand the\n"
+"application to and nothing happens."
+msgstr ""
 
 msgid ""
 ". Adding a board is a\n"
@@ -6595,6 +7969,11 @@ msgstr ""
 "build rialú APK\n"
 "neamhshínithe agus ualaí sonraí, ní iomláin ISO atá comhionann go byte ná "
 "sruthanna síniúcháin."
+
+msgid ""
+". If that works, the driver is the place to\n"
+"look; "
+msgstr ""
 
 msgid ""
 ". Images also ship an SPDX inventory of what is\n"
@@ -6737,8 +8116,18 @@ msgstr ""
 "RAM aige. Úsáideann tástálacha beo-íomhá 8 GiB de RAM ar gach ceithre "
 "ailtireachtaí. Is iad deilbhíní Adwaita réamhshocrú na híomhá PowerPC."
 
+msgid ""
+". Local and Moonlight sign-in then\n"
+"ask for a username and password. "
+msgstr ""
+
 msgid ". Mount the boot filesystem at "
 msgstr ". Ceangail an córas comhad tosaithe ag "
+
+msgid ""
+". Move that folder\n"
+"away and log in again for a fresh session;\n"
+msgstr ""
 
 msgid ""
 ". No\n"
@@ -6775,6 +8164,10 @@ msgstr ""
 msgid ". Old repository addresses have no redirects."
 msgstr "Níl aon athstiúrtha ag seoltaí tsean-taiscumar."
 
+#, fuzzy
+msgid ". Old repository addresses have no redirects.\n"
+msgstr "Níl aon athstiúrtha ag seoltaí tsean-taiscumar."
+
 msgid ". On a serial console, use\n"
 msgstr "Ar chonsól sraitheach, úsáid\n"
 
@@ -6787,6 +8180,10 @@ msgstr ""
 
 msgid ". On device images, create your account on first boot."
 msgstr ". Ar íomhánna gléis, cruthaigh do chuntas ar an gcéad thosú."
+
+#, fuzzy
+msgid ". On the "
+msgstr " ar an "
 
 msgid ". On the desktop, pick "
 msgstr ". Ar an deasc, roghnaigh "
@@ -6834,6 +8231,11 @@ msgstr ""
 "a roghnú."
 
 msgid ""
+". Reallocated or pending sectors mean the drive is\n"
+"failing, not the software."
+msgstr ""
+
+msgid ""
 ". Record immutable commits and actual archive hashes — avoid\n"
 "moving branches and tags as build inputs."
 msgstr ""
@@ -6870,6 +8272,10 @@ msgstr ""
 ". Caithfidh obair shard agus treoracha cíche fanacht ar leithligh do "
 "thógálacha comhuaineacha\n"
 ". Ní thacaíonn shards ach le "
+
+#, fuzzy
+msgid ". Signing in runs "
+msgstr "Logáil isteach"
 
 msgid ""
 ". Some actions in\n"
@@ -6946,8 +8352,18 @@ msgstr ""
 msgid ". The configuration is generated by\n"
 msgstr ". Gintear an chumraíocht le\n"
 
+msgid ""
+". The desktop itself is not part of the application set: the\n"
+"session needs "
+msgstr ""
+
 msgid ". The everyday commands:"
 msgstr ". Na orduithe laethúla:"
+
+msgid ""
+". The first list has to be assembled from the enabled sources before it can "
+"be searched."
+msgstr ""
 
 msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, "
@@ -6957,6 +8373,12 @@ msgstr ""
 ". Socraíonn na foirmitheoirí an córas comhad UUID chuig GUID an pharthach "
 "fréimhe freisin, agus\n"
 "seolann initramfs Alpine an fréamh chuig BusyBox "
+
+#, fuzzy
+msgid ". The four panels are "
+msgstr ""
+".\n"
+"Is iad na réamhshocruithe "
 
 msgid ""
 ". The full matrix\n"
@@ -7152,11 +8574,25 @@ msgid ". This one switch does four things:"
 msgstr ". Déanann an scoradóir amháin seo ceithre rud:"
 
 msgid ""
+". This page\n"
+"is the reference for where those packages come from and how the machine "
+"trusts\n"
+"them. For the everyday tasks, see\n"
+msgstr ""
+
+msgid ""
 ". UFlinux is already installed.\n"
 "You can complete setup without internet access."
 msgstr ""
 ". Tá UFlinux suiteáilte cheana féin.\n"
 "Is féidir leat an socrú a chríochnú gan rochtain idirlín."
+
+msgid ""
+". UFLinux supplies the translations\n"
+"for its own tools and for the launchers whose upstream ships none, so the "
+"menu\n"
+"reads in one language rather than a mixture."
+msgstr ""
 
 msgid ""
 ". Uncommenting a value\n"
@@ -7169,6 +8605,17 @@ msgstr ""
 
 msgid ". Use "
 msgstr ". Úsáid "
+
+#, fuzzy
+msgid ""
+". What the\n"
+"entries are for is in "
+msgstr "Cad a iompraíonn an initramfs"
+
+msgid ""
+". Wi-Fi and networking behave the same way from the\n"
+"network panel."
+msgstr ""
 
 msgid ". You can also install from a fresh image."
 msgstr ". Is féidir leat a shuiteáil ó íomhá úr freisin."
@@ -7195,6 +8642,10 @@ msgstr ""
 "Ciallaíonn \"Tacaítear leis\" anseo go bhfuil an sprioc ina cuid den tógáil "
 "rialta agus nach bhfuil sí marcáilte\n"
 "mar thurgnamhach sa mhaitrís scaoilte. Déanann sé "
+
+#, fuzzy
+msgid "(standard kernel)"
+msgstr "Leibhéal 12 de Zstandard"
 
 msgid ""
 ")\n"
@@ -7231,6 +8682,11 @@ msgstr ""
 
 msgid ") and type "
 msgstr ") agus scríobh "
+
+msgid ""
+") and type your own\n"
+"password. Your account was added to the "
+msgstr ""
 
 msgid ") had "
 msgstr ") bhí "
@@ -7278,6 +8734,10 @@ msgstr ""
 "agus ciallaíonn sé go bhfuil síniúir fíor ag modúil seolta\n"
 "seachas an croí a thruailliú. Tagann an teastas comhfhreagrach i\n"
 "gach pacáiste croí ag "
+
+#, fuzzy
+msgid "), and a "
+msgstr ", agus a "
 
 msgid ""
 "), and caps the writeback backlog\n"
@@ -7481,6 +8941,24 @@ msgstr "942.00 MiB"
 msgid "945.00 MiB"
 msgstr "945.00 MiB"
 
+msgid "a"
+msgstr ""
+
+msgid "A "
+msgstr ""
+
+#, fuzzy
+msgid "A built package is published to the "
+msgstr ""
+"\n"
+"pacáiste agus tá sé cumasaithe sa "
+
+msgid "A change to a display undid itself."
+msgstr ""
+
+msgid "A checklist for proposing one"
+msgstr ""
+
 msgid ""
 "a claim that overstates what upstream actually claims — the project is "
 "careful about hedging,\n"
@@ -7491,6 +8969,10 @@ msgstr ""
 "tionscadal cúramach maidir le hhedging,\n"
 "agus is locht é leathanach a deir \"tacaítear leis\" áit a deir upstream "
 "\"tógtha ach níor thosaíodh riamh é\";"
+
+#, fuzzy
+msgid "A command line in the desktop; "
+msgstr "Taifead an deasc"
 
 msgid ""
 "A controlled ConnMan D-Bus fixture for credentials, cancellation, network "
@@ -7515,8 +8997,40 @@ msgstr ""
 "access، pribhléidí root، agus ar a laghad 10 GiB saor — níos mó má "
 "choinníonn tú roinnt tógálacha timpeall ort."
 
+msgid "A drive can say more than one thing about itself:"
+msgstr ""
+
 msgid "A few UFLinux commands are handy on their own:"
 msgstr "Tá roinnt orduithe UFLinux úsáideach ina n-aonar:"
+
+#, fuzzy
+msgid "A file in "
+msgstr " comhad:"
+
+msgid ""
+"A Flatpak can be installed for everyone on the machine or for you alone. "
+"The\n"
+"choice is "
+msgstr ""
+
+msgid ""
+"A Flatpak from a catalogue that is not the project's own repository is not "
+"built\n"
+"or signed by UFLinux. Store says which catalogue an entry came from."
+msgstr ""
+
+msgid ""
+"A Flatpak is larger, because it brings its own runtimes, and updates on its "
+"own\n"
+"schedule. It is often the only way to get an application that no repository\n"
+"packages."
+msgstr ""
+
+msgid "A FlatPark entry has no description or screenshots."
+msgstr ""
+
+msgid "A flavour is published as two packages: "
+msgstr ""
 
 msgid ""
 "A freshly installed or updated machine normally shows the login screen on "
@@ -7530,6 +9044,16 @@ msgstr ""
 "grafaice agus má fhanann an scáileán bán nó má thiteann sé ar ais go "
 "taispeáint bhunúsach, aistrigh go consól téacs le "
 
+msgid "A group of notification banners above the taskbar clock"
+msgstr ""
+
+msgid "A keyboard layout that is wrong at the sign-in screen is set in\n"
+msgstr ""
+
+msgid ""
+"A line in the Store's alias file, so the application is findable by name."
+msgstr ""
+
 msgid "A lock means the suite needs a connection to download."
 msgstr "Ciallaíonn glas go dteastaíonn nasc ón tacar chun íoslódáil."
 
@@ -7538,14 +9062,44 @@ msgid ""
 "requires a fresh work directory"
 msgstr "Teastaíonn cartlann oibre úr chun athrú ar lockfile a dhéanamh"
 
+msgid "A maintainer bumps by hand to pin something "
+msgstr ""
+
 msgid "a missing step or wrong flag in a procedure;"
 msgstr "céim atá ar iarraidh nó bratach mícheart i nós imeachta;"
+
+#, fuzzy
+msgid "A name in "
+msgstr " ainmneacha "
+
+msgid "A network will not join."
+msgstr ""
+
+msgid "A new account starts with the usual "
+msgstr ""
 
 msgid "a new regular user with password-authenticated "
 msgstr "úsáideoir rialta nua le fíordheimhniú pasfhocail "
 
 msgid "A notification fades away on its own, but it is not gone. Open the "
 msgstr "Cailleann fógra a dhath leis féin, ach níl sé imithe. Oscail "
+
+msgid ""
+"A package that installs a binary is not yet an application a person can "
+"find. Four\n"
+"files decide what a user sees:"
+msgstr ""
+
+msgid ""
+"A publication is checked before it goes out: the core packages must be "
+"present for\n"
+"every architecture, the applications UFLinux ships must all be there, the "
+"NVIDIA\n"
+"package must exist on "
+msgstr ""
+
+msgid "A remote session is not locked by "
+msgstr ""
 
 msgid ""
 "A repository that is down, unplugged or behind a captive portal is a fact "
@@ -7594,8 +9148,44 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Córas beag. Spás do do chuid smaointe."
 
+msgid "A smaller catalogue maintained by the Flatpak community itself."
+msgstr ""
+
+msgid "A submenu with the entries below. Press "
+msgstr ""
+
+msgid ""
+"A UFLinux desktop arrives with a small set of applications that covers "
+"everyday\n"
+"work, plus the UFLinux tools that run the desktop itself. They are installed "
+"as\n"
+"separate packages, so removing one never pulls the desktop away and adding\n"
+"another never replaces what is already there."
+msgstr ""
+
+msgid ""
+"A UFLinux terminal has the ordinary Alpine and POSIX tools in it, plus one "
+"group\n"
+"of programs that carry the "
+msgstr ""
+
+msgid "A USB stick, memory card or phone shows up in the sidebar of "
+msgstr ""
+
+msgid ""
+"A useful report says: what you expected, what happened instead, the output "
+"of\n"
+msgstr ""
+
 msgid "A Wayland desktop"
 msgstr "Deasc Wayland"
+
+msgid "A window is placed badly and stays that way."
+msgstr ""
+
+#, fuzzy
+msgid "A year, unchanged."
+msgstr " na socruithe gan athrú."
 
 msgid "aarch64"
 msgstr "aarch64"
@@ -7638,6 +9228,12 @@ msgstr ""
 "arfhuarú ar chru-earraí gan é, liath in ionad teip tar éis cliceáil. Is "
 "socrú ar leith é iompar an chnaiphe cumhachta fisiciúil i "
 
+msgid "Add a line to "
+msgstr ""
+
+msgid "Add a mail account to start reading and writing your email."
+msgstr ""
+
 msgid ""
 "Add any of these to the kernel command line to disable the splash and keep "
 "normal boot\n"
@@ -7665,11 +9261,23 @@ msgstr ""
 "Moonlight\n"
 ", roghnaigh "
 
+#, fuzzy
+msgid "Add User"
+msgstr "Cuir an "
+
 msgid "Add-ons and themes"
 msgstr "Breiseáin agus téamaí"
 
 msgid "Adding a printer"
 msgstr "Printóir a chur leis"
+
+#, fuzzy
+msgid "Adding an application"
+msgstr " feidhmchlár,"
+
+#, fuzzy
+msgid "Adding another source"
+msgstr "Ag nuashonrú foinse phionnaithe"
 
 msgid "Additional requirements"
 msgstr "Ceanglais bhreise"
@@ -7685,8 +9293,18 @@ msgstr "Coigeartaigh fuaime agus cumhachta"
 msgid "Administration goes through a named user with "
 msgstr "Téann riarachán trí úsáideoir ainmnithe le "
 
+#, fuzzy
+msgid "Administrator password."
+msgstr ""
+" gan\n"
+"pasfhocal."
+
 msgid "Adopting a fork"
 msgstr "Glacadh le forc"
+
+#, fuzzy
+msgid "Advanced options"
+msgstr "Níos mó roghanna"
 
 msgid "Adwaita"
 msgstr "Adwaita"
@@ -7748,6 +9366,9 @@ msgstr "Tar éis an dá chóras comhad a cheangal, seirbhís OpenRC "
 msgid "After upgrading, review "
 msgstr "Tar éis an t-ardú leibhéil, athbhreithnigh "
 
+msgid "Algorithm"
+msgstr ""
+
 msgid "All"
 msgstr "Gach Feidhmchlár"
 
@@ -7759,6 +9380,12 @@ msgstr "Gach Feidhmchlár"
 
 msgid "All desktops"
 msgstr "Gach deasc"
+
+msgid "All users"
+msgstr ""
+
+msgid "All users or only you"
+msgstr ""
 
 msgid "Alpine"
 msgstr "Alpine"
@@ -7807,6 +9434,39 @@ msgstr "Alt+Up"
 msgid "Amberol"
 msgstr "Amberol"
 
+msgid "An application appears twice in the Start menu."
+msgstr ""
+
+msgid "An application is not in the list at all."
+msgstr ""
+
+msgid "An application reaches a UFLinux desktop by one of two routes. It is "
+msgstr ""
+
+msgid ""
+"An application that no repository packages can still be installed, because "
+"Flathub and\n"
+"FlatPark are configured on every desktop. That route costs the vendor one "
+"upload and\n"
+"no recipe, and the application arrives with its own libraries, which is also "
+"its\n"
+"drawback: it is larger, it updates on its own schedule, and it is not built "
+"or signed\n"
+"by the project. Where an application matters to the desktop itself — the "
+"file manager,\n"
+"the Store, the browser — it is packaged. Where it is a game or a vendor's "
+"own tool,\n"
+"Flatpak is usually the better deal for everyone.\n"
+msgstr ""
+
+msgid ""
+"An application's own settings and cache always go to your home folder, "
+"under\n"
+msgstr ""
+
+msgid "An AppStream "
+msgstr ""
+
 msgid ""
 "An architecture name does not guarantee an ISO can boot every board using "
 "that CPU.\n"
@@ -7851,6 +9511,9 @@ msgstr ""
 msgid "An installation from an earlier release has an "
 msgstr "Tá suiteáil ó scaoileadh níos luaithe le "
 
+msgid "an installed Flatpak application's own settings and data"
+msgstr ""
+
 msgid ""
 "An installed machine lists no boot menu. It goes from the firmware straight "
 "to the startup\n"
@@ -7875,6 +9538,14 @@ msgstr "Forbraítear córas suiteáilte agus glactar leis ag "
 
 msgid "An unpacked package gets no triggers and "
 msgstr "Ní fhaigheann pacáiste neamhphacáilte aon spreagthóirí agus "
+
+msgid ""
+"An update never silently replaces a file you edited. It writes the packaged\n"
+"version beside it with an "
+msgstr ""
+
+msgid "An update stopped halfway."
+msgstr ""
 
 msgid "and every installed musl split package in one transaction"
 msgstr "agus gach pacáiste musl split suiteáilte i dtrácht amháin"
@@ -7902,6 +9573,12 @@ msgstr ""
 "ar a tógadh an córas."
 
 msgid ""
+"Anything you had to patch is a patch with a comment, and a link to the "
+"upstream\n"
+"issue where it was sent."
+msgstr ""
+
+msgid ""
 "Anything you install can notify you. Out of the box you will most often see "
 "them from\n"
 msgstr ""
@@ -7917,8 +9594,25 @@ msgstr "Cuma agus téamaí"
 msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
 msgstr "Socruithe cuma le Dark roghnaithe agus an páipéar balla Dark Ivy"
 
+#, fuzzy
+msgid "Application"
+msgstr "Feidhmchláir"
+
+msgid ""
+"Application names, descriptions and search keywords are translated for the "
+"whole\n"
+"preinstalled set and shown in the display language you chose in\n"
+msgstr ""
+
+#, fuzzy
+msgid "applications"
+msgstr "Feidhmchláir"
+
 msgid "Applications"
 msgstr "Feidhmchláir"
+
+msgid "Applications and their data live under "
+msgstr ""
 
 msgid "Apply"
 msgstr "Cuir i bhfeidhm"
@@ -7933,6 +9627,9 @@ msgstr "Cumraíocht a chur i bhfeidhm a athraíonn "
 
 msgid "Apps"
 msgstr "Feidhmchláir"
+
+msgid "Apps post notifications as banners in the corner of the screen."
+msgstr ""
 
 msgid "Architecture"
 msgstr "Ailtireacht"
@@ -7950,8 +9647,15 @@ msgstr ""
 msgid "Architectures and boot"
 msgstr "Ailtireachtaí agus túsú"
 
+#, fuzzy
+msgid "Archive Manager"
+msgstr "Bainisteoir comhad"
+
 msgid "Area"
 msgstr "Réigiún"
+
+msgid "Arithmetic, units and programming modes"
+msgstr ""
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr "Arrow Dragon Q6A agus a leithéid"
@@ -7970,6 +9674,12 @@ msgstr "Saothair ealaíne agus ceadúnais"
 
 msgid "Artwork and licenses"
 msgstr "Saothar ealaíne agus ceadúnais"
+
+msgid "Ask for a fresh list of networks."
+msgstr ""
+
+msgid "Asking for help"
+msgstr ""
 
 msgid "Aspect"
 msgstr "Gné"
@@ -7996,6 +9706,10 @@ msgstr "Fuaime agus gile"
 
 msgid "Audio controls speak the PulseAudio client protocol to "
 msgstr "Labhraíonn rialuithe fuaime prótacal cliant PulseAudio le "
+
+#, fuzzy
+msgid "Authentication"
+msgstr "Doiciméadú"
 
 msgid "Authorized helper, its D-Bus service and polkit rules"
 msgstr "Cúntóir údaraithe, a sheirbhís D-Bus agus a rialacha polkit"
@@ -8043,6 +9757,19 @@ msgid "BBRv3 as the default congestion control"
 msgstr "BBRv3 mar rialú plódaithe réamhshocraithe"
 
 msgid ""
+"Because a package file is named after its checksum, a new version can never\n"
+"overwrite a file a machine already has, and a partially downloaded package "
+"cannot\n"
+"look like a complete one. Each publication is a directory of its own and "
+"the\n"
+"server switches to it atomically; the current generation and the two before "
+"it\n"
+"stay available, so a machine that is mid-download during a publication "
+"finishes\n"
+"against the copy it started from."
+msgstr ""
+
+msgid ""
 "Before release, review PSS, idle CPU, mapped-frame latency, binary and ISO "
 "size, and physical\n"
 "hardware coverage separately. The x86_64 BIOS job exercises simulated Wi-Fi "
@@ -8073,6 +9800,13 @@ msgstr "Sula n-athraíonn tú an dáileadh"
 msgid "Before your first upgrade"
 msgstr "Roimh do chéad uasghrádú"
 
+msgid "below"
+msgstr ""
+
+#, fuzzy
+msgid "Benchmark"
+msgstr "Tástáil thagartha a rith"
+
 msgid ""
 "Beside the Start button, application buttons come from the pinned favourites "
 "in\n"
@@ -8094,6 +9828,10 @@ msgstr "BIOS (íomhánna PC amháin)"
 
 msgid "BIOS and UEFI"
 msgstr "BIOS agus UEFI"
+
+#, fuzzy
+msgid "BitTorrent Client"
+msgstr " Cliant BitTorrent"
 
 msgid "Bluetooth"
 msgstr "Bluetooth"
@@ -8151,6 +9889,9 @@ msgstr ""
 "Tosaigh ISO a fhreagraíonn do do ailtireacht agus do do fhearmeoir. "
 "Réamhthógtha\n"
 
+msgid "Boot Console only"
+msgstr ""
+
 msgid "Boot files"
 msgstr "Comhaid tosaithe"
 
@@ -8187,11 +9928,33 @@ msgstr "Comhbhrú íomhá tosaithe"
 msgid "Booting"
 msgstr "Tosú"
 
+msgid "Booting and recovery"
+msgstr ""
+
+msgid ""
+"Boots with every kernel message on screen and no animation, so you can read "
+"what happened."
+msgstr ""
+
 msgid "both "
 msgstr "an dá rud "
 
+msgid ""
+"Both appear in the Start menu once an image file is selected in Files, and "
+"both\n"
+"ask which drive to write to before they touch anything."
+msgstr ""
+
 msgid "Both images ship "
 msgstr "Seoltar an dá íomhá "
+
+msgid ""
+"Both sites are generated from the published repository rather than written "
+"by hand,\n"
+"which is why they agree with the machine: what is in the feed is on the "
+"sites, and\n"
+"what is not in the feed is not."
+msgstr ""
 
 msgid "Both XFS volumes automatically expand to share the card."
 msgstr "Leathar XFS toirt go huathoibríoch chun an cárta a roinnt."
@@ -8252,6 +10015,9 @@ msgstr "Tóg agus tástáil gach ailtireacht"
 msgid "Build device images"
 msgstr "Tóg íomhánna feiste"
 
+msgid "Build the catalogue now"
+msgstr ""
+
 msgid "Build-signed APKs and their public key"
 msgstr "APKanna sínithe le tógáil agus a n-eochair phoiblí"
 
@@ -8267,6 +10033,9 @@ msgstr "Tóg Pila"
 msgid "Built from"
 msgstr "Tógtha ó"
 
+msgid "By default a Flatpak is installed "
+msgstr ""
+
 msgid "byte"
 msgstr "bailte"
 
@@ -8275,6 +10044,24 @@ msgstr "ní éilítear in-atáirgtheacht giotán ar ghiotán"
 
 msgid "Byte-identical whole-ISO rebuild"
 msgstr "Aththógáil iomlán-ISO atá comhionann go giotán"
+
+#, fuzzy
+msgid "Calculator"
+msgstr "Áireamhán (GNOME)"
+
+# Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Calendar"
+msgstr "Caighdeánach"
+
+msgid "Camera"
+msgstr ""
+
+msgid "Can I install software the Store does not list?"
+msgstr ""
+
+msgid "Can I see the boot menu again?"
+msgstr ""
 
 msgid "Can I use my own panel configuration?"
 msgstr "An féidir liom mo chumraíocht phainéil féin a úsáid?"
@@ -8285,6 +10072,16 @@ msgstr "Cealaigh"
 msgid "cannot be upgraded with "
 msgstr "ní féidir é a uasghrádú le "
 
+msgid "Capture folder, format and recording settings."
+msgstr ""
+
+#, fuzzy
+msgid "Capturing the screen"
+msgstr "An scáileán a ghlasáil"
+
+msgid "Catalogue"
+msgstr ""
+
 msgid "CC BY-SA 3.0"
 msgstr "CC BY-SA 3.0"
 
@@ -8294,8 +10091,21 @@ msgstr "CC0"
 msgid "Celluloid"
 msgstr "Celluloid"
 
+msgid "Certificate Viewer"
+msgstr ""
+
+#, fuzzy
+msgid "Change Password"
+msgstr " focal faire:"
+
 msgid "Change repositories or roll back on the command line"
 msgstr "Athraigh stórais nó fill ar ais ar an líne orduithe"
+
+#, fuzzy
+msgid "Change the display language, region and keyboard layout here."
+msgstr ""
+" chun teanga an taispeána,\n"
+"formáidí réigiúnacha nó leagan amach na méarchláir a athrú."
 
 msgid "Change the search control and file options in "
 msgstr "Athraigh an rialú cuardaigh agus na roghanna comhaid i "
@@ -8303,14 +10113,31 @@ msgstr "Athraigh an rialú cuardaigh agus na roghanna comhaid i "
 msgid "Changes are written to "
 msgstr "Scríobhtar athruithe chuig "
 
+msgid ""
+"Changing power, network, time, users, printing, Bluetooth or the NVIDIA "
+"driver"
+msgstr ""
+
 msgid "Changing the choice"
 msgstr "Ag athrú an rogha"
 
 msgid "Changing the theme"
 msgstr "Ag athrú an téama"
 
+#, fuzzy
+msgid "Characters"
+msgstr "Carachtair (GNOME)"
+
 msgid "Check again"
 msgstr "Seiceáil arís"
+
+msgid ""
+"Check drive health, format a stick, open an encrypted drive and write a disk "
+"image from the UFLinux desktop."
+msgstr ""
+
+msgid "Check for updates"
+msgstr ""
 
 msgid "Check GTK and compositor window buttons against the "
 msgstr "Seiceáil cnaipeanna fuinneoige GTK agus an chompositóra i gcoinne an "
@@ -8384,6 +10211,9 @@ msgstr ""
 "Roghnaigh na rialuithe tascbharra le taispeáint agus conas a bhainistítear "
 "deasca fíorúla."
 
+msgid "Choose your account and enter your password to sign in."
+msgstr ""
+
 msgid ""
 "Choose your language and keyboard, then install UFlinux or try the desktop."
 msgstr ""
@@ -8394,6 +10224,10 @@ msgid "Choose your time zone using the map or search for a nearby city."
 msgstr ""
 "Roghnaigh do chrios ama tríd an léarscáil nó cuardaigh cathair atá in aice "
 "láimhe."
+
+#, fuzzy
+msgid "Choosing where an app comes from"
+msgstr "Cá as a dtagann gach sócmhainn"
 
 msgid "CI and publishing"
 msgstr "CI agus foilsiú"
@@ -8407,6 +10241,9 @@ msgstr ""
 
 msgid "Clamp"
 msgstr "Clampa"
+
+msgid "Clean up network shares left behind by a dead connection."
+msgstr ""
 
 msgid "clear them all at once,"
 msgstr "glan iad go léir ag an am céanna,"
@@ -8490,6 +10327,10 @@ msgstr "Dathanna"
 # Matched against installed GNOME translation catalogs.
 msgid "Command"
 msgstr "Ordú"
+
+#, fuzzy
+msgid "Command line reference"
+msgstr "Suiteálaí líne ordaithe"
 
 msgid "Command-line installer"
 msgstr "Suiteálaí líne ordaithe"
@@ -8596,6 +10437,9 @@ msgstr "Nasc le Freastalaí"
 msgid "Connect to Wi-Fi or Bluetooth"
 msgstr "Ceangail le Wi-Fi nó Bluetooth"
 
+msgid "Connected, but nothing loads."
+msgstr ""
+
 msgid "ConnMan"
 msgstr "ConnMan"
 
@@ -8648,6 +10492,9 @@ msgstr ""
 msgid "ConnMan's SNTP client only"
 msgstr "Cliant SNTP ConnMan amháin"
 
+msgid "Console only"
+msgstr ""
+
 msgid "Contents"
 msgstr "Ábhar"
 
@@ -8666,6 +10513,10 @@ msgstr "Ag cur leis"
 msgid "Control a running MPRIS-compatible player"
 msgstr "Rialaigh imreoir atá ag rith agus atá comhoiriúnach le MPRIS"
 
+#, fuzzy
+msgid "Controlling the desktop"
+msgstr "Ag rialú an phróisis chónaitheach"
+
 msgid "Controlling the resident process"
 msgstr "Ag rialú an phróisis chónaitheach"
 
@@ -8679,6 +10530,9 @@ msgstr ""
 "oscail an táscaire dul chun cinn sa cheannteideal chun é a chur ar sos, a "
 "athshlánú nó a chur ar ceal."
 
+msgid "Copy symbols and emoji"
+msgstr ""
+
 msgid "Covers the ISOs"
 msgstr "Clúdaíonn sé na ISOanna"
 
@@ -8688,8 +10542,15 @@ msgstr "Aicme CPU"
 msgid "CPU vulnerability workarounds"
 msgstr "Réitigh sheachtracha ar leochaileachtaí CPU"
 
+#, fuzzy
+msgid "CPU vulnerability workarounds are off by default."
+msgstr "Réitigh sheachtracha ar leochaileachtaí CPU"
+
 msgid "Create Desktop Shortcut"
 msgstr "Giorrúchán deasc a chruthú"
+
+msgid "Create Disk Image"
+msgstr ""
 
 msgid "Create your account"
 msgstr "Cruthaigh do chuntas"
@@ -8801,6 +10662,14 @@ msgstr ""
 "Dark Ivy le Garrett LeSage; Íomhánna Endless Shapes and the Symbolics le "
 "Jakub Steiner —\n"
 
+msgid ""
+"Debug\n"
+"mode"
+msgstr ""
+
+msgid "Debug mode"
+msgstr ""
+
 msgid "Decides"
 msgstr "Cinneann"
 
@@ -8823,6 +10692,9 @@ msgid ""
 msgstr ""
 "Naisc eochrach réamhshocraithe ar an deasc UFLinux, agus conas atá na "
 "heochracha fuaime agus gile sreangaithe."
+
+msgid "Delete home folder"
+msgstr ""
 
 msgid ""
 "Deleting the cache directory costs one round of downloads and loses nothing "
@@ -8898,6 +10770,10 @@ msgstr "Seiceálacha suime gléis"
 
 msgid "Device disk images ("
 msgstr "Íomhánna diosca gléis ("
+
+#, fuzzy
+msgid "Device firmware versions are listed by "
+msgstr "Níl íomhánna feiste liostaithe i "
 
 msgid "device image"
 msgstr "íomhá gléis"
@@ -8991,8 +10867,23 @@ msgstr ""
 msgid "Disk"
 msgstr "Diosca"
 
+#, fuzzy
+msgid "Disk Image Mounter"
+msgstr "Leagan amach an diosca"
+
+msgid "Disk Image Writer"
+msgstr ""
+
 msgid "Disk layout"
 msgstr "Leagan amach an diosca"
+
+#, fuzzy
+msgid "Disks"
+msgstr "Diosca"
+
+#, fuzzy
+msgid "Disks and storage"
+msgstr "Tiomántáin agus comhroinntí líonra"
 
 msgid "dismiss one notification with its close button,"
 msgstr "diúltaigh do fhógra amháin lena chnaipe dúntha,"
@@ -9002,6 +10893,9 @@ msgstr "Díbheith an mhéine"
 
 msgid "Display language"
 msgstr "Teanga taispeána"
+
+msgid "Display language and regional formats."
+msgstr ""
 
 msgid "Display manager"
 msgstr "Bainisteoir taispeána"
@@ -9030,6 +10924,9 @@ msgstr ""
 "tseirbhís seisiúin deimhniú laistigh de 15 soicind, agus athshlánóidh sí an "
 "leagan amach roimhe sin ar theip ama, ar chailliúint glaonnaí, nó ar "
 "chailliúint aschuir. Diúltar do dhíghníomhachtú an taispeána deiridh."
+
+msgid "Display settings with the scale slider"
+msgstr ""
 
 msgid "Displays"
 msgstr "Taispeáintí"
@@ -9064,6 +10961,10 @@ msgstr ""
 msgid "Document Scanner"
 msgstr "Document Scanner"
 
+#, fuzzy
+msgid "Document Viewer"
+msgstr "Document Scanner"
+
 msgid "Documentation"
 msgstr "Doiciméadú"
 
@@ -9072,6 +10973,13 @@ msgstr "DOCUMENTATION"
 
 msgid "Documentation contributions"
 msgstr "Ranníocaíochtaí doiciméadaithe"
+
+#, fuzzy
+msgid "Documents"
+msgstr "Doiciméadú"
+
+msgid "does"
+msgstr ""
 
 msgid "Does UFLinux use systemd?"
 msgstr "An úsáideann UFLinux systemd?"
@@ -9124,6 +11032,18 @@ msgstr "Tiomántáin agus comhroinntí líonra"
 msgid "Dynamic"
 msgstr "Dinimiciúil"
 
+msgid "e"
+msgstr ""
+
+msgid "Each card carries at most one badge, saying "
+msgstr ""
+
+msgid ""
+"Each entry boots the same kernel with a different set of arguments, so "
+"nothing is\n"
+"installed or configured by choosing one:"
+msgstr ""
+
 msgid ""
 "Each panel has a gear that opens its full Settings page. Short lists fit "
 "their\n"
@@ -9156,6 +11076,9 @@ msgstr "Sonraí tosaithe luatha atá sonrach don bhord seo"
 
 msgid "EC NIST P-384 key and SHA-384"
 msgstr "Eochair EC NIST P-384 agus SHA-384"
+
+msgid "Edit Profile"
+msgstr ""
 
 msgid "Editing this site"
 msgstr "Ag eagarthóireacht an tsuímh seo"
@@ -9198,6 +11121,13 @@ msgstr ""
 "do líonacht áitiúil, agus dúnann an phriontáil a mhúchadh ar ais an port "
 "agus stopann sé an deamhan."
 
+msgid "Encrypted drives"
+msgstr ""
+
+#, fuzzy
+msgid "Encryption"
+msgstr "Gníomh"
+
 msgid "End the process explicitly"
 msgstr "Críochnaigh an próiseas go sainráite"
 
@@ -9223,6 +11153,9 @@ msgstr ""
 msgid "Enterprise Wi-Fi"
 msgstr "Fiontar Wi-Fi"
 
+msgid "Entry"
+msgstr ""
+
 msgid "Esc"
 msgstr "Esc"
 
@@ -9231,6 +11164,11 @@ msgstr "Escape"
 
 msgid "ESP"
 msgstr "ESP"
+
+msgid ""
+"Every application that comes with UFLinux, what each one is for, and how to "
+"add or remove programs."
+msgstr ""
 
 msgid "Every firmware class boots "
 msgstr "Tosaíonn gach aicme feirmwéir "
@@ -9276,6 +11214,12 @@ msgid "Every knob lives in "
 msgstr "Tá gach cnaipe ina chónaí i "
 
 msgid ""
+"Every one of these is a polkit action owned by the program that offers it, "
+"so a\n"
+"script cannot quietly do any of them without the same check."
+msgstr ""
+
+msgid ""
 "Every size scales with installed RAM and is clamped, so a 1 GiB board and a "
 "64 GiB machine\n"
 "both get something sensible:"
@@ -9287,6 +11231,19 @@ msgstr ""
 msgid "Every target runs the Settings workspace unit tests ("
 msgstr "Rithfidh gach sprioc na tástálacha aonaid spáis oibre Settings ("
 
+msgid "Every UFLinux system names its repository in a single line:"
+msgstr ""
+
+#, fuzzy
+msgid "Everyday applications"
+msgstr " feidhmchlár,"
+
+msgid ""
+"Everything a user changes is in the home folder, and removing the file "
+"resets that\n"
+"one thing to its default."
+msgstr ""
+
 msgid "Everything reachable by mouse is reachable by keyboard, and the\n"
 msgstr ""
 "Tá gach rud inrochtana leis an luiche inrochtana leis an méarchlár chomh "
@@ -9295,11 +11252,17 @@ msgstr ""
 msgid "Everything that has a bootloader of its own uses "
 msgstr "Úsáideann gach rud a bhfuil a lódóir féin aige "
 
+msgid "Everything the session knows about itself, as text."
+msgstr ""
+
 msgid "exact upstream bytes in the artwork lock"
 msgstr "na baití uachtaracha cruinne sa ghlas ealaíne"
 
 msgid "except"
 msgstr "seachas"
+
+msgid "Expected: FlatPark publishes less metadata than Flathub. See "
+msgstr ""
 
 msgid "experimental"
 msgstr "turgnamhach"
@@ -9324,6 +11287,10 @@ msgstr "Fiosraigh UFLinux Bogearraí"
 
 msgid "Explore UFLinux Web Browser"
 msgstr "Fiosraigh UFLinux Brabhsálaí Gréasáin"
+
+#, fuzzy
+msgid "Extra files in "
+msgstr "Sonraí i "
 
 msgid "F2"
 msgstr "F2"
@@ -9353,6 +11320,10 @@ msgstr ""
 msgid "fetched and unpacked"
 msgstr "fuarthas agus díphacáladh"
 
+#, fuzzy
+msgid "File"
+msgstr "Comhaid"
+
 msgid "File manager"
 msgstr "Bainisteoir comhad"
 
@@ -9368,11 +11339,30 @@ msgstr "Comhaid"
 msgid "Files (UFLinux Files)"
 msgstr "Comhaid (UFLinux Comhaid)"
 
+msgid "Files can read the format but has not mounted it yet. Click "
+msgstr ""
+
+msgid "Files the packager did not want to overwrite"
+msgstr ""
+
+msgid "Files, Store and reports"
+msgstr ""
+
+msgid "Files' administrator mode"
+msgstr ""
+
 msgid "Filesystem"
 msgstr "Córas Comhad"
 
 msgid "Filesystem under "
 msgstr "Córas comhad faoi "
+
+#, fuzzy
+msgid ""
+"Filter by repository, Alpine branch, architecture or maintainer, and tick "
+msgstr ""
+" ainmníonn sé an\n"
+"taisceán, na spriocanna a d’fhéadfadh gach ailtireacht a úsáid, agus an "
 
 msgid "Final signed APKs and "
 msgstr "APKanna deiridh sínithe agus "
@@ -9388,6 +11378,13 @@ msgstr "Fionnraigh rialuithe an bhrabhsálaí"
 
 msgid "FIND YOUR WAY"
 msgstr "FAIGH DO BHEALANN"
+
+#, fuzzy
+msgid "Find, install and update applications"
+msgstr "Feidhmchláir suiteáilte"
+
+msgid "Fingerprint"
+msgstr ""
 
 msgid "Finish setup"
 msgstr "Críochnaigh an chumraíocht"
@@ -9422,6 +11419,30 @@ msgstr "ceartaithe"
 msgid "Flathub"
 msgstr "Flathub"
 
+#, fuzzy
+msgid "Flatpak"
+msgstr "FlatPark"
+
+msgid "Flatpak applications installed for all users"
+msgstr ""
+
+msgid "Flatpak applications installed for you alone"
+msgstr ""
+
+msgid ""
+"Flatpak applications share their runtimes, so Store updates all of them in "
+"one\n"
+"transaction — the same "
+msgstr ""
+
+#, fuzzy
+msgid "Flatpak apps"
+msgstr ", le haghaidh feidhmchláir Flatpak."
+
+#, fuzzy
+msgid "Flatpak installs"
+msgstr "Suiteálaí grafach"
+
 msgid "FlatPark"
 msgstr "FlatPark"
 
@@ -9442,6 +11463,14 @@ msgstr "Eitilt amach PSS"
 
 msgid "Folder actions"
 msgstr "Gníomhartha fillteáin"
+
+#, fuzzy
+msgid "Folders, archives, drives and network shares"
+msgstr "Tiomántáin agus comhroinntí líonra"
+
+#, fuzzy
+msgid "Fonts"
+msgstr "Clónna (GNOME)"
 
 msgid "Footer links"
 msgstr "Naisc fo-thíotail"
@@ -9470,8 +11499,24 @@ msgstr ""
 "hathbhreithnithe nua. Coinnigh snáthphictiúir sheanacha as líne le haghaidh "
 "athshlánaithe."
 
+msgid "for all users of this computer"
+msgstr ""
+
+msgid ""
+"For an encrypted volume that used to open, check the keyboard layout: the\n"
+"passphrase is typed exactly as it looks."
+msgstr ""
+
+#, fuzzy
+msgid "For anything further, "
+msgstr "gan tiománaí comhfhreagrach"
+
 msgid "For contributors"
 msgstr "Do ranníocóirí"
+
+#, fuzzy
+msgid "For packages, see "
+msgstr " fophacáistí "
 
 msgid ""
 "For the details of how the page is wired — the command-line tools it calls, "
@@ -9482,8 +11527,21 @@ msgstr ""
 "huirlisí líne orduithe a ghlaonn sé, an gníomh polkit taobh thiar de gach "
 "oibríocht, agus an radharc scanóra a choimeádann sé — féach\n"
 
+#, fuzzy
+msgid "Force a second window."
+msgstr ""
+"\n"
+"Athshlánann fuinneog briste."
+
 msgid "Forget"
 msgstr "Déan dearmad"
+
+msgid "Format Disk"
+msgstr ""
+
+#, fuzzy
+msgid "Format Partition"
+msgstr "Roinn"
 
 msgid ""
 "Format, folder, clipboard, flash, cursor capture, delay, recording target, "
@@ -9493,6 +11551,17 @@ msgstr ""
 "Tá Formáid, Fóldar, Clóscríobhán, Flash, Gabháil Curaiséir, Moill, Sprioc "
 "Taifeadta, Réamhshocrú Cáilíochta, Foinse Fuaime agus Ráta Fráma go léir "
 "cumraithe i\n"
+
+msgid "Formatting a drive or changing partitions"
+msgstr ""
+
+msgid ""
+"Formatting a drive, or anything that changes a partition table, asks for "
+"your\n"
+"password first. The same rules protect the system partition, so a mistake "
+"in\n"
+"Files cannot make the machine unbootable."
+msgstr ""
 
 msgid "Formula"
 msgstr "Foirmle"
@@ -9509,11 +11578,18 @@ msgstr "Fragments"
 msgid "Frequently asked questions"
 msgstr "Ceisteanna coitianta"
 
+msgid "From a script, the store answers to "
+msgstr ""
+
 msgid "From a terminal, "
 msgstr "Ó théirminéal, "
 
 msgid "From a terminal, without the GUI:"
 msgstr "Ó théirminéal, gan an GUI:"
+
+#, fuzzy
+msgid "From the project"
+msgstr " agus an tionscadail\n"
 
 msgid "From your first boot to your own build."
 msgstr "Ó do chéad thosú go dtí do thógáil féin."
@@ -9536,6 +11612,17 @@ msgstr ""
 "Úsáideann aarch64 agus ppc64le XFS. Úsáideann riscv64 XFS agus seiceáil an "
 "roghchlár UEFI GRUB."
 
+msgid "G"
+msgstr ""
+
+#, fuzzy
+msgid "Games"
+msgstr " ainmneacha "
+
+#, fuzzy
+msgid "Gaming"
+msgstr "Ainmniú"
+
 msgid "Generic ISO"
 msgstr "ISO ginearálta"
 
@@ -9557,6 +11644,22 @@ msgstr ""
 
 msgid "Get the ISO for your machine and its "
 msgstr "Faigh an ISO do do mheaisín agus a "
+
+#, fuzzy
+msgid "Getting help"
+msgstr "Réamhshocruithe GSettings"
+
+#, fuzzy
+msgid "Getting into the repository"
+msgstr " taifead a thaispeánann ar stóras\n"
+
+#, fuzzy
+msgid "Getting more applications"
+msgstr "Socruithe → Feidhmchláir Réamhshocraithe"
+
+#, fuzzy
+msgid "Getting software"
+msgstr "Roghnaigh bogearraí"
 
 msgid ""
 "GitHub schedules eleven independent package jobs for x86_64 and ten for each "
@@ -9611,14 +11714,14 @@ msgstr "GPL-3.0-only"
 msgid "gpu-screen-recorder"
 msgstr "gpu-screen-recorder"
 
+msgid "gpu-unlock"
+msgstr ""
+
 msgid "Graphical installer"
 msgstr "Suiteálaí grafach"
 
 msgid "Graphics"
 msgstr "Grafaic"
-
-msgid "Greeter"
-msgstr "Fáiltitheoir"
 
 msgid "Group"
 msgstr "Grúpa"
@@ -9654,8 +11757,9 @@ msgstr "GTK3 agus GTK4"
 msgid "GTK3 and GTK4 read XDG "
 msgstr "GTK3 agus GTK4 ag léamh XDG "
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.\n"
+"GTK3, GTK4 and Mako select the architecture's default icon theme.\n"
 "The desktop shell takes its application icons from the configured GTK icon "
 "theme."
 msgstr ""
@@ -9664,9 +11768,9 @@ msgstr ""
 "Faigheann an scannán deisce a íocóin feidhmchlár ón téama íocón GTK atá "
 "cumraithe."
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the packaged theme for the "
-"architecture.\n"
+"GTK3, GTK4 and Mako select the packaged theme for the architecture.\n"
 "Adwaita supplies fallback icons, and personal preferences override defaults. "
 "The pointer uses the\n"
 "Adwaita dark scheme of the "
@@ -9696,6 +11800,9 @@ msgid "H.264 is for native clients such as mstsc, FreeRDP and Remmina. "
 msgstr ""
 "Tá H.264 d'fhreastalaithe dhúchasacha ar nós mstsc, FreeRDP agus Remmina. "
 
+msgid "Hands over to the firmware's own setup screen. Modern PCs only."
+msgstr ""
+
 msgid "hardinfo2"
 msgstr "hardinfo2"
 
@@ -9721,6 +11828,9 @@ msgstr ""
 "ionchódóir, rud atá\n"
 "de dhíth ar an bhfeiste sin agus a choinníonn imeallacha an taifeadta glan "
 "ag aon taifeach."
+
+msgid "Hardware inventory, live sensors, and an export for support"
+msgstr ""
 
 msgid ""
 "Hardware support, available apps, and installer options vary by image. See\n"
@@ -9758,6 +11868,9 @@ msgstr ""
 "íoslódálann sé earraí cóimeála go díreach chun uaslódáil agus íoslódáil "
 "bhreise ar na cartlanna comhcheangailte\n"
 " a sheachaint."
+
+msgid "Hide user accounts on the sign-in screen"
+msgstr ""
 
 msgid "Historical artifacts"
 msgstr "Earraí stairiúla"
@@ -9797,6 +11910,14 @@ msgid "Hover over a tile to preview where the window will snap."
 msgstr ""
 "Croith ar leac chun réamhamharc a fháil ar cá háit a ghlacfaidh an fhuinneog."
 
+msgid ""
+"How a program becomes an application on UFLinux — the recipe, the pin, the "
+"metadata that makes it appear, and how it reaches a user's Store."
+msgstr ""
+
+msgid "How do I know a drive is about to fail?"
+msgstr ""
+
 msgid "How do I report a problem?"
 msgstr "Conas fadhb a thuairisciú?"
 
@@ -9811,6 +11932,10 @@ msgstr "Conas a dhifríonn sé ó Alpine simplí"
 msgid "How it is built"
 msgstr "Conas a thógtar é"
 
+#, fuzzy
+msgid "How it is compiled"
+msgstr "Conas a thógtar é"
+
 msgid "How it is put together"
 msgstr "Conas a chuirtear le chéile é"
 
@@ -9823,6 +11948,9 @@ msgstr "Conas a léann sé an córas ar fad"
 msgid "How it works"
 msgstr "Conas a oibríonn sé"
 
+msgid "How long a copy may be cached"
+msgstr ""
+
 msgid "How much memory do I need?"
 msgstr "Cé mhéad cuimhne atá de dhíth orm?"
 
@@ -9831,6 +11959,9 @@ msgstr "Conas a roghnaíonn Bogearraí foinse"
 
 msgid "How solid is this?"
 msgstr "Cé chomh daingean is atá sé seo?"
+
+msgid "How the server answers"
+msgstr ""
 
 msgid "how the swapfile is created"
 msgstr "conas a chruthaítear an swapfile"
@@ -9851,6 +11982,11 @@ msgid ""
 msgstr ""
 "Conas páirt a ghlacadh le UFLinux, ó fhadhbanna doiciméadúcháin a "
 "thuairisciú go seoladh athrú pacáiste."
+
+msgid ""
+"How UFLinux handles the root account, passwords, polkit prompts, network "
+"exposure and the choices a desktop makes for privacy."
+msgstr ""
 
 msgid ""
 "How UFLinux images are built locally, the build stages, and what lands in "
@@ -9904,6 +12040,9 @@ msgstr "Deilbhíní"
 msgid "Id"
 msgstr "Id"
 
+msgid "If a drive stops answering"
+msgstr ""
+
 msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it "
 "unmodified and\n"
@@ -9943,6 +12082,15 @@ msgstr ""
 msgid "If the desktop does not appear"
 msgstr "Mura dtagann an deasc chun solais"
 
+msgid ""
+"If the desktop now starts, the old folder holds the setting that broke it."
+msgstr ""
+
+msgid ""
+"If things are right now, the setting that caused it is in the folder you "
+"moved.\n"
+msgstr ""
+
 msgid "If you are the owner, go straight to the language selection below."
 msgstr "Má tá tú ar an úinéir, téigh go díreach chuig roghnú teanga thíos."
 
@@ -9957,6 +12105,13 @@ msgstr ""
 
 msgid "Image compatibility"
 msgstr "Comhoiriúnacht íomhá"
+
+#, fuzzy
+msgid "Image Viewer"
+msgstr " amharcóir íomhá agus "
+
+msgid "Images are not served from the package repository. They come from\n"
+msgstr ""
 
 msgid "Images are published with Zstandard level 12 compression. See\n"
 msgstr "Foilsítear íomhánna le comhbhrú Zstandard leibhéal 12. Féach\n"
@@ -9985,6 +12140,10 @@ msgstr ""
 msgid "In "
 msgstr "I "
 
+#, fuzzy
+msgid "In a terminal, prefix the command with "
+msgstr " teirminéal, oscailte le "
+
 msgid "In Files, select local files and choose "
 msgstr "I Comhaid, roghnaigh comhaid áitiúla agus roghnaigh "
 
@@ -9997,11 +12156,27 @@ msgstr ""
 "Pila bac ar ionchur ón méarchlár fíorúil\n"
 "ar scáileán glasáilte, mar sin níl Lock ar fáil thar RDP."
 
+msgid ""
+"In the desktop, an action that needs privilege asks for the same password "
+"through\n"
+"polkit. Nothing runs as root permanently on your behalf: a helper starts, "
+"does the\n"
+"one job, and exits."
+msgstr ""
+
 msgid "In the installer, use the network button or choose "
 msgstr "Sa suiteálaí, úsáid an cnaipe líonra nó roghnaigh "
 
+msgid "In your home folder, under "
+msgstr ""
+
 msgid "Inactivity"
 msgstr "Neamhghníomhaíocht"
+
+msgid ""
+"Include\n"
+"older versions"
+msgstr ""
 
 msgid "Include a PReP boot partition."
 msgstr "Áireagán tosaithe PReP a áireamh."
@@ -10064,6 +12239,10 @@ msgstr "Suiteáil"
 msgid "Installation defaults"
 msgstr "Socruithe réamhshocraithe suiteála"
 
+#, fuzzy
+msgid "Installation images"
+msgstr "Suiteáil"
+
 msgid "installed"
 msgstr "suiteáilte"
 
@@ -10092,8 +12271,29 @@ msgstr "Suiteáladh RAM"
 msgid "Installed XFS roots have "
 msgstr "Tá fréamhacha XFS suiteáilte ag "
 
+#, fuzzy
+msgid "Installing"
+msgstr "Suiteáil"
+
+msgid "Installing a package that is not signed by a key you trust"
+msgstr ""
+
+msgid ""
+"Installing a server package, of course. There is no firewall enabled by "
+"default,\n"
+"because there is nothing behind it to protect; if you install a listening "
+"service,\n"
+"add the filtering you want with it."
+msgstr ""
+
 msgid "Installing and updating software"
 msgstr "Bogearraí a shuiteáil agus a nuashonrú"
+
+msgid "Installing for everyone or just for you"
+msgstr ""
+
+msgid "Installing or removing an application from an official source"
+msgstr ""
 
 msgid ""
 "Installs the custom packages through apk, tests a headless desktop and "
@@ -10120,6 +12320,10 @@ msgstr "An bhfuil Bluetooth tacaithe?"
 
 msgid "Is GNOME or KDE required?"
 msgstr "An bhfuil GNOME nó KDE riachtanach?"
+
+#, fuzzy
+msgid "Is there a firewall?"
+msgstr "An bhfuil VPN ann?"
 
 msgid "Is there a VPN?"
 msgstr "An bhfuil VPN ann?"
@@ -10161,8 +12365,22 @@ msgstr ""
 msgid "issue tracker of the documentation repo"
 msgstr "rianaire saincheisteanna an stór doiciméadaithe"
 
+msgid "It builds and runs on all four architectures, or explains why not."
+msgstr ""
+
 msgid "It is disabled by default."
 msgstr "Tá sé as cumas go réamhshocraithe."
+
+msgid ""
+"It may only exist as a Flatpak, or as a package Store hides because it is a "
+"system tool. Turn on "
+msgstr ""
+
+msgid ""
+"It takes the target disk, the account to create, a hostname and any number "
+"of\n"
+"optional suites, and it refuses to touch a disk you have not named.\n"
+msgstr ""
 
 msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
 msgstr ""
@@ -10199,11 +12417,20 @@ msgstr ""
 "CA agus freastalaí\n"
 ". Coinnigh rialacha D-Bus an phacáiste: grúpa "
 
+msgid "Its runtime dependencies are the tools its features actually use."
+msgstr ""
+
 msgid "iwd"
 msgstr "iwd"
 
 msgid "Keep the Alpine branch on a currently supported release with "
 msgstr "Coinnigh an brainse Alpine ar scaoileadh atá tacaithe faoi láthair le "
+
+msgid "Keeping Flatpaks up to date"
+msgstr ""
+
+msgid "Keeping it current"
+msgstr ""
 
 msgid ""
 "Keeping the Alpine base current, upgrading pinned inputs, signing keys and "
@@ -10212,14 +12439,27 @@ msgstr ""
 "Ag coinneáil bhunús Alpine cothrom le dáta, ag uasghrádú ionchur sáinnithe, "
 "ag síniú eochracha agus ag rothlú eochracha."
 
+msgid "Keeping the machine honest"
+msgstr ""
+
 msgid "Kernel"
 msgstr "Croí"
 
 msgid "Kernel and system tuning"
 msgstr "Coigeartú cairnéal agus córais"
 
+#, fuzzy
+msgid "Kernel arguments it adds"
+msgstr "Tá croíthe tógtha isteach\n"
+
 msgid "kernel is not one of these origins."
 msgstr "níl an cairnéal ar cheann de na bunfoinsí seo."
+
+msgid ""
+"Kernel modules are signed by a UFLinux key, so a module that did not come "
+"from a\n"
+"UFLinux package is not loaded without a policy change. See\n"
+msgstr ""
 
 msgid "Kernel names are UFLinux "
 msgstr "Tá ainmneacha cairnéal UFLinux "
@@ -10248,6 +12488,10 @@ msgstr "Eochracha"
 msgid "Language & Region"
 msgstr "Teanga & Réigiún"
 
+#, fuzzy
+msgid "Language & Region settings with the display language selected"
+msgstr "UFlinux Suiteáil a thaispeánann an roghnóir teanga taispeána"
+
 msgid "Language, keyboard and time"
 msgstr "Teanga, méarchlár agus am"
 
@@ -10271,6 +12515,9 @@ msgstr ""
 
 msgid "Layer"
 msgstr "Ciseal"
+
+msgid "Layout, rotation and scale of each display."
+msgstr ""
 
 msgid "Leaf logo"
 msgstr "Lógó Leaf"
@@ -10313,6 +12560,12 @@ msgstr ""
 "Tosaigh beo, suiteáil agus aththosú tar éis suiteála ar gach rith atá "
 "cumraithe. Déanann BIOS freisin cleachtadh ar Wi-Fi trí hwsim."
 
+#, fuzzy
+msgid "Live CPU, memory, disk, network and process activity"
+msgstr ""
+"Féach ar ghníomhaíocht bheo CPU, cuimhne, diosca, líonacht agus próiseas in "
+"Mission Center."
+
 msgid "live image"
 msgstr "íomhá bheo"
 
@@ -10334,6 +12587,10 @@ msgstr "Logáil isteach sraitheach beo"
 msgid "Live session credentials"
 msgstr "Creidiúnais seisiúin bheo"
 
+#, fuzzy
+msgid "Local audio"
+msgstr "Suíomh"
+
 msgid "locale implementation notes"
 msgstr "Nótaí cur i bhfeidhm locale"
 
@@ -10345,6 +12602,10 @@ msgstr "Glasáil"
 
 msgid "Lock the screen"
 msgstr "Glas an scáileán"
+
+#, fuzzy
+msgid "Locked"
+msgstr "Glasáil"
 
 msgid "locked root"
 msgstr "root glasaithe"
@@ -10361,11 +12622,21 @@ msgstr "Iarrann Logáil amach, Atosú agus Múchadh deimhniú le "
 msgid "Logging in and locking"
 msgstr "Logáil isteach agus glasáil"
 
+msgid "Logical Volumes"
+msgstr ""
+
 msgid "login screen"
 msgstr "scáileán logála isteach"
 
+#, fuzzy
+msgid "Look at the drive in "
+msgstr "Roghnaigh tiomántán i "
+
 msgid "Loupe"
 msgstr "Loupe"
+
+msgid "Low space"
+msgstr ""
 
 msgid "LVM"
 msgstr "LVM"
@@ -10378,6 +12649,10 @@ msgstr "m"
 
 msgid "Machines and boards"
 msgstr "Meaisíní agus bordaí"
+
+#, fuzzy
+msgid "Mail, with a "
+msgstr ", gach ceann le "
 
 msgid "Main navigation"
 msgstr "Príomhnascleanúint"
@@ -10408,6 +12683,9 @@ msgstr ""
 msgid "Make default"
 msgstr "Déan réamshocraithe"
 
+msgid "Making it look right"
+msgstr ""
+
 msgid "Mako"
 msgstr "Mako"
 
@@ -10422,6 +12700,13 @@ msgstr "Bainistigh → Roghanna"
 
 msgid "Manage → Repositories"
 msgstr "Bainistigh → Stórtha"
+
+msgid "Manage → Sign-in background"
+msgstr ""
+
+#, fuzzy
+msgid "Manage → Sign-in screen"
+msgstr "Bainistigh → Roghanna"
 
 msgid "Manage → Updates"
 msgstr "Bainistigh → Nuashonruithe"
@@ -10490,6 +12775,14 @@ msgstr ""
 "agus an fhuinneog al fhanú mar ghnáthfheidhmchlár. Mar sin clúdaíonn na "
 "graif an meaisín ar fad gan an comhéadan ar fad a rith mar riarthóir."
 
+msgid ""
+"Mission Center lists CPU, memory and disk activity and lets you end a "
+"process."
+msgstr ""
+
+msgid "Mission Center showing CPU graphs with process and memory details"
+msgstr ""
+
 msgid "Models"
 msgstr "Múnlaí"
 
@@ -10529,6 +12822,10 @@ msgstr "Is mian le formhór na meaisíní deisce an "
 msgid "Motion"
 msgstr "Gluaiseacht"
 
+#, fuzzy
+msgid "Mount"
+msgstr "Suiteáil ag "
+
 msgid "Mount at "
 msgstr "Suiteáil ag "
 
@@ -10536,6 +12833,9 @@ msgid ""
 "Mount two distinct, writable, empty XFS thin volumes from the same pool at\n"
 msgstr ""
 "Ceangail dhá tholl XFS thinne, scríofa, folamh ón gcéad pholl céanna ag\n"
+
+msgid "Mounting your own USB stick or card"
+msgstr ""
 
 msgid "Move the window to an adjacent display"
 msgstr "Bog an fhuinneog chuig taispeáint chóngarach"
@@ -10549,11 +12849,24 @@ msgstr "Ag bogadh ó labwc go Pila"
 msgid "Multiple monitors"
 msgstr "Il-mhonatóirí"
 
+msgid "Music"
+msgstr ""
+
+msgid "Music Player"
+msgstr ""
+
 msgid "Mute"
 msgstr "Múch"
 
+#, fuzzy
+msgid "My Account"
+msgstr " cuntas;"
+
 msgid "n"
 msgstr "n"
+
+msgid "Names in your language"
+msgstr ""
 
 msgid "Naming"
 msgstr "Ainmniú"
@@ -10610,6 +12923,9 @@ msgstr ""
 "Náidh go dtí fillteáin, úsáid tabanna agus roinnt amhairc, agus ceangail "
 "tiomántáin agus comhroinnte líonra i UFLinux Comhaid."
 
+msgid "needs a reboot afterwards"
+msgstr ""
+
 msgid "Neither. The session is Pila, the "
 msgstr "Ní ceann ar bith. Is é Pila an seisiún, an "
 
@@ -10620,6 +12936,9 @@ msgid "Network setup with example Wi-Fi and the option to continue offline"
 msgstr ""
 "Socruithe líonra le sampla Wi-Fi agus an rogha chun leanúint ar aghaidh as "
 "líne"
+
+msgid "Network, Bluetooth, sound, power, displays, users and the desktop"
+msgstr ""
 
 msgid "Networking"
 msgstr "Líonrú"
@@ -10662,11 +12981,22 @@ msgstr "Leagan Amach Nua"
 msgid "New Shortcut…"
 msgstr "Giorrúchán Nua…"
 
+#, fuzzy
+msgid "NIST P-384, SHA-384"
+msgstr "Eochair EC NIST P-384 agus SHA-384"
+
 msgid "No artificial delay is added to a normal boot either way."
 msgstr "Ní chuirtear moill shaorga le túsghlacadh normal ar bhealach ar bith."
 
 msgid "no automatic filesystem snapshots"
 msgstr "gan ghrianghraif phróisis comhad uathoibríocha"
+
+msgid ""
+"No firewall is enabled, because the desktop installs no listening services "
+"for one to\n"
+"protect. What that means for a machine on a shared network, and what changes "
+"it, is in\n"
+msgstr ""
 
 msgid "No global "
 msgstr "Gan domhanda "
@@ -10683,6 +13013,14 @@ msgstr "Níor aimsíodh teangacha."
 
 msgid "no matching driver"
 msgstr "gan tiománaí comhfhreagrach"
+
+msgid ""
+"No sound usually means the wrong output is selected, not that audio is "
+"broken. Open\n"
+msgstr ""
+
+msgid "No tool on this machine can read that format."
+msgstr ""
 
 msgid ""
 "No. It is OpenRC, as Alpine is. Boot services run in parallel where "
@@ -10704,6 +13042,9 @@ msgid "Non-native architectures need QEMU user emulation and "
 msgstr ""
 "Teastaíonn ionsamhlú úsáideora QEMU ó ailtireachtaí neamhdhúchasacha agus "
 
+msgid "None"
+msgstr ""
+
 msgid ""
 "None of this is a fork of Alpine. UFLinux builds a set of custom packages on "
 "top of a\n"
@@ -10719,6 +13060,9 @@ msgstr "gan aon cheann, roinn thosaithe GRUB BIOS"
 msgid "not"
 msgstr "ní hea"
 
+msgid "Not mounted"
+msgstr ""
+
 msgid "Not supported. UEFI images boot with Secure Boot "
 msgstr "Ní thacaítear leis. UEFI Tosaíonn íomhánna le Secure Boot "
 
@@ -10730,6 +13074,15 @@ msgstr "Nótaí"
 
 msgid "Notes for Pi users"
 msgstr "Nótaí do úsáideoirí Pi"
+
+msgid "Nothing after the firmware logo."
+msgstr ""
+
+msgid "Nothing happens when I press Print Screen."
+msgstr ""
+
+msgid "Nothing in your own session; the first system change asks."
+msgstr ""
 
 msgid ""
 "Nothing is read from a board table. The service looks at the machine it is "
@@ -10751,6 +13104,12 @@ msgstr ""
 "filleadh. Coinnítear na hinnéacsanna a íoslódáladh mar a tháinig siad, agus "
 "aththógáiltear na cíocha astu as líne má iarrann tú."
 
+#, fuzzy
+msgid "Nothing."
+msgstr ""
+"Ná déan\n"
+"aon rud"
+
 msgid "notification centre"
 msgstr "lár na bhfógraí"
 
@@ -10765,6 +13124,9 @@ msgstr "Úsáidtear Nura, an dáileadh postmarketOS, anois "
 
 msgid "NVIDIA Graphics"
 msgstr "Grafaic NVIDIA"
+
+msgid "NVIDIA machines and gpu-unlock"
+msgstr ""
 
 msgid "NVIDIA-enabled x86_64 installations"
 msgstr "NVIDIA-cumasaithe x86_64 suiteálacha"
@@ -10802,6 +13164,10 @@ msgstr ""
 
 msgid "On a "
 msgstr "Ar "
+
+#, fuzzy
+msgid "On a machine that runs the NVIDIA driver, "
+msgstr "), agus an tiománaí NVIDIA a shuiteáil nó a bhaint ("
 
 msgid "On an Ubuntu 26.04 build host, install "
 msgstr "Ar óstach tógála Ubuntu 26.04, suiteáil "
@@ -10854,6 +13220,10 @@ msgstr ""
 "UFLinux agus\n"
 "an logótip faoi bhun logó an fhirmware nuair a bhíonn an ACPI "
 
+#, fuzzy
+msgid "On the "
+msgstr "Oscail an "
+
 msgid "On the live image, the desktop logs in automatically as "
 msgstr "Ar an íomhá beo, logálann an deasc isteach go huathoibríoch mar "
 
@@ -10900,8 +13270,18 @@ msgstr ""
 msgid "One disk, both firmware classes"
 msgstr "Aon diosca, an dá aicme feirmwéir"
 
+msgid "One line, two publishers"
+msgstr ""
+
+msgid "One package, addressed by its own checksum."
+msgstr ""
+
 msgid "One sidecar per image"
 msgstr "Aon sidecar in aghaidh íomhá"
+
+#, fuzzy
+msgid "One source did not answer."
+msgstr "Nuair nach dtugann stór freagra"
 
 msgid "only"
 msgstr "amháin"
@@ -10923,6 +13303,9 @@ msgstr ""
 "nach bhfuil zswap ina chriostal fós\n"
 "le swap comhbhrúite agus "
 
+msgid "Only me"
+msgstr ""
+
 msgid ""
 "Only one screen can control setup at a time. To switch screens, return to\n"
 msgstr ""
@@ -10935,6 +13318,10 @@ msgstr "Ní hionann ach PowerPC a úsáideann croílár ginearálta Alpine."
 msgid "Open "
 msgstr "Osclaítear "
 
+#, fuzzy
+msgid "Open a "
+msgstr "Osclaítear "
+
 msgid ""
 "Open a destination folder and a source folder in two tabs. Right-click the\n"
 "second tab and choose "
@@ -10942,6 +13329,9 @@ msgstr ""
 "Osclaigh fillteán cinn scríbe agus fillteán foinse i dhá thab. Cliceáil ar "
 "dheis ar an dara tab\n"
 " agus roghnaigh "
+
+msgid "Open a folder in Files, or a new tab in a running window."
+msgstr ""
 
 msgid ""
 "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, "
@@ -10982,8 +13372,15 @@ msgstr "Oscail an Scanálaitheoir Doiciméad"
 msgid "Open Live Shell"
 msgstr "Scorail an Shell Beo"
 
+#, fuzzy
+msgid "Open one application's page."
+msgstr "Feidhmchláir a oscailt agus a phin"
+
 msgid "Open taskbar Search"
 msgstr "Oscail an tascbharra Cuardaigh"
+
+msgid "Open that page and press its install button."
+msgstr ""
 
 msgid "Open the "
 msgstr "Oscail an "
@@ -10993,11 +13390,17 @@ msgstr ""
 "Oscail leathanach na haipe. Má tá níos mó ná tairiscint amháin aige, bain "
 "úsáid as "
 
+msgid "Open the clock to see the calendar and everything you have missed."
+msgstr ""
+
 msgid "Open the overlay and select recording mode."
 msgstr "Oscail an clúdach agus roghnaigh mód taifeadta."
 
 msgid "Open the Start menu"
 msgstr "Oscail an roghchlár Tosaigh"
+
+msgid "Open, create and extract archives"
+msgstr ""
 
 msgid "Opening a terminal"
 msgstr "Terminéal a oscailt"
@@ -11088,6 +13491,10 @@ msgstr "Uirlisí líne orduithe eile"
 msgid "out of process"
 msgstr "lasmuigh den phróiseas"
 
+#, fuzzy
+msgid "Output"
+msgstr "Aschuir"
+
 msgid "Outputs"
 msgstr "Aschuir"
 
@@ -11126,11 +13533,29 @@ msgstr "catalóg na bpacáistí"
 msgid "Package repository"
 msgstr "Stór pacáistí"
 
+#, fuzzy
+msgid "packaged"
+msgstr "Pacáiste"
+
+#, fuzzy
+msgid "Packaged applications live in the "
+msgstr ""
+"\n"
+"pacáiste agus tá sé cumasaithe sa "
+
 msgid "Packaged desktop defaults"
 msgstr "Réamhshocruithe deisce pacáistithe"
 
+#, fuzzy
+msgid "packages"
+msgstr "Pacáistí"
+
 msgid "Packages"
 msgstr "Pacáistí"
+
+#, fuzzy
+msgid "Packages and repositories"
+msgstr "Stór pacáistí"
 
 msgid "Packages catalog"
 msgstr "Catalóg pacáistí"
@@ -11175,6 +13600,15 @@ msgstr ""
 msgid "Partition"
 msgstr "Roinn"
 
+msgid "Partitions, file systems, encryption, health checks and disk images"
+msgstr ""
+
+msgid ""
+"Passwords you type into the desktop are kept where a desktop should keep "
+"them:\n"
+"Email uses the system keyring, and Files keeps network-share credentials in\n"
+msgstr ""
+
 msgid "patched ConnMan: runtime, OpenRC, dev, docs, debug (seven)"
 msgstr ""
 "ConnMan le paiste: rith-am, OpenRC, forbróireacht, doiciméid, fabhtcheartú "
@@ -11184,6 +13618,14 @@ msgid "patched recorder: runtime, dev, docs, debug (four)"
 msgstr ""
 "Taifeadán le paiste: rith-am, forbróireacht, doiciméid, fabhtcheartú "
 "(ceithre)"
+
+msgid ""
+"Patches are downstream changes that upstream does not have yet, kept as a "
+"series\n"
+"rather than a fork. Each one carries a comment saying what it does and why "
+"UFLinux\n"
+"wants it, and the goal is always to send it upstream and delete the file."
+msgstr ""
 
 msgid "Path"
 msgstr "Conair"
@@ -11249,6 +13691,13 @@ msgstr ""
 "luasú GPU, HDR, VRR, DDC/CI, cúlsoilse ríomhaire glúine, aistrithe ceallraí\n"
 " agus sos/athshuimiú — féach\n"
 
+#, fuzzy
+msgid "Pictures"
+msgstr "Ailtireacht"
+
+msgid "Pictures, with rotation and zoom"
+msgstr ""
+
 msgid "Pictures/Screenshots"
 msgstr "Pictures/Screenshots"
 
@@ -11280,6 +13729,12 @@ msgstr ""
 "réamhshocraithe. Tacaíonn Pila le haschur SDR. Ní thacaíonn an leagan seo le "
 "scáileáin tadhaill ná le táibléid líníochta."
 
+msgid "Pinned applications and the panel's position."
+msgstr ""
+
+msgid "Pins are re-checked once a day by a script per package: "
+msgstr ""
+
 msgid "PipeWire and WirePlumber, with "
 msgstr "PipeWire agus WirePlumber, le "
 
@@ -11298,8 +13753,15 @@ msgstr "pipewire-pulse"
 msgid "pkgs.uflinux.org"
 msgstr "pkgs.uflinux.org"
 
+msgid "Plain text and source files"
+msgstr ""
+
 msgid "Playback controls"
 msgstr "Rialuithe athsheinm"
+
+#, fuzzy
+msgid "Plugging something in"
+msgstr "Nuair a theipeann ar rud éigin"
 
 msgid "Pointer"
 msgstr "Léiritheoir"
@@ -11321,6 +13783,10 @@ msgstr "Gníomhartha cumhachta"
 
 msgid "Power management"
 msgstr "Bainistíocht cumhachta"
+
+#, fuzzy
+msgid "power profile"
+msgstr "), an próifíl cumhachta ("
 
 msgid "Power profile drop-ins"
 msgstr "Iontrálacha próifíle cumhachta"
@@ -11349,8 +13815,26 @@ msgstr "Brúigh "
 msgid "Press Print Screen to choose the part of the desktop to capture."
 msgstr "Brúigh Print Screen chun an chuid den deasc a roghnú le gabháil."
 
+#, fuzzy
+msgid "Preview and install fonts"
+msgstr "Faigh agus suiteáil aip"
+
 msgid "Previous gzip/XZ image"
 msgstr "Íomhá gzip/XZ roimhe seo"
+
+#, fuzzy
+msgid ""
+"Print\n"
+"Screen"
+msgstr "Print Screen"
+
+#, fuzzy
+msgid "Print "
+msgstr "Priontáil"
+
+#, fuzzy
+msgid "Print Preview"
+msgstr "Print Screen"
 
 msgid "Print Screen"
 msgstr "Print Screen"
@@ -11373,6 +13857,9 @@ msgstr "Tá priontáil agus scanadh suiteáilte ar gach córas UFLinux ach "
 msgid "Printing and scanning ship "
 msgstr "Seolann priontáil agus scanadh "
 
+msgid "Printing shows no printers."
+msgstr ""
+
 msgid "Privacy and video playback"
 msgstr "Príobháideacht agus athsheinm físe"
 
@@ -11388,11 +13875,27 @@ msgstr "Fadhb"
 msgid "Process"
 msgstr "Próiseas"
 
+#, fuzzy
+msgid "Process Viewer"
+msgstr "Próisis"
+
 msgid "Processes"
 msgstr "Próisis"
 
+#, fuzzy
+msgid "Processes in a terminal"
+msgstr "Terminéal a oscailt"
+
 msgid "Processor"
 msgstr "Próiseálaí"
+
+#, fuzzy
+msgid "Project"
+msgstr "Díchuir"
+
+#, fuzzy
+msgid "Prompt"
+msgstr " spreagthaí"
 
 msgid "Provenance control"
 msgstr "Rialú bunús"
@@ -11415,6 +13918,9 @@ msgstr ""
 "do na cúig obair fhearaimh uile, chun foilsiú. Seiceáil torthaí an tsreafa "
 "oibre agus na tuarascálacha atá ceangailte le haghaidh toradh\n"
 "tógála ar leith."
+
+msgid "published by its upstream"
+msgstr ""
 
 msgid "Pull requests, pushes to "
 msgstr "Iarratais tarraingthe, brúite chuig "
@@ -11456,6 +13962,17 @@ msgstr "Scoir"
 msgid "R"
 msgstr "R"
 
+msgid "Radio state and paired devices. The other verbs drive pairing."
+msgstr ""
+
+#, fuzzy
+msgid "Radios and the whole stack."
+msgstr "Conas a léann sé an córas ar fad"
+
+msgid ""
+"Raise the scale to make text and icons larger on a high-resolution display."
+msgstr ""
+
 msgid "RAM / 2"
 msgstr "RAM / 2"
 
@@ -11481,11 +13998,41 @@ msgstr ""
 "tástáilte, ionas nach féidir le pacáiste oifigiúil\n"
 "neamhbainteach an ceartú a fhágáil ar lár gan fhuaim."
 
+msgid "Read "
+msgstr ""
+
+#, fuzzy
+msgid "Read a PDF, with a "
+msgstr ", gach ceann le "
+
 msgid "Read and send mail with the Email application on UFLinux."
 msgstr "Léigh agus seol poist leis an bhfeidhmchlár Ríomhphost ar UFLinux."
 
+#, fuzzy
+msgid "Read one JSON request on standard input and run it."
+msgstr ""
+" léann sé a iarratas ó ionchur caighdeánach\n"
+"; "
+
+msgid ""
+"Read the two versions side by side, keep what you need, then delete the\n"
+msgstr ""
+
+msgid "Read what the machine has to say."
+msgstr ""
+
+#, fuzzy
+msgid "Read-only"
+msgstr "amháin"
+
 msgid "Reading notifications later"
 msgstr "Fógraí a léamh níos déanaí"
+
+msgid ""
+"Reading the index needs a package manager that understands its compression. "
+"That\n"
+"is the capability "
+msgstr ""
 
 msgid "Real "
 msgstr "Fíor "
@@ -11564,24 +14111,6 @@ msgstr "Nuashonraigh"
 msgid "Regional formats"
 msgstr "Formáidí réigiúna"
 
-msgid "ReGreet (one)"
-msgstr "ReGreet (ceann amháin)"
-
-msgid ""
-"ReGreet as the greeter, using the adw-gtk3 dark theme, starting the UFLinux "
-"desktop\n"
-"directly with no session selector;"
-msgstr ""
-"ReGreet mar an tghlacadóir fáilte, ag baint úsáide as téama dorcha adw-gtk3, "
-"ag tosú ar an deasc UFLinux\n"
-" go díreach gan roghnóir seisiúin;"
-
-msgid "ReGreet with the adw-gtk3 dark theme"
-msgstr "ReGreet le téama dorcha adw-gtk3"
-
-msgid "ReGreet, adw-gtk3 dark, no session picker"
-msgstr "ReGreet, adw-gtk3 dorcha, gan roghnóir seisiúin"
-
 msgid "Relationship to Settings"
 msgstr "Gaol le Socruithe"
 
@@ -11622,6 +14151,20 @@ msgstr "Cumraíocht Seirbhísí Remote Desktop"
 msgid "Remove"
 msgstr "Bain"
 
+#, fuzzy
+msgid "Remove an app in "
+msgstr "Chun aip a bhaint, oscail í ó "
+
+msgid ""
+"Removing a catalogue in Store does not remove the applications installed "
+"from it:\n"
+"they stay and keep working, they simply stop offering updates."
+msgstr ""
+
+#, fuzzy
+msgid "Removing an application"
+msgstr "Feidhmchláir a oscailt agus a phin"
+
 msgid "Renderer selection"
 msgstr "Roghnú Réititheora"
 
@@ -11658,6 +14201,9 @@ msgstr "In-atáirgtheacht agus athbhreithniú cúlaithe"
 msgid "Require separate hardware tests"
 msgstr "Éiligh tástálacha crua-earraí ar leith"
 
+msgid "Resize"
+msgstr ""
+
 msgid "resolved-package inventory"
 msgstr "stoc pacáiste réitithe"
 
@@ -11667,11 +14213,27 @@ msgstr "Atosaigh"
 msgid "Restart now"
 msgstr "Atosaigh anois"
 
+#, fuzzy
+msgid ""
+"Restore default\n"
+"wallpaper"
+msgstr "Athchóirigh an cúlra réamshocraithe"
+
 msgid "Restore default wallpaper"
 msgstr "Athchóirigh an cúlra réamshocraithe"
 
 msgid "Restore Defaults"
 msgstr "Athshocraigh Réamhshocruithe"
+
+#, fuzzy
+msgid ""
+"Restore Disk\n"
+"Image"
+msgstr "Athchóirigh é"
+
+#, fuzzy
+msgid "Restore Disk Image"
+msgstr "Athchóirigh é"
 
 msgid "Restore it"
 msgstr "Athchóirigh é"
@@ -11688,8 +14250,18 @@ msgstr "Coinneáil agus teorainneacha"
 msgid "Retry"
 msgstr "Barr arís"
 
+msgid "Revalidated constantly, so "
+msgstr ""
+
+msgid "Revalidated constantly."
+msgstr ""
+
 msgid "reveals the "
 msgstr "nochtann an feidhmchlár "
+
+#, fuzzy
+msgid "Review a downloaded package or bundle."
+msgstr "Chun athbhreithniú a dhéanamh ar rud íoslódáilte "
 
 msgid "Review and finish"
 msgstr "Athbhreithniú agus críochnú"
@@ -11753,11 +14325,20 @@ msgstr "Fréamh fs"
 msgid "Root installs recipe dependencies with "
 msgstr "Suiteálann an fréamh spleáchais an oideas le "
 
+msgid "Rule out the graphics driver."
+msgstr ""
+
+msgid "Rule out your own settings."
+msgstr ""
+
 msgid "Run "
 msgstr "Rith "
 
 msgid "Run Benchmark"
 msgstr "Tástáil thagartha a rith"
+
+msgid "Run commands in the terminal to inspect and control your computer."
+msgstr ""
 
 msgid ""
 "Run privileged builds on a machine you are willing to destroy. The build "
@@ -11780,6 +14361,10 @@ msgstr ""
 msgid "Running the UFLinux device image on Raspberry Pi 3, 4 and 5."
 msgstr "Ag rith íomhá an UFLinux ghléis ar Raspberry Pi 3, 4 agus 5."
 
+msgid ""
+"Runs a memory test instead of booting. Appears when the test is installed."
+msgstr ""
+
 msgid "S"
 msgstr "S"
 
@@ -11801,13 +14386,27 @@ msgstr "Scála"
 msgid "Scan"
 msgstr "Imscan"
 
+msgid "Scan on a local or network scanner; appears once printing is on"
+msgstr ""
+
 msgid "Scanning"
 msgstr "Scanadh"
+
+msgid "Scope"
+msgstr ""
 
 msgid "Screen"
 msgstr "Scáileán"
 
+#, fuzzy
+msgid "Screen blanking and suspend timers."
+msgstr " le haghaidh péireála agus seolta comhad."
+
 msgid "Screen capture"
+msgstr "Gabháil scáileáin"
+
+#, fuzzy
+msgid "Screen Capture"
 msgstr "Gabháil scáileáin"
 
 msgid "Screen capture guide"
@@ -11815,6 +14414,9 @@ msgstr "Treoir chun scáileán a ghabháil"
 
 msgid "Screen capture settings"
 msgstr "Socruithe gabhála scáileáin"
+
+msgid "Screen lock is on "
+msgstr ""
 
 msgid "Screenshot and recording overlay"
 msgstr "Forleagan scáileánghrianghraif agus taifeadta"
@@ -11826,6 +14428,10 @@ msgid "Screenshot to be added"
 msgstr "Pictiúr scáileán le cur leis"
 
 msgid "Screenshots and recording"
+msgstr "Scáileánghrianghraif agus taifeadadh"
+
+#, fuzzy
+msgid "Screenshots and short screen recordings"
 msgstr "Scáileánghrianghraif agus taifeadadh"
 
 msgid "Search"
@@ -11847,8 +14453,15 @@ msgstr ""
 "Liostaíonn an cuardach feidhmchláir a mheaitseálann os cionn comhaid agus "
 "taispeánann gníomhartha don toradh roghnaithe."
 
+#, fuzzy
+msgid "Searching the web Store"
+msgstr "An Siopa gréasáin"
+
 msgid "Secure Boot"
 msgstr "Secure Boot"
+
+msgid "Security and privileges"
+msgstr ""
 
 msgid "See "
 msgstr "Féach "
@@ -11858,6 +14471,9 @@ msgstr "Féach an "
 
 msgid "Select "
 msgstr "Roghnaigh "
+
+msgid "Select a copy to manage it."
+msgstr ""
 
 msgid ""
 "Select a display in the preview or its matching tab. Drag it into place or\n"
@@ -11983,6 +14599,10 @@ msgstr "Cuntas a shocrú"
 msgid "Settings"
 msgstr "Socruithe"
 
+#, fuzzy
+msgid "Settings → About"
+msgstr "Socruithe → Cumhacht"
+
 msgid "Settings → Appearance"
 msgstr "Socruithe → Cuma"
 
@@ -11991,6 +14611,10 @@ msgstr "Socruithe → Cuma → Réamhamhairc fuinneog"
 
 msgid "Settings → Bluetooth"
 msgstr "Socruithe → Bluetooth"
+
+#, fuzzy
+msgid "Settings → Date & Time"
+msgstr "Socruithe → Leathanaigh"
 
 msgid "Settings → Default Applications"
 msgstr "Socruithe → Feidhmchláir Réamhshocraithe"
@@ -12013,6 +14637,10 @@ msgstr "Socruithe → Teanga & Réigiún"
 msgid "Settings → Network"
 msgstr "Socruithe → Líonra"
 
+#, fuzzy
+msgid "Settings → Network → Enterprise Wi-Fi"
+msgstr "Socruithe → Líonra"
+
 msgid "Settings → NVIDIA Graphics"
 msgstr "Socruithe → NVIDIA Grafaicí"
 
@@ -12033,6 +14661,18 @@ msgstr "Socruithe → Gabháil Scáileáin"
 
 msgid "Settings → Screen Capture"
 msgstr "Socruithe → Gabháil Scáileáin"
+
+#, fuzzy
+msgid "Settings → Sound"
+msgstr "Socruithe → Cumhacht"
+
+#, fuzzy
+msgid "Settings → Users"
+msgstr "Socruithe → Cumhacht"
+
+#, fuzzy
+msgid "Settings → Users → Manage → Sign-in screen"
+msgstr "Socruithe → Cuma → Réamhamhairc fuinneog"
 
 msgid "Settings → Window Tiling"
 msgstr "Socruithe → Leathnú Fhuinneog"
@@ -12095,6 +14735,10 @@ msgstr "Úsáideann an suiteálaí an "
 msgid "shared XFS root and home"
 msgstr "fréamh agus baile XFS roinnte"
 
+#, fuzzy
+msgid "Shift+Print Screen"
+msgstr "Print Screen"
+
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
 "and release status."
@@ -12133,6 +14777,10 @@ msgstr "Taispeáin an roghchlár tosaithe."
 msgid "Show the desktop"
 msgstr "Taispeáin an deasc"
 
+#, fuzzy
+msgid "Show the GRUB menu again. See "
+msgstr "Taispeáin an roghchlár tosaithe."
+
 msgid "Show the virtual desktop Overview"
 msgstr "Taispeáin an deasc fhíorúil Forbhreathnú"
 
@@ -12141,6 +14789,18 @@ msgstr "Dún síos"
 
 msgid "Shut Down"
 msgstr "Múch"
+
+msgid ""
+"Sign the user out before removing their account. By default, Settings moves "
+"their\n"
+"home folder to a protected location under "
+msgstr ""
+
+msgid "Sign-in screen and desktop lock"
+msgstr ""
+
+msgid "Sign-in screen and desktop lock (one)"
+msgstr ""
 
 msgid "Signed APKs plus "
 msgstr "APKanna sínithe mar aon le "
@@ -12159,6 +14819,10 @@ msgstr ""
 "Ritheann logáil isteach tosaitheoir beag seisiúin a shocraíonn do "
 "thimpeallacht deisce agus ansin osclaíonn sé an cumadóir. Cuireann sé "
 "fuaime, an cabhróir priontála agus "
+
+#, fuzzy
+msgid "Signing key"
+msgstr "Eochracha síniúcháin"
 
 msgid "Signing keys"
 msgstr "Eochracha síniúcháin"
@@ -12210,6 +14874,9 @@ msgstr "BEAG SA CHROÍ. LEAT LE HIONDRÁIDH."
 msgid "Small footprint."
 msgstr "Lorg beag."
 
+msgid "SMART attributes"
+msgstr ""
+
 msgid "Snap the focused window to that screen edge"
 msgstr "Snap an fhuinneog dhírithe chuig an imeall sin den scáileán"
 
@@ -12218,6 +14885,15 @@ msgstr "Software"
 
 msgid "Software centre"
 msgstr "Ionad bogearraí"
+
+msgid ""
+"Software comes from one signed repository, and every package file is "
+"addressed by\n"
+"its own checksum. See "
+msgstr ""
+
+msgid "Software on UFLinux is installed, updated and removed as "
+msgstr ""
 
 msgid "Software suites with downloads unavailable offline"
 msgstr "Feidhmeanna bogearraí le síntí nach bhfuil ar fáil as líne"
@@ -12238,6 +14914,10 @@ msgid "Sound"
 msgstr "Fuaim"
 
 msgid "Sound and audio"
+msgstr "Fuaime agus fuaimeanna"
+
+#, fuzzy
+msgid "Sound and input"
 msgstr "Fuaime agus fuaimeanna"
 
 msgid "Source"
@@ -12330,8 +15010,23 @@ msgstr "Tosaigh nó cinntigh an próiseas cónaithe ceilte"
 msgid "Start service"
 msgstr "Tosaigh seirbhís"
 
+#, fuzzy
+msgid "Start services one at a time."
+msgstr "Tosaigh seirbhís"
+
+#, fuzzy
+msgid "Start UFlinux"
+msgstr "Bain triail as UFlinux"
+
 msgid "Start with the essentials."
 msgstr "Tosaigh leis na bunriachtanais."
+
+msgid "Start with the two lines that tell you most of what a report needs:"
+msgstr ""
+
+msgid ""
+"Starts the machine without the desktop: a text login, with the network up."
+msgstr ""
 
 msgid "starts the print scheduler and the network discovery service,"
 msgstr ""
@@ -12370,6 +15065,9 @@ msgstr "Fanacht ar bhunús tacaíochta"
 msgid "Staying on a supported combination"
 msgstr "Fanacht ar chomhcheangal tacaíochta"
 
+msgid "Steps of five, in either direction."
+msgstr ""
+
 msgid "Still open"
 msgstr "Fós oscailte"
 
@@ -12382,8 +15080,25 @@ msgstr "An Siopa"
 msgid "Store → Discover"
 msgstr "Stóráil → Fionnachtain"
 
+#, fuzzy
+msgid "Store → Manage → Installed"
+msgstr "Bainistigh → Suiteáilte"
+
+#, fuzzy
+msgid "Store → Manage → Preferences"
+msgstr "Bainistigh → Roghanna"
+
 msgid "Store and package catalog online"
 msgstr "Siopa agus catalóg pacáistí ar líne"
+
+msgid "Store says the catalogue has not been built yet."
+msgstr ""
+
+msgid "Store sources, refresh interval, install scope."
+msgstr ""
+
+msgid "Store still shows the rest. Check the connection, then "
+msgstr ""
 
 msgid "Store the same PEM pair as "
 msgstr "Stóráil an péire PEM céanna mar "
@@ -12393,6 +15108,10 @@ msgstr "store.uflinux.org"
 
 msgid "Stripped executables: "
 msgstr "Feidhmchláir inchoiscthe bainte: "
+
+#, fuzzy
+msgid "Subpackages"
+msgstr " fophacáistí "
 
 msgid "Super+Down"
 msgstr "Super+Down"
@@ -12427,7 +15146,14 @@ msgstr "Tacaithe"
 msgid "Suspend"
 msgstr "Cuir ar Fionraí"
 
+msgid "Switch the power profile without opening a panel."
+msgstr ""
+
 msgid "Switch to "
+msgstr "Aistriú go "
+
+#, fuzzy
+msgid "Switch user"
 msgstr "Aistriú go "
 
 msgid "Switch workspace"
@@ -12436,7 +15162,24 @@ msgstr "Aistriú spáis oibre"
 msgid "switched off by default"
 msgstr "as mar réamhshocrú"
 
+msgid "Symptom"
+msgstr ""
+
+#, fuzzy
+msgid "System"
+msgstr "Córas Comhad"
+
 msgid "System Information"
+msgstr "Faisnéis Chórais"
+
+msgid ""
+"System Information lists every storage device the kernel found, with its "
+"model,\n"
+"capacity and driver, and exports the list as a report — see\n"
+msgstr ""
+
+#, fuzzy
+msgid "System Monitor"
 msgstr "Faisnéis Chórais"
 
 msgid ""
@@ -12445,14 +15188,25 @@ msgstr ""
 "Roinnt pacáistí córais, eithneáin, iarratais agus an brabhsálaí eochair "
 "amháin P-384, "
 
+#, fuzzy
+msgid "System tools"
+msgstr "Uirlisí agus comhpháirteanna córais"
+
 msgid "System tools and components"
 msgstr "Uirlisí agus comhpháirteanna córais"
+
+#, fuzzy
+msgid "System-wide defaults live under "
+msgstr "Tá roghanna úsáideora faoi "
 
 msgid "Systems obtain kernel updates from "
 msgstr "Faigheann córais nuashonruithe kernel ó "
 
 msgid "Tab"
 msgstr "Tab"
+
+msgid "Take a picture with the machine's camera"
+msgstr ""
 
 msgid ""
 "Take screenshots or record part of your UFLinux desktop using the Print "
@@ -12486,6 +15240,10 @@ msgstr ""
 msgid "Tasks"
 msgstr "Tascanna"
 
+#, fuzzy
+msgid "Templates"
+msgstr "Nuashonruithe"
+
 msgid ""
 "Ten package origins run independently on each architecture. They include "
 msgstr ""
@@ -12497,6 +15255,9 @@ msgstr "Téirmíneál"
 
 msgid "Terminal (Ptyxis)"
 msgstr "Teirminéal (Ptyxis)"
+
+msgid "Test memory (Memtest86+)"
+msgstr ""
 
 msgid ""
 "Test-only hostapd and dnsmasq packages are not desktop dependencies, and the "
@@ -12512,6 +15273,14 @@ msgstr ""
 "iarraidh\n"
 " ar an ngheata seachas clúdach a mhaíomh go ciúin."
 
+#, fuzzy
+msgid "Text Editor"
+msgstr "Eagarthóir Téacs GNOME"
+
+#, fuzzy
+msgid "Text installer"
+msgstr "suiteálaí bunaithe ar théacs"
+
 msgid "text setup wizard"
 msgstr "draoi socraithe téacs"
 
@@ -12520,6 +15289,11 @@ msgstr "suiteálaí bunaithe ar théacs"
 
 msgid "Text-based Installer"
 msgstr "Suiteálaí bunaithe ar théacs"
+
+msgid ""
+"That control talks to the monitor over DDC/CI, and some monitors ignore it. "
+"Use the monitor's own menu."
+msgstr ""
 
 msgid ""
 "That device tree describes the display pipeline and its HDMI output, so a "
@@ -12535,6 +15309,12 @@ msgid "That driver is "
 msgstr "Tá an tiománaí sin "
 
 msgid ""
+"That is the fifteen-second rollback: a mode the panel cannot confirm is "
+"reverted, so a monitor that cannot show it does not leave you blind. Try a "
+"lower resolution or a smaller scale."
+msgstr ""
+
+msgid ""
 "That is why two of the six targets are labelled experimental and why release "
 "notes describe\n"
 "device images as a preview."
@@ -12542,6 +15322,10 @@ msgstr ""
 "Is é sin an fáth a bhfuil dhá cheann de na sé sprioc lipéadaithe mar "
 "thurgnamhacha agus an fáth a ndéanann nótaí scaoilte cur síos ar íomhánna\n"
 "gléis mar réamhamharc."
+
+#, fuzzy
+msgid "That third package also carries "
+msgstr "Suiteálann an pacáiste deisce freisin "
 
 msgid "the "
 msgstr "an "
@@ -12565,10 +15349,20 @@ msgstr ""
 "féin-óstáilte; leanann an sreabhadh oibre\n"
 " ar aghaidh ag iarraidh riththeoirí atá óstáilte ag GitHub."
 
+msgid ""
+"The actions that ask, and what they are allowed to do, are listed below."
+msgstr ""
+
 msgid "The Adreno GPU firmware is in the initramfs too."
 msgstr "Tá bogearraí crua-earraí an Adreno GPU sa initramfs freisin."
 
 msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"Leathanach Feidhmchláir i gComhaid UFLinux ag taispeáint feidhmchláir "
+"shuiteáilte"
+
+#, fuzzy
+msgid "The applications UFLinux builds or republishes itself."
 msgstr ""
 "Leathanach Feidhmchláir i gComhaid UFLinux ag taispeáint feidhmchláir "
 "shuiteáilte"
@@ -12597,6 +15391,9 @@ msgstr ""
 "tógáil GRUB a chomhtháthú le paiste beag\n"
 "agus scríobhann sí íomhá neamhspleách chuig "
 
+msgid "The brightness slider does nothing on an external monitor."
+msgstr ""
+
 msgid "The browser client"
 msgstr "An cliant brabhsálaí"
 
@@ -12613,6 +15410,9 @@ msgstr "Socraíonn an tógáil "
 msgid "The build uses Clang, ThinLTO where supported, and "
 msgstr "Úsáideann an tógáil Clang, ThinLTO nuair a thacaítear leo, agus "
 
+msgid "The button is a link of the form "
+msgstr ""
+
 msgid ""
 "The card waits briefly for its first images and shows icons for windows it "
 "cannot capture\n"
@@ -12628,6 +15428,21 @@ msgstr ""
 "in aghaidh an dara rollta agus coinníonn sé suas le 64 beagíomhánna in "
 "aghaidh an chárta, gach ceann acu suas le 320 × 180 picteilín.\n"
 
+msgid ""
+"The catalogue is downloaded once and searched inside your browser, so "
+"results appear\n"
+"while you type and no search term is sent anywhere. The site is a snapshot "
+"of the\n"
+"repositories, rebuilt once a day, so something published in the last few "
+"hours may\n"
+"not be listed yet — the Store on the machine reads the live repository and "
+"will see\n"
+"it first. The web Store is deliberately not indexed by search engines, so\n"
+"searching the web for a UFLinux package usually finds this documentation "
+"rather than\n"
+"the catalog."
+msgstr ""
+
 msgid "the catalogue, the search index, the downloaded indexes and the icons"
 msgstr ""
 "an catalóg, an innéacs cuardaigh, na hinnéacsanna a íoslódáladh agus na "
@@ -12639,6 +15454,14 @@ msgid ""
 msgstr ""
 "Coinnítear an chlog sioncronaithe le cliant SNTP féin ConnMan, mar sin ní "
 "rithann tú deamhan ama ar leith."
+
+msgid ""
+"The clock matters here: certificates are only as good as the time they are "
+"checked\n"
+"against, and UFLinux keeps the clock in step with public time servers "
+"through\n"
+"ConnMan. See "
+msgstr ""
 
 msgid ""
 "The clock opens a popover with a month-navigable calendar and a notification "
@@ -12656,6 +15479,14 @@ msgstr ""
 "le chéile. Tá Mako féin stílithe mar chairteacha dorcha cruinn atá grúpáilte "
 "de réir achoimre, ancaire\n"
 "ag bun ar dheis os cionn an bharra tasc."
+
+msgid "The clock popover with a calendar and the notification list"
+msgstr ""
+
+msgid ""
+"The commands UFLinux adds to a standard Alpine system, what each one takes, "
+"and where your own settings are stored."
+msgstr ""
 
 msgid "the compressor"
 msgstr "an comhbhrúiteoir"
@@ -12760,6 +15591,16 @@ msgstr ""
 "log a léamh. Tugann UFLinux\n"
 
 msgid ""
+"The desktop image installs no SSH server, no web server and no print server "
+"of its\n"
+"own, so a machine sitting on a network listens to almost nothing: it asks "
+"for\n"
+"outgoing connections — DNS, time, updates — and does not accept incoming "
+"ones.\n"
+"Two things change that, and both are your decision:"
+msgstr ""
+
+msgid ""
 "The desktop includes Files, Software, System Information, Mission Center, "
 "Ptyxis,\n"
 "and media tools. Try the Firefox ESR-based UFLinux Web Browser from the "
@@ -12778,6 +15619,10 @@ msgstr ""
 "le grianghraif samplacha, ceol agus físeán. Oscail sampla i Comhaid chun "
 "mionsamhlacha nó an réamhamharc a thriail, nó cliceáil ar dheis taobh istigh "
 "de fhillteán chun doiciméad a chruthú ó theimbléad cuachta. See "
+
+#, fuzzy
+msgid "The desktop itself"
+msgstr "Gach deasc"
 
 msgid "The desktop meta package pulls in "
 msgstr "Tarraingíonn an pacáiste meite deisce isteach "
@@ -12818,6 +15663,12 @@ msgstr ""
 "amach an phainéil phacáistithe seachas é a leathnú. Tá is fearr leat ar an "
 "mbarr tascanna atá sáinnithe suite i "
 
+msgid "The desktop starts, but animations stutter or a window is garbled."
+msgstr ""
+
+msgid "The desktop, its settings, the session, defaults, installer and tools."
+msgstr ""
+
 msgid ""
 "The device build stage has tests for disk geometry, identifiers, package "
 "set, boot\n"
@@ -12830,6 +15681,13 @@ msgstr ""
 "agus do fhíorú diosca iar-thógála, agus seiceáiltear gach ainm phacáiste i "
 "gcoinne\n"
 "innéacsanna beo Alpine agus Nura pinned."
+
+msgid "The Email app asking you to add your first account"
+msgstr ""
+
+#, fuzzy
+msgid "The entries"
+msgstr "Na céimeanna"
 
 msgid "The ESP carries both boot chains, and both read the same generated "
 msgstr ""
@@ -12865,6 +15723,21 @@ msgstr ""
 
 msgid "The Files index also powers "
 msgstr "Cumhachtaí an innéacs Comhaid freisin "
+
+msgid "The files that begin "
+msgstr ""
+
+msgid ""
+"The first is what the session thinks it is running, the second is the "
+"graphics path\n"
+"the compositor chose. "
+msgstr ""
+
+msgid "The first plain launch of "
+msgstr ""
+
+msgid "The Flatpak route"
+msgstr ""
 
 msgid ""
 "The flyout is a grid of square icons above the panel, four to eight columns "
@@ -12940,9 +15813,6 @@ msgstr ""
 "Fi, ó chur ar fionraí, ó iltaispeántais, Bluetooth agus ó thiománaithe "
 "príobháideacha. Seoltar Bluetooth (BlueZ) agus seirbhís VPN WireGuard "
 "ConnMan sa mheata deisce ach níl ann ach fíorú ar leibhéal feiste."
-
-msgid "The greeter is ReGreet, running inside "
-msgstr "Is é ReGreet an fáiltitheoir, ag feidhmiú taobh istigh "
 
 msgid ""
 "The GRUB package installs a trigger that regenerates the bootloader "
@@ -13127,6 +15997,27 @@ msgstr ""
 "roghanna rannánaithe"
 
 msgid ""
+"The installer turns the menu off when it finishes, because the machine boots "
+"the\n"
+"same way every time and the countdown only slows it down. To bring it back, "
+"open\n"
+msgstr ""
+
+msgid ""
+"The installer writes the system unencrypted, which is what makes a system "
+"that\n"
+"boots everywhere also boot on a machine with an unusual controller. Encrypt "
+"the\n"
+"data that leaves the machine: "
+msgstr ""
+
+msgid ""
+"The installer's optional suites — Office, Graphics, Development, HTPC,\n"
+"Virtualization and Gaming — add larger collections in one step. Choose them\n"
+"while installing, or install the same packages later from Store."
+msgstr ""
+
+msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
 "browser client, codecs, and how to enable it."
 msgstr ""
@@ -13140,6 +16031,9 @@ msgstr ""
 
 msgid "The kernel command line uses "
 msgstr "Úsáideann líne chomharthaí an chorna "
+
+msgid "The kernel flavours, their modules and the NVIDIA driver pair."
+msgstr ""
 
 msgid ""
 "The kernel is installed from an APK and its version is pinned on the device "
@@ -13161,6 +16055,10 @@ msgstr ""
 "Ní chomhtháthaítear an croí anseo. Réitíonn an chéad chéim de rith an t-"
 "eisiúint is nuaí den stór croí agus onnmhairíonn sí an tag sin mar "
 
+#, fuzzy
+msgid "The key is installed by the "
+msgstr "Is é an croílár suiteáilte ná "
+
 msgid "the layout, and every size"
 msgstr "an leagan amach, agus gach méid"
 
@@ -13169,6 +16067,13 @@ msgstr "Is é an duilleog an lógó simplíochta a cóipeáladh gan athrú ón\n
 
 msgid "The leaf logo"
 msgstr "An lógó duilleoige"
+
+msgid ""
+"The line that tells the Store this package is an application and which "
+"component it is. Alpine publishes no application metadata of its own, so "
+"without this line a program is a package with a name, not an entry in a "
+"catalogue."
+msgstr ""
 
 msgid "The live image includes the "
 msgstr "Cuimsíonn an íomhá beo an "
@@ -13180,6 +16085,9 @@ msgstr ""
 
 msgid "The live media carries "
 msgstr "Déanann na meáin beo "
+
+msgid "The live media shows its own menu for thirty seconds on every boot: "
+msgstr ""
 
 msgid ""
 "The live root unpacks the desktop into tmpfs, whose default capacity is 75% "
@@ -13215,6 +16123,13 @@ msgstr ""
 "chun\n"
 "an deasc a shroicheadh. Dhá rud le fios:"
 
+#, fuzzy
+msgid "The local greeter runs inside "
+msgstr "Is é ReGreet an fáiltitheoir, ag feidhmiú taobh istigh "
+
+msgid "The local sign-in screen selects the last user. Choose "
+msgstr ""
+
 msgid ""
 "The login form posts to the gateway, which authenticates through the same "
 "PAM service, mints\n"
@@ -13233,8 +16148,17 @@ msgstr ""
 "RDP fíor. Ní stóráiltear aon rud faoin seisiún ar thaobh an fhreastalaí "
 "seachas an tóicín."
 
+msgid "The main Flatpak site. Most vendors publish here first."
+msgstr ""
+
 msgid "The mapping is handled by "
 msgstr "Déileálann an mapáil le "
+
+msgid "The media is write-protected or mounted read-only."
+msgstr ""
+
+msgid "The menu then waits five seconds. "
+msgstr ""
 
 msgid "The module index is regenerated for the installed kernel."
 msgstr "Athghintear innéacs an mhodúil don chrioslann atá suiteáilte."
@@ -13257,6 +16181,16 @@ msgstr ""
 "chuig an gcéanna\n"
 
 msgid ""
+"The name UFLinux shows, when the upstream name is a project name rather than "
+"what the program is. "
+msgstr ""
+
+msgid ""
+"The name, icon, comment, categories and search keywords in the Start menu, "
+"the panel and Files."
+msgstr ""
+
+msgid ""
 "The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, "
 "and the total\n"
 "barely moved. These measurements do "
@@ -13277,8 +16211,15 @@ msgstr ""
 "rud é go bhfuil an tacar paistí scríofa i gcoinne 7.4, agus tacar paistí an "
 "Orange Pi RV2 agus "
 
+msgid "The normal boot: graphical desktop, quiet messages, startup animation."
+msgstr ""
+
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr "An gléas AIC USB ar bord Wi-Fi ("
+
+#, fuzzy
+msgid "The optional "
+msgstr " rogha in\n"
 
 msgid ""
 "The optional Nura repository is a separate distribution. When the Alpine "
@@ -13348,8 +16289,20 @@ msgstr "Catalóg na bpacáistí"
 msgid "The package manager is "
 msgstr "Is é an pacáiste-bainisteoir "
 
+msgid "The package manager is too old for the repository format. Follow the "
+msgstr ""
+
 msgid "The package set is the desktop meta plus the UFLinux "
 msgstr "Is é an tacar pacáistí ná an meite deisce mar aon leis an UFLinux "
+
+msgid ""
+"The packaged copy is smaller, uses the system libraries, and updates with\n"
+"everything else."
+msgstr ""
+
+#, fuzzy
+msgid "The page names are "
+msgstr ". Is iad na hainmneacha suite "
 
 msgid ""
 "The page tells you the truth in words: whether printing is off, enabled at "
@@ -13387,6 +16340,9 @@ msgstr ""
 "a shruthlú riamh. Tá na bealaí reatha IPv4 agus IPv6\n"
 " le feiceáil sa chomhéadan úsáideora."
 
+msgid "The panel, Start menu or desktop icons stopped behaving."
+msgstr ""
+
 msgid "The physical power button"
 msgstr "An cnaipe cumhachta fisiciúil"
 
@@ -13421,6 +16377,9 @@ msgstr ""
 "Na híomhánna diosca UFLinux réamhshuiteáilte do mheaisíní x86_64, le BIOS "
 "agus UEFI ag tosú ar dhiosca amháin."
 
+msgid "The Printing page in Settings with the enable switch"
+msgstr ""
+
 msgid ""
 "The progress bar shows the current installation stage. You can retry or "
 "skip\n"
@@ -13438,8 +16397,18 @@ msgstr ""
 "fhuinneog\n"
 "a dhúnadh agus í a oscailt arís chun an dul chun cinn a fheiceáil."
 
+msgid "The Ptyxis terminal running a few commands"
+msgstr ""
+
+msgid "The radio is off until you ask."
+msgstr ""
+
 msgid "The real BusyBox "
 msgstr "An BusyBox fíor "
+
+#, fuzzy
+msgid "The recipe"
+msgstr "An cliant brabhsálaí"
 
 msgid ""
 "The recorder reads state and metadata; it does not change hardware settings "
@@ -13481,6 +16450,9 @@ msgstr ""
 msgid "the repositories themselves, which stay the system's"
 msgstr "na stórtha féin, a fhanann mar"
 
+msgid "The root account exists but has no usable password, so "
+msgstr ""
+
 msgid ""
 "The root partition grows to fill the virtual disk on first boot, so "
 "enlarging the image\n"
@@ -13496,6 +16468,12 @@ msgstr ""
 
 msgid "the same "
 msgstr "an ceann céanna "
+
+#, fuzzy
+msgid "The same address serves four architectures — "
+msgstr ""
+". An innéacs sínithe do gach\n"
+"ailtireacht is "
 
 msgid "The same menu, for keyboards with only one Super key"
 msgstr ""
@@ -13518,6 +16496,13 @@ msgid ""
 msgstr ""
 "an ceann céanna, in éineacht leis na modúil kernel GPU oscailte is déanaí "
 "NVIDIA mar thríú pacáiste"
+
+#, fuzzy
+msgid "The screen"
+msgstr "Glas an scáileán"
+
+msgid "The screen locks me out when I connect remotely."
+msgstr ""
 
 msgid ""
 "The search field takes focus when available. Arrow keys move through results "
@@ -13568,6 +16553,16 @@ msgid ""
 msgstr ""
 "an stór sínithe UFLinux do phacáistí córais, eithneáin agus feidhmchláir, "
 "chomh maith leis an Alpine comhoiriúnach "
+
+#, fuzzy
+msgid "The signed, compressed index for one architecture."
+msgstr ""
+". An innéacs sínithe do gach\n"
+"ailtireacht is "
+
+#, fuzzy
+msgid "The signing key."
+msgstr "Eochracha síniúcháin"
 
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
 msgstr "an scéim Simp1e agus a leagan Adwaita-dark (dhá)"
@@ -13643,8 +16638,17 @@ msgstr ""
 "bhraistint aip\n"
 " de réir réamhshocraithe. Roghnaigh "
 
+msgid ""
+"The Store page: summary, description, screenshots, licence, homepage, "
+"categories."
+msgstr ""
+
 msgid "The store's source is "
 msgstr "Is é foinse an tsiopa "
+
+#, fuzzy
+msgid "The swap file "
+msgstr "An swapfile"
 
 msgid "The swapfile"
 msgstr "An swapfile"
@@ -13692,6 +16696,11 @@ msgid "The two "
 msgstr "An dá "
 
 msgid ""
+"The UFLinux boot menu, what each entry does, and how to get a machine back "
+"when the desktop will not start."
+msgstr ""
+
+msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
 msgstr ""
 "an UFLinux leabharlann C: rith-am, forbróireacht, fabhtcheartú, uirlisí, "
@@ -13722,6 +16731,9 @@ msgstr ""
 "maolaithe CPU réamhshocraithe, agus an choigeartú I/O agus cuimhne a "
 "chuireann an córas i bhfeidhm."
 
+msgid "The UFLinux login screen with one account selected and a Login button"
+msgstr ""
+
 msgid ""
 "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\n"
 "with the taskbar panels, which use plain GTK4 inside the desktop shell."
@@ -13737,6 +16749,9 @@ msgstr "An barra tasc UFLinux leis an roghchlár Líonra oscailte"
 msgid "The UFLinux Web Browser in its dark appearance"
 msgstr "An Brabhsálaí Gréasáin UFLinux ina chuma dorcha"
 
+msgid "The UFLinux web Store front page with featured apps"
+msgstr ""
+
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
 msgstr "Tá an íomhá neamhchomhbhrúite 6144 MiB, nó 5120 MiB do "
 
@@ -13750,8 +16765,27 @@ msgid "The upstream bootloader splash is kept unaltered as "
 msgstr ""
 "Coinnítear splanc an t-ualaitheora tosaigh suas an sruth gan athrú mar "
 
+msgid "The upstream source is pinned to a release or commit with a checksum."
+msgstr ""
+
 msgid "The USB RTL8153 Ethernet device ("
 msgstr "An gléas Ethernet USB RTL8153 ("
+
+msgid "The volume is encrypted. Enter its passphrase to open it."
+msgstr ""
+
+msgid "The volume is nearly full, so a copy into it may fail."
+msgstr ""
+
+msgid ""
+"The volume, brightness and mute verbs are what the keyboard's media keys "
+"run, so\n"
+"a binding you add yourself can use exactly the same command. A script that "
+"needs\n"
+"a password-free action passes JSON on standard input; the password is never "
+"an\n"
+"argument, so it cannot appear in a process list."
+msgstr ""
 
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
 msgstr ""
@@ -13767,6 +16801,15 @@ msgstr ""
 
 msgid "The web Store"
 msgstr "An Siopa gréasáin"
+
+msgid "The web Store lists apps you can install on UFLinux."
+msgstr ""
+
+msgid "The web, with uBlock Origin and a codec filter"
+msgstr ""
+
+msgid "The window layouts you saved."
+msgstr ""
 
 msgid ""
 "The wizard offers the same disk choices and software suites as the "
@@ -13820,6 +16863,10 @@ msgstr "Ansin fíoraigh an deimhniú tógála leis an "
 msgid "There is no "
 msgstr "Níl aon "
 
+#, fuzzy
+msgid "There is no root password"
+msgstr "Níl aon "
+
 msgid ""
 "These are QEMU software-rendering measurements. Background figures include "
 "the session service\n"
@@ -13841,6 +16888,13 @@ msgstr ""
 msgid "These controls help reproducibility, but "
 msgstr "Cabhraíonn na rialuithe seo le hin-atáirgtheacht, ach "
 
+msgid ""
+"These names are the ones the Start menu, the taskbar and Files show. The "
+"name in\n"
+"brackets is the upstream project, which is what a repository calls the same "
+"app."
+msgstr ""
+
 msgid "These pages are a reader-facing rewrite of the developer notes in "
 msgstr ""
 "Is athscríbhinn atá dírithe ar léitheoir iad na leathanaigh seo de na nótaí "
@@ -13848,6 +16902,9 @@ msgstr ""
 
 msgid "These steps describe the current installer. See "
 msgstr "Cuireann na céimeanna seo síos ar an suiteálaí reatha. Féach "
+
+msgid "third"
+msgstr ""
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr "Tagann an suíomh doiciméadaithe seo ó na nótaí forbróra i\n"
@@ -13972,8 +17029,26 @@ msgstr ""
 "inrochtaineachta i gcéin a labhraíonn bus caighdeánach inrochtaineachta "
 "Linux le feidhmchláir aonair, ach ní bhaineann siad leis an íomhá bhunúsach."
 
+msgid "Toggle the output and the input."
+msgstr ""
+
 msgid "Toggle the virtual desktop Overview"
 msgstr "Scoránaigh an deasc fhíorúil"
+
+msgid "Torrents and magnet links"
+msgstr ""
+
+msgid ""
+"Translations come from the application when it ships them. Where it does "
+"not, UFLinux\n"
+"supplies the launcher wording, which is why the Start menu reads in one "
+"language\n"
+"instead of a mixture. Icons come from the installed icon theme, with Adwaita "
+"as the\n"
+"fallback; an application that ships no usable icon is the one case where a "
+"UFLinux\n"
+"recipe adds artwork of its own, and\n"
+msgstr ""
 
 msgid "Trash"
 msgstr "Bruscar"
@@ -13984,8 +17059,25 @@ msgstr "Bruscar agus Bluetooth"
 msgid "Tray icons"
 msgstr "Deilbhíní an tréid"
 
+msgid "Troubleshooting"
+msgstr ""
+
+msgid "Trust"
+msgstr ""
+
 msgid "Try again"
 msgstr "Bain triail eile as"
+
+msgid ""
+"Try another port, and for an external drive another cable: most\n"
+"\"dead\" drives are a cable."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Try or\n"
+"install UFlinux"
+msgstr "Suiteáil UFlinux"
 
 msgid "Try the keys you plan to use in your password."
 msgstr ""
@@ -14001,11 +17093,30 @@ msgstr ""
 "Cuir priontáil agus scanadh ar siúl in UFLinux, cuir printóir leis, agus "
 "úsáid Document Scanner."
 
+#, fuzzy
+msgid "Turn printing on to add a printer and share jobs on your network."
+msgstr ""
+"Cuir priontáil agus scanadh ar siúl in UFLinux, cuir printóir leis, agus "
+"úsáid Document Scanner."
+
+#, fuzzy
+msgid "Turn the CPU vulnerability workarounds back on from the next boot."
+msgstr "Réitigh sheachtracha ar leochaileachtaí CPU"
+
+#, fuzzy
+msgid "Turning a repository source on or off"
+msgstr "Nuair nach dtugann stór freagra"
+
 msgid "Turning it off"
 msgstr "É a mhúchadh"
 
 msgid "Turning printing on"
 msgstr "An phriontáil a chur ar siúl"
+
+msgid ""
+"Two app stores come ready to use on UFLinux. Where Flatpak apps come from, "
+"where they are installed, and how they update."
+msgstr ""
 
 msgid "Two consequences follow:"
 msgstr "Tagann dhá iarmhairt ina dhiaidh:"
@@ -14013,8 +17124,31 @@ msgstr "Tagann dhá iarmhairt ina dhiaidh:"
 msgid "Two decisions, both about what happens before the desktop appears."
 msgstr "Dhá chinneadh, araon faoi cad a tharlaíonn sula nochtaítear an deasc."
 
+msgid "Two deliberate trade-offs"
+msgstr ""
+
 msgid "Two levers make the desktop easier to read:"
 msgstr "Déanann dhá scúid an deasc níos éasca a léamh:"
+
+msgid ""
+"Two more choices are readable from a running machine. Transparent huge pages "
+"default\n"
+"to "
+msgstr ""
+
+msgid "Two small tools come with Disks for the same job from the other end:"
+msgstr ""
+
+msgid "Two things that look like bugs and are not"
+msgstr ""
+
+msgid "Two things worth knowing about the session"
+msgstr ""
+
+msgid ""
+"Two ways to\n"
+"install"
+msgstr ""
 
 msgid "Two websites cover the same software from two points of view: the "
 msgstr ""
@@ -14087,6 +17221,10 @@ msgstr ""
 "síntiúsanna APK agus modloop agus\n"
 "ní chuirtear isteach orthu."
 
+#, fuzzy
+msgid "UEFI firmware"
+msgstr "Bogearraí Feiste"
+
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr "roghchlár UEFI GRUB, suiteáil seicheamhach agus atosú XFS suite"
 
@@ -14107,6 +17245,14 @@ msgstr "UFLinux"
 
 msgid "UFLinux "
 msgstr "UFLinux "
+
+msgid ""
+"UFLinux boots through GRUB, which offers a small menu before the system "
+"starts.\n"
+"The installation writes the menu once and keeps it out of the way "
+"afterwards, so\n"
+"an ordinary restart shows the startup animation and then the sign-in screen."
+msgstr ""
 
 msgid "UFLinux boots with "
 msgstr "UFLinux atosaíonn le "
@@ -14189,6 +17335,14 @@ msgid ""
 msgstr ""
 "UFLinux is dáileadh neamhspleách, éadrom Linux atá tógtha ar Alpine Linux le "
 "deasc fhéin Wayland."
+
+msgid ""
+"UFLinux is built on Alpine and keeps its security model, with two changes "
+"you will\n"
+"notice straight away: the root account is locked, and almost everything that "
+"needs\n"
+"it happens through a prompt for "
+msgstr ""
 
 msgid "UFLinux ISO initramfs and signed modloop images use "
 msgstr "UFLinux úsáideann íomhánna initramfs ISO agus modloop sínithe "
@@ -14385,6 +17539,12 @@ msgstr "UFlinux-project/store"
 msgid "UFLinux's own code and packages are "
 msgstr "Is iad cód agus pacáistí UFLinux féin "
 
+#, fuzzy
+msgid "Under "
+msgstr ""
+"\n"
+"faoi "
+
 msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls "
 "the stock\n"
@@ -14393,6 +17553,9 @@ msgstr ""
 "Thíos, ní nascann an tseirbhís seisiúin le libcups ná le libsane: glaonn sí "
 "ar na huirlisí líne ordaithe stoic\n"
 " ("
+
+msgid "Undo the last change."
+msgstr ""
 
 msgid "Unmount"
 msgstr "Díshuiteáil"
@@ -14403,6 +17566,14 @@ msgid ""
 msgstr ""
 "Díshuiteáil na córais comhad sprice agus bain an t-ábhar meán sula "
 "dtosaítear an córas atá suiteáilte."
+
+#, fuzzy
+msgid "Unsupported"
+msgstr "tacaithe"
+
+#, fuzzy
+msgid "Update All"
+msgstr "Nuashonruithe"
 
 msgid "Update the "
 msgstr "Nuashonraigh an "
@@ -14497,6 +17668,9 @@ msgstr "user / user"
 msgid "User preferences live under "
 msgstr "Tá roghanna úsáideora faoi "
 
+msgid "Users"
+msgstr ""
+
 msgid ""
 "userspace for the open NVIDIA kernel modules: driver, libraries, utilities, "
 "firmware, OpenCL (five)"
@@ -14542,6 +17716,12 @@ msgstr "Ag fíorú íoslódála"
 msgid "Verifying published artifacts"
 msgstr "Ag fíorú earraí foilsithe"
 
+msgid "Video files and streams"
+msgstr ""
+
+msgid "Video Player"
+msgstr ""
+
 msgid "VideoCore firmware"
 msgstr "Firmware VideoCore"
 
@@ -14550,6 +17730,9 @@ msgstr "Firmware VideoCore le "
 
 msgid "VideoCore firmware, which loads the kernel directly"
 msgstr "Firmware VideoCore, a luchdaíonn an kernel go díreach"
+
+msgid "Videos"
+msgstr ""
 
 msgid "View and sort"
 msgstr "Amharc agus ordú"
@@ -14581,6 +17764,9 @@ msgstr ""
 "in aghaidh aschuir. Tarraingíonn an scannán deasc chónaitheach iad féin ar "
 "dhromchlaí cúlra\n"
 " — níl daemon páipéir bhalla ar leith ann."
+
+msgid "Wallpaper, theme choice, sign-in picture."
+msgstr ""
 
 # Matched against installed GNOME translation catalogs.
 msgid "Wallpapers"
@@ -14622,11 +17808,19 @@ msgstr "Cad is costas do sheisiún"
 msgid "What about Secure Boot?"
 msgstr "Cad faoi Secure Boot?"
 
+#, fuzzy
+msgid "What asks for a password"
+msgstr "gan pasfhocal"
+
 msgid "What enabling does to the network"
 msgstr "Cad a dhéanann an chur ar siúl leis an líonacht"
 
 msgid "What every target does get checked"
 msgstr "Cad a sheiceáiltear ar gach sprioc"
+
+#, fuzzy
+msgid "What Files says"
+msgstr "Cad é"
 
 msgid "What gets written"
 msgstr "Cad a scríobhtar"
@@ -14637,6 +17831,10 @@ msgstr ""
 "Cad a tástáladh i ndáiríre, leis na huimhreacha tomhaiste — agus cad nár "
 "tástáladh."
 
+#, fuzzy
+msgid "What is built"
+msgstr "Conas a thógtar é"
+
 msgid "What is covered"
 msgstr "Cad atá clúdaithe"
 
@@ -14646,17 +17844,41 @@ msgstr "Cad atá sa íomhá"
 msgid "What is in the library"
 msgstr "Cad atá sa leabharlann"
 
+#, fuzzy
+msgid "What is reachable from the network"
+msgstr "Cad a dhéanann an chur ar siúl leis an líonacht"
+
 msgid "What is UFLinux?"
 msgstr "Cad is UFLinux?"
 
+#, fuzzy
+msgid "What it decides"
+msgstr "Cad a dhéanann sé"
+
 msgid "What it does"
+msgstr "Cad a dhéanann sé"
+
+#, fuzzy
+msgid "What it holds"
 msgstr "Cad a dhéanann sé"
 
 msgid "What it is"
 msgstr "Cad é"
 
+#, fuzzy
+msgid "What it is for"
+msgstr "Do cé atá sé"
+
+#, fuzzy
+msgid "What it means"
+msgstr "Cad a thomhais sé"
+
 msgid "What it measured"
 msgstr "Cad a thomhais sé"
+
+#, fuzzy
+msgid "What it needs at runtime"
+msgstr "Cad atá sa íomhá"
 
 msgid "What lives there"
 msgstr "Cad a mhaireann ann"
@@ -14670,11 +17892,29 @@ msgstr "Cad a sheolann fógraí"
 msgid "What starts when you sign in"
 msgstr "Cad a thosaíonn nuair a logálann tú isteach"
 
+msgid "What the browser does by default"
+msgstr ""
+
+#, fuzzy
+msgid "What the entries actually change"
+msgstr "Cad a dhéanann na tástálacha i ndáiríre"
+
+msgid "What the feed holds, per package and architecture."
+msgstr ""
+
 msgid "What the initramfs carries"
 msgstr "Cad a iompraíonn an initramfs"
 
+#, fuzzy
+msgid "What the Install button does"
+msgstr "Cad a dhéanann gach rith"
+
 msgid "What the lockfile pins"
 msgstr "Cad a shocraíonn an lockfile"
+
+#, fuzzy
+msgid "What the repository holds"
+msgstr "Soláthraíonn stór Pages "
 
 msgid "What the test suite checks"
 msgstr "Cad a sheiceálann an tacar tástála"
@@ -14688,6 +17928,15 @@ msgid ""
 msgstr ""
 "Cad atá sa UFLinux seisiún — Pila, an uflinux-desktop scannán, an tseirbhís "
 "sheisiúin, agus na feidhmchláir a sheoltar."
+
+#, fuzzy
+msgid "What to do"
+msgstr "Cad a dhéanann sé"
+
+msgid ""
+"What to do when something on a UFLinux desktop does not behave — by symptom, "
+"with the commands that answer the question."
+msgstr ""
 
 msgid "What to expect on unusual hardware"
 msgstr "Cad a bhfuil le súil leis ar chrua-earraí neamhghnách"
@@ -14745,8 +17994,21 @@ msgstr ""
 msgid "When installation finishes, choose "
 msgstr "Nuair a bheidh an suiteáil críochnaithe, roghnaigh "
 
+msgid ""
+"When several sources offer one application, Store shows one page for it and "
+"lists\n"
+"the copies under "
+msgstr ""
+
 msgid "When something fails"
 msgstr "Nuair a theipeann ar rud éigin"
+
+#, fuzzy
+msgid "When the desktop will not start"
+msgstr "Mura dtagann an deasc chun solais"
+
+msgid "When the machine feels slow"
+msgstr ""
 
 msgid "When to use a PC image instead of the ISO"
 msgstr "Cathain ba cheart íomhá PC a úsáid in ionad an ISO"
@@ -14760,17 +18022,32 @@ msgstr "Cá háit"
 msgid "Where configuration lives"
 msgstr "Cá bhfuil an chumraíocht"
 
+msgid "Where do my desktop settings live, and how do I start over?"
+msgstr ""
+
 msgid "Where each asset comes from"
 msgstr "Cá as a dtagann gach sócmhainn"
 
 msgid "Where is "
 msgstr "Cá bhfuil "
 
+#, fuzzy
+msgid "Where it runs"
+msgstr "Cá bhfuil "
+
 msgid "Where the files are"
+msgstr "Cá bhfuil na comhaid"
+
+#, fuzzy
+msgid "Where the files go"
 msgstr "Cá bhfuil na comhaid"
 
 msgid "Where the kernel comes from"
 msgstr "Cá as a dtagann an croí"
+
+#, fuzzy
+msgid "Where things take space"
+msgstr "An spás oibre Socruithe"
 
 msgid "Where to file things"
 msgstr "Cá háit le rudaí a chomhdú"
@@ -14793,11 +18070,20 @@ msgstr ""
 "a ghlanann tú iad."
 
 msgid ""
+"Where UFLinux software comes from: the signed repository, its signing key, "
+"what the server keeps, and how apk reads it."
+msgstr ""
+
+msgid ""
 "Where UFLinux's icons, wallpapers and logo come from, and what licences "
 "apply."
 msgstr ""
 "Cá as a dtagann íocóin, páipéir bhalla agus lógó UFLinux, agus cén ceadúnais "
 "atá i bhfeidhm."
+
+#, fuzzy
+msgid "Where your own settings are"
+msgstr "Stóráiltear do chuid socruithe féin faoi "
 
 msgid "Which artifact to trust most"
 msgstr "Cén ealaín a bhfuil an muinín is mó ann"
@@ -14811,6 +18097,9 @@ msgid ""
 msgstr ""
 "Do ché na hailtireachtaí CPU a dhéanann UFLinux ISOanna, agus cé mhéad de "
 "sin atá tástáilte go hiarbhír le linn tosaithe."
+
+msgid "Which graphics path the compositor is using."
+msgstr ""
 
 msgid "Which layout"
 msgstr "Cén leagan amach"
@@ -14842,6 +18131,12 @@ msgid ""
 msgstr ""
 "Cén fáth a úsáideann UFLinux ISOanna Zstandard don initramfs agus don "
 "modloop, agus cad a d'athraigh sé sin maidir le méideanna íomhánna."
+
+msgid "Why you may not see the menu"
+msgstr ""
+
+msgid "Wi-Fi is blocked."
+msgstr ""
 
 msgid "Window"
 msgstr "Fuinneog"
@@ -14892,6 +18187,9 @@ msgstr "Oibrigh le cartlanna"
 msgid "Workarounds for CPU vulnerabilities."
 msgstr "Réitigh sheachtracha ar leochaileachtaí CPU."
 
+msgid "Write a hardware report without running any benchmark."
+msgstr ""
+
 msgid "Write the "
 msgstr "Scríobh an "
 
@@ -14899,6 +18197,10 @@ msgid "Write the ISO to a USB stick with GNOME Disks, "
 msgstr "Scríobh an ISO chuig slat USB le GNOME Disks, "
 
 msgid "Writing an image"
+msgstr "Ag scríobh íomhá"
+
+#, fuzzy
+msgid "Writing an image to a stick"
 msgstr "Ag scríobh íomhá"
 
 msgid "Writing it"
@@ -14922,6 +18224,9 @@ msgstr "XFS"
 msgid "XFS on thin LVM"
 msgstr "XFS ar LVM caol"
 
+msgid "Yes — "
+msgstr ""
+
 msgid ""
 "Yes — put a file in the right place and it replaces the packaged default "
 "rather than\n"
@@ -14933,6 +18238,13 @@ msgstr ""
 
 msgid "Yes. The "
 msgstr "Sea. An "
+
+#, fuzzy
+msgid "Yes. The Store hides libraries and system tools from browsing, so "
+msgstr ""
+"Cleithfidh an siopa uirlisí córais, leabharlanna agus comhpháirteanna eile ó "
+"bhraistint aip\n"
+" de réir réamhshocraithe. Roghnaigh "
 
 msgid "You can change these preferences later in "
 msgstr "Is féidir leat na roghanna seo a athrú níos déanaí i "
@@ -14960,6 +18272,14 @@ msgstr "Is féidir leat gach rud seo a dhéanamh go grafach i "
 
 msgid "You can finish setup without a network connection."
 msgstr "Is féidir leat an socrú a chríochnú gan nasc líonra."
+
+msgid "You can type the same words yourself. Highlight an entry, press "
+msgstr ""
+
+msgid ""
+"You edited that file and the update would have overwritten it. Compare the "
+"two and keep one. See "
+msgstr ""
 
 msgid ""
 "you want a re-flashable golden image: a known-good disk state you can put "
@@ -15003,8 +18323,33 @@ msgstr "do rogha"
 msgid "Your installed system is unaffected"
 msgstr "Níl aon tionchar ar do chóras atá suiteáilte"
 
+#, fuzzy
+msgid "Your own compositor settings, if you added any."
+msgstr "Stóráiltear do chuid socruithe féin faoi "
+
+#, fuzzy
+msgid "Your own files live in "
+msgstr "Stóráiltear do chuid socruithe féin faoi "
+
+msgid "Your own files, ready to open"
+msgstr ""
+
 msgid "Your own settings live under "
 msgstr "Stóráiltear do chuid socruithe féin faoi "
+
+#, fuzzy
+msgid "Your password"
+msgstr " focal faire:"
+
+msgid "Your password, for that one tab."
+msgstr ""
+
+msgid "Your password, from the panel that changes it."
+msgstr ""
+
+#, fuzzy
+msgid "Your password."
+msgstr " focal faire:"
 
 msgid ""
 "your preferences, including the source order and per-application choices"
@@ -15042,6 +18387,26 @@ msgstr "zswap"
 
 msgid "zswap "
 msgstr "zswap "
+
+#~ msgid ""
+#~ " — a single-window compositor used only for the\n"
+#~ "login screen, not for the desktop. Signing in runs "
+#~ msgstr ""
+#~ " — comhthionólóir aonfhuinneoige a úsáidtear ach amháin don scáileán "
+#~ "logála isteach\n"
+#~ ", ní don deasc. Rithann logáil isteach "
+
+#~ msgid " option. Pila uses the "
+#~ msgstr " rogha. Úsáideann Pila an "
+
+#~ msgid "Greeter"
+#~ msgstr "Fáiltitheoir"
+
+#~ msgid "ReGreet (one)"
+#~ msgstr "ReGreet (ceann amháin)"
+
+#~ msgid "ReGreet with the adw-gtk3 dark theme"
+#~ msgstr "ReGreet le téama dorcha adw-gtk3"
 
 #~ msgid ""
 #~ "\n"
@@ -15266,9 +18631,6 @@ msgstr "zswap "
 #~ msgid " DNS record (a "
 #~ msgstr " taifead DNS (a "
 
-#~ msgid " elsewhere — "
-#~ msgstr " in áit eile — "
-
 #~ msgid " environment to allow deployment from version tags such as "
 #~ msgstr " timpeallacht chun imscaradh ó thaganna leagain amhail "
 
@@ -15324,9 +18686,6 @@ msgstr "zswap "
 #~ msgid " for what else changes when you take over a fork."
 #~ msgstr ""
 #~ " le haghaidh cad eile a athraíonn nuair a ghlacann tú seilbh ar fhórc."
-
-#~ msgid " from "
-#~ msgstr " ó "
 
 #~ msgid ""
 #~ " from a plain public-key PEM, so an X.509 certificate is not accepted\n"
@@ -15500,9 +18859,6 @@ msgstr "zswap "
 #~ "Níl pacáistí Upstream\n"
 #~ "agus ISOanna á ghostáil ar Pages."
 
-#~ msgid " on "
-#~ msgstr " ar "
-
 #~ msgid ""
 #~ " on every architecture. Only x86_64 and aarch64 install a UFLinux kernel\n"
 #~ "flavour; ppc64le and riscv64 install Alpine's "
@@ -15577,9 +18933,6 @@ msgstr "zswap "
 #~ "ord nua ar ais chuig an bhfile céanna\n"
 #~ ", agus téann file nach féidir a léamh ar ais go dtí na réamhshocruithe "
 #~ "seachas an painéal a bhlocáil."
-
-#~ msgid " record pointing at the repository's\n"
-#~ msgstr " taifead a thaispeánann ar stóras\n"
 
 #~ msgid " release secrets."
 #~ msgstr " scaoil rúin."
@@ -15846,9 +19199,6 @@ msgstr "zswap "
 #~ msgid ", from the apps repository)"
 #~ msgstr ", ó stór na n-aipí)"
 
-#~ msgid ", label "
-#~ msgstr ", lipéad "
-
 #~ msgid ", pinned in the "
 #~ msgstr ", greamaithe sa "
 
@@ -16018,9 +19368,6 @@ msgstr "zswap "
 #~ "Tógann tag leagan an tacar pacáistí scaoilte agus ní nochtar an eochair "
 #~ "ach do thascanna síniúcháin,\n"
 #~ "comhtháthaithe agus foilsitheoireachta iontaofa."
-
-#~ msgid "Add the "
-#~ msgstr "Cuir an "
 
 #~ msgid ""
 #~ "An installed UFLinux system is an Alpine system. Updates are ordinary "
@@ -16418,9 +19765,6 @@ msgstr "zswap "
 #~ msgid "separate"
 #~ msgstr "scartha"
 
-#~ msgid "Settings → Pages"
-#~ msgstr "Socruithe → Leathanaigh"
-
 #~ msgid "Settings → Secrets and variables → Actions"
 #~ msgstr "Socruithe → Rúin agus athróga → Gníomhartha"
 
@@ -16458,15 +19802,6 @@ msgstr "zswap "
 #~ msgid "The distribution repository uses a custom Pages domain:"
 #~ msgstr "Úsáideann an t-iarraidh dáileacháin doméan Pages saincheaptha:"
 
-#~ msgid ""
-#~ "the full stable update repository list — the signed UFLinux repository, "
-#~ "the matching\n"
-#~ "Alpine "
-#~ msgstr ""
-#~ "liosta iomlán na stór nuashonraithe seasmhach — an stór UFLinux sínithe, "
-#~ "an Alpine\n"
-#~ " mheaitseála "
-
 #~ msgid "The kernel repository is signed with its "
 #~ msgstr "Tá an t-iarlár kernel sínte lena "
 
@@ -16494,9 +19829,6 @@ msgstr "zswap "
 #~ "the package project URL, which should point at your actual repository."
 #~ msgstr ""
 #~ "URL tionscadail an phacáiste, ar cheart dó díriú ar do stór iarbhír."
-
-#~ msgid "The Pages repository provides "
-#~ msgstr "Soláthraíonn stór Pages "
 
 #~ msgid "The repository keeps the current generation and "
 #~ msgstr "Coinníonn an stór an glúin reatha agus "
@@ -16594,9 +19926,6 @@ msgstr "zswap "
 #~ "Fíoraíonn sé síntí forbartha atá ag teacht isteach, cuireann sé in ionad "
 #~ "an tsreafa sínte APK v2 amháin, síníonn sé innéacsanna, agus fíoraíonn sé "
 #~ "na torthaí."
-
-#~ msgid "What each run does"
-#~ msgstr "Cad a dhéanann gach rith"
 
 #~ msgid "What they are"
 #~ msgstr "Cad iad"
@@ -16700,9 +20029,6 @@ msgstr "zswap "
 #~ "hathruithe diosca\n"
 #~ "agus deimhnigh an suiteáil. Roghnaigh "
 
-#~ msgid " root at "
-#~ msgstr " fréamh ag "
-
 #~ msgid ""
 #~ " to\n"
 #~ "request another check."
@@ -16782,9 +20108,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ ".\n"
 #~ "Roghnaigh "
-
-#~ msgid ". Leave space for the installed files and package cache."
-#~ msgstr ". Fág spás don chomhad suiteáilte agus do chaiséad an phacáiste."
 
 #~ msgid ""
 #~ ". Live images unpack into a tmpfs root whose default capacity is 75% of "
@@ -16878,9 +20201,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ "Cliceáil ar dheis ar bhfillteán le haghaidh gníomhartha ar nós é a "
 #~ "oscailt i leathanach nó i bpainéal nua."
-
-#~ msgid "Scan for networks"
-#~ msgstr "Cuardaigh líonraí"
 
 #~ msgid "Search key"
 #~ msgstr "Eochair chuardaigh"

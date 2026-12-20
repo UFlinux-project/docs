@@ -27,6 +27,7 @@ src/components/         UpstreamSource.astro, PageTitle.astro (status badge),
 src/screenshot-captions.mjs  the alt text and caption of every screenshot, with its Czech
 src/styles/custom.css   brand tokens and site-wide tweaks
 scripts/page-states.mjs which language holds which page, as the build recorded it
+scripts/page-pairs.mjs  how far each authored Czech page still mirrors its English source
 scripts/assert-build.mjs postbuild: checks the built site says what the build meant
 public/                 favicon, _headers, _redirects
 ```
@@ -61,7 +62,9 @@ Add new pages to `sidebar.mjs`, then run `node scripts/localize.mjs --extract` t
 `po/uflinux-docs.pot`. Merge the updated template into the locale catalogs with
 `msgmerge -U --backup=none LOCALE.po uflinux-docs.pot` from `po/`. Translate prose and
 labels in the catalog. The Astro build generates complete translated pages from the
-catalogs and retains the authored Czech pages.
+catalogs and retains the authored Czech pages. The Czech prose of a page that mirrors its
+English source segment for segment is lifted from that page itself, so a Czech page worth
+pairing is worth writing to pair; `--import-czech` prints the pairs it could not read.
 
 A generated page carries whatever its catalog holds, paragraph by paragraph, and shows the
 English source for the rest. `generateDocs()` records which languages hold all of each page in

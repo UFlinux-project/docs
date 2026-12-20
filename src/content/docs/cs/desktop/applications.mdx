@@ -1,0 +1,100 @@
+---
+title: Aplikace
+description: Každá aplikace, kterou UFLinux obsahuje, k čemu slouží a jak přidáváte nebo odeberete programy.
+---
+
+import ScreenshotPlaceholder from '../../../../components/ScreenshotPlaceholder.astro';
+
+UFLinux přichází s malou sadou aplikací, které pokrývají běžnou práci, a s nástroji
+UFLinux, které provozují samotné pracovní prostředí. Instalují se jako samostatné
+balíčky, takže odebrání jedné aplikace nikdy nestrhne pracovní prostředí a přidání
+další nic z toho, co už tam je, nenahradí.
+
+<ScreenshotPlaceholder name="applications-start" title="Nabídka Start s instalovanými aplikacemi" czech="Nabídka Start s instalovanými aplikacemi" />
+
+## Běžné aplikace
+
+Tohle jsou názvy, které zobrazuje nabídka Start, hlavní panel i Soubory. Název v
+závorkách je původní projekt, tedy to, jak program v repozitáři najdete.
+
+| Aplikace | K čemu slouží |
+| --- | --- |
+| **Soubory** (UFLinux Files) | Složky, archivy, disky a síťové svazky |
+| **Store** (UFLinux Software) | Hledání, instalace a aktualizace aplikací |
+| **Webový prohlížeč** (Firefox ESR) | Web s uBlock Origin a filtrem kodeků |
+| **Terminál** (Ptyxis) | Příkazový řádek v pracovním prostředí; `Super` + `Enter` |
+| **Textový editor** (GNOME Text Editor) | Běžný text i zdrojové soubory |
+| **E-mail** (Hylki) | Pošta, vedle níž je i položka **Kalendář** s termíny |
+| **Kalkulačka** | Výpočty, jednotky a programátorský režim |
+| **Znaky** | Kopírování symbolů a emoji |
+| **Fonty** | Náhled a instalace písem |
+| **Prohlížeč dokumentů** (Papers) | Čtení PDF, s pomocným **Náhledem tisku** vedle něj |
+| **Prohlížeč obrázků** (Loupe) | Obrázky s otáčením a přiblížením |
+| **Přehrávač hudby** (Amberol) | Místní zvukové záznamy |
+| **Přehrávač videa** (Celluloid) | Video soubory i proudy |
+| **Správa archivů** (File Roller) | Otevírání, vytváření a rozbalování archivů |
+| **Fotoaparát** (Snapshot) | Pořízení fotografie vestavěnou kamerou |
+| **BitTorrent klient** (Fragments) | Torrenty a odkazy magnet |
+
+Při prvním spuštění bez parametrů otevře **Přehrávač hudby** složku **Hudba**, ve
+které už jsou vzorkové nahrávky, aby přehrávač měl co ukázat. Vzorové soubory jsou
+vaše a můžete je smazat.
+
+## Systémové nástroje
+
+| Aplikace | K čemu slouží |
+| --- | --- |
+| **Nastavení** | Síť, Bluetooth, zvuk, napájení, displeje, uživatelé a prostředí |
+| **Snímání obrazovky** | Snímky obrazovky a krátké nahrávky děje na obrazovce |
+| **Informace o systému** | Výčet hardwaru, živé senzory a export pro podporu |
+| **Sledování systému** (Mission Center) | Živé vytížení procesoru, paměti, disku a sítě |
+| **Disky** | Oddíly, formátování, šifrování, kontrola stavu a obrazy disků |
+| **Prohlížeč procesů** (htop) | Procesy v terminálu |
+| **Skenování dokumentů** | Skener připojený k počítači nebo v síti; objeví se po zapnutí tisku |
+| **Prohlížeč certifikátů** | Otevření souboru `.pem` nebo `.crt` a pohled dovnitř |
+
+**Disky** řeší všechno, co není soubor: oddíly, formáty, odkládací prostor, SMART
+údaje a zápis nebo připojení uloženého obrazu celého disku. Mluví přitom na stejnou
+službu `udisks2`, kterou Soubory používají pro automatické připojování, takže disk,
+který tam naformátujete, se objeví hned. Viz [Disky a úložiště](./storage.md).
+
+## Vaše soubory, připravené k otevření
+
+Nový účet začíná se složkami **Dokumenty**, **Stahování**, **Hudba**, **Obrázky** a
+**Videa** a Files je od prvního přihlášení nabízí v postranním panelu. Tři z nich
+už něco obsahují: obrázek ve složce **Obrázky**, dva zvukové záznamy ve složce
+**Hudba** a krátké video ve složce **Videa**, takže přehrávač nebo prohlížeč mají co
+ukázat, než si něco zkopírujete. Můžete je smazat.
+
+Ve složce **Šablony** jsou prázdné dokumenty — text, Markdown, webová stránka,
+tabulka CSV, JSON, shell skript a tři formáty OpenDocument — v vašem jazyce. To je
+to, co Files nabídne, když kliknete pravým tlačítkem do prázdné složky a zvolíte
+nový dokument, takže první vytvořený soubor už je soubor, který umíte otevřít.
+
+## Jak nainstalovat další aplikace
+
+- **Store** je běžná cesta. Nabízí podepsaný repozitář UFLinux, repozitáře Alpine
+  `main` a `community` a Flatpak katalogy Flathub a FlatPark, a i když program
+  nabízí více zdrojů, má jednu stránku. Viz [Obchod s aplikacemi](./software.md).
+- [Aplikace Flatpak](./flatpak.md) se objeví v nabídce Start, ve hledání na hlavním
+  panelu i ve stránce Aplikací v Souborech úplně stejně jako balíčkové.
+- Volitelné sady instalátoru — Kancelář, Grafika, Vývoj, HTPC, Virtualizace a Hrání
+  — přidají větší celiny najednou. Zvolte je při instalaci, nebo stejné balíčky
+  nainstalujte později z Store.
+
+Co dělá aktualizace, popisuje [Aktualizace a balíčky](../updating.md).
+
+## Odebrání aplikace
+
+Aplikaci odeberete v **Store → Správa → Instalované**, nebo u balíčkového programu
+příkazem `doas apk del NÁZEV`. Pracovní prostředí není součástí výčtu aplikací:
+relace potřebuje `uflinux-desktop-meta`, a ten má výše uvedené programy jen jako
+doporučené.
+
+## Názvy ve vašem jazyce
+
+Názvy aplikací, jejich popisky i vyhledávací klíčová slova jsou přeložené pro celou
+předinstalovanou sadu a zobrazují se v jazyku zobrazení, který jste zvolili v
+oddíle [Jazyk a oblast](./language-and-region.md). Překlady dodává UFLinux pro své
+vlastní nástroje i pro spouštěče, kterým původní projekt žádný nedal, aby nabídka
+nerozhodovala jedním jazykem a zbytek druhým.

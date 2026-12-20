@@ -1,0 +1,83 @@
+---
+title: Aplikace Flatpak
+description: Dva obchody s aplikacemi jsou v UFLinux připravené k použití. Odkud aplikace Flatpak pocházejí, kam se instalují a jak se aktualizují.
+---
+
+import ScreenshotPlaceholder from '../../../../components/ScreenshotPlaceholder.astro';
+
+[Store](./software.md) je běžný způsob instalace softwaru v UFLinux a většina
+programů, které nabízí, pochází z repozitáře balíčků UFLinux. Některé aplikace jsou
+místo toho vydávány jako **Flatpak**: samostatný balík, který veze vlastní knihovny,
+takže tentýž soubor spustíte na kterémkoli pracovním prostředí Linuxu. Dva katalogy
+Flatpak jsou nastavené ještě před prvním přihlášením a [Store](./software.md) jejich
+aplikace míchá do stejného seznamu jako ty balíčkové.
+
+| Katalog | Co obsahuje |
+| --- | --- |
+| **Flathub** | Hlavní stránka Flatpak. Většina výrobců publikuje nejdřív tam. |
+| **FlatPark** | Menší katalog, který udržuje sama komunita kolem Flatpak. |
+
+<ScreenshotPlaceholder name="flatpak-application-page" title="Stránka aplikace v Obchodu nabízející balíčkovou i Flatpak kopii stejného programu" czech="Stránka aplikace v Obchodu nabízející balíčkovou i Flatpak kopii stejného programu" />
+
+## Volba zdroje aplikace
+
+Když o jednu aplikaci soutží více zdrojů, Store pro ni ukáže jednu stránku a kopie
+vyjmenuje pod **Select a copy to manage it.** Rozhodnutí je na vás a pro tuto
+aplikaci se zapamatuje:
+
+- Balíčková kopie je menší, používá knihovny systému a aktualizuje se se vším
+  ostatním.
+- Flatpak je větší, protože si veze vlastní runtime, a aktualizuje se ve vlastním
+  rytmu. Často je to jediný způsob, jak získat aplikaci, kterou žádný repozitář
+  nebalí.
+- Flatpak z katalogu, který není vlastním repozitářem projektu, nesestavil ani
+  nepodepsal UFLinux. Store u každé položky říká, z kterého katalogu je.
+
+## Instalace pro všechny, nebo jen pro sebe
+
+Flatpak se ve výchozím stavu instaluje **pro všechny uživatele tohoto počítače**, a
+proto se Store při první instalace zeptá na heslo. Pokud chcete instalovat bez
+jakéhokoli ověřování, změňte **Flatpak installs** na **Only me** v
+**Store → Správa → Předvolby**. Takové aplikace skončí ve vaší vlastní složce a jen
+vy je uvidíte a aktualizujete.
+
+| Rozsah | Kam soubory míří | Ověřování |
+| --- | --- | --- |
+| Všichni uživatelé | `/var/lib/flatpak` | Vaše heslo |
+| Jen já | `~/.local/share/flatpak` | Žádné |
+
+Vlastní nastavení a cache aplikace vždy míří do domovské složky, pod
+`~/.var/app`, bez ohledu na to, jaký rozsah zvolíte.
+
+## Udržování Flatpaků aktuálních
+
+Aplikace Flatpak sdílejí své runtimes, takže Store všechny aktualizuje v jedné
+transakci — tedy stejným tlačítkem **Aktualizovat vše**, které aktualizuje i
+balíčkový software. Na příkazovém řádku:
+
+```sh
+flatpak remotes                    # katalogy, které tento počítač používá
+flatpak list --app                 # co je nainstalováno
+flatpak update                     # všechno včetně runtime
+flatpak uninstall --unused         # odstranit runtimes, které už nic nepotřebuje
+```
+
+Odebrání katalogu v Store neodstraní aplikace, které se z něj nainstalovaly:
+zůstanou a dál fungují, jen přestanou nabízet aktualizace.
+
+## Dvě věci, které vypadají jako chyba a nejsou
+
+**Položka z FlatParku nemá popis ani obrázky.** FlatPark publikuje o svých
+aplikacích kratší seznam než plná metadata, která má Flathub, takže Store umí ukázat,
+jak se aplikace jmenuje a odkud je, ne ale galerii. Otevření domovské stránky
+aplikace z její stránky obvykle odpoví.
+
+**Aplikace se v nabídce Start objevuje dvakrát.** Stane se to, když je nainstalovaná
+balíčková i Flatpak kopie. Jsou to dva samostatné programy se samostatným nastavením.
+Ta, které nepoužíváte, se zbavíte v **Store → Správa → Instalované**.
+
+## Hraní
+
+Volitelná sada **Hraní**, nabízená při instalaci, je sada Flatpak: nainstaluje Steam
+a Discord z Flathubu. V počítači s kartou NVIDIA instalátor nejdřív připraví ovladač,
+aby tyto aplikace viděly grafický ovladač, pro který byly určeny.

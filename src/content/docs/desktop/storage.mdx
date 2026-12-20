@@ -1,0 +1,106 @@
+---
+title: Disks and storage
+description: Check drive health, format a stick, open an encrypted drive and write a disk image from the UFLinux desktop.
+---
+
+import ScreenshotPlaceholder from '../../../components/ScreenshotPlaceholder.astro';
+
+**Disks** covers everything that is not a file: partitions, formats, health
+checks and whole-drive images. **Files** covers the everyday half of the same
+subject — mounting a stick, ejecting a card and seeing how much room is left.
+
+<ScreenshotPlaceholder name="storage-disks" title="Disks showing a USB drive, its single partition and the menu over it" czech="Disky s zobrazovaným USB zařízením, jeho jedním oddílem a otevřenou nabídkou" />
+
+## Plugging something in
+
+A USB stick, memory card or phone shows up in the sidebar of **Files** and in its
+**Computer** page, where each drive reports what it holds and how much of it is
+free. Click a drive to open it; use **Unmount** or **Eject** in its menu before
+you unplug it. Mounting your own removable media needs no password.
+
+A drive can say more than one thing about itself:
+
+| What Files says | What it means |
+| --- | --- |
+| **Read-only** | The media is write-protected or mounted read-only. |
+| **Locked** | The volume is encrypted. Enter its passphrase to open it. |
+| **Not mounted** | Files can read the format but has not mounted it yet. Click **Mount**. |
+| **Unsupported** | No tool on this machine can read that format. |
+| **Low space** | The volume is nearly full, so a copy into it may fail. |
+
+Formatting a drive, or anything that changes a partition table, asks for your
+password first. The same rules protect the system partition, so a mistake in
+Files cannot make the machine unbootable.
+
+## Disks
+
+Open **Disks** from the Start menu. Pick a drive on the left and Disks shows its
+partitions, its size and what is stored in them. The menu over a drive and the
+menu over a partition between them offer:
+
+- **Format Disk** and **Format Partition**, with a choice of file system and an
+  optional name. Formatting erases what is on it, so check the drive first.
+- **Resize**, for growing or shrinking a partition into free space.
+- **Benchmark**, a read and write speed measurement for that partition.
+- **SMART attributes**, the drive's own health report: temperature, reallocated
+  sectors, power-on hours and the drive's own verdict. A failing report is worth
+  acting on while the machine still boots.
+- **Restore Disk Image** and **Create Disk Image**, which write a saved copy of a
+  whole drive to a device, or save a device to a file.
+- **Logical Volumes**, the partitions inside a volume group. UFLinux installs
+  `/` and `/home` as two logical volumes in one thin pool, so this is where you
+  can see and grow them. See [Installation](../installing.md).
+
+**Disks** also opens `.img.zst` and `.iso.zst` files: choosing **Restore Disk
+Image** on one of those decompresses while it writes, so a downloaded image does
+not have to be unpacked first.
+
+### Writing an image to a stick
+
+Two small tools come with Disks for the same job from the other end:
+
+- **Disk Image Writer** writes an `.iso` or `.img` file to a USB stick, which is
+  how you make installation media.
+- **Disk Image Mounter** opens an image file as a folder, so you can look inside
+  it without writing anything.
+
+Both appear in the Start menu once an image file is selected in Files, and both
+ask which drive to write to before they touch anything.
+
+## Encrypted drives
+
+**Disks** can store a partition as an encrypted device, protected by a
+passphrase. The drive then appears in Files as **Locked** until you type that
+passphrase, and it locks again on unmount or restart. Nothing reads the contents
+without the passphrase, which is what makes a lost stick survivable. Keep a
+copy of the data elsewhere: a forgotten passphrase has no recovery path.
+
+## Where things take space
+
+- Your own files live in `/home`, on a logical volume of its own, so reinstalling
+  the system does not have to touch them.
+- Applications and their data live under `/`, together with the package cache.
+- The swap file `/swapfile` and the compressed memory that sits in front of it
+  belong to the system, not to you. Both are described in
+  [Memory compression](../reference/memory-compression.md).
+
+**Files** shows free space on every drive in its **Computer** page, and
+`df -h` in a terminal gives the same numbers for the whole machine. To make room,
+start with **Downloads**, then **Trash** — empty it from Files, because deleted
+files still occupy the disk until you do — then remove applications you no longer
+use in [Store](./software.md).
+
+## If a drive stops answering
+
+1. Try another port, and for an external drive another cable: most
+   "dead" drives are a cable.
+2. Look at the drive in **Disks**. A drive that appears there but will not mount
+   usually has a file system the machine does not know.
+3. Read **SMART attributes**. Reallocated or pending sectors mean the drive is
+   failing, not the software.
+4. For an encrypted volume that used to open, check the keyboard layout: the
+   passphrase is typed exactly as it looks.
+
+System Information lists every storage device the kernel found, with its model,
+capacity and driver, and exports the list as a report — see
+[System Information](./system-information.md).

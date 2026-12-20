@@ -38,6 +38,13 @@ msgstr ""
 
 msgid ""
 "\n"
+"and asks for your password, because changing what a machine installs from is "
+"a\n"
+"system change."
+msgstr ""
+
+msgid ""
+"\n"
 "and is a setting in "
 msgstr ""
 "\n"
@@ -80,6 +87,13 @@ msgid ""
 msgstr ""
 "\n"
 "tlačidlá umožňujú pozastaviť plánovač bez zmeny nastavenia pri štarte."
+
+msgid ""
+"\n"
+"by the project, built from source for four architectures and published to "
+"the same\n"
+"signed repository as the system itself, or it is "
+msgstr ""
 
 msgid ""
 "\n"
@@ -191,6 +205,16 @@ msgstr ""
 "v menu so tromi bodmi alebo ho otvorte z Súborov. APK, ktorej podpis "
 "nemožno\n"
 "overiť, vyžaduje samostatné potvrdenie a nové oprávnenie administrátora."
+
+msgid ""
+"\n"
+"installs anything in the enabled repositories, including Alpine's, and\n"
+msgstr ""
+
+msgid ""
+"\n"
+"installs them, verifies the key digest above and "
+msgstr ""
 
 msgid ""
 "\n"
@@ -326,6 +350,12 @@ msgstr ""
 "\n"
 "podpora"
 
+#, fuzzy
+msgid ""
+"\n"
+"tab, choose "
+msgstr ", vyber "
+
 msgid ""
 "\n"
 "the image writes "
@@ -458,6 +488,11 @@ msgstr ""
 "harnessi."
 
 msgid ""
+"\n"
+"will tell you when an update is available for a device that supports it."
+msgstr ""
+
+msgid ""
 " — a compressed cache in front of a compressed device would compress\n"
 "the same page twice. Above 4 GiB, the service can add disk swap at priority "
 "10 in the background.\n"
@@ -475,18 +510,16 @@ msgid " — a running list you can sort by any column."
 msgstr ""
 " — zoznam bežiacich procesov, ktorý môžete zoradiť podľa ľubovoľného stĺpca."
 
-msgid ""
-" — a single-window compositor used only for the\n"
-"login screen, not for the desktop. Signing in runs "
-msgstr ""
-" — kompozitor s jedným oknom používaný iba pre\n"
-"obrazovku prihlásenia, nie pre plochu. Prihlásenie prebieha "
-
 msgid " — Alpine's collection minus the Snapdragon-only\n"
 msgstr " — Alpineova kolekcia bez len Snapdragonu\n"
 
 msgid " — and Alpine's "
 msgstr " — a Alpineho "
+
+msgid ""
+" — and three kinds of content, recorded per package so a catalog can\n"
+"filter on them:"
+msgstr ""
 
 msgid ""
 " — apply exact advertised refresh modes, scaling, rotation and arrangement; "
@@ -554,6 +587,13 @@ msgstr ""
 "konfigurácia U-Bootu zostane funkčná. Ak\n"
 "zvyčajne flashujete U-Boot samostatne, tento krok sa nemení."
 
+msgid ""
+" — empty it from Files, because deleted\n"
+"files still occupy the disk until you do — then remove applications you no "
+"longer\n"
+"use in "
+msgstr ""
+
 msgid " — how much is in use, cached, and swapped, including the "
 msgstr " — koľko sa používa, je vo cache a v odkladacom priestore, vrátane "
 
@@ -603,6 +643,11 @@ msgstr ""
 "ktorý spúšta len vaše vlastné programy. Zapnutie týchto mitigácií je práve "
 "to, čo namiesto toho chce spoločný server pre prihlasovanie alebo stroj, "
 "ktorý otvára priamo nedôveryhodné webové stránky."
+
+msgid ""
+" — or a comma-separated list of PCI\n"
+"addresses — on the kernel command line or in a file under "
+msgstr ""
 
 msgid ""
 " — or it will not appear in the\n"
@@ -709,6 +754,16 @@ msgstr ""
 " — samotný účet root ostáva uzamknutý. Prihlasovacia obrazovka používa "
 "rozloženie klávesnice zvolené počas "
 
+msgid ""
+" — the source order, the choices you\n"
+"made per application, how often to refresh (hourly by default), whether to "
+"treat the\n"
+"connection as metered, which then hides screenshots and asks before a large\n"
+"download, and the size above which a download is confirmed. That file is "
+"where those\n"
+"are changed."
+msgstr ""
+
 msgid " — traffic per interface."
 msgstr " — prenos po každom rozhraní."
 
@@ -745,17 +800,64 @@ msgstr ""
 " (4 GiB podľa výchoznej hodnoty) služba nastaví iba zram, s prioritou 100,\n"
 "a ponechá zswap "
 
+#, fuzzy
+msgid " (Amberol)"
+msgstr "Amberol"
+
+#, fuzzy
+msgid " (Celluloid)"
+msgstr "Celluloid"
+
 msgid " (default "
 msgstr " (výchozí "
 
 msgid " (eleven)"
 msgstr " (jedenásť)"
 
+#, fuzzy
+msgid " (File Roller)"
+msgstr "File Roller"
+
+msgid " (Firefox ESR)"
+msgstr ""
+
+#, fuzzy
+msgid " (Fragments)"
+msgstr "Fragments"
+
+#, fuzzy
+msgid " (GNOME Text Editor)"
+msgstr "Editor textu GNOME"
+
 msgid " (HardInfo2),\n"
 msgstr " (HardInfo2),\n"
 
+#, fuzzy
+msgid " (htop)"
+msgstr "htop"
+
+#, fuzzy
+msgid " (Hylki)"
+msgstr "Hylki"
+
+#, fuzzy
+msgid " (Loupe)"
+msgstr "Loupe"
+
+#, fuzzy
+msgid " (Mission Center)"
+msgstr "Mission Center"
+
 msgid " (or "
 msgstr " (alebo "
+
+#, fuzzy
+msgid " (Papers)"
+msgstr "GNOME Papers"
+
+#, fuzzy
+msgid " (Ptyxis)"
+msgstr "Ptyxis"
 
 msgid " (RDP) ships in the image too, but "
 msgstr " (RDP) lode sú tiež na obrázku, ale "
@@ -763,8 +865,20 @@ msgstr " (RDP) lode sú tiež na obrázku, ale "
 msgid " (released)"
 msgstr " (vydané)"
 
+#, fuzzy
+msgid " (Snapshot)"
+msgstr "Kamera (GNOME Snapshot)"
+
 msgid " (the application is\n"
 msgstr " (aplikáciou je\n"
+
+#, fuzzy
+msgid " (UFLinux Files)"
+msgstr "UFLinux Súbory"
+
+#, fuzzy
+msgid " (UFLinux Software)"
+msgstr "UFLinux Softvér"
 
 msgid " (verbose logging, splash off) and "
 msgstr " (podrobné logovanie, splash off) a "
@@ -793,6 +907,11 @@ msgid " 989,176 B, "
 msgstr " 989 176 B, "
 
 msgid ""
+" A new installation starts with Bluetooth\n"
+"switched off, so a machine in a café is not discoverable until you open\n"
+msgstr ""
+
+msgid ""
 " a release\n"
 "approval. The collector does not measure interactive frame latency, widget "
 "or D-Bus subscription\n"
@@ -807,6 +926,11 @@ msgstr ""
 
 msgid " accepts "
 msgstr " prijíma "
+
+msgid ""
+" accepts up to thirty\n"
+"seconds, and "
+msgstr ""
 
 msgid " account can run "
 msgstr " účet môže fungovať "
@@ -855,6 +979,12 @@ msgstr " po odstránení príčiny."
 msgid " after restoring the UFLinux Files search service."
 msgstr " Po obnovení služby vyhľadávania súborov UFLinux."
 
+msgid " again can finish an interrupted one.\n"
+msgstr ""
+
+msgid " again. The package manager picks up where it stopped."
+msgstr ""
+
 msgid ""
 " against a\n"
 "fake "
@@ -888,6 +1018,10 @@ msgstr ""
 msgid " also open Start. Use "
 msgstr " Otvorí sa aj Štart. Použitie "
 
+#, fuzzy
+msgid " also opens "
+msgstr " Otvorí sa aj Štart. Použitie "
+
 msgid ""
 " also starts or stops the listeners — that is\n"
 "what the Settings switch promises — while any other field is adopted without "
@@ -905,6 +1039,12 @@ msgid ""
 msgstr ""
 " vždy potrebujú root, pretože pohybujú oboma polovicami\n"
 "hlavného prepínača — výchoznej úrovne prevádzky a "
+
+msgid ""
+" always shows the current user,\n"
+"the desktop background and a password field. Network status is read-only "
+"while locked."
+msgstr ""
 
 msgid ""
 " An installed machine draws no menu at all: the firmware's own picture\n"
@@ -975,6 +1115,10 @@ msgstr ""
 msgid " and a fresh "
 msgstr " a čerstvý "
 
+#, fuzzy
+msgid " and a short video in "
+msgstr " a sú skompilované do "
+
 msgid ""
 " and accepts\n"
 "power-key press events only, with a bounded, debounced root hook. The hook "
@@ -1021,6 +1165,9 @@ msgstr ""
 "byť uvedené\n"
 "oddelene."
 
+msgid " and confirm."
+msgstr ""
+
 msgid ""
 " and drag a window to another\n"
 "desktop. The optional hot corner starts off and can be set to any corner "
@@ -1032,6 +1179,9 @@ msgstr ""
 
 msgid " and enables MTU probing, and it deliberately does\n"
 msgstr " a umožňuje skúšanie MTU a úmyselne robí\n"
+
+msgid " and enter your current password to set a new one."
+msgstr ""
 
 msgid " and find the result in\n"
 msgstr " a nájdi výsledok v\n"
@@ -1055,6 +1205,10 @@ msgstr ""
 "zabudnutím, plus obnova trasy\n"
 ", zachovanie nesúvisiacej trasy a odmietnutie nezlučiteľnosti servera a "
 "domény."
+
+#, fuzzy
+msgid " and in its\n"
+msgstr " a "
 
 msgid ""
 " and is published beside the\n"
@@ -1082,6 +1236,13 @@ msgid " and keep the computer powered on. If a download fails, choose\n"
 msgstr " a nechajte počítač zapnutý. Ak sa stiahnutie nezdarí, vyberte\n"
 
 msgid ""
+" and look at which of CPU, memory, disk or network is\n"
+"actually busy before changing anything. A machine that swaps constantly "
+"usually\n"
+"wants a different "
+msgstr ""
+
+msgid ""
 " and never receive release\n"
 "keys."
 msgstr ""
@@ -1103,6 +1264,15 @@ msgid ""
 msgstr ""
 " a žiadny rezidentný politický skript. Spúšťanie OpenRC\n"
 " a háky udev TLP uplatňujú zvolenú politiku."
+
+msgid ""
+" and nowhere else, and each architecture must carry\n"
+"exactly the kernel set that belongs to it. A release that fails that check "
+"is not\n"
+"published, which is why a half-updated mirror is not a state a machine "
+"normally\n"
+"sees."
+msgstr ""
 
 msgid ""
 " and pass both microcode images to the boot\n"
@@ -1142,6 +1312,24 @@ msgstr ""
 " a posunuté k bežiacemu brokerovi, takže ich aplikácia nezruší živé relácie. "
 "Zapnutie služby, jej spustenie a odpojenie relácie prebiehajú "
 
+#, fuzzy
+msgid " and read "
+msgstr " a "
+
+msgid ""
+" and reboot: OpenRC then\n"
+"starts services in order and stops at the one that fails, instead of hiding "
+"it\n"
+"behind three others. Put the line back when you are done."
+msgstr ""
+
+msgid " and reboot."
+msgstr ""
+
+#, fuzzy
+msgid " and regenerates the initramfs."
+msgstr ", a regeneruj profily BOLT."
+
 msgid ""
 " and remove the installation\n"
 "media before handing over the computer. The mounted-target CLI accepts "
@@ -1155,6 +1343,10 @@ msgid ""
 msgstr ""
 " a odstráňte inštalačné médium. Ďalšia\n"
 "osoba, ktorá spustí počítač, vytvorí účet správcu."
+
+msgid ""
+" and save to return to Dark Ivy. Unlock still uses the desktop background."
+msgstr ""
 
 msgid ""
 " and search for your language. The wizard changes\n"
@@ -1190,17 +1382,38 @@ msgstr ""
 "kompiláciu, nie\n"
 "bezpečnostná hranica pre nepriateľský zdroj."
 
-msgid " and sign in to a UFLinux account in ReGreet."
+msgid ""
+" and shows its\n"
+"path. To permanently delete their files, turn on "
+msgstr ""
+
+#, fuzzy
+msgid " and sign in to a UFLinux account."
 msgstr " a prihlásiť sa do UFLinux účtu v ReGreet."
+
+msgid ""
+" and sign in with your own\n"
+"account. Everything still works from there: the disk, the network, the\n"
+"package manager."
+msgstr ""
 
 msgid " and the board's "
 msgstr " a rada "
+
+msgid ""
+" and the compressed memory that sits in front of it\n"
+"belong to the system, not to you. Both are described in\n"
+msgstr ""
 
 msgid " and the profile writes them into the initramfs."
 msgstr " a profil ich zapíše do initramfs."
 
 msgid " and the project’s\n"
 msgstr " a projektový\n"
+
+#, fuzzy
+msgid " and then "
+msgstr " na "
 
 msgid ""
 " and then rerun the command without that flag.\n"
@@ -1222,6 +1435,9 @@ msgstr ""
 
 msgid " and turn on "
 msgstr " a zapnite "
+
+msgid " and turn the boot menu on, or run:"
+msgstr ""
 
 msgid " and upgrade transactions retain\n"
 msgstr " a transakcie aktualizácií zachovávajú\n"
@@ -1246,6 +1462,11 @@ msgstr ""
 
 msgid " and, on x86_64,\n"
 msgstr " a na x86_64,\n"
+
+msgid ""
+" appear in Start, in taskbar search and in Files'\n"
+"Applications page exactly like packaged ones."
+msgstr ""
 
 msgid " appears beside Network."
 msgstr " zobrazí sa vedľa Network."
@@ -1272,6 +1493,10 @@ msgstr ""
 msgid " are in the image, "
 msgstr " sú v obraze, "
 
+#, fuzzy
+msgid " are labelled "
+msgstr ", štítek "
+
 msgid ""
 " are on\n"
 "the same list, carried as Zstandard-compressed files. Without them the "
@@ -1280,6 +1505,42 @@ msgstr ""
 " sú na\n"
 "tom istom zozname, prenášané ako súbory stlačené Zstandardom. Bez nich môže "
 "jadro hlásiť\n"
+
+msgid ""
+" are read as if they were written\n"
+"in the same file, which is how "
+msgstr ""
+
+#, fuzzy
+msgid ""
+" are the ones to\n"
+"include. See "
+msgstr ""
+" v menu so tromi bodmi, aby\n"
+"sa zahrnuli do "
+
+msgid ""
+" are written by the\n"
+"session from your Settings. Edit "
+msgstr ""
+
+msgid ""
+" as a\n"
+"backup host, and each file is named after the release it belongs to. A "
+"release\n"
+"that has been retired redirects to its GitHub tag page, where the notes "
+"explain\n"
+"what replaced it. See "
+msgstr ""
+
+msgid ""
+" as a\n"
+"Flatpak and simply offered alongside the packaged ones. Both routes end at "
+"the same\n"
+"Start menu entry. This page is about the first, harder route, and about the "
+"metadata\n"
+"both need."
+msgstr ""
 
 msgid " as a separate process."
 msgstr " ako samostatný proces."
@@ -1298,6 +1559,11 @@ msgstr ""
 "paneli úloh a pri zobrazení v pôvodnej veľkosti ako\n"
 
 msgid ""
+" as two logical volumes in one thin pool, so this is where you\n"
+"can see and grow them. See "
+msgstr ""
+
+msgid ""
 " ask a running broker to open or close its listeners and therefore work\n"
 "without root; with no broker answering they fall back to "
 msgstr ""
@@ -1307,6 +1573,9 @@ msgstr ""
 
 msgid " ask for confirmation first, with "
 msgstr " najprv vyžadujú potvrdenie, s zvolenou "
+
+msgid " asks for the passphrase when it finds one. See\n"
+msgstr ""
 
 msgid ""
 " at\n"
@@ -1371,6 +1640,10 @@ msgstr ""
 " pretože žiadny obrázok UFLinux nevytvára partition\n"
 " swapu. Služba vytvorí súbor raz, označí ho "
 
+#, fuzzy
+msgid " becomes "
+msgstr " názvy "
+
 msgid " before checking it."
 msgstr " pred skontrolovaním toho."
 
@@ -1430,6 +1703,11 @@ msgstr ""
 msgid " but disables "
 msgstr " ale deaktivuje "
 
+msgid ""
+" button that updates packaged software.\n"
+"On the command line:"
+msgstr ""
+
 msgid " button."
 msgstr " tlačidlo."
 
@@ -1474,11 +1752,24 @@ msgstr ""
 "StatusNotifier z aplikácií v pozadí sa nachádzajú za jedným šikmým lomcom, "
 "takže nemôžu vytlačiť hodiny z úzkeho panela."
 
+msgid ""
+" can enable or\n"
+"disable a source without editing yours."
+msgstr ""
+
+msgid ""
+" can store a partition as an encrypted device, protected by a\n"
+"passphrase. The drive then appears in Files as "
+msgstr ""
+
 msgid " can undo the most recent supported file operation."
 msgstr " môže zrušiť najnovšiu podporovanú operáciu s súborom."
 
 msgid " cancels and "
 msgstr " zruší a "
+
+msgid " cannot read an index."
+msgstr ""
 
 msgid ""
 " carefully before confirming. The\n"
@@ -1491,6 +1782,13 @@ msgstr ""
 
 msgid " certify wireless association."
 msgstr " Certifikovať bezdrôtové pridruženie."
+
+msgid ""
+" Check the clock. A clock that is far out makes\n"
+"every certificate look invalid, and a network that has just come up can be "
+"slow to\n"
+"reach a time server. "
+msgstr ""
 
 msgid ""
 " checks for\n"
@@ -1529,12 +1827,27 @@ msgid " clock synchronizer — no "
 msgstr " synchronizátor hodín — nie "
 
 msgid ""
+" Close it and open it again; a\n"
+"window's last size and position are remembered per application."
+msgstr ""
+
+msgid ""
 " closes the session and returns to the login screen, where you can sign in "
 "again or\n"
 "choose another account."
 msgstr ""
 " ukončí reláciu a vráti vás na prihlasovaciu obrazovku, kde sa môžete znova "
 "prihlásiť alebo zvoliť iný účet."
+
+msgid ""
+" collects the hardware inventory, kernel, driver and sensor\n"
+"readings into one file you can attach to a report: press "
+msgstr ""
+
+msgid ""
+" collects the same kind of detail as a\n"
+"file you can attach: "
+msgstr ""
 
 msgid ""
 " colour scheme, and the\n"
@@ -1578,6 +1891,11 @@ msgstr ""
 
 msgid " configuration. See\n"
 msgstr " konfigurácia. Pozri\n"
+
+msgid ""
+" confirms — the\n"
+"elevator on a solid-state drive is whatever the kernel chose."
+msgstr ""
 
 msgid ""
 " connection the lock screen\n"
@@ -1629,11 +1947,34 @@ msgid " covering Pi 3, 4 and 5"
 msgstr " pokrytím Pi 3, 4 a 5"
 
 msgid ""
+" covers a machine that does not\n"
+"reach the desktop at all."
+msgstr ""
+
+msgid ""
 " covers all three installer entry points. You can\n"
 "also use a preinstalled "
 msgstr ""
 " pokrýva všetky tri vstupné body inštalátora. Môžete\n"
 "tiež použiť predinštalovaný "
+
+msgid ""
+" covers everything that is not a file: partitions, formats, health\n"
+"checks and whole-drive images. "
+msgstr ""
+
+msgid ""
+" covers the everyday half of the same\n"
+"subject — mounting a stick, ejecting a card and seeing how much room is left."
+msgstr ""
+
+msgid " covers the pipeline, and\n"
+msgstr ""
+
+msgid ""
+" covers what the server then\n"
+"serves."
+msgstr ""
 
 msgid ""
 " creates the standard folders at login\n"
@@ -1677,6 +2018,13 @@ msgid " device tree."
 msgstr " strom zariadenia."
 
 msgid ""
+" directory — so two flavours can be installed\n"
+"side by side and you can point the bootloader at either while keeping the "
+"entry that\n"
+"works."
+msgstr ""
+
+msgid ""
 " disables animations when the renderer is software\n"
 "or unknown. Choose "
 msgstr ""
@@ -1684,6 +2032,16 @@ msgstr ""
 
 msgid " disables H.264 entirely. The frame rate is capped by "
 msgstr " úplne deaktivuje H.264. Rýchlosť snímkovania je obmedzená na "
+
+#, fuzzy
+msgid ""
+" documents the graphical path and what the\n"
+"installer writes."
+msgstr " v grafickom alebo textovom inštalátore.\n"
+
+#, fuzzy
+msgid " does the same thing from "
+msgstr " robí to isté:"
 
 msgid " does the same:"
 msgstr " robí to isté:"
@@ -1749,6 +2107,23 @@ msgid " encoder, which needs the optional\n"
 msgstr " kódovač, ktorý potrebuje voliteľný\n"
 
 msgid ""
+" ending, and it is your decision whether to\n"
+"look at it:"
+msgstr ""
+
+msgid " entry"
+msgstr ""
+
+msgid ""
+" entry and an AppStream component are installed, with a licence and a\n"
+"homepage that match the recipe."
+msgstr ""
+
+#, fuzzy
+msgid " entry beside it"
+msgstr " zobrazí sa vedľa Network."
+
+msgid ""
 " environment of all four projects. Compilation uses temporary keys. Back up "
 "the private key separately and keep it out of source control and off the "
 "nginx server."
@@ -1771,6 +2146,9 @@ msgid ""
 msgstr ""
 " udalosť. Vždy je otvorená len jedna podnosová ponuka\n"
 " a vyskakovacia ponuka zostáva otvorená, kým je otvorená jedna z jej ponúk."
+
+msgid " explains the rest of that screen."
+msgstr ""
 
 msgid ""
 " extracts\n"
@@ -1804,8 +2182,19 @@ msgstr ""
 msgid " feature verifies native renderer takeover; and\n"
 msgstr " funkcia overuje prevzatie natívneho renderera; a\n"
 
+msgid " file and read what it says"
+msgstr ""
+
+msgid ""
+" file to a USB stick, which is\n"
+"how you make installation media."
+msgstr ""
+
 msgid " file:"
 msgstr " súbor:"
+
+msgid " file. Leaving them alone is safe: the system keeps using your copy."
+msgstr ""
 
 msgid ""
 " files and matching GSettings schema defaults.\n"
@@ -1831,6 +2220,9 @@ msgstr ""
 "zabudovaný\n"
 "do jadra, nemá "
 
+msgid " files: choosing "
+msgstr ""
+
 msgid ""
 " filters. Use Up and Down to\n"
 "select a result and see its details, then press Enter to open it. On narrow\n"
@@ -1850,6 +2242,17 @@ msgstr ""
 " vlajka. Na\n"
 "Ubuntu runneroch:"
 
+msgid ""
+" FlatPark publishes a\n"
+"short list of its applications rather than the full metadata Flathub does, "
+"so\n"
+"Store can show what an application is called and where it came from, but not "
+"a\n"
+"gallery. Opening the application's own homepage from its page usually "
+"answers the\n"
+"question."
+msgstr ""
+
 msgid " flavour"
 msgstr " chuť"
 
@@ -1862,6 +2265,10 @@ msgid ""
 msgstr ""
 " varianta (najnovšie vydanie 7.4, vrátane kandidáta na vydanie, plus súbor "
 "záplat pre RV2)"
+
+#, fuzzy
+msgid " flavour adds a "
+msgstr " chuť"
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
@@ -1886,11 +2293,37 @@ msgid ""
 msgstr " obraz jadra chuti a initramfs z týchto dvoch ciest. Spolu s "
 
 msgid ""
+" folder holds blank documents — text, Markdown, web page, CSV\n"
+"table, JSON, shell script and the three OpenDocument formats — in your own "
+"language.\n"
+"That is what Files offers when you right-click an empty folder and choose a "
+"new\n"
+"document, so the first thing you create is already a file you can open."
+msgstr ""
+
+msgid ""
+" folder, which\n"
+"already holds a few sample tracks so the player has something to show. The\n"
+"samples are yours to delete."
+msgstr ""
+
+msgid ""
+" folders, and Files offers them in its sidebar from the\n"
+"first login. Three of them already hold something: a picture in "
+msgstr ""
+
+msgid ""
 " for\n"
 "live CPU, memory, or process activity, and\n"
 msgstr ""
 " pre\n"
 "živú činnosť CPU, pamäte alebo procesu a\n"
+
+#, fuzzy
+msgid ""
+" for\n"
+"the file manager, "
+msgstr "Správca súborov"
 
 msgid ""
 " for\n"
@@ -1951,6 +2384,9 @@ msgstr " pre kompatibilitu obrázkov."
 msgid " for images and archives"
 msgstr " pre obrázky a archívy"
 
+msgid " for machine policy,\n"
+msgstr ""
+
 msgid ""
 " for measured\n"
 "numbers."
@@ -1993,6 +2429,15 @@ msgstr " na PowerPC ak sa režim vyberá výslovne. Opakovať "
 msgid " for screenshots and "
 msgstr " na snímky obrazovky a "
 
+#, fuzzy
+msgid ""
+" for sign-in and locking, starting the UFLinux desktop\n"
+"directly with no session selector;"
+msgstr ""
+"ReGreet ako uvítací program, s použitím tmavého motívu adw-gtk3, spúšťanie "
+"UFLinux plochy\n"
+" priamo bez výberu relácie;"
+
 msgid ""
 " for SMB, NFS, SFTP, WebDAV\n"
 "or FTP. Manual SMB and NFS mounts ask for your local account password.\n"
@@ -2022,8 +2467,20 @@ msgstr ""
 " pre samotnú\n"
 "distribúciu. Pozri "
 
+#, fuzzy
+msgid ""
+" for the animation\n"
+"itself."
+msgstr ""
+" pre samotnú\n"
+"distribúciu. Pozri "
+
 msgid " for the architecture — "
 msgstr " pre architektúru — "
+
+#, fuzzy
+msgid " for the compositor defaults and\n"
+msgstr " pre podrobnosti o pripojení a\n"
 
 msgid " for the configured coverage."
 msgstr " pre konfigurovanú pokrytie."
@@ -2047,6 +2504,21 @@ msgstr " pre konfiguráciu repozitára."
 
 msgid " for the stages and work-directory rules, and\n"
 msgstr " pre pravidlá pre etapy a pracovný adresár, a\n"
+
+msgid ""
+" for the Store, and so on. Each script\n"
+"knows what its upstream publishes and how to recognise a real release, "
+"rewrites the\n"
+"version and the checksums it owns, and leaves everything else alone. Run one "
+"with\n"
+msgstr ""
+
+msgid ""
+" for the theme. Copy a file to your own\n"
+"configuration rather than editing the packaged one, or the next update will "
+"leave\n"
+"it behind as an "
+msgstr ""
 
 msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
@@ -2073,11 +2545,18 @@ msgstr ""
 "testy musia znova prejsť — neúspešné ciele nie sú označené ako voliteľné, "
 "aby mohlo dôjsť k vydaniu."
 
+#, fuzzy
+msgid " for what an update does."
+msgstr " pre podrobnosti o backende a hardvéri."
+
 msgid " for x86_64 legacy BIOS or\n"
 msgstr " pre x86_64 dedičstvo BIOS alebo\n"
 
 msgid " freeze those repositories."
 msgstr " zamrznite tieto repozitáre."
+
+msgid " from "
+msgstr " z "
 
 msgid ""
 " from an\n"
@@ -2085,6 +2564,11 @@ msgid ""
 msgstr ""
 " z\n"
 "interaktívnej živej konzoly."
+
+msgid ""
+" from Flathub or FlatPark install alongside\n"
+"packaged software. A downloaded "
+msgstr ""
 
 msgid ""
 " from Start. The overview lists the processor,\n"
@@ -2106,6 +2590,13 @@ msgid ""
 " from the Start menu to\n"
 "see what your machine is doing right now. Where "
 msgstr " z ponuky Štart a uvidíte, čo váš počítač práve robí. Zatiaľ čo "
+
+msgid ""
+" from the Start menu. Pick a drive on the left and Disks shows its\n"
+"partitions, its size and what is stored in them. The menu over a drive and "
+"the\n"
+"menu over a partition between them offer:"
+msgstr ""
 
 msgid " from the taskbar or press "
 msgstr " z panela úloh alebo stlačte "
@@ -2150,6 +2641,15 @@ msgstr ""
 "sa riadi témou vašich ikon."
 
 msgid ""
+" gives the key fingerprint, the\n"
+"layout of the repository and the host the installation images are served "
+"from."
+msgstr ""
+
+msgid " goes to the end. Boot "
+msgstr ""
+
+msgid ""
 " GPT disk images for specific\n"
 "machines and boards. A device image is written straight to the disk, SD card "
 "or eMMC, boots\n"
@@ -2165,14 +2665,35 @@ msgstr ""
 "Každý obraz sa pri prvom spustení rozšíri tak, aby vyplnil\n"
 "nosný médiu. Neexistuje žiadny squashfs modloop, žiadny "
 
+msgid ""
+" group during installation, which\n"
+"is what makes you an administrator."
+msgstr ""
+
 msgid " GRUB is installed as "
 msgstr " GRUB je inštalovaný ako "
 
 msgid " GRUB's "
 msgstr " GRUB-ov "
 
+msgid ""
+" handles everything that is not a file: partitions, formats, swap,\n"
+"SMART health, and writing or mounting a saved image of a whole drive. It "
+"talks to\n"
+"the same "
+msgstr ""
+
 msgid " hands the screen to the\n"
 msgstr " odovzdá obrazovku\n"
+
+#, fuzzy
+msgid " has an "
+msgstr " zruší a "
+
+msgid ""
+" has not been migrated, and the migration removes\n"
+"them."
+msgstr ""
 
 msgid ""
 " has Output and Input tabs. Select a device name to change the default.\n"
@@ -2192,6 +2713,10 @@ msgid ""
 msgstr ""
 " má samostatné testy inštalácie a reštartu, ktoré blokujú\n"
 "publikáciu."
+
+#, fuzzy
+msgid " helper beside it"
+msgstr " zobrazí sa vedľa Network."
 
 msgid ""
 " holds the APKBUILD and the\n"
@@ -2223,6 +2748,22 @@ msgstr ""
 
 msgid " identifying device, method and observation. Then run:"
 msgstr " identifikačné zariadenie, metóda a pozorovanie. Potom spustiť:"
+
+msgid " If the machine hangs during boot, set\n"
+msgstr ""
+
+msgid " If the trouble began with an update,\n"
+msgstr ""
+
+msgid ""
+" if the upstream name is not what a person would\n"
+"call it."
+msgstr ""
+
+msgid ""
+" if you want to set something the\n"
+"panels do not offer: the session adds its own layers "
+msgstr ""
 
 msgid " image"
 msgstr " obrázok"
@@ -2315,11 +2856,26 @@ msgstr " v\n"
 
 msgid ""
 " in\n"
+"its menu often finds the thing on the first try. Beyond that, "
+msgstr ""
+
+msgid ""
+" in\n"
 "Start. Select "
 msgstr " v ponuke Štart. Vyberte "
 
 msgid " in "
 msgstr " v "
+
+msgid ""
+" in a terminal gives the same numbers for the whole machine. To make room,\n"
+"start with "
+msgstr ""
+
+msgid ""
+" in its menu before\n"
+"you unplug it. Mounting your own removable media needs no password."
+msgstr ""
 
 msgid ""
 " in one LVM thin pool.\n"
@@ -2376,6 +2932,10 @@ msgstr " v Nastaveniach → Napájanie: vyberte "
 
 msgid " in Settings and run "
 msgstr " v Nastaveniach a spustite "
+
+#, fuzzy
+msgid " in that application.\n"
+msgstr " (aplikáciou je\n"
 
 msgid ""
 " in that file when\n"
@@ -2438,6 +2998,9 @@ msgstr ""
 
 msgid " in the MBR, "
 msgstr " v MBR, "
+
+msgid " in the menu and search again."
+msgstr ""
 
 msgid ""
 " in the Nura\n"
@@ -2510,11 +3073,29 @@ msgstr ""
 "overuje skutočné prechody TLP\n"
 " a fyzické tlačidlá – správanie „Nedokonať nič“ a „Vypnúť“."
 
+msgid " inside "
+msgstr ""
+
 msgid " installed, turn on "
 msgstr " nainštalované, zapnite "
 
+msgid ""
+" installs into your own folder with no authentication at all, and hides\n"
+"those applications from other accounts. See\n"
+msgstr ""
+
 msgid " installs three configuration drop-ins."
 msgstr " inštaluje tri konfiguračné drop-iny."
+
+msgid " instead to watch the same messages during startup."
+msgstr ""
+
+msgid ""
+" instead: a self-contained bundle that carries its own\n"
+"libraries, so the same file runs on any Linux desktop. Two Flatpak "
+"catalogues are\n"
+"configured before you log in for the first time, and "
+msgstr ""
 
 msgid " into "
 msgstr " do "
@@ -2563,6 +3144,11 @@ msgstr ""
 "architektúru, prečítajte si, čo balík je, a choďte priamo na "
 
 msgid ""
+" is also where you\n"
+"turn the CPU vulnerability workarounds back on; see\n"
+msgstr ""
+
+msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
 "exits after its last window closes — no shell processes poll for status."
 msgstr ""
@@ -2581,6 +3167,24 @@ msgstr ""
 "publikované iba pre túto architektúru; matrica, krok zlúčenia a repozitár ho "
 "všade inde\n"
 "prehliadnu."
+
+msgid " is cheap."
+msgstr ""
+
+msgid ""
+" is configured before you first start\n"
+"it: HTTPS-Only mode, tracking protection with cryptomining and "
+"fingerprinting\n"
+"blocked, uBlock Origin installed, telemetry and studies off, no sponsored "
+"content\n"
+"on the home page, no account or sync asked for at startup, and no third-"
+"party\n"
+"DNS override — the browser uses the network the machine uses."
+msgstr ""
+
+#, fuzzy
+msgid " is described in "
+msgstr " je umiestnené v\n"
 
 msgid " is dropped."
 msgstr " sa vynecháva."
@@ -2601,6 +3205,10 @@ msgid ""
 msgstr ""
 " je potrebný len počas kompilácie. Spinner má 24 snímok\n"
 "v kroku 15 stupňov, animovaný tým "
+
+#, fuzzy
+msgid " is not used here — "
+msgstr " inde — "
 
 msgid ""
 " is on by\n"
@@ -2631,11 +3239,33 @@ msgid " is set in\n"
 msgstr " je umiestnené v\n"
 
 msgid ""
+" is the installer without the window — the same engine the\n"
+"graphical installer drives, and the one to use for a machine you will not "
+"sit at."
+msgstr ""
+
+msgid ""
 " is the normal way in:\n"
 "it turns the service on and off, and every change it makes goes through the\n"
 msgstr ""
 " je normálny spôsob vstupu:\n"
 "zapína a vypína službu a každá zmena, ktorú vykoná, prechádza cez\n"
+
+#, fuzzy
+msgid ""
+" is the normal way in. It offers the signed UFLinux\n"
+"repository, Alpine's "
+msgstr ""
+"úplný zoznam repozitárov aktualizácií stability — podpísaný repozitár "
+"UFLinux, zodpovedajúci\n"
+"Alpine "
+
+msgid ""
+" is the normal way to install software on UFLinux, and most\n"
+"programs it offers come from the UFLinux package repository. Some "
+"applications are\n"
+"published as "
+msgstr ""
 
 msgid " is the online storefront for the same catalogue\n"
 msgstr " je internetový obchod s rovnakým katalógom, ktorý\n"
@@ -2648,6 +3278,14 @@ msgstr ""
 ". Niekoľko bežných hodnôt možno tiež nastaviť v syntaxi shellu v "
 
 msgid ""
+" is the UFLinux way to reach a text\n"
+"session. See "
+msgstr ""
+
+msgid " is the user-facing half of this."
+msgstr ""
+
+msgid ""
 " is what bounds the RAM zram actually consumes: once it is reached, further "
 "writes\n"
 "fail instead of pushing the system deeper into memory pressure. "
@@ -2655,6 +3293,17 @@ msgstr ""
 " je to, čo obmedzuje, koľko RAM zram v skutočnosti spotrebúva: keď sa tohoto "
 "limitu dosiahne, ďalšie zápisy\n"
 "zlyhajú namiesto toho, aby systém viac zatlačili do pamäťového tlaku. "
+
+msgid ""
+" is what skips\n"
+"them. See "
+msgstr ""
+
+#, fuzzy
+msgid " is where that is recorded."
+msgstr ""
+"\n"
+"uvádza, kde sa uchováva všetko ostatné."
 
 msgid ""
 " ISO, tested in QEMU with legacy BIOS and UEFI.\n"
@@ -2763,14 +3412,31 @@ msgstr ""
 "prehliadača voči\n"
 "zámku kompilácie a inštalujú ich pod rovnakými menami ako "
 
+msgid ""
+" lists which\n"
+"file holds which setting, so you can put back the parts you want."
+msgstr ""
+
 msgid " load the required modules first."
 msgstr " Najskôr naložte požadované moduly."
 
 msgid " loads "
 msgstr " naloží "
 
+msgid ""
+" locks the screen. Inside a remote session it tells you the screen\n"
+"is not locked instead of locking you out, because that session ends when you "
+"log\n"
+"out of it."
+msgstr ""
+
 msgid " mail"
 msgstr " na elektronickú poštu"
+
+msgid ""
+" makes for you. Two things the driver needs are worth\n"
+"knowing when a machine has the package but no picture: "
+msgstr ""
 
 msgid ""
 " may control\n"
@@ -2788,6 +3454,14 @@ msgstr ""
 
 msgid " media player and "
 msgstr " prehrávač médií a "
+
+msgid " Messages go to "
+msgstr ""
+
+msgid ""
+" mixes\n"
+"their applications into the same list as packaged ones."
+msgstr ""
 
 msgid ""
 " mkinitfs collects firmware by\n"
@@ -2837,6 +3511,11 @@ msgstr ""
 
 msgid " module with "
 msgstr " modul s "
+
+msgid ""
+" Move your desktop\n"
+"configuration away and log in again; the session writes a fresh copy:"
+msgstr ""
 
 msgid " moves focus between panes."
 msgstr " presúva fokus medzi panelmi."
@@ -2892,6 +3571,16 @@ msgstr ""
 "fungovať v akomkoľvek klientovi, na ktorý prejdete."
 
 msgid ""
+" offers two choices: who Flatpak applications are installed\n"
+"for, and whether the store checks for updates in the background when you log "
+"in and\n"
+"come online. The rest of its behaviour is recorded in\n"
+msgstr ""
+
+msgid " on "
+msgstr " na "
+
+msgid ""
 " on 17 November 2026. It appears on the\n"
 "taskbar Start button and as the "
 msgstr ""
@@ -2915,6 +3604,11 @@ msgid " on all four targets"
 msgstr " na všetkých štyroch cieľoch"
 
 msgid ""
+" On an NVIDIA machine, start the entry\n"
+"labelled "
+msgstr ""
+
+msgid ""
 " on every architecture and target, including the live image\n"
 "and device images. The reasoning is that this is a single-user desktop, and "
 "speculative-execution\n"
@@ -2935,6 +3629,15 @@ msgstr ""
 
 msgid " on it rather than trusting the shipped "
 msgstr " na ňom namiesto toho, aby sa dôverovalo dodanému "
+
+#, fuzzy
+msgid " on its own "
+msgstr " otvorí na "
+
+msgid ""
+" on one of those decompresses while it writes, so a downloaded image does\n"
+"not have to be unpacked first."
+msgstr ""
 
 msgid ""
 " on release tags. Release builds use Cargo's default\n"
@@ -3011,6 +3714,13 @@ msgstr ""
 "osobu. Vyberte cieľový disk, skontrolujte zmeny na disku a potvrďte "
 "inštaláciu. Vyberte "
 
+msgid ""
+" on the kernel command line overrides it for\n"
+"one boot. And the queue discipline on a rotating disk is BFQ with low "
+"latency and\n"
+"128 KiB read-ahead, which "
+msgstr ""
+
 msgid " on the live desktop or choose "
 msgstr " na živom ploche alebo vyberte "
 
@@ -3084,12 +3794,23 @@ msgstr ""
 " otvorí shell ako váš nový používateľ. Následné prihlasovania vyžadujú heslo."
 
 msgid ""
+" opens an image file as a folder, so you can look inside\n"
+"it without writing anything."
+msgstr ""
+
+msgid " opens an RDP listener, and it is "
+msgstr ""
+
+msgid ""
 " opens first on live ISO\n"
 "boots. Choose "
 msgstr " Otvorí sa ako prvé na live ISO bootoch. "
 
 msgid " opens hidden and enterprise Wi-Fi setup."
 msgstr " otvorí skryté a podnikové Wi-Fi nastavenie."
+
+msgid " opens in the Store for review."
+msgstr ""
 
 msgid " opens on "
 msgstr " otvorí na "
@@ -3124,8 +3845,24 @@ msgstr ""
 msgid " opens the selection. "
 msgstr " otvorí výber. "
 
+msgid " opens the Settings window, and is useful from a launcher:"
+msgstr ""
+
+msgid ""
+" opens the Start menu from a script, which is how a\n"
+"keybinding outside the compositor can reach it."
+msgstr ""
+
+#, fuzzy
+msgid " opens them and "
+msgstr " otvorí na "
+
 msgid " opens when you first start a new "
 msgstr " otvorí sa, keď prvýkrát spustíte nový "
+
+#, fuzzy
+msgid " opens your "
+msgstr " otvorí na "
 
 msgid " opens your first session. Use your new password on later boots."
 msgstr ""
@@ -3144,9 +3881,6 @@ msgstr ""
 
 msgid " option in\n"
 msgstr " voľba v\n"
-
-msgid " option. Pila uses the "
-msgstr " možnosť. Pila používa "
 
 msgid " or\n"
 msgstr " alebo\n"
@@ -3179,9 +3913,10 @@ msgstr " alebo v "
 msgid " or inspect published APKs in the "
 msgstr " alebo skontrolovať publikované APK v "
 
+#, fuzzy
 msgid ""
 " or log out\n"
-"to end the desktop. The next launch opens ReGreet for account selection."
+"to end the desktop. The next launch asks you to sign in again."
 msgstr ""
 " alebo sa odhlási\n"
 "na ukončenie plochy. Pri ďalšom spustení sa otvorí ReGreet na výber účtu."
@@ -3313,11 +4048,11 @@ msgstr " balík sa vždy inštaluje."
 msgid " package is what an installed system gets, and it pulls in:"
 msgstr " balík je to, čo dostane inštalovaný systém, a stiahne:"
 
+#, fuzzy
 msgid ""
 " package so that selecting the variant\n"
 "also pulls the scheme it extends. GTK and GSettings pick it up from the drop-"
-"ins below,\n"
-"ReGreet from its "
+"ins below. Pila uses the "
 msgstr ""
 " balík tak, aby výber variantu\n"
 "zároveň priviedol aj schému, ktorú rozširuje. GTK a GSettings ho preberajú z "
@@ -3341,6 +4076,15 @@ msgid ""
 msgstr ""
 " verzia balíka a výchozna verzia distribúcie. Zvýšiť\n"
 "ovplyvnené originály "
+
+#, fuzzy
+msgid " package, "
+msgstr " balík. "
+
+msgid ""
+" package, and every index is signed\n"
+"with it. Older UFLinux keys are retired: a system that still carries\n"
+msgstr ""
 
 msgid ""
 " package, and falls back to software OpenH264 and then RemoteFX. The web\n"
@@ -3425,11 +4169,24 @@ msgstr ""
 "okien a prepínanie pracovných plôch majú svoje skratky. Samotné Nastavenia "
 "sa dajú hľadať pomocou "
 
+#, fuzzy
+msgid " page, and\n"
+msgstr ", a\n"
+
+msgid ""
+" page, where each drive reports what it holds and how much of it is\n"
+"free. Click a drive to open it; use "
+msgstr ""
+
 msgid " page."
 msgstr " stránka."
 
 msgid " panel to find more controls."
 msgstr " panel na nájdenie ďalších ovládacích prvkov."
+
+#, fuzzy
+msgid " password rather than a separate one."
+msgstr " ako samostatný proces."
 
 msgid " password:"
 msgstr " heslo:"
@@ -3462,11 +4219,11 @@ msgstr ""
 "stiahol, skôr než\n"
 "niečo nainštaluje."
 
+#, fuzzy
 msgid ""
 " pins minirootfs hashes, commit archive hashes for the vendored\n"
-"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the\n"
-"Pila and ReGreet), feature choices, and the default source epoch. Downloaded "
-"files are\n"
+"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and\n"
+"Pila), feature choices, and the default source epoch. Downloaded files are\n"
 "re-checked on every reuse."
 msgstr ""
 " pinuje hashy minirootfs, commituje hashy archívu pre vendored\n"
@@ -3531,12 +4288,28 @@ msgstr ""
 msgid " prefers the out-of-process "
 msgstr " uprednostňuje mimo-procesový "
 
+msgid ""
+" prefix. Those are the ones this page lists:\n"
+"they are the command-line face of things you can also do in\n"
+msgstr ""
+
 msgid " prepares a computer for someone else to set up on first boot."
 msgstr ""
 " pripravuje počítač na to, aby ho niekto iný nastavil pri prvom spustení."
 
 msgid " printers and\n"
 msgstr " tlačiarne a\n"
+
+#, fuzzy
+msgid " Printing is off until you turn it on:\n"
+msgstr ""
+", takže nič nepočúva na žiadnom porte, kým to\n"
+"nezapneš — pozri "
+
+msgid ""
+" prints the graphics path the compositor settled on. It\n"
+"is the first line to include in a graphics bug report."
+msgstr ""
 
 msgid " process"
 msgstr " proces"
@@ -3559,6 +4332,14 @@ msgstr ""
 "sa zobrazí okamžite a GTK a kompozitor kreslia buferové oblasti len vtedy, "
 "keď je okno\n"
 "mapované."
+
+msgid ""
+" project of the UFLinux feed, next\n"
+"to the system packages and under the same signing key. Publication checks "
+"that every\n"
+"application the release is supposed to ship is actually present for every\n"
+"architecture, so a release either has an application or does not exist.\n"
+msgstr ""
 
 msgid " prompts"
 msgstr " podnety"
@@ -3597,11 +4378,23 @@ msgstr ""
 "."
 
 msgid ""
+" Re-enter the key with the keyboard layout you think\n"
+"you are using: a wrong layout turns a right key into a wrong one. "
+"Enterprise\n"
+"networks need the identity and method the network expects, in\n"
+msgstr ""
+
+msgid ""
 " reads its request from standard\n"
 "input; "
 msgstr ""
 " číta svoju žiadosť zo štandardného\n"
 "vstupu; "
+
+msgid ""
+" recipe plus any downstream patches.\n"
+"A recipe names:"
+msgstr ""
 
 msgid ""
 " records\n"
@@ -3625,6 +4418,10 @@ msgid ""
 msgstr ""
 " obnovuje tento výhľad pri prihlásení, takže skener\n"
 "pripojený neskôr sa zobrazí bez reštartu."
+
+#, fuzzy
+msgid " reinstalls the files of one package."
+msgstr ". Nechať miesto pre inštalované súbory a cache balíka."
 
 msgid " release references"
 msgstr " uvoľniť odkazy"
@@ -3662,6 +4459,11 @@ msgstr ""
 "byť po prihlásení znova otvorené z siete."
 
 msgid ""
+" Rename your desktop configuration and log in\n"
+"again; the session writes a fresh copy:"
+msgstr ""
+
+msgid ""
 " renders the\n"
 "simplified website SVG into the fallback image at its native 220 × 220 size, "
 "keeping the white\n"
@@ -3687,6 +4489,17 @@ msgstr ""
 "súčasne v oboch\n"
 "repositóriách. Nura nie je nikdy uvedená v "
 
+msgid ""
+" report. If the problem is in\n"
+"a log, the lines around the failure from "
+msgstr ""
+
+msgid ""
+" reports that it cannot\n"
+"read an index is a system that has not been given the current package tools. "
+"The\n"
+msgstr ""
+
 msgid " repositories (see "
 msgstr " Úložiská (pozri "
 
@@ -3696,6 +4509,9 @@ msgid ""
 msgstr ""
 " repozitáre zostávajú\n"
 "aktívne, takže bežné balíky Alpine fungujú ako zvyčajne."
+
+msgid " repository, one directory per package under\n"
+msgstr ""
 
 msgid " requests and "
 msgstr " požiadavky a "
@@ -3725,6 +4541,10 @@ msgstr ""
 " Pravidlo vyberá BFQ s nízkou latenci, ak je k dispozícii, a\n"
 "128 KiB predčítania na rotujúcich diskoch. SSD si zachovávajú svoj výchozny "
 "plánovač."
+
+#, fuzzy
+msgid " run the benchmarks first; "
+msgstr "Najprv spustite kontroly repozitára:"
 
 msgid ""
 " runlevel after\n"
@@ -3756,11 +4576,42 @@ msgstr " beží v "
 msgid " runs on version tags and on manual runs with both "
 msgstr " beží na verziónych tagoch a na manuálnych spusteniach s oboma "
 
+#, fuzzy
+msgid " runs the first form with the chooser; "
+msgstr " na živom ploche alebo vyberte "
+
+msgid ""
+" say what the\n"
+"network stack can see. See "
+msgstr ""
+
+msgid ""
+" says the repository publishes the current index format. Alpine's own\n"
+"repositories are listed next to it, under their own trust root, so a package "
+"from\n"
+"Alpine is verified by Alpine's key and a package from UFLinux by UFLinux's:"
+msgstr ""
+
+msgid ""
+" says whether the backend is\n"
+"installed and what it can do."
+msgstr ""
+
+msgid ""
+" says which\n"
+"file holds what."
+msgstr ""
+
 msgid " scanners."
 msgstr " skenermi."
 
 msgid " scans for 30 seconds. Select "
 msgstr " skenuje po dobu 30 sekúnd. Vyberte "
+
+msgid ""
+" Screen capture needs the recorder\n"
+"package for video. "
+msgstr ""
 
 msgid " secret. Configure\n"
 msgstr " tajné. Nastavi\n"
@@ -3821,6 +4672,11 @@ msgstr " sériová konzola."
 
 msgid " serves a login page and the wasm client on port "
 msgstr " poskytuje stránku na prihlasovanie a klienta wasm na porte "
+
+msgid ""
+" service that Files uses for automounting, so a drive you\n"
+"format there shows up straight away. See\n"
+msgstr ""
 
 msgid ""
 " session — its own compositor, session bus and autostart —\n"
@@ -3899,6 +4755,31 @@ msgstr ""
 "stupnice\n"
 "vyberú Vyvážený a tachometer vyberie Výkon."
 
+msgid " shows free space on every drive in its "
+msgstr ""
+
+#, fuzzy
+msgid " shows the setting, and\n"
+msgstr " otvorí výber. "
+
+#, fuzzy
+msgid " shows what is installed."
+msgstr " balík sa vždy inštaluje."
+
+#, fuzzy
+msgid " shows what the session can see."
+msgstr " — z čoho sa sesia skladá."
+
+msgid ""
+" shows which accounts are administrators and which are\n"
+"standard. A standard account can do everything except change the system."
+msgstr ""
+
+msgid ""
+" shows which time server the machine\n"
+"uses."
+msgstr ""
+
 msgid ""
 " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\n"
 "are available. The switch in the Wi-Fi tab controls that radio. "
@@ -3921,6 +4802,9 @@ msgstr ""
 " sidecar.\n"
 "Stiahni aktíva uvedené v "
 
+msgid " skips the startup animation on one boot, and\n"
+msgstr ""
+
 msgid ""
 " slider steps from 50%\n"
 "to 400% in increments of 25 percentage points and includes the display's\n"
@@ -3938,11 +4822,24 @@ msgstr ""
 " takže tá istá disk sa spúšťa na stroji bez premenného boot a\n"
 "záznam pre "
 
+msgid ""
+" Some machines have a hardware switch or a function key that\n"
+"turns the radio off in the firmware; the panel says so, and no software "
+"setting\n"
+"overrides it. Otherwise "
+msgstr ""
+
 msgid " stack for printing and scanning"
 msgstr " stoh na tlač a skenovanie"
 
 msgid " starts\n"
 msgstr " začína\n"
+
+#, fuzzy
+msgid ""
+" starts a\n"
+"recording. See "
+msgstr "Začať nahrávanie okamžite"
 
 msgid ""
 " starts a screen recording directly when Screen is the mode selected here.\n"
@@ -3963,6 +4860,9 @@ msgstr ""
 " začína inštaláciu bez načítania plochy. Vyberte\n"
 "si svoje regionálne formáty, otestujte klávesnicu a vyberte časovú zónu."
 
+msgid " starts the service and then shows what it found. See\n"
+msgstr ""
+
 msgid " step uses the same controls as "
 msgstr " krok používa rovnaké ovládacie prvky ako "
 
@@ -3977,6 +4877,11 @@ msgid ""
 msgstr ""
 " stále vyberá firmvér pre ovládače initramfs\n"
 " a live root zahŕňa "
+
+msgid ""
+" stores a partition as an encrypted device\n"
+"and "
+msgstr ""
 
 msgid " subpackages "
 msgstr " podbalíky "
@@ -4000,6 +4905,15 @@ msgstr ""
 "žiadosti väčšie ako 256 KiB sú zamietnuté — ide o rozhranie projektu, nie o "
 "všeobecnú\n"
 "API na preposielanie príkazov. "
+
+msgid ""
+" suite offered during installation is a Flatpak suite: it\n"
+"installs Steam and Discord from Flathub. On a machine with an NVIDIA card, "
+"the\n"
+"installer puts the driver in place first, so those applications see the "
+"graphics\n"
+"driver they were meant to run against."
+msgstr ""
 
 msgid " supports both BIOS and UEFI."
 msgstr " podporuje BIOS aj UEFI."
@@ -4047,6 +4961,10 @@ msgstr " prepínač robí súčasne štyri veci: spúšťa "
 msgid " tab manages "
 msgstr " karta spravuje "
 
+#, fuzzy
+msgid " tab, choose "
+msgstr ", vyber "
+
 msgid ""
 " take\n"
 "precedence over the drop-in and may override the saved boot selection; the "
@@ -4060,6 +4978,17 @@ msgstr ""
 
 msgid " take precedence."
 msgstr " má prednosť."
+
+msgid " takes "
+msgstr ""
+
+msgid " takes the shot without the flash or the sound. "
+msgstr ""
+
+msgid ""
+" talks to the running session. It changes the same settings\n"
+"the panels do, and it prints what it did."
+msgstr ""
 
 msgid ""
 " tap is a\n"
@@ -4110,6 +5039,12 @@ msgid ""
 msgstr " ktorý obsahuje ponuku Štart a "
 
 msgid ""
+" That happens when a packaged\n"
+"copy and a Flatpak copy are both installed. They are separate programs with\n"
+"separate settings. Remove the one you do not use in "
+msgstr ""
+
+msgid ""
 " that signs\n"
 "those packages, and a build resolves one exact release tag ("
 msgstr ""
@@ -4122,6 +5057,11 @@ msgid ""
 msgstr ""
 " Ovládač Adreno je zabudovaný\n"
 "takisto, takže "
+
+msgid ""
+" The choice is yours and it is\n"
+"remembered for that application:"
+msgstr ""
 
 msgid ""
 " the HDMI output stayed black — which is what prompted giving the\n"
@@ -4147,6 +5087,11 @@ msgid ""
 msgstr ""
 " jadro zostáva na vlastnej úrovni optimalizácie Kbuildu, pretože jeho modul\n"
 "link zlyhal pri kontrole fortified-read na "
+
+msgid ""
+" the newest release, or to ship a\n"
+"fix without waiting for the daily run."
+msgstr ""
 
 msgid ""
 " The page says\n"
@@ -4199,8 +5144,16 @@ msgstr ""
 msgid " theme, which ships as its own\n"
 msgstr " téma, ktorá sa dodáva ako samostatná\n"
 
+msgid " then tells you in one line whether the new index verifies.\n"
+msgstr ""
+
 msgid " therefore sets\n"
 msgstr " preto nastavuje\n"
+
+msgid ""
+" They cost performance on\n"
+"machines whose threat model does not need them, and the choice is yours:\n"
+msgstr ""
 
 msgid " thresholds rather than percentages — "
 msgstr " prahy namiesto percentuálov — "
@@ -4231,6 +5184,13 @@ msgid ""
 msgstr ""
 " V živej relácii použite tlačidlo „Skontrolovať“ na vyžiadanie ďalšej "
 "kontroly. "
+
+msgid ""
+" to\n"
+"require a username and password at local and Moonlight sign-in. Unlocking a "
+"desktop\n"
+"still shows the current user."
+msgstr ""
 
 msgid ""
 " to\n"
@@ -4277,6 +5237,11 @@ msgstr ""
 
 msgid " to advance and "
 msgstr " postupovať a "
+
+msgid ""
+" to be passed as a module option, and the GPU firmware comes from the\n"
+"ordinary firmware package rather than from the driver."
+msgstr ""
 
 msgid ""
 " to bookmark it. To keep individual files handy,\n"
@@ -4357,6 +5322,15 @@ msgid " to continue without that suite."
 msgstr " pokračovať bez tej súpravy."
 
 msgid ""
+" to create a Standard account or an\n"
+"Administrator. Select another user to reset their password, edit their "
+"display\n"
+"name, change their role or remove their account. Settings asks for "
+"administrator\n"
+"approval when you save protected changes."
+msgstr ""
+
+msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
 "("
 msgstr ""
@@ -4368,6 +5342,11 @@ msgstr " oddeliť objem alebo "
 
 msgid " to edit or select."
 msgstr " upraviť alebo vybrať."
+
+msgid ""
+" to edit your full name or review your account type.\n"
+"Choose "
+msgstr ""
 
 msgid " to enter a path or URI and "
 msgstr " zadať cestu alebo URI a "
@@ -4430,6 +5409,9 @@ msgstr ""
 "nepodporovanými kartami NVIDIA používajú štandardný grafický stack. Stránka "
 "zoznamuje\n"
 "zistené karty a ich stav podpory."
+
+msgid " to jump to it."
+msgstr ""
 
 msgid ""
 " to keep the desktop available for five minutes. The same\n"
@@ -4522,6 +5504,13 @@ msgid " to pair a device or receive files."
 msgstr " pre spárovanie zariadenia alebo prijímanie súborov."
 
 msgid ""
+" to preview a wallpaper or select a local\n"
+"PNG, JPEG or WebP picture. When you save with administrator approval, "
+"Settings\n"
+"stores a public copy for local and Moonlight sign-in. Choose "
+msgstr ""
+
+msgid ""
 " to preview Dark and Light with your wallpaper or a solid colour.\n"
 "The managed GTK theme, Pila decorations, and taskbar follow the selected "
 "colour scheme.\n"
@@ -4590,6 +5579,11 @@ msgstr ""
 "rozloženie disku a spustite "
 
 msgid ""
+" to root does not\n"
+"work and a forgotten password cannot lock you out of administration. Instead:"
+msgstr ""
+
+msgid ""
 " to search\n"
 "the index. Press "
 msgstr ""
@@ -4609,6 +5603,22 @@ msgstr " prehľadať aktuálnu tabuľku."
 
 msgid " to see the installed extensions. See\n"
 msgstr " Zobraziť nainštalované rozšírenia. Pozri\n"
+
+msgid ""
+" to see versions a release no longer offers. A quoted phrase searches\n"
+"for that exact wording; the package name itself is matched exactly. Every "
+"filter and\n"
+"search is kept in the address, so a catalog page can be bookmarked or pasted "
+"to\n"
+"someone else and shows them the same list. A package page gives the download "
+"size and\n"
+"the installed size, the build date, licence and maintainer, its "
+"dependencies, what it\n"
+"provides, and every version indexed so far."
+msgstr ""
+
+msgid " to see what it would change without changing it:"
+msgstr ""
 
 msgid ""
 " to see where\n"
@@ -4670,6 +5680,10 @@ msgstr " Ak chcete spustiť reláciu pracovnej plochy ako "
 msgid " to take a screenshot or start a recording."
 msgstr " urobiť snímku obrazovky alebo začať nahrávanie."
 
+#, fuzzy
+msgid " to the features list in\n"
+msgstr " a nájdi výsledok v\n"
+
 msgid ""
 " to the path above before upgrading the kernel, or the\n"
 "board will not boot after it."
@@ -4701,6 +5715,12 @@ msgstr ""
 "plôt, prehľad a vyskakovacie okná shellu."
 
 msgid ""
+" to use a\n"
+"different account. The network button shows wired status and lets you scan,\n"
+"join or disconnect Wi-Fi. Moonlight has no network or power controls."
+msgstr ""
+
+msgid ""
 " to view the system's repositories and Flatpak\n"
 "remotes or add a source. The store puts its own APK entries in\n"
 msgstr ""
@@ -4711,17 +5731,45 @@ msgstr ""
 msgid " turns the stack on."
 msgstr " zapne stek."
 
+msgid " turns them on for the next boot. See\n"
+msgstr ""
+
+msgid " twin."
+msgstr ""
+
 msgid " UFLinux boots with them "
 msgstr " UFLinux spustí s nimi "
 
 msgid " UFLinux sets up."
 msgstr " ktorú nastavuje UFLinux."
 
+msgid ""
+" until you turn it on\n"
+"in Settings. Clients pair with a PIN you read out to them.\n"
+"See "
+msgstr ""
+
+msgid ""
+" until you type that\n"
+"passphrase, and it locks again on unmount or restart. Nothing reads the "
+"contents\n"
+"without the passphrase, which is what makes a lost stick survivable. Keep a\n"
+"copy of the data elsewhere: a forgotten passphrase has no recovery path."
+msgstr ""
+
+msgid " URIs:"
+msgstr ""
+
 msgid " use "
 msgstr " použiť "
 
 msgid " user, and no live session."
 msgstr " používateľ, a žiadna aktívna relácia."
+
+msgid ""
+" uses that driver and\n"
+"the entries inside "
+msgstr ""
 
 msgid ""
 " using\n"
@@ -4752,6 +5800,9 @@ msgstr " predpona verzie"
 
 msgid " wallpaper. See\n"
 msgstr " tapeta. Pozri\n"
+
+msgid " wants\n"
+msgstr ""
 
 msgid ""
 " was selected for\n"
@@ -4820,6 +5871,9 @@ msgstr ""
 "kryptografické\n"
 "a UDP-tunelové. Regenerácia obnoví závislosti, takže aj mkinitfs a\n"
 "inštalovaný "
+
+msgid " will stay missing until it is switched on."
+msgstr ""
 
 msgid ""
 " WireGuard tunnels. Import a client configuration\n"
@@ -4984,8 +6038,17 @@ msgstr ""
 "okamžite zatvoríte. Zatvorenie obnoví vyhľadávanie, výber a potvrdenia, ale "
 "nezničí katalóg."
 
+#, fuzzy
+msgid " writes an "
+msgstr " tlačiarne a\n"
+
 msgid " you are signed in automatically as "
 msgstr " prihlasujete automaticky ako "
+
+msgid ""
+" your file, so your\n"
+"wording always wins."
+msgstr ""
 
 msgid ""
 "-compressed rather than Zstandard, because that is what this\n"
@@ -5007,6 +6070,18 @@ msgid ""
 msgstr ""
 ",\n"
 "a aktivuje ho s nižšou prioritou, aby sa zram vždy naplnil ako prvý."
+
+msgid ""
+",\n"
+"because the package manager runs from memory during the upgrade."
+msgstr ""
+
+msgid ""
+",\n"
+"holding the open GPU kernel modules. Installing the kernel package does not "
+"pull it:\n"
+"the driver version is a separate decision, and it is the one\n"
+msgstr ""
 
 msgid ""
 ",\n"
@@ -5053,6 +6128,11 @@ msgstr ""
 
 msgid ""
 ", a\n"
+"couple of audio tracks in "
+msgstr ""
+
+msgid ""
+", a\n"
 "device problem can never leave a release half published."
 msgstr ""
 ", problém zariadenia a\n"
@@ -5087,6 +6167,9 @@ msgstr ""
 ", vzdialený pult, tlač, NVIDIA grafiku, jazyk a región a rozdelenie okien\n"
 ". Panel úloh poskytuje samostatné panely Sieť, Bluetooth, Zvuk a Napájanie."
 
+msgid ", a read and write speed measurement for that partition."
+msgstr ""
+
 msgid ", a resident GTK4 process written for UFLinux"
 msgstr ", rezidentný proces GTK4 napísaný pre UFLinux"
 
@@ -5097,8 +6180,16 @@ msgstr ""
 ", samostatný obraz GRUB, ktorého zabudovaná raná konfig\n"
 " lokalizuje ESP pomocou súboru s markerom a potom načíta "
 
+msgid ""
+", add them to\n"
+"the line that starts with "
+msgstr ""
+
 msgid ", adds your account to the "
 msgstr ", pridáva tvoj účet do "
+
+msgid ", an administrator can enable\n"
+msgstr ""
 
 msgid ""
 ", an outside click, or a repeated taskbar click dismisses it. The taskbar "
@@ -5126,6 +6217,11 @@ msgid ", and a "
 msgstr ", a "
 
 msgid ""
+", and a machine that needs the unlock before the root\n"
+"filesystem mounts adds "
+msgstr ""
+
+msgid ""
 ", and Banana Pi\n"
 "F3 with "
 msgstr ""
@@ -5133,11 +6229,26 @@ msgstr ""
 "F3 s "
 
 msgid ""
+", and check the mute\n"
+"key: the microphone mute has its own state and its own light on some "
+"keyboards.\n"
+msgstr ""
+
+msgid ""
 ", and default manual runs build x86_64. Version tags\n"
 "and manual runs with "
 msgstr ""
 ", a výchozé manuálne spustenia budujú x86_64. Tagy verzií\n"
 "a manuálne spustenia s "
+
+msgid ""
+", and it\n"
+"loads ahead of the NVIDIA driver. Its firmware lives under\n"
+msgstr ""
+
+#, fuzzy
+msgid ", and it defaults to\n"
+msgstr "Predvolené nastavenia GTK a GSettings"
 
 msgid ", and its packaged configuration is\n"
 msgstr "a jeho zabalená konfigurácia je\n"
@@ -5167,6 +6278,14 @@ msgstr ", a pripevnené obľúbené položky panela úloh v "
 
 msgid ", and press "
 msgstr ", a stlač "
+
+msgid ""
+", and press the key the screen offers to boot.\n"
+"Two are worth knowing: "
+msgstr ""
+
+msgid ", and put the publisher's key in "
+msgstr ""
 
 msgid ", and regenerate the BOLT profiles."
 msgstr ", a regeneruj profily BOLT."
@@ -5200,6 +6319,16 @@ msgstr ""
 
 msgid ", and the board vendor's tree for "
 msgstr ", a strom dodávateľa dosky pre "
+
+msgid ", and the display blanks on the timers in\n"
+msgstr ""
+
+msgid ""
+", and the Flathub and FlatPark\n"
+"Flatpak remotes, and shows one page per application even when several "
+"sources\n"
+"offer it."
+msgstr ""
 
 msgid ""
 ", and the image also provides\n"
@@ -5242,6 +6371,11 @@ msgstr ""
 "a zdrojové a buildové inventáre zaznamenávajú politiku kompresie\n"
 "a kontrolnú súčet opravy."
 
+msgid ""
+", and they are what a script or a keyboard shortcut\n"
+"uses."
+msgstr ""
+
 msgid ", and used a "
 msgstr ", a použil "
 
@@ -5267,12 +6401,13 @@ msgstr ""
 ", pretože\n"
 "výstavba generuje "
 
+#, fuzzy
 msgid ""
 ", because the package is not in\n"
 "the pinned release's main and community repositories and Alpine's 49 scheme "
 "subpackages would be\n"
-"wasted space. GTK and GSettings pick the theme up from packaged drop-ins, "
-"ReGreet from its\n"
+"wasted space. GTK and GSettings pick the theme up from packaged drop-ins. "
+"Pila uses the "
 msgstr ""
 ", pretože balík nie je\n"
 "v hlavných a komunitných repozitároch pripevneného vydania a subbalíky "
@@ -5326,6 +6461,12 @@ msgstr ""
 msgid ", choose "
 msgstr ", vyber "
 
+#, fuzzy
+msgid ""
+", choose a\n"
+"format and save. See "
+msgstr ", vyber formát obrázka a "
+
 msgid ", choose the image format and "
 msgstr ", vyber formát obrázka a "
 
@@ -5358,6 +6499,9 @@ msgstr ""
 "formáte WebP a podľa vašich preferencií ho skopírovať do\n"
 "klepnutej schránky."
 
+msgid ", each holding an Alpine "
+msgstr ""
+
 msgid ", each with a "
 msgstr ", každý s "
 
@@ -5373,6 +6517,10 @@ msgstr ""
 "Nastavenia, inštalátor a nastavenie pri prvom štarte umožňujú fat LTO. "
 "Skompiluj inštalátor\n"
 "nezávisle s "
+
+#, fuzzy
+msgid ", enable "
+msgstr ", ktorého PAM-podporovaný "
 
 msgid ""
 ", fat LTO,\n"
@@ -5395,6 +6543,9 @@ msgstr ", pre alpské balíčky."
 msgid ", for Flatpak apps."
 msgstr ", pre Flatpak aplikácie."
 
+msgid ", for growing or shrinking a partition into free space."
+msgstr ""
+
 msgid ", from the separate "
 msgstr ", z samostatného "
 
@@ -5403,6 +6554,9 @@ msgstr ", z podpísaného repozitára UFLinux)"
 
 msgid ", GTK4 and libadwaita"
 msgstr ", GTK4 a libadwaita"
+
+msgid ", in your own folder."
+msgstr ""
 
 msgid ""
 ", launched on demand. Screenshots are saved as WebP\n"
@@ -5430,6 +6584,10 @@ msgid ""
 msgstr ""
 ", prihláste sa svojím účtom a systém skontrolujte odtiaľ. Na počítači bez "
 "funkčného miestneho displeja "
+
+#, fuzzy
+msgid ", look at "
+msgstr " koreň v "
 
 msgid ""
 ", matching the repository\n"
@@ -5459,8 +6617,22 @@ msgstr ""
 msgid ", no NetworkManager, and no "
 msgstr ", bez NetworkManager a bez "
 
+#, fuzzy
+msgid ", no session picker"
+msgstr "ReGreet, adw-gtk3 tmavé, bez výberu relácie"
+
 msgid ", normally under "
 msgstr ", zvyčajne pod "
+
+msgid ""
+", not a new component; memory compression is\n"
+"documented in "
+msgstr ""
+
+msgid ""
+", on a logical volume of its own, so reinstalling\n"
+"the system does not have to touch them."
+msgstr ""
 
 msgid ", OpenRC service, PAM and D-Bus/polkit data"
 msgstr ", služba OpenRC, PAM a údaje D-Bus/polkit"
@@ -5470,6 +6642,9 @@ msgstr ", alebo\n"
 
 msgid ", or "
 msgstr ", alebo "
+
+msgid ", or a file of your own under\n"
+msgstr ""
 
 msgid ", or another resolver alongside ConnMan."
 msgstr ", alebo ďalší resolver spolu s ConnMan."
@@ -5487,6 +6662,9 @@ msgstr ""
 msgid ", or open the Start menu and choose "
 msgstr " alebo otvorte ponuku Štart a zvoľte "
 
+msgid ", or packaged software with\n"
+msgstr ""
+
 msgid ""
 ", or pair the current tab\n"
 "with the most recently used tab by pressing "
@@ -5496,6 +6674,13 @@ msgstr ""
 
 msgid ", or run "
 msgstr ", alebo spustiť "
+
+msgid ""
+", or the hub the entry came from. Download sizes are shown for packaged\n"
+"software only: the Flatpak hubs do not publish a size, so a Flatpak offer "
+"shows what\n"
+"it can."
+msgstr ""
 
 msgid ", or:"
 msgstr ", alebo:"
@@ -5518,6 +6703,15 @@ msgstr ""
 "samopodpísaného certifikátu, ktorý vytvorí pri prvom použití, priradiť váš "
 "vlastný certifikát\n"
 "."
+
+msgid ""
+", package by package. The dependency list is treated as\n"
+"a description of advertised features: an application that offers per-process "
+"network\n"
+"usage depends on the tool that measures it, because otherwise the feature is "
+"a blank\n"
+"row rather than a program."
+msgstr ""
 
 msgid ""
 ", Pila chooses the monitor that received the keyboard activation;\n"
@@ -5568,6 +6762,10 @@ msgstr ""
 
 msgid ", runs "
 msgstr ", beží "
+
+#, fuzzy
+msgid ", select the drive and read its "
+msgstr "Vyberte jednotku v "
 
 msgid ""
 ", select your access point,\n"
@@ -5643,6 +6841,16 @@ msgstr ""
 "sú dve príchute nainštalované vedľa seba."
 
 msgid ""
+", so a player or\n"
+"a viewer has something to show before you have copied anything over. They "
+"are yours\n"
+"to delete."
+msgstr ""
+
+msgid ", so a program has to ask for them rather than get them by default;\n"
+msgstr ""
+
+msgid ""
 ", so from a serial console you can log in with your account, stop\n"
 "greetd if needed, and run "
 msgstr ""
@@ -5700,6 +6908,11 @@ msgstr ""
 ", takže nie je k dispozícii 3D akcelerácia a pracovná plocha beží na "
 "softvérovom vykresľovaní. Plánujte ovládanie dosky cez sériovú konzolu ("
 
+msgid ""
+", so you\n"
+"can start without the driver when it is the thing that broke."
+msgstr ""
+
 msgid ", so you can find a setting by name instead of hunting for it."
 msgstr ", takže nastavenie nájdete podľa názvu namiesto zdĺhavého hľadania."
 
@@ -5721,16 +6934,46 @@ msgstr ""
 msgid ", the "
 msgstr ", ten "
 
+msgid ""
+", the drive's own health report: temperature, reallocated\n"
+"sectors, power-on hours and the drive's own verdict. A failing report is "
+"worth\n"
+"acting on while the machine still boots."
+msgstr ""
+
 msgid ", the IronRDP-based server that ships\n"
 msgstr ", server založený na IronRDP, ktorý sa dodáva\n"
+
+msgid ""
+", the module that lets a data-centre\n"
+"Tesla or Quadro card use the desktop features its firmware locks. It is "
+"inert until\n"
+"you ask for it: put "
+msgstr ""
+
+msgid ", the partitions inside a volume group. UFLinux installs\n"
+msgstr ""
+
+msgid ""
+", the release you are\n"
+"on ("
+msgstr ""
 
 msgid ""
 ", the signed APKv3 repository for UFLinux apps, system packages and kernels."
 msgstr ""
 ", podpísaný APKv3 úložisko pre UFLinux aplikácie, systémové balíky a jadrá."
 
+msgid ""
+", the System map, the module certificate and, on\n"
+"board targets, a "
+msgstr ""
+
 msgid ", the tool behind "
 msgstr ", nástroj za "
+
+msgid ", the value of "
+msgstr ""
 
 msgid ""
 ", the VideoCore firmware, and the device-tree overlays, all\n"
@@ -5772,6 +7015,9 @@ msgstr ""
 "v vlastníctve uid 1000 s režimom 640 a hostiteľský používateľ, ktorý "
 "archivuje alebo obnovuje adresár cache\n"
 ", by ich inak nemohol čítať."
+
+msgid ", together with the package cache."
+msgstr ""
 
 msgid ""
 ", trained on\n"
@@ -5825,6 +7071,11 @@ msgid ", verify the new key and install Zstandard-enabled apk-tools using the "
 msgstr ", overte nový kľúč a nainštalujte Zstandard-enabled apk-tools pomocou "
 
 msgid ""
+", where a program has a part that needs different privileges or a\n"
+"different set of libraries than its window does."
+msgstr ""
+
+msgid ""
 ", which\n"
 "does need root. "
 msgstr ""
@@ -5838,11 +7089,39 @@ msgstr ""
 ", ktorý\n"
 "generický "
 
+#, fuzzy
+msgid ""
+", which carries the\n"
+"boot files, and "
+msgstr ", ktoré spúšťa skutočný "
+
+msgid ""
+", which carries the module tree. The\n"
+"kernel package depends on the modules package at exactly its own release, so "
+"install\n"
+"the two together and the dependency keeps them together afterwards. The boot "
+"files\n"
+"are named after the flavour — "
+msgstr ""
+
 msgid ", which invokes "
 msgstr ", ktoré vyvoláva "
 
+msgid ""
+", which is why\n"
+"Store asks for your password the first time. To install without any "
+"authentication,\n"
+"change "
+msgstr ""
+
+msgid ", which is why the first Flatpak install asks for your password.\n"
+msgstr ""
+
 msgid ", which needs the "
 msgstr ", ktoré potrebuje "
+
+msgid ", which only recommends the programs above."
+msgstr ""
 
 msgid ""
 ", which only ships in the Arrow\n"
@@ -5899,6 +7178,15 @@ msgstr ""
 "Oddeliť\n"
 
 msgid ""
+", which write a saved copy of a\n"
+"whole drive to a device, or save a device to a file."
+msgstr ""
+
+#, fuzzy
+msgid ", whichever scope you choose."
+msgstr " na živom ploche alebo vyberte "
+
+msgid ""
 ", whose firmware reads an uncompressed or gzip\n"
 "initramfs. See "
 msgstr ""
@@ -5927,6 +7215,15 @@ msgstr ""
 msgid ", with\n"
 msgstr ", s\n"
 
+#, fuzzy
+msgid ", with "
+msgstr " s "
+
+msgid ""
+", with a choice of file system and an\n"
+"optional name. Formatting erases what is on it, so check the drive first."
+msgstr ""
+
 msgid ", with its modules in "
 msgstr ", s jeho modulmi v "
 
@@ -5940,8 +7237,15 @@ msgstr ""
 msgid ", writing below\n"
 msgstr ", píše nižšie\n"
 
+msgid "; a source that is switched off in "
+msgstr ""
+
 msgid "; each has its own "
 msgstr "; každý má svoje "
+
+#, fuzzy
+msgid "; for the network,\n"
+msgstr "Hľadať siete"
 
 msgid ""
 "; hardware encoding requires a supported GPU and driver. The desktop "
@@ -5963,6 +7267,11 @@ msgid ""
 msgstr ""
 "; závislosti služieb\n"
 " stále určujú poradie. Množina "
+
+msgid ""
+"; the layout you choose there is the one the greeter\n"
+"uses."
+msgstr ""
 
 msgid ""
 "; the packaged schema override is what keeps the theme, icons, cursor and\n"
@@ -6029,6 +7338,10 @@ msgstr ""
 "kontaminuje jadro. Ide o zámernú výmenu prísnosti za možnosť si vybudovať\n"
 "ovládač sám."
 
+#, fuzzy
+msgid ": a system whose "
+msgstr "Inštalovaný systém nastavuje "
+
 msgid ""
 ": Alpine annotations can contain non-SPDX strings or omit\n"
 "boolean operators, and the inventory does not guess how to reinterpret them."
@@ -6063,12 +7376,27 @@ msgstr ""
 "pred kompresiou sa skontroluje z hľadiska geometrie, identifikátorov, "
 "bootovacích súborov a kompresie initramfs."
 
+msgid ": log out to end it. See "
+msgstr ""
+
+msgid ""
+": most recipes build with Clang and link-time optimisation,\n"
+"and the busiest ones use profile-guided optimisation on the native "
+"architectures,\n"
+"where the training run can be measured rather than emulated."
+msgstr ""
+
 msgid ""
 ": Papirus and\n"
 "GNOME's "
 msgstr ""
 ": Papyrus a\n"
 "GNOME "
+
+msgid ""
+": reallocated or\n"
+"pending sectors and a failing verdict mean the drive, not the software.\n"
+msgstr ""
 
 msgid ""
 ": screenshot format and\n"
@@ -6103,6 +7431,13 @@ msgstr ""
 "nie je v hlavnom a komunitnom repozitári pripevneného vydania a subbalíky "
 "schémy\n"
 "Alpine 49 by boli plytvaním priestorom. Varianta sa dodáva ako samostatný "
+
+msgid ""
+": the upstream source, pinned to one commit or release, with its\n"
+"checksum. A pin is a commit, not a branch, so a rebuild months later "
+"produces the\n"
+"same binary."
+msgstr ""
 
 msgid ""
 ": those APKs are built, signed and published so device disk images can\n"
@@ -6311,6 +7646,12 @@ msgstr ""
 "Dve čísla voľného miesta z "
 
 msgid ""
+".\n"
+"Those applications land in your own folder and only you can see or update "
+"them."
+msgstr ""
+
+msgid ""
 ". A\n"
 "live image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The "
 "PowerPC\n"
@@ -6324,11 +7665,45 @@ msgstr ""
 "komprimovaný swap. Pozri\n"
 
 msgid ""
+". A drive that appears there but will not mount\n"
+"usually has a file system the machine does not know."
+msgstr ""
+
+msgid ""
+". A package that cannot\n"
+"build on an emulated architecture says so here rather than failing the "
+"release."
+msgstr ""
+
+msgid ""
 ". A regular installation creates the account during\n"
 "installation and goes straight to sign-in on the next boot."
 msgstr ""
 "Bežná inštalácia vytvorí účet počas\n"
 "inštalácie a pri ďalšom spustení prejde priamo na prihlasovanie."
+
+msgid ""
+". A remote session is not locked by that key, because ending\n"
+"the session is the way to leave it. See\n"
+msgstr ""
+
+msgid ""
+". A software path means the driver was not usable; the graphics driver is "
+"then the thing to look at."
+msgstr ""
+
+msgid ""
+". A UFLinux desktop is\n"
+"configured to open that with UFLinux Software, so the link opens the "
+"application's own\n"
+"page in the Store on your machine, and the install runs there with your "
+"source and\n"
+"scope choices. It is a handoff rather than a download: on a machine without "
+"the\n"
+"Store, or an operating system that is not UFLinux, the link has nothing to "
+"hand the\n"
+"application to and nothing happens."
+msgstr ""
 
 msgid ""
 ". Adding a board is a\n"
@@ -6457,6 +7832,11 @@ msgstr ""
 "clean-build pokrývajú nepodpísané\n"
 "APK kontroly a dátové nálože, nie bajtovo identické celé ISO alebo toky "
 "podpisovania."
+
+msgid ""
+". If that works, the driver is the place to\n"
+"look; "
+msgstr ""
 
 msgid ""
 ". Images also ship an SPDX inventory of what is\n"
@@ -6596,8 +7976,18 @@ msgstr ""
 "všetkých štyroch architektúrach. Obraz PowerPC predvolene používa ikony "
 "Adwaita."
 
+msgid ""
+". Local and Moonlight sign-in then\n"
+"ask for a username and password. "
+msgstr ""
+
 msgid ". Mount the boot filesystem at "
 msgstr ". Namontujte bootovací súborový systém na "
+
+msgid ""
+". Move that folder\n"
+"away and log in again for a fresh session;\n"
+msgstr ""
 
 msgid ""
 ". No\n"
@@ -6632,6 +8022,10 @@ msgstr ""
 msgid ". Old repository addresses have no redirects."
 msgstr ". Staré adresy repozitárov nemajú premenovania smerovania."
 
+#, fuzzy
+msgid ". Old repository addresses have no redirects.\n"
+msgstr ". Staré adresy repozitárov nemajú premenovania smerovania."
+
 msgid ". On a serial console, use\n"
 msgstr "Na sériovej konzole použite\n"
 
@@ -6644,6 +8038,10 @@ msgstr ""
 
 msgid ". On device images, create your account on first boot."
 msgstr ". Na obrazoch zariadenia si vytvorte účet pri prvom spustení."
+
+#, fuzzy
+msgid ". On the "
+msgstr " na "
 
 msgid ". On the desktop, pick "
 msgstr ". Na ploche vyberte "
@@ -6694,6 +8092,11 @@ msgstr ""
 "aby ste vybrali iné zariadenie."
 
 msgid ""
+". Reallocated or pending sectors mean the drive is\n"
+"failing, not the software."
+msgstr ""
+
+msgid ""
 ". Record immutable commits and actual archive hashes — avoid\n"
 "moving branches and tags as build inputs."
 msgstr ""
@@ -6728,6 +8131,10 @@ msgid ""
 msgstr ""
 "Práca so shardmi a adresáre cache musia zostať oddelené pri\n"
 "súčasných kompiláciách. Shardy podporujú iba "
+
+#, fuzzy
+msgid ". Signing in runs "
+msgstr "Prihlásenie"
 
 msgid ""
 ". Some actions in\n"
@@ -6804,8 +8211,18 @@ msgstr ""
 msgid ". The configuration is generated by\n"
 msgstr "Konfigurácia je generovaná pomocou\n"
 
+msgid ""
+". The desktop itself is not part of the application set: the\n"
+"session needs "
+msgstr ""
+
 msgid ". The everyday commands:"
 msgstr ". Bežné príkazy:"
+
+msgid ""
+". The first list has to be assembled from the enabled sources before it can "
+"be searched."
+msgstr ""
 
 msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, "
@@ -6814,6 +8231,12 @@ msgid ""
 msgstr ""
 "Formátory nastavia súborový systém UUID aj na GUID koreňovej particie a\n"
 "initramfs Alpine prevedie root na BusyBox "
+
+#, fuzzy
+msgid ". The four panels are "
+msgstr ""
+".\n"
+"Výchozé hodnoty sú "
 
 msgid ""
 ". The full matrix\n"
@@ -7000,11 +8423,25 @@ msgid ". This one switch does four things:"
 msgstr ". Tento jediný prepínač robí štyri veci:"
 
 msgid ""
+". This page\n"
+"is the reference for where those packages come from and how the machine "
+"trusts\n"
+"them. For the everyday tasks, see\n"
+msgstr ""
+
+msgid ""
 ". UFlinux is already installed.\n"
 "You can complete setup without internet access."
 msgstr ""
 ". UFlinux je už nainštalovaný.\n"
 "Môžete dokončiť inštaláciu bez prístupu k internetu."
+
+msgid ""
+". UFLinux supplies the translations\n"
+"for its own tools and for the launchers whose upstream ships none, so the "
+"menu\n"
+"reads in one language rather than a mixture."
+msgstr ""
 
 msgid ""
 ". Uncommenting a value\n"
@@ -7016,6 +8453,17 @@ msgstr ""
 
 msgid ". Use "
 msgstr ". Použite "
+
+#, fuzzy
+msgid ""
+". What the\n"
+"entries are for is in "
+msgstr "Čo nesie initramfs"
+
+msgid ""
+". Wi-Fi and networking behave the same way from the\n"
+"network panel."
+msgstr ""
 
 msgid ". You can also install from a fresh image."
 msgstr ". Môžete tiež inštalovať z nového obrazu."
@@ -7039,6 +8487,10 @@ msgstr ""
 "„Podporované“ tu znamená, že cieľ je súčasťou bežnej výstavby a nie je v "
 "rámci matice vydání označený\n"
 "ako experimentálny. To "
+
+#, fuzzy
+msgid "(standard kernel)"
+msgstr "Úroveň Zstandard 12"
 
 msgid ""
 ")\n"
@@ -7074,6 +8526,11 @@ msgstr ""
 
 msgid ") and type "
 msgstr ") a napíšte "
+
+msgid ""
+") and type your own\n"
+"password. Your account was added to the "
+msgstr ""
 
 msgid ") had "
 msgstr ") mal "
@@ -7120,6 +8577,10 @@ msgstr ""
 "moduly nesú skutočného podpisovateľa namiesto toho, aby kontaminovali jadro. "
 "Zodpovedajúci certifikát sa dodáva v\n"
 "každom balíku jadra pri "
+
+#, fuzzy
+msgid "), and a "
+msgstr ", a "
 
 msgid ""
 "), and caps the writeback backlog\n"
@@ -7326,6 +8787,24 @@ msgstr "942,00 MiB"
 msgid "945.00 MiB"
 msgstr "945,00 MiB"
 
+msgid "a"
+msgstr ""
+
+msgid "A "
+msgstr ""
+
+#, fuzzy
+msgid "A built package is published to the "
+msgstr ""
+"\n"
+"balík a je povolený v "
+
+msgid "A change to a display undid itself."
+msgstr ""
+
+msgid "A checklist for proposing one"
+msgstr ""
+
 msgid ""
 "a claim that overstates what upstream actually claims — the project is "
 "careful about hedging,\n"
@@ -7336,6 +8815,10 @@ msgstr ""
 "s hedžovaním,\n"
 "a stránka, na ktorej stojí „podporované“, zatiaľ čo upstream píše "
 "„postavené, ale nikdy nenabootované“, je chyba;"
+
+#, fuzzy
+msgid "A command line in the desktop; "
+msgstr "Zaznamenaj plochu"
 
 msgid ""
 "A controlled ConnMan D-Bus fixture for credentials, cancellation, network "
@@ -7360,8 +8843,40 @@ msgstr ""
 "access、privilegiami root a aspoň 10 GiB voľného miesta — viac, ak si necháš "
 "niekoľko zostavení po ruke."
 
+msgid "A drive can say more than one thing about itself:"
+msgstr ""
+
 msgid "A few UFLinux commands are handy on their own:"
 msgstr "Niekoľko príkazov UFLinux je užitočných samostatne:"
+
+#, fuzzy
+msgid "A file in "
+msgstr " súbor:"
+
+msgid ""
+"A Flatpak can be installed for everyone on the machine or for you alone. "
+"The\n"
+"choice is "
+msgstr ""
+
+msgid ""
+"A Flatpak from a catalogue that is not the project's own repository is not "
+"built\n"
+"or signed by UFLinux. Store says which catalogue an entry came from."
+msgstr ""
+
+msgid ""
+"A Flatpak is larger, because it brings its own runtimes, and updates on its "
+"own\n"
+"schedule. It is often the only way to get an application that no repository\n"
+"packages."
+msgstr ""
+
+msgid "A FlatPark entry has no description or screenshots."
+msgstr ""
+
+msgid "A flavour is published as two packages: "
+msgstr ""
 
 msgid ""
 "A freshly installed or updated machine normally shows the login screen on "
@@ -7375,6 +8890,16 @@ msgstr ""
 "obrazovka ostáva prázdna alebo sa vráti na základný displej, prepnite na "
 "textovú konzolu pomocou "
 
+msgid "A group of notification banners above the taskbar clock"
+msgstr ""
+
+msgid "A keyboard layout that is wrong at the sign-in screen is set in\n"
+msgstr ""
+
+msgid ""
+"A line in the Store's alias file, so the application is findable by name."
+msgstr ""
+
 msgid "A lock means the suite needs a connection to download."
 msgstr "Zámok znamená, že balík vyžaduje pripojenie na stiahnutie."
 
@@ -7385,14 +8910,44 @@ msgstr ""
 "Zmena lockfile\n"
 "vyžaduje nový pracovný adresár"
 
+msgid "A maintainer bumps by hand to pin something "
+msgstr ""
+
 msgid "a missing step or wrong flag in a procedure;"
 msgstr "chýbajúci krok alebo nesprávna vlajka v postupe;"
+
+#, fuzzy
+msgid "A name in "
+msgstr " názvy "
+
+msgid "A network will not join."
+msgstr ""
+
+msgid "A new account starts with the usual "
+msgstr ""
 
 msgid "a new regular user with password-authenticated "
 msgstr "nový bežný používateľ s autentifikáciou prostredníctvom hesla "
 
 msgid "A notification fades away on its own, but it is not gone. Open the "
 msgstr "Oznámenie samo zmizne, ale nie je preč. Otvorte "
+
+msgid ""
+"A package that installs a binary is not yet an application a person can "
+"find. Four\n"
+"files decide what a user sees:"
+msgstr ""
+
+msgid ""
+"A publication is checked before it goes out: the core packages must be "
+"present for\n"
+"every architecture, the applications UFLinux ships must all be there, the "
+"NVIDIA\n"
+"package must exist on "
+msgstr ""
+
+msgid "A remote session is not locked by "
+msgstr ""
 
 msgid ""
 "A repository that is down, unplugged or behind a captive portal is a fact "
@@ -7439,8 +8994,44 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Malý systém. Prostor pre vaše nápady."
 
+msgid "A smaller catalogue maintained by the Flatpak community itself."
+msgstr ""
+
+msgid "A submenu with the entries below. Press "
+msgstr ""
+
+msgid ""
+"A UFLinux desktop arrives with a small set of applications that covers "
+"everyday\n"
+"work, plus the UFLinux tools that run the desktop itself. They are installed "
+"as\n"
+"separate packages, so removing one never pulls the desktop away and adding\n"
+"another never replaces what is already there."
+msgstr ""
+
+msgid ""
+"A UFLinux terminal has the ordinary Alpine and POSIX tools in it, plus one "
+"group\n"
+"of programs that carry the "
+msgstr ""
+
+msgid "A USB stick, memory card or phone shows up in the sidebar of "
+msgstr ""
+
+msgid ""
+"A useful report says: what you expected, what happened instead, the output "
+"of\n"
+msgstr ""
+
 msgid "A Wayland desktop"
 msgstr "Plocha Wayland"
+
+msgid "A window is placed badly and stays that way."
+msgstr ""
+
+#, fuzzy
+msgid "A year, unchanged."
+msgstr " nastavenia zostávajú nezmenené."
 
 msgid "aarch64"
 msgstr "aarch64"
@@ -7485,6 +9076,12 @@ msgstr ""
 "sú zobrazené šedo namiesto toho, aby po kliknutí zlyhali. Správanie "
 "fyzického tlačidla napájania je samostatné nastavenie v "
 
+msgid "Add a line to "
+msgstr ""
+
+msgid "Add a mail account to start reading and writing your email."
+msgstr ""
+
 msgid ""
 "Add any of these to the kernel command line to disable the splash and keep "
 "normal boot\n"
@@ -7510,11 +9107,23 @@ msgstr ""
 "Moonlight Qt\n"
 "vyber "
 
+#, fuzzy
+msgid "Add User"
+msgstr "Pridať "
+
 msgid "Add-ons and themes"
 msgstr "Doplnky a témy"
 
 msgid "Adding a printer"
 msgstr "Pridávanie tlačiarne"
+
+#, fuzzy
+msgid "Adding an application"
+msgstr " aplikácií,"
+
+#, fuzzy
+msgid "Adding another source"
+msgstr "Aktualizovanie pripevneného zdroja"
 
 msgid "Additional requirements"
 msgstr "Dodatočné požiadavky"
@@ -7528,8 +9137,18 @@ msgstr "Nastavenie zvuku a výkonu"
 msgid "Administration goes through a named user with "
 msgstr "Administrácia prebieha prostredníctvom menovaného používateľa s "
 
+#, fuzzy
+msgid "Administrator password."
+msgstr ""
+" bez\n"
+"hesla."
+
 msgid "Adopting a fork"
 msgstr "Prijatie forku"
+
+#, fuzzy
+msgid "Advanced options"
+msgstr "Ďalšie možnosti"
 
 msgid "Adwaita"
 msgstr "Adwaita"
@@ -7588,6 +9207,9 @@ msgstr "Po namontovaní oboch súborových systémov, služba OpenRC "
 msgid "After upgrading, review "
 msgstr "Po aktualizácii preskúmajte "
 
+msgid "Algorithm"
+msgstr ""
+
 msgid "All"
 msgstr "Všetko"
 
@@ -7599,6 +9221,12 @@ msgstr "Všetky aplikácie"
 
 msgid "All desktops"
 msgstr "Všetky plochy"
+
+msgid "All users"
+msgstr ""
+
+msgid "All users or only you"
+msgstr ""
 
 msgid "Alpine"
 msgstr "Alpine"
@@ -7646,6 +9274,39 @@ msgstr "Alt+Up"
 msgid "Amberol"
 msgstr "Amberol"
 
+msgid "An application appears twice in the Start menu."
+msgstr ""
+
+msgid "An application is not in the list at all."
+msgstr ""
+
+msgid "An application reaches a UFLinux desktop by one of two routes. It is "
+msgstr ""
+
+msgid ""
+"An application that no repository packages can still be installed, because "
+"Flathub and\n"
+"FlatPark are configured on every desktop. That route costs the vendor one "
+"upload and\n"
+"no recipe, and the application arrives with its own libraries, which is also "
+"its\n"
+"drawback: it is larger, it updates on its own schedule, and it is not built "
+"or signed\n"
+"by the project. Where an application matters to the desktop itself — the "
+"file manager,\n"
+"the Store, the browser — it is packaged. Where it is a game or a vendor's "
+"own tool,\n"
+"Flatpak is usually the better deal for everyone.\n"
+msgstr ""
+
+msgid ""
+"An application's own settings and cache always go to your home folder, "
+"under\n"
+msgstr ""
+
+msgid "An AppStream "
+msgstr ""
+
 msgid ""
 "An architecture name does not guarantee an ISO can boot every board using "
 "that CPU.\n"
@@ -7689,6 +9350,9 @@ msgstr ""
 msgid "An installation from an earlier release has an "
 msgstr "Inštalácia z predchádzajúcej verzie má "
 
+msgid "an installed Flatpak application's own settings and data"
+msgstr ""
+
 msgid ""
 "An installed machine lists no boot menu. It goes from the firmware straight "
 "to the startup\n"
@@ -7713,6 +9377,14 @@ msgstr "Inštalovaný systém sa vyvíja a prijíma na "
 
 msgid "An unpacked package gets no triggers and "
 msgstr "Rozbalený balík nezíska žiadne spúšťače a "
+
+msgid ""
+"An update never silently replaces a file you edited. It writes the packaged\n"
+"version beside it with an "
+msgstr ""
+
+msgid "An update stopped halfway."
+msgstr ""
 
 msgid "and every installed musl split package in one transaction"
 msgstr "a každý inštalovaný musl split balík v jednej transakcii"
@@ -7739,6 +9411,12 @@ msgstr ""
 "z ktorého bol systém postavený."
 
 msgid ""
+"Anything you had to patch is a patch with a comment, and a link to the "
+"upstream\n"
+"issue where it was sent."
+msgstr ""
+
+msgid ""
 "Anything you install can notify you. Out of the box you will most often see "
 "them from\n"
 msgstr ""
@@ -7754,8 +9432,25 @@ msgstr "Vzhľad a témy"
 msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
 msgstr "Nastavenia vzhľadu s vybranou tmavou témou a tapetou Dark Ivy"
 
+#, fuzzy
+msgid "Application"
+msgstr "Aplikácie"
+
+msgid ""
+"Application names, descriptions and search keywords are translated for the "
+"whole\n"
+"preinstalled set and shown in the display language you chose in\n"
+msgstr ""
+
+#, fuzzy
+msgid "applications"
+msgstr "Aplikácie"
+
 msgid "Applications"
 msgstr "Aplikácie"
+
+msgid "Applications and their data live under "
+msgstr ""
 
 msgid "Apply"
 msgstr "Použiť"
@@ -7769,6 +9464,9 @@ msgstr "Aplikovanie konfigurácie, ktorá mení "
 
 msgid "Apps"
 msgstr "Aplikácie"
+
+msgid "Apps post notifications as banners in the corner of the screen."
+msgstr ""
 
 msgid "Architecture"
 msgstr "Architektúra"
@@ -7785,8 +9483,15 @@ msgstr ""
 msgid "Architectures and boot"
 msgstr "Architektúry a spúšťanie"
 
+#, fuzzy
+msgid "Archive Manager"
+msgstr "Správca súborov"
+
 msgid "Area"
 msgstr "Oblasť"
+
+msgid "Arithmetic, units and programming modes"
+msgstr ""
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr "Arrow Dragon Q6A a podobné"
@@ -7805,6 +9510,12 @@ msgstr "Výtvarné práce a licencie"
 
 msgid "Artwork and licenses"
 msgstr "Grafika a licencie"
+
+msgid "Ask for a fresh list of networks."
+msgstr ""
+
+msgid "Asking for help"
+msgstr ""
 
 msgid "Aspect"
 msgstr "Aspekt"
@@ -7834,6 +9545,10 @@ msgstr "Zvuk a jas"
 msgid "Audio controls speak the PulseAudio client protocol to "
 msgstr ""
 "Ovládacie prvky zvuku komunikujú pomocou protokolu klienta PulseAudio s "
+
+#, fuzzy
+msgid "Authentication"
+msgstr "Dokumentácia"
 
 msgid "Authorized helper, its D-Bus service and polkit rules"
 msgstr "autorizovaným pomocníkom, jeho službou D-Bus a pravidlami polkit"
@@ -7881,6 +9596,19 @@ msgid "BBRv3 as the default congestion control"
 msgstr "BBRv3 ako výchozová kontrola preťaženia"
 
 msgid ""
+"Because a package file is named after its checksum, a new version can never\n"
+"overwrite a file a machine already has, and a partially downloaded package "
+"cannot\n"
+"look like a complete one. Each publication is a directory of its own and "
+"the\n"
+"server switches to it atomically; the current generation and the two before "
+"it\n"
+"stay available, so a machine that is mid-download during a publication "
+"finishes\n"
+"against the copy it started from."
+msgstr ""
+
+msgid ""
 "Before release, review PSS, idle CPU, mapped-frame latency, binary and ISO "
 "size, and physical\n"
 "hardware coverage separately. The x86_64 BIOS job exercises simulated Wi-Fi "
@@ -7913,6 +9641,13 @@ msgstr "Predtým, ako zmeníte distribúciu"
 msgid "Before your first upgrade"
 msgstr "Pred prvou inováciou"
 
+msgid "below"
+msgstr ""
+
+#, fuzzy
+msgid "Benchmark"
+msgstr "Spustiť benchmark"
+
 msgid ""
 "Beside the Start button, application buttons come from the pinned favourites "
 "in\n"
@@ -7934,6 +9669,10 @@ msgstr "BIOS (iba obrazy PC)"
 
 msgid "BIOS and UEFI"
 msgstr "BIOS a UEFI"
+
+#, fuzzy
+msgid "BitTorrent Client"
+msgstr " Klient BitTorrent"
 
 msgid "Bluetooth"
 msgstr "Bluetooth"
@@ -7990,6 +9729,9 @@ msgid "Boot an ISO that matches your architecture and firmware. Prebuilt\n"
 msgstr ""
 "Spusti ISO, ktorá zodpovedá tvojej architektúre a firmvéru. Predpripravené\n"
 
+msgid "Boot Console only"
+msgstr ""
+
 msgid "Boot files"
 msgstr "Spúšťacie súbory"
 
@@ -8025,11 +9767,33 @@ msgstr "Kompresia obrazu na spustenie"
 msgid "Booting"
 msgstr "Spúšťanie"
 
+msgid "Booting and recovery"
+msgstr ""
+
+msgid ""
+"Boots with every kernel message on screen and no animation, so you can read "
+"what happened."
+msgstr ""
+
 msgid "both "
 msgstr "oboje "
 
+msgid ""
+"Both appear in the Start menu once an image file is selected in Files, and "
+"both\n"
+"ask which drive to write to before they touch anything."
+msgstr ""
+
 msgid "Both images ship "
 msgstr "Oba obrazy sa dodávajú "
+
+msgid ""
+"Both sites are generated from the published repository rather than written "
+"by hand,\n"
+"which is why they agree with the machine: what is in the feed is on the "
+"sites, and\n"
+"what is not in the feed is not."
+msgstr ""
 
 msgid "Both XFS volumes automatically expand to share the card."
 msgstr "Oba XFS zväzky sa automaticky rozšíria, aby zdieľali kartu."
@@ -8092,6 +9856,9 @@ msgstr "Vytvorte a otestujte všetky architektúry"
 msgid "Build device images"
 msgstr "Vytvorte obrazy zariadení"
 
+msgid "Build the catalogue now"
+msgstr ""
+
 msgid "Build-signed APKs and their public key"
 msgstr "Vytvorte podpísané APK a ich verejný kľúč"
 
@@ -8107,6 +9874,9 @@ msgstr "Budovanie Pila"
 msgid "Built from"
 msgstr "Vybudované z"
 
+msgid "By default a Flatpak is installed "
+msgstr ""
+
 msgid "byte"
 msgstr "bajt"
 
@@ -8115,6 +9885,23 @@ msgstr "reprodukovateľnosť bajt-po-bajte sa neuvádza"
 
 msgid "Byte-identical whole-ISO rebuild"
 msgstr "Prebudovanie celého ISO s bajtovou identickosťou"
+
+#, fuzzy
+msgid "Calculator"
+msgstr "Kalkulačka (GNOME)"
+
+#, fuzzy
+msgid "Calendar"
+msgstr "Štandardná"
+
+msgid "Camera"
+msgstr ""
+
+msgid "Can I install software the Store does not list?"
+msgstr ""
+
+msgid "Can I see the boot menu again?"
+msgstr ""
 
 msgid "Can I use my own panel configuration?"
 msgstr "Môžem použiť svoju vlastnú konfiguráciu panelu?"
@@ -8125,6 +9912,16 @@ msgstr "Zrušiť"
 msgid "cannot be upgraded with "
 msgstr "nemožno aktualizovať pomocou "
 
+msgid "Capture folder, format and recording settings."
+msgstr ""
+
+#, fuzzy
+msgid "Capturing the screen"
+msgstr "Uzamknutie obrazovky"
+
+msgid "Catalogue"
+msgstr ""
+
 msgid "CC BY-SA 3.0"
 msgstr "CC BY-SA 3.0"
 
@@ -8134,8 +9931,21 @@ msgstr "CC0"
 msgid "Celluloid"
 msgstr "Celluloid"
 
+msgid "Certificate Viewer"
+msgstr ""
+
+#, fuzzy
+msgid "Change Password"
+msgstr " heslo:"
+
 msgid "Change repositories or roll back on the command line"
 msgstr "Zmeniť repozitáre alebo vrátiť zmenu v príkazovom riadku"
+
+#, fuzzy
+msgid "Change the display language, region and keyboard layout here."
+msgstr ""
+" zmeniť jazyk zobrazenia,\n"
+"regionálne formáty alebo rozloženie klávesnice."
 
 msgid "Change the search control and file options in "
 msgstr "Zmena ovládacieho prvku vyhľadávania a možnosti súboru v "
@@ -8143,14 +9953,31 @@ msgstr "Zmena ovládacieho prvku vyhľadávania a možnosti súboru v "
 msgid "Changes are written to "
 msgstr "Zmeny sa zapisujú do "
 
+msgid ""
+"Changing power, network, time, users, printing, Bluetooth or the NVIDIA "
+"driver"
+msgstr ""
+
 msgid "Changing the choice"
 msgstr "Zmena výberu"
 
 msgid "Changing the theme"
 msgstr "Zmena témy"
 
+#, fuzzy
+msgid "Characters"
+msgstr "Znaky (GNOME)"
+
 msgid "Check again"
 msgstr "Skontrolovať znova"
+
+msgid ""
+"Check drive health, format a stick, open an encrypted drive and write a disk "
+"image from the UFLinux desktop."
+msgstr ""
+
+msgid "Check for updates"
+msgstr ""
 
 msgid "Check GTK and compositor window buttons against the "
 msgstr "Skontroluj tlačidlá okna GTK a kompozitoru podľa "
@@ -8221,6 +10048,9 @@ msgstr ""
 "Vyberte, ktoré ovládacie prvky panela úloh sa majú zobraziť a ako sa budú "
 "spravovať virtuálne pracovné plochy."
 
+msgid "Choose your account and enter your password to sign in."
+msgstr ""
+
 msgid ""
 "Choose your language and keyboard, then install UFlinux or try the desktop."
 msgstr ""
@@ -8229,6 +10059,10 @@ msgstr ""
 
 msgid "Choose your time zone using the map or search for a nearby city."
 msgstr "Vyberte si časovú zónu pomocou mapy alebo vyhľadajte blízku mesto."
+
+#, fuzzy
+msgid "Choosing where an app comes from"
+msgstr "Odkiaľ pochádza každý aktív"
 
 msgid "CI and publishing"
 msgstr "CI a publikovanie"
@@ -8242,6 +10076,9 @@ msgstr ""
 
 msgid "Clamp"
 msgstr "Svorka"
+
+msgid "Clean up network shares left behind by a dead connection."
+msgstr ""
 
 msgid "clear them all at once,"
 msgstr "vymazať všetky naraz,"
@@ -8325,6 +10162,10 @@ msgstr "Farby"
 # Matched against installed GNOME translation catalogs.
 msgid "Command"
 msgstr "Príkaz"
+
+#, fuzzy
+msgid "Command line reference"
+msgstr "Instalátor z príkazového riadka"
 
 msgid "Command-line installer"
 msgstr "Instalátor z príkazového riadka"
@@ -8430,6 +10271,9 @@ msgstr "Pripojiť k serveru"
 msgid "Connect to Wi-Fi or Bluetooth"
 msgstr "Pripoj sa k Wi-Fi alebo Bluetooth"
 
+msgid "Connected, but nothing loads."
+msgstr ""
+
 msgid "ConnMan"
 msgstr "ConnMan"
 
@@ -8482,6 +10326,9 @@ msgstr ""
 msgid "ConnMan's SNTP client only"
 msgstr "Len SNTP klient ConnManu"
 
+msgid "Console only"
+msgstr ""
+
 msgid "Contents"
 msgstr "Obsah"
 
@@ -8500,6 +10347,10 @@ msgstr "Prispievajúci"
 msgid "Control a running MPRIS-compatible player"
 msgstr "Ovládaj bežiaceho prehrávača kompatibilného s MPRIS"
 
+#, fuzzy
+msgid "Controlling the desktop"
+msgstr "Ovládanie rezidentného procesu"
+
 msgid "Controlling the resident process"
 msgstr "Ovládanie rezidentného procesu"
 
@@ -8512,6 +10363,9 @@ msgstr ""
 "otvorte indikátor pokroku v záhlaví, aby ste ho pozastavili, obnovili alebo "
 "zrušili."
 
+msgid "Copy symbols and emoji"
+msgstr ""
+
 msgid "Covers the ISOs"
 msgstr "Pokrýva ISO súbory"
 
@@ -8521,8 +10375,15 @@ msgstr "Trieda CPU"
 msgid "CPU vulnerability workarounds"
 msgstr "Obchádzky zraniteľností CPU"
 
+#, fuzzy
+msgid "CPU vulnerability workarounds are off by default."
+msgstr "Obchádzky zraniteľností CPU"
+
 msgid "Create Desktop Shortcut"
 msgstr "Vytvoriť odkaz na ploche"
+
+msgid "Create Disk Image"
+msgstr ""
 
 msgid "Create your account"
 msgstr "Vytvorte svoj účet"
@@ -8633,6 +10494,14 @@ msgstr ""
 "Dark Ivy od Garrett LeSage; obrázky Endless Shapes and the Symbolics od "
 "Jakuba Steinera —\n"
 
+msgid ""
+"Debug\n"
+"mode"
+msgstr ""
+
+msgid "Debug mode"
+msgstr ""
+
 msgid "Decides"
 msgstr "Rozhoduje"
 
@@ -8655,6 +10524,9 @@ msgid ""
 msgstr ""
 "Výchozé priradenia kláves na UFLinux ploche a to, ako sú napojené klávesy "
 "pre zvuk a jas."
+
+msgid "Delete home folder"
+msgstr ""
 
 msgid ""
 "Deleting the cache directory costs one round of downloads and loses nothing "
@@ -8729,6 +10601,10 @@ msgstr "Kontrolné súčty zariadení"
 
 msgid "Device disk images ("
 msgstr "Diskové obrazy zariadení ("
+
+#, fuzzy
+msgid "Device firmware versions are listed by "
+msgstr "Obrazy zariadení nie sú uvedené v "
 
 msgid "device image"
 msgstr "obraz zariadenia"
@@ -8822,8 +10698,23 @@ msgstr ""
 msgid "Disk"
 msgstr "Disky"
 
+#, fuzzy
+msgid "Disk Image Mounter"
+msgstr "Rozloženie disku"
+
+msgid "Disk Image Writer"
+msgstr ""
+
 msgid "Disk layout"
 msgstr "Rozloženie disku"
+
+#, fuzzy
+msgid "Disks"
+msgstr "Disky"
+
+#, fuzzy
+msgid "Disks and storage"
+msgstr "Pohony a sieťové priečinky"
 
 msgid "dismiss one notification with its close button,"
 msgstr "zavrieť jedno oznámenie jeho tlačidlom na zatvorenie,"
@@ -8833,6 +10724,9 @@ msgstr "Zavrieť menu"
 
 msgid "Display language"
 msgstr "Jazyk displeja"
+
+msgid "Display language and regional formats."
+msgstr ""
 
 msgid "Display manager"
 msgstr "Správca displeja"
@@ -8862,6 +10756,9 @@ msgstr ""
 "potvrdenie\n"
 "do 15 sekúnd a po uplynutí času, strate volajúceho alebo strate výstupu\n"
 "obnoví predchádzajúcu rozložku. Vypnutie konečného zobrazenia sa zamietne."
+
+msgid "Display settings with the scale slider"
+msgstr ""
 
 msgid "Displays"
 msgstr "Displeje"
@@ -8896,6 +10793,10 @@ msgstr ""
 msgid "Document Scanner"
 msgstr "Dokumentový skener"
 
+#, fuzzy
+msgid "Document Viewer"
+msgstr "Dokumentový skener"
+
 msgid "Documentation"
 msgstr "Dokumentácia"
 
@@ -8904,6 +10805,13 @@ msgstr "DOCUMENTATION"
 
 msgid "Documentation contributions"
 msgstr "Príspevky k dokumentácii"
+
+#, fuzzy
+msgid "Documents"
+msgstr "Dokumentácia"
+
+msgid "does"
+msgstr ""
 
 msgid "Does UFLinux use systemd?"
 msgstr "Používa UFLinux systemd?"
@@ -8957,6 +10865,18 @@ msgstr "Pohony a sieťové priečinky"
 msgid "Dynamic"
 msgstr "Dynamické"
 
+msgid "e"
+msgstr ""
+
+msgid "Each card carries at most one badge, saying "
+msgstr ""
+
+msgid ""
+"Each entry boots the same kernel with a different set of arguments, so "
+"nothing is\n"
+"installed or configured by choosing one:"
+msgstr ""
+
 msgid ""
 "Each panel has a gear that opens its full Settings page. Short lists fit "
 "their\n"
@@ -8987,6 +10907,9 @@ msgstr "Podrobnosti o skorom štarte špecifické pre túto dosku"
 
 msgid "EC NIST P-384 key and SHA-384"
 msgstr "Kľúč EC NIST P-384 a SHA-384"
+
+msgid "Edit Profile"
+msgstr ""
 
 msgid "Editing this site"
 msgstr "Úprava tohto webu"
@@ -9028,6 +10951,14 @@ msgstr ""
 "siete nie je dosiahnuteľné nič a opätovné vypnutie tlače zatvorí port a "
 "zastaví daemona."
 
+msgid "Encrypted drives"
+msgstr ""
+
+# Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Encryption"
+msgstr "Akcia"
+
 msgid "End the process explicitly"
 msgstr "Explicitne ukončiť proces"
 
@@ -9052,6 +10983,9 @@ msgstr ""
 msgid "Enterprise Wi-Fi"
 msgstr "Podnikové Wi-Fi"
 
+msgid "Entry"
+msgstr ""
+
 msgid "Esc"
 msgstr "Esc"
 
@@ -9060,6 +10994,11 @@ msgstr "Escape"
 
 msgid "ESP"
 msgstr "ESP"
+
+msgid ""
+"Every application that comes with UFLinux, what each one is for, and how to "
+"add or remove programs."
+msgstr ""
 
 msgid "Every firmware class boots "
 msgstr "Každá trieda firmvéru sa spúšťa "
@@ -9104,6 +11043,12 @@ msgid "Every knob lives in "
 msgstr "Každý knôb žije v "
 
 msgid ""
+"Every one of these is a polkit action owned by the program that offers it, "
+"so a\n"
+"script cannot quietly do any of them without the same check."
+msgstr ""
+
+msgid ""
 "Every size scales with installed RAM and is clamped, so a 1 GiB board and a "
 "64 GiB machine\n"
 "both get something sensible:"
@@ -9115,6 +11060,19 @@ msgstr ""
 msgid "Every target runs the Settings workspace unit tests ("
 msgstr "Každý cieľ spúšťa jednotkové testy pracovného priestoru Settings ("
 
+msgid "Every UFLinux system names its repository in a single line:"
+msgstr ""
+
+#, fuzzy
+msgid "Everyday applications"
+msgstr " aplikácií,"
+
+msgid ""
+"Everything a user changes is in the home folder, and removing the file "
+"resets that\n"
+"one thing to its default."
+msgstr ""
+
 msgid "Everything reachable by mouse is reachable by keyboard, and the\n"
 msgstr ""
 "Všetko, čo je dosiahnuteľné myšou, je dosiahnuteľné aj klávesnicou, a\n"
@@ -9122,11 +11080,17 @@ msgstr ""
 msgid "Everything that has a bootloader of its own uses "
 msgstr "Všetko, čo má vlastný bootloader, používa "
 
+msgid "Everything the session knows about itself, as text."
+msgstr ""
+
 msgid "exact upstream bytes in the artwork lock"
 msgstr "presné upstream bajty v zámku artwork"
 
 msgid "except"
 msgstr "okrem"
+
+msgid "Expected: FlatPark publishes less metadata than Flathub. See "
+msgstr ""
 
 msgid "experimental"
 msgstr "experimentálny"
@@ -9151,6 +11115,10 @@ msgstr "Prehliadajte UFLinux softvér"
 
 msgid "Explore UFLinux Web Browser"
 msgstr "Prehliadajte UFLinux webový prehľadač"
+
+#, fuzzy
+msgid "Extra files in "
+msgstr "Podrobnosti v "
 
 msgid "F2"
 msgstr "F2"
@@ -9180,6 +11148,10 @@ msgstr ""
 msgid "fetched and unpacked"
 msgstr "načítané a rozbalené"
 
+#, fuzzy
+msgid "File"
+msgstr "Súbory"
+
 msgid "File manager"
 msgstr "Správca súborov"
 
@@ -9195,11 +11167,30 @@ msgstr "Súbory"
 msgid "Files (UFLinux Files)"
 msgstr "Súbory (UFLinux Súbory)"
 
+msgid "Files can read the format but has not mounted it yet. Click "
+msgstr ""
+
+msgid "Files the packager did not want to overwrite"
+msgstr ""
+
+msgid "Files, Store and reports"
+msgstr ""
+
+msgid "Files' administrator mode"
+msgstr ""
+
 msgid "Filesystem"
 msgstr "Súborový systém"
 
 msgid "Filesystem under "
 msgstr "Súborový systém pod "
+
+#, fuzzy
+msgid ""
+"Filter by repository, Alpine branch, architecture or maintainer, and tick "
+msgstr ""
+" menuje\n"
+"repozitár, ciele, ktoré môže používať každá architektúra, a "
 
 msgid "Final signed APKs and "
 msgstr "Finálne podpísané APK a "
@@ -9215,6 +11206,13 @@ msgstr "Nájsť ovládacie prvky prehliadača"
 
 msgid "FIND YOUR WAY"
 msgstr "NÁJDI SI CESTU"
+
+#, fuzzy
+msgid "Find, install and update applications"
+msgstr "Nainštalované aplikácie"
+
+msgid "Fingerprint"
+msgstr ""
 
 msgid "Finish setup"
 msgstr "Dokončiť nastavenie"
@@ -9249,6 +11247,30 @@ msgstr "opravené"
 msgid "Flathub"
 msgstr "Flathub"
 
+#, fuzzy
+msgid "Flatpak"
+msgstr "FlatPark"
+
+msgid "Flatpak applications installed for all users"
+msgstr ""
+
+msgid "Flatpak applications installed for you alone"
+msgstr ""
+
+msgid ""
+"Flatpak applications share their runtimes, so Store updates all of them in "
+"one\n"
+"transaction — the same "
+msgstr ""
+
+#, fuzzy
+msgid "Flatpak apps"
+msgstr ", pre Flatpak aplikácie."
+
+#, fuzzy
+msgid "Flatpak installs"
+msgstr "Grafický inštalátor"
+
 msgid "FlatPark"
 msgstr "FlatPark"
 
@@ -9269,6 +11291,14 @@ msgstr "Výlet PSS"
 
 msgid "Folder actions"
 msgstr "Akcie priečinka"
+
+#, fuzzy
+msgid "Folders, archives, drives and network shares"
+msgstr "Pohony a sieťové priečinky"
+
+#, fuzzy
+msgid "Fonts"
+msgstr "Písma (GNOME)"
 
 msgid "Footer links"
 msgstr "Odkazy v zápatí"
@@ -9296,8 +11326,24 @@ msgstr ""
 "Pre rotáciu kľúčov, prestavte balíky zo zdrojového kódu s novými revíziami a "
 "zachovávajte staré snímky offline pre obnovenie."
 
+msgid "for all users of this computer"
+msgstr ""
+
+msgid ""
+"For an encrypted volume that used to open, check the keyboard layout: the\n"
+"passphrase is typed exactly as it looks."
+msgstr ""
+
+#, fuzzy
+msgid "For anything further, "
+msgstr "žiadny zodpovedajúci ovládač"
+
 msgid "For contributors"
 msgstr "Pre prispievateľov"
+
+#, fuzzy
+msgid "For packages, see "
+msgstr " podbalíky "
 
 msgid ""
 "For the details of how the page is wired — the command-line tools it calls, "
@@ -9308,8 +11354,21 @@ msgstr ""
 "riadka, akcia polkit za každou operáciou a zobrazenie skenera, ktoré "
 "udržiava — nájdete na\n"
 
+#, fuzzy
+msgid "Force a second window."
+msgstr ""
+"\n"
+"obnoví rozbité okno."
+
 msgid "Forget"
 msgstr "Zabudnúť"
+
+msgid "Format Disk"
+msgstr ""
+
+#, fuzzy
+msgid "Format Partition"
+msgstr "Rozdelenie"
 
 msgid ""
 "Format, folder, clipboard, flash, cursor capture, delay, recording target, "
@@ -9319,6 +11378,17 @@ msgstr ""
 "Formát, priečinok, schránka zdieľania, blesk, zachytenie kurzora, "
 "oneskorenie, cieľ nahrávania, predvolená kvalita, zdroj zvuku a rýchlosť "
 "snímkovania sú všetky nakonfigurované v\n"
+
+msgid "Formatting a drive or changing partitions"
+msgstr ""
+
+msgid ""
+"Formatting a drive, or anything that changes a partition table, asks for "
+"your\n"
+"password first. The same rules protect the system partition, so a mistake "
+"in\n"
+"Files cannot make the machine unbootable."
+msgstr ""
 
 msgid "Formula"
 msgstr "Vzorec"
@@ -9335,11 +11405,18 @@ msgstr "Fragments"
 msgid "Frequently asked questions"
 msgstr "Často kladené otázky"
 
+msgid "From a script, the store answers to "
+msgstr ""
+
 msgid "From a terminal, "
 msgstr "Z terminálu, "
 
 msgid "From a terminal, without the GUI:"
 msgstr "Z terminálu, bez GUI:"
+
+#, fuzzy
+msgid "From the project"
+msgstr " a projektový\n"
 
 msgid "From your first boot to your own build."
 msgstr "Od vášho prvého spustenia po váš vlastný build."
@@ -9360,6 +11437,17 @@ msgid ""
 msgstr ""
 "Plná matrica spúšťa kontrolu sériovej inštalácie a reštart. aarch64 a "
 "ppc64le používajú XFS. riscv64 používa XFS a kontroluje UEFI GRUB menu."
+
+msgid "G"
+msgstr ""
+
+#, fuzzy
+msgid "Games"
+msgstr " názvy "
+
+#, fuzzy
+msgid "Gaming"
+msgstr "Počasovanie"
 
 msgid "Generic ISO"
 msgstr "Generický ISO"
@@ -9382,6 +11470,22 @@ msgstr ""
 
 msgid "Get the ISO for your machine and its "
 msgstr "Získajte ISO pre svoj počítač a jeho "
+
+#, fuzzy
+msgid "Getting help"
+msgstr "Predvolené nastavenia GSettings"
+
+#, fuzzy
+msgid "Getting into the repository"
+msgstr " záznam ukazujúci na repozitár\n"
+
+#, fuzzy
+msgid "Getting more applications"
+msgstr "Nastavenia → Výchozí aplikácie"
+
+#, fuzzy
+msgid "Getting software"
+msgstr "Vyberte softvér"
 
 msgid ""
 "GitHub schedules eleven independent package jobs for x86_64 and ten for each "
@@ -9435,14 +11539,14 @@ msgstr "GPL-3.0-only"
 msgid "gpu-screen-recorder"
 msgstr "gpu-screen-recorder"
 
+msgid "gpu-unlock"
+msgstr ""
+
 msgid "Graphical installer"
 msgstr "Grafický inštalátor"
 
 msgid "Graphics"
 msgstr "Grafika"
-
-msgid "Greeter"
-msgstr "Prihlasovací modul"
 
 msgid "Group"
 msgstr "Skupina"
@@ -9477,17 +11581,18 @@ msgstr "GTK3 a GTK4"
 msgid "GTK3 and GTK4 read XDG "
 msgstr "GTK3 a GTK4 čítajú XDG "
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.\n"
+"GTK3, GTK4 and Mako select the architecture's default icon theme.\n"
 "The desktop shell takes its application icons from the configured GTK icon "
 "theme."
 msgstr ""
 "GTK3, GTK4, ReGreet a Mako vyberú výchozí tému ikon architektúry.\n"
 "Povrch stola berie svoje ikony aplikácií z nakonfigurovanej témy ikon GTK."
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the packaged theme for the "
-"architecture.\n"
+"GTK3, GTK4 and Mako select the packaged theme for the architecture.\n"
 "Adwaita supplies fallback icons, and personal preferences override defaults. "
 "The pointer uses the\n"
 "Adwaita dark scheme of the "
@@ -9515,6 +11620,9 @@ msgstr ""
 msgid "H.264 is for native clients such as mstsc, FreeRDP and Remmina. "
 msgstr "H.264 je určené pre natívne klienty, ako sú mstsc, FreeRDP a Remmina. "
 
+msgid "Hands over to the firmware's own setup screen. Modern PCs only."
+msgstr ""
+
 msgid "hardinfo2"
 msgstr "hardinfo2"
 
@@ -9540,6 +11648,9 @@ msgstr ""
 "kódovaču, čo\n"
 "je to, čo toto zariadenie vyžaduje, a čo udržiava okraje pri nahrávaní čisté "
 "pri akomkoľvek rozlíšení."
+
+msgid "Hardware inventory, live sensors, and an export for support"
+msgstr ""
 
 msgid ""
 "Hardware support, available apps, and installer options vary by image. See\n"
@@ -9577,6 +11688,9 @@ msgstr ""
 "stiahnutiu kombinovaných\n"
 "archívov."
 
+msgid "Hide user accounts on the sign-in screen"
+msgstr ""
+
 msgid "Historical artifacts"
 msgstr "Historické artefakty"
 
@@ -9612,6 +11726,14 @@ msgstr ""
 msgid "Hover over a tile to preview where the window will snap."
 msgstr "Preveď kurzor nad dlaždicou, aby si predzrel, kam sa okno prichytí."
 
+msgid ""
+"How a program becomes an application on UFLinux — the recipe, the pin, the "
+"metadata that makes it appear, and how it reaches a user's Store."
+msgstr ""
+
+msgid "How do I know a drive is about to fail?"
+msgstr ""
+
 msgid "How do I report a problem?"
 msgstr "Ako môžem nahlásiť problém?"
 
@@ -9623,6 +11745,10 @@ msgid "How it differs from plain Alpine"
 msgstr "Akým spôsobom sa líši od bežného Alpine"
 
 msgid "How it is built"
+msgstr "Ako sa buduje"
+
+#, fuzzy
+msgid "How it is compiled"
 msgstr "Ako sa buduje"
 
 msgid "How it is put together"
@@ -9637,6 +11763,9 @@ msgstr "Ako číta celý systém"
 msgid "How it works"
 msgstr "Ako funguje"
 
+msgid "How long a copy may be cached"
+msgstr ""
+
 msgid "How much memory do I need?"
 msgstr "Koľko pamäte potrebujem?"
 
@@ -9645,6 +11774,9 @@ msgstr "Ako softvér vyberá zdroj"
 
 msgid "How solid is this?"
 msgstr "Aká je táto implementácia spoľahlivá?"
+
+msgid "How the server answers"
+msgstr ""
 
 msgid "how the swapfile is created"
 msgstr "ako sa vytvára swapfile"
@@ -9663,6 +11795,11 @@ msgid ""
 msgstr ""
 "Ako sa zapojiť do UFLinux, od hlásenia problémov s dokumentáciou po "
 "odooslanie zmeny balíka."
+
+msgid ""
+"How UFLinux handles the root account, passwords, polkit prompts, network "
+"exposure and the choices a desktop makes for privacy."
+msgstr ""
 
 msgid ""
 "How UFLinux images are built locally, the build stages, and what lands in "
@@ -9714,6 +11851,9 @@ msgstr "Ikony"
 msgid "Id"
 msgstr "Id"
 
+msgid "If a drive stops answering"
+msgstr ""
+
 msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it "
 "unmodified and\n"
@@ -9751,6 +11891,15 @@ msgstr ""
 msgid "If the desktop does not appear"
 msgstr "Ak sa plocha nezobrazí"
 
+msgid ""
+"If the desktop now starts, the old folder holds the setting that broke it."
+msgstr ""
+
+msgid ""
+"If things are right now, the setting that caused it is in the folder you "
+"moved.\n"
+msgstr ""
+
 msgid "If you are the owner, go straight to the language selection below."
 msgstr "Ak ste majiteľ, prejdite priamo na výber jazyka nižšie."
 
@@ -9765,6 +11914,13 @@ msgstr ""
 
 msgid "Image compatibility"
 msgstr "Kompatibilita obrázkov"
+
+#, fuzzy
+msgid "Image Viewer"
+msgstr " prehliadač obrázkov a "
+
+msgid "Images are not served from the package repository. They come from\n"
+msgstr ""
 
 msgid "Images are published with Zstandard level 12 compression. See\n"
 msgstr "Obrázky sú zverejnené so stlačením Zstandard úrovne 12. Pozri\n"
@@ -9790,6 +11946,10 @@ msgstr ""
 msgid "In "
 msgstr "V "
 
+#, fuzzy
+msgid "In a terminal, prefix the command with "
+msgstr " terminál, otvorený s "
+
 msgid "In Files, select local files and choose "
 msgstr "V súboroch vyberte lokálne súbory a zvoľte "
 
@@ -9802,11 +11962,27 @@ msgstr ""
 "virtuálnej\n"
 "klávesnice na uzamknutej obrazovke, preto nie je možné použiť Lock cez RDP."
 
+msgid ""
+"In the desktop, an action that needs privilege asks for the same password "
+"through\n"
+"polkit. Nothing runs as root permanently on your behalf: a helper starts, "
+"does the\n"
+"one job, and exits."
+msgstr ""
+
 msgid "In the installer, use the network button or choose "
 msgstr "V inštalátore použite tlačidlo siete alebo vyberte "
 
+msgid "In your home folder, under "
+msgstr ""
+
 msgid "Inactivity"
 msgstr "Nečinnosť"
+
+msgid ""
+"Include\n"
+"older versions"
+msgstr ""
 
 msgid "Include a PReP boot partition."
 msgstr "Zahrňte PReP bootovaciu partition."
@@ -9869,6 +12045,10 @@ msgstr "Inštalácia"
 msgid "Installation defaults"
 msgstr "Výchozí nastavenia inštalácie"
 
+#, fuzzy
+msgid "Installation images"
+msgstr "Inštalácia"
+
 msgid "installed"
 msgstr "nainštalované"
 
@@ -9897,8 +12077,29 @@ msgstr "Nainštalovaná RAM"
 msgid "Installed XFS roots have "
 msgstr "Nainštalované koreňové oddiely XFS majú "
 
+#, fuzzy
+msgid "Installing"
+msgstr "Inštalovať"
+
+msgid "Installing a package that is not signed by a key you trust"
+msgstr ""
+
+msgid ""
+"Installing a server package, of course. There is no firewall enabled by "
+"default,\n"
+"because there is nothing behind it to protect; if you install a listening "
+"service,\n"
+"add the filtering you want with it."
+msgstr ""
+
 msgid "Installing and updating software"
 msgstr "Inštalácia a aktualizácia softvéru"
+
+msgid "Installing for everyone or just for you"
+msgstr ""
+
+msgid "Installing or removing an application from an official source"
+msgstr ""
 
 msgid ""
 "Installs the custom packages through apk, tests a headless desktop and "
@@ -9925,6 +12126,10 @@ msgstr "Je Bluetooth podporované?"
 
 msgid "Is GNOME or KDE required?"
 msgstr "Je potrebný GNOME alebo KDE?"
+
+#, fuzzy
+msgid "Is there a firewall?"
+msgstr "Je k dispozícii VPN?"
 
 msgid "Is there a VPN?"
 msgstr "Je k dispozícii VPN?"
@@ -9966,8 +12171,22 @@ msgstr ""
 msgid "issue tracker of the documentation repo"
 msgstr "tracker problémov repozitára dokumentácie"
 
+msgid "It builds and runs on all four architectures, or explains why not."
+msgstr ""
+
 msgid "It is disabled by default."
 msgstr "Je výchozne zakázané."
+
+msgid ""
+"It may only exist as a Flatpak, or as a package Store hides because it is a "
+"system tool. Turn on "
+msgstr ""
+
+msgid ""
+"It takes the target disk, the account to create, a hostname and any number "
+"of\n"
+"optional suites, and it refuses to touch a disk you have not named.\n"
+msgstr ""
 
 msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
 msgstr "Používa XFS, výchozí formát pre inštalácie ISO na x86_64 a aarch64."
@@ -10001,11 +12220,20 @@ msgstr ""
 "alebo overenie CA a servera\n"
 " nesmie byť obchádzané. Zachovajte pravidlá D-Bus balíka: skupina "
 
+msgid "Its runtime dependencies are the tools its features actually use."
+msgstr ""
+
 msgid "iwd"
 msgstr "iwd"
 
 msgid "Keep the Alpine branch on a currently supported release with "
 msgstr "Udržiavaj alpskú vetvu na aktuálne podporovanej verzii s "
+
+msgid "Keeping Flatpaks up to date"
+msgstr ""
+
+msgid "Keeping it current"
+msgstr ""
 
 msgid ""
 "Keeping the Alpine base current, upgrading pinned inputs, signing keys and "
@@ -10014,14 +12242,27 @@ msgstr ""
 "Udržiavaním aktuálnej alpskej základne, aktualizáciou pripevnených vstupov, "
 "podpisovaním kľúčov a rotáciou kľúčov."
 
+msgid "Keeping the machine honest"
+msgstr ""
+
 msgid "Kernel"
 msgstr "Jadro"
 
 msgid "Kernel and system tuning"
 msgstr "Tuning jadra a systému"
 
+#, fuzzy
+msgid "Kernel arguments it adds"
+msgstr "Jadrá sú zabudované v\n"
+
 msgid "kernel is not one of these origins."
 msgstr "jadro nie je jedným z týchto pôvodov."
+
+msgid ""
+"Kernel modules are signed by a UFLinux key, so a module that did not come "
+"from a\n"
+"UFLinux package is not loaded without a policy change. See\n"
+msgstr ""
 
 msgid "Kernel names are UFLinux "
 msgstr "Názvy jadier sú UFLinux "
@@ -10050,6 +12291,10 @@ msgstr "Klávesy"
 msgid "Language & Region"
 msgstr "Jazyk a región"
 
+#, fuzzy
+msgid "Language & Region settings with the display language selected"
+msgstr "UFlinux Inštalácia zobrazujúca výber jazyka displeja"
+
 msgid "Language, keyboard and time"
 msgstr "Jazyk, klávesnica a čas"
 
@@ -10072,6 +12317,9 @@ msgstr ""
 
 msgid "Layer"
 msgstr "vrstva"
+
+msgid "Layout, rotation and scale of each display."
+msgstr ""
 
 msgid "Leaf logo"
 msgstr "logo Leaf"
@@ -10113,6 +12361,12 @@ msgstr ""
 "živé spustenie, inštalácia a reštart po inštalácii pri každom "
 "nakonfigurovanom spustení. BIOS tiež cvičí Wi-Fi prostredníctvom hwsim."
 
+#, fuzzy
+msgid "Live CPU, memory, disk, network and process activity"
+msgstr ""
+"Sledujte v reálnom čase vyťaženie CPU, pamäte, disku, siete a procesov v "
+"Mission Center."
+
 msgid "live image"
 msgstr "live image"
 
@@ -10134,6 +12388,10 @@ msgstr "Živé sériové prihlasovanie"
 msgid "Live session credentials"
 msgstr "Údaje na prihlasovanie do živej relácie"
 
+#, fuzzy
+msgid "Local audio"
+msgstr "Umiestnenie"
+
 msgid "locale implementation notes"
 msgstr "Poznámky k implementácii locale"
 
@@ -10145,6 +12403,10 @@ msgstr "Uzamknúť"
 
 msgid "Lock the screen"
 msgstr "Zablokovať obrazovku"
+
+#, fuzzy
+msgid "Locked"
+msgstr "Uzamknúť"
 
 msgid "locked root"
 msgstr "Zablokovaný root"
@@ -10161,11 +12423,21 @@ msgstr "Pri odhlásení, restarte a vypnutí sa vyžaduje potvrdenie s "
 msgid "Logging in and locking"
 msgstr "Prihlásenie a uzamknutie"
 
+msgid "Logical Volumes"
+msgstr ""
+
 msgid "login screen"
 msgstr "prihlasovacia obrazovka"
 
+#, fuzzy
+msgid "Look at the drive in "
+msgstr "Vyberte jednotku v "
+
 msgid "Loupe"
 msgstr "Loupe"
+
+msgid "Low space"
+msgstr ""
 
 msgid "LVM"
 msgstr "LVM"
@@ -10178,6 +12450,10 @@ msgstr "m"
 
 msgid "Machines and boards"
 msgstr "Počítače a dosky"
+
+#, fuzzy
+msgid "Mail, with a "
+msgstr ", každý s "
 
 msgid "Main navigation"
 msgstr "Hlavná navigácia"
@@ -10208,6 +12484,9 @@ msgstr ""
 msgid "Make default"
 msgstr "Nastaviť ako predvolenú"
 
+msgid "Making it look right"
+msgstr ""
+
 msgid "Mako"
 msgstr "Mako"
 
@@ -10222,6 +12501,13 @@ msgstr "Spravovať → Nastavenia"
 
 msgid "Manage → Repositories"
 msgstr "Spravovať → Repozitáre"
+
+msgid "Manage → Sign-in background"
+msgstr ""
+
+#, fuzzy
+msgid "Manage → Sign-in screen"
+msgstr "Spravovať → Nastavenia"
 
 msgid "Manage → Updates"
 msgstr "Spravovať → Aktualizácie"
@@ -10290,6 +12576,14 @@ msgstr ""
 "aplikáciou. Preto grafy pokrývajú celý stroj bez toho, aby ste celé "
 "rozhranie spúšťali ako správca."
 
+msgid ""
+"Mission Center lists CPU, memory and disk activity and lets you end a "
+"process."
+msgstr ""
+
+msgid "Mission Center showing CPU graphs with process and memory details"
+msgstr ""
+
 msgid "Models"
 msgstr "Modely"
 
@@ -10328,6 +12622,10 @@ msgstr "Väčšina stolových počítačov chce "
 msgid "Motion"
 msgstr "Pohyb"
 
+#, fuzzy
+msgid "Mount"
+msgstr "Pripojiť na "
+
 msgid "Mount at "
 msgstr "Pripojiť na "
 
@@ -10336,6 +12634,9 @@ msgid ""
 msgstr ""
 "Namontujte dva odlišné, zapisovateľné, prázdne XFS tenké zväzky z toho "
 "istého poolu na\n"
+
+msgid "Mounting your own USB stick or card"
+msgstr ""
 
 msgid "Move the window to an adjacent display"
 msgstr "Presuň okno na susedný displej"
@@ -10349,12 +12650,25 @@ msgstr "Presun z labwc do Pila"
 msgid "Multiple monitors"
 msgstr "Viacero monitorov"
 
+msgid "Music"
+msgstr ""
+
+msgid "Music Player"
+msgstr ""
+
 # Matched against installed GNOME translation catalogs.
 msgid "Mute"
 msgstr "Stlmiť"
 
+#, fuzzy
+msgid "My Account"
+msgstr " účet;"
+
 msgid "n"
 msgstr "n"
+
+msgid "Names in your language"
+msgstr ""
 
 msgid "Naming"
 msgstr "Počasovanie"
@@ -10411,6 +12725,9 @@ msgstr ""
 "Prechádzajte priečinkami, používajte karty a rozdelené zobrazenia a "
 "pripájajte jednotky a sieťové zdieľania v UFLinux Files."
 
+msgid "needs a reboot afterwards"
+msgstr ""
+
 msgid "Neither. The session is Pila, the "
 msgstr "Ani jedno. Sesia je Pila, "
 
@@ -10419,6 +12736,9 @@ msgstr "Sieť"
 
 msgid "Network setup with example Wi-Fi and the option to continue offline"
 msgstr "Nastavenie siete s príkladom Wi-Fi a možnosťou pokračovať offline"
+
+msgid "Network, Bluetooth, sound, power, displays, users and the desktop"
+msgstr ""
 
 msgid "Networking"
 msgstr "Sieťovanie"
@@ -10460,11 +12780,22 @@ msgstr "Nové rozloženie"
 msgid "New Shortcut…"
 msgstr "Nový odkaz…"
 
+#, fuzzy
+msgid "NIST P-384, SHA-384"
+msgstr "Kľúč EC NIST P-384 a SHA-384"
+
 msgid "No artificial delay is added to a normal boot either way."
 msgstr "Do normálneho štartu sa v žiadnom prípade nepridáva umelé zdržanie."
 
 msgid "no automatic filesystem snapshots"
 msgstr "žiadne automatické snímky súborového systému"
+
+msgid ""
+"No firewall is enabled, because the desktop installs no listening services "
+"for one to\n"
+"protect. What that means for a machine on a shared network, and what changes "
+"it, is in\n"
+msgstr ""
 
 msgid "No global "
 msgstr "Žiadne globálne "
@@ -10479,6 +12810,14 @@ msgstr "Nenašli sa žiadne jazyky."
 
 msgid "no matching driver"
 msgstr "žiadny zodpovedajúci ovládač"
+
+msgid ""
+"No sound usually means the wrong output is selected, not that audio is "
+"broken. Open\n"
+msgstr ""
+
+msgid "No tool on this machine can read that format."
+msgstr ""
 
 msgid ""
 "No. It is OpenRC, as Alpine is. Boot services run in parallel where "
@@ -10499,6 +12838,9 @@ msgstr ""
 msgid "Non-native architectures need QEMU user emulation and "
 msgstr "Nepôvodné architektúry potrebujú užívateľskú emuláciu QEMU a "
 
+msgid "None"
+msgstr ""
+
 msgid ""
 "None of this is a fork of Alpine. UFLinux builds a set of custom packages on "
 "top of a\n"
@@ -10514,6 +12856,9 @@ msgstr "žiadne, GRUB BIOS bootovacia particia"
 msgid "not"
 msgstr "nie"
 
+msgid "Not mounted"
+msgstr ""
+
 msgid "Not supported. UEFI images boot with Secure Boot "
 msgstr "Nie je podporované. UEFI obrazy sa spúšťajú s Secure Boot "
 
@@ -10525,6 +12870,15 @@ msgstr "Poznámky"
 
 msgid "Notes for Pi users"
 msgstr "Poznámky pre používateľov Pi"
+
+msgid "Nothing after the firmware logo."
+msgstr ""
+
+msgid "Nothing happens when I press Print Screen."
+msgstr ""
+
+msgid "Nothing in your own session; the first system change asks."
+msgstr ""
 
 msgid ""
 "Nothing is read from a board table. The service looks at the machine it is "
@@ -10546,6 +12900,12 @@ msgstr ""
 "vrátiť sa. Stiahnuté indexy sa zachovávajú tak, ako prišli, a cache sa z "
 "nich vytvorí offline, ak požiadaš."
 
+#, fuzzy
+msgid "Nothing."
+msgstr ""
+"Ne\n"
+"robiť nič"
+
 msgid "notification centre"
 msgstr "centrum oznámení"
 
@@ -10560,6 +12920,9 @@ msgstr "Nura, distribúcia postmarketOS, sa teraz používa "
 
 msgid "NVIDIA Graphics"
 msgstr "Grafika NVIDIA"
+
+msgid "NVIDIA machines and gpu-unlock"
+msgstr ""
 
 msgid "NVIDIA-enabled x86_64 installations"
 msgstr "NVIDIA-povolené x86_64 inštalácie"
@@ -10594,6 +12957,10 @@ msgstr "Na sériovej konzole použite "
 
 msgid "On a "
 msgstr "V "
+
+#, fuzzy
+msgid "On a machine that runs the NVIDIA driver, "
+msgstr "), a inštalácia alebo odstránenie ovládača NVIDIA ("
 
 msgid "On an Ubuntu 26.04 build host, install "
 msgstr "Na hostiteľovi súboru Ubuntu 26.04 nainštaluj "
@@ -10643,6 +13010,10 @@ msgstr ""
 "logotyp \n"
 " pod logo firmvéru, keď ACPI "
 
+#, fuzzy
+msgid "On the "
+msgstr "Otvorte "
+
 msgid "On the live image, the desktop logs in automatically as "
 msgstr "Na živej obrazovke sa plocha prihlasuje automaticky ako "
 
@@ -10688,8 +13059,18 @@ msgstr ""
 msgid "One disk, both firmware classes"
 msgstr "Jeden disk, obe triedy firmvéru"
 
+msgid "One line, two publishers"
+msgstr ""
+
+msgid "One package, addressed by its own checksum."
+msgstr ""
+
 msgid "One sidecar per image"
 msgstr "Jeden sidecar na obraz"
+
+#, fuzzy
+msgid "One source did not answer."
+msgstr "Keď repozitár neodpovedá"
 
 msgid "only"
 msgstr "len"
@@ -10711,6 +13092,9 @@ msgstr ""
 "nemá zswap, sa stále spúšťa\n"
 "s komprimovaným swapom a "
 
+msgid "Only me"
+msgstr ""
+
 msgid ""
 "Only one screen can control setup at a time. To switch screens, return to\n"
 msgstr ""
@@ -10723,6 +13107,10 @@ msgstr "Len PowerPC používa generický Alpine kernel."
 msgid "Open "
 msgstr "Otvoriť "
 
+#, fuzzy
+msgid "Open a "
+msgstr "Otvoriť "
+
 msgid ""
 "Open a destination folder and a source folder in two tabs. Right-click the\n"
 "second tab and choose "
@@ -10730,6 +13118,9 @@ msgstr ""
 "Otvorte cieľovú priečinku a zdrojovú priečinku vo dvoho kartách. Kliknite "
 "pravým tlačidlom myši na\n"
 "druhú kartu a vyberte "
+
+msgid "Open a folder in Files, or a new tab in a running window."
+msgstr ""
 
 msgid ""
 "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, "
@@ -10770,8 +13161,15 @@ msgstr "Otvoriť skener dokumentov"
 msgid "Open Live Shell"
 msgstr "Otvoriť živú shell"
 
+#, fuzzy
+msgid "Open one application's page."
+msgstr "Otvoriť a pripnúť aplikácie"
+
 msgid "Open taskbar Search"
 msgstr "Otvorenie panela úloh Vyhľadávanie"
+
+msgid "Open that page and press its install button."
+msgstr ""
 
 msgid "Open the "
 msgstr "Otvorte "
@@ -10779,11 +13177,17 @@ msgstr "Otvorte "
 msgid "Open the app page. If it has more than one offer, use "
 msgstr "Otvorte stránku aplikácie. Ak má viac ako jednu ponuku, použite "
 
+msgid "Open the clock to see the calendar and everything you have missed."
+msgstr ""
+
 msgid "Open the overlay and select recording mode."
 msgstr "Otvorte prekrytie a vyberte režim nahrávania."
 
 msgid "Open the Start menu"
 msgstr "Otvorte ponuku Štart"
+
+msgid "Open, create and extract archives"
+msgstr ""
 
 msgid "Opening a terminal"
 msgstr "Otváranie terminálu"
@@ -10876,6 +13280,11 @@ msgid "out of process"
 msgstr "mimo procesu"
 
 # Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Output"
+msgstr "Výstupy"
+
+# Matched against installed GNOME translation catalogs.
 msgid "Outputs"
 msgstr "Výstupy"
 
@@ -10914,11 +13323,29 @@ msgstr "katalóg balíčkov"
 msgid "Package repository"
 msgstr "repozitár balíkov"
 
+#, fuzzy
+msgid "packaged"
+msgstr "balík"
+
+#, fuzzy
+msgid "Packaged applications live in the "
+msgstr ""
+"\n"
+"balík a je povolený v "
+
 msgid "Packaged desktop defaults"
 msgstr "výchozí nastavenia balíčkovaného desktopu"
 
+#, fuzzy
+msgid "packages"
+msgstr "balíky"
+
 msgid "Packages"
 msgstr "balíky"
+
+#, fuzzy
+msgid "Packages and repositories"
+msgstr "repozitár balíkov"
 
 msgid "Packages catalog"
 msgstr "katalóg balíkov"
@@ -10963,11 +13390,28 @@ msgstr ""
 msgid "Partition"
 msgstr "Rozdelenie"
 
+msgid "Partitions, file systems, encryption, health checks and disk images"
+msgstr ""
+
+msgid ""
+"Passwords you type into the desktop are kept where a desktop should keep "
+"them:\n"
+"Email uses the system keyring, and Files keeps network-share credentials in\n"
+msgstr ""
+
 msgid "patched ConnMan: runtime, OpenRC, dev, docs, debug (seven)"
 msgstr "opravený ConnMan: runtime, OpenRC, dev, docs, debug (sedem)"
 
 msgid "patched recorder: runtime, dev, docs, debug (four)"
 msgstr "opravený recorder: runtime, dev, docs, debug (štyri)"
+
+msgid ""
+"Patches are downstream changes that upstream does not have yet, kept as a "
+"series\n"
+"rather than a fork. Each one carries a comment saying what it does and why "
+"UFLinux\n"
+"wants it, and the goal is always to send it upstream and delete the file."
+msgstr ""
 
 msgid "Path"
 msgstr "Cesta"
@@ -11033,6 +13477,13 @@ msgstr ""
 "notebookov, prechody batérie\n"
 " a pozastavenie/pokračovanie vyžadujú samostatné hardvérové testy — pozri\n"
 
+#, fuzzy
+msgid "Pictures"
+msgstr "Architektúra"
+
+msgid "Pictures, with rotation and zoom"
+msgstr ""
+
 msgid "Pictures/Screenshots"
 msgstr "Pictures/Screenshots"
 
@@ -11064,6 +13515,12 @@ msgstr ""
 "podporuje výstup SDR. Táto verzia nepodporuje dotykové obrazovky ani "
 "grafické tablety."
 
+msgid "Pinned applications and the panel's position."
+msgstr ""
+
+msgid "Pins are re-checked once a day by a script per package: "
+msgstr ""
+
 msgid "PipeWire and WirePlumber, with "
 msgstr "PipeWire a WirePlumber, s "
 
@@ -11082,8 +13539,15 @@ msgstr "pipewire-pulse"
 msgid "pkgs.uflinux.org"
 msgstr "pkgs.uflinux.org"
 
+msgid "Plain text and source files"
+msgstr ""
+
 msgid "Playback controls"
 msgstr "Ovládanie prehrávania"
+
+#, fuzzy
+msgid "Plugging something in"
+msgstr "Keď niečo zlyhá"
 
 msgid "Pointer"
 msgstr "Ukazovateľ"
@@ -11105,6 +13569,10 @@ msgstr "Akcie napájania"
 
 msgid "Power management"
 msgstr "Správa napájania"
+
+#, fuzzy
+msgid "power profile"
+msgstr "), profil napájania ("
 
 msgid "Power profile drop-ins"
 msgstr "Vložky profilu napájania"
@@ -11133,8 +13601,26 @@ msgstr "Stlačte "
 msgid "Press Print Screen to choose the part of the desktop to capture."
 msgstr "Stlačte Print Screen na výber časti plochy, ktorú sa má zachytiť."
 
+#, fuzzy
+msgid "Preview and install fonts"
+msgstr "Nájdite a nainštalujte aplikáciu"
+
 msgid "Previous gzip/XZ image"
 msgstr "Predchádzajúci obraz gzip/XZ"
+
+#, fuzzy
+msgid ""
+"Print\n"
+"Screen"
+msgstr "Print Screen"
+
+#, fuzzy
+msgid "Print "
+msgstr "Tlač"
+
+#, fuzzy
+msgid "Print Preview"
+msgstr "Print Screen"
 
 msgid "Print Screen"
 msgstr "Print Screen"
@@ -11157,6 +13643,9 @@ msgstr "Tlač a skenovanie sú nainštalované v každom systéme UFLinux, ale "
 msgid "Printing and scanning ship "
 msgstr "Tlač a skenovanie odosielajú "
 
+msgid "Printing shows no printers."
+msgstr ""
+
 msgid "Privacy and video playback"
 msgstr "Súkromie a prehrávanie videa"
 
@@ -11172,11 +13661,27 @@ msgstr "Problém"
 msgid "Process"
 msgstr "Proces"
 
+#, fuzzy
+msgid "Process Viewer"
+msgstr "Procesy"
+
 msgid "Processes"
 msgstr "Procesy"
 
+#, fuzzy
+msgid "Processes in a terminal"
+msgstr "Otváranie terminálu"
+
 msgid "Processor"
 msgstr "Procesor"
+
+#, fuzzy
+msgid "Project"
+msgstr "Vysunie"
+
+#, fuzzy
+msgid "Prompt"
+msgstr " podnety"
 
 msgid "Provenance control"
 msgstr "Kontrola proveniencie"
@@ -11199,6 +13704,9 @@ msgstr ""
 "pre všetkých päť úloh firmvéru. Skontrolujte výsledky pracovného toku a "
 "priložené správy, aby ste zistili výsledok\n"
 "konkrétnej kompilácie."
+
+msgid "published by its upstream"
+msgstr ""
 
 msgid "Pull requests, pushes to "
 msgstr "Pull requests, pushes do "
@@ -11240,6 +13748,17 @@ msgstr "Ukončiť"
 msgid "R"
 msgstr "R"
 
+msgid "Radio state and paired devices. The other verbs drive pairing."
+msgstr ""
+
+#, fuzzy
+msgid "Radios and the whole stack."
+msgstr "Ako číta celý systém"
+
+msgid ""
+"Raise the scale to make text and icons larger on a high-resolution display."
+msgstr ""
+
 msgid "RAM / 2"
 msgstr "RAM / 2"
 
@@ -11265,11 +13784,41 @@ msgstr ""
 "revíziu, takže\n"
 "nesúvisiaci oficiálny balík nemôže ticho odstrániť opravu."
 
+msgid "Read "
+msgstr ""
+
+#, fuzzy
+msgid "Read a PDF, with a "
+msgstr ", každý s "
+
 msgid "Read and send mail with the Email application on UFLinux."
 msgstr "Čítajte a posielajte poštu s aplikáciou Email v UFLinux."
 
+#, fuzzy
+msgid "Read one JSON request on standard input and run it."
+msgstr ""
+" číta svoju žiadosť zo štandardného\n"
+"vstupu; "
+
+msgid ""
+"Read the two versions side by side, keep what you need, then delete the\n"
+msgstr ""
+
+msgid "Read what the machine has to say."
+msgstr ""
+
+#, fuzzy
+msgid "Read-only"
+msgstr "len"
+
 msgid "Reading notifications later"
 msgstr "Čítanie oznámení neskôr"
+
+msgid ""
+"Reading the index needs a package manager that understands its compression. "
+"That\n"
+"is the capability "
+msgstr ""
 
 msgid "Real "
 msgstr "Reálny "
@@ -11346,24 +13895,6 @@ msgstr "Obnoviť"
 msgid "Regional formats"
 msgstr "Regionálne formáty"
 
-msgid "ReGreet (one)"
-msgstr "ReGreet (jeden)"
-
-msgid ""
-"ReGreet as the greeter, using the adw-gtk3 dark theme, starting the UFLinux "
-"desktop\n"
-"directly with no session selector;"
-msgstr ""
-"ReGreet ako uvítací program, s použitím tmavého motívu adw-gtk3, spúšťanie "
-"UFLinux plochy\n"
-" priamo bez výberu relácie;"
-
-msgid "ReGreet with the adw-gtk3 dark theme"
-msgstr "ReGreet s tmavým témou adw-gtk3"
-
-msgid "ReGreet, adw-gtk3 dark, no session picker"
-msgstr "ReGreet, adw-gtk3 tmavé, bez výberu relácie"
-
 msgid "Relationship to Settings"
 msgstr "Vzťah k Nastaveniam"
 
@@ -11404,6 +13935,20 @@ msgstr "Konfigurácia služieb Vzdialeného pultu"
 msgid "Remove"
 msgstr "Odstrániť"
 
+#, fuzzy
+msgid "Remove an app in "
+msgstr "Na odstránenie aplikácie ju otvorte z "
+
+msgid ""
+"Removing a catalogue in Store does not remove the applications installed "
+"from it:\n"
+"they stay and keep working, they simply stop offering updates."
+msgstr ""
+
+#, fuzzy
+msgid "Removing an application"
+msgstr "Otvoriť a pripnúť aplikácie"
+
 msgid "Renderer selection"
 msgstr "Výber renderera"
 
@@ -11440,6 +13985,9 @@ msgstr "Reprodukovateľnosť a prehľad regresií"
 msgid "Require separate hardware tests"
 msgstr "Vyžadovať samostatné hardvérové testy"
 
+msgid "Resize"
+msgstr ""
+
 msgid "resolved-package inventory"
 msgstr "inventár resolved-package"
 
@@ -11449,11 +13997,27 @@ msgstr "Reštartovať"
 msgid "Restart now"
 msgstr "Reštartovať teraz"
 
+#, fuzzy
+msgid ""
+"Restore default\n"
+"wallpaper"
+msgstr "Obnoviť predvolenú tapetu"
+
 msgid "Restore default wallpaper"
 msgstr "Obnoviť predvolenú tapetu"
 
 msgid "Restore Defaults"
 msgstr "Obnoviť predvolené hodnoty"
+
+#, fuzzy
+msgid ""
+"Restore Disk\n"
+"Image"
+msgstr "Obnoviť to"
+
+#, fuzzy
+msgid "Restore Disk Image"
+msgstr "Obnoviť to"
 
 msgid "Restore it"
 msgstr "Obnoviť to"
@@ -11470,8 +14034,18 @@ msgstr "Uchovávanie a limity"
 msgid "Retry"
 msgstr "Skúsiť znova"
 
+msgid "Revalidated constantly, so "
+msgstr ""
+
+msgid "Revalidated constantly."
+msgstr ""
+
 msgid "reveals the "
 msgstr "zobrazí aplikáciu "
+
+#, fuzzy
+msgid "Review a downloaded package or bundle."
+msgstr "Na preskúmanie stiahnutého "
 
 msgid "Review and finish"
 msgstr "Prehľad a dokončenie"
@@ -11534,11 +14108,20 @@ msgstr "Úložný systém root"
 msgid "Root installs recipe dependencies with "
 msgstr "Root inštaluje závislosti receptu s "
 
+msgid "Rule out the graphics driver."
+msgstr ""
+
+msgid "Rule out your own settings."
+msgstr ""
+
 msgid "Run "
 msgstr "Spustiť "
 
 msgid "Run Benchmark"
 msgstr "Spustiť benchmark"
+
+msgid "Run commands in the terminal to inspect and control your computer."
+msgstr ""
 
 msgid ""
 "Run privileged builds on a machine you are willing to destroy. The build "
@@ -11559,6 +14142,10 @@ msgstr ""
 
 msgid "Running the UFLinux device image on Raspberry Pi 3, 4 and 5."
 msgstr "Spúšťanie UFLinux obrazu zariadenia na Raspberry Pi 3, 4 a 5."
+
+msgid ""
+"Runs a memory test instead of booting. Appears when the test is installed."
+msgstr ""
 
 msgid "S"
 msgstr "S"
@@ -11581,13 +14168,27 @@ msgstr "Mierka"
 msgid "Scan"
 msgstr "Hľadať"
 
+msgid "Scan on a local or network scanner; appears once printing is on"
+msgstr ""
+
 msgid "Scanning"
 msgstr "Skenovanie"
+
+msgid "Scope"
+msgstr ""
 
 msgid "Screen"
 msgstr "Obrazovka"
 
+#, fuzzy
+msgid "Screen blanking and suspend timers."
+msgstr " na párovanie a odosielanie súborov."
+
 msgid "Screen capture"
+msgstr "Záber obrazovky"
+
+#, fuzzy
+msgid "Screen Capture"
 msgstr "Záber obrazovky"
 
 msgid "Screen capture guide"
@@ -11595,6 +14196,9 @@ msgstr "Príručka k záberu obrazovky"
 
 msgid "Screen capture settings"
 msgstr "Nastavenia záberu obrazovky"
+
+msgid "Screen lock is on "
+msgstr ""
 
 msgid "Screenshot and recording overlay"
 msgstr "Prekrytie snímky obrazovky a nahrávania"
@@ -11606,6 +14210,10 @@ msgid "Screenshot to be added"
 msgstr "Snímka obrazovky doplní neskôr"
 
 msgid "Screenshots and recording"
+msgstr "Snímky obrazovky a nahrávanie"
+
+#, fuzzy
+msgid "Screenshots and short screen recordings"
 msgstr "Snímky obrazovky a nahrávanie"
 
 msgid "Search"
@@ -11627,8 +14235,15 @@ msgstr ""
 "Vyhľadávanie zobrazuje zhodujúce sa aplikácie nad súbormi a zobrazí akcie "
 "pre vybraný výsledok."
 
+#, fuzzy
+msgid "Searching the web Store"
+msgstr "Internetový obchod"
+
 msgid "Secure Boot"
 msgstr "Secure Boot"
+
+msgid "Security and privileges"
+msgstr ""
 
 msgid "See "
 msgstr "Zobraziť "
@@ -11638,6 +14253,9 @@ msgstr "Zobraziť "
 
 msgid "Select "
 msgstr "Vybrať "
+
+msgid "Select a copy to manage it."
+msgstr ""
 
 msgid ""
 "Select a display in the preview or its matching tab. Drag it into place or\n"
@@ -11762,6 +14380,10 @@ msgstr "Nastavenie účtu"
 msgid "Settings"
 msgstr "Nastavenia"
 
+#, fuzzy
+msgid "Settings → About"
+msgstr "Nastavenia → Napájanie"
+
 msgid "Settings → Appearance"
 msgstr "Nastavenia → Vzhľad"
 
@@ -11770,6 +14392,10 @@ msgstr "Nastavenia → Vzhľad → Náhľady okien"
 
 msgid "Settings → Bluetooth"
 msgstr "Nastavenia → Bluetooth"
+
+#, fuzzy
+msgid "Settings → Date & Time"
+msgstr "Nastavenia → Stránky"
 
 msgid "Settings → Default Applications"
 msgstr "Nastavenia → Výchozí aplikácie"
@@ -11792,6 +14418,10 @@ msgstr "Nastavenia → Jazyk a oblasť"
 msgid "Settings → Network"
 msgstr "Nastavenia → Sieť"
 
+#, fuzzy
+msgid "Settings → Network → Enterprise Wi-Fi"
+msgstr "Nastavenia → Sieť"
+
 msgid "Settings → NVIDIA Graphics"
 msgstr "Nastavenia → NVIDIA Grafika"
 
@@ -11812,6 +14442,18 @@ msgstr "Nastavenia → Zachytenie obrazovky"
 
 msgid "Settings → Screen Capture"
 msgstr "Nastavenia → Zachytenie obrazovky"
+
+#, fuzzy
+msgid "Settings → Sound"
+msgstr "Nastavenia → Napájanie"
+
+#, fuzzy
+msgid "Settings → Users"
+msgstr "Nastavenia → Napájanie"
+
+#, fuzzy
+msgid "Settings → Users → Manage → Sign-in screen"
+msgstr "Nastavenia → Vzhľad → Náhľady okien"
 
 msgid "Settings → Window Tiling"
 msgstr "Nastavenia → Rozdelenie okien"
@@ -11872,6 +14514,10 @@ msgstr "Inštalátor používa "
 msgid "shared XFS root and home"
 msgstr "zdieľaný XFS root a home"
 
+#, fuzzy
+msgid "Shift+Print Screen"
+msgstr "Print Screen"
+
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
 "and release status."
@@ -11910,6 +14556,10 @@ msgstr "Zobraziť spúšťaciu ponuku."
 msgid "Show the desktop"
 msgstr "Zobraziť plochu"
 
+#, fuzzy
+msgid "Show the GRUB menu again. See "
+msgstr "Zobraziť spúšťaciu ponuku."
+
 msgid "Show the virtual desktop Overview"
 msgstr "Zobraziť virtuálnu plochu Prehľad"
 
@@ -11918,6 +14568,18 @@ msgstr "Vypnúť"
 
 msgid "Shut Down"
 msgstr "Vypnúť"
+
+msgid ""
+"Sign the user out before removing their account. By default, Settings moves "
+"their\n"
+"home folder to a protected location under "
+msgstr ""
+
+msgid "Sign-in screen and desktop lock"
+msgstr ""
+
+msgid "Sign-in screen and desktop lock (one)"
+msgstr ""
 
 msgid "Signed APKs plus "
 msgstr "Podpísané APK plus "
@@ -11936,6 +14598,10 @@ msgstr ""
 "Prihlásenie spustí malého startéra relácie, ktorý pripraví vaše prostredie "
 "pracovnej plochy a potom naštartuje kompozitor. Naštartuje zvuk, tlačového "
 "pomocníka a "
+
+#, fuzzy
+msgid "Signing key"
+msgstr "Podpisovacie kľúče"
 
 msgid "Signing keys"
 msgstr "Podpisovacie kľúče"
@@ -11985,6 +14651,9 @@ msgstr "MALÉ V JADRE. NA TVOJE PRESKÚMANIE."
 msgid "Small footprint."
 msgstr "Malá stopa."
 
+msgid "SMART attributes"
+msgstr ""
+
 msgid "Snap the focused window to that screen edge"
 msgstr "Prichyť zamerané okno k tomu okraju obrazovky"
 
@@ -11993,6 +14662,15 @@ msgstr "Aplikácie"
 
 msgid "Software centre"
 msgstr "Centrum softvéru"
+
+msgid ""
+"Software comes from one signed repository, and every package file is "
+"addressed by\n"
+"its own checksum. See "
+msgstr ""
+
+msgid "Software on UFLinux is installed, updated and removed as "
+msgstr ""
 
 msgid "Software suites with downloads unavailable offline"
 msgstr "Softvérové súpravy s stiahnutiami nedostupnými offline"
@@ -12013,6 +14691,10 @@ msgid "Sound"
 msgstr "Zvuk"
 
 msgid "Sound and audio"
+msgstr "Zvuk a audio"
+
+#, fuzzy
+msgid "Sound and input"
 msgstr "Zvuk a audio"
 
 msgid "Source"
@@ -12102,8 +14784,23 @@ msgstr "Spusti alebo zabezpeč, aby bol skrytý rezidentný proces"
 msgid "Start service"
 msgstr "Spustiť službu"
 
+#, fuzzy
+msgid "Start services one at a time."
+msgstr "Spustiť službu"
+
+#, fuzzy
+msgid "Start UFlinux"
+msgstr "Vyskúšať UFlinux"
+
 msgid "Start with the essentials."
 msgstr "Začni s podstatným."
+
+msgid "Start with the two lines that tell you most of what a report needs:"
+msgstr ""
+
+msgid ""
+"Starts the machine without the desktop: a text login, with the network up."
+msgstr ""
 
 msgid "starts the print scheduler and the network discovery service,"
 msgstr "spustí tlačový plánovač a službu objavovania v sieti,"
@@ -12138,6 +14835,9 @@ msgstr "Zostať na podporovanej základni"
 msgid "Staying on a supported combination"
 msgstr "Zostať na podporovanej kombinácii"
 
+msgid "Steps of five, in either direction."
+msgstr ""
+
 msgid "Still open"
 msgstr "Stále otvorené"
 
@@ -12150,8 +14850,25 @@ msgstr "Obchod"
 msgid "Store → Discover"
 msgstr "Úložisko → Objevovať"
 
+#, fuzzy
+msgid "Store → Manage → Installed"
+msgstr "Spravovať → Inštalované"
+
+#, fuzzy
+msgid "Store → Manage → Preferences"
+msgstr "Spravovať → Nastavenia"
+
 msgid "Store and package catalog online"
 msgstr "Internetový obchod a katalóg balíčkov"
+
+msgid "Store says the catalogue has not been built yet."
+msgstr ""
+
+msgid "Store sources, refresh interval, install scope."
+msgstr ""
+
+msgid "Store still shows the rest. Check the connection, then "
+msgstr ""
 
 msgid "Store the same PEM pair as "
 msgstr "Uložte rovnaký PEM pár ako "
@@ -12161,6 +14878,10 @@ msgstr "store.uflinux.org"
 
 msgid "Stripped executables: "
 msgstr "Ostrihané spúšťateľné súbory: "
+
+#, fuzzy
+msgid "Subpackages"
+msgstr " podbalíky "
 
 msgid "Super+Down"
 msgstr "Super+Down"
@@ -12196,7 +14917,14 @@ msgstr "Podporované"
 msgid "Suspend"
 msgstr "Uspať"
 
+msgid "Switch the power profile without opening a panel."
+msgstr ""
+
 msgid "Switch to "
+msgstr "Prepnúť na "
+
+#, fuzzy
+msgid "Switch user"
 msgstr "Prepnúť na "
 
 msgid "Switch workspace"
@@ -12205,7 +14933,24 @@ msgstr "Prepnúť pracovný priestor"
 msgid "switched off by default"
 msgstr "vypnuté predvolene"
 
+msgid "Symptom"
+msgstr ""
+
+#, fuzzy
+msgid "System"
+msgstr "Súborový systém"
+
 msgid "System Information"
+msgstr "Informácie o systéme"
+
+msgid ""
+"System Information lists every storage device the kernel found, with its "
+"model,\n"
+"capacity and driver, and exports the list as a report — see\n"
+msgstr ""
+
+#, fuzzy
+msgid "System Monitor"
 msgstr "Informácie o systéme"
 
 msgid ""
@@ -12213,14 +14958,25 @@ msgid ""
 msgstr ""
 "Systémové balíky, jadrá, aplikácie a prehliadač zdieľajú jeden kľúč P-384, "
 
+#, fuzzy
+msgid "System tools"
+msgstr "Systémové nástroje a komponenty"
+
 msgid "System tools and components"
 msgstr "Systémové nástroje a komponenty"
+
+#, fuzzy
+msgid "System-wide defaults live under "
+msgstr "Predvolby používateľa sa nachádzajú pod "
 
 msgid "Systems obtain kernel updates from "
 msgstr "Systémy získavajú aktualizácie jadra z "
 
 msgid "Tab"
 msgstr "Tab"
+
+msgid "Take a picture with the machine's camera"
+msgstr ""
 
 msgid ""
 "Take screenshots or record part of your UFLinux desktop using the Print "
@@ -12253,6 +15009,10 @@ msgstr "Vyhľadávanie na paneli úloh zobrazuje zhodujúce sa aplikace a súbor
 msgid "Tasks"
 msgstr "Úlohy"
 
+#, fuzzy
+msgid "Templates"
+msgstr "Aktualizácie"
+
 msgid ""
 "Ten package origins run independently on each architecture. They include "
 msgstr "Desať zdrojov balíkov beží nezávisle na každej architektúre. Zahŕňajú "
@@ -12262,6 +15022,9 @@ msgstr "Terminál"
 
 msgid "Terminal (Ptyxis)"
 msgstr "Terminál (Ptyxis)"
+
+msgid "Test memory (Memtest86+)"
+msgstr ""
 
 msgid ""
 "Test-only hostapd and dnsmasq packages are not desktop dependencies, and the "
@@ -12276,6 +15039,14 @@ msgstr ""
 "Chýbajúce testovacie\n"
 "facility zlyhajú pri gate, namiesto toho, aby ticho tvrdili pokrytie."
 
+#, fuzzy
+msgid "Text Editor"
+msgstr "Editor textu GNOME"
+
+#, fuzzy
+msgid "Text installer"
+msgstr "Instalátor na základe textu"
+
 msgid "text setup wizard"
 msgstr "Príručka nastavenia textu"
 
@@ -12284,6 +15055,11 @@ msgstr "Instalátor na základe textu"
 
 msgid "Text-based Installer"
 msgstr "Instalátor na základe textu"
+
+msgid ""
+"That control talks to the monitor over DDC/CI, and some monitors ignore it. "
+"Use the monitor's own menu."
+msgstr ""
 
 msgid ""
 "That device tree describes the display pipeline and its HDMI output, so a "
@@ -12299,6 +15075,12 @@ msgid "That driver is "
 msgstr "Ten ovládač je "
 
 msgid ""
+"That is the fifteen-second rollback: a mode the panel cannot confirm is "
+"reverted, so a monitor that cannot show it does not leave you blind. Try a "
+"lower resolution or a smaller scale."
+msgstr ""
+
+msgid ""
 "That is why two of the six targets are labelled experimental and why release "
 "notes describe\n"
 "device images as a preview."
@@ -12306,6 +15088,10 @@ msgstr ""
 "Preto sú dve z šiestich cieľov označené ako experimentálne a preto popisy "
 "vydania opisujú\n"
 "obrazy zariadení ako náhľad."
+
+#, fuzzy
+msgid "That third package also carries "
+msgstr "Balík pre plochu tiež inštaluje "
 
 msgid "the "
 msgstr "ten "
@@ -12329,10 +15115,18 @@ msgstr ""
 "workflow\n"
 "naďalej žiada o runnerov hostovaných na GitHubi."
 
+msgid ""
+"The actions that ask, and what they are allowed to do, are listed below."
+msgstr ""
+
 msgid "The Adreno GPU firmware is in the initramfs too."
 msgstr "Firmware Adreno GPU je tiež v initramfs."
 
 msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "Stránka Aplikácie v súbore UFLinux zobrazujúca nainštalované aplikácie"
+
+#, fuzzy
+msgid "The applications UFLinux builds or republishes itself."
 msgstr "Stránka Aplikácie v súbore UFLinux zobrazujúca nainštalované aplikácie"
 
 msgid ""
@@ -12359,6 +15153,9 @@ msgstr ""
 "GRUB s malou opravou\n"
 "a zapíše samostatný obraz do "
 
+msgid "The brightness slider does nothing on an external monitor."
+msgstr ""
+
 msgid "The browser client"
 msgstr "Prehliadačový klient"
 
@@ -12375,6 +15172,9 @@ msgstr "Kompilácia nastavuje "
 msgid "The build uses Clang, ThinLTO where supported, and "
 msgstr "Kompilácia používa Clang, ThinLTO tam, kde je to podporované, a "
 
+msgid "The button is a link of the form "
+msgstr ""
+
 msgid ""
 "The card waits briefly for its first images and shows icons for windows it "
 "cannot capture\n"
@@ -12390,6 +15190,21 @@ msgstr ""
 "za sekundu s preosievaním a udržiava až 64 náhľadov na kartu, pričom každý "
 "má najviac 320 × 180 pixelov.\n"
 
+msgid ""
+"The catalogue is downloaded once and searched inside your browser, so "
+"results appear\n"
+"while you type and no search term is sent anywhere. The site is a snapshot "
+"of the\n"
+"repositories, rebuilt once a day, so something published in the last few "
+"hours may\n"
+"not be listed yet — the Store on the machine reads the live repository and "
+"will see\n"
+"it first. The web Store is deliberately not indexed by search engines, so\n"
+"searching the web for a UFLinux package usually finds this documentation "
+"rather than\n"
+"the catalog."
+msgstr ""
+
 msgid "the catalogue, the search index, the downloaded indexes and the icons"
 msgstr "katalóg, vyhľadávací index, stiahnuté indexy a ikony"
 
@@ -12399,6 +15214,14 @@ msgid ""
 msgstr ""
 "Hodiny drží v synchronizácii vlastný klient SNTP aplikácie ConnMan, takže "
 "nespúšťate samostatného daemona času."
+
+msgid ""
+"The clock matters here: certificates are only as good as the time they are "
+"checked\n"
+"against, and UFLinux keeps the clock in step with public time servers "
+"through\n"
+"ConnMan. See "
+msgstr ""
 
 msgid ""
 "The clock opens a popover with a month-navigable calendar and a notification "
@@ -12416,6 +15239,14 @@ msgstr ""
 "hromadne. Samotné Mako je štýlované ako tmavé zaoblené karty usporiadané "
 "podľa súhrnu, zakotvené\n"
 "v pravom dolnom rohu nad panelom úloh."
+
+msgid "The clock popover with a calendar and the notification list"
+msgstr ""
+
+msgid ""
+"The commands UFLinux adds to a standard Alpine system, what each one takes, "
+"and where your own settings are stored."
+msgstr ""
 
 msgid "the compressor"
 msgstr "kompresor"
@@ -12518,6 +15349,16 @@ msgstr ""
 "pripojenie alebo prečítať záznam. UFLinux dodáva\n"
 
 msgid ""
+"The desktop image installs no SSH server, no web server and no print server "
+"of its\n"
+"own, so a machine sitting on a network listens to almost nothing: it asks "
+"for\n"
+"outgoing connections — DNS, time, updates — and does not accept incoming "
+"ones.\n"
+"Two things change that, and both are your decision:"
+msgstr ""
+
+msgid ""
 "The desktop includes Files, Software, System Information, Mission Center, "
 "Ptyxis,\n"
 "and media tools. Try the Firefox ESR-based UFLinux Web Browser from the "
@@ -12536,6 +15377,10 @@ msgstr ""
 "dodávaný so vzorovými fotografiami, hudou a videom. Otvorte vzorku v "
 "Súboroch a vyskúšajte miniatúry alebo ukážku, prípadne kliknite pravým "
 "tlačidlom myši do priečinka a vytvorte dokument z balíka šablón. Pozri "
+
+#, fuzzy
+msgid "The desktop itself"
+msgstr "Všetky plochy"
 
 msgid "The desktop meta package pulls in "
 msgstr "Meta balík pre plochu načíta "
@@ -12574,6 +15419,12 @@ msgstr ""
 "usporiadanie panelu namiesto toho, aby ho rozširovala. Pripnuté obľúbené "
 "položky panela úloh sa nachádzajú v "
 
+msgid "The desktop starts, but animations stutter or a window is garbled."
+msgstr ""
+
+msgid "The desktop, its settings, the session, defaults, installer and tools."
+msgstr ""
+
 msgid ""
 "The device build stage has tests for disk geometry, identifiers, package "
 "set, boot\n"
@@ -12586,6 +15437,13 @@ msgstr ""
 " a overovanie disku po výstavbe, pričom každý názov balíka sa kontroluje "
 "voči\n"
 "indexom live Alpine a pinned Nura."
+
+msgid "The Email app asking you to add your first account"
+msgstr ""
+
+#, fuzzy
+msgid "The entries"
+msgstr "Etapy"
 
 msgid "The ESP carries both boot chains, and both read the same generated "
 msgstr ""
@@ -12620,6 +15478,21 @@ msgstr ""
 
 msgid "The Files index also powers "
 msgstr "Index Súbory tiež pomáha "
+
+msgid "The files that begin "
+msgstr ""
+
+msgid ""
+"The first is what the session thinks it is running, the second is the "
+"graphics path\n"
+"the compositor chose. "
+msgstr ""
+
+msgid "The first plain launch of "
+msgstr ""
+
+msgid "The Flatpak route"
+msgstr ""
 
 msgid ""
 "The flyout is a grid of square icons above the panel, four to eight columns "
@@ -12696,9 +15569,6 @@ msgstr ""
 "hardvérové testovanie. Bluetooth (BlueZ) a služba VPN WireGuard od ConnMan "
 "sa dodávajú v\n"
 "desktop meta, ale majú iba overenie na úrovni fixture."
-
-msgid "The greeter is ReGreet, running inside "
-msgstr "Uvítacím nástrojom je ReGreet, ktorý beží vo vnútri "
 
 msgid ""
 "The GRUB package installs a trigger that regenerates the bootloader "
@@ -12872,6 +15742,27 @@ msgstr ""
 "rozdelenia"
 
 msgid ""
+"The installer turns the menu off when it finishes, because the machine boots "
+"the\n"
+"same way every time and the countdown only slows it down. To bring it back, "
+"open\n"
+msgstr ""
+
+msgid ""
+"The installer writes the system unencrypted, which is what makes a system "
+"that\n"
+"boots everywhere also boot on a machine with an unusual controller. Encrypt "
+"the\n"
+"data that leaves the machine: "
+msgstr ""
+
+msgid ""
+"The installer's optional suites — Office, Graphics, Development, HTPC,\n"
+"Virtualization and Gaming — add larger collections in one step. Choose them\n"
+"while installing, or install the same packages later from Store."
+msgstr ""
+
+msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
 "browser client, codecs, and how to enable it."
 msgstr ""
@@ -12884,6 +15775,9 @@ msgstr ""
 
 msgid "The kernel command line uses "
 msgstr "Príkazový riadok jadra používa "
+
+msgid "The kernel flavours, their modules and the NVIDIA driver pair."
+msgstr ""
 
 msgid ""
 "The kernel is installed from an APK and its version is pinned on the device "
@@ -12906,6 +15800,10 @@ msgstr ""
 "repozitára jadra\n"
 " a exportuje túto značku ako "
 
+#, fuzzy
+msgid "The key is installed by the "
+msgstr "Inštalovaný jadro je "
+
 msgid "the layout, and every size"
 msgstr "rozloženie a každá veľkosť"
 
@@ -12914,6 +15812,13 @@ msgstr "List je zjednodušený logotyp skopírovaný bez zmeny z\n"
 
 msgid "The leaf logo"
 msgstr "Logo listu"
+
+msgid ""
+"The line that tells the Store this package is an application and which "
+"component it is. Alpine publishes no application metadata of its own, so "
+"without this line a program is a package with a name, not an entry in a "
+"catalogue."
+msgstr ""
 
 msgid "The live image includes the "
 msgstr "Živý obraz zahŕňa "
@@ -12924,6 +15829,9 @@ msgstr ""
 
 msgid "The live media carries "
 msgstr "Živé médiá nesú "
+
+msgid "The live media shows its own menu for thirty seconds on every boot: "
+msgstr ""
 
 msgid ""
 "The live root unpacks the desktop into tmpfs, whose default capacity is 75% "
@@ -12956,6 +15864,13 @@ msgstr ""
 "Živá relácia beží výlučne z médií a nepotrebuje sieťové pripojenie na\n"
 "dosiahnutie plochy. Dve veci, ktoré treba vedieť:"
 
+#, fuzzy
+msgid "The local greeter runs inside "
+msgstr "Uvítacím nástrojom je ReGreet, ktorý beží vo vnútri "
+
+msgid "The local sign-in screen selects the last user. Choose "
+msgstr ""
+
 msgid ""
 "The login form posts to the gateway, which authenticates through the same "
 "PAM service, mints\n"
@@ -12972,8 +15887,17 @@ msgstr ""
 "prehliadač komunikuje skutočným RDP. Na strane servera sa okrem tokenu "
 "neuchováva nič o sesii."
 
+msgid "The main Flatpak site. Most vendors publish here first."
+msgstr ""
+
 msgid "The mapping is handled by "
 msgstr "Mapovanie spracúva "
+
+msgid "The media is write-protected or mounted read-only."
+msgstr ""
+
+msgid "The menu then waits five seconds. "
+msgstr ""
 
 msgid "The module index is regenerated for the installed kernel."
 msgstr "Index modulu sa regeneruje pre nainštalovaný jadro."
@@ -12996,6 +15920,16 @@ msgstr ""
 "istému\n"
 
 msgid ""
+"The name UFLinux shows, when the upstream name is a project name rather than "
+"what the program is. "
+msgstr ""
+
+msgid ""
+"The name, icon, comment, categories and search keywords in the Start menu, "
+"the panel and Files."
+msgstr ""
+
+msgid ""
 "The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, "
 "and the total\n"
 "barely moved. These measurements do "
@@ -13016,8 +15950,15 @@ msgstr ""
 "záplat je napísaná pre 7.4, plus sada záplat Orange Pi RV2 a v strome "
 "zabudované "
 
+msgid "The normal boot: graphical desktop, quiet messages, startup animation."
+msgstr ""
+
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr "Interný zariadenie AIC USB Wi-Fi ("
+
+#, fuzzy
+msgid "The optional "
+msgstr " voľba v\n"
 
 msgid ""
 "The optional Nura repository is a separate distribution. When the Alpine "
@@ -13085,8 +16026,22 @@ msgstr "Katalóg balíčkov"
 msgid "The package manager is "
 msgstr "Správcom balíčkov je "
 
+msgid "The package manager is too old for the repository format. Follow the "
+msgstr ""
+
 msgid "The package set is the desktop meta plus the UFLinux "
 msgstr "Sada balíkov je desktop meta plus UFLinux "
+
+msgid ""
+"The packaged copy is smaller, uses the system libraries, and updates with\n"
+"everything else."
+msgstr ""
+
+#, fuzzy
+msgid "The page names are "
+msgstr ""
+". Názvy súborov\n"
+"sú "
 
 msgid ""
 "The page tells you the truth in words: whether printing is off, enabled at "
@@ -13122,6 +16077,9 @@ msgstr ""
 "Aktuálne trasy IPv4 a IPv6\n"
 "sú viditeľné v užívateľskom rozhraní."
 
+msgid "The panel, Start menu or desktop icons stopped behaving."
+msgstr ""
+
 msgid "The physical power button"
 msgstr "Fyzické tlačidlo napájania"
 
@@ -13154,6 +16112,9 @@ msgstr ""
 "Predinštalované UFLinux obrazy diskov pre x86_64 stroje, s BIOS a UEFI "
 "spúštaním na jednom disku."
 
+msgid "The Printing page in Settings with the enable switch"
+msgstr ""
+
 msgid ""
 "The progress bar shows the current installation stage. You can retry or "
 "skip\n"
@@ -13170,8 +16131,18 @@ msgstr ""
 "jeho menu napájania. V verzii pre pracovnú plochu môžete okno zavrieť\n"
 "a znova ho otvoriť, aby ste videli priebeh."
 
+msgid "The Ptyxis terminal running a few commands"
+msgstr ""
+
+msgid "The radio is off until you ask."
+msgstr ""
+
 msgid "The real BusyBox "
 msgstr "Skutočný BusyBox "
+
+#, fuzzy
+msgid "The recipe"
+msgstr "Prehliadačový klient"
 
 msgid ""
 "The recorder reads state and metadata; it does not change hardware settings "
@@ -13212,6 +16183,9 @@ msgstr ""
 msgid "the repositories themselves, which stay the system's"
 msgstr "samotné repozitáre, ktoré zostávajú systémovými"
 
+msgid "The root account exists but has no usable password, so "
+msgstr ""
+
 msgid ""
 "The root partition grows to fill the virtual disk on first boot, so "
 "enlarging the image\n"
@@ -13226,6 +16200,12 @@ msgstr "Zaoblené kontextové menu súborov s akciami pre vybranú priečinku"
 
 msgid "the same "
 msgstr "to isté "
+
+#, fuzzy
+msgid "The same address serves four architectures — "
+msgstr ""
+". Podpísaný index pre každú\n"
+"architektúru je "
 
 msgid "The same menu, for keyboards with only one Super key"
 msgstr "To isté menu pre klávesnice s iba jedným tlačidlom Super"
@@ -13246,6 +16226,13 @@ msgid ""
 "the same, plus the latest NVIDIA open GPU kernel modules as a third package"
 msgstr ""
 "to isté, plus najnovšie NVIDIA otvorené jadrové moduly GPU ako tretí balík"
+
+#, fuzzy
+msgid "The screen"
+msgstr "Zablokovať obrazovku"
+
+msgid "The screen locks me out when I connect remotely."
+msgstr ""
 
 msgid ""
 "The search field takes focus when available. Arrow keys move through results "
@@ -13296,6 +16283,16 @@ msgid ""
 msgstr ""
 "Podpísaný repozitár UFLinux pre systémové balíky, jadrá a aplikácie, plus "
 "zodpovedajúce Alpine "
+
+#, fuzzy
+msgid "The signed, compressed index for one architecture."
+msgstr ""
+". Podpísaný index pre každú\n"
+"architektúru je "
+
+#, fuzzy
+msgid "The signing key."
+msgstr "Podpisovacie kľúče"
 
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
 msgstr "schémou Simp1e a jej variantom Adwaita-dark (dva)"
@@ -13369,8 +16366,17 @@ msgstr ""
 "komponenty pred prehliadaním aplikácií\n"
 ". Vyberte "
 
+msgid ""
+"The Store page: summary, description, screenshots, licence, homepage, "
+"categories."
+msgstr ""
+
 msgid "The store's source is "
 msgstr "Zdroj obchodu je "
+
+#, fuzzy
+msgid "The swap file "
+msgstr "Swapfile"
 
 msgid "The swapfile"
 msgstr "Swapfile"
@@ -13415,6 +16421,11 @@ msgid "The two "
 msgstr "Dve "
 
 msgid ""
+"The UFLinux boot menu, what each entry does, and how to get a machine back "
+"when the desktop will not start."
+msgstr ""
+
+msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
 msgstr ""
 "knižnica UFLinux C: runtime, dev, debug, utils, libintl (piatery) — pozri "
@@ -13444,6 +16455,9 @@ msgstr ""
 "zmierňovania problémov s CPU a doladenie I/O a pamäte, ktoré systém "
 "uplatňuje."
 
+msgid "The UFLinux login screen with one account selected and a Login button"
+msgstr ""
+
 msgid ""
 "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\n"
 "with the taskbar panels, which use plain GTK4 inside the desktop shell."
@@ -13458,6 +16472,9 @@ msgstr "Panel úloh UFLinux s otvoreným menu sieťových príkazov"
 msgid "The UFLinux Web Browser in its dark appearance"
 msgstr "Webový prehliadač UFLinux vo svojom tmavom vzhľade"
 
+msgid "The UFLinux web Store front page with featured apps"
+msgstr ""
+
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
 msgstr "Nezkomprimovaný obrázok má veľkosť 6144 MiB, alebo 5120 MiB pre "
 
@@ -13470,8 +16487,27 @@ msgstr "Zjednotený pult je výchozou reláciou: "
 msgid "The upstream bootloader splash is kept unaltered as "
 msgstr "Splošťovací obraz bootloaderu upstream zostáva nezmenený ako "
 
+msgid "The upstream source is pinned to a release or commit with a checksum."
+msgstr ""
+
 msgid "The USB RTL8153 Ethernet device ("
 msgstr "USB zariadenie Ethernet RTL8153 ("
+
+msgid "The volume is encrypted. Enter its passphrase to open it."
+msgstr ""
+
+msgid "The volume is nearly full, so a copy into it may fail."
+msgstr ""
+
+msgid ""
+"The volume, brightness and mute verbs are what the keyboard's media keys "
+"run, so\n"
+"a binding you add yourself can use exactly the same command. A script that "
+"needs\n"
+"a password-free action passes JSON on standard input; the password is never "
+"an\n"
+"argument, so it cannot appear in a process list."
+msgstr ""
 
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
 msgstr "Výberovač tapety začína v balenej zbierke a\n"
@@ -13485,6 +16521,15 @@ msgstr ""
 
 msgid "The web Store"
 msgstr "Internetový obchod"
+
+msgid "The web Store lists apps you can install on UFLinux."
+msgstr ""
+
+msgid "The web, with uBlock Origin and a codec filter"
+msgstr ""
+
+msgid "The window layouts you saved."
+msgstr ""
 
 msgid ""
 "The wizard offers the same disk choices and software suites as the "
@@ -13537,6 +16582,10 @@ msgstr "Potom over presvedčenie o zostavení s "
 msgid "There is no "
 msgstr "Nie je "
 
+#, fuzzy
+msgid "There is no root password"
+msgstr "Nie je "
+
 msgid ""
 "These are QEMU software-rendering measurements. Background figures include "
 "the session service\n"
@@ -13558,6 +16607,13 @@ msgstr ""
 msgid "These controls help reproducibility, but "
 msgstr "Tieto ovládače podporujú reprodukovateľnosť, ale "
 
+msgid ""
+"These names are the ones the Start menu, the taskbar and Files show. The "
+"name in\n"
+"brackets is the upstream project, which is what a repository calls the same "
+"app."
+msgstr ""
+
 msgid "These pages are a reader-facing rewrite of the developer notes in "
 msgstr ""
 "Tieto stránky sú pre čitateľa prispôsobeným prepisom poznámok pre vývojárov "
@@ -13565,6 +16621,9 @@ msgstr ""
 
 msgid "These steps describe the current installer. See "
 msgstr "Tieto kroky opisujú súčasný inštalátor. Pozri "
+
+msgid "third"
+msgstr ""
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr "Táto dokumentačná stránka vychádza z poznámok vývojára v\n"
@@ -13686,8 +16745,26 @@ msgstr ""
 "štandardnú prístupnostnú zbernicu Linuxu, môžu s jednotlivými aplikáciami "
 "fungovať, ale nie sú súčasťou základného obrazu."
 
+msgid "Toggle the output and the input."
+msgstr ""
+
 msgid "Toggle the virtual desktop Overview"
 msgstr "Prepnutie virtuálnej plochy Prehľad"
+
+msgid "Torrents and magnet links"
+msgstr ""
+
+msgid ""
+"Translations come from the application when it ships them. Where it does "
+"not, UFLinux\n"
+"supplies the launcher wording, which is why the Start menu reads in one "
+"language\n"
+"instead of a mixture. Icons come from the installed icon theme, with Adwaita "
+"as the\n"
+"fallback; an application that ships no usable icon is the one case where a "
+"UFLinux\n"
+"recipe adds artwork of its own, and\n"
+msgstr ""
 
 msgid "Trash"
 msgstr "Koš"
@@ -13698,8 +16775,25 @@ msgstr "Koš a Bluetooth"
 msgid "Tray icons"
 msgstr "Ikony v lište úloh"
 
+msgid "Troubleshooting"
+msgstr ""
+
+msgid "Trust"
+msgstr ""
+
 msgid "Try again"
 msgstr "Skúsiť znova"
+
+msgid ""
+"Try another port, and for an external drive another cable: most\n"
+"\"dead\" drives are a cable."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Try or\n"
+"install UFlinux"
+msgstr "Inštalovať UFlinux"
 
 msgid "Try the keys you plan to use in your password."
 msgstr "Vyskúšajte kľúče, ktoré chcete použiť vo svojom hesle."
@@ -13714,11 +16808,30 @@ msgstr ""
 "Zapnite tlač a skenovanie v UFLinux, pridajte tlačiareň a používajte "
 "Dokumentový skener."
 
+#, fuzzy
+msgid "Turn printing on to add a printer and share jobs on your network."
+msgstr ""
+"Zapnite tlač a skenovanie v UFLinux, pridajte tlačiareň a používajte "
+"Dokumentový skener."
+
+#, fuzzy
+msgid "Turn the CPU vulnerability workarounds back on from the next boot."
+msgstr "Obchádzky zraniteľností CPU"
+
+#, fuzzy
+msgid "Turning a repository source on or off"
+msgstr "Keď repozitár neodpovedá"
+
 msgid "Turning it off"
 msgstr "Vypnutie"
 
 msgid "Turning printing on"
 msgstr "Zapínanie tlače"
+
+msgid ""
+"Two app stores come ready to use on UFLinux. Where Flatpak apps come from, "
+"where they are installed, and how they update."
+msgstr ""
 
 msgid "Two consequences follow:"
 msgstr "Následujú dve dôsledky:"
@@ -13726,8 +16839,31 @@ msgstr "Následujú dve dôsledky:"
 msgid "Two decisions, both about what happens before the desktop appears."
 msgstr "Dve rozhodnutia, obe o tom, čo sa deje predtým, než sa zobrazí plocha."
 
+msgid "Two deliberate trade-offs"
+msgstr ""
+
 msgid "Two levers make the desktop easier to read:"
 msgstr "Dve páky uľahčujú čítanie na pracovnej ploche:"
+
+msgid ""
+"Two more choices are readable from a running machine. Transparent huge pages "
+"default\n"
+"to "
+msgstr ""
+
+msgid "Two small tools come with Disks for the same job from the other end:"
+msgstr ""
+
+msgid "Two things that look like bugs and are not"
+msgstr ""
+
+msgid "Two things worth knowing about the session"
+msgstr ""
+
+msgid ""
+"Two ways to\n"
+"install"
+msgstr ""
 
 msgid "Two websites cover the same software from two points of view: the "
 msgstr "Dva webové síta pokrývajú rovnaký softvér z dvoch pohľadov: "
@@ -13798,6 +16934,10 @@ msgstr ""
 "mechanizmy a\n"
 "nejsú ovplyvnené."
 
+#, fuzzy
+msgid "UEFI firmware"
+msgstr "Firmvér"
+
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr ""
 "menu UEFI GRUB, sériová inštalácia a reštart nainštalovaného systému XFS"
@@ -13819,6 +16959,14 @@ msgstr "UFLinux"
 
 msgid "UFLinux "
 msgstr "UFLinux "
+
+msgid ""
+"UFLinux boots through GRUB, which offers a small menu before the system "
+"starts.\n"
+"The installation writes the menu once and keeps it out of the way "
+"afterwards, so\n"
+"an ordinary restart shows the startup animation and then the sign-in screen."
+msgstr ""
 
 msgid "UFLinux boots with "
 msgstr "UFLinux štartuje s "
@@ -13897,6 +17045,14 @@ msgid ""
 msgstr ""
 "UFLinux je nezávislá, ľahká distribúcia Linuxu postavená na Alpine Linux s "
 "vlastným Wayland desktopom."
+
+msgid ""
+"UFLinux is built on Alpine and keeps its security model, with two changes "
+"you will\n"
+"notice straight away: the root account is locked, and almost everything that "
+"needs\n"
+"it happens through a prompt for "
+msgstr ""
 
 msgid "UFLinux ISO initramfs and signed modloop images use "
 msgstr "UFLinux ISO initramfs a podpísané obrazy modloop používajú "
@@ -14087,6 +17243,12 @@ msgstr "UFlinux-project/store"
 msgid "UFLinux's own code and packages are "
 msgstr "UFLinux vlastný kód a balíky sú "
 
+#, fuzzy
+msgid "Under "
+msgstr ""
+"\n"
+"pod "
+
 msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls "
 "the stock\n"
@@ -14094,6 +17256,9 @@ msgid ""
 msgstr ""
 "Pod tým sesniová služba nespojuje ani libcups, ani libsane: volá štandardné\n"
 "nástroje príkazového riadka ("
+
+msgid "Undo the last change."
+msgstr ""
 
 msgid "Unmount"
 msgstr "Odpojí"
@@ -14104,6 +17269,14 @@ msgid ""
 msgstr ""
 "Demontuj cieľové súborové systémy a odstráň médium pred spustením "
 "inštalovaného systému."
+
+#, fuzzy
+msgid "Unsupported"
+msgstr "podporované"
+
+#, fuzzy
+msgid "Update All"
+msgstr "Aktualizácie"
 
 msgid "Update the "
 msgstr "Aktualizuj "
@@ -14196,6 +17369,9 @@ msgstr "user / user"
 msgid "User preferences live under "
 msgstr "Predvolby používateľa sa nachádzajú pod "
 
+msgid "Users"
+msgstr ""
+
 msgid ""
 "userspace for the open NVIDIA kernel modules: driver, libraries, utilities, "
 "firmware, OpenCL (five)"
@@ -14241,6 +17417,12 @@ msgstr "Overovanie stiahnutia"
 msgid "Verifying published artifacts"
 msgstr "Overovanie publikovaných artefaktov"
 
+msgid "Video files and streams"
+msgstr ""
+
+msgid "Video Player"
+msgstr ""
+
 msgid "VideoCore firmware"
 msgstr "Firmware VideoCore"
 
@@ -14249,6 +17431,9 @@ msgstr "Firmware VideoCore s "
 
 msgid "VideoCore firmware, which loads the kernel directly"
 msgstr "Firmware VideoCore, ktorý načíta jadro priamo"
+
+msgid "Videos"
+msgstr ""
 
 msgid "View and sort"
 msgstr "Zobrazenie a triedenie"
@@ -14279,6 +17464,9 @@ msgstr ""
 "preferenciami prispôsobenia, farby a\n"
 "na výstup. Rezidentná plošná schránka ich sama kreslí na pozadové\n"
 "povrchy — neexistuje samostatný demon tapety."
+
+msgid "Wallpaper, theme choice, sign-in picture."
+msgstr ""
 
 msgid "Wallpapers"
 msgstr "Tapety"
@@ -14319,11 +17507,19 @@ msgstr "Koľko stojí relácia"
 msgid "What about Secure Boot?"
 msgstr "A čo Secure Boot?"
 
+#, fuzzy
+msgid "What asks for a password"
+msgstr "bez hesla"
+
 msgid "What enabling does to the network"
 msgstr "Čo zapnutie robí so sieťou"
 
 msgid "What every target does get checked"
 msgstr "Čo sa overuje pre každú cieľovú platformu"
+
+#, fuzzy
+msgid "What Files says"
+msgstr "Čo je to"
 
 msgid "What gets written"
 msgstr "Čo sa píše"
@@ -14331,6 +17527,10 @@ msgstr "Čo sa píše"
 msgid ""
 "What has actually been tested, with the measured numbers — and what has not."
 msgstr "Čo sa skutočne otestovalo, s nameranými číslami — a čo nie."
+
+#, fuzzy
+msgid "What is built"
+msgstr "Ako sa buduje"
 
 msgid "What is covered"
 msgstr "Čo je pokryté"
@@ -14341,17 +17541,41 @@ msgstr "Čo je v obraze"
 msgid "What is in the library"
 msgstr "Čo je v knižnici"
 
+#, fuzzy
+msgid "What is reachable from the network"
+msgstr "Čo zapnutie robí so sieťou"
+
 msgid "What is UFLinux?"
 msgstr "Čo je UFLinux?"
 
+#, fuzzy
+msgid "What it decides"
+msgstr "Čo robí"
+
 msgid "What it does"
+msgstr "Čo robí"
+
+#, fuzzy
+msgid "What it holds"
 msgstr "Čo robí"
 
 msgid "What it is"
 msgstr "Čo je to"
 
+#, fuzzy
+msgid "What it is for"
+msgstr "Pre koho je určené"
+
+#, fuzzy
+msgid "What it means"
+msgstr "Čo nameralo"
+
 msgid "What it measured"
 msgstr "Čo nameralo"
+
+#, fuzzy
+msgid "What it needs at runtime"
+msgstr "Čo je v obraze"
 
 msgid "What lives there"
 msgstr "Čo tam žije"
@@ -14365,11 +17589,29 @@ msgstr "Čo posiela oznámenia"
 msgid "What starts when you sign in"
 msgstr "Čo sa spúšťa pri prihlásení"
 
+msgid "What the browser does by default"
+msgstr ""
+
+#, fuzzy
+msgid "What the entries actually change"
+msgstr "Čo testy skutočne overujú"
+
+msgid "What the feed holds, per package and architecture."
+msgstr ""
+
 msgid "What the initramfs carries"
 msgstr "Čo nesie initramfs"
 
+#, fuzzy
+msgid "What the Install button does"
+msgstr "Čo robí každý spustenie"
+
 msgid "What the lockfile pins"
 msgstr "Čo lockfile fixuje"
+
+#, fuzzy
+msgid "What the repository holds"
+msgstr "Repozitár Pages poskytuje "
 
 msgid "What the test suite checks"
 msgstr "Čo testovacia súprava kontroluje"
@@ -14383,6 +17625,15 @@ msgid ""
 msgstr ""
 "Z čoho sa skladá UFLinux relácia — Pila, uflinux-desktop shell, služba "
 "relácie a aplikácie, ktoré sa dodávajú."
+
+#, fuzzy
+msgid "What to do"
+msgstr "Čo robí"
+
+msgid ""
+"What to do when something on a UFLinux desktop does not behave — by symptom, "
+"with the commands that answer the question."
+msgstr ""
 
 msgid "What to expect on unusual hardware"
 msgstr "Čo očakávať na nezvyčajnom hardvéri"
@@ -14440,8 +17691,21 @@ msgstr ""
 msgid "When installation finishes, choose "
 msgstr "Keď skončí inštalácia, vyberte "
 
+msgid ""
+"When several sources offer one application, Store shows one page for it and "
+"lists\n"
+"the copies under "
+msgstr ""
+
 msgid "When something fails"
 msgstr "Keď niečo zlyhá"
+
+#, fuzzy
+msgid "When the desktop will not start"
+msgstr "Ak sa plocha nezobrazí"
+
+msgid "When the machine feels slow"
+msgstr ""
 
 msgid "When to use a PC image instead of the ISO"
 msgstr "Kedy použiť obraz PC namiesto ISO"
@@ -14455,17 +17719,32 @@ msgstr "Kde"
 msgid "Where configuration lives"
 msgstr "Kde sa nachádza konfigurácia"
 
+msgid "Where do my desktop settings live, and how do I start over?"
+msgstr ""
+
 msgid "Where each asset comes from"
 msgstr "Odkiaľ pochádza každý aktív"
 
 msgid "Where is "
 msgstr "Kde je "
 
+#, fuzzy
+msgid "Where it runs"
+msgstr "Kde je "
+
 msgid "Where the files are"
+msgstr "Kde sú súbory"
+
+#, fuzzy
+msgid "Where the files go"
 msgstr "Kde sú súbory"
 
 msgid "Where the kernel comes from"
 msgstr "Odkiaľ pochádza jadro"
+
+#, fuzzy
+msgid "Where things take space"
+msgstr "Pracovná oblasť Nastavenia"
 
 msgid "Where to file things"
 msgstr "Kam ukladať veci"
@@ -14488,9 +17767,18 @@ msgstr ""
 "vymazať."
 
 msgid ""
+"Where UFLinux software comes from: the signed repository, its signing key, "
+"what the server keeps, and how apk reads it."
+msgstr ""
+
+msgid ""
 "Where UFLinux's icons, wallpapers and logo come from, and what licences "
 "apply."
 msgstr "Odkiaľ pochádzajú ikony, tapety a logo UFLinux a aké licencie platia."
+
+#, fuzzy
+msgid "Where your own settings are"
+msgstr "Vaše vlastné nastavenia sa nachádzajú pod "
 
 msgid "Which artifact to trust most"
 msgstr "Ktorému artefaktu treba najviac dôverovať"
@@ -14504,6 +17792,9 @@ msgid ""
 msgstr ""
 "Pre aké architektúry CPU UFLinux vytvára ISO súbory a aká časť z toho je "
 "skutočne otestovaná na štarte."
+
+msgid "Which graphics path the compositor is using."
+msgstr ""
 
 msgid "Which layout"
 msgstr "Ktorá rozložba"
@@ -14535,6 +17826,12 @@ msgid ""
 msgstr ""
 "Prečo UFLinux ISO používajú Zstandard pre initramfs a modloop a čo to "
 "zmenilo vo veľkostiach obrazov."
+
+msgid "Why you may not see the menu"
+msgstr ""
+
+msgid "Wi-Fi is blocked."
+msgstr ""
 
 # Matched against installed GNOME translation catalogs.
 msgid "Window"
@@ -14583,6 +17880,9 @@ msgstr "Práca s archívmi"
 msgid "Workarounds for CPU vulnerabilities."
 msgstr "Obchádzky zraniteľností CPU."
 
+msgid "Write a hardware report without running any benchmark."
+msgstr ""
+
 msgid "Write the "
 msgstr "Zapíšte "
 
@@ -14590,6 +17890,10 @@ msgid "Write the ISO to a USB stick with GNOME Disks, "
 msgstr "Zapiš ISO na USB flash disk pomocou GNOME Disks, "
 
 msgid "Writing an image"
+msgstr "Zapisovanie obrazu"
+
+#, fuzzy
+msgid "Writing an image to a stick"
 msgstr "Zapisovanie obrazu"
 
 msgid "Writing it"
@@ -14613,6 +17917,9 @@ msgstr "XFS"
 msgid "XFS on thin LVM"
 msgstr "XFS na tenkom LVM"
 
+msgid "Yes — "
+msgstr ""
+
 msgid ""
 "Yes — put a file in the right place and it replaces the packaged default "
 "rather than\n"
@@ -14624,6 +17931,13 @@ msgstr ""
 
 msgid "Yes. The "
 msgstr "Áno. The "
+
+#, fuzzy
+msgid "Yes. The Store hides libraries and system tools from browsing, so "
+msgstr ""
+"Obchod vo výchoznom nastavení skrýva systémové nástroje, knižnice a iné "
+"komponenty pred prehliadaním aplikácií\n"
+". Vyberte "
 
 msgid "You can change these preferences later in "
 msgstr "Môžete tieto preferencie neskôr v "
@@ -14651,6 +17965,14 @@ msgstr "Všetko toto môžete urobiť graficky v "
 
 msgid "You can finish setup without a network connection."
 msgstr "Môžete dokončiť nastavenie bez pripojenia k sieti."
+
+msgid "You can type the same words yourself. Highlight an entry, press "
+msgstr ""
+
+msgid ""
+"You edited that file and the update would have overwritten it. Compare the "
+"two and keep one. See "
+msgstr ""
 
 msgid ""
 "you want a re-flashable golden image: a known-good disk state you can put "
@@ -14694,8 +18016,33 @@ msgstr "vaša voľba"
 msgid "Your installed system is unaffected"
 msgstr "Váš nainštalovaný systém nie je ovplyvnený"
 
+#, fuzzy
+msgid "Your own compositor settings, if you added any."
+msgstr "Vaše vlastné nastavenia sa nachádzajú pod "
+
+#, fuzzy
+msgid "Your own files live in "
+msgstr "Vaše vlastné nastavenia sa nachádzajú pod "
+
+msgid "Your own files, ready to open"
+msgstr ""
+
 msgid "Your own settings live under "
 msgstr "Vaše vlastné nastavenia sa nachádzajú pod "
+
+#, fuzzy
+msgid "Your password"
+msgstr " heslo:"
+
+msgid "Your password, for that one tab."
+msgstr ""
+
+msgid "Your password, from the panel that changes it."
+msgstr ""
+
+#, fuzzy
+msgid "Your password."
+msgstr " heslo:"
 
 msgid ""
 "your preferences, including the source order and per-application choices"
@@ -14731,6 +18078,25 @@ msgstr "zswap"
 
 msgid "zswap "
 msgstr "zswap "
+
+#~ msgid ""
+#~ " — a single-window compositor used only for the\n"
+#~ "login screen, not for the desktop. Signing in runs "
+#~ msgstr ""
+#~ " — kompozitor s jedným oknom používaný iba pre\n"
+#~ "obrazovku prihlásenia, nie pre plochu. Prihlásenie prebieha "
+
+#~ msgid " option. Pila uses the "
+#~ msgstr " možnosť. Pila používa "
+
+#~ msgid "Greeter"
+#~ msgstr "Prihlasovací modul"
+
+#~ msgid "ReGreet (one)"
+#~ msgstr "ReGreet (jeden)"
+
+#~ msgid "ReGreet with the adw-gtk3 dark theme"
+#~ msgstr "ReGreet s tmavým témou adw-gtk3"
 
 #~ msgid ""
 #~ "\n"
@@ -14948,9 +18314,6 @@ msgstr "zswap "
 #~ msgid " DNS record (a "
 #~ msgstr " záznam DNS (a "
 
-#~ msgid " elsewhere — "
-#~ msgstr " inde — "
-
 #~ msgid " environment to allow deployment from version tags such as "
 #~ msgstr " prostredie na umožnenie nasadenia z tagov verzií, ako sú "
 
@@ -15005,9 +18368,6 @@ msgstr "zswap "
 
 #~ msgid " for what else changes when you take over a fork."
 #~ msgstr " prečo inak sa niečo mení, keď prevzmeš fork."
-
-#~ msgid " from "
-#~ msgstr " z "
 
 #~ msgid ""
 #~ " from a plain public-key PEM, so an X.509 certificate is not accepted\n"
@@ -15184,9 +18544,6 @@ msgstr "zswap "
 #~ "Balíky a ISO súborov upstream\n"
 #~ "nie sú hostované na Pages."
 
-#~ msgid " on "
-#~ msgstr " na "
-
 #~ msgid ""
 #~ " on every architecture. Only x86_64 and aarch64 install a UFLinux kernel\n"
 #~ "flavour; ppc64le and riscv64 install Alpine's "
@@ -15257,9 +18614,6 @@ msgstr "zswap "
 #~ "späť do rovnakého\n"
 #~ "súboru a nečitateľný súbor sa vráti k výchozím nastaveniam namiesto toho, "
 #~ "aby blokoval panel."
-
-#~ msgid " record pointing at the repository's\n"
-#~ msgstr " záznam ukazujúci na repozitár\n"
 
 #~ msgid " release secrets."
 #~ msgstr " uvoľniť tajomstvá."
@@ -15520,9 +18874,6 @@ msgstr "zswap "
 #~ msgid ", from the apps repository)"
 #~ msgstr ", z repozitára aplikácií)"
 
-#~ msgid ", label "
-#~ msgstr ", štítek "
-
 #~ msgid ", pinned in the "
 #~ msgstr ", pripevnené v "
 
@@ -15707,9 +19058,6 @@ msgstr "zswap "
 #~ "Tag verzie vytvára súbor balíkov vydania a zdieľa kľúč iba s "
 #~ "dôveryhodnými úlohami podpisovania,\n"
 #~ "kompilácie a publikovania."
-
-#~ msgid "Add the "
-#~ msgstr "Pridať "
 
 #~ msgid ""
 #~ "An installed UFLinux system is an Alpine system. Updates are ordinary "
@@ -16083,9 +19431,6 @@ msgstr "zswap "
 #~ msgid "separate"
 #~ msgstr "oddeliť"
 
-#~ msgid "Settings → Pages"
-#~ msgstr "Nastavenia → Stránky"
-
 #~ msgid "Settings → Secrets and variables → Actions"
 #~ msgstr "Nastavenia → Tajomstvá a premenné → Akcie"
 
@@ -16123,15 +19468,6 @@ msgstr "zswap "
 #~ msgid "The distribution repository uses a custom Pages domain:"
 #~ msgstr "Repozitár distribúcie používa vlastný doménový názov Pages:"
 
-#~ msgid ""
-#~ "the full stable update repository list — the signed UFLinux repository, "
-#~ "the matching\n"
-#~ "Alpine "
-#~ msgstr ""
-#~ "úplný zoznam repozitárov aktualizácií stability — podpísaný repozitár "
-#~ "UFLinux, zodpovedajúci\n"
-#~ "Alpine "
-
 #~ msgid "The kernel repository is signed with its "
 #~ msgstr "Repozitár jadra je podpísaný svojím "
 
@@ -16159,9 +19495,6 @@ msgstr "zswap "
 #~ "the package project URL, which should point at your actual repository."
 #~ msgstr ""
 #~ "URL projektu balíka, ktorý by mal odkazovať na váš skutočný repozitár."
-
-#~ msgid "The Pages repository provides "
-#~ msgstr "Repozitár Pages poskytuje "
 
 #~ msgid "The repository keeps the current generation and "
 #~ msgstr "Repozitár uchováva aktuálnu generáciu a "
@@ -16256,9 +19589,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ "Overuje prichádzajúce vývojové podpisy, nahrádza iba tok podpisov APK v2, "
 #~ "podpisuje indexy a overuje výsledky."
-
-#~ msgid "What each run does"
-#~ msgstr "Čo robí každý spustenie"
 
 #~ msgid "What they are"
 #~ msgstr "Čím sú"
@@ -16361,9 +19691,6 @@ msgstr "zswap "
 #~ "pre inú osobu. Vyberte usporiadanie úložiska, preskúmajte zmeny na disku\n"
 #~ "a potvrďte inštaláciu. Vyberte "
 
-#~ msgid " root at "
-#~ msgstr " koreň v "
-
 #~ msgid ""
 #~ " to\n"
 #~ "request another check."
@@ -16441,9 +19768,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ ".\n"
 #~ "Vybrať "
-
-#~ msgid ". Leave space for the installed files and package cache."
-#~ msgstr ". Nechať miesto pre inštalované súbory a cache balíka."
 
 #~ msgid ""
 #~ ". Live images unpack into a tmpfs root whose default capacity is 75% of "
@@ -16535,9 +19859,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ "Kliknite pravým tlačidlom myši na priečinok pre akcie, ako je jeho "
 #~ "otvorenie v novej karte alebo paneli."
-
-#~ msgid "Scan for networks"
-#~ msgstr "Hľadať siete"
 
 #~ msgid "Search key"
 #~ msgstr "Kľúč vyhľadávania"

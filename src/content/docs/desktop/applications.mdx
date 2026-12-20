@@ -1,0 +1,102 @@
+---
+title: Applications
+description: Every application that comes with UFLinux, what each one is for, and how to add or remove programs.
+---
+
+import ScreenshotPlaceholder from '../../../components/ScreenshotPlaceholder.astro';
+
+A UFLinux desktop arrives with a small set of applications that covers everyday
+work, plus the UFLinux tools that run the desktop itself. They are installed as
+separate packages, so removing one never pulls the desktop away and adding
+another never replaces what is already there.
+
+<ScreenshotPlaceholder name="applications-start" title="The Start menu showing the installed applications" czech="Nabídka Start s instalovanými aplikacemi" />
+
+## Everyday applications
+
+These names are the ones the Start menu, the taskbar and Files show. The name in
+brackets is the upstream project, which is what a repository calls the same app.
+
+| Application | What it is for |
+| --- | --- |
+| **Files** (UFLinux Files) | Folders, archives, drives and network shares |
+| **Store** (UFLinux Software) | Find, install and update applications |
+| **Web Browser** (Firefox ESR) | The web, with uBlock Origin and a codec filter |
+| **Terminal** (Ptyxis) | A command line in the desktop; `Super` + `Enter` |
+| **Text Editor** (GNOME Text Editor) | Plain text and source files |
+| **Email** (Hylki) | Mail, with a **Calendar** entry beside it |
+| **Calculator** | Arithmetic, units and programming modes |
+| **Characters** | Copy symbols and emoji |
+| **Fonts** | Preview and install fonts |
+| **Document Viewer** (Papers) | Read a PDF, with a **Print Preview** helper beside it |
+| **Image Viewer** (Loupe) | Pictures, with rotation and zoom |
+| **Music Player** (Amberol) | Local audio |
+| **Video Player** (Celluloid) | Video files and streams |
+| **Archive Manager** (File Roller) | Open, create and extract archives |
+| **Camera** (Snapshot) | Take a picture with the machine's camera |
+| **BitTorrent Client** (Fragments) | Torrents and magnet links |
+
+The first plain launch of **Music Player** opens your **Music** folder, which
+already holds a few sample tracks so the player has something to show. The
+samples are yours to delete.
+
+## System tools
+
+| Application | What it is for |
+| --- | --- |
+| **Settings** | Network, Bluetooth, sound, power, displays, users and the desktop |
+| **Screen Capture** | Screenshots and short screen recordings |
+| **System Information** | Hardware inventory, live sensors, and an export for support |
+| **System Monitor** (Mission Center) | Live CPU, memory, disk, network and process activity |
+| **Disks** | Partitions, file systems, encryption, health checks and disk images |
+| **Process Viewer** (htop) | Processes in a terminal |
+| **Document Scanner** | Scan on a local or network scanner; appears once printing is on |
+| **Certificate Viewer** | Open a `.pem` or `.crt` file and read what it says |
+
+**Disks** handles everything that is not a file: partitions, formats, swap,
+SMART health, and writing or mounting a saved image of a whole drive. It talks to
+the same `udisks2` service that Files uses for automounting, so a drive you
+format there shows up straight away. See
+[Disks and storage](./storage.md).
+
+## Your own files, ready to open
+
+A new account starts with the usual **Documents**, **Downloads**, **Music**,
+**Pictures** and **Videos** folders, and Files offers them in its sidebar from the
+first login. Three of them already hold something: a picture in **Pictures**, a
+couple of audio tracks in **Music** and a short video in **Videos**, so a player or
+a viewer has something to show before you have copied anything over. They are yours
+to delete.
+
+The **Templates** folder holds blank documents — text, Markdown, web page, CSV
+table, JSON, shell script and the three OpenDocument formats — in your own language.
+That is what Files offers when you right-click an empty folder and choose a new
+document, so the first thing you create is already a file you can open.
+
+## Getting more applications
+
+- [Store](./software.md) is the normal way in. It offers the signed UFLinux
+  repository, Alpine's `main` and `community`, and the Flathub and FlatPark
+  Flatpak remotes, and shows one page per application even when several sources
+  offer it.
+- [Flatpak apps](./flatpak.md) appear in Start, in taskbar search and in Files'
+  Applications page exactly like packaged ones.
+- The installer's optional suites — Office, Graphics, Development, HTPC,
+  Virtualization and Gaming — add larger collections in one step. Choose them
+  while installing, or install the same packages later from Store.
+
+See [Updates and packages](../updating.md) for what an update does.
+
+## Removing an application
+
+Remove an app in **Store → Manage → Installed**, or packaged software with
+`doas apk del NAME`. The desktop itself is not part of the application set: the
+session needs `uflinux-desktop-meta`, which only recommends the programs above.
+
+## Names in your language
+
+Application names, descriptions and search keywords are translated for the whole
+preinstalled set and shown in the display language you chose in
+[Language & Region](./language-and-region.md). UFLinux supplies the translations
+for its own tools and for the launchers whose upstream ships none, so the menu
+reads in one language rather than a mixture.

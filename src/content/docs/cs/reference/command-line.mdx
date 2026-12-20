@@ -1,0 +1,143 @@
+---
+title: Reference příkazového řádku
+description: Příkazy, které UFLinux přidává do běžného systému Alpine, co který z nich bere a kde je uložené vaše nastavení.
+---
+
+Terminál v UFLinux má obyčejné nástroje Alpine a POSIX a jednu skupinu programů s
+předponou `uflinux-`. Právě ty tahle stránka vyjmenovává: jsou to příkazová tvář věcí,
+které umíte i v [Nastavení](../desktop/settings.md), [Store](../desktop/software.md)
+nebo [Souborech](../desktop/files.md), a právě ty používá skript nebo klávesová
+zkratka.
+
+O balíčcích mluví [Balíčky a repozitáře](./packages.md); o síti vypráví `connmanctl`
+na stránce [Práce s terminálem](../desktop/terminal.md).
+
+## Ovládání pracovního prostředí
+
+`uflinux-settingsctl` mluví na běžící relaci. Mění stejná nastavení jako panely a
+vypíše, co udělal.
+
+```text
+uflinux-settingsctl status | renderer
+                        | volume DELTA | brightness DELTA | mute | mic-mute
+                        | power-profile power-saver|balanced|performance
+                        | mitigations status|on|off
+                        | boot-menu status|show|hide
+                        | network on|off | wifi on|off | scan
+                        | bluetooth status|on|off|scan|stop|pair|connect|disconnect|forget|refresh|set
+                        | vpn start
+                        | request | system-request < request.json
+```
+
+| Příkaz | Co dělá |
+| --- | --- |
+| `status` | Vše, co relace ví sama o sobě, jako text. |
+| `renderer` | Kterou grafickou cestu kompozitor používá. |
+| `volume 5`, `brightness -5` | Krok o pět, oběma směry. |
+| `mute`, `mic-mute` | Přepínají výstup a vstup. |
+| `power-profile balanced` | Přepne profil spotřeby bez otevírání panelu. |
+| `mitigations on` | Od příštího startu znovu zapne práce kolem zranitelností procesoru. |
+| `boot-menu show` | Zase zobrazí nabídku GRUB. Viz [Bootování a obnova](./boot-and-recovery.md). |
+| `network off`, `wifi on` | Rádia i celý zásobník. |
+| `scan` | Vyžádá si čerstvý seznam sítí. |
+| `bluetooth status` | Stav rádia a spárovaná zařízení. Zbylá slovesa řídí párování. |
+| `request` | Přečte jeden JSON požadavek na standardním vstupu a provede ho. |
+
+Slovesa pro hlasitost, jas a ztlumení spouštějí multimediální klávesy klávesnice,
+takže i vámi přidaná vazba může použít úplně tentýž příkaz. Skript, který potřebuje
+akci bez hesla, pošle JSON na standardní vstup; heslo nikdy není argument, takže se
+nemůže objevit ve výpisu procesů.
+
+`uflinux-settings` otevře okno Nastavení a hodí se i ze spouštěče:
+
+```sh
+uflinux-settings --page displays        # jedna stránka
+uflinux-settings --panel network        # jeden rychlý panel
+uflinux-settings --quick-settings       # celý pohled rychlého nastavení
+```
+
+Názvy stránek jsou `network`, `bluetooth`, `displays`, `audio`, `power`,
+`performance`, `default-apps`, `datetime`, `language`, `users`, `appearance`,
+`desktop`, `tiling`, `screen-capture`, `remote-desktop`, `printing`, `nvidia` a
+`about`. Čtyři panely jsou `network`, `bluetooth`, `sound` a `power`.
+
+`uflinux-lock` zamkne obrazovku. Uvnitř vzdálené relace vám místo zamčení řekne, že
+zamčená není, protože taková relace končí odhlášením.
+
+## Snímání obrazovky
+
+```sh
+uflinux-screencapture --screenshot --target area --delay 3
+uflinux-screencapture --record --target screen
+uflinux-screencapture --stop
+```
+
+`--target` bere `screen`, `window` nebo `area`, `--delay` povoluje až třicet sekund
+a `--silent` pořídí snímek bez blesku i zvuku. **Print Screen** spustí první způsob s
+výběrem, **Shift+Print Screen** začne nahrávat. Viz
+[Snímání obrazovky](../desktop/screen-capture.md).
+
+## Instalace
+
+`uflinux-install` je instalátor bez okna — stejný motor, který pohání grafický
+instalátor, a ten, který se používá u počítače, u kterého nebudete sedět.
+
+```sh
+uflinux-install --help                 # dnešní výčet voleb
+uflinux-install --dry-run ...          # řekne, co by se stalo, a nic nezmění
+uflinux-install --software-status      # které sady jsou dostupné a jak jsou velké
+```
+
+Bere cílový disk, účet, který má vytvořit, název stroje a libovolný počet volitelných
+sad, a disku, který nejmenujete, se nedotkne. [Instalace](../installing.md) popisuje
+grafickou cestu a to, co instalátor zapíše.
+
+## Soubory, Store a hlášení
+
+| Příkaz | Co dělá |
+| --- | --- |
+| `uflinux-files ~/Downloads` | Otevře složku v Souborech, nebo novou kartu v běžícím okně. |
+| `uflinux-files --new-window` | Vynutí druhé okno. |
+| `uflinux-files --sweep-mounts` | Uklidí síťové svazky, které nechalo mrtvé připojení. |
+| `uflinux-software appstream://org.gimp.GIMP` | Otevře stránku jedné aplikace. |
+| `uflinux-software --install org.gimp.GIMP` | Otevře ji a stiskne její tlačítko instalace. |
+| `uflinux-software archive.tar.zst` | Prohlédne stažený balíček nebo balík. |
+| `hardinfo2 -r -s -f html > system.html` | Zapíše hlášení o hardwaru, aniž by spustil benchmark. |
+
+`hardinfo2 -r` samo *dělá* nejdřív benchmarky a `-s` je to, co je vynechá. Viz
+[Informace o systému](../desktop/system-information.md).
+
+## Kde je vaše nastavení
+
+Vše, co uživatel změní, je v domovské složce, a smazání toho souboru vrátí tu jednu
+věc na výchozí hodnotu.
+
+| Soubor | Co obsahuje |
+| --- | --- |
+| `~/.config/uflinux/appearance.json` | Tapetu, volbu motivu a obrázek přihlašovací obrazovky. |
+| `~/.config/uflinux/taskbar.json` | Připnuté aplikace a polohu panelu. |
+| `~/.config/uflinux/idle.json` | Časovače zhasínání a uspání. |
+| `~/.config/uflinux/displays.json` | Rozložení, otočení a škálu každého displeje. |
+| `~/.config/uflinux/screen-capture.json` | Složku snímků, formát a nastavení nahrávání. |
+| `~/.config/uflinux/localization.json` | Jazyk zobrazení a regionální formáty. |
+| `~/.config/uflinux/software/preferences.json` | Zdroje Store, interval obnovování a rozsah instalace. |
+| `~/.config/pila/config.toml` | Vaše vlastní nastavení kompozitoru, pokud jste něco přidali. |
+| `~/.config/pila/uflinux-tiling.toml` | Rozložení oken, která jste uložili. |
+
+Soubory v `~/.config/pila`, které začínají `uflinux-`, píše relace z vašeho
+Nastavení. Upravte `config.toml`, pokud chcete nastavit něco, co panely nenabízejí:
+relace přidává své vrstvy *pod* váš soubor, takže vaše slovo vždycky vyhraje.
+
+Výchozí hodnoty pro celý systém jsou pod `/etc`: `/etc/uflinux` pro politiku stroje,
+`/etc/xdg/pila/uflinux.toml` pro výchozí hodnoty kompozitoru a
+`/etc/xdg/gtk-4.0/settings.ini` pro motiv. Soubor zkopírujte do vlastní konfigurace
+místo upravování toho balíčkového, jinak ho příští aktualizace nechá stát jako
+`.apk-new`.
+
+## Dvě věci o relaci, které stojí za to znát
+
+`echo "$UFLINUX_RENDERER"` vypíše grafickou cestu, na kterou se kompozitor domluvil.
+Je to první řádek, který patří do hlášení o grafické chybě.
+
+`uflinux-desktop --start-menu` otevře nabídku Start ze skriptu, a tak se k ní dostane
+i vazba, která je mimo kompozitor.

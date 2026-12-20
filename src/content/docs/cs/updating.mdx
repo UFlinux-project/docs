@@ -8,6 +8,8 @@ source: docs/installing.md
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
+import Screenshot from '../../../components/Screenshot.astro';
+
 **Před první aktualizací** ověřte nový klíč a nainstalujte apk-tools s podporou Zstandard podle [návodu k přechodu](https://github.com/UFlinux-project/uflinux/blob/main/docs/apkv3.md). Můžete také provést novou instalaci z aktuálního obrazu.
 
 UFLinux vydává aplikace, systémové balíčky, ovladače grafických karet i jádra
@@ -22,8 +24,12 @@ v3 https://repo.uflinux.org/apk/v3.25/uflinux
 Než spustíte `doas apk update` a `doas apk upgrade`, ověřte klíče v
 `/etc/apk/keys` podle zdrojů distribuce. Každá architektura má podepsaný
 index `Packages.adb`. Staré adresy se nepřesměrovávají.
+[Balíčky a repozitáře](reference/packages.md) uvádí otisk klíče, uspořádání
+repozitáře a hostitele, ze kterého se vydávají instalační obrazy.
 
 ## Používání podporované kombinace
+
+<Screenshot name="software-updates" />
 
 UFLinux připíná jednu spoušť Alpine. **Do systému nemíchejte okrajové balíčky nebo jinou
 uvolňovací větev Alpine** — desktopový stack je vytvořen a testován proti jedné větvi a

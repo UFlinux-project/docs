@@ -1,0 +1,131 @@
+---
+title: Balíčky a repozitáře
+description: Odkud je software v UFLinux — podepsaný repozitář, jeho podepisovací klíč, co na serveru zůstává a jak ho apk čte.
+---
+
+import ScreenshotPlaceholder from '../../../../components/ScreenshotPlaceholder.astro';
+
+Software v UFLinux se instaluje, aktualizuje a odebírá jako **balíčky**. Tahle
+stránka je referencí pro to, odkud ty balíčky přicházejí a jak jim počítač věří. Pro
+běžné úkoly viz [Aktualizace a balíčky](../updating.md).
+
+<ScreenshotPlaceholder name="store-repositories-page" title="Seznam repozitářů na stránce Správa v instalátoru softwaru" czech="Seznam repozitářů na stránce Správa v instalátoru softwaru" />
+
+## Jedna řádka, dva vydavatelé
+
+Každý systém UFLinux uvádí svůj repozitář jednou řádkou:
+
+```text title="/etc/apk/repositories"
+v3 https://repo.uflinux.org/apk/v3.25/uflinux
+```
+
+To `v3` říká, že repozitář publikuje dnešní formát indexu. Repozitáře Alpine jsou
+vedené hned vedle nich, se vlastním kořenem důvěry, takže balíček od Alpine ověří
+klíč Alpine a balíček od UFLinux klíč UFLinux:
+
+```text title="/etc/apk/repositories"
+https://cdn.alpinelinux.org/v3.25/main
+https://cdn.alpinelinux.org/v3.25/community
+```
+
+Soubory navíc v `/etc/apk/repositories.d/*.list` se čtou, jako by byly napsané v tom
+samém souboru, a takto může [Store](../desktop/software.md) zapínat nebo vypínat
+zdroje, aniž by sahal do toho vašeho.
+
+## Co repozitář obsahuje
+
+Stejná adresa obslouží čtyři architektury — `x86_64`, `aarch64`, `ppc64le` a
+`riscv64` — a tři druhy obsahu, které se u balíčku zaznamenávají, aby podle nich
+katalog uměl filtrovat:
+
+| Projekt | Co to je |
+| --- | --- |
+| **Systém** | Pracovní prostředí, jeho nastavení, relace, výchozí hodnoty, instalátor a nástroje. |
+| **Aplikace** | Aplikace, které UFLinux sestavuje nebo vydává sám. |
+| **Kernel** | Varianty kernelu, jeho moduly a dvojice s ovladačem NVIDIA. |
+
+Publikace se před vypuštěním zkontroluje: jádrové balíčky musí být přítomné pro každou
+architekturu, všechny aplikace, které vydání má nést, tam musí být, balíček NVIDIA musí
+existovat na `x86_64` a nikde jinde a každá architektura musí nést přesně tu sadu
+kernelů, která k ní patří. Vydání, které tou kontrolou neprojde, se nepublikuje, a
+proto stroj normálně nevidí napůl aktualizované zrcadlo.
+
+## Důvěra
+
+| | |
+| --- | --- |
+| Podepisovací klíč | `/etc/apk/keys/uflinux-2026.ec384.pub` |
+| Otisk | `c0889f8c7cf1fcc23effb93bf58eba4673334ffa8bf238fb42f8f647d42718c5` |
+| Algoritmus | NIST P-384, SHA-384 |
+
+Klíč instaluje balíček `uflinux-release` a každým indexem se podepisuje. Starší klíče
+UFLinux jsou vyřazené: systém, který ještě má
+`uflinux.ec.pub`, `uflinux3.ec384.pub`, `uflinux-kernel.ec.pem.pub` nebo
+`uflinux-webbrowser.ec384.pub`, nebyl migrován, a migrace je odstraní.
+
+Čtení indexu potřebuje správce balíčků, který rozumí jeho kompresi. Tím se hlásí
+schopnost `uflinux-apk-zstd`: systém, jehož `apk` oznámí, že index nepřečte, je systém,
+který nedostal dnešní nástroje. [Příručka migrace](https://github.com/UFlinux-project/uflinux/blob/main/docs/apkv3.md)
+nainstaluje je, ověří otisk klíče výše a **požaduje restart**, protože při migraci běží
+správce balíčků z paměti.
+
+## Jak server odpovídá
+
+| Cesta | Co obsahuje | Jak dlouho se kopie smí cachovat |
+| --- | --- | --- |
+| `x86_64/Packages.adb` | Podepsaný a komprimovaný index jedné architektury. | Ověřuje se průběžně, takže `apk update` je levný. |
+| `x86_64/<kontrolní součet>/název-verze.apk` | Jeden balíček, adresovaný svým vlastním kontrolním součtem. | Rok beze změny. |
+| `uflinux-2026.ec384.pub` | Podepisovací klíč. | Rok beze změny. |
+| `manifest.json` | Co zásobník obsahuje, pro balíček a architekturu. | Ověřuje se průběžně. |
+
+Protože se soubor balíčku jmenuje podle svého kontrolního součtu, nová verze nikdy
+nepřepíše soubor, který už stroj má, a zcela stažený balíček nemůže vypadat jako
+kompletní. Každé publikování je vlastní adresář a server přepne na něj najevo;
+dostupná je dnešní generace a dvě předchozí, takže stroj, který při publikování uprostřed
+stahování, dokončí stahování z té kopie, od které začal.
+
+## Instalační obrazy
+
+Obrazy se nevydávají z repozitáře balíčků. Přicházejí z
+`https://download.uflinux.org/<tag>/`, se záložním hostitelem
+`https://download2.uflinux.org`, a každý soubor se jmenuje podle vydání, ke kterému
+patří. Vydání, které bylo staženo z nabídky, přesměruje na stránku své značky na
+GitHubu, kde poznámky vysvětlují, co je nahradilo. Viz
+[Stahování a ověření](./releases.md).
+
+## Reference příkazového řádku
+
+```sh
+doas apk update                     # obnovit indexy
+doas apk upgrade                    # nainstalovat všechny dostupné aktualizace
+doas apk add NÁZEV                  # instalovat, z kteréhokoli zapnutého zdroje
+doas apk add ./někde/název.apk      # instalovat stažený soubor
+doas apk del NÁZEV                  # odebrat; závislosti, které nic dalšího nepotřebuje, jdou taky
+doas apk search VÝRAZ               # názvy a popisky, které odpovídají
+doas apk info NÁZEV                 # co balíček je a odkud přišel
+doas apk info -r NÁZEV              # co na něm závisí
+doas apk info -W /usr/bin/věc       # který balíček nainstaloval ten soubor
+doas apk policy NÁZEV               # ze kterého zdroje by tento balíček přišel
+doas apk fix NÁZEV                  # přeinstalovat soubory jednoho balíčku
+doas apk version -v -l '<'          # co má k dispozici novější verzi
+```
+
+### Soubory, které balíčkovací nástroj nechtěl přepsat
+
+Aktualizace nikdy tiše nenahradí soubor, který jste upravili. Napíše namísto něj
+balíčkovou verzi vedle něj s příponou `.apk-new` a je na vás, jestli se na ni podíváte:
+
+```sh
+find /etc -name '*.apk-new'
+```
+
+Obě verze si přečtěte vedle sebe, nechte si, co potřebujete, a pak soubor
+`.apk-new` smažte. Nechat ho být je bezpečné: systém dál používá vaši kopii.
+
+### Přidání dalšího zdroje
+
+Přidejte řádku do `/etc/apk/repositories`, nebo vlastní soubor pod
+`/etc/apk/repositories.d/`, a dejte klíč vydavatele do `/etc/apk/keys`.
+`doas apk update` vám pak jedinou řádkou řekne, jestli se nový index ověřil.
+[Store](../desktop/software.md) dělá totéž z **Správa → Repozitáře** a ptá se na
+heslo, protože měnit to, z čeho počítač instaluje, je změna systému.

@@ -37,6 +37,13 @@ msgstr ""
 
 msgid ""
 "\n"
+"and asks for your password, because changing what a machine installs from is "
+"a\n"
+"system change."
+msgstr ""
+
+msgid ""
+"\n"
 "and is a setting in "
 msgstr ""
 "\n"
@@ -79,6 +86,13 @@ msgid ""
 msgstr ""
 "\n"
 "按鈕可以暫停排程程式，同時不變更開機時的設定。"
+
+msgid ""
+"\n"
+"by the project, built from source for four architectures and published to "
+"the same\n"
+"signed repository as the system itself, or it is "
+msgstr ""
 
 msgid ""
 "\n"
@@ -185,6 +199,16 @@ msgstr ""
 "\n"
 "在三點選單中，或從「檔案」中開啟。無法驗證簽章的\n"
 "APK 需要單獨確認並重新獲取管理員授權。"
+
+msgid ""
+"\n"
+"installs anything in the enabled repositories, including Alpine's, and\n"
+msgstr ""
+
+msgid ""
+"\n"
+"installs them, verifies the key digest above and "
+msgstr ""
 
 msgid ""
 "\n"
@@ -315,6 +339,12 @@ msgstr ""
 "\n"
 "支援"
 
+#, fuzzy
+msgid ""
+"\n"
+"tab, choose "
+msgstr "，選擇 "
+
 msgid ""
 "\n"
 "the image writes "
@@ -441,6 +471,11 @@ msgstr ""
 "捕獲工具的源監視器測試。"
 
 msgid ""
+"\n"
+"will tell you when an update is available for a device that supports it."
+msgstr ""
+
+msgid ""
 " — a compressed cache in front of a compressed device would compress\n"
 "the same page twice. Above 4 GiB, the service can add disk swap at priority "
 "10 in the background.\n"
@@ -455,16 +490,16 @@ msgstr ""
 msgid " — a running list you can sort by any column."
 msgstr " —— 一份即時清單，可按任何欄位排序。"
 
-msgid ""
-" — a single-window compositor used only for the\n"
-"login screen, not for the desktop. Signing in runs "
-msgstr " — 一個僅用於登入畫面、不適用於桌面的單視窗合成器。登入後會執行 "
-
 msgid " — Alpine's collection minus the Snapdragon-only\n"
 msgstr " ，也就是 Alpine 的韌體集，但不含 Snapdragon 專用的\n"
 
 msgid " — and Alpine's "
 msgstr " 。若架構沒有 UFLinux 核心，則使用 Alpine 的 "
+
+msgid ""
+" — and three kinds of content, recorded per package so a catalog can\n"
+"filter on them:"
+msgstr ""
 
 msgid ""
 " — apply exact advertised refresh modes, scaling, rotation and arrangement; "
@@ -523,6 +558,13 @@ msgstr ""
 "不會寫入任何資料到引導載入器環境，因此現有的 U-Boot 設定會繼續運作。如果你\n"
 "平常是單獨刷寫 U-Boot，這個步驟保持不變。"
 
+msgid ""
+" — empty it from Files, because deleted\n"
+"files still occupy the disk until you do — then remove applications you no "
+"longer\n"
+"use in "
+msgstr ""
+
 msgid " — how much is in use, cached, and swapped, including the "
 msgstr " —— 多少在使用中、多少已快取、多少已交換出去，包括 "
 
@@ -569,6 +611,11 @@ msgstr ""
 "在以執行使用者自身程式為主的機器上會消耗實際效能。\n"
 "而分享登入伺服器，或 直接開啟不可信網站的機器，\n"
 "則相反，需要開啟這些緩解措施。"
+
+msgid ""
+" — or a comma-separated list of PCI\n"
+"addresses — on the kernel command line or in a file under "
+msgstr ""
 
 msgid ""
 " — or it will not appear in the\n"
@@ -668,6 +715,16 @@ msgstr ""
 " —— root 帳戶本身仍保持\n"
 "鎖定。登入畫面使用您在 "
 
+msgid ""
+" — the source order, the choices you\n"
+"made per application, how often to refresh (hourly by default), whether to "
+"treat the\n"
+"connection as metered, which then hides screenshots and asks before a large\n"
+"download, and the size above which a download is confirmed. That file is "
+"where those\n"
+"are changed."
+msgstr ""
+
 msgid " — traffic per interface."
 msgstr " —— 每個介面的流量。"
 
@@ -703,17 +760,64 @@ msgstr ""
 " （預設為 4 GiB）該服務僅設定 zram，優先順序為 100，\n"
 "並保留 zswap "
 
+#, fuzzy
+msgid " (Amberol)"
+msgstr "Amberol"
+
+#, fuzzy
+msgid " (Celluloid)"
+msgstr "Celluloid"
+
 msgid " (default "
 msgstr " （預設 "
 
 msgid " (eleven)"
 msgstr " （11 個）"
 
+#, fuzzy
+msgid " (File Roller)"
+msgstr "檔案卷"
+
+msgid " (Firefox ESR)"
+msgstr ""
+
+#, fuzzy
+msgid " (Fragments)"
+msgstr "Fragments"
+
+#, fuzzy
+msgid " (GNOME Text Editor)"
+msgstr "GNOME 文字編輯器"
+
 msgid " (HardInfo2),\n"
 msgstr " （HardInfo2），\n"
 
+#, fuzzy
+msgid " (htop)"
+msgstr "htop"
+
+#, fuzzy
+msgid " (Hylki)"
+msgstr "Hylki"
+
+#, fuzzy
+msgid " (Loupe)"
+msgstr "放大鏡"
+
+#, fuzzy
+msgid " (Mission Center)"
+msgstr "任務中心"
+
 msgid " (or "
 msgstr " （或 "
+
+#, fuzzy
+msgid " (Papers)"
+msgstr "GNOME 文件"
+
+#, fuzzy
+msgid " (Ptyxis)"
+msgstr "Ptyxis"
 
 msgid " (RDP) ships in the image too, but "
 msgstr " (RDP) 也包含在映像中，但 "
@@ -721,8 +825,20 @@ msgstr " (RDP) 也包含在映像中，但 "
 msgid " (released)"
 msgstr " （已發布）"
 
+#, fuzzy
+msgid " (Snapshot)"
+msgstr "相機 (GNOME Snapshot)"
+
 msgid " (the application is\n"
 msgstr " （該應用程式是\n"
+
+#, fuzzy
+msgid " (UFLinux Files)"
+msgstr "UFLinux 檔案"
+
+#, fuzzy
+msgid " (UFLinux Software)"
+msgstr "UFLinux 軟體"
 
 msgid " (verbose logging, splash off) and "
 msgstr " （詳細記錄、關閉開機畫面）以及 "
@@ -750,6 +866,11 @@ msgid " 989,176 B, "
 msgstr " 989,176 位元組， "
 
 msgid ""
+" A new installation starts with Bluetooth\n"
+"switched off, so a machine in a café is not discoverable until you open\n"
+msgstr ""
+
+msgid ""
 " a release\n"
 "approval. The collector does not measure interactive frame latency, widget "
 "or D-Bus subscription\n"
@@ -762,6 +883,11 @@ msgstr ""
 
 msgid " accepts "
 msgstr " 接受 "
+
+msgid ""
+" accepts up to thirty\n"
+"seconds, and "
+msgstr ""
 
 msgid " account can run "
 msgstr " 帳號可以執行 "
@@ -810,6 +936,12 @@ msgstr " 在修正原因之後。"
 msgid " after restoring the UFLinux Files search service."
 msgstr " 恢復UFLinux檔案搜尋服務後"
 
+msgid " again can finish an interrupted one.\n"
+msgstr ""
+
+msgid " again. The package manager picks up where it stopped."
+msgstr ""
+
 msgid ""
 " against a\n"
 "fake "
@@ -843,6 +975,10 @@ msgstr ""
 msgid " also open Start. Use "
 msgstr " 也可以打開開始。 "
 
+#, fuzzy
+msgid " also opens "
+msgstr " 也可以打開開始。 "
+
 msgid ""
 " also starts or stops the listeners — that is\n"
 "what the Settings switch promises — while any other field is adopted without "
@@ -859,6 +995,12 @@ msgid ""
 msgstr ""
 " 始終需要 root 權限，\n"
 "因為它們會移動主開關的兩部分——預設執行等級和 "
+
+msgid ""
+" always shows the current user,\n"
+"the desktop background and a password field. Network status is read-only "
+"while locked."
+msgstr ""
 
 msgid ""
 " An installed machine draws no menu at all: the firmware's own picture\n"
@@ -923,6 +1065,10 @@ msgstr ""
 msgid " and a fresh "
 msgstr " 和一個新的 "
 
+#, fuzzy
+msgid " and a short video in "
+msgstr " 並編譯到 "
+
 msgid ""
 " and accepts\n"
 "power-key press events only, with a bounded, debounced root hook. The hook "
@@ -968,6 +1114,9 @@ msgstr ""
 "要移除的已安裝版本。同一款應用程式的套件和 Flatpak 版本可能會\n"
 "分別列出。"
 
+msgid " and confirm."
+msgstr ""
+
 msgid ""
 " and drag a window to another\n"
 "desktop. The optional hot corner starts off and can be set to any corner "
@@ -979,6 +1128,9 @@ msgstr ""
 
 msgid " and enables MTU probing, and it deliberately does\n"
 msgstr " 並啟用 MTU 探測，並且它故意不\n"
+
+msgid " and enter your current password to set a new one."
+msgstr ""
 
 msgid " and find the result in\n"
 msgstr " 查看進度，並在\n"
@@ -1002,6 +1154,10 @@ msgstr ""
 "原、\n"
 "保留無關路由，以及在伺服器網域不符時拒絕連線。"
 
+#, fuzzy
+msgid " and in its\n"
+msgstr " 和一個 "
+
 msgid ""
 " and is published beside the\n"
 "release as "
@@ -1022,6 +1178,13 @@ msgstr ""
 
 msgid " and keep the computer powered on. If a download fails, choose\n"
 msgstr " 並保持電腦開機狀態。如果下載失敗，請選擇\n"
+
+msgid ""
+" and look at which of CPU, memory, disk or network is\n"
+"actually busy before changing anything. A machine that swaps constantly "
+"usually\n"
+"wants a different "
+msgstr ""
 
 msgid ""
 " and never receive release\n"
@@ -1046,6 +1209,15 @@ msgid ""
 msgstr ""
 " 且沒有常駐策略指令碼。TLP 的 OpenRC\n"
 "啟動和 udev 鉤子會應用所選策略。"
+
+msgid ""
+" and nowhere else, and each architecture must carry\n"
+"exactly the kernel set that belongs to it. A release that fails that check "
+"is not\n"
+"published, which is why a half-updated mirror is not a state a machine "
+"normally\n"
+"sees."
+msgstr ""
 
 msgid ""
 " and pass both microcode images to the boot\n"
@@ -1083,6 +1255,24 @@ msgstr ""
 "因此應用它們不會中斷實時工作階段。\n"
 "啟用服務、啟動服務以及斷開工作階段均透過 "
 
+#, fuzzy
+msgid " and read "
+msgstr " 和一個 "
+
+msgid ""
+" and reboot: OpenRC then\n"
+"starts services in order and stops at the one that fails, instead of hiding "
+"it\n"
+"behind three others. Put the line back when you are done."
+msgstr ""
+
+msgid " and reboot."
+msgstr ""
+
+#, fuzzy
+msgid " and regenerates the initramfs."
+msgstr "，並重新生成 BOLT 設定檔。"
+
 msgid ""
 " and remove the installation\n"
 "media before handing over the computer. The mounted-target CLI accepts "
@@ -1096,6 +1286,10 @@ msgid ""
 msgstr ""
 " 並移除安裝媒體。下一個\n"
 "啟動電腦的人將建立管理員帳號。"
+
+msgid ""
+" and save to return to Dark Ivy. Unlock still uses the desktop background."
+msgstr ""
 
 msgid ""
 " and search for your language. The wizard changes\n"
@@ -1129,17 +1323,38 @@ msgstr ""
 " 以及選定的裝置節點，但不包括主機\n"
 "sysfs——這是一個建置環境，而非針對惡意源的安全邊界。"
 
-msgid " and sign in to a UFLinux account in ReGreet."
+msgid ""
+" and shows its\n"
+"path. To permanently delete their files, turn on "
+msgstr ""
+
+#, fuzzy
+msgid " and sign in to a UFLinux account."
 msgstr "，並在 ReGreet 中登入 UFLinux 帳號。"
+
+msgid ""
+" and sign in with your own\n"
+"account. Everything still works from there: the disk, the network, the\n"
+"package manager."
+msgstr ""
 
 msgid " and the board's "
 msgstr " 以及該開發板的 "
+
+msgid ""
+" and the compressed memory that sits in front of it\n"
+"belong to the system, not to you. Both are described in\n"
+msgstr ""
 
 msgid " and the profile writes them into the initramfs."
 msgstr " 並將設定檔寫入 initramfs。"
 
 msgid " and the project’s\n"
 msgstr " 以及該專案的\n"
+
+#, fuzzy
+msgid " and then "
+msgstr " 在 "
 
 msgid ""
 " and then rerun the command without that flag.\n"
@@ -1158,6 +1373,9 @@ msgstr " 並因此透過 polkit。完整詳細資訊請見 "
 
 msgid " and turn on "
 msgstr " 並開啟 "
+
+msgid " and turn the boot menu on, or run:"
+msgstr ""
 
 msgid " and upgrade transactions retain\n"
 msgstr " 以及升級事務保留\n"
@@ -1179,6 +1397,11 @@ msgstr ""
 
 msgid " and, on x86_64,\n"
 msgstr " 以及，在 x86_64 上，\n"
+
+msgid ""
+" appear in Start, in taskbar search and in Files'\n"
+"Applications page exactly like packaged ones."
+msgstr ""
 
 msgid " appears beside Network."
 msgstr " 顯示在「網路」旁邊。"
@@ -1204,6 +1427,10 @@ msgstr ""
 msgid " are in the image, "
 msgstr " 包含在映像中， "
 
+#, fuzzy
+msgid " are labelled "
+msgstr "，標籤 "
+
 msgid ""
 " are on\n"
 "the same list, carried as Zstandard-compressed files. Without them the "
@@ -1211,6 +1438,42 @@ msgid ""
 msgstr ""
 " 位於同一列表中，以 Zstandard\n"
 "壓縮檔案的形式攜帶。如果沒有它們，核心可以報告\n"
+
+msgid ""
+" are read as if they were written\n"
+"in the same file, which is how "
+msgstr ""
+
+#, fuzzy
+msgid ""
+" are the ones to\n"
+"include. See "
+msgstr ""
+" 在三點選單中，\n"
+"以將其包含在 "
+
+msgid ""
+" are written by the\n"
+"session from your Settings. Edit "
+msgstr ""
+
+msgid ""
+" as a\n"
+"backup host, and each file is named after the release it belongs to. A "
+"release\n"
+"that has been retired redirects to its GitHub tag page, where the notes "
+"explain\n"
+"what replaced it. See "
+msgstr ""
+
+msgid ""
+" as a\n"
+"Flatpak and simply offered alongside the packaged ones. Both routes end at "
+"the same\n"
+"Start menu entry. This page is about the first, harder route, and about the "
+"metadata\n"
+"both need."
+msgstr ""
 
 msgid " as a separate process."
 msgstr " 作為獨立程序。"
@@ -1229,6 +1492,11 @@ msgstr ""
 "也會以原始尺寸呈現，作為下列情況的備用圖案：\n"
 
 msgid ""
+" as two logical volumes in one thin pool, so this is where you\n"
+"can see and grow them. See "
+msgstr ""
+
+msgid ""
 " ask a running broker to open or close its listeners and therefore work\n"
 "without root; with no broker answering they fall back to "
 msgstr ""
@@ -1237,6 +1505,9 @@ msgstr ""
 
 msgid " ask for confirmation first, with "
 msgstr " 會先請求確認，並預設選取 "
+
+msgid " asks for the passphrase when it finds one. See\n"
+msgstr ""
 
 msgid ""
 " at\n"
@@ -1296,6 +1567,10 @@ msgid ""
 msgstr ""
 " 因為沒有 UFLinux 映像會建立交換分割區。該服務會建立一次檔案，並將其標記為 "
 
+#, fuzzy
+msgid " becomes "
+msgstr " 名稱 "
+
 msgid " before checking it."
 msgstr " 在檢查它之前。"
 
@@ -1350,6 +1625,11 @@ msgstr " 分支，加上一個署名的UFLinux儲存庫，用於系統軟體包�
 msgid " but disables "
 msgstr " 但禁用 "
 
+msgid ""
+" button that updates packaged software.\n"
+"On the command line:"
+msgstr ""
+
 msgid " button."
 msgstr " 按鈕。"
 
@@ -1391,11 +1671,24 @@ msgstr ""
 "時鐘會開啟一個帶有通知中心的日曆。來自後臺應用的 StatusNotifier 圖示\n"
 "位於單個箭頭符號之後，以免將時鐘推出狹窄的面板。"
 
+msgid ""
+" can enable or\n"
+"disable a source without editing yours."
+msgstr ""
+
+msgid ""
+" can store a partition as an encrypted device, protected by a\n"
+"passphrase. The drive then appears in Files as "
+msgstr ""
+
 msgid " can undo the most recent supported file operation."
 msgstr " 可以撤銷最近一次受支援的檔案操作。"
 
 msgid " cancels and "
 msgstr " 取消並 "
+
+msgid " cannot read an index."
+msgstr ""
 
 msgid ""
 " carefully before confirming. The\n"
@@ -1408,6 +1701,13 @@ msgstr ""
 
 msgid " certify wireless association."
 msgstr " 認證無線關聯。"
+
+msgid ""
+" Check the clock. A clock that is far out makes\n"
+"every certificate look invalid, and a network that has just come up can be "
+"slow to\n"
+"reach a time server. "
+msgstr ""
 
 msgid ""
 " checks for\n"
@@ -1442,10 +1742,25 @@ msgid " clock synchronizer — no "
 msgstr " 時鐘同步器 — 沒有 "
 
 msgid ""
+" Close it and open it again; a\n"
+"window's last size and position are remembered per application."
+msgstr ""
+
+msgid ""
 " closes the session and returns to the login screen, where you can sign in "
 "again or\n"
 "choose another account."
 msgstr " 會結束工作階段並返回登入畫面，您可以在那裡重新登入或選取另一個帳戶。"
+
+msgid ""
+" collects the hardware inventory, kernel, driver and sensor\n"
+"readings into one file you can attach to a report: press "
+msgstr ""
+
+msgid ""
+" collects the same kind of detail as a\n"
+"file you can attach: "
+msgstr ""
 
 msgid ""
 " colour scheme, and the\n"
@@ -1488,6 +1803,11 @@ msgstr ""
 
 msgid " configuration. See\n"
 msgstr " 設定。請參閱\n"
+
+msgid ""
+" confirms — the\n"
+"elevator on a solid-state drive is whatever the kernel chose."
+msgstr ""
 
 msgid ""
 " connection the lock screen\n"
@@ -1537,11 +1857,34 @@ msgid " covering Pi 3, 4 and 5"
 msgstr " 涵蓋 Pi 3、4 和 5"
 
 msgid ""
+" covers a machine that does not\n"
+"reach the desktop at all."
+msgstr ""
+
+msgid ""
 " covers all three installer entry points. You can\n"
 "also use a preinstalled "
 msgstr ""
 " 涵蓋所有三個安裝程式入口點。您\n"
 "還可以使用預安裝的 "
+
+msgid ""
+" covers everything that is not a file: partitions, formats, health\n"
+"checks and whole-drive images. "
+msgstr ""
+
+msgid ""
+" covers the everyday half of the same\n"
+"subject — mounting a stick, ejecting a card and seeing how much room is left."
+msgstr ""
+
+msgid " covers the pipeline, and\n"
+msgstr ""
+
+msgid ""
+" covers what the server then\n"
+"serves."
+msgstr ""
 
 msgid ""
 " creates the standard folders at login\n"
@@ -1584,12 +1927,29 @@ msgid " device tree."
 msgstr " 裝置樹。"
 
 msgid ""
+" directory — so two flavours can be installed\n"
+"side by side and you can point the bootloader at either while keeping the "
+"entry that\n"
+"works."
+msgstr ""
+
+msgid ""
 " disables animations when the renderer is software\n"
 "or unknown. Choose "
 msgstr " 若渲染器是軟體或未知，則禁用動畫。 "
 
 msgid " disables H.264 entirely. The frame rate is capped by "
 msgstr " 完全禁用 H.264。畫面更新率上限由  設定 "
+
+#, fuzzy
+msgid ""
+" documents the graphical path and what the\n"
+"installer writes."
+msgstr " 在圖形或文字安裝程式中。\n"
+
+#, fuzzy
+msgid " does the same thing from "
+msgstr " 執行相同操作："
 
 msgid " does the same:"
 msgstr " 執行相同操作："
@@ -1655,6 +2015,23 @@ msgid " encoder, which needs the optional\n"
 msgstr " 編碼器，這需要可選的\n"
 
 msgid ""
+" ending, and it is your decision whether to\n"
+"look at it:"
+msgstr ""
+
+msgid " entry"
+msgstr ""
+
+msgid ""
+" entry and an AppStream component are installed, with a licence and a\n"
+"homepage that match the recipe."
+msgstr ""
+
+#, fuzzy
+msgid " entry beside it"
+msgstr " 顯示在「網路」旁邊。"
+
+msgid ""
 " environment of all four projects. Compilation uses temporary keys. Back up "
 "the private key separately and keep it out of source control and off the "
 "nginx server."
@@ -1675,6 +2052,9 @@ msgid ""
 msgstr ""
 " 事件。一次只能開啟一個托盤選單，\n"
 "且當其中一個選單展開時，彈出視窗保持開啟狀態。"
+
+msgid " explains the rest of that screen."
+msgstr ""
 
 msgid ""
 " extracts\n"
@@ -1706,8 +2086,19 @@ msgstr ""
 msgid " feature verifies native renderer takeover; and\n"
 msgstr " 功能驗證原生渲染器接管；以及\n"
 
+msgid " file and read what it says"
+msgstr ""
+
+msgid ""
+" file to a USB stick, which is\n"
+"how you make installation media."
+msgstr ""
+
 msgid " file:"
 msgstr " 檔案："
+
+msgid " file. Leaving them alone is safe: the system keeps using your copy."
+msgstr ""
 
 msgid ""
 " files and matching GSettings schema defaults.\n"
@@ -1731,6 +2122,9 @@ msgstr ""
 " 檔案，\n"
 "因此核心內建驅動所需的韌體沒有 "
 
+msgid " files: choosing "
+msgstr ""
+
 msgid ""
 " filters. Use Up and Down to\n"
 "select a result and see its details, then press Enter to open it. On narrow\n"
@@ -1749,6 +2143,17 @@ msgstr ""
 " 旗標。在\n"
 "Ubuntu 執行器上："
 
+msgid ""
+" FlatPark publishes a\n"
+"short list of its applications rather than the full metadata Flathub does, "
+"so\n"
+"Store can show what an application is called and where it came from, but not "
+"a\n"
+"gallery. Opening the application's own homepage from its page usually "
+"answers the\n"
+"question."
+msgstr ""
+
 msgid " flavour"
 msgstr " 版本"
 
@@ -1759,6 +2164,10 @@ msgid ""
 " flavour (the newest 7.4 release, release candidate included, plus the RV2 "
 "patch set)"
 msgstr " 變體（最新的 7.4 發行版，包含候選發行版，加上 RV2 補丁集）"
+
+#, fuzzy
+msgid " flavour adds a "
+msgstr " 版本"
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
@@ -1781,11 +2190,37 @@ msgid ""
 msgstr " 的 flavor 核心映像以及來自這兩個路徑的 initramfs。同時 "
 
 msgid ""
+" folder holds blank documents — text, Markdown, web page, CSV\n"
+"table, JSON, shell script and the three OpenDocument formats — in your own "
+"language.\n"
+"That is what Files offers when you right-click an empty folder and choose a "
+"new\n"
+"document, so the first thing you create is already a file you can open."
+msgstr ""
+
+msgid ""
+" folder, which\n"
+"already holds a few sample tracks so the player has something to show. The\n"
+"samples are yours to delete."
+msgstr ""
+
+msgid ""
+" folders, and Files offers them in its sidebar from the\n"
+"first login. Three of them already hold something: a picture in "
+msgstr ""
+
+msgid ""
 " for\n"
 "live CPU, memory, or process activity, and\n"
 msgstr ""
 " 用於\n"
 "實時 CPU、記憶體或程序活動，以及\n"
+
+#, fuzzy
+msgid ""
+" for\n"
+"the file manager, "
+msgstr "檔案管理器"
 
 msgid ""
 " for\n"
@@ -1844,6 +2279,9 @@ msgstr " 以了解映像相容性。"
 msgid " for images and archives"
 msgstr " 用於映像和歸檔檔案"
 
+msgid " for machine policy,\n"
+msgstr ""
+
 msgid ""
 " for measured\n"
 "numbers."
@@ -1883,6 +2321,14 @@ msgstr " 如果顯式選擇模式，則用於 PowerPC。重複 "
 msgid " for screenshots and "
 msgstr " 用於螢幕快照和 "
 
+#, fuzzy
+msgid ""
+" for sign-in and locking, starting the UFLinux desktop\n"
+"directly with no session selector;"
+msgstr ""
+"使用 ReGreet 登入畫面和 adw-gtk3 深色主題，直接啟動 UFlinux 桌面，\n"
+"不顯示工作階段選擇器；"
+
 msgid ""
 " for SMB, NFS, SFTP, WebDAV\n"
 "or FTP. Manual SMB and NFS mounts ask for your local account password.\n"
@@ -1911,8 +2357,20 @@ msgstr ""
 " 用於發行版本身。\n"
 "參見 "
 
+#, fuzzy
+msgid ""
+" for the animation\n"
+"itself."
+msgstr ""
+" 用於發行版本身。\n"
+"參見 "
+
 msgid " for the architecture — "
 msgstr " 用於架構 — "
+
+#, fuzzy
+msgid " for the compositor defaults and\n"
+msgstr " 用於連線詳細資訊以及\n"
 
 msgid " for the configured coverage."
 msgstr " 用於已配置的範圍。"
@@ -1938,6 +2396,21 @@ msgid " for the stages and work-directory rules, and\n"
 msgstr " 用於階段和工作目錄規則，以及\n"
 
 msgid ""
+" for the Store, and so on. Each script\n"
+"knows what its upstream publishes and how to recognise a real release, "
+"rewrites the\n"
+"version and the checksums it owns, and leaves everything else alone. Run one "
+"with\n"
+msgstr ""
+
+msgid ""
+" for the theme. Copy a file to your own\n"
+"configuration rather than editing the packaged one, or the next update will "
+"leave\n"
+"it behind as an "
+msgstr ""
+
+msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
 "which bounds per-block decompression memory, and XZ-specific BCJ filters are "
 "removed."
@@ -1959,16 +2432,28 @@ msgstr ""
 "ConnMan、桌面外殼、runner 映像、QEMU、韌體或 Alpine 核心的變更意味著相關\n"
 "測試必須再次透過——不會將失敗的目標標記為可選以使發布得以進行。"
 
+#, fuzzy
+msgid " for what an update does."
+msgstr " 用於後端和硬體詳細資訊。"
+
 msgid " for x86_64 legacy BIOS or\n"
 msgstr " 用於 x86_64 舊版 BIOS 或\n"
 
 msgid " freeze those repositories."
 msgstr " 凍結這些套件庫。"
 
+msgid " from "
+msgstr " 來自 "
+
 msgid ""
 " from an\n"
 "interactive live console."
 msgstr " 從互動式 Live 主控台。"
+
+msgid ""
+" from Flathub or FlatPark install alongside\n"
+"packaged software. A downloaded "
+msgstr ""
 
 msgid ""
 " from Start. The overview lists the processor,\n"
@@ -1990,6 +2475,13 @@ msgid ""
 " from the Start menu to\n"
 "see what your machine is doing right now. Where "
 msgstr " 來自開始選單，即可查看您的電腦此刻在做什麼。如果 "
+
+msgid ""
+" from the Start menu. Pick a drive on the left and Disks shows its\n"
+"partitions, its size and what is stored in them. The menu over a drive and "
+"the\n"
+"menu over a partition between them offer:"
+msgstr ""
 
 msgid " from the taskbar or press "
 msgstr " 從工作列或按 "
@@ -2031,6 +2523,15 @@ msgstr ""
 "遵循你的圖示主題。"
 
 msgid ""
+" gives the key fingerprint, the\n"
+"layout of the repository and the host the installation images are served "
+"from."
+msgstr ""
+
+msgid " goes to the end. Boot "
+msgstr ""
+
+msgid ""
 " GPT disk images for specific\n"
 "machines and boards. A device image is written straight to the disk, SD card "
 "or eMMC, boots\n"
@@ -2043,14 +2544,35 @@ msgstr ""
 "開機後進入登入畫面，並使用已安裝的根檔案系統。每個映像會在首次開機時擴展以填"
 "滿儲存媒體。沒有 squashfs modloop，也沒有 "
 
+msgid ""
+" group during installation, which\n"
+"is what makes you an administrator."
+msgstr ""
+
 msgid " GRUB is installed as "
 msgstr " GRUB 會安裝至 "
 
 msgid " GRUB's "
 msgstr " GRUB 的 "
 
+msgid ""
+" handles everything that is not a file: partitions, formats, swap,\n"
+"SMART health, and writing or mounting a saved image of a whole drive. It "
+"talks to\n"
+"the same "
+msgstr ""
+
 msgid " hands the screen to the\n"
 msgstr " 會把螢幕交給\n"
+
+#, fuzzy
+msgid " has an "
+msgstr " 取消並 "
+
+msgid ""
+" has not been migrated, and the migration removes\n"
+"them."
+msgstr ""
 
 msgid ""
 " has Output and Input tabs. Select a device name to change the default.\n"
@@ -2068,6 +2590,10 @@ msgid ""
 msgstr ""
 " 具有獨立的安裝和重啟測試，\n"
 "用於控制發布。"
+
+#, fuzzy
+msgid " helper beside it"
+msgstr " 顯示在「網路」旁邊。"
 
 msgid ""
 " holds the APKBUILD and the\n"
@@ -2097,6 +2623,22 @@ msgstr ""
 
 msgid " identifying device, method and observation. Then run:"
 msgstr " 標識裝置、方法和觀察結果。然後執行："
+
+msgid " If the machine hangs during boot, set\n"
+msgstr ""
+
+msgid " If the trouble began with an update,\n"
+msgstr ""
+
+msgid ""
+" if the upstream name is not what a person would\n"
+"call it."
+msgstr ""
+
+msgid ""
+" if you want to set something the\n"
+"panels do not offer: the session adds its own layers "
+msgstr ""
 
 msgid " image"
 msgstr " 映像"
@@ -2181,11 +2723,26 @@ msgstr " 在\n"
 
 msgid ""
 " in\n"
+"its menu often finds the thing on the first try. Beyond that, "
+msgstr ""
+
+msgid ""
+" in\n"
 "Start. Select "
 msgstr " 選擇 "
 
 msgid " in "
 msgstr " 在 "
+
+msgid ""
+" in a terminal gives the same numbers for the whole machine. To make room,\n"
+"start with "
+msgstr ""
+
+msgid ""
+" in its menu before\n"
+"you unplug it. Mounting your own removable media needs no password."
+msgstr ""
 
 msgid ""
 " in one LVM thin pool.\n"
@@ -2234,6 +2791,10 @@ msgstr " 在「設定」→「電源」中：選擇 "
 
 msgid " in Settings and run "
 msgstr " 在「設定」中並執行 "
+
+#, fuzzy
+msgid " in that application.\n"
+msgstr " （該應用程式是\n"
 
 msgid ""
 " in that file when\n"
@@ -2293,6 +2854,9 @@ msgstr ""
 
 msgid " in the MBR, "
 msgstr " ，位於 MBR 中， "
+
+msgid " in the menu and search again."
+msgstr ""
 
 msgid ""
 " in the Nura\n"
@@ -2358,11 +2922,29 @@ msgstr ""
 "釋放、重複及無關事件將被忽略。已安裝的虛擬機器驗證了真實的\n"
 "TLP 狀態轉換以及物理鍵的「無操作」和「關機」行為。"
 
+msgid " inside "
+msgstr ""
+
 msgid " installed, turn on "
 msgstr " 已安裝，開啟 "
 
+msgid ""
+" installs into your own folder with no authentication at all, and hides\n"
+"those applications from other accounts. See\n"
+msgstr ""
+
 msgid " installs three configuration drop-ins."
 msgstr " 安裝三個配置覆蓋檔案。"
+
+msgid " instead to watch the same messages during startup."
+msgstr ""
+
+msgid ""
+" instead: a self-contained bundle that carries its own\n"
+"libraries, so the same file runs on any Linux desktop. Two Flatpak "
+"catalogues are\n"
+"configured before you log in for the first time, and "
+msgstr ""
 
 msgid " into "
 msgstr " 到 "
@@ -2409,6 +2991,11 @@ msgstr ""
 "套件是什麼，並順著連結直達 "
 
 msgid ""
+" is also where you\n"
+"turn the CPU vulnerability workarounds back on; see\n"
+msgstr ""
+
+msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
 "exits after its last window closes — no shell processes poll for status."
 msgstr ""
@@ -2424,6 +3011,24 @@ msgstr ""
 " 僅針對 x86_64 建置，\n"
 "因為它匹配的開放核心模組僅針對該架構發布；\n"
 "矩陣、合併步驟和倉庫在其他地方都會跳過它。"
+
+msgid " is cheap."
+msgstr ""
+
+msgid ""
+" is configured before you first start\n"
+"it: HTTPS-Only mode, tracking protection with cryptomining and "
+"fingerprinting\n"
+"blocked, uBlock Origin installed, telemetry and studies off, no sponsored "
+"content\n"
+"on the home page, no account or sync asked for at startup, and no third-"
+"party\n"
+"DNS override — the browser uses the network the machine uses."
+msgstr ""
+
+#, fuzzy
+msgid " is described in "
+msgstr " 在 中設定\n"
 
 msgid " is dropped."
 msgstr " 將被丟棄。"
@@ -2443,6 +3048,10 @@ msgid ""
 msgstr ""
 " 僅在建置時需要。載入動畫為\n"
 "24 幀，以 15 度為步長，由 "
+
+#, fuzzy
+msgid " is not used here — "
+msgstr " 在其他位置—— "
 
 msgid ""
 " is on by\n"
@@ -2473,11 +3082,32 @@ msgid " is set in\n"
 msgstr " 在 中設定\n"
 
 msgid ""
+" is the installer without the window — the same engine the\n"
+"graphical installer drives, and the one to use for a machine you will not "
+"sit at."
+msgstr ""
+
+msgid ""
 " is the normal way in:\n"
 "it turns the service on and off, and every change it makes goes through the\n"
 msgstr ""
 " 是正常的方式：它開啟和關閉服務，\n"
 "並且它所做的每個更改都透過\n"
+
+#, fuzzy
+msgid ""
+" is the normal way in. It offers the signed UFLinux\n"
+"repository, Alpine's "
+msgstr ""
+"完整的穩定更新軟體來源列表——已簽章的 UFLinux 軟體來源，匹配的\n"
+"Alpine "
+
+msgid ""
+" is the normal way to install software on UFLinux, and most\n"
+"programs it offers come from the UFLinux package repository. Some "
+"applications are\n"
+"published as "
+msgstr ""
 
 msgid " is the online storefront for the same catalogue\n"
 msgstr " 是同一份目錄的線上商店，\n"
@@ -2490,12 +3120,31 @@ msgstr ""
 "一些常見值也可以在 shell 語法中設定於 "
 
 msgid ""
+" is the UFLinux way to reach a text\n"
+"session. See "
+msgstr ""
+
+msgid " is the user-facing half of this."
+msgstr ""
+
+msgid ""
 " is what bounds the RAM zram actually consumes: once it is reached, further "
 "writes\n"
 "fail instead of pushing the system deeper into memory pressure. "
 msgstr ""
 " 是限制 RAM zram 實際消耗量的界限：一旦達到該界限，\n"
 "進一步的寫入將失敗，而不是將系統推入更深的記憶體壓力中。 "
+
+msgid ""
+" is what skips\n"
+"them. See "
+msgstr ""
+
+#, fuzzy
+msgid " is where that is recorded."
+msgstr ""
+"\n"
+"說明了其餘內容存放在哪裡。"
 
 msgid ""
 " ISO, tested in QEMU with legacy BIOS and UEFI.\n"
@@ -2600,14 +3249,31 @@ msgstr ""
 "建置裝置映像時，會依鎖定的建置設定驗證應用程式和網頁瀏覽器的簽章金鑰，\n"
 "並以相同的名稱安裝這些金鑰，與下列套件一致： "
 
+msgid ""
+" lists which\n"
+"file holds which setting, so you can put back the parts you want."
+msgstr ""
+
 msgid " load the required modules first."
 msgstr " 會優先載入必要的模組。"
 
 msgid " loads "
 msgstr " 載入 "
 
+msgid ""
+" locks the screen. Inside a remote session it tells you the screen\n"
+"is not locked instead of locking you out, because that session ends when you "
+"log\n"
+"out of it."
+msgstr ""
+
 msgid " mail"
 msgstr " 郵件"
+
+msgid ""
+" makes for you. Two things the driver needs are worth\n"
+"knowing when a machine has the package but no picture: "
+msgstr ""
 
 msgid ""
 " may control\n"
@@ -2625,6 +3291,14 @@ msgstr ""
 
 msgid " media player and "
 msgstr " 媒體播放器和 "
+
+msgid " Messages go to "
+msgstr ""
+
+msgid ""
+" mixes\n"
+"their applications into the same list as packaged ones."
+msgstr ""
 
 msgid ""
 " mkinitfs collects firmware by\n"
@@ -2670,6 +3344,11 @@ msgstr ""
 
 msgid " module with "
 msgstr " 模組與 "
+
+msgid ""
+" Move your desktop\n"
+"configuration away and log in again; the session writes a fresh copy:"
+msgstr ""
 
 msgid " moves focus between panes."
 msgstr " 在窗格之間移動焦點。"
@@ -2724,6 +3403,16 @@ msgstr ""
 "換到任何用戶端都能繼續使用。"
 
 msgid ""
+" offers two choices: who Flatpak applications are installed\n"
+"for, and whether the store checks for updates in the background when you log "
+"in and\n"
+"come online. The rest of its behaviour is recorded in\n"
+msgstr ""
+
+msgid " on "
+msgstr " 在 "
+
+msgid ""
 " on 17 November 2026. It appears on the\n"
 "taskbar Start button and as the "
 msgstr ""
@@ -2748,6 +3437,11 @@ msgid " on all four targets"
 msgstr " 在所有四個目標上"
 
 msgid ""
+" On an NVIDIA machine, start the entry\n"
+"labelled "
+msgstr ""
+
+msgid ""
 " on every architecture and target, including the live image\n"
 "and device images. The reasoning is that this is a single-user desktop, and "
 "speculative-execution\n"
@@ -2765,6 +3459,15 @@ msgstr ""
 
 msgid " on it rather than trusting the shipped "
 msgstr " 在其上，而不是信任隨附的 "
+
+#, fuzzy
+msgid " on its own "
+msgstr " 在 上開啟 "
+
+msgid ""
+" on one of those decompresses while it writes, so a downloaded image does\n"
+"not have to be unpacked first."
+msgstr ""
 
 msgid ""
 " on release tags. Release builds use Cargo's default\n"
@@ -2842,6 +3545,13 @@ msgstr ""
 " 在圖形或文字歡迎畫面上，為另一人準備電腦。選擇目標磁碟，檢視磁碟變更並確認安"
 "裝。選擇 "
 
+msgid ""
+" on the kernel command line overrides it for\n"
+"one boot. And the queue discipline on a rotating disk is BFQ with low "
+"latency and\n"
+"128 KiB read-ahead, which "
+msgstr ""
+
 msgid " on the live desktop or choose "
 msgstr " 在實時桌面上，或選擇 "
 
@@ -2909,12 +3619,23 @@ msgid " opens a shell as your new user. Later logins require the password."
 msgstr " 會以您的新使用者身分開啟 shell。之後登入時需要輸入密碼。"
 
 msgid ""
+" opens an image file as a folder, so you can look inside\n"
+"it without writing anything."
+msgstr ""
+
+msgid " opens an RDP listener, and it is "
+msgstr ""
+
+msgid ""
 " opens first on live ISO\n"
 "boots. Choose "
 msgstr " 在活的 ISO 引導中首先打開。 "
 
 msgid " opens hidden and enterprise Wi-Fi setup."
 msgstr " 開啟隱藏和企業 Wi-Fi 設定。"
+
+msgid " opens in the Store for review."
+msgstr ""
 
 msgid " opens on "
 msgstr " 在 上開啟 "
@@ -2946,8 +3667,24 @@ msgstr ""
 msgid " opens the selection. "
 msgstr " 開啟選擇介面。 "
 
+msgid " opens the Settings window, and is useful from a launcher:"
+msgstr ""
+
+msgid ""
+" opens the Start menu from a script, which is how a\n"
+"keybinding outside the compositor can reach it."
+msgstr ""
+
+#, fuzzy
+msgid " opens them and "
+msgstr " 在 上開啟 "
+
 msgid " opens when you first start a new "
 msgstr " 會在您首次啟動新的  時開啟 "
+
+#, fuzzy
+msgid " opens your "
+msgstr " 在 上開啟 "
 
 msgid " opens your first session. Use your new password on later boots."
 msgstr " 會開啟您的第一個工作階段。下次開機時請使用您的新密碼。"
@@ -2964,9 +3701,6 @@ msgstr ""
 
 msgid " option in\n"
 msgstr " 選項\n"
-
-msgid " option. Pila uses the "
-msgstr " 選項中讀取。Pila 使用 "
 
 msgid " or\n"
 msgstr " 或\n"
@@ -2999,9 +3733,10 @@ msgstr " 或在 "
 msgid " or inspect published APKs in the "
 msgstr " 或在 中檢查已發布的 APK "
 
+#, fuzzy
 msgid ""
 " or log out\n"
-"to end the desktop. The next launch opens ReGreet for account selection."
+"to end the desktop. The next launch asks you to sign in again."
 msgstr ""
 " 或登出以結束桌面。下次啟動時將開啟\n"
 "ReGreet 進行帳號選擇。"
@@ -3128,11 +3863,11 @@ msgstr " 套件是否已安裝。"
 msgid " package is what an installed system gets, and it pulls in:"
 msgstr " 套件是已安裝系統所使用的版本，它會引入："
 
+#, fuzzy
 msgid ""
 " package so that selecting the variant\n"
 "also pulls the scheme it extends. GTK and GSettings pick it up from the drop-"
-"ins below,\n"
-"ReGreet from its "
+"ins below. Pila uses the "
 msgstr ""
 " 套件，所以選取此變體也會安裝它所延伸的游標主題。\n"
 "GTK 和 GSettings 會從下方的附加設定檔載入它，\n"
@@ -3154,6 +3889,15 @@ msgid ""
 msgstr ""
 " 套件版本和發行版預設版本。\n"
 "提升受影響源的 "
+
+#, fuzzy
+msgid " package, "
+msgstr " 套件。 "
+
+msgid ""
+" package, and every index is signed\n"
+"with it. Older UFLinux keys are retired: a system that still carries\n"
+msgstr ""
 
 msgid ""
 " package, and falls back to software OpenH264 and then RemoteFX. The web\n"
@@ -3232,11 +3976,24 @@ msgstr ""
 " 頁面列出了預設的對應鍵：開始選單、\n"
 "搜尋、概覽、視窗吸附和工作區切換都有各自的按鍵。設定本身可以用 "
 
+#, fuzzy
+msgid " page, and\n"
+msgstr "，和\n"
+
+msgid ""
+" page, where each drive reports what it holds and how much of it is\n"
+"free. Click a drive to open it; use "
+msgstr ""
+
 msgid " page."
 msgstr " 頁面。"
 
 msgid " panel to find more controls."
 msgstr " 面板以使用更多控制選項。"
+
+#, fuzzy
+msgid " password rather than a separate one."
+msgstr " 作為獨立程序。"
 
 msgid " password:"
 msgstr " 密碼："
@@ -3267,11 +4024,11 @@ msgstr ""
 "因此建置過程在安裝任何內\n"
 "容之前都知道它下載了什麼。"
 
+#, fuzzy
 msgid ""
 " pins minirootfs hashes, commit archive hashes for the vendored\n"
-"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the\n"
-"Pila and ReGreet), feature choices, and the default source epoch. Downloaded "
-"files are\n"
+"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and\n"
+"Pila), feature choices, and the default source epoch. Downloaded files are\n"
 "re-checked on every reuse."
 msgstr ""
 " 鎖定 minirootfs 的雜湊值、隨附原始碼各次提交封存檔的雜湊值\n"
@@ -3330,11 +4087,27 @@ msgstr ""
 msgid " prefers the out-of-process "
 msgstr " 優先使用程序外的 "
 
+msgid ""
+" prefix. Those are the ones this page lists:\n"
+"they are the command-line face of things you can also do in\n"
+msgstr ""
+
 msgid " prepares a computer for someone else to set up on first boot."
 msgstr " 可讓其他人在這部電腦首次開機後完成設定。"
 
 msgid " printers and\n"
 msgstr " 印表機和\n"
+
+#, fuzzy
+msgid " Printing is off until you turn it on:\n"
+msgstr ""
+"，因此在您開啟之前，\n"
+"沒有任何內容監聽任何埠——參見 "
+
+msgid ""
+" prints the graphics path the compositor settled on. It\n"
+"is the first line to include in a graphics bug report."
+msgstr ""
 
 msgid " process"
 msgstr " 程序"
@@ -3354,6 +4127,14 @@ msgstr ""
 "配置和應用目錄已預先準備就緒，\n"
 "並在多次開啟之間保持這些狀態——因此選單會立即顯示，\n"
 "且 GTK 和合成器僅在視窗對映時繪製緩衝區。"
+
+msgid ""
+" project of the UFLinux feed, next\n"
+"to the system packages and under the same signing key. Publication checks "
+"that every\n"
+"application the release is supposed to ship is actually present for every\n"
+"architecture, so a release either has an application or does not exist.\n"
+msgstr ""
 
 msgid " prompts"
 msgstr " 提示"
@@ -3392,11 +4173,23 @@ msgstr ""
 "磁碟順序。"
 
 msgid ""
+" Re-enter the key with the keyboard layout you think\n"
+"you are using: a wrong layout turns a right key into a wrong one. "
+"Enterprise\n"
+"networks need the identity and method the network expects, in\n"
+msgstr ""
+
+msgid ""
 " reads its request from standard\n"
 "input; "
 msgstr ""
 " 從標準輸入\n"
 "讀取請求； "
+
+msgid ""
+" recipe plus any downstream patches.\n"
+"A recipe names:"
+msgstr ""
 
 msgid ""
 " records\n"
@@ -3419,6 +4212,10 @@ msgid ""
 msgstr ""
 " 在登入時重新整理該檢視，\n"
 "以便之後插入的掃描器無需重啟即可顯示。"
+
+#, fuzzy
+msgid " reinstalls the files of one package."
+msgstr "。請為已安裝的檔案和套件快取預留空間。"
 
 msgid " release references"
 msgstr " 發布引用"
@@ -3453,6 +4250,11 @@ msgstr ""
 "需要授權的連線必須在登入後從「網路」中重新開啟。"
 
 msgid ""
+" Rename your desktop configuration and log in\n"
+"again; the session writes a fresh copy:"
+msgstr ""
+
+msgid ""
 " renders the\n"
 "simplified website SVG into the fallback image at its native 220 × 220 size, "
 "keeping the white\n"
@@ -3475,6 +4277,17 @@ msgstr ""
 " 與 Alpine 衝突的替代項，因此 apk\n"
 "絕不能同時針對這兩個倉庫進行解析。Nura 從未列在 "
 
+msgid ""
+" report. If the problem is in\n"
+"a log, the lines around the failure from "
+msgstr ""
+
+msgid ""
+" reports that it cannot\n"
+"read an index is a system that has not been given the current package tools. "
+"The\n"
+msgstr ""
+
 msgid " repositories (see "
 msgstr " 資料庫 "
 
@@ -3484,6 +4297,9 @@ msgid ""
 msgstr ""
 " 倉庫保持啟用狀態，因此普通的\n"
 "Alpine 套件照常工作。"
+
+msgid " repository, one directory per package under\n"
+msgstr ""
 
 msgid " requests and "
 msgstr " 請求和 "
@@ -3512,6 +4328,10 @@ msgid ""
 msgstr ""
 " 規則在可用時選擇低延遲的 BFQ，並在旋轉磁碟上啟用\n"
 "128 KiB 預讀。SSD 保留其預設排程器。"
+
+#, fuzzy
+msgid " run the benchmarks first; "
+msgstr "首先執行倉庫檢查："
 
 msgid ""
 " runlevel after\n"
@@ -3542,11 +4362,42 @@ msgstr " 在 "
 msgid " runs on version tags and on manual runs with both "
 msgstr " 在版本標籤上執行，以及在同時具有 "
 
+#, fuzzy
+msgid " runs the first form with the chooser; "
+msgstr " 在實時桌面上，或選擇 "
+
+msgid ""
+" say what the\n"
+"network stack can see. See "
+msgstr ""
+
+msgid ""
+" says the repository publishes the current index format. Alpine's own\n"
+"repositories are listed next to it, under their own trust root, so a package "
+"from\n"
+"Alpine is verified by Alpine's key and a package from UFLinux by UFLinux's:"
+msgstr ""
+
+msgid ""
+" says whether the backend is\n"
+"installed and what it can do."
+msgstr ""
+
+msgid ""
+" says which\n"
+"file holds what."
+msgstr ""
+
 msgid " scanners."
 msgstr " 掃描器。"
 
 msgid " scans for 30 seconds. Select "
 msgstr " 掃描 30 秒。選擇 "
+
+msgid ""
+" Screen capture needs the recorder\n"
+"package for video. "
+msgstr ""
 
 msgid " secret. Configure\n"
 msgstr " 機密。設定\n"
@@ -3603,6 +4454,11 @@ msgstr " 序列主控台。"
 
 msgid " serves a login page and the wasm client on port "
 msgstr " 在埠 "
+
+msgid ""
+" service that Files uses for automounting, so a drive you\n"
+"format there shows up straight away. See\n"
+msgstr ""
 
 msgid ""
 " session — its own compositor, session bus and autostart —\n"
@@ -3675,6 +4531,31 @@ msgstr ""
 "在支援電源模式的情況下，葉子圖示選擇「省電」，\n"
 "天平圖示選擇「平衡」，速度計圖示選擇「效能」。"
 
+msgid " shows free space on every drive in its "
+msgstr ""
+
+#, fuzzy
+msgid " shows the setting, and\n"
+msgstr " 開啟選擇介面。 "
+
+#, fuzzy
+msgid " shows what is installed."
+msgstr " 套件是否已安裝。"
+
+#, fuzzy
+msgid " shows what the session can see."
+msgstr " — 工作階段的組成內容。"
+
+msgid ""
+" shows which accounts are administrators and which are\n"
+"standard. A standard account can do everything except change the system."
+msgstr ""
+
+msgid ""
+" shows which time server the machine\n"
+"uses."
+msgstr ""
+
 msgid ""
 " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\n"
 "are available. The switch in the Wi-Fi tab controls that radio. "
@@ -3695,6 +4576,9 @@ msgstr ""
 " 側車檔案。\n"
 "下載 "
 
+msgid " skips the startup animation on one boot, and\n"
+msgstr ""
+
 msgid ""
 " slider steps from 50%\n"
 "to 400% in increments of 25 percentage points and includes the display's\n"
@@ -3711,11 +4595,24 @@ msgstr ""
 " ，以便同一磁碟在沒有啟動變數的機器上也能啟動，\n"
 "併為 新增一個條目 "
 
+msgid ""
+" Some machines have a hardware switch or a function key that\n"
+"turns the radio off in the firmware; the panel says so, and no software "
+"setting\n"
+"overrides it. Otherwise "
+msgstr ""
+
 msgid " stack for printing and scanning"
 msgstr " 用於列印和掃描的協議棧"
 
 msgid " starts\n"
 msgstr " 啟動\n"
+
+#, fuzzy
+msgid ""
+" starts a\n"
+"recording. See "
+msgstr "立即開始錄製"
 
 msgid ""
 " starts a screen recording directly when Screen is the mode selected here.\n"
@@ -3734,6 +4631,9 @@ msgstr ""
 " 可直接開始安裝，無須載入桌面。請選擇\n"
 "地區格式、測試鍵盤，再選擇時區。"
 
+msgid " starts the service and then shows what it found. See\n"
+msgstr ""
+
 msgid " step uses the same controls as "
 msgstr " 步驟使用與下列頁面相同的控制項： "
 
@@ -3748,6 +4648,11 @@ msgid ""
 msgstr ""
 " 仍會為 initramfs\n"
 "驅動程式選擇韌體，且實時根檔案系統包含 "
+
+msgid ""
+" stores a partition as an encrypted device\n"
+"and "
+msgstr ""
 
 msgid " subpackages "
 msgstr " 子包 "
@@ -3770,6 +4675,15 @@ msgstr ""
 " 訂閱。未知欄位和大於 256\n"
 "KiB 的請求將被拒絕——這是一個專案介面，\n"
 "而非通用的命令轉發 API。 "
+
+msgid ""
+" suite offered during installation is a Flatpak suite: it\n"
+"installs Steam and Discord from Flathub. On a machine with an NVIDIA card, "
+"the\n"
+"installer puts the driver in place first, so those applications see the "
+"graphics\n"
+"driver they were meant to run against."
+msgstr ""
 
 msgid " supports both BIOS and UEFI."
 msgstr " 同時支援 BIOS 與 UEFI。"
@@ -3815,6 +4729,10 @@ msgstr " 開關一次執行四件事：啟動 "
 msgid " tab manages "
 msgstr " 選項卡管理 "
 
+#, fuzzy
+msgid " tab, choose "
+msgstr "，選擇 "
+
 msgid ""
 " take\n"
 "precedence over the drop-in and may override the saved boot selection; the "
@@ -3827,6 +4745,17 @@ msgstr ""
 
 msgid " take precedence."
 msgstr " 優先。"
+
+msgid " takes "
+msgstr ""
+
+msgid " takes the shot without the flash or the sound. "
+msgstr ""
+
+msgid ""
+" talks to the running session. It changes the same settings\n"
+"the panels do, and it prints what it did."
+msgstr ""
 
 msgid ""
 " tap is a\n"
@@ -3873,6 +4802,12 @@ msgid ""
 msgstr " ，它承載開始選單以及 "
 
 msgid ""
+" That happens when a packaged\n"
+"copy and a Flatpak copy are both installed. They are separate programs with\n"
+"separate settings. Remove the one you do not use in "
+msgstr ""
+
+msgid ""
 " that signs\n"
 "those packages, and a build resolves one exact release tag ("
 msgstr ""
@@ -3885,6 +4820,11 @@ msgid ""
 msgstr ""
 " Adreno\n"
 "驅動程式也已內建，因此 "
+
+msgid ""
+" The choice is yours and it is\n"
+"remembered for that application:"
+msgstr ""
 
 msgid ""
 " the HDMI output stayed black — which is what prompted giving the\n"
@@ -3909,6 +4849,11 @@ msgid ""
 msgstr ""
 " 核心保持 Kbuild 自身的最佳化級別，\n"
 "因為其模組連結未透過加固讀取檢查，檢查位置為 "
+
+msgid ""
+" the newest release, or to ship a\n"
+"fix without waiting for the daily run."
+msgstr ""
 
 msgid ""
 " The page says\n"
@@ -3959,8 +4904,16 @@ msgstr ""
 msgid " theme, which ships as its own\n"
 msgstr " 主題，作為其自身的\n"
 
+msgid " then tells you in one line whether the new index verifies.\n"
+msgstr ""
+
 msgid " therefore sets\n"
 msgstr " 因此設定\n"
+
+msgid ""
+" They cost performance on\n"
+"machines whose threat model does not need them, and the choice is yours:\n"
+msgstr ""
 
 msgid " thresholds rather than percentages — "
 msgstr " 閾值而非百分比—— "
@@ -3986,6 +4939,13 @@ msgid ""
 " to\n"
 "request another check. In a live session, use "
 msgstr " 在現場會話中,使用 "
+
+msgid ""
+" to\n"
+"require a username and password at local and Moonlight sign-in. Unlocking a "
+"desktop\n"
+"still shows the current user."
+msgstr ""
 
 msgid ""
 " to\n"
@@ -4029,6 +4989,11 @@ msgstr ""
 
 msgid " to advance and "
 msgstr " 以繼續並 "
+
+msgid ""
+" to be passed as a module option, and the GPU firmware comes from the\n"
+"ordinary firmware package rather than from the driver."
+msgstr ""
 
 msgid ""
 " to bookmark it. To keep individual files handy,\n"
@@ -4104,6 +5069,15 @@ msgid " to continue without that suite."
 msgstr " 以繼續而不安裝該套件。"
 
 msgid ""
+" to create a Standard account or an\n"
+"Administrator. Select another user to reset their password, edit their "
+"display\n"
+"name, change their role or remove their account. Settings asks for "
+"administrator\n"
+"approval when you save protected changes."
+msgstr ""
+
+msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
 "("
 msgstr ""
@@ -4115,6 +5089,11 @@ msgstr " 以分離卷或 "
 
 msgid " to edit or select."
 msgstr " 以編輯或選擇。"
+
+msgid ""
+" to edit your full name or review your account type.\n"
+"Choose "
+msgstr ""
 
 msgid " to enter a path or URI and "
 msgstr " 以輸入路徑或 URI 並 "
@@ -4175,6 +5154,9 @@ msgstr ""
 " 以安裝它。使用不受支援的\n"
 "NVIDIA 卡的系統使用標準圖形棧。\n"
 "該頁面列出了檢測到的卡及其支援狀態。"
+
+msgid " to jump to it."
+msgstr ""
 
 msgid ""
 " to keep the desktop available for five minutes. The same\n"
@@ -4262,6 +5244,13 @@ msgid " to pair a device or receive files."
 msgstr " 以配對裝置或接收檔案。"
 
 msgid ""
+" to preview a wallpaper or select a local\n"
+"PNG, JPEG or WebP picture. When you save with administrator approval, "
+"Settings\n"
+"stores a public copy for local and Moonlight sign-in. Choose "
+msgstr ""
+
+msgid ""
 " to preview Dark and Light with your wallpaper or a solid colour.\n"
 "The managed GTK theme, Pila decorations, and taskbar follow the selected "
 "colour scheme.\n"
@@ -4324,6 +5313,11 @@ msgid ""
 msgstr " 以歸還未使用的區塊。若擴展失敗，請檢查磁碟配置並執行 "
 
 msgid ""
+" to root does not\n"
+"work and a forgotten password cannot lock you out of administration. Instead:"
+msgstr ""
+
+msgid ""
 " to search\n"
 "the index. Press "
 msgstr ""
@@ -4342,6 +5336,22 @@ msgstr " 以搜尋當前表格。"
 
 msgid " to see the installed extensions. See\n"
 msgstr " 以查看已安裝的擴充套件。請參閱\n"
+
+msgid ""
+" to see versions a release no longer offers. A quoted phrase searches\n"
+"for that exact wording; the package name itself is matched exactly. Every "
+"filter and\n"
+"search is kept in the address, so a catalog page can be bookmarked or pasted "
+"to\n"
+"someone else and shows them the same list. A package page gives the download "
+"size and\n"
+"the installed size, the build date, licence and maintainer, its "
+"dependencies, what it\n"
+"provides, and every version indexed so far."
+msgstr ""
+
+msgid " to see what it would change without changing it:"
+msgstr ""
 
 msgid ""
 " to see where\n"
@@ -4396,6 +5406,10 @@ msgstr " 將桌面會話以 "
 msgid " to take a screenshot or start a recording."
 msgstr " 以擷取螢幕螢幕快照或開始錄製。"
 
+#, fuzzy
+msgid " to the features list in\n"
+msgstr " 查看進度，並在\n"
+
 msgid ""
 " to the path above before upgrading the kernel, or the\n"
 "board will not boot after it."
@@ -4422,6 +5436,12 @@ msgstr ""
 " 使用所選效果。 各個開關控制窗口、桌面切換、概述和 shell 彈出窗口的轉換。"
 
 msgid ""
+" to use a\n"
+"different account. The network button shows wired status and lets you scan,\n"
+"join or disconnect Wi-Fi. Moonlight has no network or power controls."
+msgstr ""
+
+msgid ""
 " to view the system's repositories and Flatpak\n"
 "remotes or add a source. The store puts its own APK entries in\n"
 msgstr ""
@@ -4431,17 +5451,45 @@ msgstr ""
 msgid " turns the stack on."
 msgstr " 會啟用該堆疊。"
 
+msgid " turns them on for the next boot. See\n"
+msgstr ""
+
+msgid " twin."
+msgstr ""
+
 msgid " UFLinux boots with them "
 msgstr " UFLinux 啟動時會載入它們 "
 
 msgid " UFLinux sets up."
 msgstr " ，由 UFLinux 設定。"
 
+msgid ""
+" until you turn it on\n"
+"in Settings. Clients pair with a PIN you read out to them.\n"
+"See "
+msgstr ""
+
+msgid ""
+" until you type that\n"
+"passphrase, and it locks again on unmount or restart. Nothing reads the "
+"contents\n"
+"without the passphrase, which is what makes a lost stick survivable. Keep a\n"
+"copy of the data elsewhere: a forgotten passphrase has no recovery path."
+msgstr ""
+
+msgid " URIs:"
+msgstr ""
+
 msgid " use "
 msgstr " 使用 "
 
 msgid " user, and no live session."
 msgstr " 使用者，且沒有活動工作階段。"
+
+msgid ""
+" uses that driver and\n"
+"the entries inside "
+msgstr ""
 
 msgid ""
 " using\n"
@@ -4471,6 +5519,9 @@ msgstr " 版本字首"
 
 msgid " wallpaper. See\n"
 msgstr " 桌布。參見\n"
+
+msgid " wants\n"
+msgstr ""
 
 msgid ""
 " was selected for\n"
@@ -4535,6 +5586,9 @@ msgstr ""
 " 其 WireGuard 條目沒有先決條件，\n"
 "儘管該模組宣告瞭加密和 UDP 隧道依賴。\n"
 "重新生成將恢復這些依賴，因此 mkinitfs 和已安裝的 "
+
+msgid " will stay missing until it is switched on."
+msgstr ""
 
 msgid ""
 " WireGuard tunnels. Import a client configuration\n"
@@ -4686,8 +5740,17 @@ msgstr ""
 " 分階段運作 它取消確認，然後清除搜索，然後從所有應用程式返回，最後關閉菜單。 "
 "點擊外部就會立即關閉 。 關閉會重置搜尋、選擇和確認，但不會破壞目錄。"
 
+#, fuzzy
+msgid " writes an "
+msgstr " 印表機和\n"
+
 msgid " you are signed in automatically as "
 msgstr " 時，您會自動以 "
+
+msgid ""
+" your file, so your\n"
+"wording always wins."
+msgstr ""
 
 msgid ""
 "-compressed rather than Zstandard, because that is what this\n"
@@ -4708,6 +5771,18 @@ msgid ""
 msgstr ""
 "，\n"
 "並以較低優先順序啟用它，從而確保 zram 始終優先填滿。"
+
+msgid ""
+",\n"
+"because the package manager runs from memory during the upgrade."
+msgstr ""
+
+msgid ""
+",\n"
+"holding the open GPU kernel modules. Installing the kernel package does not "
+"pull it:\n"
+"the driver version is a separate decision, and it is the one\n"
+msgstr ""
 
 msgid ""
 ",\n"
@@ -4751,6 +5826,11 @@ msgstr ""
 
 msgid ""
 ", a\n"
+"couple of audio tracks in "
+msgstr ""
+
+msgid ""
+", a\n"
 "device problem can never leave a release half published."
 msgstr ""
 "，\n"
@@ -4784,6 +5864,9 @@ msgstr ""
 "螢幕捕獲、遠端桌面、列印、NVIDIA 圖形、語言和區域設定以及視窗平鋪。\n"
 "工作列提供獨立的網路、Bluetooth、聲音和電源面板。"
 
+msgid ", a read and write speed measurement for that partition."
+msgstr ""
+
 msgid ", a resident GTK4 process written for UFLinux"
 msgstr "，一個為 UFLinux 撰寫的常駐 GTK4 程序"
 
@@ -4794,8 +5877,16 @@ msgstr ""
 "，一個獨立的 GRUB 映像，\n"
 "其嵌入的早期配置透過標記檔案定位 ESP，然後載入 "
 
+msgid ""
+", add them to\n"
+"the line that starts with "
+msgstr ""
+
 msgid ", adds your account to the "
 msgstr "，將您的帳號新增到 "
+
+msgid ", an administrator can enable\n"
+msgstr ""
 
 msgid ""
 ", an outside click, or a repeated taskbar click dismisses it. The taskbar "
@@ -4822,9 +5913,20 @@ msgid ", and a "
 msgstr "，以及 "
 
 msgid ""
+", and a machine that needs the unlock before the root\n"
+"filesystem mounts adds "
+msgstr ""
+
+msgid ""
 ", and Banana Pi\n"
 "F3 with "
 msgstr "，以及搭載 "
+
+msgid ""
+", and check the mute\n"
+"key: the microphone mute has its own state and its own light on some "
+"keyboards.\n"
+msgstr ""
 
 msgid ""
 ", and default manual runs build x86_64. Version tags\n"
@@ -4832,6 +5934,15 @@ msgid ""
 msgstr ""
 "，且預設的手動執行會建置 x86_64。版本標籤\n"
 "以及帶有  的手動執行 "
+
+msgid ""
+", and it\n"
+"loads ahead of the NVIDIA driver. Its firmware lives under\n"
+msgstr ""
+
+#, fuzzy
+msgid ", and it defaults to\n"
+msgstr "GTK 和 GSettings 默認值"
 
 msgid ", and its packaged configuration is\n"
 msgstr "，隨套件安裝的設定檔位於\n"
@@ -4859,6 +5970,14 @@ msgstr "，以及工作列中固定的收藏項位於 "
 
 msgid ", and press "
 msgstr "，並按下 "
+
+msgid ""
+", and press the key the screen offers to boot.\n"
+"Two are worth knowing: "
+msgstr ""
+
+msgid ", and put the publisher's key in "
+msgstr ""
 
 msgid ", and regenerate the BOLT profiles."
 msgstr "，並重新生成 BOLT 設定檔。"
@@ -4890,6 +6009,16 @@ msgstr ""
 
 msgid ", and the board vendor's tree for "
 msgstr "，以及該主機板廠商針對 "
+
+msgid ", and the display blanks on the timers in\n"
+msgstr ""
+
+msgid ""
+", and the Flathub and FlatPark\n"
+"Flatpak remotes, and shows one page per application even when several "
+"sources\n"
+"offer it."
+msgstr ""
 
 msgid ""
 ", and the image also provides\n"
@@ -4931,6 +6060,11 @@ msgstr ""
 "，\n"
 "並且源和建置清單記錄了壓縮策略和補丁校驗和。"
 
+msgid ""
+", and they are what a script or a keyboard shortcut\n"
+"uses."
+msgstr ""
+
 msgid ", and used a "
 msgstr "，並使用了一個 "
 
@@ -4955,12 +6089,13 @@ msgstr ""
 "，\n"
 "因為建置會生成 "
 
+#, fuzzy
 msgid ""
 ", because the package is not in\n"
 "the pinned release's main and community repositories and Alpine's 49 scheme "
 "subpackages would be\n"
-"wasted space. GTK and GSettings pick the theme up from packaged drop-ins, "
-"ReGreet from its\n"
+"wasted space. GTK and GSettings pick the theme up from packaged drop-ins. "
+"Pila uses the "
 msgstr ""
 "，因為指定版本的 main 和 community 套件庫\n"
 "沒有這個套件，而引入 Alpine 的 49 個樣式子套件會浪費空間。\n"
@@ -5008,6 +6143,12 @@ msgstr ""
 msgid ", choose "
 msgstr "，選擇 "
 
+#, fuzzy
+msgid ""
+", choose a\n"
+"format and save. See "
+msgstr "中選擇影像格式和 "
+
 msgid ", choose the image format and "
 msgstr "中選擇影像格式和 "
 
@@ -5042,6 +6183,9 @@ msgstr ""
 "到\n"
 "剪貼簿。"
 
+msgid ", each holding an Alpine "
+msgstr ""
+
 msgid ", each with a "
 msgstr "，每個都帶有 "
 
@@ -5055,6 +6199,10 @@ msgstr ""
 "、八個程式碼產生單元、在 panic 時中止，以及動態連結的 Alpine 函式庫。\n"
 "設定、安裝程式和首次開機設定皆啟用 fat LTO。可用以下指令\n"
 "單獨建置安裝程式： "
+
+#, fuzzy
+msgid ", enable "
+msgstr "，其中支援 PAM 的 "
 
 msgid ""
 ", fat LTO,\n"
@@ -5075,6 +6223,9 @@ msgstr ", 用於阿爾卑斯山包裹 。"
 msgid ", for Flatpak apps."
 msgstr ", 用於 Flatpak 應用程式 。"
 
+msgid ", for growing or shrinking a partition into free space."
+msgstr ""
+
 msgid ", from the separate "
 msgstr "，來自獨立的 "
 
@@ -5083,6 +6234,9 @@ msgstr ", 從簽名的UFLinux存儲庫)"
 
 msgid ", GTK4 and libadwaita"
 msgstr "、GTK4 與 libadwaita"
+
+msgid ", in your own folder."
+msgstr ""
 
 msgid ""
 ", launched on demand. Screenshots are saved as WebP\n"
@@ -5108,6 +6262,10 @@ msgid ""
 msgstr ""
 "，以您的帳戶登入，並從那裡檢查系統。\n"
 "在一台本機顯示器無法使用的電腦上， "
+
+#, fuzzy
+msgid ", look at "
+msgstr " 根檔案系統掛載於 "
 
 msgid ""
 ", matching the repository\n"
@@ -5136,8 +6294,22 @@ msgstr ""
 msgid ", no NetworkManager, and no "
 msgstr "，也不使用 NetworkManager 或 "
 
+#, fuzzy
+msgid ", no session picker"
+msgstr "ReGreet，使用 adw-gtk3 深色主題，不顯示工作階段選擇器"
+
 msgid ", normally under "
 msgstr "，通常位於 "
+
+msgid ""
+", not a new component; memory compression is\n"
+"documented in "
+msgstr ""
+
+msgid ""
+", on a logical volume of its own, so reinstalling\n"
+"the system does not have to touch them."
+msgstr ""
 
 msgid ", OpenRC service, PAM and D-Bus/polkit data"
 msgstr "、OpenRC 服務、PAM 和 D-Bus/polkit 資料"
@@ -5147,6 +6319,9 @@ msgstr "，或\n"
 
 msgid ", or "
 msgstr "，或 "
+
+msgid ", or a file of your own under\n"
+msgstr ""
 
 msgid ", or another resolver alongside ConnMan."
 msgstr "或其他名稱解析服務與 ConnMan 同時運作。"
@@ -5163,6 +6338,9 @@ msgstr ""
 msgid ", or open the Start menu and choose "
 msgstr "，或開啟開始選單並選擇 "
 
+msgid ", or packaged software with\n"
+msgstr ""
+
 msgid ""
 ", or pair the current tab\n"
 "with the most recently used tab by pressing "
@@ -5170,6 +6348,13 @@ msgstr "，或按  將目前分頁與最近使用的分頁配對 "
 
 msgid ", or run "
 msgstr "，或執行 "
+
+msgid ""
+", or the hub the entry came from. Download sizes are shown for packaged\n"
+"software only: the Flatpak hubs do not publish a size, so a Flatpak offer "
+"shows what\n"
+"it can."
+msgstr ""
 
 msgid ", or:"
 msgstr "，或："
@@ -5189,6 +6374,15 @@ msgstr ""
 "因此禁用 Web 閘道器也會移除其監聽器。\n"
 "該頁面可以完全禁用，切換為純 HTTP，\n"
 "或使用您自己的證書替代首次使用時生成的自簽章證書。"
+
+msgid ""
+", package by package. The dependency list is treated as\n"
+"a description of advertised features: an application that offers per-process "
+"network\n"
+"usage depends on the tool that measures it, because otherwise the feature is "
+"a blank\n"
+"row rather than a program."
+msgstr ""
 
 msgid ""
 ", Pila chooses the monitor that received the keyboard activation;\n"
@@ -5235,6 +6429,10 @@ msgstr ""
 
 msgid ", runs "
 msgstr "，執行 "
+
+#, fuzzy
+msgid ", select the drive and read its "
+msgstr "在  中選擇一個磁碟機 "
 
 msgid ""
 ", select your access point,\n"
@@ -5306,6 +6504,16 @@ msgstr ""
 "每個風味的副本不會爭奪同一路徑。"
 
 msgid ""
+", so a player or\n"
+"a viewer has something to show before you have copied anything over. They "
+"are yours\n"
+"to delete."
+msgstr ""
+
+msgid ", so a program has to ask for them rather than get them by default;\n"
+msgstr ""
+
+msgid ""
 ", so from a serial console you can log in with your account, stop\n"
 "greetd if needed, and run "
 msgstr ""
@@ -5359,6 +6567,11 @@ msgid ""
 "driving the board over the serial console ("
 msgstr "，因此沒有 3D 加速功能，桌面環境以軟體渲染執行。建議透過序列控制台（"
 
+msgid ""
+", so you\n"
+"can start without the driver when it is the thing that broke."
+msgstr ""
+
 msgid ", so you can find a setting by name instead of hunting for it."
 msgstr "，因此您可以依名稱找到某項設定，而不必四處翻找。"
 
@@ -5377,15 +6590,45 @@ msgstr "，此版本所取代的廠商核心之裝置樹。該檔案已不再隨
 msgid ", the "
 msgstr "，其中 "
 
+msgid ""
+", the drive's own health report: temperature, reallocated\n"
+"sectors, power-on hours and the drive's own verdict. A failing report is "
+"worth\n"
+"acting on while the machine still boots."
+msgstr ""
+
 msgid ", the IronRDP-based server that ships\n"
 msgstr "，也就是隨系統提供、以 IronRDP 為基礎的伺服器\n"
+
+msgid ""
+", the module that lets a data-centre\n"
+"Tesla or Quadro card use the desktop features its firmware locks. It is "
+"inert until\n"
+"you ask for it: put "
+msgstr ""
+
+msgid ", the partitions inside a volume group. UFLinux installs\n"
+msgstr ""
+
+msgid ""
+", the release you are\n"
+"on ("
+msgstr ""
 
 msgid ""
 ", the signed APKv3 repository for UFLinux apps, system packages and kernels."
 msgstr ", UFLinux 應用程式、系統軟體包和內核的簽名 APKv3 儲存庫。"
 
+msgid ""
+", the System map, the module certificate and, on\n"
+"board targets, a "
+msgstr ""
+
 msgid ", the tool behind "
 msgstr "，其背後的工具是 "
+
+msgid ", the value of "
+msgstr ""
 
 msgid ""
 ", the VideoCore firmware, and the device-tree overlays, all\n"
@@ -5424,6 +6667,9 @@ msgstr ""
 "Cargo 和編譯器快取會設為所有使用者皆可讀取。這是因為 abuild 讓這些檔案\n"
 "由 UID 1000 擁有，權限為 640；如果不變更權限，主機上負責封存或還原\n"
 "快取目錄的使用者就無法讀取它們。"
+
+msgid ", together with the package cache."
+msgstr ""
 
 msgid ""
 ", trained on\n"
@@ -5472,6 +6718,11 @@ msgid ", verify the new key and install Zstandard-enabled apk-tools using the "
 msgstr "，驗證新金鑰，並使用下列方法安裝支援 Zstandard 的 apk-tools： "
 
 msgid ""
+", where a program has a part that needs different privileges or a\n"
+"different set of libraries than its window does."
+msgstr ""
+
+msgid ""
 ", which\n"
 "does need root. "
 msgstr ""
@@ -5485,11 +6736,39 @@ msgstr ""
 "，這個裝置可由\n"
 "通用的 "
 
+#, fuzzy
+msgid ""
+", which carries the\n"
+"boot files, and "
+msgstr "，它執行真正的 "
+
+msgid ""
+", which carries the module tree. The\n"
+"kernel package depends on the modules package at exactly its own release, so "
+"install\n"
+"the two together and the dependency keeps them together afterwards. The boot "
+"files\n"
+"are named after the flavour — "
+msgstr ""
+
 msgid ", which invokes "
 msgstr "，這會呼叫 "
 
+msgid ""
+", which is why\n"
+"Store asks for your password the first time. To install without any "
+"authentication,\n"
+"change "
+msgstr ""
+
+msgid ", which is why the first Flatpak install asks for your password.\n"
+msgstr ""
+
 msgid ", which needs the "
 msgstr "，而此驅動程式需要 "
+
+msgid ", which only recommends the programs above."
+msgstr ""
 
 msgid ""
 ", which only ships in the Arrow\n"
@@ -5537,6 +6816,15 @@ msgid ""
 msgstr "，頁面如此說明，以便將掃描器缺失的情況不視為失敗。另請參閱\n"
 
 msgid ""
+", which write a saved copy of a\n"
+"whole drive to a device, or save a device to a file."
+msgstr ""
+
+#, fuzzy
+msgid ", whichever scope you choose."
+msgstr " 在實時桌面上，或選擇 "
+
+msgid ""
 ", whose firmware reads an uncompressed or gzip\n"
 "initramfs. See "
 msgstr ""
@@ -5562,6 +6850,15 @@ msgstr "，其支援結束時間早於 "
 msgid ", with\n"
 msgstr "，\n"
 
+#, fuzzy
+msgid ", with "
+msgstr " 帶有 "
+
+msgid ""
+", with a choice of file system and an\n"
+"optional name. Formatting erases what is on it, so check the drive first."
+msgstr ""
+
 msgid ", with its modules in "
 msgstr "，其模組位於 "
 
@@ -5575,8 +6872,15 @@ msgstr ""
 msgid ", writing below\n"
 msgstr "，並將輸出寫到下列目錄之下：\n"
 
+msgid "; a source that is switched off in "
+msgstr ""
+
 msgid "; each has its own "
 msgstr "；每個映像都有各自對應的 "
+
+#, fuzzy
+msgid "; for the network,\n"
+msgstr "掃描網路"
 
 msgid ""
 "; hardware encoding requires a supported GPU and driver. The desktop "
@@ -5599,6 +6903,11 @@ msgid ""
 msgstr ""
 "；服務\n"
 "相依性仍決定順序。設定 "
+
+msgid ""
+"; the layout you choose there is the one the greeter\n"
+"uses."
+msgstr ""
 
 msgid ""
 "; the packaged schema override is what keeps the theme, icons, cursor and\n"
@@ -5662,6 +6971,10 @@ msgstr ""
 "驅動程式）仍然可以載入——它 只是會使核心受到汙染。\n"
 "這是為了能夠自行建置驅動程式而有意做出的嚴格性權衡。"
 
+#, fuzzy
+msgid ": a system whose "
+msgstr "已安裝的系統會設定 "
+
 msgid ""
 ": Alpine annotations can contain non-SPDX strings or omit\n"
 "boolean operators, and the inventory does not guess how to reinterpret them."
@@ -5693,12 +7006,27 @@ msgstr ""
 "況下重新生成 initramfs，並寫入原始 GPT 映像，不使用迴圈裝置或掛載。組裝後的磁"
 "碟會被重新讀取，並在壓縮前檢查幾何結構、識別符號、啟動檔案和 initramfs 壓縮。"
 
+msgid ": log out to end it. See "
+msgstr ""
+
+msgid ""
+": most recipes build with Clang and link-time optimisation,\n"
+"and the busiest ones use profile-guided optimisation on the native "
+"architectures,\n"
+"where the training run can be measured rather than emulated."
+msgstr ""
+
 msgid ""
 ": Papirus and\n"
 "GNOME's "
 msgstr ""
 "：Papirus 及\n"
 "GNOME 的 "
+
+msgid ""
+": reallocated or\n"
+"pending sectors and a failing verdict mean the drive, not the software.\n"
+msgstr ""
 
 msgid ""
 ": screenshot format and\n"
@@ -5730,6 +7058,13 @@ msgstr ""
 ": 該套件\n"
 "不在固定版本的主倉庫和社群倉庫中，且 Alpine 的 49 方案\n"
 "子套件將是浪費的空間。該變體作為其自身的 "
+
+msgid ""
+": the upstream source, pinned to one commit or release, with its\n"
+"checksum. A pin is a commit, not a branch, so a rebuild months later "
+"produces the\n"
+"same binary."
+msgstr ""
 
 msgid ""
 ": those APKs are built, signed and published so device disk images can\n"
@@ -5921,6 +7256,12 @@ msgstr ""
 "來自 "
 
 msgid ""
+".\n"
+"Those applications land in your own folder and only you can see or update "
+"them."
+msgstr ""
+
+msgid ""
 ". A\n"
 "live image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The "
 "PowerPC\n"
@@ -5932,9 +7273,43 @@ msgstr ""
 "8 GiB。已安裝系統和裝置映像啟用壓縮交換。參見\n"
 
 msgid ""
+". A drive that appears there but will not mount\n"
+"usually has a file system the machine does not know."
+msgstr ""
+
+msgid ""
+". A package that cannot\n"
+"build on an emulated architecture says so here rather than failing the "
+"release."
+msgstr ""
+
+msgid ""
 ". A regular installation creates the account during\n"
 "installation and goes straight to sign-in on the next boot."
 msgstr "。一般安裝會在安裝期間建立帳號，並在下次開機時直接進入登入畫面。"
+
+msgid ""
+". A remote session is not locked by that key, because ending\n"
+"the session is the way to leave it. See\n"
+msgstr ""
+
+msgid ""
+". A software path means the driver was not usable; the graphics driver is "
+"then the thing to look at."
+msgstr ""
+
+msgid ""
+". A UFLinux desktop is\n"
+"configured to open that with UFLinux Software, so the link opens the "
+"application's own\n"
+"page in the Store on your machine, and the install runs there with your "
+"source and\n"
+"scope choices. It is a handoff rather than a download: on a machine without "
+"the\n"
+"Store, or an operating system that is not UFLinux, the link has nothing to "
+"hand the\n"
+"application to and nothing happens."
+msgstr ""
 
 msgid ""
 ". Adding a board is a\n"
@@ -6049,6 +7424,11 @@ msgstr ""
 "。通用架構的開機支援並不意味著這些功能在所有機板上都能運作。其他 CPU 架構和公"
 "開儲存庫的升級在本地端尚未驗證。乾淨建置的比較涵蓋未簽名的 APK 控制與數據負"
 "載，而非位元組完全相同的完整 ISO 或簽名串流。"
+
+msgid ""
+". If that works, the driver is the place to\n"
+"look; "
+msgstr ""
 
 msgid ""
 ". Images also ship an SPDX inventory of what is\n"
@@ -6174,8 +7554,18 @@ msgstr ""
 ".是的 ， 是的 。 Live 映像解壓縮到 tmpfs 根目錄，默認容量為 RAM 的 75%。 實時"
 "映像測試在所有四種架構上使用8 GiB的RAM。 PowerPC 映像默認為 Adwaita 圖標。"
 
+msgid ""
+". Local and Moonlight sign-in then\n"
+"ask for a username and password. "
+msgstr ""
+
 msgid ". Mount the boot filesystem at "
 msgstr "。將開機檔案系統掛載於 "
+
+msgid ""
+". Move that folder\n"
+"away and log in again for a fresh session;\n"
+msgstr ""
 
 msgid ""
 ". No\n"
@@ -6208,6 +7598,10 @@ msgstr ""
 msgid ". Old repository addresses have no redirects."
 msgstr "。舊儲存庫地址沒有重導向。"
 
+#, fuzzy
+msgid ". Old repository addresses have no redirects.\n"
+msgstr "。舊儲存庫地址沒有重導向。"
+
 msgid ". On a serial console, use\n"
 msgstr "。在序列主控台上，使用\n"
 
@@ -6220,6 +7614,10 @@ msgstr ""
 
 msgid ". On device images, create your account on first boot."
 msgstr "。在裝置映像檔上，請在首次開機時建立您的帳號。"
+
+#, fuzzy
+msgid ". On the "
+msgstr " 在 "
 
 msgid ". On the desktop, pick "
 msgstr "。在桌面上，請選擇 "
@@ -6265,6 +7663,11 @@ msgstr ""
 "取裝置名稱即可選擇其他裝置。"
 
 msgid ""
+". Reallocated or pending sectors mean the drive is\n"
+"failing, not the software."
+msgstr ""
+
+msgid ""
 ". Record immutable commits and actual archive hashes — avoid\n"
 "moving branches and tags as build inputs."
 msgstr ""
@@ -6299,6 +7702,10 @@ msgid ""
 msgstr ""
 "。分片工作目錄和快取目錄必須保持獨立，\n"
 "以支援併發建置。分片僅支援 "
+
+#, fuzzy
+msgid ". Signing in runs "
+msgstr "登入"
 
 msgid ""
 ". Some actions in\n"
@@ -6368,8 +7775,18 @@ msgstr ""
 msgid ". The configuration is generated by\n"
 msgstr "。配置由  生成\n"
 
+msgid ""
+". The desktop itself is not part of the application set: the\n"
+"session needs "
+msgstr ""
+
 msgid ". The everyday commands:"
 msgstr "。日常指令："
+
+msgid ""
+". The first list has to be assembled from the enabled sources before it can "
+"be searched."
+msgstr ""
 
 msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, "
@@ -6378,6 +7795,12 @@ msgid ""
 msgstr ""
 "。格式化程式也會將檔案系統 UUID 設定為根分區 GUID，而\n"
 "Alpine 的 initramfs 會將根目錄傳遞給 BusyBox "
+
+#, fuzzy
+msgid ". The four panels are "
+msgstr ""
+"。\n"
+"預設值為 "
 
 msgid ""
 ". The full matrix\n"
@@ -6558,11 +7981,25 @@ msgid ". This one switch does four things:"
 msgstr "。這一個開關會做四件事："
 
 msgid ""
+". This page\n"
+"is the reference for where those packages come from and how the machine "
+"trusts\n"
+"them. For the everyday tasks, see\n"
+msgstr ""
+
+msgid ""
 ". UFlinux is already installed.\n"
 "You can complete setup without internet access."
 msgstr ""
 "。UFlinux 已安裝。\n"
 "您可以在沒有網路連線的情況下完成設定。"
+
+msgid ""
+". UFLinux supplies the translations\n"
+"for its own tools and for the launchers whose upstream ships none, so the "
+"menu\n"
+"reads in one language rather than a mixture."
+msgstr ""
 
 msgid ""
 ". Uncommenting a value\n"
@@ -6574,6 +8011,17 @@ msgstr ""
 
 msgid ". Use "
 msgstr "。使用 "
+
+#, fuzzy
+msgid ""
+". What the\n"
+"entries are for is in "
+msgstr "initramfs 所攜帶的內容"
+
+msgid ""
+". Wi-Fi and networking behave the same way from the\n"
+"network panel."
+msgstr ""
 
 msgid ". You can also install from a fresh image."
 msgstr ". 您也可以從新的映像安裝。"
@@ -6597,6 +8045,10 @@ msgid ""
 msgstr ""
 "此處的「支援」表示該目標列入例行建置，且在發布矩陣中沒有標為\n"
 "實驗性。這 "
+
+#, fuzzy
+msgid "(standard kernel)"
+msgstr "Zstandard 壓縮等級 12"
 
 msgid ""
 ")\n"
@@ -6632,6 +8084,11 @@ msgstr ""
 
 msgid ") and type "
 msgstr ") 並輸入 "
+
+msgid ""
+") and type your own\n"
+"password. Your account was added to the "
+msgstr ""
 
 msgid ") had "
 msgstr "）具有 "
@@ -6675,6 +8132,10 @@ msgstr ""
 "簽署者，\n"
 "載入時不會使核心進入受污染狀態。對應的憑證隨\n"
 "各核心套件提供，位於 "
+
+#, fuzzy
+msgid "), and a "
+msgstr "，以及 "
 
 msgid ""
 "), and caps the writeback backlog\n"
@@ -6872,6 +8333,24 @@ msgstr "942.00 MiB"
 msgid "945.00 MiB"
 msgstr "945.00 MiB"
 
+msgid "a"
+msgstr ""
+
+msgid "A "
+msgstr ""
+
+#, fuzzy
+msgid "A built package is published to the "
+msgstr ""
+"\n"
+"套件，並在 "
+
+msgid "A change to a display undid itself."
+msgstr ""
+
+msgid "A checklist for proposing one"
+msgstr ""
+
 msgid ""
 "a claim that overstates what upstream actually claims — the project is "
 "careful about hedging,\n"
@@ -6880,6 +8359,10 @@ msgid ""
 msgstr ""
 "文件的說法超出上游專案實際做出的承諾。本專案會謹慎描述支援範圍，\n"
 "如果上游只說「已建置但從未開機」，文件卻寫成「支援」，那就是錯誤；"
+
+#, fuzzy
+msgid "A command line in the desktop; "
+msgstr "錄製桌面"
 
 msgid ""
 "A controlled ConnMan D-Bus fixture for credentials, cancellation, network "
@@ -6903,8 +8386,40 @@ msgstr ""
 "網路連線、root 權限與至少 10 GiB 可用空間。若要保留多份建置成果，請預留更多空"
 "間。"
 
+msgid "A drive can say more than one thing about itself:"
+msgstr ""
+
 msgid "A few UFLinux commands are handy on their own:"
 msgstr "有幾條 UFLinux 指令本身就很好用："
+
+#, fuzzy
+msgid "A file in "
+msgstr " 檔案："
+
+msgid ""
+"A Flatpak can be installed for everyone on the machine or for you alone. "
+"The\n"
+"choice is "
+msgstr ""
+
+msgid ""
+"A Flatpak from a catalogue that is not the project's own repository is not "
+"built\n"
+"or signed by UFLinux. Store says which catalogue an entry came from."
+msgstr ""
+
+msgid ""
+"A Flatpak is larger, because it brings its own runtimes, and updates on its "
+"own\n"
+"schedule. It is often the only way to get an application that no repository\n"
+"packages."
+msgstr ""
+
+msgid "A FlatPark entry has no description or screenshots."
+msgstr ""
+
+msgid "A flavour is published as two packages: "
+msgstr ""
 
 msgid ""
 "A freshly installed or updated machine normally shows the login screen on "
@@ -6917,6 +8432,16 @@ msgstr ""
 "而螢幕\n"
 "仍然空白或退回基本顯示，請用 "
 
+msgid "A group of notification banners above the taskbar clock"
+msgstr ""
+
+msgid "A keyboard layout that is wrong at the sign-in screen is set in\n"
+msgstr ""
+
+msgid ""
+"A line in the Store's alias file, so the application is findable by name."
+msgstr ""
+
 msgid "A lock means the suite needs a connection to download."
 msgstr "鎖頭表示該套件需要連線才能下載。"
 
@@ -6927,14 +8452,44 @@ msgstr ""
 "鎖檔案變更\n"
 "需要一個新的工作目錄"
 
+msgid "A maintainer bumps by hand to pin something "
+msgstr ""
+
 msgid "a missing step or wrong flag in a procedure;"
 msgstr "操作步驟有遺漏，或命令列旗標有誤；"
+
+#, fuzzy
+msgid "A name in "
+msgstr " 名稱 "
+
+msgid "A network will not join."
+msgstr ""
+
+msgid "A new account starts with the usual "
+msgstr ""
 
 msgid "a new regular user with password-authenticated "
 msgstr "一個使用密碼認證的新普通使用者 "
 
 msgid "A notification fades away on its own, but it is not gone. Open the "
 msgstr "通知會自行淡去，但它並沒有消失。開啟 "
+
+msgid ""
+"A package that installs a binary is not yet an application a person can "
+"find. Four\n"
+"files decide what a user sees:"
+msgstr ""
+
+msgid ""
+"A publication is checked before it goes out: the core packages must be "
+"present for\n"
+"every architecture, the applications UFLinux ships must all be there, the "
+"NVIDIA\n"
+"package must exist on "
+msgstr ""
+
+msgid "A remote session is not locked by "
+msgstr ""
 
 msgid ""
 "A repository that is down, unplugged or behind a captive portal is a fact "
@@ -6978,8 +8533,44 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "一個小系統。為你的想法留出空間。"
 
+msgid "A smaller catalogue maintained by the Flatpak community itself."
+msgstr ""
+
+msgid "A submenu with the entries below. Press "
+msgstr ""
+
+msgid ""
+"A UFLinux desktop arrives with a small set of applications that covers "
+"everyday\n"
+"work, plus the UFLinux tools that run the desktop itself. They are installed "
+"as\n"
+"separate packages, so removing one never pulls the desktop away and adding\n"
+"another never replaces what is already there."
+msgstr ""
+
+msgid ""
+"A UFLinux terminal has the ordinary Alpine and POSIX tools in it, plus one "
+"group\n"
+"of programs that carry the "
+msgstr ""
+
+msgid "A USB stick, memory card or phone shows up in the sidebar of "
+msgstr ""
+
+msgid ""
+"A useful report says: what you expected, what happened instead, the output "
+"of\n"
+msgstr ""
+
 msgid "A Wayland desktop"
 msgstr "一個 Wayland 桌面"
+
+msgid "A window is placed badly and stays that way."
+msgstr ""
+
+#, fuzzy
+msgid "A year, unchanged."
+msgstr " 設定保持不變。"
 
 msgid "aarch64"
 msgstr "aarch64"
@@ -7022,6 +8613,12 @@ msgstr ""
 "而不是在您點擊之後失敗。實體電源按鈕的行為是一項獨立的\n"
 "設定，位於 "
 
+msgid "Add a line to "
+msgstr ""
+
+msgid "Add a mail account to start reading and writing your email."
+msgstr ""
+
 msgid ""
 "Add any of these to the kernel command line to disable the splash and keep "
 "normal boot\n"
@@ -7045,11 +8642,23 @@ msgstr ""
 "輸入 Moonlight 顯示的 PIN。若使用 Moonlight Qt 的命令列，\n"
 "請選取 "
 
+#, fuzzy
+msgid "Add User"
+msgstr "新增 "
+
 msgid "Add-ons and themes"
 msgstr "附加元件和主題"
 
 msgid "Adding a printer"
 msgstr "新增印表機"
+
+#, fuzzy
+msgid "Adding an application"
+msgstr " 應用程式、"
+
+#, fuzzy
+msgid "Adding another source"
+msgstr "更新已固定的源"
 
 msgid "Additional requirements"
 msgstr "其他要求"
@@ -7063,8 +8672,18 @@ msgstr "調整聲音和電源"
 msgid "Administration goes through a named user with "
 msgstr "管理透過具有 的命名使用者進行 "
 
+#, fuzzy
+msgid "Administrator password."
+msgstr ""
+" 無需\n"
+"密碼。"
+
 msgid "Adopting a fork"
 msgstr "採用分支"
+
+#, fuzzy
+msgid "Advanced options"
+msgstr "更多選項"
 
 msgid "Adwaita"
 msgstr "Adwaita"
@@ -7116,6 +8735,9 @@ msgstr "掛載兩個檔案系統後，OpenRC 服務 "
 msgid "After upgrading, review "
 msgstr "升級後，請檢視 "
 
+msgid "Algorithm"
+msgstr ""
+
 msgid "All"
 msgstr "全部"
 
@@ -7127,6 +8749,12 @@ msgstr "所有應用"
 
 msgid "All desktops"
 msgstr "所有桌面"
+
+msgid "All users"
+msgstr ""
+
+msgid "All users or only you"
+msgstr ""
 
 msgid "Alpine"
 msgstr "Alpine"
@@ -7172,6 +8800,39 @@ msgstr "Alt+Up"
 msgid "Amberol"
 msgstr "Amberol"
 
+msgid "An application appears twice in the Start menu."
+msgstr ""
+
+msgid "An application is not in the list at all."
+msgstr ""
+
+msgid "An application reaches a UFLinux desktop by one of two routes. It is "
+msgstr ""
+
+msgid ""
+"An application that no repository packages can still be installed, because "
+"Flathub and\n"
+"FlatPark are configured on every desktop. That route costs the vendor one "
+"upload and\n"
+"no recipe, and the application arrives with its own libraries, which is also "
+"its\n"
+"drawback: it is larger, it updates on its own schedule, and it is not built "
+"or signed\n"
+"by the project. Where an application matters to the desktop itself — the "
+"file manager,\n"
+"the Store, the browser — it is packaged. Where it is a game or a vendor's "
+"own tool,\n"
+"Flatpak is usually the better deal for everyone.\n"
+msgstr ""
+
+msgid ""
+"An application's own settings and cache always go to your home folder, "
+"under\n"
+msgstr ""
+
+msgid "An AppStream "
+msgstr ""
+
 msgid ""
 "An architecture name does not guarantee an ISO can boot every board using "
 "that CPU.\n"
@@ -7211,6 +8872,9 @@ msgstr ""
 msgid "An installation from an earlier release has an "
 msgstr "來自先前版本的安裝具有 "
 
+msgid "an installed Flatpak application's own settings and data"
+msgstr ""
+
 msgid ""
 "An installed machine lists no boot menu. It goes from the firmware straight "
 "to the startup\n"
@@ -7231,6 +8895,14 @@ msgstr "已安裝的系統在 處開發和驗收 "
 
 msgid "An unpacked package gets no triggers and "
 msgstr "解包的套件不會獲得觸發器，並且 "
+
+msgid ""
+"An update never silently replaces a file you edited. It writes the packaged\n"
+"version beside it with an "
+msgstr ""
+
+msgid "An update stopped halfway."
+msgstr ""
 
 msgid "and every installed musl split package in one transaction"
 msgstr "以及每個已安裝的 musl 拆分套件在一個事務中"
@@ -7255,6 +8927,12 @@ msgstr ""
 "因此新增倉庫不會悄悄將其置於系統建置來源之前。"
 
 msgid ""
+"Anything you had to patch is a patch with a comment, and a link to the "
+"upstream\n"
+"issue where it was sent."
+msgstr ""
+
+msgid ""
 "Anything you install can notify you. Out of the box you will most often see "
 "them from\n"
 msgstr "您安裝的任何東西都可以通知您。開箱之後，您最常看到的通知來自\n"
@@ -7268,8 +8946,25 @@ msgstr "外觀和主題"
 msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
 msgstr "選中「深色」且使用「深色常春藤」桌布的外觀設定"
 
+#, fuzzy
+msgid "Application"
+msgstr "應用程式"
+
+msgid ""
+"Application names, descriptions and search keywords are translated for the "
+"whole\n"
+"preinstalled set and shown in the display language you chose in\n"
+msgstr ""
+
+#, fuzzy
+msgid "applications"
+msgstr "應用程式"
+
 msgid "Applications"
 msgstr "應用程式"
+
+msgid "Applications and their data live under "
+msgstr ""
 
 msgid "Apply"
 msgstr "套用"
@@ -7282,6 +8977,9 @@ msgstr "應用更改 的配置 "
 
 msgid "Apps"
 msgstr "應用程式"
+
+msgid "Apps post notifications as banners in the corner of the screen."
+msgstr ""
 
 msgid "Architecture"
 msgstr "架構"
@@ -7297,8 +8995,15 @@ msgstr ""
 msgid "Architectures and boot"
 msgstr "架構和啟動"
 
+#, fuzzy
+msgid "Archive Manager"
+msgstr "檔案管理器"
+
 msgid "Area"
 msgstr "區域"
+
+msgid "Arithmetic, units and programming modes"
+msgstr ""
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr "Arrow Dragon Q6A 及同類開發板"
@@ -7317,6 +9022,12 @@ msgstr "美術作品與許可證"
 
 msgid "Artwork and licenses"
 msgstr "美術作品與許可證"
+
+msgid "Ask for a fresh list of networks."
+msgstr ""
+
+msgid "Asking for help"
+msgstr ""
 
 msgid "Aspect"
 msgstr "方面"
@@ -7345,6 +9056,10 @@ msgstr "音訊和亮度"
 
 msgid "Audio controls speak the PulseAudio client protocol to "
 msgstr "音訊控制元件透過 PulseAudio 用戶端協議向…傳送指令 "
+
+#, fuzzy
+msgid "Authentication"
+msgstr "文件"
 
 msgid "Authorized helper, its D-Bus service and polkit rules"
 msgstr "經授權的輔助程式、其 D-Bus 服務及 polkit 規則"
@@ -7390,6 +9105,19 @@ msgid "BBRv3 as the default congestion control"
 msgstr "將 BBRv3 作為預設擁塞控制"
 
 msgid ""
+"Because a package file is named after its checksum, a new version can never\n"
+"overwrite a file a machine already has, and a partially downloaded package "
+"cannot\n"
+"look like a complete one. Each publication is a directory of its own and "
+"the\n"
+"server switches to it atomically; the current generation and the two before "
+"it\n"
+"stay available, so a machine that is mid-download during a publication "
+"finishes\n"
+"against the copy it started from."
+msgstr ""
+
+msgid ""
 "Before release, review PSS, idle CPU, mapped-frame latency, binary and ISO "
 "size, and physical\n"
 "hardware coverage separately. The x86_64 BIOS job exercises simulated Wi-Fi "
@@ -7418,6 +9146,13 @@ msgstr "在更改發行版之前"
 msgid "Before your first upgrade"
 msgstr "在你第一次升級之前"
 
+msgid "below"
+msgstr ""
+
+#, fuzzy
+msgid "Benchmark"
+msgstr "執行基準測試"
+
 msgid ""
 "Beside the Start button, application buttons come from the pinned favourites "
 "in\n"
@@ -7437,6 +9172,10 @@ msgstr "BIOS（僅限 PC 映像）"
 
 msgid "BIOS and UEFI"
 msgstr "BIOS 和 UEFI"
+
+#, fuzzy
+msgid "BitTorrent Client"
+msgstr " BitTorrent 用戶端"
 
 msgid "Bluetooth"
 msgstr "藍牙"
@@ -7492,6 +9231,9 @@ msgstr "啟動 "
 msgid "Boot an ISO that matches your architecture and firmware. Prebuilt\n"
 msgstr "啟動與您的架構和韌體匹配的 ISO。預建置的\n"
 
+msgid "Boot Console only"
+msgstr ""
+
 msgid "Boot files"
 msgstr "啟動檔案"
 
@@ -7523,11 +9265,33 @@ msgstr "啟動映像壓縮"
 msgid "Booting"
 msgstr "啟動"
 
+msgid "Booting and recovery"
+msgstr ""
+
+msgid ""
+"Boots with every kernel message on screen and no animation, so you can read "
+"what happened."
+msgstr ""
+
 msgid "both "
 msgstr "兩者 "
 
+msgid ""
+"Both appear in the Start menu once an image file is selected in Files, and "
+"both\n"
+"ask which drive to write to before they touch anything."
+msgstr ""
+
 msgid "Both images ship "
 msgstr "兩個映像均附帶 "
+
+msgid ""
+"Both sites are generated from the published repository rather than written "
+"by hand,\n"
+"which is why they agree with the machine: what is in the feed is on the "
+"sites, and\n"
+"what is not in the feed is not."
+msgstr ""
 
 msgid "Both XFS volumes automatically expand to share the card."
 msgstr "兩個 XFS 卷會自動擴展以共用該卡。"
@@ -7588,6 +9352,9 @@ msgstr "建置並測試所有架構"
 msgid "Build device images"
 msgstr "建置裝置映像"
 
+msgid "Build the catalogue now"
+msgstr ""
+
 msgid "Build-signed APKs and their public key"
 msgstr "建置已簽章的 APK 及其公鑰"
 
@@ -7603,6 +9370,9 @@ msgstr "建置 Pila"
 msgid "Built from"
 msgstr "建置自"
 
+msgid "By default a Flatpak is installed "
+msgstr ""
+
 msgid "byte"
 msgstr "位元組"
 
@@ -7611,6 +9381,23 @@ msgstr "不聲稱逐位元組可復現性"
 
 msgid "Byte-identical whole-ISO rebuild"
 msgstr "逐位元組一致的完整 ISO 重建"
+
+#, fuzzy
+msgid "Calculator"
+msgstr "計算機 (GNOME)"
+
+#, fuzzy
+msgid "Calendar"
+msgstr "標準"
+
+msgid "Camera"
+msgstr ""
+
+msgid "Can I install software the Store does not list?"
+msgstr ""
+
+msgid "Can I see the boot menu again?"
+msgstr ""
 
 msgid "Can I use my own panel configuration?"
 msgstr "我可以使用自己的面板配置嗎？"
@@ -7621,6 +9408,16 @@ msgstr "取消"
 msgid "cannot be upgraded with "
 msgstr "無法使用  進行升級 "
 
+msgid "Capture folder, format and recording settings."
+msgstr ""
+
+#, fuzzy
+msgid "Capturing the screen"
+msgstr "鎖定螢幕"
+
+msgid "Catalogue"
+msgstr ""
+
 msgid "CC BY-SA 3.0"
 msgstr "CC BY-SA 3.0"
 
@@ -7630,8 +9427,21 @@ msgstr "CC0"
 msgid "Celluloid"
 msgstr "Celluloid"
 
+msgid "Certificate Viewer"
+msgstr ""
+
+#, fuzzy
+msgid "Change Password"
+msgstr " 密碼："
+
 msgid "Change repositories or roll back on the command line"
 msgstr "在命令列變更存放庫或回退"
+
+#, fuzzy
+msgid "Change the display language, region and keyboard layout here."
+msgstr ""
+" 以更改顯示語言、\n"
+"區域格式或鍵盤佈局。"
 
 msgid "Change the search control and file options in "
 msgstr "更改搜尋控制和文件選項 "
@@ -7639,14 +9449,31 @@ msgstr "更改搜尋控制和文件選項 "
 msgid "Changes are written to "
 msgstr "更改將寫入 "
 
+msgid ""
+"Changing power, network, time, users, printing, Bluetooth or the NVIDIA "
+"driver"
+msgstr ""
+
 msgid "Changing the choice"
 msgstr "更改選擇"
 
 msgid "Changing the theme"
 msgstr "更改主題"
 
+#, fuzzy
+msgid "Characters"
+msgstr "字元 (GNOME)"
+
 msgid "Check again"
 msgstr "再次檢查"
+
+msgid ""
+"Check drive health, format a stick, open an encrypted drive and write a disk "
+"image from the UFLinux desktop."
+msgstr ""
+
+msgid "Check for updates"
+msgstr ""
 
 msgid "Check GTK and compositor window buttons against the "
 msgstr "對照  檢查 GTK 和合成器視窗按鈕 "
@@ -7709,12 +9536,19 @@ msgid ""
 "managed."
 msgstr "選擇要顯示的工作列控制項，以及虛擬桌面的管理方式。"
 
+msgid "Choose your account and enter your password to sign in."
+msgstr ""
+
 msgid ""
 "Choose your language and keyboard, then install UFlinux or try the desktop."
 msgstr "選擇語言和鍵盤，接著安裝 UFlinux 或試用桌面。"
 
 msgid "Choose your time zone using the map or search for a nearby city."
 msgstr "使用地圖選擇您的時區，或搜尋附近的城市。"
+
+#, fuzzy
+msgid "Choosing where an app comes from"
+msgstr "各資產的來源"
 
 msgid "CI and publishing"
 msgstr "CI 與發布"
@@ -7726,6 +9560,9 @@ msgstr "CI 在原生執行器上建置 x86_64 與 aarch64，並模擬 ppc64le �
 
 msgid "Clamp"
 msgstr "限制"
+
+msgid "Clean up network shares left behind by a dead connection."
+msgstr ""
 
 msgid "clear them all at once,"
 msgstr "一次清除全部，"
@@ -7798,6 +9635,10 @@ msgstr "顏色"
 
 msgid "Command"
 msgstr "命令"
+
+#, fuzzy
+msgid "Command line reference"
+msgstr "命令列安裝程式"
 
 msgid "Command-line installer"
 msgstr "命令列安裝程式"
@@ -7894,6 +9735,9 @@ msgstr "連線到伺服器"
 msgid "Connect to Wi-Fi or Bluetooth"
 msgstr "連線到 Wi-Fi 或 Bluetooth"
 
+msgid "Connected, but nothing loads."
+msgstr ""
+
 msgid "ConnMan"
 msgstr "ConnMan"
 
@@ -7942,6 +9786,9 @@ msgstr ""
 msgid "ConnMan's SNTP client only"
 msgstr "只使用 ConnMan 的 SNTP 用戶端"
 
+msgid "Console only"
+msgstr ""
+
 msgid "Contents"
 msgstr "內容"
 
@@ -7960,6 +9807,10 @@ msgstr "貢獻"
 msgid "Control a running MPRIS-compatible player"
 msgstr "控制正在執行的 MPRIS 相容播放器"
 
+#, fuzzy
+msgid "Controlling the desktop"
+msgstr "控制常駐程序"
+
 msgid "Controlling the resident process"
 msgstr "控制常駐程序"
 
@@ -7968,6 +9819,9 @@ msgid ""
 "while,\n"
 "open the progress indicator in the header to pause, resume, or cancel it."
 msgstr "中找到它們。"
+
+msgid "Copy symbols and emoji"
+msgstr ""
 
 msgid "Covers the ISOs"
 msgstr "適用於 ISO 映像"
@@ -7978,8 +9832,15 @@ msgstr "處理器類別"
 msgid "CPU vulnerability workarounds"
 msgstr "CPU 漏洞緩解措施"
 
+#, fuzzy
+msgid "CPU vulnerability workarounds are off by default."
+msgstr "CPU 漏洞緩解措施"
+
 msgid "Create Desktop Shortcut"
 msgstr "建立桌面捷徑"
+
+msgid "Create Disk Image"
+msgstr ""
 
 msgid "Create your account"
 msgstr "建立您的帳號"
@@ -8087,6 +9948,14 @@ msgstr ""
 "Dark Ivy 由 Garrett LeSage 創作，Endless Shapes 與 Symbolics 圖片由 Jakub "
 "Steiner 創作。授權為\n"
 
+msgid ""
+"Debug\n"
+"mode"
+msgstr ""
+
+msgid "Debug mode"
+msgstr ""
+
 msgid "Decides"
 msgstr "決定"
 
@@ -8105,6 +9974,9 @@ msgid ""
 "Default keybindings in the UFLinux desktop, and how audio and brightness "
 "keys are wired."
 msgstr "UFLinux 桌上型電腦中的預設鍵盤快捷鍵，以及音訊和亮度鍵的連線方式。"
+
+msgid "Delete home folder"
+msgstr ""
 
 msgid ""
 "Deleting the cache directory costs one round of downloads and loses nothing "
@@ -8176,6 +10048,10 @@ msgstr "裝置校驗和"
 
 msgid "Device disk images ("
 msgstr "裝置磁碟映像（"
+
+#, fuzzy
+msgid "Device firmware versions are listed by "
+msgstr "裝置映像未列於 "
 
 msgid "device image"
 msgstr "裝置映像"
@@ -8262,8 +10138,23 @@ msgstr "「發現」顯示精選軟體。目錄取決於您的軟體來源和架
 msgid "Disk"
 msgstr "磁碟"
 
+#, fuzzy
+msgid "Disk Image Mounter"
+msgstr "磁碟佈局"
+
+msgid "Disk Image Writer"
+msgstr ""
+
 msgid "Disk layout"
 msgstr "磁碟佈局"
+
+#, fuzzy
+msgid "Disks"
+msgstr "磁碟"
+
+#, fuzzy
+msgid "Disks and storage"
+msgstr "磁碟機與網路分享"
 
 msgid "dismiss one notification with its close button,"
 msgstr "用它的關閉按鈕關閉某則通知，"
@@ -8273,6 +10164,9 @@ msgstr "關閉選單"
 
 msgid "Display language"
 msgstr "顯示語言"
+
+msgid "Display language and regional formats."
+msgstr ""
 
 msgid "Display manager"
 msgstr "顯示管理器"
@@ -8299,6 +10193,9 @@ msgstr ""
 "在應用配置之前會對其進行測試：工作階段服務要求在\n"
 "15 秒內確認，否則在超時、呼叫方丟失或輸出丟失時恢復之前的佈局。\n"
 "禁用最後一個顯示器的操作將被拒絕。"
+
+msgid "Display settings with the scale slider"
+msgstr ""
 
 msgid "Displays"
 msgstr "顯示器"
@@ -8333,6 +10230,10 @@ msgstr ""
 msgid "Document Scanner"
 msgstr "文件掃描器"
 
+#, fuzzy
+msgid "Document Viewer"
+msgstr "文件掃描器"
+
 msgid "Documentation"
 msgstr "文件"
 
@@ -8341,6 +10242,13 @@ msgstr "文件"
 
 msgid "Documentation contributions"
 msgstr "文件貢獻"
+
+#, fuzzy
+msgid "Documents"
+msgstr "文件"
+
+msgid "does"
+msgstr ""
 
 msgid "Does UFLinux use systemd?"
 msgstr "UFLinux 使用 systemd 嗎？"
@@ -8391,6 +10299,18 @@ msgstr "磁碟機與網路分享"
 msgid "Dynamic"
 msgstr "動態"
 
+msgid "e"
+msgstr ""
+
+msgid "Each card carries at most one badge, saying "
+msgstr ""
+
+msgid ""
+"Each entry boots the same kernel with a different set of arguments, so "
+"nothing is\n"
+"installed or configured by choosing one:"
+msgstr ""
+
 msgid ""
 "Each panel has a gear that opens its full Settings page. Short lists fit "
 "their\n"
@@ -8417,6 +10337,9 @@ msgstr "此主機板特有的早期啟動詳細資訊"
 
 msgid "EC NIST P-384 key and SHA-384"
 msgstr "EC NIST P-384 金鑰與 SHA-384"
+
+msgid "Edit Profile"
+msgstr ""
 
 msgid "Editing this site"
 msgstr "編輯此站點"
@@ -8457,6 +10380,14 @@ msgstr ""
 "並讓您找到共用的網路印表機。區域網路之外什麼都存取不到，\n"
 "而再次關閉列印會關閉埠並停止護送程式。"
 
+msgid "Encrypted drives"
+msgstr ""
+
+# Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Encryption"
+msgstr "動作"
+
 msgid "End the process explicitly"
 msgstr "顯式結束程序"
 
@@ -8479,6 +10410,9 @@ msgstr ""
 msgid "Enterprise Wi-Fi"
 msgstr "企業版 Wi-Fi"
 
+msgid "Entry"
+msgstr ""
+
 msgid "Esc"
 msgstr "Esc"
 
@@ -8487,6 +10421,11 @@ msgstr "Esc"
 
 msgid "ESP"
 msgstr "ESP"
+
+msgid ""
+"Every application that comes with UFLinux, what each one is for, and how to "
+"add or remove programs."
+msgstr ""
 
 msgid "Every firmware class boots "
 msgstr "每個韌體類別啟動時都會載入 "
@@ -8526,6 +10465,12 @@ msgid "Every knob lives in "
 msgstr "每個引數都位於 "
 
 msgid ""
+"Every one of these is a polkit action owned by the program that offers it, "
+"so a\n"
+"script cannot quietly do any of them without the same check."
+msgstr ""
+
+msgid ""
 "Every size scales with installed RAM and is clamped, so a 1 GiB board and a "
 "64 GiB machine\n"
 "both get something sensible:"
@@ -8536,17 +10481,36 @@ msgstr ""
 msgid "Every target runs the Settings workspace unit tests ("
 msgstr "每個目標都會執行設定工作區的單元測試（"
 
+msgid "Every UFLinux system names its repository in a single line:"
+msgstr ""
+
+#, fuzzy
+msgid "Everyday applications"
+msgstr " 應用程式、"
+
+msgid ""
+"Everything a user changes is in the home folder, and removing the file "
+"resets that\n"
+"one thing to its default."
+msgstr ""
+
 msgid "Everything reachable by mouse is reachable by keyboard, and the\n"
 msgstr "凡能用滑鼠到達的地方都能用鍵盤到達，而\n"
 
 msgid "Everything that has a bootloader of its own uses "
 msgstr "所有擁有獨立引導載入器的元件都使用 "
 
+msgid "Everything the session knows about itself, as text."
+msgstr ""
+
 msgid "exact upstream bytes in the artwork lock"
 msgstr "美術資源鎖定中的上游精確位元組"
 
 msgid "except"
 msgstr "除了"
+
+msgid "Expected: FlatPark publishes less metadata than Flathub. See "
+msgstr ""
 
 msgid "experimental"
 msgstr "實驗性"
@@ -8571,6 +10535,10 @@ msgstr "探索 UFLinux 軟體商店"
 
 msgid "Explore UFLinux Web Browser"
 msgstr "探索 UFLinux 網頁瀏覽器"
+
+#, fuzzy
+msgid "Extra files in "
+msgstr "詳細資訊在 "
 
 msgid "F2"
 msgstr "F2"
@@ -8598,6 +10566,10 @@ msgstr "收藏夾是固定的。不跟蹤最近使用的檔案或最近使用的
 msgid "fetched and unpacked"
 msgstr "已獲取並解包"
 
+#, fuzzy
+msgid "File"
+msgstr "檔案"
+
 msgid "File manager"
 msgstr "檔案管理器"
 
@@ -8613,11 +10585,30 @@ msgstr "檔案"
 msgid "Files (UFLinux Files)"
 msgstr "檔案（UFLinux 檔案）"
 
+msgid "Files can read the format but has not mounted it yet. Click "
+msgstr ""
+
+msgid "Files the packager did not want to overwrite"
+msgstr ""
+
+msgid "Files, Store and reports"
+msgstr ""
+
+msgid "Files' administrator mode"
+msgstr ""
+
 msgid "Filesystem"
 msgstr "檔案系統"
 
 msgid "Filesystem under "
 msgstr "下的檔案系統 "
+
+#, fuzzy
+msgid ""
+"Filter by repository, Alpine branch, architecture or maintainer, and tick "
+msgstr ""
+" 名稱指定了套件庫、\n"
+"每個架構可能使用的目標以及 "
 
 msgid "Final signed APKs and "
 msgstr "最終簽章的 APK 和 "
@@ -8633,6 +10624,13 @@ msgstr "查詢瀏覽器控制元件"
 
 msgid "FIND YOUR WAY"
 msgstr "尋找方向"
+
+#, fuzzy
+msgid "Find, install and update applications"
+msgstr "已安裝的應用"
+
+msgid "Fingerprint"
+msgstr ""
 
 msgid "Finish setup"
 msgstr "完成設定"
@@ -8667,6 +10665,30 @@ msgstr "固定"
 msgid "Flathub"
 msgstr "Flathub"
 
+#, fuzzy
+msgid "Flatpak"
+msgstr "FlatPark"
+
+msgid "Flatpak applications installed for all users"
+msgstr ""
+
+msgid "Flatpak applications installed for you alone"
+msgstr ""
+
+msgid ""
+"Flatpak applications share their runtimes, so Store updates all of them in "
+"one\n"
+"transaction — the same "
+msgstr ""
+
+#, fuzzy
+msgid "Flatpak apps"
+msgstr ", 用於 Flatpak 應用程式 。"
+
+#, fuzzy
+msgid "Flatpak installs"
+msgstr "圖形化安裝程式"
+
 msgid "FlatPark"
 msgstr "FlatPark"
 
@@ -8687,6 +10709,14 @@ msgstr "浮動面板的 PSS"
 
 msgid "Folder actions"
 msgstr "資料夾操作"
+
+#, fuzzy
+msgid "Folders, archives, drives and network shares"
+msgstr "磁碟機與網路分享"
+
+#, fuzzy
+msgid "Fonts"
+msgstr "字型 (GNOME)"
 
 msgid "Footer links"
 msgstr "頁尾連結"
@@ -8711,8 +10741,24 @@ msgid ""
 msgstr ""
 "要進行鍵盤轉換，請使用新版本號從源代碼重建軟體包。 保留舊的快照以便離線恢復。"
 
+msgid "for all users of this computer"
+msgstr ""
+
+msgid ""
+"For an encrypted volume that used to open, check the keyboard layout: the\n"
+"passphrase is typed exactly as it looks."
+msgstr ""
+
+#, fuzzy
+msgid "For anything further, "
+msgstr "無匹配驅動程式"
+
 msgid "For contributors"
 msgstr "面向貢獻者"
+
+#, fuzzy
+msgid "For packages, see "
+msgstr " 子包 "
 
 msgid ""
 "For the details of how the page is wired — the command-line tools it calls, "
@@ -8723,8 +10769,21 @@ msgstr ""
 "作，\n"
 "以及它維護的掃描器視圖——請參閱\n"
 
+#, fuzzy
+msgid "Force a second window."
+msgstr ""
+"\n"
+"恢復已吸附的視窗。"
+
 msgid "Forget"
 msgstr "忘記"
+
+msgid "Format Disk"
+msgstr ""
+
+#, fuzzy
+msgid "Format Partition"
+msgstr "分割區"
 
 msgid ""
 "Format, folder, clipboard, flash, cursor capture, delay, recording target, "
@@ -8733,6 +10792,17 @@ msgid ""
 msgstr ""
 "格式、資料夾、剪貼簿、快閃記憶體、擷取游標、延遲、\n"
 "錄製目標、品質預設值、 音訊來源和畫面更新率均可在 中配置\n"
+
+msgid "Formatting a drive or changing partitions"
+msgstr ""
+
+msgid ""
+"Formatting a drive, or anything that changes a partition table, asks for "
+"your\n"
+"password first. The same rules protect the system partition, so a mistake "
+"in\n"
+"Files cannot make the machine unbootable."
+msgstr ""
 
 msgid "Formula"
 msgstr "公式"
@@ -8749,11 +10819,18 @@ msgstr "Fragments"
 msgid "Frequently asked questions"
 msgstr "常見問題"
 
+msgid "From a script, the store answers to "
+msgstr ""
+
 msgid "From a terminal, "
 msgstr "從終端， "
 
 msgid "From a terminal, without the GUI:"
 msgstr "從終端，不使用 GUI："
+
+#, fuzzy
+msgid "From the project"
+msgstr " 以及該專案的\n"
 
 msgid "From your first boot to your own build."
 msgstr "從首次啟動到自定義建置。"
@@ -8772,6 +10849,17 @@ msgid ""
 msgstr ""
 "完整矩陣測試會檢查序列安裝與重新啟動。aarch64 和 ppc64le 使用 XFS。riscv64 使"
 "用 XFS 並檢查 UEFI GRUB 選單。"
+
+msgid "G"
+msgstr ""
+
+#, fuzzy
+msgid "Games"
+msgstr " 名稱 "
+
+#, fuzzy
+msgid "Gaming"
+msgstr "命名"
 
 msgid "Generic ISO"
 msgstr "通用 ISO"
@@ -8792,6 +10880,22 @@ msgstr "開始使用 UFLinux。瞭解安裝、桌面環境、支援的裝置以�
 
 msgid "Get the ISO for your machine and its "
 msgstr "獲取適用於您的機器及其 "
+
+#, fuzzy
+msgid "Getting help"
+msgstr "默認"
+
+#, fuzzy
+msgid "Getting into the repository"
+msgstr " 指向該倉庫的記錄\n"
+
+#, fuzzy
+msgid "Getting more applications"
+msgstr "設定 → 預設應用程式"
+
+#, fuzzy
+msgid "Getting software"
+msgstr "選擇軟體"
 
 msgid ""
 "GitHub schedules eleven independent package jobs for x86_64 and ten for each "
@@ -8844,14 +10948,14 @@ msgstr "GPL-3.0-only"
 msgid "gpu-screen-recorder"
 msgstr "gpu-screen-recorder"
 
+msgid "gpu-unlock"
+msgstr ""
+
 msgid "Graphical installer"
 msgstr "圖形化安裝程式"
 
 msgid "Graphics"
 msgstr "顯示卡"
-
-msgid "Greeter"
-msgstr "登入介面"
 
 msgid "Group"
 msgstr "群組"
@@ -8885,17 +10989,18 @@ msgstr "GTK3 和 GTK4"
 msgid "GTK3 and GTK4 read XDG "
 msgstr "GTK3 和 GTK4 會讀取 XDG "
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.\n"
+"GTK3, GTK4 and Mako select the architecture's default icon theme.\n"
 "The desktop shell takes its application icons from the configured GTK icon "
 "theme."
 msgstr ""
 "GTK3、GTK4、ReGreet 和 Mako 會選擇該架構的預設圖示主題。\n"
 "桌面外殼從已配置的 GTK 圖示主題中獲取應用程式圖示。"
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the packaged theme for the "
-"architecture.\n"
+"GTK3, GTK4 and Mako select the packaged theme for the architecture.\n"
 "Adwaita supplies fallback icons, and personal preferences override defaults. "
 "The pointer uses the\n"
 "Adwaita dark scheme of the "
@@ -8922,6 +11027,9 @@ msgstr ""
 msgid "H.264 is for native clients such as mstsc, FreeRDP and Remmina. "
 msgstr "H.264 適用於 mstsc、FreeRDP 與 Remmina 等原生用戶端。 "
 
+msgid "Hands over to the firmware's own setup screen. Modern PCs only."
+msgstr ""
+
 msgid "hardinfo2"
 msgstr "hardinfo2"
 
@@ -8944,6 +11052,9 @@ msgstr ""
 "Q6A），\n"
 "擷取緩衝區會先對齊到 128 × 32，再送往編碼器。\n"
 "這符合該裝置的要求，也能避免不同解析度下的錄影邊緣出現雜訊。"
+
+msgid "Hardware inventory, live sensors, and an export for support"
+msgstr ""
 
 msgid ""
 "Hardware support, available apps, and installer options vary by image. See\n"
@@ -8974,6 +11085,9 @@ msgstr ""
 "APK 集合。映像作業在簽章前檢查完整性、\n"
 "建置標識、歸檔雜湊值和原生可重現性報告，\n"
 "並直接下載編譯產物，以避免對合並歸檔進行額外的上傳和下載。"
+
+msgid "Hide user accounts on the sign-in screen"
+msgstr ""
 
 msgid "Historical artifacts"
 msgstr "歷史工件"
@@ -9007,6 +11121,14 @@ msgstr ""
 msgid "Hover over a tile to preview where the window will snap."
 msgstr "將滑鼠懸停在磁貼上，以預覽視窗將吸附到的位置。"
 
+msgid ""
+"How a program becomes an application on UFLinux — the recipe, the pin, the "
+"metadata that makes it appear, and how it reaches a user's Store."
+msgstr ""
+
+msgid "How do I know a drive is about to fail?"
+msgstr ""
+
 msgid "How do I report a problem?"
 msgstr "如何報告問題？"
 
@@ -9017,6 +11139,10 @@ msgid "How it differs from plain Alpine"
 msgstr "與原版 Alpine 的差異"
 
 msgid "How it is built"
+msgstr "它是如何建置的"
+
+#, fuzzy
+msgid "How it is compiled"
 msgstr "它是如何建置的"
 
 msgid "How it is put together"
@@ -9031,6 +11157,9 @@ msgstr "它如何讀取整個系統"
 msgid "How it works"
 msgstr "運作方式"
 
+msgid "How long a copy may be cached"
+msgstr ""
+
 msgid "How much memory do I need?"
 msgstr "需要多少記憶體？"
 
@@ -9039,6 +11168,9 @@ msgstr "軟體如何選擇資源"
 
 msgid "How solid is this?"
 msgstr "經過哪些驗證？"
+
+msgid "How the server answers"
+msgstr ""
 
 msgid "how the swapfile is created"
 msgstr "交換檔的建立方式"
@@ -9055,6 +11187,11 @@ msgid ""
 "How to get involved with UFLinux, from reporting documentation problems to "
 "sending a package change."
 msgstr "如何參與 UFLinux，從回報文件問題到提交套件變更。"
+
+msgid ""
+"How UFLinux handles the root account, passwords, polkit prompts, network "
+"exposure and the choices a desktop makes for privacy."
+msgstr ""
 
 msgid ""
 "How UFLinux images are built locally, the build stages, and what lands in "
@@ -9103,6 +11240,9 @@ msgstr "圖示"
 msgid "Id"
 msgstr "標識"
 
+msgid "If a drive stops answering"
+msgstr ""
+
 msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it "
 "unmodified and\n"
@@ -9136,6 +11276,15 @@ msgstr ""
 msgid "If the desktop does not appear"
 msgstr "如果桌面沒有出現"
 
+msgid ""
+"If the desktop now starts, the old folder holds the setting that broke it."
+msgstr ""
+
+msgid ""
+"If things are right now, the setting that caused it is in the folder you "
+"moved.\n"
+msgstr ""
+
 msgid "If you are the owner, go straight to the language selection below."
 msgstr "如果您是擁有者，請直接前往下方的語言選擇。"
 
@@ -9149,6 +11298,13 @@ msgstr ""
 
 msgid "Image compatibility"
 msgstr "映像相容性"
+
+#, fuzzy
+msgid "Image Viewer"
+msgstr " 映像檢視器和 "
+
+msgid "Images are not served from the package repository. They come from\n"
+msgstr ""
 
 msgid "Images are published with Zstandard level 12 compression. See\n"
 msgstr "映像以 Zstandard 等級 12 壓縮後發布。請參閱\n"
@@ -9174,6 +11330,10 @@ msgstr ""
 msgid "In "
 msgstr "在 "
 
+#, fuzzy
+msgid "In a terminal, prefix the command with "
+msgstr " 終端，使用 "
+
 msgid "In Files, select local files and choose "
 msgstr "在「檔案」中，選擇本地檔案並選擇 "
 
@@ -9185,11 +11345,27 @@ msgstr ""
 "在 RDP 工作階段中，登出以結束工作階段。Pila\n"
 "會阻止鎖定螢幕上的虛擬鍵盤輸入，因此透過 RDP 無法使用「鎖定」功能。"
 
+msgid ""
+"In the desktop, an action that needs privilege asks for the same password "
+"through\n"
+"polkit. Nothing runs as root permanently on your behalf: a helper starts, "
+"does the\n"
+"one job, and exits."
+msgstr ""
+
 msgid "In the installer, use the network button or choose "
 msgstr "在安裝程式中，可使用網路按鈕或選擇 "
 
+msgid "In your home folder, under "
+msgstr ""
+
 msgid "Inactivity"
 msgstr "不活動"
+
+msgid ""
+"Include\n"
+"older versions"
+msgstr ""
 
 msgid "Include a PReP boot partition."
 msgstr "包含一個 PReP 啟動分割區。"
@@ -9247,6 +11423,10 @@ msgstr "安裝"
 msgid "Installation defaults"
 msgstr "安裝預設設定"
 
+#, fuzzy
+msgid "Installation images"
+msgstr "安裝"
+
 msgid "installed"
 msgstr "已安裝"
 
@@ -9275,8 +11455,29 @@ msgstr "已安裝記憶體"
 msgid "Installed XFS roots have "
 msgstr "已安裝的 XFS 根目錄具有 "
 
+#, fuzzy
+msgid "Installing"
+msgstr "安裝"
+
+msgid "Installing a package that is not signed by a key you trust"
+msgstr ""
+
+msgid ""
+"Installing a server package, of course. There is no firewall enabled by "
+"default,\n"
+"because there is nothing behind it to protect; if you install a listening "
+"service,\n"
+"add the filtering you want with it."
+msgstr ""
+
 msgid "Installing and updating software"
 msgstr "安裝與更新軟體"
+
+msgid "Installing for everyone or just for you"
+msgstr ""
+
+msgid "Installing or removing an application from an official source"
+msgstr ""
 
 msgid ""
 "Installs the custom packages through apk, tests a headless desktop and "
@@ -9300,6 +11501,10 @@ msgstr "是否支援 Bluetooth？"
 
 msgid "Is GNOME or KDE required?"
 msgstr "需要 GNOME 或 KDE 嗎？"
+
+#, fuzzy
+msgid "Is there a firewall?"
+msgstr "支援 VPN 嗎？"
 
 msgid "Is there a VPN?"
 msgstr "支援 VPN 嗎？"
@@ -9341,8 +11546,22 @@ msgstr ""
 msgid "issue tracker of the documentation repo"
 msgstr "文件倉庫的問題跟蹤器"
 
+msgid "It builds and runs on all four architectures, or explains why not."
+msgstr ""
+
 msgid "It is disabled by default."
 msgstr "預設情況下已禁用。"
+
+msgid ""
+"It may only exist as a Flatpak, or as a package Store hides because it is a "
+"system tool. Turn on "
+msgstr ""
+
+msgid ""
+"It takes the target disk, the account to create, a hostname and any number "
+"of\n"
+"optional suites, and it refuses to touch a disk you have not named.\n"
+msgstr ""
 
 msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
 msgstr "它使用 XFS，這是 x86_64 和 aarch64 上 ISO 安裝的預設設定。"
@@ -9374,11 +11593,20 @@ msgstr ""
 "其私有驅動程式標誌必須限制在 iwd 內，且不得繞過身分驗證或\n"
 "CA 和伺服器驗證。保留該包的 D-Bus 規則：組 "
 
+msgid "Its runtime dependencies are the tools its features actually use."
+msgstr ""
+
 msgid "iwd"
 msgstr "iwd"
 
 msgid "Keep the Alpine branch on a currently supported release with "
 msgstr "保持 Alpine 分支在受支援的當前版本上，使用 "
+
+msgid "Keeping Flatpaks up to date"
+msgstr ""
+
+msgid "Keeping it current"
+msgstr ""
 
 msgid ""
 "Keeping the Alpine base current, upgrading pinned inputs, signing keys and "
@@ -9386,14 +11614,27 @@ msgid ""
 msgstr ""
 "保持 Alpine 基礎系統為最新狀態，升級固定版本依賴項，管理簽章金鑰及金鑰輪換。"
 
+msgid "Keeping the machine honest"
+msgstr ""
+
 msgid "Kernel"
 msgstr "核心"
 
 msgid "Kernel and system tuning"
 msgstr "核心與系統調優"
 
+#, fuzzy
+msgid "Kernel arguments it adds"
+msgstr "核心在以下位置建置：\n"
+
 msgid "kernel is not one of these origins."
 msgstr "核心不屬於這些來源之一。"
+
+msgid ""
+"Kernel modules are signed by a UFLinux key, so a module that did not come "
+"from a\n"
+"UFLinux package is not loaded without a policy change. See\n"
+msgstr ""
 
 msgid "Kernel names are UFLinux "
 msgstr "核心名稱是 UFLinux "
@@ -9422,6 +11663,10 @@ msgstr "金鑰"
 msgid "Language & Region"
 msgstr "語言與區域"
 
+#, fuzzy
+msgid "Language & Region settings with the display language selected"
+msgstr "UFlinux 設定，顯示顯示語言選擇器"
+
 msgid "Language, keyboard and time"
 msgstr "語言、鍵盤與時間"
 
@@ -9441,6 +11686,9 @@ msgstr "kernel.org 的最新穩定版本，搭配 Alpine 穩定版的通用設�
 
 msgid "Layer"
 msgstr "層"
+
+msgid "Layout, rotation and scale of each display."
+msgstr ""
 
 msgid "Leaf logo"
 msgstr "葉片標誌"
@@ -9482,6 +11730,10 @@ msgstr ""
 "在每個配置的執行中進行 Live 啟動、安裝及安裝後的重新啟動。BIOS 也會透過 "
 "hwsim 測試 Wi-Fi。"
 
+#, fuzzy
+msgid "Live CPU, memory, disk, network and process activity"
+msgstr "在任務中心中即時檢視 CPU、記憶體、磁碟、網路與程序活動。"
+
 msgid "live image"
 msgstr "即時映像"
 
@@ -9503,6 +11755,10 @@ msgstr "活動序列登入"
 msgid "Live session credentials"
 msgstr "活動工作階段憑據"
 
+#, fuzzy
+msgid "Local audio"
+msgstr "位置"
+
 msgid "locale implementation notes"
 msgstr "區域設定實現說明"
 
@@ -9514,6 +11770,10 @@ msgstr "鎖定"
 
 msgid "Lock the screen"
 msgstr "鎖定螢幕"
+
+#, fuzzy
+msgid "Locked"
+msgstr "鎖定"
 
 msgid "locked root"
 msgstr "已鎖定的 root"
@@ -9530,11 +11790,21 @@ msgstr "登出、重啟和關機操作會請求確認，並 "
 msgid "Logging in and locking"
 msgstr "登入與鎖定"
 
+msgid "Logical Volumes"
+msgstr ""
+
 msgid "login screen"
 msgstr "登入畫面"
 
+#, fuzzy
+msgid "Look at the drive in "
+msgstr "在  中選擇一個磁碟機 "
+
 msgid "Loupe"
 msgstr "放大鏡"
+
+msgid "Low space"
+msgstr ""
 
 msgid "LVM"
 msgstr "LVM"
@@ -9547,6 +11817,10 @@ msgstr "m"
 
 msgid "Machines and boards"
 msgstr "機器和開發板"
+
+#, fuzzy
+msgid "Mail, with a "
+msgstr "，每個都帶有 "
 
 msgid "Main navigation"
 msgstr "主導航"
@@ -9575,6 +11849,9 @@ msgstr ""
 msgid "Make default"
 msgstr "設為預設"
 
+msgid "Making it look right"
+msgstr ""
+
 msgid "Mako"
 msgstr "Mako"
 
@@ -9589,6 +11866,13 @@ msgstr "管理 → 偏好設定"
 
 msgid "Manage → Repositories"
 msgstr "管理 → 軟體來源"
+
+msgid "Manage → Sign-in background"
+msgstr ""
+
+#, fuzzy
+msgid "Manage → Sign-in screen"
+msgstr "管理 → 偏好設定"
 
 msgid "Manage → Updates"
 msgstr "管理 → 更新"
@@ -9652,6 +11936,14 @@ msgstr ""
 "的應用程式。\n"
 "這就是為什麼這些圖表能涵蓋整台電腦，而不需要您以系統管理員身分執行整個介面。"
 
+msgid ""
+"Mission Center lists CPU, memory and disk activity and lets you end a "
+"process."
+msgstr ""
+
+msgid "Mission Center showing CPU graphs with process and memory details"
+msgstr ""
+
 msgid "Models"
 msgstr "型號"
 
@@ -9689,12 +11981,19 @@ msgstr "大多數桌上型電腦需要 "
 msgid "Motion"
 msgstr "動態"
 
+#, fuzzy
+msgid "Mount"
+msgstr "掛載到 "
+
 msgid "Mount at "
 msgstr "掛載到 "
 
 msgid ""
 "Mount two distinct, writable, empty XFS thin volumes from the same pool at\n"
 msgstr "從同一個儲存池掛載兩個獨立、可寫入且為空的 XFS 薄卷至\n"
+
+msgid "Mounting your own USB stick or card"
+msgstr ""
 
 msgid "Move the window to an adjacent display"
 msgstr "將視窗移動到相鄰顯示器"
@@ -9708,12 +12007,25 @@ msgstr "從 labwc 遷移到 Pila"
 msgid "Multiple monitors"
 msgstr "多顯示器"
 
+msgid "Music"
+msgstr ""
+
+msgid "Music Player"
+msgstr ""
+
 # Matched against installed GNOME translation catalogs.
 msgid "Mute"
 msgstr "靜音"
 
+#, fuzzy
+msgid "My Account"
+msgstr " 帳號；"
+
 msgid "n"
 msgstr "n"
+
+msgid "Names in your language"
+msgstr ""
 
 msgid "Naming"
 msgstr "命名"
@@ -9765,6 +12077,9 @@ msgstr ""
 "在 UFLinux 檔案管理器中瀏覽資料夾、使用標籤頁和分屏檢視，並連線磁碟機及網路分"
 "享。"
 
+msgid "needs a reboot afterwards"
+msgstr ""
+
 msgid "Neither. The session is Pila, the "
 msgstr "都不是。工作階段是 Pila， "
 
@@ -9773,6 +12088,9 @@ msgstr "網路"
 
 msgid "Network setup with example Wi-Fi and the option to continue offline"
 msgstr "使用範例 Wi-Fi 進行網路設定，並提供離線繼續的選項"
+
+msgid "Network, Bluetooth, sound, power, displays, users and the desktop"
+msgstr ""
 
 msgid "Networking"
 msgstr "網路"
@@ -9812,11 +12130,22 @@ msgstr "新建佈局"
 msgid "New Shortcut…"
 msgstr "新增捷徑…"
 
+#, fuzzy
+msgid "NIST P-384, SHA-384"
+msgstr "EC NIST P-384 金鑰與 SHA-384"
+
 msgid "No artificial delay is added to a normal boot either way."
 msgstr "無論哪種方式，正常啟動都不會新增人為延遲。"
 
 msgid "no automatic filesystem snapshots"
 msgstr "無自動檔案系統快照"
+
+msgid ""
+"No firewall is enabled, because the desktop installs no listening services "
+"for one to\n"
+"protect. What that means for a machine on a shared network, and what changes "
+"it, is in\n"
+msgstr ""
 
 msgid "No global "
 msgstr "無全域性 "
@@ -9833,6 +12162,14 @@ msgstr "找不到語言。"
 
 msgid "no matching driver"
 msgstr "無匹配驅動程式"
+
+msgid ""
+"No sound usually means the wrong output is selected, not that audio is "
+"broken. Open\n"
+msgstr ""
+
+msgid "No tool on this machine can read that format."
+msgstr ""
 
 msgid ""
 "No. It is OpenRC, as Alpine is. Boot services run in parallel where "
@@ -9852,6 +12189,9 @@ msgstr ""
 msgid "Non-native architectures need QEMU user emulation and "
 msgstr "非原生架構需要 QEMU 使用者模擬和 "
 
+msgid "None"
+msgstr ""
+
 msgid ""
 "None of this is a fork of Alpine. UFLinux builds a set of custom packages on "
 "top of a\n"
@@ -9866,6 +12206,9 @@ msgstr "無，GRUB BIOS 開機分割區"
 msgid "not"
 msgstr "不"
 
+msgid "Not mounted"
+msgstr ""
+
 msgid "Not supported. UEFI images boot with Secure Boot "
 msgstr "不支援。UEFI 映像以安全啟動方式啟動 "
 
@@ -9877,6 +12220,15 @@ msgstr "備註"
 
 msgid "Notes for Pi users"
 msgstr "給 Pi 使用者的備註"
+
+msgid "Nothing after the firmware logo."
+msgstr ""
+
+msgid "Nothing happens when I press Print Screen."
+msgstr ""
+
+msgid "Nothing in your own session; the first system change asks."
+msgstr ""
 
 msgid ""
 "Nothing is read from a board table. The service looks at the machine it is "
@@ -9897,6 +12249,12 @@ msgstr ""
 "下載的索引將保持其原始狀態，\n"
 "如果您要求，快取可以離線從這些索引重建。"
 
+#, fuzzy
+msgid "Nothing."
+msgstr ""
+"不執行\n"
+"任何操作"
+
 msgid "notification centre"
 msgstr "通知中心"
 
@@ -9911,6 +12269,9 @@ msgstr "目前使用 postmarketOS 的 Nura 發行版， "
 
 msgid "NVIDIA Graphics"
 msgstr "NVIDIA 圖形"
+
+msgid "NVIDIA machines and gpu-unlock"
+msgstr ""
 
 msgid "NVIDIA-enabled x86_64 installations"
 msgstr "啟用了 NVIDIA 的 x86_64 安裝"
@@ -9947,6 +12308,10 @@ msgstr ""
 
 msgid "On a "
 msgstr "在 "
+
+#, fuzzy
+msgid "On a machine that runs the NVIDIA driver, "
+msgstr "），以及安裝或移除 NVIDIA 驅動程式（"
 
 msgid "On an Ubuntu 26.04 build host, install "
 msgstr "在 Ubuntu 26.04 建置主機上，請安裝 "
@@ -9994,6 +12359,10 @@ msgstr ""
 "在具有可用顯示器的系統上，當 ACPI 時，Plymouth\n"
 "會將 UFLinux 載入動畫和標誌放置在韌體標誌下方 "
 
+#, fuzzy
+msgid "On the "
+msgstr "開啟 "
+
 msgid "On the live image, the desktop logs in automatically as "
 msgstr "在實時映像中，桌面會自動以 "
 
@@ -10034,8 +12403,18 @@ msgstr ""
 msgid "One disk, both firmware classes"
 msgstr "一塊磁碟，兩類韌體"
 
+msgid "One line, two publishers"
+msgstr ""
+
+msgid "One package, addressed by its own checksum."
+msgstr ""
+
 msgid "One sidecar per image"
 msgstr "每個映像一個伴隨檔案"
+
+#, fuzzy
+msgid "One source did not answer."
+msgstr "當軟體來源無響應時"
 
 msgid "only"
 msgstr "僅"
@@ -10054,6 +12433,9 @@ msgstr ""
 "每種情況都會導致一層缺失並報告為警告，因此即使核心缺少\n"
 "zswap，主機板仍會以壓縮交換方式啟動，並帶有 "
 
+msgid "Only me"
+msgstr ""
+
 msgid ""
 "Only one screen can control setup at a time. To switch screens, return to\n"
 msgstr "一次只能有一個螢幕控制設定。若要切換螢幕，請返回\n"
@@ -10064,12 +12446,19 @@ msgstr "僅 PowerPC 使用 Alpine 的通用核心。"
 msgid "Open "
 msgstr "開啟 "
 
+#, fuzzy
+msgid "Open a "
+msgstr "開啟 "
+
 msgid ""
 "Open a destination folder and a source folder in two tabs. Right-click the\n"
 "second tab and choose "
 msgstr ""
 "在兩個分頁中開啟目的地資料夾和來源資料夾。右鍵點擊\n"
 "第二個分頁並選擇 "
+
+msgid "Open a folder in Files, or a new tab in a running window."
+msgstr ""
 
 msgid ""
 "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, "
@@ -10106,8 +12495,15 @@ msgstr "開放文件掃描器"
 msgid "Open Live Shell"
 msgstr "開啟 Live 命令殼層"
 
+#, fuzzy
+msgid "Open one application's page."
+msgstr "開啟並固定應用程式"
+
 msgid "Open taskbar Search"
 msgstr "打開任務栏搜尋"
+
+msgid "Open that page and press its install button."
+msgstr ""
 
 msgid "Open the "
 msgstr "開啟 "
@@ -10115,11 +12511,17 @@ msgstr "開啟 "
 msgid "Open the app page. If it has more than one offer, use "
 msgstr "開啟應用程式頁面。如果有多個來源，請使用 "
 
+msgid "Open the clock to see the calendar and everything you have missed."
+msgstr ""
+
 msgid "Open the overlay and select recording mode."
 msgstr "開啟浮動控制介面並選擇錄製模式。"
 
 msgid "Open the Start menu"
 msgstr "開啟開始選單"
+
+msgid "Open, create and extract archives"
+msgstr ""
 
 msgid "Opening a terminal"
 msgstr "開啟終端機"
@@ -10202,6 +12604,11 @@ msgid "out of process"
 msgstr "程序外"
 
 # Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Output"
+msgstr "輸出"
+
+# Matched against installed GNOME translation catalogs.
 msgid "Outputs"
 msgstr "輸出"
 
@@ -10236,11 +12643,29 @@ msgstr "套件目錄"
 msgid "Package repository"
 msgstr "套件倉庫"
 
+#, fuzzy
+msgid "packaged"
+msgstr "套件"
+
+#, fuzzy
+msgid "Packaged applications live in the "
+msgstr ""
+"\n"
+"套件，並在 "
+
 msgid "Packaged desktop defaults"
 msgstr "打包的桌面預設設定"
 
+#, fuzzy
+msgid "packages"
+msgstr "套件"
+
 msgid "Packages"
 msgstr "套件"
+
+#, fuzzy
+msgid "Packages and repositories"
+msgstr "套件倉庫"
 
 msgid "Packages catalog"
 msgstr "套件目錄"
@@ -10283,11 +12708,28 @@ msgstr "此頁面的部分內容尚未提供您的語言版本，目前顯示英
 msgid "Partition"
 msgstr "分割區"
 
+msgid "Partitions, file systems, encryption, health checks and disk images"
+msgstr ""
+
+msgid ""
+"Passwords you type into the desktop are kept where a desktop should keep "
+"them:\n"
+"Email uses the system keyring, and Files keeps network-share credentials in\n"
+msgstr ""
+
 msgid "patched ConnMan: runtime, OpenRC, dev, docs, debug (seven)"
 msgstr "修補過的 ConnMan：執行期、OpenRC、開發、文件、除錯（七個）"
 
 msgid "patched recorder: runtime, dev, docs, debug (four)"
 msgstr "已修補的 recorder：執行時、開發、文件、除錯（四個）"
+
+msgid ""
+"Patches are downstream changes that upstream does not have yet, kept as a "
+"series\n"
+"rather than a fork. Each one carries a comment saying what it does and why "
+"UFLinux\n"
+"wants it, and the goal is always to send it upstream and delete the file."
+msgstr ""
 
 msgid "Path"
 msgstr "路徑"
@@ -10350,6 +12792,13 @@ msgstr ""
 "物理 Wi-Fi 裝置、GPU 加速、HDR、VRR、DDC/CI、\n"
 "筆記本背光、電池狀態轉換以及掛起/恢復需要單獨的硬體測試——請參閱\n"
 
+#, fuzzy
+msgid "Pictures"
+msgstr "架構"
+
+msgid "Pictures, with rotation and zoom"
+msgstr ""
+
 msgid "Pictures/Screenshots"
 msgstr "Pictures/Screenshots"
 
@@ -10375,6 +12824,12 @@ msgstr ""
 "會禁用軟體和未知渲染器上的動畫。 影子、模糊和撕裂默認關閉 Pila 支援 SDR 輸"
 "出 。 此版本不支援觸控螢幕和繪圖平板。"
 
+msgid "Pinned applications and the panel's position."
+msgstr ""
+
+msgid "Pins are re-checked once a day by a script per package: "
+msgstr ""
+
 msgid "PipeWire and WirePlumber, with "
 msgstr "PipeWire 與 WirePlumber，搭配 "
 
@@ -10392,8 +12847,15 @@ msgstr "pipewire-pulse"
 msgid "pkgs.uflinux.org"
 msgstr "pkgs.uflinux.org"
 
+msgid "Plain text and source files"
+msgstr ""
+
 msgid "Playback controls"
 msgstr "播放控制"
+
+#, fuzzy
+msgid "Plugging something in"
+msgstr "當出現問題時"
 
 msgid "Pointer"
 msgstr "指標"
@@ -10415,6 +12877,10 @@ msgstr "電源操作"
 
 msgid "Power management"
 msgstr "電源管理"
+
+#, fuzzy
+msgid "power profile"
+msgstr "），電源設定檔（"
 
 msgid "Power profile drop-ins"
 msgstr "電源設定檔插入項"
@@ -10443,8 +12909,26 @@ msgstr "按下 "
 msgid "Press Print Screen to choose the part of the desktop to capture."
 msgstr "按 Print Screen 選擇要擷取的桌面區域。"
 
+#, fuzzy
+msgid "Preview and install fonts"
+msgstr "尋找與安裝應用程式"
+
 msgid "Previous gzip/XZ image"
 msgstr "先前的 gzip/XZ 映像"
+
+#, fuzzy
+msgid ""
+"Print\n"
+"Screen"
+msgstr "Print Screen"
+
+#, fuzzy
+msgid "Print "
+msgstr "列印"
+
+#, fuzzy
+msgid "Print Preview"
+msgstr "Print Screen"
 
 msgid "Print Screen"
 msgstr "Print Screen"
@@ -10467,6 +12951,9 @@ msgstr "每台 UFLinux 系統都安裝了列印與掃描，但 "
 msgid "Printing and scanning ship "
 msgstr "列印和掃描隨附 "
 
+msgid "Printing shows no printers."
+msgstr ""
+
 msgid "Privacy and video playback"
 msgstr "隱私權與影片播放"
 
@@ -10482,11 +12969,27 @@ msgstr "問題"
 msgid "Process"
 msgstr "程序"
 
+#, fuzzy
+msgid "Process Viewer"
+msgstr "程序"
+
 msgid "Processes"
 msgstr "程序"
 
+#, fuzzy
+msgid "Processes in a terminal"
+msgstr "開啟終端機"
+
 msgid "Processor"
 msgstr "處理器"
+
+#, fuzzy
+msgid "Project"
+msgstr "彈出"
+
+#, fuzzy
+msgid "Prompt"
+msgstr " 提示"
 
 msgid "Provenance control"
 msgstr "來源控制"
@@ -10507,6 +13010,9 @@ msgstr ""
 "發布需要所有四種架構的套件和 ISO\n"
 "報告，以及所有五個韌體任務的啟動報告。\n"
 "請檢查工作流結果和附加報告以檢視特定建置的結果。"
+
+msgid "published by its upstream"
+msgstr ""
 
 msgid "Pull requests, pushes to "
 msgstr "拉取請求，推送到 "
@@ -10546,6 +13052,17 @@ msgstr "退出"
 msgid "R"
 msgstr "R"
 
+msgid "Radio state and paired devices. The other verbs drive pairing."
+msgstr ""
+
+#, fuzzy
+msgid "Radios and the whole stack."
+msgstr "它如何讀取整個系統"
+
+msgid ""
+"Raise the scale to make text and icons larger on a high-resolution display."
+msgstr ""
+
 msgid "RAM / 2"
 msgstr "RAM / 2"
 
@@ -10569,11 +13086,41 @@ msgstr ""
 "和 TLS 測試——包括伺服器域名不匹配拒絕——。\n"
 "桌面環境固定了經過測試的版本，因此無關的官方套件無法靜默地移除該修復。"
 
+msgid "Read "
+msgstr ""
+
+#, fuzzy
+msgid "Read a PDF, with a "
+msgstr "，每個都帶有 "
+
 msgid "Read and send mail with the Email application on UFLinux."
 msgstr "使用 UFLinux 上的電子郵件應用程式閱讀與傳送郵件。"
 
+#, fuzzy
+msgid "Read one JSON request on standard input and run it."
+msgstr ""
+" 從標準輸入\n"
+"讀取請求； "
+
+msgid ""
+"Read the two versions side by side, keep what you need, then delete the\n"
+msgstr ""
+
+msgid "Read what the machine has to say."
+msgstr ""
+
+#, fuzzy
+msgid "Read-only"
+msgstr "僅"
+
 msgid "Reading notifications later"
 msgstr "稍後閱讀通知"
+
+msgid ""
+"Reading the index needs a package manager that understands its compression. "
+"That\n"
+"is the capability "
+msgstr ""
 
 msgid "Real "
 msgstr "真實的 "
@@ -10645,23 +13192,6 @@ msgstr "重新整理"
 msgid "Regional formats"
 msgstr "區域格式"
 
-msgid "ReGreet (one)"
-msgstr "ReGreet（一個）"
-
-msgid ""
-"ReGreet as the greeter, using the adw-gtk3 dark theme, starting the UFLinux "
-"desktop\n"
-"directly with no session selector;"
-msgstr ""
-"使用 ReGreet 登入畫面和 adw-gtk3 深色主題，直接啟動 UFlinux 桌面，\n"
-"不顯示工作階段選擇器；"
-
-msgid "ReGreet with the adw-gtk3 dark theme"
-msgstr "採用 adw-gtk3 深色主題的 ReGreet"
-
-msgid "ReGreet, adw-gtk3 dark, no session picker"
-msgstr "ReGreet，使用 adw-gtk3 深色主題，不顯示工作階段選擇器"
-
 msgid "Relationship to Settings"
 msgstr "與設定的關係"
 
@@ -10699,6 +13229,20 @@ msgstr "遠端桌面服務配置"
 msgid "Remove"
 msgstr "移除"
 
+#, fuzzy
+msgid "Remove an app in "
+msgstr "若要移除應用程式，請先從 "
+
+msgid ""
+"Removing a catalogue in Store does not remove the applications installed "
+"from it:\n"
+"they stay and keep working, they simply stop offering updates."
+msgstr ""
+
+#, fuzzy
+msgid "Removing an application"
+msgstr "開啟並固定應用程式"
+
 msgid "Renderer selection"
 msgstr "渲染器選擇"
 
@@ -10734,6 +13278,9 @@ msgstr "可復現性與迴歸審查"
 msgid "Require separate hardware tests"
 msgstr "要求獨立的硬體測試"
 
+msgid "Resize"
+msgstr ""
+
 msgid "resolved-package inventory"
 msgstr "已解析套件清單"
 
@@ -10743,11 +13290,27 @@ msgstr "重新啟動"
 msgid "Restart now"
 msgstr "立即重新開機"
 
+#, fuzzy
+msgid ""
+"Restore default\n"
+"wallpaper"
+msgstr "恢復預設桌布"
+
 msgid "Restore default wallpaper"
 msgstr "恢復預設桌布"
 
 msgid "Restore Defaults"
 msgstr "恢復預設設定"
+
+#, fuzzy
+msgid ""
+"Restore Disk\n"
+"Image"
+msgstr "恢復它"
+
+#, fuzzy
+msgid "Restore Disk Image"
+msgstr "恢復它"
 
 msgid "Restore it"
 msgstr "恢復它"
@@ -10764,8 +13327,18 @@ msgstr "保留策略和限制"
 msgid "Retry"
 msgstr "重試"
 
+msgid "Revalidated constantly, so "
+msgstr ""
+
+msgid "Revalidated constantly."
+msgstr ""
+
 msgid "reveals the "
 msgstr "顯示出 "
+
+#, fuzzy
+msgid "Review a downloaded package or bundle."
+msgstr "要檢視已下載的 "
 
 msgid "Review and finish"
 msgstr "檢閱並完成"
@@ -10822,11 +13395,20 @@ msgstr "根檔案系統"
 msgid "Root installs recipe dependencies with "
 msgstr "Root 安裝配方依賴項，使用 "
 
+msgid "Rule out the graphics driver."
+msgstr ""
+
+msgid "Rule out your own settings."
+msgstr ""
+
 msgid "Run "
 msgstr "執行 "
 
 msgid "Run Benchmark"
 msgstr "執行基準測試"
+
+msgid "Run commands in the terminal to inspect and control your computer."
+msgstr ""
 
 msgid ""
 "Run privileged builds on a machine you are willing to destroy. The build "
@@ -10844,6 +13426,10 @@ msgstr "默認情況下，當前桌面上正在運行的應用程式會顯示。
 
 msgid "Running the UFLinux device image on Raspberry Pi 3, 4 and 5."
 msgstr "在 Raspberry Pi 3、4 和 5 上執行 UFLinux 裝置映像。"
+
+msgid ""
+"Runs a memory test instead of booting. Appears when the test is installed."
+msgstr ""
 
 msgid "S"
 msgstr "S"
@@ -10866,13 +13452,27 @@ msgstr "縮放"
 msgid "Scan"
 msgstr "掃描"
 
+msgid "Scan on a local or network scanner; appears once printing is on"
+msgstr ""
+
 msgid "Scanning"
 msgstr "掃描"
+
+msgid "Scope"
+msgstr ""
 
 msgid "Screen"
 msgstr "螢幕"
 
+#, fuzzy
+msgid "Screen blanking and suspend timers."
+msgstr " 用於配對和傳送檔案。"
+
 msgid "Screen capture"
+msgstr "螢幕擷取"
+
+#, fuzzy
+msgid "Screen Capture"
 msgstr "螢幕擷取"
 
 msgid "Screen capture guide"
@@ -10880,6 +13480,9 @@ msgstr "螢幕捕獲指南"
 
 msgid "Screen capture settings"
 msgstr "螢幕擷取設定"
+
+msgid "Screen lock is on "
+msgstr ""
 
 msgid "Screenshot and recording overlay"
 msgstr "螢幕快照和錄製疊加層"
@@ -10891,6 +13494,10 @@ msgid "Screenshot to be added"
 msgstr "待補截圖"
 
 msgid "Screenshots and recording"
+msgstr "螢幕快照和錄製"
+
+#, fuzzy
+msgid "Screenshots and short screen recordings"
 msgstr "螢幕快照和錄製"
 
 msgid "Search"
@@ -10910,8 +13517,15 @@ msgid ""
 "result."
 msgstr "搜尋功能會將符合的應用程式列於檔案上方，並顯示所選結果的相關動作。"
 
+#, fuzzy
+msgid "Searching the web Store"
+msgstr "網頁商店"
+
 msgid "Secure Boot"
 msgstr "安全啟動"
+
+msgid "Security and privileges"
+msgstr ""
 
 msgid "See "
 msgstr "請參閱 "
@@ -10921,6 +13535,9 @@ msgstr "請參閱 "
 
 msgid "Select "
 msgstr "選擇 "
+
+msgid "Select a copy to manage it."
+msgstr ""
 
 msgid ""
 "Select a display in the preview or its matching tab. Drag it into place or\n"
@@ -11037,6 +13654,10 @@ msgstr "設定帳戶"
 msgid "Settings"
 msgstr "設定"
 
+#, fuzzy
+msgid "Settings → About"
+msgstr "設定 → 電源"
+
 msgid "Settings → Appearance"
 msgstr "設定 → 外觀"
 
@@ -11045,6 +13666,10 @@ msgstr "設定 → 外觀 → 視窗預覽"
 
 msgid "Settings → Bluetooth"
 msgstr "設定 → Bluetooth"
+
+#, fuzzy
+msgid "Settings → Date & Time"
+msgstr "設定 → 頁面"
 
 msgid "Settings → Default Applications"
 msgstr "設定 → 預設應用程式"
@@ -11067,6 +13692,10 @@ msgstr "設定 → 語言與區域"
 msgid "Settings → Network"
 msgstr "設定 → 網路"
 
+#, fuzzy
+msgid "Settings → Network → Enterprise Wi-Fi"
+msgstr "設定 → 網路"
+
 msgid "Settings → NVIDIA Graphics"
 msgstr "設定 → NVIDIA 圖形"
 
@@ -11087,6 +13716,18 @@ msgstr "設定 → 螢幕螢幕快照"
 
 msgid "Settings → Screen Capture"
 msgstr "設定 → 擷取螢幕畫面"
+
+#, fuzzy
+msgid "Settings → Sound"
+msgstr "設定 → 電源"
+
+#, fuzzy
+msgid "Settings → Users"
+msgstr "設定 → 電源"
+
+#, fuzzy
+msgid "Settings → Users → Manage → Sign-in screen"
+msgstr "設定 → 外觀 → 視窗預覽"
 
 msgid "Settings → Window Tiling"
 msgstr "設定 → 視窗平鋪"
@@ -11140,6 +13781,10 @@ msgstr "初始設定使用下列 "
 msgid "shared XFS root and home"
 msgstr "共用的 XFS 根目錄與家目錄"
 
+#, fuzzy
+msgid "Shift+Print Screen"
+msgstr "Print Screen"
+
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
 "and release status."
@@ -11175,6 +13820,10 @@ msgstr "顯示啟動選單。"
 msgid "Show the desktop"
 msgstr "顯示桌面"
 
+#, fuzzy
+msgid "Show the GRUB menu again. See "
+msgstr "顯示啟動選單。"
+
 msgid "Show the virtual desktop Overview"
 msgstr "顯示虛擬桌面 概述"
 
@@ -11183,6 +13832,18 @@ msgstr "關機"
 
 msgid "Shut Down"
 msgstr "關機"
+
+msgid ""
+"Sign the user out before removing their account. By default, Settings moves "
+"their\n"
+"home folder to a protected location under "
+msgstr ""
+
+msgid "Sign-in screen and desktop lock"
+msgstr ""
+
+msgid "Sign-in screen and desktop lock (one)"
+msgstr ""
 
 msgid "Signed APKs plus "
 msgstr "已簽章的 APK 以及 "
@@ -11200,6 +13861,10 @@ msgid ""
 msgstr ""
 "登入時會執行一個小型工作階段啟動器，它設定好您的桌面環境，然後啟動合成器。\n"
 "它會帶起音效、列印輔助程式，以及 "
+
+#, fuzzy
+msgid "Signing key"
+msgstr "簽章金鑰"
 
 msgid "Signing keys"
 msgstr "簽章金鑰"
@@ -11247,6 +13912,9 @@ msgstr "核心小巧。任您探索。"
 msgid "Small footprint."
 msgstr "佔用空間小。"
 
+msgid "SMART attributes"
+msgstr ""
+
 msgid "Snap the focused window to that screen edge"
 msgstr "將焦點視窗吸附到該螢幕邊緣"
 
@@ -11255,6 +13923,15 @@ msgstr "軟體"
 
 msgid "Software centre"
 msgstr "軟體中心"
+
+msgid ""
+"Software comes from one signed repository, and every package file is "
+"addressed by\n"
+"its own checksum. See "
+msgstr ""
+
+msgid "Software on UFLinux is installed, updated and removed as "
+msgstr ""
 
 msgid "Software suites with downloads unavailable offline"
 msgstr "離線時無法下載的軟體套件"
@@ -11273,6 +13950,10 @@ msgid "Sound"
 msgstr "音效"
 
 msgid "Sound and audio"
+msgstr "聲音和音訊"
+
+#, fuzzy
+msgid "Sound and input"
 msgstr "聲音和音訊"
 
 msgid "Source"
@@ -11357,8 +14038,23 @@ msgstr "啟動或確保隱藏常駐程序"
 msgid "Start service"
 msgstr "啟動服務"
 
+#, fuzzy
+msgid "Start services one at a time."
+msgstr "啟動服務"
+
+#, fuzzy
+msgid "Start UFlinux"
+msgstr "試用 UFlinux"
+
 msgid "Start with the essentials."
 msgstr "從基礎功能開始。"
+
+msgid "Start with the two lines that tell you most of what a report needs:"
+msgstr ""
+
+msgid ""
+"Starts the machine without the desktop: a text login, with the network up."
+msgstr ""
 
 msgid "starts the print scheduler and the network discovery service,"
 msgstr "啟動列印排程程式與網路探索服務，"
@@ -11392,6 +14088,9 @@ msgstr "保持使用受支援的基礎版本"
 msgid "Staying on a supported combination"
 msgstr "保持使用受支援的組合"
 
+msgid "Steps of five, in either direction."
+msgstr ""
+
 msgid "Still open"
 msgstr "仍然開啟"
 
@@ -11404,8 +14103,25 @@ msgstr "商店"
 msgid "Store → Discover"
 msgstr "商店 → 探索"
 
+#, fuzzy
+msgid "Store → Manage → Installed"
+msgstr "管理 → 已安裝"
+
+#, fuzzy
+msgid "Store → Manage → Preferences"
+msgstr "管理 → 偏好設定"
+
 msgid "Store and package catalog online"
 msgstr "線上商店與套件目錄"
+
+msgid "Store says the catalogue has not been built yet."
+msgstr ""
+
+msgid "Store sources, refresh interval, install scope."
+msgstr ""
+
+msgid "Store still shows the rest. Check the connection, then "
+msgstr ""
 
 msgid "Store the same PEM pair as "
 msgstr "把同一對PEM存儲為 "
@@ -11415,6 +14131,10 @@ msgstr "store.uflinux.org"
 
 msgid "Stripped executables: "
 msgstr "已剝離的可執行檔案： "
+
+#, fuzzy
+msgid "Subpackages"
+msgstr " 子包 "
 
 msgid "Super+Down"
 msgstr "Super+Down"
@@ -11450,7 +14170,14 @@ msgstr "支援"
 msgid "Suspend"
 msgstr "暫停"
 
+msgid "Switch the power profile without opening a panel."
+msgstr ""
+
 msgid "Switch to "
+msgstr "切換至 "
+
+#, fuzzy
+msgid "Switch user"
 msgstr "切換至 "
 
 msgid "Switch workspace"
@@ -11459,21 +14186,49 @@ msgstr "切換工作區"
 msgid "switched off by default"
 msgstr "預設關閉"
 
+msgid "Symptom"
+msgstr ""
+
+#, fuzzy
+msgid "System"
+msgstr "檔案系統"
+
 msgid "System Information"
+msgstr "系統資訊"
+
+msgid ""
+"System Information lists every storage device the kernel found, with its "
+"model,\n"
+"capacity and driver, and exports the list as a report — see\n"
+msgstr ""
+
+#, fuzzy
+msgid "System Monitor"
 msgstr "系統資訊"
 
 msgid ""
 "System packages, kernels, applications and the browser share one P-384 key, "
 msgstr "系統軟體包 、 內核 、 應用程式和瀏覽器 共用一個P-384密鑰 "
 
+#, fuzzy
+msgid "System tools"
+msgstr "系統工具和元件"
+
 msgid "System tools and components"
 msgstr "系統工具和元件"
+
+#, fuzzy
+msgid "System-wide defaults live under "
+msgstr "使用者偏好設定位於 "
 
 msgid "Systems obtain kernel updates from "
 msgstr "系統從以下位置獲取核心更新： "
 
 msgid "Tab"
 msgstr "選項卡"
+
+msgid "Take a picture with the machine's camera"
+msgstr ""
 
 msgid ""
 "Take screenshots or record part of your UFLinux desktop using the Print "
@@ -11506,6 +14261,10 @@ msgstr "工作列搜尋顯示符合的應用程式與檔案"
 msgid "Tasks"
 msgstr "任務"
 
+#, fuzzy
+msgid "Templates"
+msgstr "更新"
+
 msgid ""
 "Ten package origins run independently on each architecture. They include "
 msgstr "每個架構的十個套件來源各自獨立建置，包括 "
@@ -11515,6 +14274,9 @@ msgstr "終端"
 
 msgid "Terminal (Ptyxis)"
 msgstr "終端機（Ptyxis）"
+
+msgid "Test memory (Memtest86+)"
+msgstr ""
 
 msgid ""
 "Test-only hostapd and dnsmasq packages are not desktop dependencies, and the "
@@ -11527,6 +14289,14 @@ msgstr ""
 "且已安裝測試的 Python 直譯器是測試框架依賴項，\n"
 "而非已安裝桌面的依賴項。缺少測試設施會導致門禁失敗，而不是靜默地聲稱已覆蓋。"
 
+#, fuzzy
+msgid "Text Editor"
+msgstr "GNOME 文字編輯器"
+
+#, fuzzy
+msgid "Text installer"
+msgstr "基於文字的安裝程式"
+
 msgid "text setup wizard"
 msgstr "文字設定精靈"
 
@@ -11535,6 +14305,11 @@ msgstr "基於文字的安裝程式"
 
 msgid "Text-based Installer"
 msgstr "基於文字的安裝程式"
+
+msgid ""
+"That control talks to the monitor over DDC/CI, and some monitors ignore it. "
+"Use the monitor's own menu."
+msgstr ""
 
 msgid ""
 "That device tree describes the display pipeline and its HDMI output, so a "
@@ -11549,12 +14324,22 @@ msgid "That driver is "
 msgstr "該驅動程式是 "
 
 msgid ""
+"That is the fifteen-second rollback: a mode the panel cannot confirm is "
+"reverted, so a monitor that cannot show it does not leave you blind. Try a "
+"lower resolution or a smaller scale."
+msgstr ""
+
+msgid ""
 "That is why two of the six targets are labelled experimental and why release "
 "notes describe\n"
 "device images as a preview."
 msgstr ""
 "這就是六個目標中有兩個被標記為實驗性的原因，\n"
 "也是發行說明將裝置映像描述為預覽版的原因。"
+
+#, fuzzy
+msgid "That third package also carries "
+msgstr "桌面包還會安裝 "
 
 msgid "the "
 msgstr "的 "
@@ -11576,10 +14361,18 @@ msgstr ""
 "執行器標籤，因為其內建的執行器列表可能會滯後於 GitHub 的版本發布。\n"
 "它不會配置自託管執行器；工作流將繼續請求 GitHub 託管的執行器。"
 
+msgid ""
+"The actions that ask, and what they are allowed to do, are listed below."
+msgstr ""
+
 msgid "The Adreno GPU firmware is in the initramfs too."
 msgstr "initramfs 也包含 Adreno GPU 韌體。"
 
 msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "UFLinux 檔案中的「應用程式」頁面，顯示已安裝的應用程式"
+
+#, fuzzy
+msgid "The applications UFLinux builds or republishes itself."
 msgstr "UFLinux 檔案中的「應用程式」頁面，顯示已安裝的應用程式"
 
 msgid ""
@@ -11604,6 +14397,9 @@ msgstr ""
 "而非打包版本：韌體需要一個打包版本中未包含的修復補丁，\n"
 "因此建置過程會使用一個小補丁編譯 GRUB，並將獨立映像寫入 "
 
+msgid "The brightness slider does nothing on an external monitor."
+msgstr ""
+
 msgid "The browser client"
 msgstr "瀏覽器用戶端"
 
@@ -11618,6 +14414,9 @@ msgstr "建置過程設定 "
 msgid "The build uses Clang, ThinLTO where supported, and "
 msgstr "建置過程使用 Clang、在受支援的情況下使用 ThinLTO，以及 "
 
+msgid "The button is a link of the form "
+msgstr ""
+
 msgid ""
 "The card waits briefly for its first images and shows icons for windows it "
 "cannot capture\n"
@@ -11630,6 +14429,21 @@ msgstr ""
 "遲到的影像將保留磁貼大小。在所有監視器上，外殼允許每滾動一秒進行四次擷取，\n"
 "每張卡片最多保留 64 個縮圖，每個縮圖最大尺寸為 320 × 180 畫素。\n"
 
+msgid ""
+"The catalogue is downloaded once and searched inside your browser, so "
+"results appear\n"
+"while you type and no search term is sent anywhere. The site is a snapshot "
+"of the\n"
+"repositories, rebuilt once a day, so something published in the last few "
+"hours may\n"
+"not be listed yet — the Store on the machine reads the live repository and "
+"will see\n"
+"it first. The web Store is deliberately not indexed by search engines, so\n"
+"searching the web for a UFLinux package usually finds this documentation "
+"rather than\n"
+"the catalog."
+msgstr ""
+
 msgid "the catalogue, the search index, the downloaded indexes and the icons"
 msgstr "目錄、搜尋索引、已下載的索引以及圖示"
 
@@ -11639,6 +14453,14 @@ msgid ""
 msgstr ""
 "時鐘由 ConnMan 自帶的 SNTP 用戶端保持同步，因此您不需要再執行獨立的時間護送程"
 "式。"
+
+msgid ""
+"The clock matters here: certificates are only as good as the time they are "
+"checked\n"
+"against, and UFLinux keeps the clock in step with public time servers "
+"through\n"
+"ConnMan. See "
+msgstr ""
 
 msgid ""
 "The clock opens a popover with a month-navigable calendar and a notification "
@@ -11653,6 +14475,14 @@ msgstr ""
 "當彈出視窗開啟時，它會讀取 Mako 的清單，\n"
 "並允許單獨或批次關閉通知。Mako 本身被樣式化為深色的圓角卡片，\n"
 "按摘要分組，並錨定在工作列上方的右下角。"
+
+msgid "The clock popover with a calendar and the notification list"
+msgstr ""
+
+msgid ""
+"The commands UFLinux adds to a standard Alpine system, what each one takes, "
+"and where your own settings are stored."
+msgstr ""
 
 msgid "the compressor"
 msgstr "壓縮器"
@@ -11748,6 +14578,16 @@ msgstr ""
 "最快的方式。UFLinux 附帶\n"
 
 msgid ""
+"The desktop image installs no SSH server, no web server and no print server "
+"of its\n"
+"own, so a machine sitting on a network listens to almost nothing: it asks "
+"for\n"
+"outgoing connections — DNS, time, updates — and does not accept incoming "
+"ones.\n"
+"Two things change that, and both are your decision:"
+msgstr ""
+
+msgid ""
 "The desktop includes Files, Software, System Information, Mission Center, "
 "Ptyxis,\n"
 "and media tools. Try the Firefox ESR-based UFLinux Web Browser from the "
@@ -11763,6 +14603,10 @@ msgstr ""
 "基於 Firefox ESR 的 UFLinux 網頁瀏覽器。 若要查看特定映像包含的應用程式,請查"
 "看其發行說明。 活的帳戶附有 照片 、 音樂和影片的樣本 。 在文件中打開一個示例"
 "以試試縮略圖或預覽，或右鍵單擊文件夾內部以從捆綁模板創建文檔。 請看 "
+
+#, fuzzy
+msgid "The desktop itself"
+msgstr "所有桌面"
 
 msgid "The desktop meta package pulls in "
 msgstr "桌面元包會拉入 "
@@ -11798,6 +14642,12 @@ msgstr ""
 "因此個人配置會替換打包的面板佈局，\n"
 "而不是擴充套件它。固定的工作列收藏夾位於 "
 
+msgid "The desktop starts, but animations stutter or a window is garbled."
+msgstr ""
+
+msgid "The desktop, its settings, the session, defaults, installer and tools."
+msgstr ""
+
 msgid ""
 "The device build stage has tests for disk geometry, identifiers, package "
 "set, boot\n"
@@ -11808,6 +14658,13 @@ msgstr ""
 "裝置建置階段包含針對磁碟幾何結構、識別符號、包集合、\n"
 "啟動配置以及建置後磁碟驗證的測試，並且每個包名都會針對實時\n"
 "Alpine 和固定 Nura 索引進行檢查。"
+
+msgid "The Email app asking you to add your first account"
+msgstr ""
+
+#, fuzzy
+msgid "The entries"
+msgstr "「各階段」"
 
 msgid "The ESP carries both boot chains, and both read the same generated "
 msgstr "ESP 承載兩條啟動鏈，並且兩者都讀取相同的生成的 "
@@ -11836,6 +14693,21 @@ msgstr "適用於 Orange Pi RV2 等 SpacemiT K1 開發板的實驗性 riscv64 �
 
 msgid "The Files index also powers "
 msgstr "檔案索引也能夠 "
+
+msgid "The files that begin "
+msgstr ""
+
+msgid ""
+"The first is what the session thinks it is running, the second is the "
+"graphics path\n"
+"the compositor chose. "
+msgstr ""
+
+msgid "The first plain launch of "
+msgstr ""
+
+msgid "The Flatpak route"
+msgstr ""
 
 msgid ""
 "The flyout is a grid of square icons above the panel, four to eight columns "
@@ -11900,9 +14772,6 @@ msgstr ""
 "Wi-Fi、掛起、多顯示器、Bluetooth 和專有驅動程式都需要單獨的硬體測試。\n"
 "Bluetooth（BlueZ）和 ConnMan 的\n"
 "WireGuard VPN 服務包含在桌面元包中，但僅經過測試夾具級別的驗證。"
-
-msgid "The greeter is ReGreet, running inside "
-msgstr "登入畫面管理員為 ReGreet，執行於 "
 
 msgid ""
 "The GRUB package installs a trigger that regenerates the bootloader "
@@ -12061,6 +14930,27 @@ msgid "The installer storage page listing example disks and partition options"
 msgstr "列出示例磁碟和分割區選項的安裝程式儲存頁面"
 
 msgid ""
+"The installer turns the menu off when it finishes, because the machine boots "
+"the\n"
+"same way every time and the countdown only slows it down. To bring it back, "
+"open\n"
+msgstr ""
+
+msgid ""
+"The installer writes the system unencrypted, which is what makes a system "
+"that\n"
+"boots everywhere also boot on a machine with an unusual controller. Encrypt "
+"the\n"
+"data that leaves the machine: "
+msgstr ""
+
+msgid ""
+"The installer's optional suites — Office, Graphics, Development, HTPC,\n"
+"Virtualization and Gaming — add larger collections in one step. Choose them\n"
+"while installing, or install the same packages later from Store."
+msgstr ""
+
+msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
 "browser client, codecs, and how to enable it."
 msgstr ""
@@ -12072,6 +14962,9 @@ msgstr "ISO 建置在所選核心上檢查這些功能。\n"
 
 msgid "The kernel command line uses "
 msgstr "核心命令列使用 "
+
+msgid "The kernel flavours, their modules and the NVIDIA driver pair."
+msgstr ""
 
 msgid ""
 "The kernel is installed from an APK and its version is pinned on the device "
@@ -12092,6 +14985,10 @@ msgstr ""
 "核心並非在此處編譯。\n"
 "執行的第一步是解析核心倉庫的最新發布版本，並將該標籤匯出為 "
 
+#, fuzzy
+msgid "The key is installed by the "
+msgstr "已安裝的核心是 "
+
 msgid "the layout, and every size"
 msgstr "佈局，以及所有大小"
 
@@ -12101,6 +14998,13 @@ msgstr "葉節點是從  原樣複製的簡化版徽標\n"
 msgid "The leaf logo"
 msgstr "葉節點徽標"
 
+msgid ""
+"The line that tells the Store this package is an application and which "
+"component it is. Alpine publishes no application metadata of its own, so "
+"without this line a program is a package with a name, not an entry in a "
+"catalogue."
+msgstr ""
+
 msgid "The live image includes the "
 msgstr "Live 影像包含 "
 
@@ -12109,6 +15013,9 @@ msgstr "實時映像將其根檔案系統載入到 RAM 中，幷包含 Alpine �
 
 msgid "The live media carries "
 msgstr "現場媒體帶來了 "
+
+msgid "The live media shows its own menu for thirty seconds on every boot: "
+msgstr ""
 
 msgid ""
 "The live root unpacks the desktop into tmpfs, whose default capacity is 75% "
@@ -12138,6 +15045,13 @@ msgstr ""
 "Live 工作階段完全從媒體執行，\n"
 "無需網路連線即可到達桌面。有兩點需要注意："
 
+#, fuzzy
+msgid "The local greeter runs inside "
+msgstr "登入畫面管理員為 ReGreet，執行於 "
+
+msgid "The local sign-in screen selects the last user. Choose "
+msgstr ""
+
 msgid ""
 "The login form posts to the gateway, which authenticates through the same "
 "PAM service, mints\n"
@@ -12152,8 +15066,17 @@ msgstr ""
 "WebSocket，並驅動與原生連線相同的 IronRDP 用戶端，\n"
 "因此瀏覽器使用真正的 RDP。除令牌外，工作階段的任何內容都不會儲存在伺服器端。"
 
+msgid "The main Flatpak site. Most vendors publish here first."
+msgstr ""
+
 msgid "The mapping is handled by "
 msgstr "對映由 "
+
+msgid "The media is write-protected or mounted read-only."
+msgstr ""
+
+msgid "The menu then waits five seconds. "
+msgstr ""
 
 msgid "The module index is regenerated for the installed kernel."
 msgstr "模組索引會為已安裝的核心重新生成。"
@@ -12170,6 +15093,16 @@ msgid ""
 "The multimedia keys are bound in the shipped compositor configuration to the "
 "same\n"
 msgstr "多媒體按鍵在隨附的合成器配置中繫結到相同的\n"
+
+msgid ""
+"The name UFLinux shows, when the upstream name is a project name rather than "
+"what the program is. "
+msgstr ""
+
+msgid ""
+"The name, icon, comment, categories and search keywords in the Start menu, "
+"the panel and Files."
+msgstr ""
 
 msgid ""
 "The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, "
@@ -12190,8 +15123,15 @@ msgstr ""
 "7.4 系列的最新發布版，包含候選發布版，因為其補丁集是針對 7.4 撰寫的，外加 "
 "Orange Pi RV2 補丁集和一個樹內的 "
 
+msgid "The normal boot: graphical desktop, quiet messages, startup animation."
+msgstr ""
+
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr "主機板內建的 AIC USB Wi-Fi 裝置（"
+
+#, fuzzy
+msgid "The optional "
+msgstr " 選項\n"
 
 msgid ""
 "The optional Nura repository is a separate distribution. When the Alpine "
@@ -12251,8 +15191,22 @@ msgstr "套件目錄"
 msgid "The package manager is "
 msgstr "套件管理程式是 "
 
+msgid "The package manager is too old for the repository format. Follow the "
+msgstr ""
+
 msgid "The package set is the desktop meta plus the UFLinux "
 msgstr "套件集合是桌面元包加上 UFLinux "
+
+msgid ""
+"The packaged copy is smaller, uses the system libraries, and updates with\n"
+"everything else."
+msgstr ""
+
+#, fuzzy
+msgid "The page names are "
+msgstr ""
+"。\n"
+"套件名稱為 "
 
 msgid ""
 "The page tells you the truth in words: whether printing is off, enabled at "
@@ -12285,6 +15239,9 @@ msgstr ""
 "UFLinux 擁有的路由。路由表永遠不會被重新整理。\n"
 "當前 IPv4 和 IPv6 路由在 UI 中可見。"
 
+msgid "The panel, Start menu or desktop icons stopped behaving."
+msgstr ""
+
 msgid "The physical power button"
 msgstr "物理電源按鈕"
 
@@ -12315,6 +15272,9 @@ msgid ""
 "boot on one disk."
 msgstr "x86_64 機器的預裝 UFLinux 磁碟映像，BIOS 和 UEFI 引導在一個磁碟上。"
 
+msgid "The Printing page in Settings with the enable switch"
+msgstr ""
+
 msgid ""
 "The progress bar shows the current installation stage. You can retry or "
 "skip\n"
@@ -12329,8 +15289,18 @@ msgstr ""
 "電源選單。在桌面版安裝程式中，您可關閉視窗，\n"
 "稍後重新開啟查看進度。"
 
+msgid "The Ptyxis terminal running a few commands"
+msgstr ""
+
+msgid "The radio is off until you ask."
+msgstr ""
+
 msgid "The real BusyBox "
 msgstr "使用實際的 BusyBox "
+
+#, fuzzy
+msgid "The recipe"
+msgstr "瀏覽器用戶端"
 
 msgid ""
 "The recorder reads state and metadata; it does not change hardware settings "
@@ -12367,6 +15337,9 @@ msgstr ""
 msgid "the repositories themselves, which stay the system's"
 msgstr "套件庫本身，它們保持系統的"
 
+msgid "The root account exists but has no usable password, so "
+msgstr ""
+
 msgid ""
 "The root partition grows to fill the virtual disk on first boot, so "
 "enlarging the image\n"
@@ -12380,6 +15353,12 @@ msgstr "帶有選中資料夾操作的圓角檔案上下文選單"
 
 msgid "the same "
 msgstr "相同的 "
+
+#, fuzzy
+msgid "The same address serves four architectures — "
+msgstr ""
+". 每個\n"
+"架構的簽名索引為 "
 
 msgid "The same menu, for keyboards with only one Super key"
 msgstr "僅有一個 Super 鍵的鍵盤使用相同的選單"
@@ -12398,6 +15377,13 @@ msgstr "同一份原始碼，搭配 Alpine 穩定版的 VirtIO 客體系統設�
 msgid ""
 "the same, plus the latest NVIDIA open GPU kernel modules as a third package"
 msgstr "相同的內容，外加作為第三個包的 NVIDIA 最新開源 GPU 核心模組"
+
+#, fuzzy
+msgid "The screen"
+msgstr "鎖定螢幕"
+
+msgid "The screen locks me out when I connect remotely."
+msgstr ""
 
 msgid ""
 "The search field takes focus when available. Arrow keys move through results "
@@ -12445,6 +15431,16 @@ msgid ""
 "matching Alpine "
 msgstr ""
 "UFLinux 的系統軟體包、內核和應用程式的 簽名版儲存庫，加上相匹配的 Alpine "
+
+#, fuzzy
+msgid "The signed, compressed index for one architecture."
+msgstr ""
+". 每個\n"
+"架構的簽名索引為 "
+
+#, fuzzy
+msgid "The signing key."
+msgstr "簽章金鑰"
 
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
 msgstr "Simp1e 游標樣式及其 Adwaita 深色變體（兩個）"
@@ -12513,8 +15509,17 @@ msgstr ""
 "預設情況下，應用商店會在應用瀏覽中隱藏系統工具、\n"
 "庫和其他元件。選擇 "
 
+msgid ""
+"The Store page: summary, description, screenshots, licence, homepage, "
+"categories."
+msgstr ""
+
 msgid "The store's source is "
 msgstr "商店的軟體來源是 "
+
+#, fuzzy
+msgid "The swap file "
+msgstr "交換檔案"
 
 msgid "The swapfile"
 msgstr "交換檔案"
@@ -12555,6 +15560,11 @@ msgid "The two "
 msgstr "這兩個 "
 
 msgid ""
+"The UFLinux boot menu, what each entry does, and how to get a machine back "
+"when the desktop will not start."
+msgstr ""
+
+msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
 msgstr "UFLinux C 函式庫：執行期、開發、除錯、工具、libintl（五個）— 請參閱 "
 
@@ -12578,6 +15588,9 @@ msgstr ""
 "UFLinux 核心版本、其建置與簽章方式、預設的 CPU 緩解策略，以及系統應用的 I/O "
 "和記憶體調優。"
 
+msgid "The UFLinux login screen with one account selected and a Login button"
+msgstr ""
+
 msgid ""
 "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\n"
 "with the taskbar panels, which use plain GTK4 inside the desktop shell."
@@ -12591,6 +15604,9 @@ msgstr "UFLinux 工作列，網路選單已開啟"
 msgid "The UFLinux Web Browser in its dark appearance"
 msgstr "深色外觀下的 UFLinux 網頁瀏覽器"
 
+msgid "The UFLinux web Store front page with featured apps"
+msgstr ""
+
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
 msgstr "未壓縮映像為 6144 MiB，或 5120 MiB 用於 "
 
@@ -12603,8 +15619,27 @@ msgstr "統一桌面是預設工作階段： "
 msgid "The upstream bootloader splash is kept unaltered as "
 msgstr "上游開機載入程式的啟動畫面保持原樣，作為 "
 
+msgid "The upstream source is pinned to a release or commit with a checksum."
+msgstr ""
+
 msgid "The USB RTL8153 Ethernet device ("
 msgstr "USB RTL8153 乙太網路裝置（"
+
+msgid "The volume is encrypted. Enter its passphrase to open it."
+msgstr ""
+
+msgid "The volume is nearly full, so a copy into it may fail."
+msgstr ""
+
+msgid ""
+"The volume, brightness and mute verbs are what the keyboard's media keys "
+"run, so\n"
+"a binding you add yourself can use exactly the same command. A script that "
+"needs\n"
+"a password-free action passes JSON on standard input; the password is never "
+"an\n"
+"argument, so it cannot appear in a process list."
+msgstr ""
 
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
 msgstr "桌布選擇器從捆綁的集合中啟動，並且\n"
@@ -12618,6 +15653,15 @@ msgstr ""
 
 msgid "The web Store"
 msgstr "網頁商店"
+
+msgid "The web Store lists apps you can install on UFLinux."
+msgstr ""
+
+msgid "The web, with uBlock Origin and a codec filter"
+msgstr ""
+
+msgid "The window layouts you saved."
+msgstr ""
 
 msgid ""
 "The wizard offers the same disk choices and software suites as the "
@@ -12664,6 +15708,10 @@ msgstr "然後使用 驗證建置證明 "
 msgid "There is no "
 msgstr "沒有 "
 
+#, fuzzy
+msgid "There is no root password"
+msgstr "沒有 "
+
 msgid ""
 "These are QEMU software-rendering measurements. Background figures include "
 "the session service\n"
@@ -12681,11 +15729,21 @@ msgstr "這些是打包的預設設定。合成器配置位於 "
 msgid "These controls help reproducibility, but "
 msgstr "這些控制元件有助於可復現性，但 "
 
+msgid ""
+"These names are the ones the Start menu, the taskbar and Files show. The "
+"name in\n"
+"brackets is the upstream project, which is what a repository calls the same "
+"app."
+msgstr ""
+
 msgid "These pages are a reader-facing rewrite of the developer notes in "
 msgstr "這些頁面是面向讀者的重寫，基於 "
 
 msgid "These steps describe the current installer. See "
 msgstr "這些步驟描述了當前的安裝程式。參見 "
+
+msgid "third"
+msgstr ""
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr "此文件站點源自位於 的開發者筆記\n"
@@ -12793,8 +15851,26 @@ msgstr ""
 "也沒有內建的螢幕朗讀程式或螢幕鍵盤。使用標準 Linux 無障礙匯流排的遠端輔助\n"
 "工具也許能與個別應用程式配合，但它們不屬於基礎映像。"
 
+msgid "Toggle the output and the input."
+msgstr ""
+
 msgid "Toggle the virtual desktop Overview"
 msgstr "切換虛擬桌面 概述"
+
+msgid "Torrents and magnet links"
+msgstr ""
+
+msgid ""
+"Translations come from the application when it ships them. Where it does "
+"not, UFLinux\n"
+"supplies the launcher wording, which is why the Start menu reads in one "
+"language\n"
+"instead of a mixture. Icons come from the installed icon theme, with Adwaita "
+"as the\n"
+"fallback; an application that ships no usable icon is the one case where a "
+"UFLinux\n"
+"recipe adds artwork of its own, and\n"
+msgstr ""
 
 msgid "Trash"
 msgstr "回收站"
@@ -12805,8 +15881,25 @@ msgstr "回收站和 Bluetooth"
 msgid "Tray icons"
 msgstr "托盤圖示"
 
+msgid "Troubleshooting"
+msgstr ""
+
+msgid "Trust"
+msgstr ""
+
 msgid "Try again"
 msgstr "重試"
+
+msgid ""
+"Try another port, and for an external drive another cable: most\n"
+"\"dead\" drives are a cable."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Try or\n"
+"install UFlinux"
+msgstr "安裝 UFlinux"
 
 msgid "Try the keys you plan to use in your password."
 msgstr "試試你打算用在密碼中的密鑰。"
@@ -12819,11 +15912,28 @@ msgid ""
 "Document Scanner."
 msgstr "在 UFLinux 中開啟列印與掃描，新增印表機，並使用文件掃描器。"
 
+#, fuzzy
+msgid "Turn printing on to add a printer and share jobs on your network."
+msgstr "在 UFLinux 中開啟列印與掃描，新增印表機，並使用文件掃描器。"
+
+#, fuzzy
+msgid "Turn the CPU vulnerability workarounds back on from the next boot."
+msgstr "CPU 漏洞緩解措施"
+
+#, fuzzy
+msgid "Turning a repository source on or off"
+msgstr "當軟體來源無響應時"
+
 msgid "Turning it off"
 msgstr "將其關閉"
 
 msgid "Turning printing on"
 msgstr "開啟列印"
+
+msgid ""
+"Two app stores come ready to use on UFLinux. Where Flatpak apps come from, "
+"where they are installed, and how they update."
+msgstr ""
 
 msgid "Two consequences follow:"
 msgstr "由此產生兩個後果："
@@ -12831,8 +15941,31 @@ msgstr "由此產生兩個後果："
 msgid "Two decisions, both about what happens before the desktop appears."
 msgstr "兩個決定，均關於桌面出現之前發生的情況。"
 
+msgid "Two deliberate trade-offs"
+msgstr ""
+
 msgid "Two levers make the desktop easier to read:"
 msgstr "有兩個槓桿能讓桌面更容易閱讀："
+
+msgid ""
+"Two more choices are readable from a running machine. Transparent huge pages "
+"default\n"
+"to "
+msgstr ""
+
+msgid "Two small tools come with Disks for the same job from the other end:"
+msgstr ""
+
+msgid "Two things that look like bugs and are not"
+msgstr ""
+
+msgid "Two things worth knowing about the session"
+msgstr ""
+
+msgid ""
+"Two ways to\n"
+"install"
+msgstr ""
 
 msgid "Two websites cover the same software from two points of view: the "
 msgstr "兩個網站從兩個觀點涵蓋同一批軟體，其中 "
@@ -12898,6 +16031,10 @@ msgstr ""
 "此\n"
 "不受影響。"
 
+#, fuzzy
+msgid "UEFI firmware"
+msgstr "韌體"
+
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr "UEFI GRUB 選單、序列埠安裝與已安裝的 XFS 重新開機"
 
@@ -12918,6 +16055,14 @@ msgstr "UFLinux"
 
 msgid "UFLinux "
 msgstr "UFLinux "
+
+msgid ""
+"UFLinux boots through GRUB, which offers a small menu before the system "
+"starts.\n"
+"The installation writes the menu once and keeps it out of the way "
+"afterwards, so\n"
+"an ordinary restart shows the startup animation and then the sign-in screen."
+msgstr ""
 
 msgid "UFLinux boots with "
 msgstr "UFLinux 使用 "
@@ -12988,6 +16133,14 @@ msgid ""
 msgstr ""
 "UFLinux 是一個獨立、輕量級的 Linux 發行版，基於 Alpine Linux 建構，並擁有自有"
 "的 Wayland 桌面環境。"
+
+msgid ""
+"UFLinux is built on Alpine and keeps its security model, with two changes "
+"you will\n"
+"notice straight away: the root account is locked, and almost everything that "
+"needs\n"
+"it happens through a prompt for "
+msgstr ""
 
 msgid "UFLinux ISO initramfs and signed modloop images use "
 msgstr "UFLinux ISO 的 initramfs 與已簽署的 modloop 映像使用 "
@@ -13159,6 +16312,12 @@ msgstr "UFlinux-project/store"
 msgid "UFLinux's own code and packages are "
 msgstr "UFLinux 自身的程式碼和套件是 "
 
+#, fuzzy
+msgid "Under "
+msgstr ""
+"\n"
+"下面 "
+
 msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls "
 "the stock\n"
@@ -13167,6 +16326,9 @@ msgstr ""
 "在底層，工作階段服務既不連結 libcups，也不連結 libsane：它呼叫標準的\n"
 "命令列工具（"
 
+msgid "Undo the last change."
+msgstr ""
+
 msgid "Unmount"
 msgstr "卸載"
 
@@ -13174,6 +16336,14 @@ msgid ""
 "Unmount the target filesystems and remove the media before booting the "
 "installed system."
 msgstr "卸載目標檔案系統並移除媒體，然後再啟動已安裝的系統。"
+
+#, fuzzy
+msgid "Unsupported"
+msgstr "受支援"
+
+#, fuzzy
+msgid "Update All"
+msgstr "更新"
 
 msgid "Update the "
 msgstr "更新 "
@@ -13260,6 +16430,9 @@ msgstr "使用者 / 使用者"
 msgid "User preferences live under "
 msgstr "使用者偏好設定位於 "
 
+msgid "Users"
+msgstr ""
+
 msgid ""
 "userspace for the open NVIDIA kernel modules: driver, libraries, utilities, "
 "firmware, OpenCL (five)"
@@ -13301,6 +16474,12 @@ msgstr "驗證下載"
 msgid "Verifying published artifacts"
 msgstr "驗證已發布的產物"
 
+msgid "Video files and streams"
+msgstr ""
+
+msgid "Video Player"
+msgstr ""
+
 msgid "VideoCore firmware"
 msgstr "VideoCore 韌體"
 
@@ -13309,6 +16488,9 @@ msgstr "VideoCore 韌體搭配 "
 
 msgid "VideoCore firmware, which loads the kernel directly"
 msgstr "直接載入核心的 VideoCore 韌體"
+
+msgid "Videos"
+msgstr ""
 
 msgid "View and sort"
 msgstr "檢視和排序"
@@ -13338,6 +16520,9 @@ msgstr ""
 "桌布設定接受本地檔案，大小上限為 32 MiB 和 16\n"
 "百萬畫素，並支援適配、顏色以及按輸出裝置的偏好設定。\n"
 "常駐桌面外殼會在背景表面上自行繪製它們——沒有獨立的桌布守護程序。"
+
+msgid "Wallpaper, theme choice, sign-in picture."
+msgstr ""
 
 msgid "Wallpapers"
 msgstr "桌布"
@@ -13376,11 +16561,19 @@ msgstr "工作階段的成本"
 msgid "What about Secure Boot?"
 msgstr "關於安全啟動？"
 
+#, fuzzy
+msgid "What asks for a password"
+msgstr "無密碼"
+
 msgid "What enabling does to the network"
 msgstr "啟用後對網路有什麼影響"
 
 msgid "What every target does get checked"
 msgstr "所有目標都會接受檢查"
+
+#, fuzzy
+msgid "What Files says"
+msgstr "它是什么"
 
 msgid "What gets written"
 msgstr "寫入的內容"
@@ -13388,6 +16581,10 @@ msgstr "寫入的內容"
 msgid ""
 "What has actually been tested, with the measured numbers — and what has not."
 msgstr "實際經過測試的內容及其測量數值——以及未經測試的內容。"
+
+#, fuzzy
+msgid "What is built"
+msgstr "它是如何建置的"
 
 msgid "What is covered"
 msgstr "涵蓋範圍"
@@ -13398,17 +16595,41 @@ msgstr "映像中的內容"
 msgid "What is in the library"
 msgstr "庫中的內容"
 
+#, fuzzy
+msgid "What is reachable from the network"
+msgstr "啟用後對網路有什麼影響"
+
 msgid "What is UFLinux?"
 msgstr "什麼是 UFLinux？"
 
+#, fuzzy
+msgid "What it decides"
+msgstr "它的功能"
+
 msgid "What it does"
+msgstr "它的功能"
+
+#, fuzzy
+msgid "What it holds"
 msgstr "它的功能"
 
 msgid "What it is"
 msgstr "它是什么"
 
+#, fuzzy
+msgid "What it is for"
+msgstr "適用物件"
+
+#, fuzzy
+msgid "What it means"
+msgstr "測量結果"
+
 msgid "What it measured"
 msgstr "測量結果"
+
+#, fuzzy
+msgid "What it needs at runtime"
+msgstr "映像中的內容"
 
 msgid "What lives there"
 msgstr "存放的內容"
@@ -13422,11 +16643,29 @@ msgstr "什麼會傳送通知"
 msgid "What starts when you sign in"
 msgstr "登入時會啟動什麼"
 
+msgid "What the browser does by default"
+msgstr ""
+
+#, fuzzy
+msgid "What the entries actually change"
+msgstr "測試實際執行的內容"
+
+msgid "What the feed holds, per package and architecture."
+msgstr ""
+
 msgid "What the initramfs carries"
 msgstr "initramfs 所攜帶的內容"
 
+#, fuzzy
+msgid "What the Install button does"
+msgstr "每次執行執行的操作"
+
 msgid "What the lockfile pins"
 msgstr "鎖定檔所固定的內容"
+
+#, fuzzy
+msgid "What the repository holds"
+msgstr "Pages 儲存庫會提供 "
 
 msgid "What the test suite checks"
 msgstr "測試套件檢查的內容"
@@ -13440,6 +16679,15 @@ msgid ""
 msgstr ""
 "UFLinux 工作階段的組成，包括 Pila、uflinux-desktop 殼層、工作階段服務與隨附應"
 "用程式。"
+
+#, fuzzy
+msgid "What to do"
+msgstr "它的功能"
+
+msgid ""
+"What to do when something on a UFLinux desktop does not behave — by symptom, "
+"with the commands that answer the question."
+msgstr ""
 
 msgid "What to expect on unusual hardware"
 msgstr "在特殊硬體上的預期表現"
@@ -13489,8 +16737,21 @@ msgstr ""
 msgid "When installation finishes, choose "
 msgstr "安裝完成後，可選擇 "
 
+msgid ""
+"When several sources offer one application, Store shows one page for it and "
+"lists\n"
+"the copies under "
+msgstr ""
+
 msgid "When something fails"
 msgstr "當出現問題時"
+
+#, fuzzy
+msgid "When the desktop will not start"
+msgstr "如果桌面沒有出現"
+
+msgid "When the machine feels slow"
+msgstr ""
 
 msgid "When to use a PC image instead of the ISO"
 msgstr "何時使用 PC 映像而非 ISO"
@@ -13504,17 +16765,32 @@ msgstr "位置"
 msgid "Where configuration lives"
 msgstr "配置存放的位置"
 
+msgid "Where do my desktop settings live, and how do I start over?"
+msgstr ""
+
 msgid "Where each asset comes from"
 msgstr "各資產的來源"
 
 msgid "Where is "
 msgstr "在哪裡 "
 
+#, fuzzy
+msgid "Where it runs"
+msgstr "在哪裡 "
+
 msgid "Where the files are"
+msgstr "檔案存放的位置"
+
+#, fuzzy
+msgid "Where the files go"
 msgstr "檔案存放的位置"
 
 msgid "Where the kernel comes from"
 msgstr "核心的來源"
+
+#, fuzzy
+msgid "Where things take space"
+msgstr "「設定」工作區"
 
 msgid "Where to file things"
 msgstr "提交問題的渠道"
@@ -13533,9 +16809,18 @@ msgid ""
 msgstr "UFLinux 在哪裡顯示通知、如何稍後閱讀它們，以及如何清除它們。"
 
 msgid ""
+"Where UFLinux software comes from: the signed repository, its signing key, "
+"what the server keeps, and how apk reads it."
+msgstr ""
+
+msgid ""
 "Where UFLinux's icons, wallpapers and logo come from, and what licences "
 "apply."
 msgstr "UFLinux 的圖示、桌布和徽標的來源，以及適用的許可證。"
+
+#, fuzzy
+msgid "Where your own settings are"
+msgstr "您自己的設定位於 "
 
 msgid "Which artifact to trust most"
 msgstr "最信任哪個構件"
@@ -13547,6 +16832,9 @@ msgid ""
 "Which CPU architectures UFLinux builds ISOs for, and how much of that is "
 "actually boot-tested."
 msgstr "UFLinux 為哪些 CPU 架構建置 ISO，以及其中有多少實際上經過了啟動測試。"
+
+msgid "Which graphics path the compositor is using."
+msgstr ""
 
 msgid "Which layout"
 msgstr "使用哪種佈局"
@@ -13578,6 +16866,12 @@ msgid ""
 msgstr ""
 "UFLinux ISO 為何使用 Zstandard 壓縮 initramfs 和 modloop，以及對映像大小的影"
 "響。"
+
+msgid "Why you may not see the menu"
+msgstr ""
+
+msgid "Wi-Fi is blocked."
+msgstr ""
 
 msgid "Window"
 msgstr "視窗"
@@ -13625,6 +16919,9 @@ msgstr ""
 msgid "Workarounds for CPU vulnerabilities."
 msgstr "CPU 漏洞的解決方法。"
 
+msgid "Write a hardware report without running any benchmark."
+msgstr ""
+
 msgid "Write the "
 msgstr "寫入 "
 
@@ -13632,6 +16929,10 @@ msgid "Write the ISO to a USB stick with GNOME Disks, "
 msgstr "使用 GNOME 磁碟 將 ISO 寫入 USB 隨身碟， "
 
 msgid "Writing an image"
+msgstr "寫入映像"
+
+#, fuzzy
+msgid "Writing an image to a stick"
 msgstr "寫入映像"
 
 msgid "Writing it"
@@ -13655,6 +16956,9 @@ msgstr "XFS"
 msgid "XFS on thin LVM"
 msgstr "XFS 於薄 LVM"
 
+msgid "Yes — "
+msgstr ""
+
 msgid ""
 "Yes — put a file in the right place and it replaces the packaged default "
 "rather than\n"
@@ -13665,6 +16969,12 @@ msgstr ""
 
 msgid "Yes. The "
 msgstr "是的。 "
+
+#, fuzzy
+msgid "Yes. The Store hides libraries and system tools from browsing, so "
+msgstr ""
+"預設情況下，應用商店會在應用瀏覽中隱藏系統工具、\n"
+"庫和其他元件。選擇 "
 
 msgid "You can change these preferences later in "
 msgstr "您可以稍後在  中變更這些偏好設定 "
@@ -13689,6 +16999,14 @@ msgstr "這一切都可以在 "
 
 msgid "You can finish setup without a network connection."
 msgstr "您可以在沒有網路連線的情況下完成設定。"
+
+msgid "You can type the same words yourself. Highlight an entry, press "
+msgstr ""
+
+msgid ""
+"You edited that file and the update would have overwritten it. Compare the "
+"two and keep one. See "
+msgstr ""
 
 msgid ""
 "you want a re-flashable golden image: a known-good disk state you can put "
@@ -13729,8 +17047,33 @@ msgstr "您的選擇"
 msgid "Your installed system is unaffected"
 msgstr "您已安裝的系統不受影響"
 
+#, fuzzy
+msgid "Your own compositor settings, if you added any."
+msgstr "您自己的設定位於 "
+
+#, fuzzy
+msgid "Your own files live in "
+msgstr "您自己的設定位於 "
+
+msgid "Your own files, ready to open"
+msgstr ""
+
 msgid "Your own settings live under "
 msgstr "您自己的設定位於 "
+
+#, fuzzy
+msgid "Your password"
+msgstr " 密碼："
+
+msgid "Your password, for that one tab."
+msgstr ""
+
+msgid "Your password, from the panel that changes it."
+msgstr ""
+
+#, fuzzy
+msgid "Your password."
+msgstr " 密碼："
 
 msgid ""
 "your preferences, including the source order and per-application choices"
@@ -13765,6 +17108,23 @@ msgstr "zswap"
 
 msgid "zswap "
 msgstr "zswap "
+
+#~ msgid ""
+#~ " — a single-window compositor used only for the\n"
+#~ "login screen, not for the desktop. Signing in runs "
+#~ msgstr " — 一個僅用於登入畫面、不適用於桌面的單視窗合成器。登入後會執行 "
+
+#~ msgid " option. Pila uses the "
+#~ msgstr " 選項中讀取。Pila 使用 "
+
+#~ msgid "Greeter"
+#~ msgstr "登入介面"
+
+#~ msgid "ReGreet (one)"
+#~ msgstr "ReGreet（一個）"
+
+#~ msgid "ReGreet with the adw-gtk3 dark theme"
+#~ msgstr "採用 adw-gtk3 深色主題的 ReGreet"
 
 #~ msgid ""
 #~ "\n"
@@ -13977,9 +17337,6 @@ msgstr "zswap "
 #~ msgid " DNS record (a "
 #~ msgstr " DNS 記錄（ "
 
-#~ msgid " elsewhere — "
-#~ msgstr " 在其他位置—— "
-
 #~ msgid " environment to allow deployment from version tags such as "
 #~ msgstr " 環境，以允許從版本標籤（例如 "
 
@@ -14031,9 +17388,6 @@ msgstr "zswap "
 
 #~ msgid " for what else changes when you take over a fork."
 #~ msgstr " 用於說明當你接管一個分支時還有什麼會改變。"
-
-#~ msgid " from "
-#~ msgstr " 來自 "
 
 #~ msgid ""
 #~ " from a plain public-key PEM, so an X.509 certificate is not accepted\n"
@@ -14202,9 +17556,6 @@ msgstr "zswap "
 #~ "Pages 套件庫中獲取其歷史記錄。\n"
 #~ "上游套件和 ISO 不會託管在 Pages 上。"
 
-#~ msgid " on "
-#~ msgstr " 在 "
-
 #~ msgid ""
 #~ " on every architecture. Only x86_64 and aarch64 install a UFLinux kernel\n"
 #~ "flavour; ppc64le and riscv64 install Alpine's "
@@ -14271,9 +17622,6 @@ msgstr "zswap "
 #~ "固定或取消固定按鈕，以及關閉所有視窗。\n"
 #~ "可以透過將一個固定按鈕拖放到另一個上來重新排列固定按鈕；\n"
 #~ "新順序會寫回同一檔案，如果檔案不可讀，則回退到預設值，而不是阻止面板。"
-
-#~ msgid " record pointing at the repository's\n"
-#~ msgstr " 指向該倉庫的記錄\n"
 
 #~ msgid " release secrets."
 #~ msgstr " 發布機密。"
@@ -14528,9 +17876,6 @@ msgstr "zswap "
 #~ msgid ", from the apps repository)"
 #~ msgstr "，來自應用程式套件庫）"
 
-#~ msgid ", label "
-#~ msgstr "，標籤 "
-
 #~ msgid ", overriding the workspace's\n"
 #~ msgstr "，覆蓋工作區的\n"
 
@@ -14728,9 +18073,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ "版本標籤會建置發布套件集，並僅向受信任的簽章、\n"
 #~ "組裝和發布任務暴露金鑰。"
-
-#~ msgid "Add the "
-#~ msgstr "新增 "
 
 #~ msgid ""
 #~ "An installed UFLinux system is an Alpine system. Updates are ordinary "
@@ -15127,9 +18469,6 @@ msgstr "zswap "
 #~ msgid "separate"
 #~ msgstr "分開"
 
-#~ msgid "Settings → Pages"
-#~ msgstr "設定 → 頁面"
-
 #~ msgid "Settings → Secrets and variables → Actions"
 #~ msgstr "設定 → 金鑰和變數 → 操作"
 
@@ -15163,14 +18502,6 @@ msgstr "zswap "
 #~ msgid "The distribution repository uses a custom Pages domain:"
 #~ msgstr "發行版倉庫使用自定義的 Pages 域名："
 
-#~ msgid ""
-#~ "the full stable update repository list — the signed UFLinux repository, "
-#~ "the matching\n"
-#~ "Alpine "
-#~ msgstr ""
-#~ "完整的穩定更新軟體來源列表——已簽章的 UFLinux 軟體來源，匹配的\n"
-#~ "Alpine "
-
 #~ msgid "The kernel repository is signed with its "
 #~ msgstr "核心倉庫使用其 "
 
@@ -15196,9 +18527,6 @@ msgstr "zswap "
 #~ msgid ""
 #~ "the package project URL, which should point at your actual repository."
 #~ msgstr "套件專案 URL，應指向您的實際套件庫。"
-
-#~ msgid "The Pages repository provides "
-#~ msgstr "Pages 儲存庫會提供 "
 
 #~ msgid "The repository keeps the current generation and "
 #~ msgstr "套件庫保留當前代和 "
@@ -15285,9 +18613,6 @@ msgstr "zswap "
 #~ "Verifies incoming development signatures, replaces only the APK v2 "
 #~ "signature stream, signs indexes, and verifies the results."
 #~ msgstr "驗證傳入的開發簽章，僅取代 APK v2 簽章串流，簽署索引，並驗證結果。"
-
-#~ msgid "What each run does"
-#~ msgstr "每次執行執行的操作"
 
 #~ msgid "What they are"
 #~ msgstr "它們是什麼"
@@ -15391,9 +18716,6 @@ msgstr "zswap "
 #~ msgid " on the welcome page."
 #~ msgstr " 在歡迎頁面上。"
 
-#~ msgid " root at "
-#~ msgstr " 根檔案系統掛載於 "
-
 #~ msgid ""
 #~ " to\n"
 #~ "request another check."
@@ -15468,9 +18790,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ "。\n"
 #~ "選擇 "
-
-#~ msgid ". Leave space for the installed files and package cache."
-#~ msgstr "。請為已安裝的檔案和套件快取預留空間。"
 
 #~ msgid ""
 #~ ". Live images unpack into a tmpfs root whose default capacity is 75% of "
@@ -15553,9 +18872,6 @@ msgstr "zswap "
 #~ msgid ""
 #~ "Right-click a folder for actions such as opening it in a new tab or pane."
 #~ msgstr "右鍵單擊資料夾，可執行在新標籤頁或窗格中開啟等操作。"
-
-#~ msgid "Scan for networks"
-#~ msgstr "掃描網路"
 
 #~ msgid "Search key"
 #~ msgstr "搜尋鍵"

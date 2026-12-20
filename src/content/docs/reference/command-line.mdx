@@ -1,0 +1,147 @@
+---
+title: Command line reference
+description: The commands UFLinux adds to a standard Alpine system, what each one takes, and where your own settings are stored.
+---
+
+A UFLinux terminal has the ordinary Alpine and POSIX tools in it, plus one group
+of programs that carry the `uflinux-` prefix. Those are the ones this page lists:
+they are the command-line face of things you can also do in
+[Settings](../desktop/settings.md), [Store](../desktop/software.md) or
+[Files](../desktop/files.md), and they are what a script or a keyboard shortcut
+uses.
+
+For packages, see [Packages and repositories](./packages.md); for the network,
+`connmanctl` is described in [Using the terminal](../desktop/terminal.md).
+
+## Controlling the desktop
+
+`uflinux-settingsctl` talks to the running session. It changes the same settings
+the panels do, and it prints what it did.
+
+```text
+uflinux-settingsctl status | renderer
+                        | volume DELTA | brightness DELTA | mute | mic-mute
+                        | power-profile power-saver|balanced|performance
+                        | mitigations status|on|off
+                        | boot-menu status|show|hide
+                        | network on|off | wifi on|off | scan
+                        | bluetooth status|on|off|scan|stop|pair|connect|disconnect|forget|refresh|set
+                        | vpn start
+                        | request | system-request < request.json
+```
+
+| Command | What it does |
+| --- | --- |
+| `status` | Everything the session knows about itself, as text. |
+| `renderer` | Which graphics path the compositor is using. |
+| `volume 5`, `brightness -5` | Steps of five, in either direction. |
+| `mute`, `mic-mute` | Toggle the output and the input. |
+| `power-profile balanced` | Switch the power profile without opening a panel. |
+| `mitigations on` | Turn the CPU vulnerability workarounds back on from the next boot. |
+| `boot-menu show` | Show the GRUB menu again. See [Booting and recovery](./boot-and-recovery.md). |
+| `network off`, `wifi on` | Radios and the whole stack. |
+| `scan` | Ask for a fresh list of networks. |
+| `bluetooth status` | Radio state and paired devices. The other verbs drive pairing. |
+| `request` | Read one JSON request on standard input and run it. |
+
+The volume, brightness and mute verbs are what the keyboard's media keys run, so
+a binding you add yourself can use exactly the same command. A script that needs
+a password-free action passes JSON on standard input; the password is never an
+argument, so it cannot appear in a process list.
+
+`uflinux-settings` opens the Settings window, and is useful from a launcher:
+
+```sh
+uflinux-settings --page displays        # one page
+uflinux-settings --panel network        # one quick panel
+uflinux-settings --quick-settings       # the whole quick-settings view
+```
+
+The page names are `network`, `bluetooth`, `displays`, `audio`, `power`,
+`performance`, `default-apps`, `datetime`, `language`, `users`, `appearance`,
+`desktop`, `tiling`, `screen-capture`, `remote-desktop`, `printing`, `nvidia` and
+`about`. The four panels are `network`, `bluetooth`, `sound` and `power`.
+
+`uflinux-lock` locks the screen. Inside a remote session it tells you the screen
+is not locked instead of locking you out, because that session ends when you log
+out of it.
+
+## Capturing the screen
+
+```sh
+uflinux-screencapture --screenshot --target area --delay 3
+uflinux-screencapture --record --target screen
+uflinux-screencapture --stop
+```
+
+`--target` takes `screen`, `window` or `area`, `--delay` accepts up to thirty
+seconds, and `--silent` takes the shot without the flash or the sound. **Print
+Screen** runs the first form with the chooser; **Shift+Print Screen** starts a
+recording. See [Screen capture](../desktop/screen-capture.md).
+
+## Installing
+
+`uflinux-install` is the installer without the window — the same engine the
+graphical installer drives, and the one to use for a machine you will not sit at.
+
+```sh
+uflinux-install --help                 # the current list of options
+uflinux-install --dry-run ...          # say what would happen, change nothing
+uflinux-install --software-status      # which suites are available and their size
+```
+
+It takes the target disk, the account to create, a hostname and any number of
+optional suites, and it refuses to touch a disk you have not named.
+[Installation](../installing.md) documents the graphical path and what the
+installer writes.
+
+## Files, Store and reports
+
+| Command | What it does |
+| --- | --- |
+| `uflinux-files ~/Downloads` | Open a folder in Files, or a new tab in a running window. |
+| `uflinux-files --new-window` | Force a second window. |
+| `uflinux-files --sweep-mounts` | Clean up network shares left behind by a dead connection. |
+| `uflinux-software appstream://org.gimp.GIMP` | Open one application's page. |
+| `uflinux-software --install org.gimp.GIMP` | Open that page and press its install button. |
+| `uflinux-software archive.tar.zst` | Review a downloaded package or bundle. |
+| `hardinfo2 -r -s -f html > system.html` | Write a hardware report without running any benchmark. |
+
+`hardinfo2 -r` on its own *does* run the benchmarks first; `-s` is what skips
+them. See [System Information](../desktop/system-information.md).
+
+## Where your own settings are
+
+Everything a user changes is in the home folder, and removing the file resets that
+one thing to its default.
+
+| File | What it holds |
+| --- | --- |
+| `~/.config/uflinux/appearance.json` | Wallpaper, theme choice, sign-in picture. |
+| `~/.config/uflinux/taskbar.json` | Pinned applications and the panel's position. |
+| `~/.config/uflinux/idle.json` | Screen blanking and suspend timers. |
+| `~/.config/uflinux/displays.json` | Layout, rotation and scale of each display. |
+| `~/.config/uflinux/screen-capture.json` | Capture folder, format and recording settings. |
+| `~/.config/uflinux/localization.json` | Display language and regional formats. |
+| `~/.config/uflinux/software/preferences.json` | Store sources, refresh interval, install scope. |
+| `~/.config/pila/config.toml` | Your own compositor settings, if you added any. |
+| `~/.config/pila/uflinux-tiling.toml` | The window layouts you saved. |
+
+The files that begin `uflinux-` inside `~/.config/pila` are written by the
+session from your Settings. Edit `config.toml` if you want to set something the
+panels do not offer: the session adds its own layers *below* your file, so your
+wording always wins.
+
+System-wide defaults live under `/etc`: `/etc/uflinux` for machine policy,
+`/etc/xdg/pila/uflinux.toml` for the compositor defaults and
+`/etc/xdg/gtk-4.0/settings.ini` for the theme. Copy a file to your own
+configuration rather than editing the packaged one, or the next update will leave
+it behind as an `.apk-new`.
+
+## Two things worth knowing about the session
+
+`echo "$UFLINUX_RENDERER"` prints the graphics path the compositor settled on. It
+is the first line to include in a graphics bug report.
+
+`uflinux-desktop --start-menu` opens the Start menu from a script, which is how a
+keybinding outside the compositor can reach it.

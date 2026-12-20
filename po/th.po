@@ -37,6 +37,13 @@ msgstr ""
 
 msgid ""
 "\n"
+"and asks for your password, because changing what a machine installs from is "
+"a\n"
+"system change."
+msgstr ""
+
+msgid ""
+"\n"
 "and is a setting in "
 msgstr ""
 "\n"
@@ -79,6 +86,13 @@ msgid ""
 msgstr ""
 "\n"
 "ปุ่มต่าง ๆ ให้คุณหยุดตัวจัดคิวชั่วคราวโดยไม่เปลี่ยนค่าตั้งตอนบูต"
+
+msgid ""
+"\n"
+"by the project, built from source for four architectures and published to "
+"the same\n"
+"signed repository as the system itself, or it is "
+msgstr ""
 
 msgid ""
 "\n"
@@ -185,6 +199,16 @@ msgstr ""
 "\n"
 "ในเมนูสามจุด หรือเปิดจากไฟล์ แอปเคพีที่ลายเซ็นไม่สามารถ\n"
 "ตรวจสอบได้ จำเป็นต้องได้รับการยืนยันแยกต่างหากและการอนุญาตจากผู้ดูแลระบบใหม่"
+
+msgid ""
+"\n"
+"installs anything in the enabled repositories, including Alpine's, and\n"
+msgstr ""
+
+msgid ""
+"\n"
+"installs them, verifies the key digest above and "
+msgstr ""
 
 msgid ""
 "\n"
@@ -316,6 +340,12 @@ msgstr ""
 "\n"
 "สนับสนุน"
 
+#, fuzzy
+msgid ""
+"\n"
+"tab, choose "
+msgstr ", เลือก "
+
 msgid ""
 "\n"
 "the image writes "
@@ -444,6 +474,11 @@ msgstr ""
 "ไว้ในเฮิร์สเดสก์ท็อป"
 
 msgid ""
+"\n"
+"will tell you when an update is available for a device that supports it."
+msgstr ""
+
+msgid ""
 " — a compressed cache in front of a compressed device would compress\n"
 "the same page twice. Above 4 GiB, the service can add disk swap at priority "
 "10 in the background.\n"
@@ -459,18 +494,16 @@ msgstr ""
 msgid " — a running list you can sort by any column."
 msgstr " — รายการที่กำลังรัน ซึ่งคุณจัดเรียงตามคอลัมน์ใดก็ได้"
 
-msgid ""
-" — a single-window compositor used only for the\n"
-"login screen, not for the desktop. Signing in runs "
-msgstr ""
-" — คอมโพไซเตอร์หน้าต่างเดียวที่ใช้เฉพาะสำหรับหน้าจอ\n"
-"ล็อกอิน ไม่ใช้สำหรับเดสก์ท็อป การล็อกอินทำงาน "
-
 msgid " — Alpine's collection minus the Snapdragon-only\n"
 msgstr " — คอลเลกชันของ Alpine โดยไม่รวมแต่ Snapdragon\n"
 
 msgid " — and Alpine's "
 msgstr " — และของ Alpine "
+
+msgid ""
+" — and three kinds of content, recorded per package so a catalog can\n"
+"filter on them:"
+msgstr ""
 
 msgid ""
 " — apply exact advertised refresh modes, scaling, rotation and arrangement; "
@@ -533,6 +566,13 @@ msgstr ""
 "ที่มีอยู่เดิมจะยังคงทำงานได้ปกติ หากคุณ\n"
 "มักแฟลช U-Boot แยกต่างหาก ขั้นตอนดังกล่าวจะไม่เปลี่ยนแปลง"
 
+msgid ""
+" — empty it from Files, because deleted\n"
+"files still occupy the disk until you do — then remove applications you no "
+"longer\n"
+"use in "
+msgstr ""
+
 msgid " — how much is in use, cached, and swapped, including the "
 msgstr " — ว่าใช้ไปเท่าใด แคชไว้เท่าใด สว็อปไปเท่าใด รวมถึง "
 
@@ -580,6 +620,11 @@ msgstr ""
 "บนเครื่องที่รันเฉพาะโปรแกรมของคุณเอง "
 "การเปิดใช้มาตรการเหล่านี้ต่างหากคือสิ่งที่เซิร์ฟเวอร์ล็อกอินแบบร่วมกัน "
 "หรือเครื่องที่เปิดเว็บไซต์ที่ไม่น่าเชื่อถือโดยตรงต้องการแทน"
+
+msgid ""
+" — or a comma-separated list of PCI\n"
+"addresses — on the kernel command line or in a file under "
+msgstr ""
 
 msgid ""
 " — or it will not appear in the\n"
@@ -677,6 +722,16 @@ msgid ""
 "locked. The login screen uses the keyboard layout you chose during "
 msgstr " — บัญชี root เองยังคงล็อกอยู่ หน้าจอเข้าสู่ระบบใช้ผังคีย์บอร์ดที่คุณเลือกตอน "
 
+msgid ""
+" — the source order, the choices you\n"
+"made per application, how often to refresh (hourly by default), whether to "
+"treat the\n"
+"connection as metered, which then hides screenshots and asks before a large\n"
+"download, and the size above which a download is confirmed. That file is "
+"where those\n"
+"are changed."
+msgstr ""
+
 msgid " — traffic per interface."
 msgstr " — ทราฟิกรายอินเทอร์เฟซ"
 
@@ -711,17 +766,64 @@ msgstr ""
 " (4 GiB เป็นค่าเริ่มต้น) บริการจะตั้งค่า zram เท่านั้น ที่ลำดับความสำคัญ 100,\n"
 " และปล่อย zswap "
 
+#, fuzzy
+msgid " (Amberol)"
+msgstr "Amberol"
+
+#, fuzzy
+msgid " (Celluloid)"
+msgstr "Celluloid"
+
 msgid " (default "
 msgstr " (ค่าเริ่มต้น "
 
 msgid " (eleven)"
 msgstr " (สิบเอ็ด)"
 
+#, fuzzy
+msgid " (File Roller)"
+msgstr "File Roller"
+
+msgid " (Firefox ESR)"
+msgstr ""
+
+#, fuzzy
+msgid " (Fragments)"
+msgstr "Fragments"
+
+#, fuzzy
+msgid " (GNOME Text Editor)"
+msgstr "โปรแกรมแก้ไขข้อความ GNOME"
+
 msgid " (HardInfo2),\n"
 msgstr " (HardInfo2),\n"
 
+#, fuzzy
+msgid " (htop)"
+msgstr "htop"
+
+#, fuzzy
+msgid " (Hylki)"
+msgstr "Hylki"
+
+#, fuzzy
+msgid " (Loupe)"
+msgstr "Loupe"
+
+#, fuzzy
+msgid " (Mission Center)"
+msgstr "Mission Center"
+
 msgid " (or "
 msgstr " (หรือ "
+
+#, fuzzy
+msgid " (Papers)"
+msgstr "เอกสาร GNOME"
+
+#, fuzzy
+msgid " (Ptyxis)"
+msgstr "Ptyxis"
 
 msgid " (RDP) ships in the image too, but "
 msgstr " (RDP) อยู่ในภาพด้วย แต่ "
@@ -729,8 +831,20 @@ msgstr " (RDP) อยู่ในภาพด้วย แต่ "
 msgid " (released)"
 msgstr " (ปล่อยแล้ว)"
 
+#, fuzzy
+msgid " (Snapshot)"
+msgstr "กล้อง (GNOME Snapshot)"
+
 msgid " (the application is\n"
 msgstr " (แอปคือ\n"
+
+#, fuzzy
+msgid " (UFLinux Files)"
+msgstr "UFLinux ไฟล์"
+
+#, fuzzy
+msgid " (UFLinux Software)"
+msgstr "UFLinux ซอฟต์แวร์"
 
 msgid " (verbose logging, splash off) and "
 msgstr " (การบันทึกข้อมูลแบบละเอียด, สแปรชอฟฟ์) และ "
@@ -758,6 +872,11 @@ msgid " 989,176 B, "
 msgstr " 989,176 บี, "
 
 msgid ""
+" A new installation starts with Bluetooth\n"
+"switched off, so a machine in a café is not discoverable until you open\n"
+msgstr ""
+
+msgid ""
 " a release\n"
 "approval. The collector does not measure interactive frame latency, widget "
 "or D-Bus subscription\n"
@@ -770,6 +889,11 @@ msgstr ""
 
 msgid " accepts "
 msgstr " ยอมรับ "
+
+msgid ""
+" accepts up to thirty\n"
+"seconds, and "
+msgstr ""
 
 msgid " account can run "
 msgstr " บัญชีสามารถทำงานได้ "
@@ -816,6 +940,12 @@ msgstr " หลังจากแก้ไขสาเหตุแล้ว"
 msgid " after restoring the UFLinux Files search service."
 msgstr " หลังจากปรับปรุงบริการค้นหาแฟ้มของ UFLinux กลับมาเป็นปกติแล้ว"
 
+msgid " again can finish an interrupted one.\n"
+msgstr ""
+
+msgid " again. The package manager picks up where it stopped."
+msgstr ""
+
 msgid ""
 " against a\n"
 "fake "
@@ -848,6 +978,10 @@ msgstr ""
 msgid " also open Start. Use "
 msgstr " เปิดตัวเริ่มด้วย "
 
+#, fuzzy
+msgid " also opens "
+msgstr " เปิดตัวเริ่มด้วย "
+
 msgid ""
 " also starts or stops the listeners — that is\n"
 "what the Settings switch promises — while any other field is adopted without "
@@ -864,6 +998,12 @@ msgid ""
 msgstr ""
 " ต้องมีสิทธิ์ root เสมอ เพราะพวกมันจะเคลื่อนที่ทั้งสองครึ่งของ\n"
 "สวิตช์หลัก — รันเลเวลเริ่มต้นและ "
+
+msgid ""
+" always shows the current user,\n"
+"the desktop background and a password field. Network status is read-only "
+"while locked."
+msgstr ""
 
 msgid ""
 " An installed machine draws no menu at all: the firmware's own picture\n"
@@ -930,6 +1070,10 @@ msgstr ""
 msgid " and a fresh "
 msgstr " และสดใหม่ "
 
+#, fuzzy
+msgid " and a short video in "
+msgstr " และถูกคอมไพล์เป็น "
+
 msgid ""
 " and accepts\n"
 "power-key press events only, with a bounded, debounced root hook. The hook "
@@ -975,6 +1119,9 @@ msgstr ""
 "ซึ่งคุณต้องการลบ แพ็กเกจและ Flatpak สำหรับแอปเดียวกันอาจถูกระบุ\n"
 "แยกกัน"
 
+msgid " and confirm."
+msgstr ""
+
 msgid ""
 " and drag a window to another\n"
 "desktop. The optional hot corner starts off and can be set to any corner "
@@ -986,6 +1133,9 @@ msgstr ""
 
 msgid " and enables MTU probing, and it deliberately does\n"
 msgstr " และเปิดใช้งานการสำรวจ MTU โดยตั้งใจทำ\n"
+
+msgid " and enter your current password to set a new one."
+msgstr ""
 
 msgid " and find the result in\n"
 msgstr " และหาผลลัพธ์ใน\n"
@@ -1007,6 +1157,10 @@ msgstr ""
 " และการทดสอบ hostapd สำหรับ WPA2 Personal, WPA3 SAE, เครือข่ายซ่อน, PEAP/"
 "MSCHAPv2, TTLS/PAP และ EAP-TLS พร้อม DHCP, การเชื่อมต่อใหม่และการลืมเครือข่าย "
 "บวกกับการกู้คืนเส้นทาง การคงเส้นทางที่ไม่เกี่ยวข้องไว้ และการปฏิเสธกรณีโดเมนเซิร์ฟเวอร์ไม่ตรงกัน"
+
+#, fuzzy
+msgid " and in its\n"
+msgstr " และ "
 
 msgid ""
 " and is published beside the\n"
@@ -1033,6 +1187,13 @@ msgid " and keep the computer powered on. If a download fails, choose\n"
 msgstr " และให้คอมพิวเตอร์เปิดเครื่องอยู่ หากการดาวน์โหลดล้มเหลว ให้เลือก\n"
 
 msgid ""
+" and look at which of CPU, memory, disk or network is\n"
+"actually busy before changing anything. A machine that swaps constantly "
+"usually\n"
+"wants a different "
+msgstr ""
+
+msgid ""
 " and never receive release\n"
 "keys."
 msgstr ""
@@ -1056,6 +1217,15 @@ msgid ""
 msgstr ""
 " และไม่มีสคริปต์นโยบายของผู้ใช้ การเริ่มต้น OpenRC\n"
 "ของ TLP และฮุก udev จะนำนโยบายที่เลือกไว้ไปใช้"
+
+msgid ""
+" and nowhere else, and each architecture must carry\n"
+"exactly the kernel set that belongs to it. A release that fails that check "
+"is not\n"
+"published, which is why a half-updated mirror is not a state a machine "
+"normally\n"
+"sees."
+msgstr ""
 
 msgid ""
 " and pass both microcode images to the boot\n"
@@ -1092,6 +1262,24 @@ msgstr ""
 " และถูกส่งไปยังบรอกเกอร์ที่กำลังทำงาน ดังนั้นการนำไปใช้จึงไม่ทำให้เซสชันแบบไลฟ์หลุด "
 "การเปิดใช้งานบริการ การเริ่มบริการ และการตัดการเชื่อมต่อเซสชันจะดำเนินการผ่าน "
 
+#, fuzzy
+msgid " and read "
+msgstr " และ "
+
+msgid ""
+" and reboot: OpenRC then\n"
+"starts services in order and stops at the one that fails, instead of hiding "
+"it\n"
+"behind three others. Put the line back when you are done."
+msgstr ""
+
+msgid " and reboot."
+msgstr ""
+
+#, fuzzy
+msgid " and regenerates the initramfs."
+msgstr ", และสร้างโปรไฟล์ BOLT ขึ้นใหม่"
+
 msgid ""
 " and remove the installation\n"
 "media before handing over the computer. The mounted-target CLI accepts "
@@ -1105,6 +1293,10 @@ msgid ""
 msgstr ""
 " และถอดสื่อการติดตั้งออก ผู้ใช้\n"
 "คนถัดไปที่เปิดคอมพิวเตอร์จะสร้างบัญชีผู้ดูแลระบบ"
+
+msgid ""
+" and save to return to Dark Ivy. Unlock still uses the desktop background."
+msgstr ""
 
 msgid ""
 " and search for your language. The wizard changes\n"
@@ -1138,17 +1330,38 @@ msgstr ""
 " และโหนดอุปกรณ์ที่เลือก แต่ไม่ใช่ sysfs ของโฮสต์ — มันเป็นสภาพแวดล้อมการบิลด์ ไม่ใช่\n"
 "ขอบเขตความปลอดภัยสำหรับแหล่งที่มาที่เ"
 
-msgid " and sign in to a UFLinux account in ReGreet."
+msgid ""
+" and shows its\n"
+"path. To permanently delete their files, turn on "
+msgstr ""
+
+#, fuzzy
+msgid " and sign in to a UFLinux account."
 msgstr " และเข้าสู่ระบบบัญชี UFLinux ใน ReGreet"
+
+msgid ""
+" and sign in with your own\n"
+"account. Everything still works from there: the disk, the network, the\n"
+"package manager."
+msgstr ""
 
 msgid " and the board's "
 msgstr " และของบอร์ด "
+
+msgid ""
+" and the compressed memory that sits in front of it\n"
+"belong to the system, not to you. Both are described in\n"
+msgstr ""
 
 msgid " and the profile writes them into the initramfs."
 msgstr " และโปรไฟล์เขียนสิ่งเหล่านั้นลงใน initramfs"
 
 msgid " and the project’s\n"
 msgstr " และของโครงการ\n"
+
+#, fuzzy
+msgid " and then "
+msgstr " บน "
 
 msgid ""
 " and then rerun the command without that flag.\n"
@@ -1169,6 +1382,9 @@ msgstr ""
 
 msgid " and turn on "
 msgstr " แล้วเปิดใช้ "
+
+msgid " and turn the boot menu on, or run:"
+msgstr ""
 
 msgid " and upgrade transactions retain\n"
 msgstr " และธุรกรรมการอัปเกรดยังคง\n"
@@ -1192,6 +1408,11 @@ msgstr ""
 
 msgid " and, on x86_64,\n"
 msgstr " และ บน x86_64,\n"
+
+msgid ""
+" appear in Start, in taskbar search and in Files'\n"
+"Applications page exactly like packaged ones."
+msgstr ""
 
 msgid " appears beside Network."
 msgstr " ปรากฏข้าง Network"
@@ -1217,6 +1438,10 @@ msgstr ""
 msgid " are in the image, "
 msgstr " อยู่ในภาพ, "
 
+#, fuzzy
+msgid " are labelled "
+msgstr ", ป้าย "
+
 msgid ""
 " are on\n"
 "the same list, carried as Zstandard-compressed files. Without them the "
@@ -1225,6 +1450,42 @@ msgstr ""
 " อยู่ใน\n"
 "รายการเดียวกัน โดยถูกบรรจุในรูปแบบไฟล์ที่บีบอัดด้วย Zstandard หากไม่มีสิ่งเหล่านี้ "
 "เคอร์เนลสามารถรายงาน\n"
+
+msgid ""
+" are read as if they were written\n"
+"in the same file, which is how "
+msgstr ""
+
+#, fuzzy
+msgid ""
+" are the ones to\n"
+"include. See "
+msgstr ""
+" ในเมนูสามจุดเพื่อ\n"
+"รวมสิ่งเหล่านั้นไว้ใน "
+
+msgid ""
+" are written by the\n"
+"session from your Settings. Edit "
+msgstr ""
+
+msgid ""
+" as a\n"
+"backup host, and each file is named after the release it belongs to. A "
+"release\n"
+"that has been retired redirects to its GitHub tag page, where the notes "
+"explain\n"
+"what replaced it. See "
+msgstr ""
+
+msgid ""
+" as a\n"
+"Flatpak and simply offered alongside the packaged ones. Both routes end at "
+"the same\n"
+"Start menu entry. This page is about the first, harder route, and about the "
+"metadata\n"
+"both need."
+msgstr ""
 
 msgid " as a separate process."
 msgstr " เป็นกระบวนการแยกต่างหาก"
@@ -1243,6 +1504,11 @@ msgstr ""
 " และเมื่อแสดงในขนาดต้นฉบับ จะเป็น\n"
 
 msgid ""
+" as two logical volumes in one thin pool, so this is where you\n"
+"can see and grow them. See "
+msgstr ""
+
+msgid ""
 " ask a running broker to open or close its listeners and therefore work\n"
 "without root; with no broker answering they fall back to "
 msgstr ""
@@ -1251,6 +1517,9 @@ msgstr ""
 
 msgid " ask for confirmation first, with "
 msgstr " ขอยืนยันก่อน โดยเลือก "
+
+msgid " asks for the passphrase when it finds one. See\n"
+msgstr ""
 
 msgid ""
 " at\n"
@@ -1313,6 +1582,10 @@ msgstr ""
 " เนื่องจากไม่มีภาพ UFLinux ใดที่สร้างพาร์ทิชันแบบสวอป\n"
 " บริการจะสร้างไฟล์หนึ่งครั้ง และทำเครื่องหมาย "
 
+#, fuzzy
+msgid " becomes "
+msgstr " ชื่อ "
+
 msgid " before checking it."
 msgstr " ก่อนตรวจสอบ"
 
@@ -1370,6 +1643,11 @@ msgstr ""
 msgid " but disables "
 msgstr " แต่ปิดใช้งาน "
 
+msgid ""
+" button that updates packaged software.\n"
+"On the command line:"
+msgstr ""
+
 msgid " button."
 msgstr " ปุ่ม"
 
@@ -1409,11 +1687,24 @@ msgstr ""
 "และดูตัวอย่างเมื่อเอาเมาส์วางทับ นาฬิกาจะเปิดปฏิทินพร้อมศูนย์แจ้งเตือน ไอคอน StatusNotifier "
 "จากแอปพื้นหลังจะอยู่ด้านหลังเส้นเวียนลูกศรเดียว ทำให้ไม่สามารถผลักนาฬิกาออกจากแผงแคบได้"
 
+msgid ""
+" can enable or\n"
+"disable a source without editing yours."
+msgstr ""
+
+msgid ""
+" can store a partition as an encrypted device, protected by a\n"
+"passphrase. The drive then appears in Files as "
+msgstr ""
+
 msgid " can undo the most recent supported file operation."
 msgstr " สามารถยกเลิกการดำเนินการกับไฟล์ล่าสุดที่รองรับได้"
 
 msgid " cancels and "
 msgstr " ยกเลิกและ "
+
+msgid " cannot read an index."
+msgstr ""
 
 msgid ""
 " carefully before confirming. The\n"
@@ -1426,6 +1717,13 @@ msgstr ""
 
 msgid " certify wireless association."
 msgstr " รับรองการเชื่อมต่อไร้สาย"
+
+msgid ""
+" Check the clock. A clock that is far out makes\n"
+"every certificate look invalid, and a network that has just come up can be "
+"slow to\n"
+"reach a time server. "
+msgstr ""
 
 msgid ""
 " checks for\n"
@@ -1459,10 +1757,25 @@ msgid " clock synchronizer — no "
 msgstr " ตัวซิงโครไนซ์นาฬิกา — ไม่มี "
 
 msgid ""
+" Close it and open it again; a\n"
+"window's last size and position are remembered per application."
+msgstr ""
+
+msgid ""
 " closes the session and returns to the login screen, where you can sign in "
 "again or\n"
 "choose another account."
 msgstr " ปิดเซสชันแล้วกลับสู่หน้าจอเข้าสู่ระบบ ซึ่งคุณเข้าสู่ระบบอีกครั้งหรือเลือกบัญชีอื่นได้"
+
+msgid ""
+" collects the hardware inventory, kernel, driver and sensor\n"
+"readings into one file you can attach to a report: press "
+msgstr ""
+
+msgid ""
+" collects the same kind of detail as a\n"
+"file you can attach: "
+msgstr ""
 
 msgid ""
 " colour scheme, and the\n"
@@ -1504,6 +1817,11 @@ msgstr ""
 
 msgid " configuration. See\n"
 msgstr " การกำหนดค่า ดู\n"
+
+msgid ""
+" confirms — the\n"
+"elevator on a solid-state drive is whatever the kernel chose."
+msgstr ""
 
 msgid ""
 " connection the lock screen\n"
@@ -1553,11 +1871,34 @@ msgid " covering Pi 3, 4 and 5"
 msgstr " ครอบคลุม Pi 3, 4 และ 5"
 
 msgid ""
+" covers a machine that does not\n"
+"reach the desktop at all."
+msgstr ""
+
+msgid ""
 " covers all three installer entry points. You can\n"
 "also use a preinstalled "
 msgstr ""
 " ครอบคลุมจุดเข้าสู่ตัวติดตั้งทั้งสามจุด คุณ\n"
 "ยังสามารถใช้ "
+
+msgid ""
+" covers everything that is not a file: partitions, formats, health\n"
+"checks and whole-drive images. "
+msgstr ""
+
+msgid ""
+" covers the everyday half of the same\n"
+"subject — mounting a stick, ejecting a card and seeing how much room is left."
+msgstr ""
+
+msgid " covers the pipeline, and\n"
+msgstr ""
+
+msgid ""
+" covers what the server then\n"
+"serves."
+msgstr ""
 
 msgid ""
 " creates the standard folders at login\n"
@@ -1600,12 +1941,29 @@ msgid " device tree."
 msgstr " ต้นไม้อุปกรณ์"
 
 msgid ""
+" directory — so two flavours can be installed\n"
+"side by side and you can point the bootloader at either while keeping the "
+"entry that\n"
+"works."
+msgstr ""
+
+msgid ""
 " disables animations when the renderer is software\n"
 "or unknown. Choose "
 msgstr " ปิดการแสดงภาพเคลื่อนไหวเมื่อเครื่องมือแสดงผลเป็นซอฟต์แวร์หรือไม่รู้จัก "
 
 msgid " disables H.264 entirely. The frame rate is capped by "
 msgstr " ปิดใช้งาน H.264 โดยสมบูรณ์ อัตราเฟรมถูกจำกัดโดย "
+
+#, fuzzy
+msgid ""
+" documents the graphical path and what the\n"
+"installer writes."
+msgstr " ในตัวติดตั้งแบบกราฟิกหรือแบบข้อความ\n"
+
+#, fuzzy
+msgid " does the same thing from "
+msgstr " ทำแบบเดียวกัน:"
 
 msgid " does the same:"
 msgstr " ทำแบบเดียวกัน:"
@@ -1669,6 +2027,23 @@ msgid " encoder, which needs the optional\n"
 msgstr " เอนโคเดอร์ ซึ่งต้องการตัวเลือก\n"
 
 msgid ""
+" ending, and it is your decision whether to\n"
+"look at it:"
+msgstr ""
+
+msgid " entry"
+msgstr ""
+
+msgid ""
+" entry and an AppStream component are installed, with a licence and a\n"
+"homepage that match the recipe."
+msgstr ""
+
+#, fuzzy
+msgid " entry beside it"
+msgstr " ปรากฏข้าง Network"
+
+msgid ""
 " environment of all four projects. Compilation uses temporary keys. Back up "
 "the private key separately and keep it out of source control and off the "
 "nginx server."
@@ -1690,6 +2065,9 @@ msgstr ""
 " อีเวนต์ มีเมนูแบบถาดเปิดอยู่\n"
 "พร้อมกันเพียงหนึ่งเมนูเท่านั้น "
 "และฟลายเอาต์จะคงเปิดอยู่ตราบใดที่มีเมนูใดเมนูหนึ่งของฟลายเอาต์นั้นเปิดอยู่"
+
+msgid " explains the rest of that screen."
+msgstr ""
 
 msgid ""
 " extracts\n"
@@ -1721,8 +2099,19 @@ msgstr ""
 msgid " feature verifies native renderer takeover; and\n"
 msgstr " ฟีเจอร์ตรวจสอบการเข้าควบคุมของเรนเดอร์เนทีฟ และ\n"
 
+msgid " file and read what it says"
+msgstr ""
+
+msgid ""
+" file to a USB stick, which is\n"
+"how you make installation media."
+msgstr ""
+
 msgid " file:"
 msgstr " ไฟล์:"
+
+msgid " file. Leaving them alone is safe: the system keeps using your copy."
+msgstr ""
 
 msgid ""
 " files and matching GSettings schema defaults.\n"
@@ -1746,6 +2135,9 @@ msgstr ""
 " ไฟล์ที่มันคัดลอกเข้าไป ดังนั้นเฟิร์มแวร์ที่ไดรเวอร์ซึ่งถูกสร้างไว้ใน\n"
 "เคอร์เนลต้องการจึ "
 
+msgid " files: choosing "
+msgstr ""
+
 msgid ""
 " filters. Use Up and Down to\n"
 "select a result and see its details, then press Enter to open it. On narrow\n"
@@ -1764,6 +2156,17 @@ msgstr ""
 " ธง บน\n"
 "รันเนอร์ Ubuntu:"
 
+msgid ""
+" FlatPark publishes a\n"
+"short list of its applications rather than the full metadata Flathub does, "
+"so\n"
+"Store can show what an application is called and where it came from, but not "
+"a\n"
+"gallery. Opening the application's own homepage from its page usually "
+"answers the\n"
+"question."
+msgstr ""
+
 msgid " flavour"
 msgstr " รสชาติ"
 
@@ -1774,6 +2177,10 @@ msgid ""
 " flavour (the newest 7.4 release, release candidate included, plus the RV2 "
 "patch set)"
 msgstr " รูปแบบ (รุ่น 7.4 ล่าสุด รวมรุ่นทดลองเผยแพร่ พร้อมชุดแพตช์ของ RV2)"
+
+#, fuzzy
+msgid " flavour adds a "
+msgstr " รสชาติ"
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
@@ -1796,11 +2203,37 @@ msgid ""
 msgstr " ไอเมจเคอร์เนลของรสชาติและ initramfs จากพาธทั้งสองนั้น พร้อมกับ "
 
 msgid ""
+" folder holds blank documents — text, Markdown, web page, CSV\n"
+"table, JSON, shell script and the three OpenDocument formats — in your own "
+"language.\n"
+"That is what Files offers when you right-click an empty folder and choose a "
+"new\n"
+"document, so the first thing you create is already a file you can open."
+msgstr ""
+
+msgid ""
+" folder, which\n"
+"already holds a few sample tracks so the player has something to show. The\n"
+"samples are yours to delete."
+msgstr ""
+
+msgid ""
+" folders, and Files offers them in its sidebar from the\n"
+"first login. Three of them already hold something: a picture in "
+msgstr ""
+
+msgid ""
 " for\n"
 "live CPU, memory, or process activity, and\n"
 msgstr ""
 " สำหรับ\n"
 "กิจกรรมของ CPU หน่วยความจำ หรือโปรเซสแบบเรียลไทม์ และ\n"
+
+#, fuzzy
+msgid ""
+" for\n"
+"the file manager, "
+msgstr "โปรแกรมจัดการไฟล์"
 
 msgid ""
 " for\n"
@@ -1861,6 +2294,9 @@ msgstr " เพื่อความเข้ากันได้ของร�
 msgid " for images and archives"
 msgstr " เพื่อรูปภาพและคลังเก็บ"
 
+msgid " for machine policy,\n"
+msgstr ""
+
 msgid ""
 " for measured\n"
 "numbers."
@@ -1898,6 +2334,14 @@ msgstr " สำหรับ PowerPC หากเลือกรูปแบบ�
 msgid " for screenshots and "
 msgstr " สำหรับภาพหน้าจอและ "
 
+#, fuzzy
+msgid ""
+" for sign-in and locking, starting the UFLinux desktop\n"
+"directly with no session selector;"
+msgstr ""
+"ReGreet ในฐานะตัวต้อนรับ โดยใช้ธีมมืด adw-gtk3 เริ่มเดสก์ท็อป UFLinux\n"
+"โดยตรงโดยไม่มีตัวเลือกเซสชัน;"
+
 msgid ""
 " for SMB, NFS, SFTP, WebDAV\n"
 "or FTP. Manual SMB and NFS mounts ask for your local account password.\n"
@@ -1926,8 +2370,20 @@ msgstr ""
 " สำหรับ\n"
 "การแจกแจงเอง ดู "
 
+#, fuzzy
+msgid ""
+" for the animation\n"
+"itself."
+msgstr ""
+" สำหรับ\n"
+"การแจกแจงเอง ดู "
+
 msgid " for the architecture — "
 msgstr " สำหรับสถาปัตยกรรม — "
+
+#, fuzzy
+msgid " for the compositor defaults and\n"
+msgstr " สำหรับรายละเอียดการเชื่อมต่อและ\n"
 
 msgid " for the configured coverage."
 msgstr " สำหรับการครอบคลุมที่กำหนดค่าไว้"
@@ -1953,6 +2409,21 @@ msgid " for the stages and work-directory rules, and\n"
 msgstr " สำหรับกฎของเอาต์พุตและไดเรกทอรีงาน และ\n"
 
 msgid ""
+" for the Store, and so on. Each script\n"
+"knows what its upstream publishes and how to recognise a real release, "
+"rewrites the\n"
+"version and the checksums it owns, and leaves everything else alone. Run one "
+"with\n"
+msgstr ""
+
+msgid ""
+" for the theme. Copy a file to your own\n"
+"configuration rather than editing the packaged one, or the next update will "
+"leave\n"
+"it behind as an "
+msgstr ""
+
+msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
 "which bounds per-block decompression memory, and XZ-specific BCJ filters are "
 "removed."
@@ -1975,16 +2446,28 @@ msgstr ""
 "หมายความว่า\n"
 "การทดสอบที่เกี่ยวข้องต้องผ่านอีกครั้ง — เป้าหมายที่ล้มเหลวจะไม่ถูกทำเครื่องหมายว่าเป็นทางเ"
 
+#, fuzzy
+msgid " for what an update does."
+msgstr " สำหรับรายละเอียดแบ็กเอนด์และฮาร์ดแวร์"
+
 msgid " for x86_64 legacy BIOS or\n"
 msgstr " สำหรับ x86_64 มรดก BIOS หรือ\n"
 
 msgid " freeze those repositories."
 msgstr " แช่แข็งที่เก็บเหล่านั้น"
 
+msgid " from "
+msgstr " จาก "
+
 msgid ""
 " from an\n"
 "interactive live console."
 msgstr " จากคอนโซลสดแบบโต้ตอบ"
+
+msgid ""
+" from Flathub or FlatPark install alongside\n"
+"packaged software. A downloaded "
+msgstr ""
 
 msgid ""
 " from Start. The overview lists the processor,\n"
@@ -2006,6 +2489,13 @@ msgid ""
 " from the Start menu to\n"
 "see what your machine is doing right now. Where "
 msgstr " จากเมนูเริ่มเพื่อดูว่าเครื่องของคุณกำลังทำอะไรอยู่ตอนนี้ "
+
+msgid ""
+" from the Start menu. Pick a drive on the left and Disks shows its\n"
+"partitions, its size and what is stored in them. The menu over a drive and "
+"the\n"
+"menu over a partition between them offer:"
+msgstr ""
 
 msgid " from the taskbar or press "
 msgstr " จากแถบงานหรือกด "
@@ -2048,6 +2538,15 @@ msgstr ""
 "จึงสอดคล้องกับธีมไอคอนของคุณ"
 
 msgid ""
+" gives the key fingerprint, the\n"
+"layout of the repository and the host the installation images are served "
+"from."
+msgstr ""
+
+msgid " goes to the end. Boot "
+msgstr ""
+
+msgid ""
 " GPT disk images for specific\n"
 "machines and boards. A device image is written straight to the disk, SD card "
 "or eMMC, boots\n"
@@ -2060,14 +2559,35 @@ msgstr ""
 "โดยตรง บูตเข้าสู่หน้าจอเข้าสู่ระบบ และใช้ระบบไฟล์ root ที่ติดตั้งไว้ "
 "ทุกภาพจะขยายเต็มพื้นที่จัดเก็บข้อมูลในการบูตครั้งแรก ไม่มี squashfs modloop ไม่มี "
 
+msgid ""
+" group during installation, which\n"
+"is what makes you an administrator."
+msgstr ""
+
 msgid " GRUB is installed as "
 msgstr " GRUB ถูกติดตั้งเป็น "
 
 msgid " GRUB's "
 msgstr " ของ GRUB "
 
+msgid ""
+" handles everything that is not a file: partitions, formats, swap,\n"
+"SMART health, and writing or mounting a saved image of a whole drive. It "
+"talks to\n"
+"the same "
+msgstr ""
+
 msgid " hands the screen to the\n"
 msgstr " ส่งหน้าจอต่อให้\n"
+
+#, fuzzy
+msgid " has an "
+msgstr " ยกเลิกและ "
+
+msgid ""
+" has not been migrated, and the migration removes\n"
+"them."
+msgstr ""
 
 msgid ""
 " has Output and Input tabs. Select a device name to change the default.\n"
@@ -2085,6 +2605,10 @@ msgid ""
 msgstr ""
 " มีการทดสอบการติดตั้งและการรีบูตแยกกัน ซึ่งเป็นตัวควบคุม\n"
 "การเผยแพร่"
+
+#, fuzzy
+msgid " helper beside it"
+msgstr " ปรากฏข้าง Network"
 
 msgid ""
 " holds the APKBUILD and the\n"
@@ -2115,6 +2639,22 @@ msgstr ""
 
 msgid " identifying device, method and observation. Then run:"
 msgstr " การระบุอุปกรณ์ วิธีการ และการสังเกต จากนั้นรัน:"
+
+msgid " If the machine hangs during boot, set\n"
+msgstr ""
+
+msgid " If the trouble began with an update,\n"
+msgstr ""
+
+msgid ""
+" if the upstream name is not what a person would\n"
+"call it."
+msgstr ""
+
+msgid ""
+" if you want to set something the\n"
+"panels do not offer: the session adds its own layers "
+msgstr ""
 
 msgid " image"
 msgstr " ภาพ"
@@ -2200,11 +2740,26 @@ msgstr " ใน\n"
 
 msgid ""
 " in\n"
+"its menu often finds the thing on the first try. Beyond that, "
+msgstr ""
+
+msgid ""
+" in\n"
 "Start. Select "
 msgstr " เลือก "
 
 msgid " in "
 msgstr " ใน "
+
+msgid ""
+" in a terminal gives the same numbers for the whole machine. To make room,\n"
+"start with "
+msgstr ""
+
+msgid ""
+" in its menu before\n"
+"you unplug it. Mounting your own removable media needs no password."
+msgstr ""
 
 msgid ""
 " in one LVM thin pool.\n"
@@ -2250,6 +2805,10 @@ msgstr " ในการตั้งค่า → พลังงาน: เล�
 
 msgid " in Settings and run "
 msgstr " ในการตั้งค่าและเรียกใช้ "
+
+#, fuzzy
+msgid " in that application.\n"
+msgstr " (แอปคือ\n"
 
 msgid ""
 " in that file when\n"
@@ -2308,6 +2867,9 @@ msgstr ""
 
 msgid " in the MBR, "
 msgstr " ใน MBR, "
+
+msgid " in the menu and search again."
+msgstr ""
 
 msgid ""
 " in the Nura\n"
@@ -2375,11 +2937,29 @@ msgstr ""
 "ที่ติดตั้งไว้จะตรวจสอบการเปลี่ยนสถานะ TLP\n"
 "จริง และพฤติกรรมของปุ่มกายภาพใน"
 
+msgid " inside "
+msgstr ""
+
 msgid " installed, turn on "
 msgstr " ติดตั้งเรียบร้อยแล้ว เปิดใช้งาน "
 
+msgid ""
+" installs into your own folder with no authentication at all, and hides\n"
+"those applications from other accounts. See\n"
+msgstr ""
+
 msgid " installs three configuration drop-ins."
 msgstr " ติดตั้งไฟล์ drop-in สำหรับการกำหนดค่าจำนวนสามไฟล์"
+
+msgid " instead to watch the same messages during startup."
+msgstr ""
+
+msgid ""
+" instead: a self-contained bundle that carries its own\n"
+"libraries, so the same file runs on any Linux desktop. Two Flatpak "
+"catalogues are\n"
+"configured before you log in for the first time, and "
+msgstr ""
 
 msgid " into "
 msgstr " ลงใน "
@@ -2425,6 +3005,11 @@ msgstr ""
 "อ่านว่าแพ็กเกจคืออะไร และตามลิงก์ไปตรง ๆ ถึง "
 
 msgid ""
+" is also where you\n"
+"turn the CPU vulnerability workarounds back on; see\n"
+msgstr ""
+
+msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
 "exits after its last window closes — no shell processes poll for status."
 msgstr ""
@@ -2440,6 +3025,24 @@ msgstr ""
 " ถูกสร้างขึ้นสำหรับ x86_64 เพียงอย่างเดียว เนื่องจากโมดูลเคอร์เนลแบบเปิดที่มันตรงกันนั้น\n"
 "ถูกเผยแพร่สำหรับสถาปัตยกรรมดังกล่าวเท่านั้น; เมทริกซ์ ขั้นตอนการรวม และที่เก็บโค้ด ต่างก็ข้าม\n"
 "มันไปในที่อื่น"
+
+msgid " is cheap."
+msgstr ""
+
+msgid ""
+" is configured before you first start\n"
+"it: HTTPS-Only mode, tracking protection with cryptomining and "
+"fingerprinting\n"
+"blocked, uBlock Origin installed, telemetry and studies off, no sponsored "
+"content\n"
+"on the home page, no account or sync asked for at startup, and no third-"
+"party\n"
+"DNS override — the browser uses the network the machine uses."
+msgstr ""
+
+#, fuzzy
+msgid " is described in "
+msgstr " ตั้งอยู่ใน\n"
 
 msgid " is dropped."
 msgstr " ถูกละทิ้ง"
@@ -2460,6 +3063,10 @@ msgid ""
 msgstr ""
 " จำเป็นเฉพาะในช่วงเวลาการสร้างเท่านั้น สไปเนอร์มี 24 เฟรม\n"
 "ด้วยขั้นตอน 15 องศา โดยแอนิเมช "
+
+#, fuzzy
+msgid " is not used here — "
+msgstr " ที่อื่น — "
 
 msgid ""
 " is on by\n"
@@ -2490,11 +3097,32 @@ msgid " is set in\n"
 msgstr " ตั้งอยู่ใน\n"
 
 msgid ""
+" is the installer without the window — the same engine the\n"
+"graphical installer drives, and the one to use for a machine you will not "
+"sit at."
+msgstr ""
+
+msgid ""
 " is the normal way in:\n"
 "it turns the service on and off, and every change it makes goes through the\n"
 msgstr ""
 " เป็นวิธีปกติในการเข้าสู่:\n"
 " มันเปิดและปิดบริการ และการเปลี่ยนแปลงทุกอย่างที่มันทำจะผ่าน\n"
+
+#, fuzzy
+msgid ""
+" is the normal way in. It offers the signed UFLinux\n"
+"repository, Alpine's "
+msgstr ""
+"รายการที่เก็บอัปเดต Stable ฉบับเต็ม — ที่เก็บ UFLinux ที่ลงนามแล้ว, Alpine\n"
+" ที่ตรงกัน "
+
+msgid ""
+" is the normal way to install software on UFLinux, and most\n"
+"programs it offers come from the UFLinux package repository. Some "
+"applications are\n"
+"published as "
+msgstr ""
 
 msgid " is the online storefront for the same catalogue\n"
 msgstr " เป็นหน้าร้านออนไลน์ของแคตตาล็อกเดียวกัน\n"
@@ -2507,12 +3135,31 @@ msgstr ""
 "แก้ไข ค่าทั่วไปบางค่าก็สามารถตั้งได้ในรูปแบบไวยากรณ์เชลล์ใน "
 
 msgid ""
+" is the UFLinux way to reach a text\n"
+"session. See "
+msgstr ""
+
+msgid " is the user-facing half of this."
+msgstr ""
+
+msgid ""
 " is what bounds the RAM zram actually consumes: once it is reached, further "
 "writes\n"
 "fail instead of pushing the system deeper into memory pressure. "
 msgstr ""
 " คือสิ่งที่จำกัดปริมาณ RAM ที่ zram ใช้จริง เมื่อถึงจุดนี้ การเขียนเพิ่มเติม\n"
 "จะล้มเหลว แทนที่จะทำให้ระบบตกอยู่ภายใต้แรงกดดันด้านหน่วยความจำมากขึ "
+
+msgid ""
+" is what skips\n"
+"them. See "
+msgstr ""
+
+#, fuzzy
+msgid " is where that is recorded."
+msgstr ""
+"\n"
+"รายการให้รู้ว่าที่เหลือเก็บไว้ที่ไหน"
 
 msgid ""
 " ISO, tested in QEMU with legacy BIOS and UEFI.\n"
@@ -2618,14 +3265,31 @@ msgstr ""
 " การบิลด์บนอุปกรณ์จะตรวจสอบแอปและคีย์ลายเซ็นเว็บเบราว์เซอร์กับ\n"
 "ล็อกการบิลด์ และติดตั้งภายใต้ชื่อเดียวกันกับ "
 
+msgid ""
+" lists which\n"
+"file holds which setting, so you can put back the parts you want."
+msgstr ""
+
 msgid " load the required modules first."
 msgstr " โหลดโมดูลที่จำเป็นก่อน"
 
 msgid " loads "
 msgstr " โหลด "
 
+msgid ""
+" locks the screen. Inside a remote session it tells you the screen\n"
+"is not locked instead of locking you out, because that session ends when you "
+"log\n"
+"out of it."
+msgstr ""
+
 msgid " mail"
 msgstr " อีเมล"
+
+msgid ""
+" makes for you. Two things the driver needs are worth\n"
+"knowing when a machine has the package but no picture: "
+msgstr ""
 
 msgid ""
 " may control\n"
@@ -2643,6 +3307,14 @@ msgstr ""
 
 msgid " media player and "
 msgstr " เครื่องเล่นสื่อ และ "
+
+msgid " Messages go to "
+msgstr ""
+
+msgid ""
+" mixes\n"
+"their applications into the same list as packaged ones."
+msgstr ""
 
 msgid ""
 " mkinitfs collects firmware by\n"
@@ -2688,6 +3360,11 @@ msgstr ""
 
 msgid " module with "
 msgstr " โมดูลพร้อม "
+
+msgid ""
+" Move your desktop\n"
+"configuration away and log in again; the session writes a fresh copy:"
+msgstr ""
 
 msgid " moves focus between panes."
 msgstr " ย้ายโฟกัสระหว่างแผง"
@@ -2741,6 +3418,16 @@ msgstr ""
 "จะใช้ในไคลเอนต์ใดก็ตามที่คุณเปลี่ยนไปใช้"
 
 msgid ""
+" offers two choices: who Flatpak applications are installed\n"
+"for, and whether the store checks for updates in the background when you log "
+"in and\n"
+"come online. The rest of its behaviour is recorded in\n"
+msgstr ""
+
+msgid " on "
+msgstr " บน "
+
+msgid ""
 " on 17 November 2026. It appears on the\n"
 "taskbar Start button and as the "
 msgstr ""
@@ -2765,6 +3452,11 @@ msgid " on all four targets"
 msgstr " บนเป้าหมายทั้งสี่เป้าหมาย"
 
 msgid ""
+" On an NVIDIA machine, start the entry\n"
+"labelled "
+msgstr ""
+
+msgid ""
 " on every architecture and target, including the live image\n"
 "and device images. The reasoning is that this is a single-user desktop, and "
 "speculative-execution\n"
@@ -2783,6 +3475,15 @@ msgstr ""
 
 msgid " on it rather than trusting the shipped "
 msgstr " บนมัน แทนที่จะไว้วางใจเวอร์ชันที่ส่งมา "
+
+#, fuzzy
+msgid " on its own "
+msgstr " เปิดบน "
+
+msgid ""
+" on one of those decompresses while it writes, so a downloaded image does\n"
+"not have to be unpacked first."
+msgstr ""
 
 msgid ""
 " on release tags. Release builds use Cargo's default\n"
@@ -2860,6 +3561,13 @@ msgstr ""
 " บนหน้าจอต้อนรับแบบกราฟิกหรือแบบข้อความ เพื่อเตรียมคอมพิวเตอร์ให้พร้อมสำหรับผู้ใช้คนอื่น "
 "เลือกดิสก์เป้าหมาย ตรวจสอบการเปลี่ยนแปลงของดิสก์ และยืนยันการติดตั้ง เลือก "
 
+msgid ""
+" on the kernel command line overrides it for\n"
+"one boot. And the queue discipline on a rotating disk is BFQ with low "
+"latency and\n"
+"128 KiB read-ahead, which "
+msgstr ""
+
 msgid " on the live desktop or choose "
 msgstr " บนเดสก์ท็อปสด หรือเลือก "
 
@@ -2928,12 +3636,23 @@ msgid " opens a shell as your new user. Later logins require the password."
 msgstr " เปิดเชลล์ในฐานะผู้ใช้ใหม่ของคุณ การเข้าสู่ระบบครั้งถัดไปจำเป็นต้องใช้รหัสผ่าน"
 
 msgid ""
+" opens an image file as a folder, so you can look inside\n"
+"it without writing anything."
+msgstr ""
+
+msgid " opens an RDP listener, and it is "
+msgstr ""
+
+msgid ""
 " opens first on live ISO\n"
 "boots. Choose "
 msgstr " เปิดใช้ก่อนเมื่อเริ่มการทำงาน ISO เลือก "
 
 msgid " opens hidden and enterprise Wi-Fi setup."
 msgstr " เปิดการตั้งค่าแบบซ่อนและแบบองค์กร Wi-Fi"
+
+msgid " opens in the Store for review."
+msgstr ""
 
 msgid " opens on "
 msgstr " เปิดบน "
@@ -2966,8 +3685,24 @@ msgstr ""
 msgid " opens the selection. "
 msgstr " เปิดการเลือก "
 
+msgid " opens the Settings window, and is useful from a launcher:"
+msgstr ""
+
+msgid ""
+" opens the Start menu from a script, which is how a\n"
+"keybinding outside the compositor can reach it."
+msgstr ""
+
+#, fuzzy
+msgid " opens them and "
+msgstr " เปิดบน "
+
 msgid " opens when you first start a new "
 msgstr " เปิดขึ้นเมื่อคุณเริ่มต้นใหม่เป็นครั้งแรก "
+
+#, fuzzy
+msgid " opens your "
+msgstr " เปิดบน "
 
 msgid " opens your first session. Use your new password on later boots."
 msgstr " เปิดเซสชันแรกของคุณ โปรดใช้รหัสผ่านใหม่ของคุณเมื่อบูตในครั้งถัดไป"
@@ -2984,9 +3719,6 @@ msgstr ""
 
 msgid " option in\n"
 msgstr " เลือก\n"
-
-msgid " option. Pila uses the "
-msgstr " ตัวเลือก Pila ใช้ "
 
 msgid " or\n"
 msgstr " หรือ\n"
@@ -3019,9 +3751,10 @@ msgstr " หรือใน "
 msgid " or inspect published APKs in the "
 msgstr " หรือตรวจสอบ APK ที่เผยแพร่ใน "
 
+#, fuzzy
 msgid ""
 " or log out\n"
-"to end the desktop. The next launch opens ReGreet for account selection."
+"to end the desktop. The next launch asks you to sign in again."
 msgstr ""
 " หรือออกจากระบบ\n"
 "เพื่อยุติเดสก์ท็อป การเปิดใช้งานครั้งถัดไปจะเปิด ReGreet เพื่อเลือกบัญชี"
@@ -3147,11 +3880,11 @@ msgstr " แพ็กเกจจะถูกติดตั้งเสมอ"
 msgid " package is what an installed system gets, and it pulls in:"
 msgstr " แพ็กเกจคือสิ่งที่ระบบที่ติดตั้งแล้วได้รับ และมันดึงเข้ามา:"
 
+#, fuzzy
 msgid ""
 " package so that selecting the variant\n"
 "also pulls the scheme it extends. GTK and GSettings pick it up from the drop-"
-"ins below,\n"
-"ReGreet from its "
+"ins below. Pila uses the "
 msgstr ""
 " แพ็กเกจ เพื่อให้การเลือกไวแอนต์\n"
 "ดึงสคีมาที่มันขยายออกไปด้วย GTK และ GSettings รับสิ่งนี้จากโดรปอินด้านล่าง\n"
@@ -3173,6 +3906,15 @@ msgid ""
 msgstr ""
 " เวอร์ชันแพ็กเกจและเวอร์ชันเริ่มต้นของดิสทริบิวชัน เพิ่มเวอร์ชัน\n"
 "ของโอริจินที่ได้รับผ "
+
+#, fuzzy
+msgid " package, "
+msgstr " แพ็กเกจ "
+
+msgid ""
+" package, and every index is signed\n"
+"with it. Older UFLinux keys are retired: a system that still carries\n"
+msgstr ""
 
 msgid ""
 " package, and falls back to software OpenH264 and then RemoteFX. The web\n"
@@ -3251,11 +3993,24 @@ msgstr ""
 " เรียงรายการค่าเริ่มต้นไว้: เมนูเริ่ม การค้นหา ภาพรวม การ dock หน้าต่าง "
 "และการสลับพื้นที่ทำงานต่างมีคีย์ลัด ส่วนแอปตั้งค่าเองค้นได้ด้วย "
 
+#, fuzzy
+msgid " page, and\n"
+msgstr ", และ\n"
+
+msgid ""
+" page, where each drive reports what it holds and how much of it is\n"
+"free. Click a drive to open it; use "
+msgstr ""
+
 msgid " page."
 msgstr " หน้า"
 
 msgid " panel to find more controls."
 msgstr " แผงสำหรับค้นหาตัวควบคุมเพิ่มเติม"
+
+#, fuzzy
+msgid " password rather than a separate one."
+msgstr " เป็นกระบวนการแยกต่างหาก"
 
 msgid " password:"
 msgstr " รหัสผ่าน:"
@@ -3286,11 +4041,11 @@ msgstr ""
 "เช็กซัมมาจากดิจิสต์ของแอสเซ็ตรีลีส ดังนั้นบิลด์จึงรู้ว่าตนดาวน์โหลดอะไรมาก่อนที่จะ\n"
 "ติดตั้งอะไรก็ตาม"
 
+#, fuzzy
 msgid ""
 " pins minirootfs hashes, commit archive hashes for the vendored\n"
-"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the\n"
-"Pila and ReGreet), feature choices, and the default source epoch. Downloaded "
-"files are\n"
+"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and\n"
+"Pila), feature choices, and the default source epoch. Downloaded files are\n"
 "re-checked on every reuse."
 msgstr ""
 " ยึดแฮชของ minirootfs ไว้ รวมถึงแฮชของไฟล์อาร์ไคฟ์คอมมิตสำหรับซอร์สที่แทรกมา\n"
@@ -3350,11 +4105,27 @@ msgstr ""
 msgid " prefers the out-of-process "
 msgstr " ชอบแบบนอกโพรเซส "
 
+msgid ""
+" prefix. Those are the ones this page lists:\n"
+"they are the command-line face of things you can also do in\n"
+msgstr ""
+
 msgid " prepares a computer for someone else to set up on first boot."
 msgstr " เตรียมคอมพิวเตอร์ไว้ให้ผู้อื่นตั้งค่าเมื่อบูตครั้งแรก"
 
 msgid " printers and\n"
 msgstr " เครื่องพิมพ์และ\n"
+
+#, fuzzy
+msgid " Printing is off until you turn it on:\n"
+msgstr ""
+"ดังนั้นจึงไม่มีอะไรฟังอยู่ที่พอร์ตใดๆ จนกว่าคุณ\n"
+"จะเปิดมัน — ดู "
+
+msgid ""
+" prints the graphics path the compositor settled on. It\n"
+"is the first line to include in a graphics bug report."
+msgstr ""
 
 msgid " process"
 msgstr " กระบวนการ"
@@ -3375,6 +4146,14 @@ msgstr ""
 "ดังนั้นเมนู\n"
 "จึงปรากฏขึ้นทันที และ GTK กับคอมโพไซเตอร์จะวาดบัฟเฟอร์ก็ต่อเมื่อหน้าต่างถูก\n"
 "แมปเท่านั้น"
+
+msgid ""
+" project of the UFLinux feed, next\n"
+"to the system packages and under the same signing key. Publication checks "
+"that every\n"
+"application the release is supposed to ship is actually present for every\n"
+"architecture, so a release either has an application or does not exist.\n"
+msgstr ""
 
 msgid " prompts"
 msgstr " โพรมปต์"
@@ -3411,11 +4190,23 @@ msgid ""
 msgstr " แทนที่จะไว้วางใจลำดับดิสก์"
 
 msgid ""
+" Re-enter the key with the keyboard layout you think\n"
+"you are using: a wrong layout turns a right key into a wrong one. "
+"Enterprise\n"
+"networks need the identity and method the network expects, in\n"
+msgstr ""
+
+msgid ""
 " reads its request from standard\n"
 "input; "
 msgstr ""
 " อ่านคำขอของตนจากอินพุตมาตรฐาน\n"
 "; "
+
+msgid ""
+" recipe plus any downstream patches.\n"
+"A recipe names:"
+msgstr ""
 
 msgid ""
 " records\n"
@@ -3438,6 +4229,10 @@ msgid ""
 msgstr ""
 " รีเฟรชมุมมองนั้นเมื่อเข้าสู่ระบบ เพื่อให้สแกนเนอร์\n"
 "ที่เสียบเข้ามาภายหลังปรากฏขึ้นโ"
+
+#, fuzzy
+msgid " reinstalls the files of one package."
+msgstr ". เว้นพื้นที่สำหรับไฟล์ที่ติดตั้งแล้วและแคชของแพ็กเกจ"
 
 msgid " release references"
 msgstr " ปล่อยการอ้างอิง"
@@ -3474,6 +4269,11 @@ msgstr ""
 "เปิดใหม่จาก Network หลังจากเข้าสู่ระบบ"
 
 msgid ""
+" Rename your desktop configuration and log in\n"
+"again; the session writes a fresh copy:"
+msgstr ""
+
+msgid ""
 " renders the\n"
 "simplified website SVG into the fallback image at its native 220 × 220 size, "
 "keeping the white\n"
@@ -3496,6 +4296,17 @@ msgstr ""
 " การแทนที่ที่ขัดแย้งกับของ Alpine ดังนั้น apk จึงต้องไม่เคย resolve ในทั้งสอง\n"
 "repository พร้อมกันเด็ดขาด Nura ไม่เคยถูกระบุไว้ใน "
 
+msgid ""
+" report. If the problem is in\n"
+"a log, the lines around the failure from "
+msgstr ""
+
+msgid ""
+" reports that it cannot\n"
+"read an index is a system that has not been given the current package tools. "
+"The\n"
+msgstr ""
+
 msgid " repositories (see "
 msgstr " เก็บข้อมูล (ดูที่ "
 
@@ -3505,6 +4316,9 @@ msgid ""
 msgstr ""
 " ที่เก็บยัง\n"
 "เปิดใช้งานอยู่ ดังนั้นแพ็กเกจ Alpine ทั่วไปจึงทำงานตามปกติ"
+
+msgid " repository, one directory per package under\n"
+msgstr ""
 
 msgid " requests and "
 msgstr " คำขอและ "
@@ -3533,6 +4347,10 @@ msgid ""
 msgstr ""
 " กฎจะเลือก BFQ แบบความหน่วงต่ำเมื่อมีให้ใช้ และ\n"
 "128 KiB การอ่านล่วงหน้าบนดิสก์แบบหมุน SSD จะคงตัวจัดลำดับเวลาเริ่มต้นไว้"
+
+#, fuzzy
+msgid " run the benchmarks first; "
+msgstr "รันการตรวจสอบของรีโพซิทอรีก่อน:"
 
 msgid ""
 " runlevel after\n"
@@ -3563,11 +4381,42 @@ msgstr " ทำงานใน "
 msgid " runs on version tags and on manual runs with both "
 msgstr " ทำงานบนแท็กเวอร์ชันและบนการรันด้วยตนเองโดยใช้ทั้งสอง "
 
+#, fuzzy
+msgid " runs the first form with the chooser; "
+msgstr " บนเดสก์ท็อปสด หรือเลือก "
+
+msgid ""
+" say what the\n"
+"network stack can see. See "
+msgstr ""
+
+msgid ""
+" says the repository publishes the current index format. Alpine's own\n"
+"repositories are listed next to it, under their own trust root, so a package "
+"from\n"
+"Alpine is verified by Alpine's key and a package from UFLinux by UFLinux's:"
+msgstr ""
+
+msgid ""
+" says whether the backend is\n"
+"installed and what it can do."
+msgstr ""
+
+msgid ""
+" says which\n"
+"file holds what."
+msgstr ""
+
 msgid " scanners."
 msgstr " เครื่องสแกน"
 
 msgid " scans for 30 seconds. Select "
 msgstr " สแกนเป็นเวลา 30 วินาที เลือก "
+
+msgid ""
+" Screen capture needs the recorder\n"
+"package for video. "
+msgstr ""
 
 msgid " secret. Configure\n"
 msgstr " ความลับ กำหนด\n"
@@ -3625,6 +4474,11 @@ msgstr " คอนโซลแบบอนุกรม"
 
 msgid " serves a login page and the wasm client on port "
 msgstr " ให้บริการหน้าเข้าสู่ระบบและไคลเอนต์ wasm บนพอร์ต "
+
+msgid ""
+" service that Files uses for automounting, so a drive you\n"
+"format there shows up straight away. See\n"
+msgstr ""
 
 msgid ""
 " session — its own compositor, session bus and autostart —\n"
@@ -3699,6 +4553,31 @@ msgstr ""
 " เมื่อมีโหมดพลังงานให้เลือก ใบจะเลือกโหมดประหยัดพลังงาน เกจ\n"
 "จะเลือกโหมดสมดุล และมาตรวัดความเร็วจะเลือกโหมดประสิทธ"
 
+msgid " shows free space on every drive in its "
+msgstr ""
+
+#, fuzzy
+msgid " shows the setting, and\n"
+msgstr " เปิดการเลือก "
+
+#, fuzzy
+msgid " shows what is installed."
+msgstr " แพ็กเกจจะถูกติดตั้งเสมอ"
+
+#, fuzzy
+msgid " shows what the session can see."
+msgstr " — องค์ประกอบของเซสชัน"
+
+msgid ""
+" shows which accounts are administrators and which are\n"
+"standard. A standard account can do everything except change the system."
+msgstr ""
+
+msgid ""
+" shows which time server the machine\n"
+"uses."
+msgstr ""
+
 msgid ""
 " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\n"
 "are available. The switch in the Wi-Fi tab controls that radio. "
@@ -3718,6 +4597,9 @@ msgstr ""
 " ไซด์แคร์\n"
 "ดาวน์โหลดส่วนประกอบที่ระบุชื่อไว้ใน "
 
+msgid " skips the startup animation on one boot, and\n"
+msgstr ""
+
 msgid ""
 " slider steps from 50%\n"
 "to 400% in increments of 25 percentage points and includes the display's\n"
@@ -3735,11 +4617,24 @@ msgstr ""
 " ดังนั้นดิสก์เดียวกันจึงบูตบนเครื่องที่ไม่มีตัวแปรบูต และ\n"
 "รายการสำหรับ "
 
+msgid ""
+" Some machines have a hardware switch or a function key that\n"
+"turns the radio off in the firmware; the panel says so, and no software "
+"setting\n"
+"overrides it. Otherwise "
+msgstr ""
+
 msgid " stack for printing and scanning"
 msgstr " สแต็กสำหรับการพิมพ์และการสแกน"
 
 msgid " starts\n"
 msgstr " เริ่ม\n"
+
+#, fuzzy
+msgid ""
+" starts a\n"
+"recording. See "
+msgstr "เริ่มการบันทึกทันที"
 
 msgid ""
 " starts a screen recording directly when Screen is the mode selected here.\n"
@@ -3759,6 +4654,9 @@ msgstr ""
 " เริ่มการติดตั้งโดยไม่โหลดเดสก์ท็อป เลือก\n"
 "รูปแบบตามภูมิภาคของคุณ ทดสอบแป้นพิมพ์ และเลือกเขตเวลา"
 
+msgid " starts the service and then shows what it found. See\n"
+msgstr ""
+
 msgid " step uses the same controls as "
 msgstr " ขั้นตอนนี้ใช้การควบคุมเดียวกันกับ "
 
@@ -3773,6 +4671,11 @@ msgid ""
 msgstr ""
 " ยังคงเลือกเฟิร์มแวร์สำหรับไดรเวอร์ initramfs\n"
 " และรูทแบบไลฟ์รวมถึง "
+
+msgid ""
+" stores a partition as an encrypted device\n"
+"and "
+msgstr ""
 
 msgid " subpackages "
 msgstr " ย่อห่อ "
@@ -3794,6 +4697,15 @@ msgid ""
 msgstr ""
 " การสมัครสมาชิก ฟิลด์ที่ไม่รู้จักและคำขอที่มีขนาดใหญ่กว่า 256 KiB จะถูกปฏิเสธ — "
 "นี่คืออินเทอร์เฟซโปรเจกต์ ไม่ใช่ API สำหรับส่งต่อคำสั่งทั่วไป "
+
+msgid ""
+" suite offered during installation is a Flatpak suite: it\n"
+"installs Steam and Discord from Flathub. On a machine with an NVIDIA card, "
+"the\n"
+"installer puts the driver in place first, so those applications see the "
+"graphics\n"
+"driver they were meant to run against."
+msgstr ""
 
 msgid " supports both BIOS and UEFI."
 msgstr " รองรับทั้ง BIOS และ UEFI"
@@ -3839,6 +4751,10 @@ msgstr " สวิตช์ทำสี่อย่างพร้อมกั�
 msgid " tab manages "
 msgstr " แท็บจัดการ "
 
+#, fuzzy
+msgid " tab, choose "
+msgstr ", เลือก "
+
 msgid ""
 " take\n"
 "precedence over the drop-in and may override the saved boot selection; the "
@@ -3851,6 +4767,17 @@ msgstr ""
 
 msgid " take precedence."
 msgstr " มีลำดับความสำคัญก่อน"
+
+msgid " takes "
+msgstr ""
+
+msgid " takes the shot without the flash or the sound. "
+msgstr ""
+
+msgid ""
+" talks to the running session. It changes the same settings\n"
+"the panels do, and it prints what it did."
+msgstr ""
 
 msgid ""
 " tap is a\n"
@@ -3899,6 +4826,12 @@ msgid ""
 msgstr " ที่เก็บเมนูเริ่มและ "
 
 msgid ""
+" That happens when a packaged\n"
+"copy and a Flatpak copy are both installed. They are separate programs with\n"
+"separate settings. Remove the one you do not use in "
+msgstr ""
+
+msgid ""
 " that signs\n"
 "those packages, and a build resolves one exact release tag ("
 msgstr ""
@@ -3911,6 +4844,11 @@ msgid ""
 msgstr ""
 " ไดรเวอร์ Adreno ถูกสร้างมาในตัว\n"
 "เช่นกัน ดังนั้น "
+
+msgid ""
+" The choice is yours and it is\n"
+"remembered for that application:"
+msgstr ""
 
 msgid ""
 " the HDMI output stayed black — which is what prompted giving the\n"
@@ -3935,6 +4873,11 @@ msgid ""
 msgstr ""
 " เคอร์เนลยังคงอยู่ที่ระดับการปรับแต่งของ Kbuild เอง เนื่องจากการลิงก์โมดูล\n"
 "ล้มเหลวในการตรวจสอบ fortified-read ที่ "
+
+msgid ""
+" the newest release, or to ship a\n"
+"fix without waiting for the daily run."
+msgstr ""
 
 msgid ""
 " The page says\n"
@@ -3986,8 +4929,16 @@ msgstr ""
 msgid " theme, which ships as its own\n"
 msgstr " ธีม ซึ่งถูกส่งมาในรูปแบบของตัวเอง\n"
 
+msgid " then tells you in one line whether the new index verifies.\n"
+msgstr ""
+
 msgid " therefore sets\n"
 msgstr " ดังนั้นจึงกำหนด\n"
+
+msgid ""
+" They cost performance on\n"
+"machines whose threat model does not need them, and the choice is yours:\n"
+msgstr ""
 
 msgid " thresholds rather than percentages — "
 msgstr " ค่าเกณฑ์มากกว่าเปอร์เซ็นต์ — "
@@ -4013,6 +4964,13 @@ msgid ""
 " to\n"
 "request another check. In a live session, use "
 msgstr " เพื่อขอตรวจสอบอีกครั้ง ในเซสชันที่กำลังทำงานอยู่ ใช้ "
+
+msgid ""
+" to\n"
+"require a username and password at local and Moonlight sign-in. Unlocking a "
+"desktop\n"
+"still shows the current user."
+msgstr ""
 
 msgid ""
 " to\n"
@@ -4057,6 +5015,11 @@ msgstr ""
 
 msgid " to advance and "
 msgstr " เพื่อก้าวหน้าและ "
+
+msgid ""
+" to be passed as a module option, and the GPU firmware comes from the\n"
+"ordinary firmware package rather than from the driver."
+msgstr ""
 
 msgid ""
 " to bookmark it. To keep individual files handy,\n"
@@ -4134,6 +5097,15 @@ msgid " to continue without that suite."
 msgstr " เพื่อดำเนินต่อไปโดยไม่มีชุดนั้น"
 
 msgid ""
+" to create a Standard account or an\n"
+"Administrator. Select another user to reset their password, edit their "
+"display\n"
+"name, change their role or remove their account. Settings asks for "
+"administrator\n"
+"approval when you save protected changes."
+msgstr ""
+
+msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
 "("
 msgstr ""
@@ -4145,6 +5117,11 @@ msgstr " เพื่อแยกโวลุ่มหรือ "
 
 msgid " to edit or select."
 msgstr " เพื่อแก้ไขหรือเลือก"
+
+msgid ""
+" to edit your full name or review your account type.\n"
+"Choose "
+msgstr ""
 
 msgid " to enter a path or URI and "
 msgstr " เพื่อป้อนพาธหรือ URI และ "
@@ -4201,6 +5178,9 @@ msgstr ""
 " เพื่อติดตั้งมัน ระบบที่มีการ์ด NVIDIA\n"
 "ที่ไม่ได้รับการสนับสนุนจะใช้ชุดกราฟิกมาตรฐาน หน้านี้แสดงรายการการ์ด\n"
 "ที่ตรวจพบและสถานะการสนับสนุนของการ์ดเหล่า"
+
+msgid " to jump to it."
+msgstr ""
 
 msgid ""
 " to keep the desktop available for five minutes. The same\n"
@@ -4291,6 +5271,13 @@ msgid " to pair a device or receive files."
 msgstr " เพื่อจับคู่อุปกรณ์หรือรับไฟล์"
 
 msgid ""
+" to preview a wallpaper or select a local\n"
+"PNG, JPEG or WebP picture. When you save with administrator approval, "
+"Settings\n"
+"stores a public copy for local and Moonlight sign-in. Choose "
+msgstr ""
+
+msgid ""
 " to preview Dark and Light with your wallpaper or a solid colour.\n"
 "The managed GTK theme, Pila decorations, and taskbar follow the selected "
 "colour scheme.\n"
@@ -4353,6 +5340,11 @@ msgid ""
 msgstr " เพื่อคืนบล็อกที่ไม่ได้ใช้ หากการขยายขนาดล้มเหลว ให้ตรวจสอบเลย์เอาต์ของดิสก์และรัน "
 
 msgid ""
+" to root does not\n"
+"work and a forgotten password cannot lock you out of administration. Instead:"
+msgstr ""
+
+msgid ""
 " to search\n"
 "the index. Press "
 msgstr ""
@@ -4371,6 +5363,22 @@ msgstr " เพื่อค้นหาตารางปัจจุบัน"
 
 msgid " to see the installed extensions. See\n"
 msgstr " เพื่อดูส่วนขยายที่ติดตั้งไว้ ดู\n"
+
+msgid ""
+" to see versions a release no longer offers. A quoted phrase searches\n"
+"for that exact wording; the package name itself is matched exactly. Every "
+"filter and\n"
+"search is kept in the address, so a catalog page can be bookmarked or pasted "
+"to\n"
+"someone else and shows them the same list. A package page gives the download "
+"size and\n"
+"the installed size, the build date, licence and maintainer, its "
+"dependencies, what it\n"
+"provides, and every version indexed so far."
+msgstr ""
+
+msgid " to see what it would change without changing it:"
+msgstr ""
 
 msgid ""
 " to see where\n"
@@ -4425,6 +5433,10 @@ msgstr " เริ่มวาระการทำงานบนพื้น�
 msgid " to take a screenshot or start a recording."
 msgstr " เพื่อถ่ายภาพหน้าจอหรือเริ่มการบันทึก"
 
+#, fuzzy
+msgid " to the features list in\n"
+msgstr " และหาผลลัพธ์ใน\n"
+
 msgid ""
 " to the path above before upgrading the kernel, or the\n"
 "board will not boot after it."
@@ -4453,6 +5465,12 @@ msgstr ""
 "การแสดงรายละเอียดและหน้าต่างพ็อปอัปของเชลล์"
 
 msgid ""
+" to use a\n"
+"different account. The network button shows wired status and lets you scan,\n"
+"join or disconnect Wi-Fi. Moonlight has no network or power controls."
+msgstr ""
+
+msgid ""
 " to view the system's repositories and Flatpak\n"
 "remotes or add a source. The store puts its own APK entries in\n"
 msgstr ""
@@ -4462,17 +5480,45 @@ msgstr ""
 msgid " turns the stack on."
 msgstr " เปิดสแต็ก"
 
+msgid " turns them on for the next boot. See\n"
+msgstr ""
+
+msgid " twin."
+msgstr ""
+
 msgid " UFLinux boots with them "
 msgstr " UFLinux บูตพร้อมกับสิ่งเหล่านั้น "
 
 msgid " UFLinux sets up."
 msgstr " ที่ UFlinux ตั้งไว้"
 
+msgid ""
+" until you turn it on\n"
+"in Settings. Clients pair with a PIN you read out to them.\n"
+"See "
+msgstr ""
+
+msgid ""
+" until you type that\n"
+"passphrase, and it locks again on unmount or restart. Nothing reads the "
+"contents\n"
+"without the passphrase, which is what makes a lost stick survivable. Keep a\n"
+"copy of the data elsewhere: a forgotten passphrase has no recovery path."
+msgstr ""
+
+msgid " URIs:"
+msgstr ""
+
 msgid " use "
 msgstr " ใช้ "
 
 msgid " user, and no live session."
 msgstr " ผู้ใช้ และไม่มีเซสชันที่กำลังทำงาน"
+
+msgid ""
+" uses that driver and\n"
+"the entries inside "
+msgstr ""
 
 msgid ""
 " using\n"
@@ -4501,6 +5547,9 @@ msgstr " คำนำหน้าเวอร์ชัน"
 
 msgid " wallpaper. See\n"
 msgstr " วอลเปเปอร์ ดู\n"
+
+msgid " wants\n"
+msgstr ""
 
 msgid ""
 " was selected for\n"
@@ -4567,6 +5616,9 @@ msgstr ""
 " ซึ่งรายการ WireGuard ไม่มีเงื่อนไขก่อนหน้า แม้ว่าโมดูลจะประกาศเงื่อนไขสำหรับ crypto\n"
 " และ UDP-tunnel ก็ตาม การสร้างใหม่จะคืนค่าการพึ่งพา ดังนั้นทั้ง mkinitfs และ\n"
 "ที่ติดตั้งไว้ "
+
+msgid " will stay missing until it is switched on."
+msgstr ""
 
 msgid ""
 " WireGuard tunnels. Import a client configuration\n"
@@ -4722,8 +5774,17 @@ msgstr ""
 "แล้วปิดเมนู คลิกข้างนอก ปิดทันที การปิดจะทำให้การค้นหา เลือก และยืนยัน กลับเป็นค่าเดิม "
 "แต่จะไม่ทำลายแคตตาล็อก"
 
+#, fuzzy
+msgid " writes an "
+msgstr " เครื่องพิมพ์และ\n"
+
 msgid " you are signed in automatically as "
 msgstr " คุณเข้าสู่ระบบอัตโนมัติเป็น "
+
+msgid ""
+" your file, so your\n"
+"wording always wins."
+msgstr ""
 
 msgid ""
 "-compressed rather than Zstandard, because that is what this\n"
@@ -4744,6 +5805,18 @@ msgid ""
 msgstr ""
 ",\n"
 "และเปิดใช้งานที่ลำดับความสำคัญต่ำกว่า เพื่อให้ zram ถูกเติมจนเต็มก่อนเสมอ"
+
+msgid ""
+",\n"
+"because the package manager runs from memory during the upgrade."
+msgstr ""
+
+msgid ""
+",\n"
+"holding the open GPU kernel modules. Installing the kernel package does not "
+"pull it:\n"
+"the driver version is a separate decision, and it is the one\n"
+msgstr ""
 
 msgid ""
 ",\n"
@@ -4787,6 +5860,11 @@ msgstr ""
 
 msgid ""
 ", a\n"
+"couple of audio tracks in "
+msgstr ""
+
+msgid ""
+", a\n"
 "device problem can never leave a release half published."
 msgstr ""
 "ปัญหาอุปกรณ์ a\n"
@@ -4820,6 +5898,9 @@ msgstr ""
 "กราฟิก ภาษาและภูมิภาค และการจัดวางหน้าต่างเป็นช่อง แถบงานมีแผงแยกต่างหากสำหรับเครือข่าย, "
 "Bluetooth, เสียง และพลังงาน"
 
+msgid ", a read and write speed measurement for that partition."
+msgstr ""
+
 msgid ", a resident GTK4 process written for UFLinux"
 msgstr ", โปรเซส GTK4 แบบเรซิเดนต์ที่เขียนขึ้นสำหรับ UFLinux"
 
@@ -4830,8 +5911,16 @@ msgstr ""
 "ภาพ GRUB แบบโดดเดี่ยว ซึ่งคอนฟิกเริ่มต้นที่ฝังอยู่\n"
 "จะระบุตำแหน่ง ESP โดยใช้ไฟล์ตัวบ่งชี้ จากน "
 
+msgid ""
+", add them to\n"
+"the line that starts with "
+msgstr ""
+
 msgid ", adds your account to the "
 msgstr ", เพิ่มบัญชีของคุณเข้าสู่ "
+
+msgid ", an administrator can enable\n"
+msgstr ""
 
 msgid ""
 ", an outside click, or a repeated taskbar click dismisses it. The taskbar "
@@ -4858,9 +5947,20 @@ msgid ", and a "
 msgstr ", และ a "
 
 msgid ""
+", and a machine that needs the unlock before the root\n"
+"filesystem mounts adds "
+msgstr ""
+
+msgid ""
 ", and Banana Pi\n"
 "F3 with "
 msgstr "และ Banana Pi F3 พร้อม "
+
+msgid ""
+", and check the mute\n"
+"key: the microphone mute has its own state and its own light on some "
+"keyboards.\n"
+msgstr ""
 
 msgid ""
 ", and default manual runs build x86_64. Version tags\n"
@@ -4868,6 +5968,15 @@ msgid ""
 msgstr ""
 "และการรันด้วยมือตามค่าเริ่มต้นจะสร้าง x86_64 แท็กเวอร์ชัน\n"
 " และการรันด้วยมือพร้อม "
+
+msgid ""
+", and it\n"
+"loads ahead of the NVIDIA driver. Its firmware lives under\n"
+msgstr ""
+
+#, fuzzy
+msgid ", and it defaults to\n"
+msgstr "ค่าปริยายของ GTK และ GSettings"
 
 msgid ", and its packaged configuration is\n"
 msgstr "และคอนฟิกูเรชันแบบแพ็กเกจของมันคือ\n"
@@ -4895,6 +6004,14 @@ msgstr ", และรายการโปรดบาร์งานที่�
 
 msgid ", and press "
 msgstr ", แล้วกด "
+
+msgid ""
+", and press the key the screen offers to boot.\n"
+"Two are worth knowing: "
+msgstr ""
+
+msgid ", and put the publisher's key in "
+msgstr ""
 
 msgid ", and regenerate the BOLT profiles."
 msgstr ", และสร้างโปรไฟล์ BOLT ขึ้นใหม่"
@@ -4927,6 +6044,16 @@ msgstr ""
 
 msgid ", and the board vendor's tree for "
 msgstr "และต้นไม้ของเคอร์เนลจากผู้ผลิตบอร์ดสำหรับ "
+
+msgid ", and the display blanks on the timers in\n"
+msgstr ""
+
+msgid ""
+", and the Flathub and FlatPark\n"
+"Flatpak remotes, and shows one page per application even when several "
+"sources\n"
+"offer it."
+msgstr ""
 
 msgid ""
 ", and the image also provides\n"
@@ -4968,6 +6095,11 @@ msgstr ""
 "และอินเวนทอรีต้นทางและอินเวนทอรีการสร้างจะบันทึกนโยบายการบีบอัด\n"
 "และเช็กซัมของแพตช์"
 
+msgid ""
+", and they are what a script or a keyboard shortcut\n"
+"uses."
+msgstr ""
+
 msgid ", and used a "
 msgstr ", และใช้ "
 
@@ -4992,12 +6124,13 @@ msgstr ""
 "เนื่องจากการสร้าง\n"
 "สร้าง "
 
+#, fuzzy
 msgid ""
 ", because the package is not in\n"
 "the pinned release's main and community repositories and Alpine's 49 scheme "
 "subpackages would be\n"
-"wasted space. GTK and GSettings pick the theme up from packaged drop-ins, "
-"ReGreet from its\n"
+"wasted space. GTK and GSettings pick the theme up from packaged drop-ins. "
+"Pila uses the "
 msgstr ""
 "เนื่องจากแพ็กเกจไม่ได้อยู่ใน\n"
 "รีโพซิทอรีหลักและรีโพซิทอรีคอมมูนิตี้ของเรลีสที่ปักไว้ และซับแพ็กเกจภายใต้สเกม 49 ของ Alpine "
@@ -5047,6 +6180,12 @@ msgstr ""
 msgid ", choose "
 msgstr ", เลือก "
 
+#, fuzzy
+msgid ""
+", choose a\n"
+"format and save. See "
+msgstr ", เลือกรูปแบบรูปภาพและ "
+
 msgid ", choose the image format and "
 msgstr ", เลือกรูปแบบรูปภาพและ "
 
@@ -5078,6 +6217,9 @@ msgstr ""
 "ไปรอบๆ สิ่งที่คุณต้องการแสดง เครื่องมือนี้สามารถบันทึกรูปภาพเป็น WebP และคัดลอกไปยัง\n"
 "คลิปบอร์ดตามการตั้งค่าของคุณ"
 
+msgid ", each holding an Alpine "
+msgstr ""
+
 msgid ", each with a "
 msgstr ", แต่ละอันมี "
 
@@ -5091,6 +6233,10 @@ msgstr ""
 ", ยูนิตโคเดจินแปดยูนิต การหยุดทำงานเมื่อเกิดแพนิก และไลบรารี Alpine ที่เชื่อมโยงแบบไดนามิก\n"
 "การตั้งค่า ตัวติดตั้ง และการตั้งค่าเมื่อบูตครั้งแรกทำให้สามารถใช้ fat LTO ได้ สร้างตัวติดตั้ง\n"
 "แยกต่างหากโดย "
+
+#, fuzzy
+msgid ", enable "
+msgstr "ซึ่งรองรับ PAM "
 
 msgid ""
 ", fat LTO,\n"
@@ -5112,6 +6258,9 @@ msgstr ", สำหรับแพคเกจ Alpine"
 msgid ", for Flatpak apps."
 msgstr ", สำหรับแอพพลิเคชัน Flatpak"
 
+msgid ", for growing or shrinking a partition into free space."
+msgstr ""
+
 msgid ", from the separate "
 msgstr ", จากส่วนแยกต่างหาก "
 
@@ -5120,6 +6269,9 @@ msgstr ", จากแหล่งเก็บข้อมูล UFLinux ที�
 
 msgid ", GTK4 and libadwaita"
 msgstr ", GTK4 และ libadwaita"
+
+msgid ", in your own folder."
+msgstr ""
 
 msgid ""
 ", launched on demand. Screenshots are saved as WebP\n"
@@ -5144,6 +6296,10 @@ msgid ""
 "there. On a machine with no working local display, "
 msgstr ""
 "เข้าสู่ระบบด้วยบัญชีของคุณ แล้วตรวจสอบระบบจากตรงนั้น บนเครื่องที่ไม่มีหน้าจอท้องถิ่นที่ใช้งานได้ "
+
+#, fuzzy
+msgid ", look at "
+msgstr " รากที่ "
 
 msgid ""
 ", matching the repository\n"
@@ -5170,8 +6326,22 @@ msgstr ""
 msgid ", no NetworkManager, and no "
 msgstr ", ไม่มี NetworkManager และไม่มี "
 
+#, fuzzy
+msgid ", no session picker"
+msgstr "การต้อนรับ, adw-gtk3 มืด, ไม่มีตัวเลือกเซสชัน"
+
 msgid ", normally under "
 msgstr ", โดยปกติอยู่ภายใต้ "
+
+msgid ""
+", not a new component; memory compression is\n"
+"documented in "
+msgstr ""
+
+msgid ""
+", on a logical volume of its own, so reinstalling\n"
+"the system does not have to touch them."
+msgstr ""
 
 msgid ", OpenRC service, PAM and D-Bus/polkit data"
 msgstr ", บริการ OpenRC, PAM และข้อมูล D-Bus/polkit"
@@ -5181,6 +6351,9 @@ msgstr ", หรือ\n"
 
 msgid ", or "
 msgstr ", หรือ "
+
+msgid ", or a file of your own under\n"
+msgstr ""
 
 msgid ", or another resolver alongside ConnMan."
 msgstr ", หรือเรโซลเวอร์อื่นควบคู่กับ ConnMan"
@@ -5197,6 +6370,9 @@ msgstr ""
 msgid ", or open the Start menu and choose "
 msgstr "หรือเปิดเมนูเริ่มแล้วเลือก "
 
+msgid ", or packaged software with\n"
+msgstr ""
+
 msgid ""
 ", or pair the current tab\n"
 "with the most recently used tab by pressing "
@@ -5206,6 +6382,13 @@ msgstr ""
 
 msgid ", or run "
 msgstr "หรือเรียกใช้ "
+
+msgid ""
+", or the hub the entry came from. Download sizes are shown for packaged\n"
+"software only: the Flatpak hubs do not publish a size, so a Flatpak offer "
+"shows what\n"
+"it can."
+msgstr ""
 
 msgid ", or:"
 msgstr ", หรือ:"
@@ -5225,6 +6408,15 @@ msgstr ""
 " เป็นไบนารีแยกต่างหาก ดังนั้นการปิดใช้งานเว็บเกตเวย์จึงทำให้ลิสเนอร์ของมันถูกลบไปด้วย\n"
 " สามารถปิดใช้งานหน้านี้ทั้งหมด เปลี่ยนเป็น HTTP ธรรมดา หรือกำหนดใบรับรองของคุณเอง\n"
 "แทนใบรับรองที่ลงนามโดยตนเองซึ่งมัน"
+
+msgid ""
+", package by package. The dependency list is treated as\n"
+"a description of advertised features: an application that offers per-process "
+"network\n"
+"usage depends on the tool that measures it, because otherwise the feature is "
+"a blank\n"
+"row rather than a program."
+msgstr ""
 
 msgid ""
 ", Pila chooses the monitor that received the keyboard activation;\n"
@@ -5271,6 +6463,10 @@ msgstr ""
 
 msgid ", runs "
 msgstr ", ทำงาน "
+
+#, fuzzy
+msgid ", select the drive and read its "
+msgstr "เลือกไดรฟ์ใน "
 
 msgid ""
 ", select your access point,\n"
@@ -5343,6 +6539,16 @@ msgstr ""
 "มีการติดตั้งสองรสไว้ข้างๆ กัน"
 
 msgid ""
+", so a player or\n"
+"a viewer has something to show before you have copied anything over. They "
+"are yours\n"
+"to delete."
+msgstr ""
+
+msgid ", so a program has to ask for them rather than get them by default;\n"
+msgstr ""
+
+msgid ""
 ", so from a serial console you can log in with your account, stop\n"
 "greetd if needed, and run "
 msgstr ""
@@ -5398,6 +6604,11 @@ msgstr ""
 "ดังนั้นจึงไม่มีการเร่งความเร็ว 3D และเดสก์ท็อปทำงานด้วยการเรนเดอร์ด้วยซอฟต์แวร์ "
 "วางแผนที่จะควบคุมบอร์ดผ่านคอนโซลอนุกรม ("
 
+msgid ""
+", so you\n"
+"can start without the driver when it is the thing that broke."
+msgstr ""
+
 msgid ", so you can find a setting by name instead of hunting for it."
 msgstr "เพื่อให้คุณหาค่าตั้งพบจากชื่อได้ ไม่ต้องนั่งไล่หา"
 
@@ -5418,15 +6629,45 @@ msgstr ""
 msgid ", the "
 msgstr ", สิ่งนั้น "
 
+msgid ""
+", the drive's own health report: temperature, reallocated\n"
+"sectors, power-on hours and the drive's own verdict. A failing report is "
+"worth\n"
+"acting on while the machine still boots."
+msgstr ""
+
 msgid ", the IronRDP-based server that ships\n"
 msgstr "เซิร์ฟเวอร์ที่ใช้ IronRDP ซึ่งจัดส่ง\n"
+
+msgid ""
+", the module that lets a data-centre\n"
+"Tesla or Quadro card use the desktop features its firmware locks. It is "
+"inert until\n"
+"you ask for it: put "
+msgstr ""
+
+msgid ", the partitions inside a volume group. UFLinux installs\n"
+msgstr ""
+
+msgid ""
+", the release you are\n"
+"on ("
+msgstr ""
 
 msgid ""
 ", the signed APKv3 repository for UFLinux apps, system packages and kernels."
 msgstr ", เซ็นชื่อ APKv3 สำหรับแอพพลิเคชัน UFLinux, แพกเกจระบบ และเคอร์เนล"
 
+msgid ""
+", the System map, the module certificate and, on\n"
+"board targets, a "
+msgstr ""
+
 msgid ", the tool behind "
 msgstr "เครื่องมือที่อยู่เบื้องหลัง "
+
+msgid ", the value of "
+msgstr ""
 
 msgid ""
 ", the VideoCore firmware, and the device-tree overlays, all\n"
@@ -5465,6 +6706,9 @@ msgstr ""
 "แคชของ Cargo และคอมไพเลอร์จะถูกทำให้อ่านได้โดยทุกคน เนื่องจาก abuild "
 "ทิ้งแคชเหล่านี้ไว้โดยมีเจ้าของเป็น uid 1000 พร้อมโหมด 640 "
 "และผู้ใช้โฮสต์ที่บีบอัดหรือคืนค่าไดเรกทอรีแคชก็จะไม่สามารถอ่านแคชเหล่านี้ได้ในกรณีอื่น"
+
+msgid ", together with the package cache."
+msgstr ""
 
 msgid ""
 ", trained on\n"
@@ -5514,6 +6758,11 @@ msgid ", verify the new key and install Zstandard-enabled apk-tools using the "
 msgstr ", ตรวจสอบกุญแจใหม่ และติดตั้ง apk-tools ที่รองรับ Zstandard โดยใช้ "
 
 msgid ""
+", where a program has a part that needs different privileges or a\n"
+"different set of libraries than its window does."
+msgstr ""
+
+msgid ""
 ", which\n"
 "does need root. "
 msgstr ""
@@ -5527,11 +6776,39 @@ msgstr ""
 ", ซึ่ง\n"
 "สากล "
 
+#, fuzzy
+msgid ""
+", which carries the\n"
+"boot files, and "
+msgstr ", ซึ่งรันสิ่งที่แท้จริง "
+
+msgid ""
+", which carries the module tree. The\n"
+"kernel package depends on the modules package at exactly its own release, so "
+"install\n"
+"the two together and the dependency keeps them together afterwards. The boot "
+"files\n"
+"are named after the flavour — "
+msgstr ""
+
 msgid ", which invokes "
 msgstr ", ซึ่งเรียกใช้ "
 
+msgid ""
+", which is why\n"
+"Store asks for your password the first time. To install without any "
+"authentication,\n"
+"change "
+msgstr ""
+
+msgid ", which is why the first Flatpak install asks for your password.\n"
+msgstr ""
+
 msgid ", which needs the "
 msgstr ", ซึ่งต้องการ "
+
+msgid ", which only recommends the programs above."
+msgstr ""
 
 msgid ""
 ", which only ships in the Arrow\n"
@@ -5584,6 +6861,15 @@ msgid ""
 msgstr "ซึ่งหน้านี้ระบุไว้ เพื่อไม่ให้สแกนเนอร์ที่ขาดถูกอ่านว่าเป็นความล้มเหลว แยก\n"
 
 msgid ""
+", which write a saved copy of a\n"
+"whole drive to a device, or save a device to a file."
+msgstr ""
+
+#, fuzzy
+msgid ", whichever scope you choose."
+msgstr " บนเดสก์ท็อปสด หรือเลือก "
+
+msgid ""
 ", whose firmware reads an uncompressed or gzip\n"
 "initramfs. See "
 msgstr ""
@@ -5611,6 +6897,15 @@ msgstr ""
 msgid ", with\n"
 msgstr ", พร้อม\n"
 
+#, fuzzy
+msgid ", with "
+msgstr " กับ "
+
+msgid ""
+", with a choice of file system and an\n"
+"optional name. Formatting erases what is on it, so check the drive first."
+msgstr ""
+
 msgid ", with its modules in "
 msgstr "โดยมีโมดูลของมันใน "
 
@@ -5624,8 +6919,15 @@ msgstr ""
 msgid ", writing below\n"
 msgstr ", เขียนด้านล่าง\n"
 
+msgid "; a source that is switched off in "
+msgstr ""
+
 msgid "; each has its own "
 msgstr "; แต่ละอย่างมีของตัวเอง "
+
+#, fuzzy
+msgid "; for the network,\n"
+msgstr "สแกนเครือข่าย"
 
 msgid ""
 "; hardware encoding requires a supported GPU and driver. The desktop "
@@ -5648,6 +6950,11 @@ msgid ""
 msgstr ""
 "; การพึ่งพาบริการ\n"
 "ยังคงกำหนดลำดับ ตั้ง "
+
+msgid ""
+"; the layout you choose there is the one the greeter\n"
+"uses."
+msgstr ""
 
 msgid ""
 "; the packaged schema override is what keeps the theme, icons, cursor and\n"
@@ -5711,6 +7018,10 @@ msgstr ""
 "นั่นคือการแลกเปลี่ยนโดยเจตนาระหว่างความเข้มงวดกับความสามารถในการสร้างไดรเวอร์\n"
 "ด้วยตนเอง"
 
+#, fuzzy
+msgid ": a system whose "
+msgstr "ระบบที่ติดตั้งแล้วกำหนด "
+
 msgid ""
 ": Alpine annotations can contain non-SPDX strings or omit\n"
 "boolean operators, and the inventory does not guess how to reinterpret them."
@@ -5744,12 +7055,27 @@ msgstr ""
 "mount ดิสก์ที่ประกอบเสร็จแล้วจะถูกอ่านซ้ำและตรวจสอบเรขาคณิต ตัวระบุ ไฟล์บูต และการบีบอัด "
 "initramfs ก่อนการบีบอัด"
 
+msgid ": log out to end it. See "
+msgstr ""
+
+msgid ""
+": most recipes build with Clang and link-time optimisation,\n"
+"and the busiest ones use profile-guided optimisation on the native "
+"architectures,\n"
+"where the training run can be measured rather than emulated."
+msgstr ""
+
 msgid ""
 ": Papirus and\n"
 "GNOME's "
 msgstr ""
 ": ปาปิรัสและ\n"
 "GNOME's "
+
+msgid ""
+": reallocated or\n"
+"pending sectors and a failing verdict mean the drive, not the software.\n"
+msgstr ""
 
 msgid ""
 ": screenshot format and\n"
@@ -5781,6 +7107,13 @@ msgstr ""
 "แพ็กเกจ\n"
 "ไม่อยู่ในเรพอซิทอรี main และ community ของเรลีสที่ติดป้ายกำกับ และซับแพ็กเกจ 49 scheme\n"
 "ของ Alpine จะเป็นพื้นที่ที่สูญเปล่า ไวแอร์เรนต์นี้ถูกส่งมอบในรูปแบบของตัวเอ "
+
+msgid ""
+": the upstream source, pinned to one commit or release, with its\n"
+"checksum. A pin is a commit, not a branch, so a rebuild months later "
+"produces the\n"
+"same binary."
+msgstr ""
 
 msgid ""
 ": those APKs are built, signed and published so device disk images can\n"
@@ -5964,6 +7297,12 @@ msgid ""
 msgstr "ตัวเลขพื้นที่ว่างสองค่าจาก "
 
 msgid ""
+".\n"
+"Those applications land in your own folder and only you can see or update "
+"them."
+msgstr ""
+
+msgid ""
 ". A\n"
 "live image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The "
 "PowerPC\n"
@@ -5975,11 +7314,45 @@ msgstr ""
 "ใช้ 8 GiB ระบบที่ติดตั้งแล้วและภาพอุปกรณ์ช่วยให้ใช้ swap แบบบีบอัดได้ ดู\n"
 
 msgid ""
+". A drive that appears there but will not mount\n"
+"usually has a file system the machine does not know."
+msgstr ""
+
+msgid ""
+". A package that cannot\n"
+"build on an emulated architecture says so here rather than failing the "
+"release."
+msgstr ""
+
+msgid ""
 ". A regular installation creates the account during\n"
 "installation and goes straight to sign-in on the next boot."
 msgstr ""
 "การติดตั้งแบบปกติจะสร้างบัญชีระหว่าง\n"
 "การติดตั้ง และเข้าสู่ระบบโดยตรงเมื่อเริ่มระบบครั้งถัดไป"
+
+msgid ""
+". A remote session is not locked by that key, because ending\n"
+"the session is the way to leave it. See\n"
+msgstr ""
+
+msgid ""
+". A software path means the driver was not usable; the graphics driver is "
+"then the thing to look at."
+msgstr ""
+
+msgid ""
+". A UFLinux desktop is\n"
+"configured to open that with UFLinux Software, so the link opens the "
+"application's own\n"
+"page in the Store on your machine, and the install runs there with your "
+"source and\n"
+"scope choices. It is a handoff rather than a download: on a machine without "
+"the\n"
+"Store, or an operating system that is not UFLinux, the link has nothing to "
+"hand the\n"
+"application to and nothing happens."
+msgstr ""
 
 msgid ""
 ". Adding a board is a\n"
@@ -6098,6 +7471,11 @@ msgstr ""
 "การอัปเกรดเรพอซิโทรีสาธารณะยังไม่ได้รับการตรวจสอบในเครื่อง การเปรียบเทียบ Clean-build "
 "ครอบคลุมการควบคุม APK\n"
 "แบบไม่ลงนามและพายโหลดข้อมูล ไม่ใช่ ISO ทั้งหมดที่เหมือ"
+
+msgid ""
+". If that works, the driver is the place to\n"
+"look; "
+msgstr ""
 
 msgid ""
 ". Images also ship an SPDX inventory of what is\n"
@@ -6229,8 +7607,18 @@ msgstr ""
 "การทดสอบภาพถ่ายสดใช้ 8 GiB ของ RAM บนสถาปัตยกรรมทั้งหมด4แบบ ภาพ PowerPC ใช้ไอคอน "
 "Adwaita เป็นค่าปริยาย"
 
+msgid ""
+". Local and Moonlight sign-in then\n"
+"ask for a username and password. "
+msgstr ""
+
 msgid ". Mount the boot filesystem at "
 msgstr "มอนต์ระบบไฟล์บูตที่ "
+
+msgid ""
+". Move that folder\n"
+"away and log in again for a fresh session;\n"
+msgstr ""
 
 msgid ""
 ". No\n"
@@ -6263,6 +7651,10 @@ msgstr ""
 msgid ". Old repository addresses have no redirects."
 msgstr "ที่อยู่คลังเก่าไม่มีการเปลี่ยนเส้นทาง"
 
+#, fuzzy
+msgid ". Old repository addresses have no redirects.\n"
+msgstr "ที่อยู่คลังเก่าไม่มีการเปลี่ยนเส้นทาง"
+
 msgid ". On a serial console, use\n"
 msgstr "บนคอนโซลแบบอนุกรม ให้ใช้\n"
 
@@ -6275,6 +7667,10 @@ msgstr ""
 
 msgid ". On device images, create your account on first boot."
 msgstr ". บนภาพอุปกรณ์ สร้างบัญชีของคุณเมื่อเริ่มต้นใช้งานครั้งแรก"
+
+#, fuzzy
+msgid ". On the "
+msgstr " บน "
 
 msgid ". On the desktop, pick "
 msgstr ". บนเดสก์ท็อป เลือก "
@@ -6322,6 +7718,11 @@ msgstr ""
 "เอาต์พุตอยู่ในแท็บแยกกัน เลือกชื่ออุปกรณ์เพื่อเลือกอุปกร"
 
 msgid ""
+". Reallocated or pending sectors mean the drive is\n"
+"failing, not the software."
+msgstr ""
+
+msgid ""
 ". Record immutable commits and actual archive hashes — avoid\n"
 "moving branches and tags as build inputs."
 msgstr ""
@@ -6356,6 +7757,10 @@ msgid ""
 msgstr ""
 "งานชาร์ดและไดเรกทอรีแคชต้องแยกจากกันสำหรับการบิลด์พร้อมกัน\n"
 " ชาร์ดรองรับเฉพาะ "
+
+#, fuzzy
+msgid ". Signing in runs "
+msgstr "การเข้าสู่ระบบ"
 
 msgid ""
 ". Some actions in\n"
@@ -6430,8 +7835,18 @@ msgstr ""
 msgid ". The configuration is generated by\n"
 msgstr "การกำหนดค่าถูกสร้างโดย\n"
 
+msgid ""
+". The desktop itself is not part of the application set: the\n"
+"session needs "
+msgstr ""
+
 msgid ". The everyday commands:"
 msgstr ". คำสั่งที่ใช้บ่อย:"
+
+msgid ""
+". The first list has to be assembled from the enabled sources before it can "
+"be searched."
+msgstr ""
 
 msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, "
@@ -6440,6 +7855,12 @@ msgid ""
 msgstr ""
 "ตัวจัดรูปแบบยังตั้งระบบไฟล์ UUID เป็น GUID ของพาร์ทิชันรูทด้วย และ\n"
 " initramfs ของ Alpine ส่ง root ให้ BusyBox "
+
+#, fuzzy
+msgid ". The four panels are "
+msgstr ""
+".\n"
+"ค่าเริ่มต้นคือ "
 
 msgid ""
 ". The full matrix\n"
@@ -6621,11 +8042,25 @@ msgid ". This one switch does four things:"
 msgstr ". สวิตช์เดียวนี้ทำสี่อย่าง:"
 
 msgid ""
+". This page\n"
+"is the reference for where those packages come from and how the machine "
+"trusts\n"
+"them. For the everyday tasks, see\n"
+msgstr ""
+
+msgid ""
 ". UFlinux is already installed.\n"
 "You can complete setup without internet access."
 msgstr ""
 "UFlinux ติดตั้งไว้แล้ว\n"
 "คุณสามารถเสร็จสิ้นการตั้งค่าได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต"
+
+msgid ""
+". UFLinux supplies the translations\n"
+"for its own tools and for the launchers whose upstream ships none, so the "
+"menu\n"
+"reads in one language rather than a mixture."
+msgstr ""
 
 msgid ""
 ". Uncommenting a value\n"
@@ -6637,6 +8072,17 @@ msgstr ""
 
 msgid ". Use "
 msgstr ". ใช้ "
+
+#, fuzzy
+msgid ""
+". What the\n"
+"entries are for is in "
+msgstr "สิ่งที่ initramfs บรรจุอยู่"
+
+msgid ""
+". Wi-Fi and networking behave the same way from the\n"
+"network panel."
+msgstr ""
 
 msgid ". You can also install from a fresh image."
 msgstr ". คุณสามารถติดตั้งจากอิมเมจใหม่ได้ด้วย"
@@ -6658,6 +8104,10 @@ msgid ""
 msgstr ""
 "\"รองรับ\" ในที่นี้หมายความว่าเป้าหมายเป็นส่วนหนึ่งของการบิลด์ปกติ และไม่ได้ถูกทำเครื่องหมาย\n"
 "ว่าเป็นเชิงทดลองในเมทริกซ์การป "
+
+#, fuzzy
+msgid "(standard kernel)"
+msgstr "ระดับ Zstandard 12"
 
 msgid ""
 ")\n"
@@ -6692,6 +8142,11 @@ msgstr ""
 
 msgid ") and type "
 msgstr ") แล้วพิมพ์ "
+
+msgid ""
+") and type your own\n"
+"password. Your account was added to the "
+msgstr ""
 
 msgid ") had "
 msgstr ") มี "
@@ -6735,6 +8190,10 @@ msgstr ""
 ") ซึ่งมีขนาดเล็กกว่าและมีค่าใช้จ่ายในการตรวจสอบต่ำกว่าค่าเริ่มต้น RSA-4096/SHA-256 "
 "และหมายความว่าโมดูลที่จัดส่งมาพร้อมโมดูลลงนามจริง แทนที่จะทำให้เคอร์เนลเสียหาย "
 "ใบรับรองที่ตรงกันจะถูกจัดส่งมาพร้อมแต่ละแพ็กเกจเคอร์เนลที่ "
+
+#, fuzzy
+msgid "), and a "
+msgstr ", และ a "
 
 msgid ""
 "), and caps the writeback backlog\n"
@@ -6935,6 +8394,24 @@ msgstr "942.00 ไมโครไบต์"
 msgid "945.00 MiB"
 msgstr "945.00 มิลลิเบย์"
 
+msgid "a"
+msgstr ""
+
+msgid "A "
+msgstr ""
+
+#, fuzzy
+msgid "A built package is published to the "
+msgstr ""
+"\n"
+"แพ็กเกจ และเปิดใช้งานใน "
+
+msgid "A change to a display undid itself."
+msgstr ""
+
+msgid "A checklist for proposing one"
+msgstr ""
+
 msgid ""
 "a claim that overstates what upstream actually claims — the project is "
 "careful about hedging,\n"
@@ -6945,6 +8422,10 @@ msgstr ""
 "hedging\n"
 " และหน้าที่ระบุว่า \"supported\" ในขณะที่ upstream ระบุว่า \"built but never booted\" "
 "ถือเป็นบั๊ก;"
+
+#, fuzzy
+msgid "A command line in the desktop; "
+msgstr "บันทึกเดสก์ท็อป"
 
 msgid ""
 "A controlled ConnMan D-Bus fixture for credentials, cancellation, network "
@@ -6967,8 +8448,40 @@ msgstr ""
 "network\n"
 "access สิทธิ์ root และพื้นที่ว่างอย่างน้อย 10 GiB — มากกว่านี้หากคุณเก็บไบลด์หลายตัวไว้"
 
+msgid "A drive can say more than one thing about itself:"
+msgstr ""
+
 msgid "A few UFLinux commands are handy on their own:"
 msgstr "คำสั่ง UFlinux บางตัวมีประโยชน์ในตัวเอง:"
+
+#, fuzzy
+msgid "A file in "
+msgstr " ไฟล์:"
+
+msgid ""
+"A Flatpak can be installed for everyone on the machine or for you alone. "
+"The\n"
+"choice is "
+msgstr ""
+
+msgid ""
+"A Flatpak from a catalogue that is not the project's own repository is not "
+"built\n"
+"or signed by UFLinux. Store says which catalogue an entry came from."
+msgstr ""
+
+msgid ""
+"A Flatpak is larger, because it brings its own runtimes, and updates on its "
+"own\n"
+"schedule. It is often the only way to get an application that no repository\n"
+"packages."
+msgstr ""
+
+msgid "A FlatPark entry has no description or screenshots."
+msgstr ""
+
+msgid "A flavour is published as two packages: "
+msgstr ""
 
 msgid ""
 "A freshly installed or updated machine normally shows the login screen on "
@@ -6981,6 +8494,16 @@ msgstr ""
 "หากคุณเปลี่ยนฮาร์ดแวร์กราฟิกหรือไดรเวอร์แล้วจอยังดำหรือกลับเป็นการแสดงแบบพื้นฐาน "
 "เปลี่ยนไปคอนโซลข้อความด้วย "
 
+msgid "A group of notification banners above the taskbar clock"
+msgstr ""
+
+msgid "A keyboard layout that is wrong at the sign-in screen is set in\n"
+msgstr ""
+
+msgid ""
+"A line in the Store's alias file, so the application is findable by name."
+msgstr ""
+
 msgid "A lock means the suite needs a connection to download."
 msgstr "ล็อกหมายความว่าชุดนั้นจำเป็นต้องมีการเชื่อมต่อเพื่อดาวน์โหลด"
 
@@ -6991,14 +8514,44 @@ msgstr ""
 "การเปลี่ยน lockfile\n"
 "ต้องมีไดเรกทอรีงานใหม่"
 
+msgid "A maintainer bumps by hand to pin something "
+msgstr ""
+
 msgid "a missing step or wrong flag in a procedure;"
 msgstr "ขั้นตอนที่ขาดหายไปหรือแฟล็กที่ผิดในขั้นตอนการดำเนินงาน;"
+
+#, fuzzy
+msgid "A name in "
+msgstr " ชื่อ "
+
+msgid "A network will not join."
+msgstr ""
+
+msgid "A new account starts with the usual "
+msgstr ""
 
 msgid "a new regular user with password-authenticated "
 msgstr "ผู้ใช้ทั่วไปรายใหม่ที่ผ่านการยืนยันตัวตนด้วยรหัสผ่าน "
 
 msgid "A notification fades away on its own, but it is not gone. Open the "
 msgstr "การแจ้งเตือนจางหายไปเอง แต่มันไม่ได้หายไปไหน เปิด "
+
+msgid ""
+"A package that installs a binary is not yet an application a person can "
+"find. Four\n"
+"files decide what a user sees:"
+msgstr ""
+
+msgid ""
+"A publication is checked before it goes out: the core packages must be "
+"present for\n"
+"every architecture, the applications UFLinux ships must all be there, the "
+"NVIDIA\n"
+"package must exist on "
+msgstr ""
+
+msgid "A remote session is not locked by "
+msgstr ""
 
 msgid ""
 "A repository that is down, unplugged or behind a captive portal is a fact "
@@ -7042,8 +8595,44 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "ระบบขนาดเล็ก มีพื้นที่สำหรับไอเดียของคุณ"
 
+msgid "A smaller catalogue maintained by the Flatpak community itself."
+msgstr ""
+
+msgid "A submenu with the entries below. Press "
+msgstr ""
+
+msgid ""
+"A UFLinux desktop arrives with a small set of applications that covers "
+"everyday\n"
+"work, plus the UFLinux tools that run the desktop itself. They are installed "
+"as\n"
+"separate packages, so removing one never pulls the desktop away and adding\n"
+"another never replaces what is already there."
+msgstr ""
+
+msgid ""
+"A UFLinux terminal has the ordinary Alpine and POSIX tools in it, plus one "
+"group\n"
+"of programs that carry the "
+msgstr ""
+
+msgid "A USB stick, memory card or phone shows up in the sidebar of "
+msgstr ""
+
+msgid ""
+"A useful report says: what you expected, what happened instead, the output "
+"of\n"
+msgstr ""
+
 msgid "A Wayland desktop"
 msgstr "เดสก์ท็อป Wayland"
+
+msgid "A window is placed badly and stays that way."
+msgstr ""
+
+#, fuzzy
+msgid "A year, unchanged."
+msgstr " การตั้งค่ายังคงไม่เปลี่ยนแปลง"
 
 msgid "aarch64"
 msgstr "aarch64"
@@ -7085,6 +8674,12 @@ msgstr ""
 "การกระทำที่เครื่องของคุณทำไม่ได้ เช่น การระงับบนฮาร์ดแวร์ที่ไม่มี "
 "จะแสดงเป็นสีเทามากกว่าที่จะล้มเหลวหลังคุณคลิก พฤติกรรมของปุ่มเพาเวอร์จริงเป็นการตั้งค่าแยกใน "
 
+msgid "Add a line to "
+msgstr ""
+
+msgid "Add a mail account to start reading and writing your email."
+msgstr ""
+
 msgid ""
 "Add any of these to the kernel command line to disable the splash and keep "
 "normal boot\n"
@@ -7109,11 +8704,23 @@ msgstr ""
 "คำขอจับคู่ที่สอดคล้องกันในการตั้งค่า สำหรับบรรทัดคำสั่ง Moonlight Qt\n"
 " เลือก "
 
+#, fuzzy
+msgid "Add User"
+msgstr "เพิ่ม "
+
 msgid "Add-ons and themes"
 msgstr "ส่วนเสริมและธีม"
 
 msgid "Adding a printer"
 msgstr "การเพิ่มเครื่องพิมพ์"
+
+#, fuzzy
+msgid "Adding an application"
+msgstr " แอป"
+
+#, fuzzy
+msgid "Adding another source"
+msgstr "การอัปเดตซอร์สที่ยึดไว้"
 
 msgid "Additional requirements"
 msgstr "ข้อกำหนดเพิ่มเติม"
@@ -7127,8 +8734,18 @@ msgstr "ปรับเสียงและพลังงาน"
 msgid "Administration goes through a named user with "
 msgstr "การดูแลจัดการดำเนินการผ่านผู้ใช้ที่กำหนดชื่อโดย "
 
+#, fuzzy
+msgid "Administrator password."
+msgstr ""
+" โดยไม่มี\n"
+"รหัสผ่าน"
+
 msgid "Adopting a fork"
 msgstr "การนำ fork มาใช้"
+
+#, fuzzy
+msgid "Advanced options"
+msgstr "ตัวเลือกเพิ่มเติม"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Adwaita"
@@ -7187,6 +8804,9 @@ msgstr "หลังจากมอนต์ระบบไฟล์ทั้ง
 msgid "After upgrading, review "
 msgstr "หลังจากอัปเกรด โปรดตรวจสอบ "
 
+msgid "Algorithm"
+msgstr ""
+
 msgid "All"
 msgstr "ทั้งหมด"
 
@@ -7198,6 +8818,12 @@ msgstr "แอปทั้งหมด"
 
 msgid "All desktops"
 msgstr "เดสก์ท็อปทั้งหมด"
+
+msgid "All users"
+msgstr ""
+
+msgid "All users or only you"
+msgstr ""
 
 msgid "Alpine"
 msgstr "Alpine"
@@ -7244,6 +8870,39 @@ msgstr "Alt+Up"
 msgid "Amberol"
 msgstr "Amberol"
 
+msgid "An application appears twice in the Start menu."
+msgstr ""
+
+msgid "An application is not in the list at all."
+msgstr ""
+
+msgid "An application reaches a UFLinux desktop by one of two routes. It is "
+msgstr ""
+
+msgid ""
+"An application that no repository packages can still be installed, because "
+"Flathub and\n"
+"FlatPark are configured on every desktop. That route costs the vendor one "
+"upload and\n"
+"no recipe, and the application arrives with its own libraries, which is also "
+"its\n"
+"drawback: it is larger, it updates on its own schedule, and it is not built "
+"or signed\n"
+"by the project. Where an application matters to the desktop itself — the "
+"file manager,\n"
+"the Store, the browser — it is packaged. Where it is a game or a vendor's "
+"own tool,\n"
+"Flatpak is usually the better deal for everyone.\n"
+msgstr ""
+
+msgid ""
+"An application's own settings and cache always go to your home folder, "
+"under\n"
+msgstr ""
+
+msgid "An AppStream "
+msgstr ""
+
 msgid ""
 "An architecture name does not guarantee an ISO can boot every board using "
 "that CPU.\n"
@@ -7284,6 +8943,9 @@ msgstr ""
 msgid "An installation from an earlier release has an "
 msgstr "การติดตั้งจากเวอร์ชันก่อนหน้ามี "
 
+msgid "an installed Flatpak application's own settings and data"
+msgstr ""
+
 msgid ""
 "An installed machine lists no boot menu. It goes from the firmware straight "
 "to the startup\n"
@@ -7305,6 +8967,14 @@ msgstr "ระบบที่ติดตั้งแล้วได้รับ
 
 msgid "An unpacked package gets no triggers and "
 msgstr "แพ็กเกจที่แตกออกมาจะไม่ได้รับทริกเกอร์ และ "
+
+msgid ""
+"An update never silently replaces a file you edited. It writes the packaged\n"
+"version beside it with an "
+msgstr ""
+
+msgid "An update stopped halfway."
+msgstr ""
 
 msgid "and every installed musl split package in one transaction"
 msgstr "และแพ็กเกจ musl split ที่ติดตั้งแล้วทุกแพ็กเกจในธุรกรรมเดียว"
@@ -7330,6 +9000,12 @@ msgstr ""
 "ท"
 
 msgid ""
+"Anything you had to patch is a patch with a comment, and a link to the "
+"upstream\n"
+"issue where it was sent."
+msgstr ""
+
+msgid ""
 "Anything you install can notify you. Out of the box you will most often see "
 "them from\n"
 msgstr "ทุกอย่างที่คุณติดตั้งส่งการแจ้งเตือนถึงคุณได้ ปกติคุณจะเห็นมันบ่อยที่สุดจาก\n"
@@ -7343,8 +9019,25 @@ msgstr "รูปลักษณ์และธีม"
 msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
 msgstr "การตั้งค่ารูปลักษณ์โดยเลือก Dark พร้อมวอลเปเปอร์ Dark Ivy"
 
+#, fuzzy
+msgid "Application"
+msgstr "แอปพลิเคชัน"
+
+msgid ""
+"Application names, descriptions and search keywords are translated for the "
+"whole\n"
+"preinstalled set and shown in the display language you chose in\n"
+msgstr ""
+
+#, fuzzy
+msgid "applications"
+msgstr "แอปพลิเคชัน"
+
 msgid "Applications"
 msgstr "แอปพลิเคชัน"
+
+msgid "Applications and their data live under "
+msgstr ""
 
 msgid "Apply"
 msgstr "เริ่มใช้"
@@ -7357,6 +9050,9 @@ msgstr "การนำการกำหนดค่าที่เปลี่
 
 msgid "Apps"
 msgstr "แอป"
+
+msgid "Apps post notifications as banners in the corner of the screen."
+msgstr ""
 
 msgid "Architecture"
 msgstr "สถาปัตยกรรม"
@@ -7372,8 +9068,15 @@ msgstr ""
 msgid "Architectures and boot"
 msgstr "สถาปัตยกรรมและการบูต"
 
+#, fuzzy
+msgid "Archive Manager"
+msgstr "โปรแกรมจัดการไฟล์"
+
 msgid "Area"
 msgstr "พื้นที่"
+
+msgid "Arithmetic, units and programming modes"
+msgstr ""
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr "Arrow Dragon Q6A และอื่น ๆ ที่คล้ายกัน"
@@ -7392,6 +9095,12 @@ msgstr "งานศิลปะและใบอนุญาต"
 
 msgid "Artwork and licenses"
 msgstr "งานศิลป์และใบอนุญาต"
+
+msgid "Ask for a fresh list of networks."
+msgstr ""
+
+msgid "Asking for help"
+msgstr ""
 
 msgid "Aspect"
 msgstr "แอสเพกต์"
@@ -7418,6 +9127,10 @@ msgstr "เสียงและความสว่าง"
 
 msgid "Audio controls speak the PulseAudio client protocol to "
 msgstr "ตัวควบคุมเสียงใช้โปรโตคอลไคลเอนต์ PulseAudio กับ "
+
+#, fuzzy
+msgid "Authentication"
+msgstr "เอกสาร"
 
 msgid "Authorized helper, its D-Bus service and polkit rules"
 msgstr "ตัวช่วยที่ได้รับอนุญาต บริการ D-Bus และกฎ polkit ของตัวนั้น"
@@ -7465,6 +9178,19 @@ msgid "BBRv3 as the default congestion control"
 msgstr "BBRv3 เป็นการควบคุมความแออัดตามค่าเริ่มต้น"
 
 msgid ""
+"Because a package file is named after its checksum, a new version can never\n"
+"overwrite a file a machine already has, and a partially downloaded package "
+"cannot\n"
+"look like a complete one. Each publication is a directory of its own and "
+"the\n"
+"server switches to it atomically; the current generation and the two before "
+"it\n"
+"stay available, so a machine that is mid-download during a publication "
+"finishes\n"
+"against the copy it started from."
+msgstr ""
+
+msgid ""
 "Before release, review PSS, idle CPU, mapped-frame latency, binary and ISO "
 "size, and physical\n"
 "hardware coverage separately. The x86_64 BIOS job exercises simulated Wi-Fi "
@@ -7495,6 +9221,13 @@ msgstr "ก่อนที่คุณจะเปลี่ยนดิสทร
 msgid "Before your first upgrade"
 msgstr "ก่อนที่คุณจะอัพเกรดครั้งแรก"
 
+msgid "below"
+msgstr ""
+
+#, fuzzy
+msgid "Benchmark"
+msgstr "เรียกใช้ Benchmark"
+
 msgid ""
 "Beside the Start button, application buttons come from the pinned favourites "
 "in\n"
@@ -7514,6 +9247,10 @@ msgstr "BIOS (เฉพาะไอเมจ PC)"
 
 msgid "BIOS and UEFI"
 msgstr "BIOS และ UEFI"
+
+#, fuzzy
+msgid "BitTorrent Client"
+msgstr " ไคลเอนต์ BitTorrent"
 
 msgid "Bluetooth"
 msgstr "บลูทูธ"
@@ -7569,6 +9306,9 @@ msgstr "บูท "
 msgid "Boot an ISO that matches your architecture and firmware. Prebuilt\n"
 msgstr "บูต ISO ที่ตรงกับสถาปัตยกรรมและเฟิร์มแวร์ของคุณ สร้างไว้ล่วงหน้า\n"
 
+msgid "Boot Console only"
+msgstr ""
+
 msgid "Boot files"
 msgstr "ไฟล์บูต"
 
@@ -7602,11 +9342,33 @@ msgstr "การบีบอัดอิมเมจบูต"
 msgid "Booting"
 msgstr "การบูต"
 
+msgid "Booting and recovery"
+msgstr ""
+
+msgid ""
+"Boots with every kernel message on screen and no animation, so you can read "
+"what happened."
+msgstr ""
+
 msgid "both "
 msgstr "ทั้งสอง "
 
+msgid ""
+"Both appear in the Start menu once an image file is selected in Files, and "
+"both\n"
+"ask which drive to write to before they touch anything."
+msgstr ""
+
 msgid "Both images ship "
 msgstr "อิมเมจทั้งสองถูกส่งมอบ "
+
+msgid ""
+"Both sites are generated from the published repository rather than written "
+"by hand,\n"
+"which is why they agree with the machine: what is in the feed is on the "
+"sites, and\n"
+"what is not in the feed is not."
+msgstr ""
 
 msgid "Both XFS volumes automatically expand to share the card."
 msgstr "โวลุ่ม XFS ทั้งสองจะขยายขนาดอัตโนมัติเพื่อใช้พื้นที่การ์ดร่วมกัน"
@@ -7665,6 +9427,9 @@ msgstr "สร้างและทดสอบสถาปัตยกรรม
 msgid "Build device images"
 msgstr "สร้างไอเมจอุปกรณ์"
 
+msgid "Build the catalogue now"
+msgstr ""
+
 msgid "Build-signed APKs and their public key"
 msgstr "สร้าง APK ที่ลงนามแล้วพร้อมกุญแจสาธารณะของ APK เหล่านั้น"
 
@@ -7680,6 +9445,9 @@ msgstr "การสร้าง Pila"
 msgid "Built from"
 msgstr "สร้างจาก"
 
+msgid "By default a Flatpak is installed "
+msgstr ""
+
 msgid "byte"
 msgstr "ไบต์"
 
@@ -7688,6 +9456,23 @@ msgstr "ไม่มีการรับประกันความสาม
 
 msgid "Byte-identical whole-ISO rebuild"
 msgstr "การสร้าง ISO ทั้งหมดใหม่โดยเหมือนกันทุกไบต์"
+
+#, fuzzy
+msgid "Calculator"
+msgstr "เครื่องคิดเลข (GNOME)"
+
+#, fuzzy
+msgid "Calendar"
+msgstr "มาตรฐาน"
+
+msgid "Camera"
+msgstr ""
+
+msgid "Can I install software the Store does not list?"
+msgstr ""
+
+msgid "Can I see the boot menu again?"
+msgstr ""
 
 msgid "Can I use my own panel configuration?"
 msgstr "ฉันสามารถใช้การกำหนดค่าแผงของตัวเองได้หรือไม่?"
@@ -7698,6 +9483,16 @@ msgstr "ยกเลิก"
 msgid "cannot be upgraded with "
 msgstr "ไม่สามารถอัปเกรดด้วย "
 
+msgid "Capture folder, format and recording settings."
+msgstr ""
+
+#, fuzzy
+msgid "Capturing the screen"
+msgstr "การล็อกหน้าจอ"
+
+msgid "Catalogue"
+msgstr ""
+
 msgid "CC BY-SA 3.0"
 msgstr "CC BY-SA 3.0"
 
@@ -7707,8 +9502,21 @@ msgstr "CC0"
 msgid "Celluloid"
 msgstr "Celluloid"
 
+msgid "Certificate Viewer"
+msgstr ""
+
+#, fuzzy
+msgid "Change Password"
+msgstr " รหัสผ่าน:"
+
 msgid "Change repositories or roll back on the command line"
 msgstr "เปลี่ยนที่เก็บหรือย้อนกลับผ่านบรรทัดคำสั่ง"
+
+#, fuzzy
+msgid "Change the display language, region and keyboard layout here."
+msgstr ""
+" เพื่อเปลี่ยนภาษาแสดงผล\n"
+"รูปแบบตามภูมิภาค หรือการจัดวางแป้นพิมพ์"
 
 msgid "Change the search control and file options in "
 msgstr "เปลี่ยนตัวควบคุมการค้นหาและตัวเลือกแฟ้มใน "
@@ -7716,14 +9524,31 @@ msgstr "เปลี่ยนตัวควบคุมการค้นหา
 msgid "Changes are written to "
 msgstr "การเปลี่ยนแปลงถูกเขียนไปยัง "
 
+msgid ""
+"Changing power, network, time, users, printing, Bluetooth or the NVIDIA "
+"driver"
+msgstr ""
+
 msgid "Changing the choice"
 msgstr "การเปลี่ยนตัวเลือก"
 
 msgid "Changing the theme"
 msgstr "การเปลี่ยนธีม"
 
+#, fuzzy
+msgid "Characters"
+msgstr "อักขระ (GNOME)"
+
 msgid "Check again"
 msgstr "ตรวจสอบอีกครั้ง"
+
+msgid ""
+"Check drive health, format a stick, open an encrypted drive and write a disk "
+"image from the UFLinux desktop."
+msgstr ""
+
+msgid "Check for updates"
+msgstr ""
 
 msgid "Check GTK and compositor window buttons against the "
 msgstr "ตรวจสอบปุ่มหน้าต่าง GTK และ compositor เทียบกับ "
@@ -7787,12 +9612,19 @@ msgid ""
 "managed."
 msgstr "เลือกควบคุมแถบงานที่จะแสดงและวิธีการจัดการเดสก์ท็อปเสมือน"
 
+msgid "Choose your account and enter your password to sign in."
+msgstr ""
+
 msgid ""
 "Choose your language and keyboard, then install UFlinux or try the desktop."
 msgstr "เลือกภาษาและคีย์บอร์ดของคุณ จากนั้นติดตั้ง UFlinux หรือลองใช้เดสก์ท็อป"
 
 msgid "Choose your time zone using the map or search for a nearby city."
 msgstr "เลือนาฬิกาโซนเวลาของคุณโดยใช้แผนที่ หรือค้นหาเมืองใกล้เคียง"
+
+#, fuzzy
+msgid "Choosing where an app comes from"
+msgstr "แต่ละ asset มาจากที่ไหน"
 
 msgid "CI and publishing"
 msgstr "CI และการเผยแพร่"
@@ -7805,6 +9637,9 @@ msgstr ""
 
 msgid "Clamp"
 msgstr "จำกัดค่า"
+
+msgid "Clean up network shares left behind by a dead connection."
+msgstr ""
 
 msgid "clear them all at once,"
 msgstr "ล้างทั้งหมดในครั้งเดียว"
@@ -7878,6 +9713,10 @@ msgstr "สี"
 # Matched against installed GNOME translation catalogs.
 msgid "Command"
 msgstr "คำสั่ง"
+
+#, fuzzy
+msgid "Command line reference"
+msgstr "ตัวติดตั้งแบบบรรทัดคำสั่ง"
 
 msgid "Command-line installer"
 msgstr "ตัวติดตั้งแบบบรรทัดคำสั่ง"
@@ -7977,6 +9816,9 @@ msgstr "เชื่อมต่อไปยังเซิร์ฟเวอร
 msgid "Connect to Wi-Fi or Bluetooth"
 msgstr "เชื่อมต่อกับ Wi-Fi หรือ Bluetooth"
 
+msgid "Connected, but nothing loads."
+msgstr ""
+
 msgid "ConnMan"
 msgstr "ConnMan"
 
@@ -8027,6 +9869,9 @@ msgstr ""
 msgid "ConnMan's SNTP client only"
 msgstr "เฉพาะไคลเอนต์ SNTP ของ ConnMan"
 
+msgid "Console only"
+msgstr ""
+
 msgid "Contents"
 msgstr "เนื้อหา"
 
@@ -8045,6 +9890,10 @@ msgstr "กำลังมีส่วนร่วม"
 msgid "Control a running MPRIS-compatible player"
 msgstr "ควบคุมเครื่องเล่นที่รองรับ MPRIS ซึ่งกำลังทำงานอยู่"
 
+#, fuzzy
+msgid "Controlling the desktop"
+msgstr "การควบคุมโปรเซสที่อยู่ในเซสชัน"
+
 msgid "Controlling the resident process"
 msgstr "การควบคุมโปรเซสที่อยู่ในเซสชัน"
 
@@ -8056,6 +9905,9 @@ msgstr ""
 "คัดลอกหรือย้ายไฟล์ไปยังแผงจุดหมายปลายทาง หากการถ่ายโอนใช้เวลานาน\n"
 "ให้เปิดตัวบ่งชี้ความคืบหน้าที่แถบหัวข้อ เพื่อหยุดชั่วคราว ดำเนินการต่อ หรือยกเล"
 
+msgid "Copy symbols and emoji"
+msgstr ""
+
 msgid "Covers the ISOs"
 msgstr "ครอบคลุม ISOs"
 
@@ -8065,8 +9917,15 @@ msgstr "ระดับ CPU"
 msgid "CPU vulnerability workarounds"
 msgstr "วิธีแก้ไขช่องโหว่ของ CPU"
 
+#, fuzzy
+msgid "CPU vulnerability workarounds are off by default."
+msgstr "วิธีแก้ไขช่องโหว่ของ CPU"
+
 msgid "Create Desktop Shortcut"
 msgstr "สร้างทางลัดบนเดสก์ท็อป"
+
+msgid "Create Disk Image"
+msgstr ""
 
 msgid "Create your account"
 msgstr "สร้างบัญชีของคุณ"
@@ -8175,6 +10034,14 @@ msgstr ""
 "Dark Ivy โดย Garrett LeSage; ภาพ Endless Shapes and the Symbolics โดย Jakub "
 "Steiner —\n"
 
+msgid ""
+"Debug\n"
+"mode"
+msgstr ""
+
+msgid "Debug mode"
+msgstr ""
+
 msgid "Decides"
 msgstr "ตัดสินใจ"
 
@@ -8194,6 +10061,9 @@ msgid ""
 "keys are wired."
 msgstr ""
 "การกำหนดปุ่มคีย์ค่าเริ่มต้นใน UFLinux เดสก์ท็อป และวิธีการเชื่อมต่อปุ่มเสียงและปุ่มความสว่าง"
+
+msgid "Delete home folder"
+msgstr ""
 
 msgid ""
 "Deleting the cache directory costs one round of downloads and loses nothing "
@@ -8264,6 +10134,10 @@ msgstr "ชีคแซมของอุปกรณ์"
 
 msgid "Device disk images ("
 msgstr "ไอเมจดิสก์ของอุปกรณ์ ("
+
+#, fuzzy
+msgid "Device firmware versions are listed by "
+msgstr "รูปภาพอุปกรณ์ไม่ได้ระบุไว้ใน "
 
 msgid "device image"
 msgstr "ไอเมจอุปกรณ์"
@@ -8350,8 +10224,23 @@ msgstr "Discover จะแสดงซอฟต์แวร์ที่โดด
 msgid "Disk"
 msgstr "ดิสก์"
 
+#, fuzzy
+msgid "Disk Image Mounter"
+msgstr "การจัดวางดิสก์"
+
+msgid "Disk Image Writer"
+msgstr ""
+
 msgid "Disk layout"
 msgstr "การจัดวางดิสก์"
+
+#, fuzzy
+msgid "Disks"
+msgstr "ดิสก์"
+
+#, fuzzy
+msgid "Disks and storage"
+msgstr "ไดรฟ์และการแชร์เครือข่าย"
 
 msgid "dismiss one notification with its close button,"
 msgstr "ปิดการแจ้งเตือนหนึ่งรายการด้วยปุ่มปิดของมัน"
@@ -8361,6 +10250,9 @@ msgstr "ปิดเมนู"
 
 msgid "Display language"
 msgstr "ภาษาที่แสดงผล"
+
+msgid "Display language and regional formats."
+msgstr ""
 
 msgid "Display manager"
 msgstr "ตัวจัดการหน้าจอ"
@@ -8387,6 +10279,9 @@ msgstr ""
 " Pila จะทดสอบคอนฟิกูเรชันก่อนนำไปใช้: บริการเซสชันต้องการการยืนยัน\n"
 "ภายใน 15 วินาที และจะคืนเลย์เอาต์ก่อนหน้าเมื่อหมดเวลา ผู้เรียกสูญหาย หรือเอาต์พุต\n"
 "สูญหาย การปิดการใช้งานการแสดงผลขั้นสุดท้ายจะถูกปฏิเสธ"
+
+msgid "Display settings with the scale slider"
+msgstr ""
 
 msgid "Displays"
 msgstr "จอแสดงผล"
@@ -8421,6 +10316,10 @@ msgstr ""
 msgid "Document Scanner"
 msgstr "ตัวสแกนเอกสาร"
 
+#, fuzzy
+msgid "Document Viewer"
+msgstr "ตัวสแกนเอกสาร"
+
 msgid "Documentation"
 msgstr "เอกสาร"
 
@@ -8429,6 +10328,13 @@ msgstr "DOCUMENTATION"
 
 msgid "Documentation contributions"
 msgstr "การมีส่วนร่วมด้านเอกสาร"
+
+#, fuzzy
+msgid "Documents"
+msgstr "เอกสาร"
+
+msgid "does"
+msgstr ""
 
 msgid "Does UFLinux use systemd?"
 msgstr "UFLinux ใช้ systemd หรือไม่?"
@@ -8479,6 +10385,18 @@ msgstr "ไดรฟ์และการแชร์เครือข่าย
 msgid "Dynamic"
 msgstr "แบบไดนามิก"
 
+msgid "e"
+msgstr ""
+
+msgid "Each card carries at most one badge, saying "
+msgstr ""
+
+msgid ""
+"Each entry boots the same kernel with a different set of arguments, so "
+"nothing is\n"
+"installed or configured by choosing one:"
+msgstr ""
+
 msgid ""
 "Each panel has a gear that opens its full Settings page. Short lists fit "
 "their\n"
@@ -8505,6 +10423,9 @@ msgstr "รายละเอียดการบูตเริ่มต้น
 
 msgid "EC NIST P-384 key and SHA-384"
 msgstr "คีย์ EC NIST P-384 และ SHA-384"
+
+msgid "Edit Profile"
+msgstr ""
 
 msgid "Editing this site"
 msgstr "การแก้ไขเว็บไซต์นี้"
@@ -8545,6 +10466,14 @@ msgstr ""
 "จะไม่มีอะไรเข้าถึงได้จากภายนอกเครือข่ายท้องถิ่นของคุณ "
 "และการปิดการพิมพ์อีกครั้งจะปิดพอร์ตและหยุดเดม่อน"
 
+msgid "Encrypted drives"
+msgstr ""
+
+# Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Encryption"
+msgstr "การกระทำ"
+
 msgid "End the process explicitly"
 msgstr "ยุติกระบวนการอย่างชัดเจน"
 
@@ -8567,6 +10496,9 @@ msgstr ""
 msgid "Enterprise Wi-Fi"
 msgstr "องค์กร Wi-Fi"
 
+msgid "Entry"
+msgstr ""
+
 msgid "Esc"
 msgstr "Esc"
 
@@ -8575,6 +10507,11 @@ msgstr "Escape"
 
 msgid "ESP"
 msgstr "ESP"
+
+msgid ""
+"Every application that comes with UFLinux, what each one is for, and how to "
+"add or remove programs."
+msgstr ""
 
 msgid "Every firmware class boots "
 msgstr "ชนิดเฟิร์มแวร์ทุกชนิดบูต "
@@ -8614,6 +10551,12 @@ msgid "Every knob lives in "
 msgstr "ทุกปุ่มอยู่ใน "
 
 msgid ""
+"Every one of these is a polkit action owned by the program that offers it, "
+"so a\n"
+"script cannot quietly do any of them without the same check."
+msgstr ""
+
+msgid ""
 "Every size scales with installed RAM and is clamped, so a 1 GiB board and a "
 "64 GiB machine\n"
 "both get something sensible:"
@@ -8624,17 +10567,36 @@ msgstr ""
 msgid "Every target runs the Settings workspace unit tests ("
 msgstr "เป้าหมายทุกอันจะรันการทดสอบยูนิตของพื้นที่ทำงาน Settings ("
 
+msgid "Every UFLinux system names its repository in a single line:"
+msgstr ""
+
+#, fuzzy
+msgid "Everyday applications"
+msgstr " แอป"
+
+msgid ""
+"Everything a user changes is in the home folder, and removing the file "
+"resets that\n"
+"one thing to its default."
+msgstr ""
+
 msgid "Everything reachable by mouse is reachable by keyboard, and the\n"
 msgstr "ทุกอย่างที่เข้าถึงได้ด้วยเมาส์เข้าถึงได้ด้วยคีย์บอร์ด และ\n"
 
 msgid "Everything that has a bootloader of its own uses "
 msgstr "ทุกสิ่งที่มี bootloader ของตัวเองจะใช้ "
 
+msgid "Everything the session knows about itself, as text."
+msgstr ""
+
 msgid "exact upstream bytes in the artwork lock"
 msgstr "ไบต์ต้นทางที่แน่นอนใน artwork lock"
 
 msgid "except"
 msgstr "ยกเว้น"
+
+msgid "Expected: FlatPark publishes less metadata than Flathub. See "
+msgstr ""
 
 msgid "experimental"
 msgstr "เชิงทดลอง"
@@ -8659,6 +10621,10 @@ msgstr "สำรวจ UFLinux ซอฟต์แวร์"
 
 msgid "Explore UFLinux Web Browser"
 msgstr "สำรวจ UFLinux เว็บเบราว์เซอร์"
+
+#, fuzzy
+msgid "Extra files in "
+msgstr "รายละเอียดใน "
 
 msgid "F2"
 msgstr "F2"
@@ -8686,6 +10652,10 @@ msgstr "รายการโปรดถูกกำหนดค่าไว้
 msgid "fetched and unpacked"
 msgstr "ดึงมาและแตกแพ็กเกจ"
 
+#, fuzzy
+msgid "File"
+msgstr "ไฟล์"
+
 msgid "File manager"
 msgstr "โปรแกรมจัดการไฟล์"
 
@@ -8701,11 +10671,30 @@ msgstr "ไฟล์"
 msgid "Files (UFLinux Files)"
 msgstr "ไฟล์ (UFLinux ไฟล์)"
 
+msgid "Files can read the format but has not mounted it yet. Click "
+msgstr ""
+
+msgid "Files the packager did not want to overwrite"
+msgstr ""
+
+msgid "Files, Store and reports"
+msgstr ""
+
+msgid "Files' administrator mode"
+msgstr ""
+
 msgid "Filesystem"
 msgstr "ระบบไฟล์"
 
 msgid "Filesystem under "
 msgstr "ระบบไฟล์ภายใต้ "
+
+#, fuzzy
+msgid ""
+"Filter by repository, Alpine branch, architecture or maintainer, and tick "
+msgstr ""
+" ระบุ\n"
+"รีโพซิทอรี เป้าหมายที่แต่ละสถาปัตยกรรมอาจใช้ และ "
 
 msgid "Final signed APKs and "
 msgstr "APK ที่ลงนามแล้วฉบับสุดท้าย และ "
@@ -8721,6 +10710,13 @@ msgstr "ค้นหาตัวควบคุมเบราว์เซอร
 
 msgid "FIND YOUR WAY"
 msgstr "หาทางของคุณ"
+
+#, fuzzy
+msgid "Find, install and update applications"
+msgstr "แอปพลิเคชันที่ติดตั้งแล้ว"
+
+msgid "Fingerprint"
+msgstr ""
 
 msgid "Finish setup"
 msgstr "เสร็จสิ้นการตั้งค่า"
@@ -8755,6 +10751,30 @@ msgstr "แก้ไขแล้ว"
 msgid "Flathub"
 msgstr "Flathub"
 
+#, fuzzy
+msgid "Flatpak"
+msgstr "FlatPark"
+
+msgid "Flatpak applications installed for all users"
+msgstr ""
+
+msgid "Flatpak applications installed for you alone"
+msgstr ""
+
+msgid ""
+"Flatpak applications share their runtimes, so Store updates all of them in "
+"one\n"
+"transaction — the same "
+msgstr ""
+
+#, fuzzy
+msgid "Flatpak apps"
+msgstr ", สำหรับแอพพลิเคชัน Flatpak"
+
+#, fuzzy
+msgid "Flatpak installs"
+msgstr "ตัวติดตั้งแบบกราฟิก"
+
 msgid "FlatPark"
 msgstr "FlatPark"
 
@@ -8775,6 +10795,14 @@ msgstr "การบินทดสอบ PSS"
 
 msgid "Folder actions"
 msgstr "การกระทำของโฟลเดอร์"
+
+#, fuzzy
+msgid "Folders, archives, drives and network shares"
+msgstr "ไดรฟ์และการแชร์เครือข่าย"
+
+#, fuzzy
+msgid "Fonts"
+msgstr "แบบอักษร (GNOME)"
 
 msgid "Footer links"
 msgstr "ลิงก์ท้ายหน้า"
@@ -8798,8 +10826,24 @@ msgid ""
 "Preserve old snapshots offline for recovery."
 msgstr "สำหรับการหมุนปุ่ม, สร้างแพกเกจใหม่จากต้นฉบับด้วยรุ่นใหม่ เก็บภาพถ่ายเก่าไว้เพื่อฟื้นคืนสภาพ"
 
+msgid "for all users of this computer"
+msgstr ""
+
+msgid ""
+"For an encrypted volume that used to open, check the keyboard layout: the\n"
+"passphrase is typed exactly as it looks."
+msgstr ""
+
+#, fuzzy
+msgid "For anything further, "
+msgstr "ไม่มีไดรเวอร์ที่ตรงกัน"
+
 msgid "For contributors"
 msgstr "สำหรับผู้มีส่วนร่วม"
+
+#, fuzzy
+msgid "For packages, see "
+msgstr " ย่อห่อ "
 
 msgid ""
 "For the details of how the page is wired — the command-line tools it calls, "
@@ -8809,8 +10853,21 @@ msgstr ""
 "สำหรับรายละเอียดว่าหน้านี้ต่อสายอย่างไร — เครื่องมือบรรทัดคำสั่งที่มันเรียก การกระทำ polkit "
 "เบื้องหลังแต่ละปฏิบัติการ และมุมมองสแกนเนอร์ที่มันดูแล — ดูที่\n"
 
+#, fuzzy
+msgid "Force a second window."
+msgstr ""
+"\n"
+"คืนหน้าต่างที่แตก"
+
 msgid "Forget"
 msgstr "ลืม"
+
+msgid "Format Disk"
+msgstr ""
+
+#, fuzzy
+msgid "Format Partition"
+msgstr "พาร์ทิชัน"
 
 msgid ""
 "Format, folder, clipboard, flash, cursor capture, delay, recording target, "
@@ -8819,6 +10876,17 @@ msgid ""
 msgstr ""
 "รูปแบบ โฟลเดอร์ คลิปบอร์ด แฟลช การจับเคอร์เซอร์ ดีเลย์ เป้าหมายการบันทึก "
 "การตั้งค่าคุณภาพล่วงหน้า แหล่งเสียง และอัตราเฟรม ล้วนถูกกำหนดค่าใน\n"
+
+msgid "Formatting a drive or changing partitions"
+msgstr ""
+
+msgid ""
+"Formatting a drive, or anything that changes a partition table, asks for "
+"your\n"
+"password first. The same rules protect the system partition, so a mistake "
+"in\n"
+"Files cannot make the machine unbootable."
+msgstr ""
 
 msgid "Formula"
 msgstr "สูตร"
@@ -8835,11 +10903,18 @@ msgstr "Fragments"
 msgid "Frequently asked questions"
 msgstr "คำถามที่พบบ่อย"
 
+msgid "From a script, the store answers to "
+msgstr ""
+
 msgid "From a terminal, "
 msgstr "จากเทอร์มินัล, "
 
 msgid "From a terminal, without the GUI:"
 msgstr "จากเทอร์มินัล โดยไม่มี GUI:"
+
+#, fuzzy
+msgid "From the project"
+msgstr " และของโครงการ\n"
 
 msgid "From your first boot to your own build."
 msgstr "ตั้งแต่การบูตครั้งแรกของคุณไปจนถึงการสร้างของคุณเอง"
@@ -8861,6 +10936,17 @@ msgstr ""
 "การทดสอบแบบเต็มเมทริกซ์จะตรวจสอบการติดตั้งแบบอนุกรมและการรีบูต aarch64 และ ppc64le ใช้ "
 "XFS riscv64 ใช้ XFS และตรวจสอบเมนู UEFI GRUB"
 
+msgid "G"
+msgstr ""
+
+#, fuzzy
+msgid "Games"
+msgstr " ชื่อ "
+
+#, fuzzy
+msgid "Gaming"
+msgstr "การตั้งชื่อ"
+
 msgid "Generic ISO"
 msgstr "ISO แบบทั่วไป"
 
@@ -8880,6 +10966,22 @@ msgstr "เริ่มต้นกับ UFLinux สำรวจการติ
 
 msgid "Get the ISO for your machine and its "
 msgstr "รับ ISO สำหรับเครื่องของคุณและ "
+
+#, fuzzy
+msgid "Getting help"
+msgstr "ค่าปริยายของ GSettings"
+
+#, fuzzy
+msgid "Getting into the repository"
+msgstr " บันทึกที่ชี้ไปยังรีโพซิทอรี\n"
+
+#, fuzzy
+msgid "Getting more applications"
+msgstr "การตั้งค่า → แอปพลิเคชันเริ่มต้น"
+
+#, fuzzy
+msgid "Getting software"
+msgstr "เลือกซอฟต์แวร์"
 
 msgid ""
 "GitHub schedules eleven independent package jobs for x86_64 and ten for each "
@@ -8934,14 +11036,14 @@ msgstr "GPL-3.0-only"
 msgid "gpu-screen-recorder"
 msgstr "gpu-screen-recorder"
 
+msgid "gpu-unlock"
+msgstr ""
+
 msgid "Graphical installer"
 msgstr "ตัวติดตั้งแบบกราฟิก"
 
 msgid "Graphics"
 msgstr "กราฟิกส์"
-
-msgid "Greeter"
-msgstr "ผู้ต้อนรับ"
 
 msgid "Group"
 msgstr "กลุ่ม"
@@ -8975,17 +11077,18 @@ msgstr "GTK3 และ GTK4"
 msgid "GTK3 and GTK4 read XDG "
 msgstr "GTK3 และ GTK4 อ่าน XDG "
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.\n"
+"GTK3, GTK4 and Mako select the architecture's default icon theme.\n"
 "The desktop shell takes its application icons from the configured GTK icon "
 "theme."
 msgstr ""
 "GTK3, GTK4, ReGreet และ Mako เลือกธีมไอคอนเริ่มต้นของสถาปัตยกรรม\n"
 "เชลล์เดสก์ท็อปจะใช้ไอคอนแอปพลิเคชันจากธีมไอคอน GTK ที่กำหนดค่าไว้"
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the packaged theme for the "
-"architecture.\n"
+"GTK3, GTK4 and Mako select the packaged theme for the architecture.\n"
 "Adwaita supplies fallback icons, and personal preferences override defaults. "
 "The pointer uses the\n"
 "Adwaita dark scheme of the "
@@ -9012,6 +11115,9 @@ msgstr ""
 msgid "H.264 is for native clients such as mstsc, FreeRDP and Remmina. "
 msgstr "H.264 ใช้สำหรับไคลเอนต์แบบเนทีฟ เช่น mstsc, FreeRDP และ Remmina "
 
+msgid "Hands over to the firmware's own setup screen. Modern PCs only."
+msgstr ""
+
 msgid "hardinfo2"
 msgstr "hardinfo2"
 
@@ -9034,6 +11140,9 @@ msgstr ""
 " บนเมนบอร์ดที่ตัวเข้ารหัสเป็นอุปกรณ์ Qualcomm Iris/Venus V4L2 — เช่น Arrow Dragon Q6A\n"
 " — บัฟเฟอร์แคปเจอร์จะถูกจัดแนวให้เป็น 128 × 32 ก่อนที่จะไปถึงตัวเข้ารหัส ซึ่ง\n"
 "เป็นสิ่งที่อุปกรณ์ดังกล่าวต้องการ และเป็นสิ่งที่ช่วยให้ขอบของภาพที่บันทึกออกมาคมชัดในทุกรี"
+
+msgid "Hardware inventory, live sensors, and an export for support"
+msgstr ""
 
 msgid ""
 "Hardware support, available apps, and installer options vary by image. See\n"
@@ -9066,6 +11175,9 @@ msgstr ""
 "ดาวน์โหลดผลลัพธ์การคอมไพล์โดยตรง เพื่อหลีกเลี่ยงการอัปโหลดและดาวน์โหลดอาร์ไคฟ์รวม\n"
 "เพิ่มเติม"
 
+msgid "Hide user accounts on the sign-in screen"
+msgstr ""
+
 msgid "Historical artifacts"
 msgstr "วัตถุโบราณทางประวัติศาสตร์"
 
@@ -9097,6 +11209,14 @@ msgstr ""
 msgid "Hover over a tile to preview where the window will snap."
 msgstr "เลื่อนเมาส์ไปวางเหนือไทล์เพื่อดูตัวอย่างล่วงหน้าว่าหน้าต่างจะจับตำแหน่งที่ใด"
 
+msgid ""
+"How a program becomes an application on UFLinux — the recipe, the pin, the "
+"metadata that makes it appear, and how it reaches a user's Store."
+msgstr ""
+
+msgid "How do I know a drive is about to fail?"
+msgstr ""
+
 msgid "How do I report a problem?"
 msgstr "ฉันจะรายงานปัญหาได้อย่างไร?"
 
@@ -9107,6 +11227,10 @@ msgid "How it differs from plain Alpine"
 msgstr "แตกต่างจาก Alpine ธรรมดาอย่างไร"
 
 msgid "How it is built"
+msgstr "สร้างขึ้นอย่างไร"
+
+#, fuzzy
+msgid "How it is compiled"
 msgstr "สร้างขึ้นอย่างไร"
 
 msgid "How it is put together"
@@ -9121,6 +11245,9 @@ msgstr "มันอ่านทั้งระบบอย่างไร"
 msgid "How it works"
 msgstr "ทำงานอย่างไร"
 
+msgid "How long a copy may be cached"
+msgstr ""
+
 msgid "How much memory do I need?"
 msgstr "ฉันต้องการหน่วยความจำเท่าไร?"
 
@@ -9129,6 +11256,9 @@ msgstr "วิธีการที่ซอฟต์แวร์เลือก
 
 msgid "How solid is this?"
 msgstr "สิ่งนี้มั่นคงแค่ไหน?"
+
+msgid "How the server answers"
+msgstr ""
 
 msgid "how the swapfile is created"
 msgstr "swapfile ถูกสร้างขึ้นอย่างไร"
@@ -9146,6 +11276,11 @@ msgid ""
 "sending a package change."
 msgstr ""
 "วิธีมีส่วนร่วมกับ UFLinux ตั้งแต่การรายงานปัญหาเอกสารไปจนถึงการส่งการเปลี่ยนแปลงแพ็กเกจ"
+
+msgid ""
+"How UFLinux handles the root account, passwords, polkit prompts, network "
+"exposure and the choices a desktop makes for privacy."
+msgstr ""
 
 msgid ""
 "How UFLinux images are built locally, the build stages, and what lands in "
@@ -9193,6 +11328,9 @@ msgstr "ไอคอน"
 msgid "Id"
 msgstr "ไอดี"
 
+msgid "If a drive stops answering"
+msgstr ""
+
 msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it "
 "unmodified and\n"
@@ -9228,6 +11366,15 @@ msgstr ""
 msgid "If the desktop does not appear"
 msgstr "ถ้าเดสก์ท็อปไม่ปรากฏ"
 
+msgid ""
+"If the desktop now starts, the old folder holds the setting that broke it."
+msgstr ""
+
+msgid ""
+"If things are right now, the setting that caused it is in the folder you "
+"moved.\n"
+msgstr ""
+
 msgid "If you are the owner, go straight to the language selection below."
 msgstr "หากคุณเป็นเจ้าของ ให้ไปที่การเลือกภาษาด้านล่างโดยตรง"
 
@@ -9241,6 +11388,13 @@ msgstr ""
 
 msgid "Image compatibility"
 msgstr "ความเข้ากันได้ของรูปภาพ"
+
+#, fuzzy
+msgid "Image Viewer"
+msgstr " โปรแกรมดูรูปภาพ และ "
+
+msgid "Images are not served from the package repository. They come from\n"
+msgstr ""
 
 msgid "Images are published with Zstandard level 12 compression. See\n"
 msgstr "รูปภาพถูกเผยแพร่โดยใช้การบีบอัด Zstandard เลเวล 12 ดู\n"
@@ -9267,6 +11421,10 @@ msgstr ""
 msgid "In "
 msgstr "ใน "
 
+#, fuzzy
+msgid "In a terminal, prefix the command with "
+msgstr " เทอร์มินัล เปิดด้วย "
+
 msgid "In Files, select local files and choose "
 msgstr "ในไฟล์ เลือกไฟล์ภายในเครื่อง แล้วเลือก "
 
@@ -9278,11 +11436,27 @@ msgstr ""
 "ในเซสชัน RDP ให้ออกจากระบบเพื่อยุติเซสชัน Pila จะบล็อกอินพุตจากคีย์บอร์ดเสมือน\n"
 "บนหน้าจอที่ล็อกอยู่ ดังนั้นฟังก์ชัน Lock จึงใช้งานไม่ได้ผ่าน RDP"
 
+msgid ""
+"In the desktop, an action that needs privilege asks for the same password "
+"through\n"
+"polkit. Nothing runs as root permanently on your behalf: a helper starts, "
+"does the\n"
+"one job, and exits."
+msgstr ""
+
 msgid "In the installer, use the network button or choose "
 msgstr "ในตัวติดตั้ง ให้ใช้ปุ่มเครือข่ายหรือเลือก "
 
+msgid "In your home folder, under "
+msgstr ""
+
 msgid "Inactivity"
 msgstr "ไม่มีการใช้งาน"
+
+msgid ""
+"Include\n"
+"older versions"
+msgstr ""
 
 msgid "Include a PReP boot partition."
 msgstr "รวมพาร์ทิชันบูต PReP"
@@ -9341,6 +11515,10 @@ msgstr "การติดตั้ง"
 msgid "Installation defaults"
 msgstr "ค่าเริ่มต้นของการติดตั้ง"
 
+#, fuzzy
+msgid "Installation images"
+msgstr "การติดตั้ง"
+
 msgid "installed"
 msgstr "ติดตั้งแล้ว"
 
@@ -9369,8 +11547,29 @@ msgstr "ติดตั้ง RAM"
 msgid "Installed XFS roots have "
 msgstr "การติดตั้งรูท XFS มี "
 
+#, fuzzy
+msgid "Installing"
+msgstr "ติดตั้ง"
+
+msgid "Installing a package that is not signed by a key you trust"
+msgstr ""
+
+msgid ""
+"Installing a server package, of course. There is no firewall enabled by "
+"default,\n"
+"because there is nothing behind it to protect; if you install a listening "
+"service,\n"
+"add the filtering you want with it."
+msgstr ""
+
 msgid "Installing and updating software"
 msgstr "การติดตั้งและปรับปรุงซอฟต์แวร์"
+
+msgid "Installing for everyone or just for you"
+msgstr ""
+
+msgid "Installing or removing an application from an official source"
+msgstr ""
 
 msgid ""
 "Installs the custom packages through apk, tests a headless desktop and "
@@ -9396,6 +11595,10 @@ msgstr "Bluetooth ได้รับการสนับสนุนหรื�
 
 msgid "Is GNOME or KDE required?"
 msgstr "จำเป็นต้องใช้ GNOME หรือ KDE หรือไม่?"
+
+#, fuzzy
+msgid "Is there a firewall?"
+msgstr "มี VPN หรือไม่?"
 
 msgid "Is there a VPN?"
 msgstr "มี VPN หรือไม่?"
@@ -9436,8 +11639,22 @@ msgstr ""
 msgid "issue tracker of the documentation repo"
 msgstr "ตัวติดตามปัญหาของ repo เอกสาร"
 
+msgid "It builds and runs on all four architectures, or explains why not."
+msgstr ""
+
 msgid "It is disabled by default."
 msgstr "ปิดใช้งานโดยค่าเริ่มต้น"
+
+msgid ""
+"It may only exist as a Flatpak, or as a package Store hides because it is a "
+"system tool. Turn on "
+msgstr ""
+
+msgid ""
+"It takes the target disk, the account to create, a hostname and any number "
+"of\n"
+"optional suites, and it refuses to touch a disk you have not named.\n"
+msgstr ""
 
 msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
 msgstr "ใช้ XFS ซึ่งเป็นค่าเริ่มต้นสำหรับการติดตั้ง ISO บน x86_64 และ aarch64"
@@ -9473,11 +11690,20 @@ msgstr ""
 "และห้ามหลีกเลี่ยงการรับรองความถูกต้องหรือการตรวจสอบ CA และเซิร์ฟเวอร์\n"
 " ให้คงกฎ D-Bus ของแพ็กเกจไว้ "
 
+msgid "Its runtime dependencies are the tools its features actually use."
+msgstr ""
+
 msgid "iwd"
 msgstr "iwd"
 
 msgid "Keep the Alpine branch on a currently supported release with "
 msgstr "ให้คงสาขา Alpine ไว้บนเรลีสที่ได้รับการสนับสนุนอยู่ในปัจจุบันโดย "
+
+msgid "Keeping Flatpaks up to date"
+msgstr ""
+
+msgid "Keeping it current"
+msgstr ""
 
 msgid ""
 "Keeping the Alpine base current, upgrading pinned inputs, signing keys and "
@@ -9486,14 +11712,27 @@ msgstr ""
 "การรักษา Alpine base ให้เป็นเวอร์ชันล่าสุด การอัปเกรดอินพุตที่กำหนด การลงนามคีย์ "
 "และการหมุนเวียนคีย์"
 
+msgid "Keeping the machine honest"
+msgstr ""
+
 msgid "Kernel"
 msgstr "เคอร์เนล"
 
 msgid "Kernel and system tuning"
 msgstr "การปรับแต่งเคอร์เนลและระบบ"
 
+#, fuzzy
+msgid "Kernel arguments it adds"
+msgstr "เคอร์เนลถูกสร้างไว้ภายใน\n"
+
 msgid "kernel is not one of these origins."
 msgstr "เคอร์เนลไม่ใช่หนึ่งในต้นกำเนิดเหล่านี้"
+
+msgid ""
+"Kernel modules are signed by a UFLinux key, so a module that did not come "
+"from a\n"
+"UFLinux package is not loaded without a policy change. See\n"
+msgstr ""
 
 msgid "Kernel names are UFLinux "
 msgstr "ชื่อเคอร์เนลคือ UFLinux "
@@ -9522,6 +11761,10 @@ msgstr "ปุ่ม"
 msgid "Language & Region"
 msgstr "ภาษาและภูมิภาค"
 
+#, fuzzy
+msgid "Language & Region settings with the display language selected"
+msgstr "UFlinux การตั้งค่าที่แสดงตัวเลือกภาษาหน้าจอ"
+
 msgid "Language, keyboard and time"
 msgstr "ภาษา แป้นพิมพ์ และเวลา"
 
@@ -9542,6 +11785,9 @@ msgstr "เวอร์ชัน stable ล่าสุดของ kernel.org �
 
 msgid "Layer"
 msgstr "เลเยอร์"
+
+msgid "Layout, rotation and scale of each display."
+msgstr ""
 
 msgid "Leaf logo"
 msgstr "โลโก้ Leaf"
@@ -9583,6 +11829,10 @@ msgstr ""
 "Live boot การติดตั้ง และการรีบูตหลังติดตั้งในทุกการรันที่กำหนดค่าไว้ BIOS ยังฝึกฝน Wi-Fi ผ่าน "
 "hwsim"
 
+#, fuzzy
+msgid "Live CPU, memory, disk, network and process activity"
+msgstr "ดูกิจกรรมสดของซีพียู หน่วยความจำ ดิสก์ เครือข่าย และโปรเซสใน Mission Center"
+
 msgid "live image"
 msgstr "อิมเมจไลฟ์"
 
@@ -9604,6 +11854,10 @@ msgstr "การเข้าสู่ระบบแบบซีเรียล
 msgid "Live session credentials"
 msgstr "ข้อมูลรับรองสำหรับเซสชันไลฟ์"
 
+#, fuzzy
+msgid "Local audio"
+msgstr "ตำแหน่ง"
+
 msgid "locale implementation notes"
 msgstr "หมายเหตุการใช้งานโลแคล"
 
@@ -9615,6 +11869,10 @@ msgstr "ล็อก"
 
 msgid "Lock the screen"
 msgstr "ล็อกหน้าจอ"
+
+#, fuzzy
+msgid "Locked"
+msgstr "ล็อก"
 
 msgid "locked root"
 msgstr "root ถูกล็อก"
@@ -9631,11 +11889,21 @@ msgstr "การขอยืนยันเมื่อออกจากระ
 msgid "Logging in and locking"
 msgstr "การเข้าสู่ระบบและการล็อก"
 
+msgid "Logical Volumes"
+msgstr ""
+
 msgid "login screen"
 msgstr "หน้าจอเข้าสู่ระบบ"
 
+#, fuzzy
+msgid "Look at the drive in "
+msgstr "เลือกไดรฟ์ใน "
+
 msgid "Loupe"
 msgstr "Loupe"
+
+msgid "Low space"
+msgstr ""
 
 msgid "LVM"
 msgstr "LVM"
@@ -9648,6 +11916,10 @@ msgstr "ม"
 
 msgid "Machines and boards"
 msgstr "เครื่องและบอร์ด"
+
+#, fuzzy
+msgid "Mail, with a "
+msgstr ", แต่ละอันมี "
 
 msgid "Main navigation"
 msgstr "การนำทางหลัก"
@@ -9674,6 +11946,9 @@ msgstr "ตั้งเป็นค่าเริ่มต้น"
 msgid "Make default"
 msgstr "ตั้งเป็นค่าเริ่มต้น"
 
+msgid "Making it look right"
+msgstr ""
+
 msgid "Mako"
 msgstr "Mako"
 
@@ -9688,6 +11963,13 @@ msgstr "จัดการ → การตั้งค่า"
 
 msgid "Manage → Repositories"
 msgstr "จัดการ → ที่เก็บ"
+
+msgid "Manage → Sign-in background"
+msgstr ""
+
+#, fuzzy
+msgid "Manage → Sign-in screen"
+msgstr "จัดการ → การตั้งค่า"
 
 msgid "Manage → Updates"
 msgstr "จัดการ → การอัปเดต"
@@ -9752,6 +12034,14 @@ msgstr ""
 "ส่วนหน้าต่างยังคงเป็นแอปปกติ "
 "นั่นคือเหตุผลที่กราฟครอบคลุมทั้งเครื่องโดยไม่ต้องรันทั้งอินเทอร์เฟซในฐานะผู้ดูแลระบบ"
 
+msgid ""
+"Mission Center lists CPU, memory and disk activity and lets you end a "
+"process."
+msgstr ""
+
+msgid "Mission Center showing CPU graphs with process and memory details"
+msgstr ""
+
 msgid "Models"
 msgstr "โมเดล"
 
@@ -9789,12 +12079,19 @@ msgstr "เครื่องเดสก์ท็อปส่วนใหญ่
 msgid "Motion"
 msgstr "การเคลื่อนไหว"
 
+#, fuzzy
+msgid "Mount"
+msgstr "ติดตั้งที่ "
+
 msgid "Mount at "
 msgstr "ติดตั้งที่ "
 
 msgid ""
 "Mount two distinct, writable, empty XFS thin volumes from the same pool at\n"
 msgstr "ติดตั้งโวลุ่ม XFS แบบบาง (thin) ที่เขียนได้และว่างเปล่าสองโวลุ่มจากพูลเดียวกันที่\n"
+
+msgid "Mounting your own USB stick or card"
+msgstr ""
 
 msgid "Move the window to an adjacent display"
 msgstr "ย้ายหน้าต่างไปยังจอแสดงผลข้างเคียง"
@@ -9808,11 +12105,24 @@ msgstr "การย้ายจาก labwc ไปยัง Pila"
 msgid "Multiple monitors"
 msgstr "หลายจอแสดงผล"
 
+msgid "Music"
+msgstr ""
+
+msgid "Music Player"
+msgstr ""
+
 msgid "Mute"
 msgstr "ปิดเสียง"
 
+#, fuzzy
+msgid "My Account"
+msgstr " บัญชี;"
+
 msgid "n"
 msgstr "น"
+
+msgid "Names in your language"
+msgstr ""
 
 msgid "Naming"
 msgstr "การตั้งชื่อ"
@@ -9867,6 +12177,9 @@ msgid ""
 msgstr ""
 "เรียกดูโฟลเดอร์ ใช้แท็บและการแบ่งมุมมอง รวมถึงเชื่อมต่อไดรฟ์และแชร์เครือข่ายใน UFLinux Files"
 
+msgid "needs a reboot afterwards"
+msgstr ""
+
 msgid "Neither. The session is Pila, the "
 msgstr "ไม่ใช่ทั้งสองอย่าง เซสชันคือ Pila, "
 
@@ -9875,6 +12188,9 @@ msgstr "เครือข่าย"
 
 msgid "Network setup with example Wi-Fi and the option to continue offline"
 msgstr "การตั้งค่าเครือข่ายพร้อมตัวอย่าง Wi-Fi และตัวเลือกเพื่อดำเนินการต่อแบบออฟไลน์"
+
+msgid "Network, Bluetooth, sound, power, displays, users and the desktop"
+msgstr ""
 
 msgid "Networking"
 msgstr "เครือข่าย"
@@ -9915,11 +12231,22 @@ msgstr "เลย์เอาต์ใหม่"
 msgid "New Shortcut…"
 msgstr "ทางลัดใหม่…"
 
+#, fuzzy
+msgid "NIST P-384, SHA-384"
+msgstr "คีย์ EC NIST P-384 และ SHA-384"
+
 msgid "No artificial delay is added to a normal boot either way."
 msgstr "ไม่มีการเพิ่มความล่าช้าเทียมให้กับการบูตปกติไม่ว่าจะกรณีใดก็ตาม"
 
 msgid "no automatic filesystem snapshots"
 msgstr "ไม่มีสแนปช็อตระบบไฟล์โดยอัตโนมัติ"
+
+msgid ""
+"No firewall is enabled, because the desktop installs no listening services "
+"for one to\n"
+"protect. What that means for a machine on a shared network, and what changes "
+"it, is in\n"
+msgstr ""
 
 msgid "No global "
 msgstr "ไม่มีระดับโลก "
@@ -9936,6 +12263,14 @@ msgstr "ไม่พบภาษา"
 
 msgid "no matching driver"
 msgstr "ไม่มีไดรเวอร์ที่ตรงกัน"
+
+msgid ""
+"No sound usually means the wrong output is selected, not that audio is "
+"broken. Open\n"
+msgstr ""
+
+msgid "No tool on this machine can read that format."
+msgstr ""
 
 msgid ""
 "No. It is OpenRC, as Alpine is. Boot services run in parallel where "
@@ -9955,6 +12290,9 @@ msgstr ""
 msgid "Non-native architectures need QEMU user emulation and "
 msgstr "สถาปัตยกรรมที่ไม่ใช่แบบดั้งเดิมจำเป็นต้องใช้การจำลองผู้ใช้ของ QEMU และ "
 
+msgid "None"
+msgstr ""
+
 msgid ""
 "None of this is a fork of Alpine. UFLinux builds a set of custom packages on "
 "top of a\n"
@@ -9969,6 +12307,9 @@ msgstr "ไม่มี, พาร์ทิชันบูต GRUB BIOS"
 msgid "not"
 msgstr "ไม่ใช่"
 
+msgid "Not mounted"
+msgstr ""
+
 msgid "Not supported. UEFI images boot with Secure Boot "
 msgstr "ไม่รองรับ. UEFI ไอเมจจะบูตด้วย Secure Boot "
 
@@ -9980,6 +12321,15 @@ msgstr "หมายเหตุ"
 
 msgid "Notes for Pi users"
 msgstr "หมายเหตุสำหรับผู้ใช้ Pi"
+
+msgid "Nothing after the firmware logo."
+msgstr ""
+
+msgid "Nothing happens when I press Print Screen."
+msgstr ""
+
+msgid "Nothing in your own session; the first system change asks."
+msgstr ""
 
 msgid ""
 "Nothing is read from a board table. The service looks at the machine it is "
@@ -10000,6 +12350,12 @@ msgstr ""
 "ดาวน์โหลดมาจะถูกเก็บไว้ตามสภาพเดิมที่ได้รับ และแคชจะถูกสร้างขึ้นใหม่จากดัชนีเหล่านั้น\n"
 "แบบออฟไล"
 
+#, fuzzy
+msgid "Nothing."
+msgstr ""
+"อย่าทำ\n"
+"อะไรเลย"
+
 msgid "notification centre"
 msgstr "ศูนย์การแจ้งเตือน"
 
@@ -10014,6 +12370,9 @@ msgstr "Nura ซึ่งเป็นดิสทริบิวชัน postma
 
 msgid "NVIDIA Graphics"
 msgstr "กราฟิกส์ NVIDIA"
+
+msgid "NVIDIA machines and gpu-unlock"
+msgstr ""
 
 msgid "NVIDIA-enabled x86_64 installations"
 msgstr "NVIDIA-เปิดใช้งาน x86_64 การติดตั้ง"
@@ -10050,6 +12409,10 @@ msgstr ""
 
 msgid "On a "
 msgstr "บน "
+
+#, fuzzy
+msgid "On a machine that runs the NVIDIA driver, "
+msgstr ") และการติดตั้งหรือถอนไดรเวอร์ NVIDIA ("
 
 msgid "On an Ubuntu 26.04 build host, install "
 msgstr "บนโฮสต์ที่ใช้สร้าง Ubuntu 26.04 ให้ติดตั้ง "
@@ -10095,6 +12458,10 @@ msgstr ""
 "บนระบบที่มีหน้าจอใช้งานได้ Plymouth จะวาง UFLinux สปินเนอร์และ\n"
 "โลโกไทป์ไว้ด้านล่างโลโก้เฟิร์มแวร์ เมื่อ ACPI "
 
+#, fuzzy
+msgid "On the "
+msgstr "เปิด "
+
 msgid "On the live image, the desktop logs in automatically as "
 msgstr "บนภาพสด เดสก์ท็อปจะเข้าสู่ระบบโดยอัตโนมัติเมื่อ "
 
@@ -10136,8 +12503,18 @@ msgstr ""
 msgid "One disk, both firmware classes"
 msgstr "ดิสก์หนึ่งแผ่น ทั้งสองคลาสเฟิร์มแวร์"
 
+msgid "One line, two publishers"
+msgstr ""
+
+msgid "One package, addressed by its own checksum."
+msgstr ""
+
 msgid "One sidecar per image"
 msgstr "ไซด์แคร์หนึ่งต่ออิมเมจ"
+
+#, fuzzy
+msgid "One source did not answer."
+msgstr "เมื่อเรพโพซิทอรีไม่ตอบกลับ"
 
 msgid "only"
 msgstr "เพียง"
@@ -10157,6 +12534,9 @@ msgstr ""
 "จะทำให้สูญเสียหนึ่งชั้น และถูกรายงานเป็นคำเตือน ดังนั้นบอร์ดที่เคอร์เนลไม่มี zswap ก็ยังบูต\n"
 "ด้วย swap แบบบีบอัดและ "
 
+msgid "Only me"
+msgstr ""
+
 msgid ""
 "Only one screen can control setup at a time. To switch screens, return to\n"
 msgstr ""
@@ -10168,12 +12548,19 @@ msgstr "เฉพาะ PowerPC เท่านั้นที่ใช้เค
 msgid "Open "
 msgstr "เปิด "
 
+#, fuzzy
+msgid "Open a "
+msgstr "เปิด "
+
 msgid ""
 "Open a destination folder and a source folder in two tabs. Right-click the\n"
 "second tab and choose "
 msgstr ""
 "เปิดโฟลเดอร์ปลายทางและโฟลเดอร์ต้นทางในแท็บสองแท็บ คลิกขวาที่\n"
 "แท็บที่สองแล้วเลือก "
+
+msgid "Open a folder in Files, or a new tab in a running window."
+msgstr ""
 
 msgid ""
 "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, "
@@ -10210,8 +12597,15 @@ msgstr "เปิดเครื่องสแกนเอกสาร"
 msgid "Open Live Shell"
 msgstr "เปิดเชลล์ในระบบไลฟ์"
 
+#, fuzzy
+msgid "Open one application's page."
+msgstr "เปิดและปักหมุดแอปพลิเคชัน"
+
 msgid "Open taskbar Search"
 msgstr "เปิดแถบงานการค้นหา"
+
+msgid "Open that page and press its install button."
+msgstr ""
 
 msgid "Open the "
 msgstr "เปิด "
@@ -10219,11 +12613,17 @@ msgstr "เปิด "
 msgid "Open the app page. If it has more than one offer, use "
 msgstr "เปิดหน้าแอป หากมีข้อเสนอมากกว่าหนึ่งรายการ ให้ใช้ "
 
+msgid "Open the clock to see the calendar and everything you have missed."
+msgstr ""
+
 msgid "Open the overlay and select recording mode."
 msgstr "เปิดโอเวอร์เลย์และเลือกรูปแบบการบันทึก"
 
 msgid "Open the Start menu"
 msgstr "เปิดเมนู Start"
+
+msgid "Open, create and extract archives"
+msgstr ""
 
 msgid "Opening a terminal"
 msgstr "การเปิดเทอร์มินัล"
@@ -10308,6 +12708,11 @@ msgid "out of process"
 msgstr "อยู่นอกกระบวนการ"
 
 # Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Output"
+msgstr "เสียงออก"
+
+# Matched against installed GNOME translation catalogs.
 msgid "Outputs"
 msgstr "เสียงออก"
 
@@ -10344,11 +12749,29 @@ msgstr "แคตตาล็อกแพ็กเกจ"
 msgid "Package repository"
 msgstr "คลังแพ็กเกจ"
 
+#, fuzzy
+msgid "packaged"
+msgstr "แพ็กเกจ"
+
+#, fuzzy
+msgid "Packaged applications live in the "
+msgstr ""
+"\n"
+"แพ็กเกจ และเปิดใช้งานใน "
+
 msgid "Packaged desktop defaults"
 msgstr "ค่าเริ่มต้นเดสก์ท็อปที่บรรจุในแพ็กเกจ"
 
+#, fuzzy
+msgid "packages"
+msgstr "แพ็กเกจ"
+
 msgid "Packages"
 msgstr "แพ็กเกจ"
+
+#, fuzzy
+msgid "Packages and repositories"
+msgstr "คลังแพ็กเกจ"
 
 msgid "Packages catalog"
 msgstr "แคตตาล็อกแพ็กเกจ"
@@ -10391,11 +12814,28 @@ msgstr "บางส่วนของหน้านี้ยังไม่ม
 msgid "Partition"
 msgstr "พาร์ทิชัน"
 
+msgid "Partitions, file systems, encryption, health checks and disk images"
+msgstr ""
+
+msgid ""
+"Passwords you type into the desktop are kept where a desktop should keep "
+"them:\n"
+"Email uses the system keyring, and Files keeps network-share credentials in\n"
+msgstr ""
+
 msgid "patched ConnMan: runtime, OpenRC, dev, docs, debug (seven)"
 msgstr "ConnMan ที่แก้ไขแล้ว: runtime, OpenRC, dev, docs, debug (เจ็ด)"
 
 msgid "patched recorder: runtime, dev, docs, debug (four)"
 msgstr "เครื่องบันทึกที่แก้ไขแล้ว: runtime, dev, docs, debug (สี่)"
+
+msgid ""
+"Patches are downstream changes that upstream does not have yet, kept as a "
+"series\n"
+"rather than a fork. Each one carries a comment saying what it does and why "
+"UFLinux\n"
+"wants it, and the goal is always to send it upstream and delete the file."
+msgstr ""
 
 msgid "Path"
 msgstr "พาธ"
@@ -10460,6 +12900,13 @@ msgstr ""
 "การเปลี่ยนสถานะแบตเตอรี่\n"
 " และการหยุดพัก/กลับมาใช้งาน จำเป็นต้องมีการทดสอบฮาร์ดแวร์แยกกัน — ดู\n"
 
+#, fuzzy
+msgid "Pictures"
+msgstr "สถาปัตยกรรม"
+
+msgid "Pictures, with rotation and zoom"
+msgstr ""
+
 msgid "Pictures/Screenshots"
 msgstr "Pictures/Screenshots"
 
@@ -10486,6 +12933,12 @@ msgstr ""
 "ความคลุมเครือ และการฉีกขาด ถูกปิดโดยปริยาย พิลา รองรับการออกแบบ SDR "
 "หน้าจอสัมผัสและแท็บเล็ตวาดภาพไม่ได้รับการสนับสนุนในรุ่นนี้"
 
+msgid "Pinned applications and the panel's position."
+msgstr ""
+
+msgid "Pins are re-checked once a day by a script per package: "
+msgstr ""
+
 msgid "PipeWire and WirePlumber, with "
 msgstr "PipeWire และ WirePlumber โดย "
 
@@ -10504,8 +12957,15 @@ msgstr "pipewire-pulse"
 msgid "pkgs.uflinux.org"
 msgstr "pkgs.uflinux.org"
 
+msgid "Plain text and source files"
+msgstr ""
+
 msgid "Playback controls"
 msgstr "ตัวควบคุมการเล่น"
+
+#, fuzzy
+msgid "Plugging something in"
+msgstr "เมื่อมีบางอย่างล้มเหลว"
 
 msgid "Pointer"
 msgstr "ตัวชี้"
@@ -10527,6 +12987,10 @@ msgstr "การกระทำด้านพลังงาน"
 
 msgid "Power management"
 msgstr "การจัดการพลังงาน"
+
+#, fuzzy
+msgid "power profile"
+msgstr ") โปรไฟล์พลังงาน ("
 
 msgid "Power profile drop-ins"
 msgstr "ส่วนเสริมโปรไฟล์พลังงาน"
@@ -10555,8 +13019,26 @@ msgstr "กด "
 msgid "Press Print Screen to choose the part of the desktop to capture."
 msgstr "กด Print Screen เพื่อเลือกส่วนของเดสก์ท็อปที่จะจับภาพ"
 
+#, fuzzy
+msgid "Preview and install fonts"
+msgstr "ค้นหาและติดตั้งแอป"
+
 msgid "Previous gzip/XZ image"
 msgstr "รูปภาพ gzip/XZ ก่อนหน้า"
+
+#, fuzzy
+msgid ""
+"Print\n"
+"Screen"
+msgstr "Print Screen"
+
+#, fuzzy
+msgid "Print "
+msgstr "กำลังพิมพ์"
+
+#, fuzzy
+msgid "Print Preview"
+msgstr "Print Screen"
 
 msgid "Print Screen"
 msgstr "Print Screen"
@@ -10579,6 +13061,9 @@ msgstr "การพิมพ์และการสแกนถูกติด
 msgid "Printing and scanning ship "
 msgstr "การพิมพ์และการสแกนจัดส่ง "
 
+msgid "Printing shows no printers."
+msgstr ""
+
 msgid "Privacy and video playback"
 msgstr "ความเป็นส่วนตัวและการเล่นวิดีโอ"
 
@@ -10594,11 +13079,27 @@ msgstr "ปัญหา"
 msgid "Process"
 msgstr "กระบวนการ"
 
+#, fuzzy
+msgid "Process Viewer"
+msgstr "โปรเซส"
+
 msgid "Processes"
 msgstr "โปรเซส"
 
+#, fuzzy
+msgid "Processes in a terminal"
+msgstr "การเปิดเทอร์มินัล"
+
 msgid "Processor"
 msgstr "ซีพียู"
+
+#, fuzzy
+msgid "Project"
+msgstr "เ_อาสื่อออก"
+
+#, fuzzy
+msgid "Prompt"
+msgstr " โพรมปต์"
 
 msgid "Provenance control"
 msgstr "การควบคุมแหล่งที่มา"
@@ -10619,6 +13120,9 @@ msgstr ""
 "การเผยแพร่จำเป็นต้องมีรายงานแพ็กเกจและ ISO สำหรับสี่สถาปัตยกรรมทั้งหมด และรายงานบูต\n"
 "สำหรับงานเฟิร์มแวร์ทั้งห้างาน โปรดตรวจสอบผลลัพธ์ของไวย์โฟลว์และรายงานที่แนบมา เพื่อดูผลลัพธ์\n"
 "ข"
+
+msgid "published by its upstream"
+msgstr ""
 
 msgid "Pull requests, pushes to "
 msgstr "Pull request, push ไปยัง "
@@ -10659,6 +13163,17 @@ msgstr "ปิด"
 msgid "R"
 msgstr "R"
 
+msgid "Radio state and paired devices. The other verbs drive pairing."
+msgstr ""
+
+#, fuzzy
+msgid "Radios and the whole stack."
+msgstr "มันอ่านทั้งระบบอย่างไร"
+
+msgid ""
+"Raise the scale to make text and icons larger on a high-resolution display."
+msgstr ""
+
 msgid "RAM / 2"
 msgstr "RAM / 2"
 
@@ -10683,11 +13198,41 @@ msgstr ""
 "ก่อนเผยแพร่สแต็กเครือข่ายที่เปลี่ยนแปลง โดสเอ็กจะล็อกเวอร์ชันที่ทดสอบไว้ เพื่อไม่ให้\n"
 "แพ็กเกจทางการที่ไม่เกี่ยวข้องสามารถตัดการแก้ไขออกไป"
 
+msgid "Read "
+msgstr ""
+
+#, fuzzy
+msgid "Read a PDF, with a "
+msgstr ", แต่ละอันมี "
+
 msgid "Read and send mail with the Email application on UFLinux."
 msgstr "อ่านและส่งเมลด้วยแอปเมลบน UFlinux"
 
+#, fuzzy
+msgid "Read one JSON request on standard input and run it."
+msgstr ""
+" อ่านคำขอของตนจากอินพุตมาตรฐาน\n"
+"; "
+
+msgid ""
+"Read the two versions side by side, keep what you need, then delete the\n"
+msgstr ""
+
+msgid "Read what the machine has to say."
+msgstr ""
+
+#, fuzzy
+msgid "Read-only"
+msgstr "เพียง"
+
 msgid "Reading notifications later"
 msgstr "การอ่านการแจ้งเตือนทีหลัง"
+
+msgid ""
+"Reading the index needs a package manager that understands its compression. "
+"That\n"
+"is the capability "
+msgstr ""
 
 msgid "Real "
 msgstr "จริง "
@@ -10761,23 +13306,6 @@ msgstr "รีเฟรช"
 msgid "Regional formats"
 msgstr "รูปแบบภูมิภาค"
 
-msgid "ReGreet (one)"
-msgstr "ReGreet (หนึ่ง)"
-
-msgid ""
-"ReGreet as the greeter, using the adw-gtk3 dark theme, starting the UFLinux "
-"desktop\n"
-"directly with no session selector;"
-msgstr ""
-"ReGreet ในฐานะตัวต้อนรับ โดยใช้ธีมมืด adw-gtk3 เริ่มเดสก์ท็อป UFLinux\n"
-"โดยตรงโดยไม่มีตัวเลือกเซสชัน;"
-
-msgid "ReGreet with the adw-gtk3 dark theme"
-msgstr "การต้อนรับด้วยธีมมืด adw-gtk3"
-
-msgid "ReGreet, adw-gtk3 dark, no session picker"
-msgstr "การต้อนรับ, adw-gtk3 มืด, ไม่มีตัวเลือกเซสชัน"
-
 msgid "Relationship to Settings"
 msgstr "ความสัมพันธ์กับการตั้งค่า"
 
@@ -10815,6 +13343,20 @@ msgstr "การกำหนดค่าบริการ Remote Desktop"
 msgid "Remove"
 msgstr "ลบออก"
 
+#, fuzzy
+msgid "Remove an app in "
+msgstr "หากต้องการลบแอป ให้เปิดจาก "
+
+msgid ""
+"Removing a catalogue in Store does not remove the applications installed "
+"from it:\n"
+"they stay and keep working, they simply stop offering updates."
+msgstr ""
+
+#, fuzzy
+msgid "Removing an application"
+msgstr "เปิดและปักหมุดแอปพลิเคชัน"
+
 msgid "Renderer selection"
 msgstr "การเลือกเรนเดอร์"
 
@@ -10850,6 +13392,9 @@ msgstr "ความสามารถในการทำซ้ำและก
 msgid "Require separate hardware tests"
 msgstr "กำหนดให้มีการทดสอบฮาร์ดแวร์แยกต่างหาก"
 
+msgid "Resize"
+msgstr ""
+
 msgid "resolved-package inventory"
 msgstr "รายการแพ็กเกจที่ได้รับการแก้ไขแล้ว"
 
@@ -10859,11 +13404,27 @@ msgstr "เริ่มใหม่"
 msgid "Restart now"
 msgstr "เริ่มใหม่ตอนนี้"
 
+#, fuzzy
+msgid ""
+"Restore default\n"
+"wallpaper"
+msgstr "กู้วอลเปเปอร์เริ่มต้น"
+
 msgid "Restore default wallpaper"
 msgstr "กู้วอลเปเปอร์เริ่มต้น"
 
 msgid "Restore Defaults"
 msgstr "คืนค่าเริ่มต้น"
+
+#, fuzzy
+msgid ""
+"Restore Disk\n"
+"Image"
+msgstr "คืนค่าให้"
+
+#, fuzzy
+msgid "Restore Disk Image"
+msgstr "คืนค่าให้"
 
 msgid "Restore it"
 msgstr "คืนค่าให้"
@@ -10880,8 +13441,18 @@ msgstr "การคงไว้และขีดจำกัด"
 msgid "Retry"
 msgstr "ลองใหม่"
 
+msgid "Revalidated constantly, so "
+msgstr ""
+
+msgid "Revalidated constantly."
+msgstr ""
+
 msgid "reveals the "
 msgstr "เผยให้เห็น "
+
+#, fuzzy
+msgid "Review a downloaded package or bundle."
+msgstr "หากต้องการตรวจสอบสิ่งที่ดาวน์โหลดมา "
 
 msgid "Review and finish"
 msgstr "ทบทวนและเสร็จสิ้น"
@@ -10940,11 +13511,20 @@ msgstr "fs ระดับ root"
 msgid "Root installs recipe dependencies with "
 msgstr "Root ติดตั้ง dependency ของสูตรด้วย "
 
+msgid "Rule out the graphics driver."
+msgstr ""
+
+msgid "Rule out your own settings."
+msgstr ""
+
 msgid "Run "
 msgstr "เรียกใช้ "
 
 msgid "Run Benchmark"
 msgstr "เรียกใช้ Benchmark"
+
+msgid "Run commands in the terminal to inspect and control your computer."
+msgstr ""
 
 msgid ""
 "Run privileged builds on a machine you are willing to destroy. The build "
@@ -10961,13 +13541,17 @@ msgid "Running apps are shown for the current desktop by default. Choose "
 msgstr "โปรแกรมที่กำลังทำงานอยู่ จะถูกแสดงบนพื้นที่ทำงานปัจจุบันโดยปริยาย เลือก "
 
 msgid "Running the UFLinux device image on Raspberry Pi 3, 4 and 5."
-msgstr "การรัน UFLinux ไอมे�จอุปกรณ์บน Raspberry Pi 3, 4 และ 5"
+msgstr "การรัน UFLinux อิมเมจอุปกรณ์บน Raspberry Pi 3, 4 และ 5."
+
+msgid ""
+"Runs a memory test instead of booting. Appears when the test is installed."
+msgstr ""
 
 msgid "S"
 msgstr "S"
 
 msgid "Same procedure as every other device image — see "
-msgstr "ขั้นตอนเดียวกับไอมे�จอุปกรณ์อื่นๆ — ดู "
+msgstr "ขั้นตอนเดียวกับอิมเมจอุปกรณ์อื่นๆ — ดู"
 
 msgid "SANE"
 msgstr "SANE"
@@ -10984,13 +13568,27 @@ msgstr "สัดส่วน"
 msgid "Scan"
 msgstr "สแกน"
 
+msgid "Scan on a local or network scanner; appears once printing is on"
+msgstr ""
+
 msgid "Scanning"
 msgstr "การสแกน"
+
+msgid "Scope"
+msgstr ""
 
 msgid "Screen"
 msgstr "หน้าจอ"
 
+#, fuzzy
+msgid "Screen blanking and suspend timers."
+msgstr " สำหรับการจับคู่และส่งไฟล์"
+
 msgid "Screen capture"
+msgstr "การจับภาพหน้าจอ"
+
+#, fuzzy
+msgid "Screen Capture"
 msgstr "การจับภาพหน้าจอ"
 
 msgid "Screen capture guide"
@@ -10998,6 +13596,9 @@ msgstr "คู่มือการจับภาพหน้าจอ"
 
 msgid "Screen capture settings"
 msgstr "การตั้งค่าการจับภาพหน้าจอ"
+
+msgid "Screen lock is on "
+msgstr ""
 
 msgid "Screenshot and recording overlay"
 msgstr "โอเวอร์เลย์สกรีนช็อตและการบันทึก"
@@ -11009,6 +13610,10 @@ msgid "Screenshot to be added"
 msgstr "ยังไม่ได้ใส่ภาพหน้าจอ"
 
 msgid "Screenshots and recording"
+msgstr "สกรีนช็อตและการบันทึก"
+
+#, fuzzy
+msgid "Screenshots and short screen recordings"
 msgstr "สกรีนช็อตและการบันทึก"
 
 msgid "Search"
@@ -11028,8 +13633,15 @@ msgid ""
 "result."
 msgstr "ค้นหารายการโปรแกรมที่ตรงกับแฟ้มด้านบน และแสดงการกระทำสำหรับผลลัพธ์ที่เลือก"
 
+#, fuzzy
+msgid "Searching the web Store"
+msgstr "ร้านเว็บ"
+
 msgid "Secure Boot"
 msgstr "Secure Boot"
+
+msgid "Security and privileges"
+msgstr ""
 
 msgid "See "
 msgstr "ดู "
@@ -11039,6 +13651,9 @@ msgstr "ดู "
 
 msgid "Select "
 msgstr "เลือก "
+
+msgid "Select a copy to manage it."
+msgstr ""
 
 msgid ""
 "Select a display in the preview or its matching tab. Drag it into place or\n"
@@ -11158,6 +13773,10 @@ msgstr "การตั้งค่าบัญชี"
 msgid "Settings"
 msgstr "การตั้งค่า"
 
+#, fuzzy
+msgid "Settings → About"
+msgstr "การตั้งค่า → พลังงาน"
+
 msgid "Settings → Appearance"
 msgstr "การตั้งค่า → รูปลักษณ์"
 
@@ -11166,6 +13785,10 @@ msgstr "การตั้งค่า → รูปลักษณ์ → ต�
 
 msgid "Settings → Bluetooth"
 msgstr "การตั้งค่า → Bluetooth"
+
+#, fuzzy
+msgid "Settings → Date & Time"
+msgstr "การตั้งค่า → หน้า"
 
 msgid "Settings → Default Applications"
 msgstr "การตั้งค่า → แอปพลิเคชันเริ่มต้น"
@@ -11188,6 +13811,10 @@ msgstr "การตั้งค่า → ภาษาและภูมิภ�
 msgid "Settings → Network"
 msgstr "การตั้งค่า → เครือข่าย"
 
+#, fuzzy
+msgid "Settings → Network → Enterprise Wi-Fi"
+msgstr "การตั้งค่า → เครือข่าย"
+
 msgid "Settings → NVIDIA Graphics"
 msgstr "การตั้งค่า → NVIDIA กราฟิก"
 
@@ -11208,6 +13835,18 @@ msgstr "การตั้งค่า → การจับภาพหน้�
 
 msgid "Settings → Screen Capture"
 msgstr "การตั้งค่า → การจับภาพหน้าจอ"
+
+#, fuzzy
+msgid "Settings → Sound"
+msgstr "การตั้งค่า → พลังงาน"
+
+#, fuzzy
+msgid "Settings → Users"
+msgstr "การตั้งค่า → พลังงาน"
+
+#, fuzzy
+msgid "Settings → Users → Manage → Sign-in screen"
+msgstr "การตั้งค่า → รูปลักษณ์ → ตัวอย่างหน้าต่าง"
 
 msgid "Settings → Window Tiling"
 msgstr "การตั้งค่า → การจัดวางหน้าต่างเป็นช่อง"
@@ -11262,6 +13901,10 @@ msgstr "โปรแกรมติดตั้งใช้ "
 msgid "shared XFS root and home"
 msgstr "root และ home แบบ XFS ร่วมกัน"
 
+#, fuzzy
+msgid "Shift+Print Screen"
+msgstr "Print Screen"
+
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
 "and release status."
@@ -11298,6 +13941,10 @@ msgstr "แสดงเมนูบูต"
 msgid "Show the desktop"
 msgstr "แสดงเดสก์ท็อป"
 
+#, fuzzy
+msgid "Show the GRUB menu again. See "
+msgstr "แสดงเมนูบูต"
+
 msgid "Show the virtual desktop Overview"
 msgstr "แสดงรายละเอียดของพื้นที่ทำงานเสมือน"
 
@@ -11306,6 +13953,18 @@ msgstr "ปิดระบบ"
 
 msgid "Shut Down"
 msgstr "ปิดเครื่อง"
+
+msgid ""
+"Sign the user out before removing their account. By default, Settings moves "
+"their\n"
+"home folder to a protected location under "
+msgstr ""
+
+msgid "Sign-in screen and desktop lock"
+msgstr ""
+
+msgid "Sign-in screen and desktop lock (one)"
+msgstr ""
 
 msgid "Signed APKs plus "
 msgstr "APK ที่ลงนามแล้ว พร้อมกับ "
@@ -11323,6 +13982,10 @@ msgid ""
 msgstr ""
 "การเข้าสู่ระบบจะรันตัวเริ่มเซสชันตัวเล็ก ๆ "
 "ที่เตรียมสภาพแวดล้อมเดสก์ท็อปของคุณแล้วเริ่มคอมโพซิเตอร์ มันเปิดเสียง ตัวช่วยการพิมพ์ และ "
+
+#, fuzzy
+msgid "Signing key"
+msgstr "คีย์การลงนาม"
 
 msgid "Signing keys"
 msgstr "คีย์การลงนาม"
@@ -11370,6 +14033,9 @@ msgstr "เล็กที่แก่นแท้ ให้คุณสำร�
 msgid "Small footprint."
 msgstr "ใช้พื้นที่น้อย"
 
+msgid "SMART attributes"
+msgstr ""
+
 msgid "Snap the focused window to that screen edge"
 msgstr "ดึงหน้าต่างที่โฟกัสไปยังขอบหน้าจอนั้น"
 
@@ -11378,6 +14044,15 @@ msgstr "ซอฟต์แวร์"
 
 msgid "Software centre"
 msgstr "ศูนย์ซอฟต์แวร์"
+
+msgid ""
+"Software comes from one signed repository, and every package file is "
+"addressed by\n"
+"its own checksum. See "
+msgstr ""
+
+msgid "Software on UFLinux is installed, updated and removed as "
+msgstr ""
 
 msgid "Software suites with downloads unavailable offline"
 msgstr "ชุดซอฟต์แวร์ที่ไม่สามารถดาวน์โหลดได้เมื่อออฟไลน์"
@@ -11396,6 +14071,10 @@ msgid "Sound"
 msgstr "เสียง"
 
 msgid "Sound and audio"
+msgstr "เสียงและออดิโอ"
+
+#, fuzzy
+msgid "Sound and input"
 msgstr "เสียงและออดิโอ"
 
 msgid "Source"
@@ -11480,8 +14159,23 @@ msgstr "เริ่มหรือตรวจสอบให้แน่ใจ
 msgid "Start service"
 msgstr "เริ่มบริการ"
 
+#, fuzzy
+msgid "Start services one at a time."
+msgstr "เริ่มบริการ"
+
+#, fuzzy
+msgid "Start UFlinux"
+msgstr "ลองใช้ UFlinux"
+
 msgid "Start with the essentials."
 msgstr "เริ่มต้นด้วยสิ่งจำเป็น"
+
+msgid "Start with the two lines that tell you most of what a report needs:"
+msgstr ""
+
+msgid ""
+"Starts the machine without the desktop: a text login, with the network up."
+msgstr ""
 
 msgid "starts the print scheduler and the network discovery service,"
 msgstr "เริ่มตัวจัดคิวพิมพ์และบริการค้นหาเครือข่าย"
@@ -11516,6 +14210,9 @@ msgstr "อยู่บนฐานที่รองรับ"
 msgid "Staying on a supported combination"
 msgstr "อยู่บนชุดผสมที่รองรับ"
 
+msgid "Steps of five, in either direction."
+msgstr ""
+
 msgid "Still open"
 msgstr "ยังเปิดอยู่"
 
@@ -11528,8 +14225,25 @@ msgstr "สโตร์"
 msgid "Store → Discover"
 msgstr "ร้านค้า → ค้นพบ"
 
+#, fuzzy
+msgid "Store → Manage → Installed"
+msgstr "จัดการ → ที่ติดตั้ง"
+
+#, fuzzy
+msgid "Store → Manage → Preferences"
+msgstr "จัดการ → การตั้งค่า"
+
 msgid "Store and package catalog online"
 msgstr "ร้านและแคตตาล็อกแพ็กเกจออนไลน์"
+
+msgid "Store says the catalogue has not been built yet."
+msgstr ""
+
+msgid "Store sources, refresh interval, install scope."
+msgstr ""
+
+msgid "Store still shows the rest. Check the connection, then "
+msgstr ""
 
 msgid "Store the same PEM pair as "
 msgstr "เก็บคู่ PEM เดียวกันไว้ใน "
@@ -11539,6 +14253,10 @@ msgstr "store.uflinux.org"
 
 msgid "Stripped executables: "
 msgstr "ไฟล์เรียกใช้ที่ถูกลบส่วนเกิน: "
+
+#, fuzzy
+msgid "Subpackages"
+msgstr " ย่อห่อ "
 
 msgid "Super+Down"
 msgstr "Super+Down"
@@ -11574,7 +14292,14 @@ msgstr "รองรับ"
 msgid "Suspend"
 msgstr "พักเครื่อง"
 
+msgid "Switch the power profile without opening a panel."
+msgstr ""
+
 msgid "Switch to "
+msgstr "เปลี่ยนไปยัง "
+
+#, fuzzy
+msgid "Switch user"
 msgstr "เปลี่ยนไปยัง "
 
 msgid "Switch workspace"
@@ -11583,21 +14308,49 @@ msgstr "เปลี่ยนพื้นที่ทำงาน"
 msgid "switched off by default"
 msgstr "ถูกปิดไว้เป็นค่าเริ่มต้น"
 
+msgid "Symptom"
+msgstr ""
+
+#, fuzzy
+msgid "System"
+msgstr "ระบบไฟล์"
+
 msgid "System Information"
+msgstr "ข้อมูลระบบ"
+
+msgid ""
+"System Information lists every storage device the kernel found, with its "
+"model,\n"
+"capacity and driver, and exports the list as a report — see\n"
+msgstr ""
+
+#, fuzzy
+msgid "System Monitor"
 msgstr "ข้อมูลระบบ"
 
 msgid ""
 "System packages, kernels, applications and the browser share one P-384 key, "
 msgstr "แพคเกจระบบ, เคอร์เนล, แอพพลิเคชัน และเบราว์เซอร์ ใช้กุญแจ P-384 เดียวกัน "
 
+#, fuzzy
+msgid "System tools"
+msgstr "เครื่องมือและองค์ประกอบของระบบ"
+
 msgid "System tools and components"
 msgstr "เครื่องมือและองค์ประกอบของระบบ"
+
+#, fuzzy
+msgid "System-wide defaults live under "
+msgstr "การตั้งค่าผู้ใช้อยู่ภายใต้ "
 
 msgid "Systems obtain kernel updates from "
 msgstr "ระบบรับการอัปเดตเคอร์เนลจาก "
 
 msgid "Tab"
 msgstr "Tab"
+
+msgid "Take a picture with the machine's camera"
+msgstr ""
 
 msgid ""
 "Take screenshots or record part of your UFLinux desktop using the Print "
@@ -11630,6 +14383,10 @@ msgstr "การค้นหาบนแถบงานแสดงผลโป
 msgid "Tasks"
 msgstr "งาน"
 
+#, fuzzy
+msgid "Templates"
+msgstr "ปรับข้อมูล"
+
 msgid ""
 "Ten package origins run independently on each architecture. They include "
 msgstr "แหล่งที่มาของแพ็กเกจสิบแห่งทำงานอย่างอิสระบนแต่ละสถาปัตยกรรม ซึ่งรวมถึง "
@@ -11639,6 +14396,9 @@ msgstr "เทอร์มินัล"
 
 msgid "Terminal (Ptyxis)"
 msgstr "เทอร์มินัล (Ptyxis)"
+
+msgid "Test memory (Memtest86+)"
+msgstr ""
 
 msgid ""
 "Test-only hostapd and dnsmasq packages are not desktop dependencies, and the "
@@ -11653,6 +14413,14 @@ msgstr ""
 "การขาดสิ่งอำนวยความสะดวกสำหรับการทดสอบ\n"
 "จะทำให้ผ่านเกตไม"
 
+#, fuzzy
+msgid "Text Editor"
+msgstr "โปรแกรมแก้ไขข้อความ GNOME"
+
+#, fuzzy
+msgid "Text installer"
+msgstr "ตัวติดตั้งแบบใช้ข้อความ"
+
 msgid "text setup wizard"
 msgstr "ตัวช่วยสร้างการตั้งค่าข้อความ"
 
@@ -11661,6 +14429,11 @@ msgstr "ตัวติดตั้งแบบใช้ข้อความ"
 
 msgid "Text-based Installer"
 msgstr "ตัวติดตั้งแบบใช้ข้อความ"
+
+msgid ""
+"That control talks to the monitor over DDC/CI, and some monitors ignore it. "
+"Use the monitor's own menu."
+msgstr ""
 
 msgid ""
 "That device tree describes the display pipeline and its HDMI output, so a "
@@ -11675,6 +14448,12 @@ msgid "That driver is "
 msgstr "ไดรเวอร์นั้นคือ "
 
 msgid ""
+"That is the fifteen-second rollback: a mode the panel cannot confirm is "
+"reverted, so a monitor that cannot show it does not leave you blind. Try a "
+"lower resolution or a smaller scale."
+msgstr ""
+
+msgid ""
 "That is why two of the six targets are labelled experimental and why release "
 "notes describe\n"
 "device images as a preview."
@@ -11682,6 +14461,10 @@ msgstr ""
 "นั่นคือเหตุผลที่เป้าหมายสองรายการจากทั้งหมดหกรายการถูกติดป้ายว่าเป็นแบบทดลอง "
 "และเหตุผลที่บันทึกการเปิดตัวอธิบาย\n"
 "ไอเมจอ"
+
+#, fuzzy
+msgid "That third package also carries "
+msgstr "แพ็กเดสก์ท็อปยังติดตั้ง "
 
 msgid "the "
 msgstr "สิ่งที่ "
@@ -11704,10 +14487,18 @@ msgstr ""
 "อาจล้าหลังการเผยแพร่ของ GitHub ไม่ได้จัดเตรียม runner ที่โฮสต์เอง workflow\n"
 "ยังคงร้องขอ runner ที่โฮสต์บน GitHub ต่อไป"
 
+msgid ""
+"The actions that ask, and what they are allowed to do, are listed below."
+msgstr ""
+
 msgid "The Adreno GPU firmware is in the initramfs too."
 msgstr "เฟิร์มแวร์ Adreno GPU ก็อยู่ใน initramfs เช่นกัน"
 
 msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "หน้าแอปพลิเคชันใน UFlinux Files แสดงแอปที่ติดตั้งแล้ว"
+
+#, fuzzy
+msgid "The applications UFLinux builds or republishes itself."
 msgstr "หน้าแอปพลิเคชันใน UFlinux Files แสดงแอปที่ติดตั้งแล้ว"
 
 msgid ""
@@ -11732,6 +14523,9 @@ msgstr ""
 "มีการแก้ไขบางอย่าง ซึ่งเวอร์ชันที่แพ็กมาไม่มี ดังนั้นการสร้างจึงคอมไพล์ GRUB โดยใช้แพตช์ขนาดเล็ก\n"
 "และเขียนอิมเมจแบบแ "
 
+msgid "The brightness slider does nothing on an external monitor."
+msgstr ""
+
 msgid "The browser client"
 msgstr "เคลียนต์เบราว์เซอร์"
 
@@ -11748,6 +14542,9 @@ msgstr "การสร้างไฟล์กำหนด "
 msgid "The build uses Clang, ThinLTO where supported, and "
 msgstr "การสร้างไฟล์ใช้ Clang, ThinLTO เมื่อรองรับ และ "
 
+msgid "The button is a link of the form "
+msgstr ""
+
 msgid ""
 "The card waits briefly for its first images and shows icons for windows it "
 "cannot capture\n"
@@ -11761,6 +14558,21 @@ msgstr ""
 "ต่อวินาทีแบบโรลลิ่ง และเก็บภาพย่อได้สูงสุด 64 ภาพต่อการ์ด โดยแต่ละภาพมีขนาดไม่เกิน 320 × 180 "
 "พิกเซล\n"
 
+msgid ""
+"The catalogue is downloaded once and searched inside your browser, so "
+"results appear\n"
+"while you type and no search term is sent anywhere. The site is a snapshot "
+"of the\n"
+"repositories, rebuilt once a day, so something published in the last few "
+"hours may\n"
+"not be listed yet — the Store on the machine reads the live repository and "
+"will see\n"
+"it first. The web Store is deliberately not indexed by search engines, so\n"
+"searching the web for a UFLinux package usually finds this documentation "
+"rather than\n"
+"the catalog."
+msgstr ""
+
 msgid "the catalogue, the search index, the downloaded indexes and the icons"
 msgstr "แคตตาล็อก ดัชนีการค้นหา ดัชนีที่ดาวน์โหลด และไอคอน"
 
@@ -11769,6 +14581,14 @@ msgid ""
 "separate time daemon."
 msgstr ""
 "นาฬิกาถูกตั้งตรงด้วยไคลเอนต์ SNTP ของ ConnMan เอง คุณจึงไม่ต้องรันเดม่อนเวลาแยกต่างหาก"
+
+msgid ""
+"The clock matters here: certificates are only as good as the time they are "
+"checked\n"
+"against, and UFLinux keeps the clock in step with public time servers "
+"through\n"
+"ConnMan. See "
+msgstr ""
 
 msgid ""
 "The clock opens a popover with a month-navigable calendar and a notification "
@@ -11783,6 +14603,14 @@ msgstr ""
 "อ่านรายการของมาโกขณะโพปเอาต์เปิดอยู่ และปิดการแจ้งเตือนทีละรายการหรือ\n"
 "ทั้งหมดพร้อมกัน ส่วนมาโกเองมีสไตล์เป็นการ์ดสีเข้มแบบโค้ง จัดกลุ่มตามสรุป ยึด\n"
 "ไว้ที่มุมขวาล่างเหนือแถบ"
+
+msgid "The clock popover with a calendar and the notification list"
+msgstr ""
+
+msgid ""
+"The commands UFLinux adds to a standard Alpine system, what each one takes, "
+"and where your own settings are stored."
+msgstr ""
 
 msgid "the compressor"
 msgstr "เครื่องอัดอากาศ"
@@ -11878,6 +14706,16 @@ msgstr ""
 "UFlinux มาพร้อม\n"
 
 msgid ""
+"The desktop image installs no SSH server, no web server and no print server "
+"of its\n"
+"own, so a machine sitting on a network listens to almost nothing: it asks "
+"for\n"
+"outgoing connections — DNS, time, updates — and does not accept incoming "
+"ones.\n"
+"Two things change that, and both are your decision:"
+msgstr ""
+
+msgid ""
 "The desktop includes Files, Software, System Information, Mission Center, "
 "Ptyxis,\n"
 "and media tools. Try the Firefox ESR-based UFLinux Web Browser from the "
@@ -11895,6 +14733,10 @@ msgstr ""
 "ส่วนบัญชีสดจะมีภาพตัวอย่าง เพลง และวิดีโอ เปิดตัวอย่างในแฟ้ม "
 "เพื่อลองดูภาพตัวอย่างหรือตัวอย่างก่อนดู หรือคลิกขวาบนโฟลเดอร์ "
 "เพื่อสร้างเอกสารใหม่จากแม่แบบที่รวมอยู่ในแพกเกจ เห็น "
+
+#, fuzzy
+msgid "The desktop itself"
+msgstr "เดสก์ท็อปทั้งหมด"
 
 msgid "The desktop meta package pulls in "
 msgstr "แพ็กเมตาเดสก์ท็อปดึงเข้ามา "
@@ -11930,6 +14772,12 @@ msgstr ""
 "ดังนั้นการกำหนดค่าส่วนตัวจะแทนที่เลย์เอาต์แผงที่บรรจุมา แทนที่จะขยายเพิ่มเติม "
 "รายการโปรดบาร์งานที่ยึดไว้จะอยู่ใน "
 
+msgid "The desktop starts, but animations stutter or a window is garbled."
+msgstr ""
+
+msgid "The desktop, its settings, the session, defaults, installer and tools."
+msgstr ""
+
 msgid ""
 "The device build stage has tests for disk geometry, identifiers, package "
 "set, boot\n"
@@ -11940,6 +14788,13 @@ msgstr ""
 "ขั้นตอนการสร้างอุปกรณ์มีการทดสอบเกี่ยวกับเรขาคณิตของดิสก์ ตัวระบุ ชุดแพ็กเกจ การกำหนดค่าบูต\n"
 " และการตรวจสอบดิสก์หลังการสร้าง โดยชื่อแพ็กเกจแต่ละรายการจะถูกตรวจสอบ\n"
 "กับดัชนี Alpine แบบไลฟ์และดัชนี Nura แบบปิง"
+
+msgid "The Email app asking you to add your first account"
+msgstr ""
+
+#, fuzzy
+msgid "The entries"
+msgstr "ขั้นตอน"
 
 msgid "The ESP carries both boot chains, and both read the same generated "
 msgstr "ESP มีทั้งสองชุดโซ่บูต และทั้งสองอ่านข้อมูลที่สร้างขึ้นซ้ำกัน "
@@ -11970,6 +14825,21 @@ msgstr "อิมเมจเชิงทดลอง riscv64 สำหรับ
 
 msgid "The Files index also powers "
 msgstr "ดัชนีแฟ้มยังมีพลัง "
+
+msgid "The files that begin "
+msgstr ""
+
+msgid ""
+"The first is what the session thinks it is running, the second is the "
+"graphics path\n"
+"the compositor chose. "
+msgstr ""
+
+msgid "The first plain launch of "
+msgstr ""
+
+msgid "The Flatpak route"
+msgstr ""
 
 msgid ""
 "The flyout is a grid of square icons above the panel, four to eight columns "
@@ -12039,9 +14909,6 @@ msgstr ""
 "หลายจอ Bluetooth และไดรเวอร์เอกสิทธิ์ ล้วนต้องมีการทดสอบฮาร์ดแวร์แยกกัน Bluetooth "
 "(BlueZ) และบริการ VPN WireGuard ของ ConnMan ถูกส่งมาพร้อมเมต้าเดสก์ท็อป "
 "แต่มีการตรวจสอบเพียงในระดับฟิกเจอร์เท่านั้น"
-
-msgid "The greeter is ReGreet, running inside "
-msgstr "ผู้ต้อนรับคือ ReGreet ซึ่งทำงานอยู่ภายใน "
 
 msgid ""
 "The GRUB package installs a trigger that regenerates the bootloader "
@@ -12202,6 +15069,27 @@ msgid "The installer storage page listing example disks and partition options"
 msgstr "หน้าจัดเก็บของตัวติดตั้งซึ่งแสดงตัวอย่างดิสก์และตัวเลือกพาร์ทิชัน"
 
 msgid ""
+"The installer turns the menu off when it finishes, because the machine boots "
+"the\n"
+"same way every time and the countdown only slows it down. To bring it back, "
+"open\n"
+msgstr ""
+
+msgid ""
+"The installer writes the system unencrypted, which is what makes a system "
+"that\n"
+"boots everywhere also boot on a machine with an unusual controller. Encrypt "
+"the\n"
+"data that leaves the machine: "
+msgstr ""
+
+msgid ""
+"The installer's optional suites — Office, Graphics, Development, HTPC,\n"
+"Virtualization and Gaming — add larger collections in one step. Choose them\n"
+"while installing, or install the same packages later from Store."
+msgstr ""
+
+msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
 "browser client, codecs, and how to enable it."
 msgstr ""
@@ -12213,6 +15101,9 @@ msgstr "ไบลด์ ISO จะตรวจสอบความสามา�
 
 msgid "The kernel command line uses "
 msgstr "บรรทัดคำสั่งเคอร์เนลใช้ "
+
+msgid "The kernel flavours, their modules and the NVIDIA driver pair."
+msgstr ""
 
 msgid ""
 "The kernel is installed from an APK and its version is pinned on the device "
@@ -12233,6 +15124,10 @@ msgstr ""
 "เคอร์เนลไม่ได้ถูกคอมไพล์ที่นี่ ขั้นตอนแรกของการรันจะระบุเวอร์ชันล่าสุดของที่เก็บเคอร์เนล\n"
 " และส่งออกแท็กนั้นเป็น "
 
+#, fuzzy
+msgid "The key is installed by the "
+msgstr "เคอร์เนลที่ติดตั้งแล้วคือ "
+
 msgid "the layout, and every size"
 msgstr "เลย์เอาต์ และทุกขนาด"
 
@@ -12242,6 +15137,13 @@ msgstr "ใบไม้คือโลโก้แบบง่ายที่ค
 msgid "The leaf logo"
 msgstr "โลโก้ใบไม้"
 
+msgid ""
+"The line that tells the Store this package is an application and which "
+"component it is. Alpine publishes no application metadata of its own, so "
+"without this line a program is a package with a name, not an entry in a "
+"catalogue."
+msgstr ""
+
 msgid "The live image includes the "
 msgstr "รูปภาพสดประกอบด้วย "
 
@@ -12250,6 +15152,9 @@ msgstr "รูปภาพสดโหลดระบบไฟล์รากข
 
 msgid "The live media carries "
 msgstr "สื่อมวลชนสด "
+
+msgid "The live media shows its own menu for thirty seconds on every boot: "
+msgstr ""
 
 msgid ""
 "The live root unpacks the desktop into tmpfs, whose default capacity is 75% "
@@ -12281,6 +15186,13 @@ msgstr ""
 "เซสชันสดทำงานโดยใช้มีเดียทั้งหมด และไม่จำเป็นต้องมีการเชื่อมต่อเครือข่ายเพื่อ\n"
 "เข้าถึงเดสก์ท็อป มีสองสิ่งที่ควรทราบ:"
 
+#, fuzzy
+msgid "The local greeter runs inside "
+msgstr "ผู้ต้อนรับคือ ReGreet ซึ่งทำงานอยู่ภายใน "
+
+msgid "The local sign-in screen selects the last user. Choose "
+msgstr ""
+
 msgid ""
 "The login form posts to the gateway, which authenticates through the same "
 "PAM service, mints\n"
@@ -12296,8 +15208,17 @@ msgstr ""
 "ดังนั้นเบราว์เซอร์จึงสื่อสาร\n"
 "RDP จริง ไม่มีข้อมูลใด ๆ เกี่ยวกับเซสชันถูกจัดเก"
 
+msgid "The main Flatpak site. Most vendors publish here first."
+msgstr ""
+
 msgid "The mapping is handled by "
 msgstr "การแมปถูกจัดการโดย "
+
+msgid "The media is write-protected or mounted read-only."
+msgstr ""
+
+msgid "The menu then waits five seconds. "
+msgstr ""
 
 msgid "The module index is regenerated for the installed kernel."
 msgstr "ดัชนีโมดูลถูกสร้างใหม่สำหรับเคอร์เนลที่ติดตั้งแล้ว"
@@ -12314,6 +15235,16 @@ msgid ""
 "The multimedia keys are bound in the shipped compositor configuration to the "
 "same\n"
 msgstr "ปุ่มมัลติมีเดียถูกกำหนดในการกำหนดค่าคอมโพไซเตอร์ที่ส่งมาพร้อมกับผลิตภัณฑ์ให้เป็น\n"
+
+msgid ""
+"The name UFLinux shows, when the upstream name is a project name rather than "
+"what the program is. "
+msgstr ""
+
+msgid ""
+"The name, icon, comment, categories and search keywords in the Start menu, "
+"the panel and Files."
+msgstr ""
 
 msgid ""
 "The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, "
@@ -12334,8 +15265,15 @@ msgstr ""
 "รุ่นล่าสุดของซีรีส์ 7.4 รวมผู้สมัครปล่อยแล้ว เนื่องจากชุดแพตช์ของมันเขียนขึ้นสำหรับ 7.4 "
 "บวกกับชุดแพตช์ Orange Pi RV2 และ "
 
+msgid "The normal boot: graphical desktop, quiet messages, startup animation."
+msgstr ""
+
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr "อุปกรณ์ AIC USB Wi-Fi บนเครื่อง ("
+
+#, fuzzy
+msgid "The optional "
+msgstr " เลือก\n"
 
 msgid ""
 "The optional Nura repository is a separate distribution. When the Alpine "
@@ -12399,8 +15337,22 @@ msgstr "แคตตาล็อกแพ็กเกจ"
 msgid "The package manager is "
 msgstr "ตัวจัดการแพ็กเกจคือ "
 
+msgid "The package manager is too old for the repository format. Follow the "
+msgstr ""
+
 msgid "The package set is the desktop meta plus the UFLinux "
 msgstr "เซ็ตแพ็กเกจคือเมตาเดสก์ท็อปบวกกับ UFLinux "
+
+msgid ""
+"The packaged copy is smaller, uses the system libraries, and updates with\n"
+"everything else."
+msgstr ""
+
+#, fuzzy
+msgid "The page names are "
+msgstr ""
+". ชื่อชุด\n"
+"คือ "
 
 msgid ""
 "The page tells you the truth in words: whether printing is off, enabled at "
@@ -12431,6 +15383,9 @@ msgstr ""
 "พร้อมฐานข้อมูลต่อการเชื่อมต่อที่ได้รับการปกป้องจากรูท การอัปเดตถูกทำให้เป็นลำดับ "
 "โดยจะย้อนกลับเมื่อล้มเหลว และจะลบเฉพาะเส้นทางที่เป็นของ UFLinux โดยตรงเท่านั้น "
 "ตารางการกำหนดเส้นทางจะไม่ถูกล้างใด ๆ เส้นทาง IPv4 และ IPv6 ปัจจุบันจะแสดงให้เห็นใน UI"
+
+msgid "The panel, Start menu or desktop icons stopped behaving."
+msgstr ""
 
 msgid "The physical power button"
 msgstr "ปุ่มพาวเวอร์ทางกายภาพ"
@@ -12463,6 +15418,9 @@ msgid ""
 msgstr ""
 "ไอเมจดิสก์ที่ติดตั้งไว้ล่วงหน้า UFLinux สำหรับเครื่อง x86_64 โดยมี BIOS และ UEFI บูตบนดิสก์เดีย"
 
+msgid "The Printing page in Settings with the enable switch"
+msgstr ""
+
 msgid ""
 "The progress bar shows the current installation stage. You can retry or "
 "skip\n"
@@ -12477,8 +15435,18 @@ msgstr ""
 "เมนูพลังงานขณะติดตั้ง ในเวอร์ชันเดสก์ท็อป คุณสามารถปิดหน้าต่าง\n"
 "แล"
 
+msgid "The Ptyxis terminal running a few commands"
+msgstr ""
+
+msgid "The radio is off until you ask."
+msgstr ""
+
 msgid "The real BusyBox "
 msgstr "BusyBox ตัวจริง "
+
+#, fuzzy
+msgid "The recipe"
+msgstr "เคลียนต์เบราว์เซอร์"
 
 msgid ""
 "The recorder reads state and metadata; it does not change hardware settings "
@@ -12515,6 +15483,9 @@ msgstr ""
 msgid "the repositories themselves, which stay the system's"
 msgstr "เรพโพซิทอรีเอง ซึ่งยังคงเป็นของระบบ"
 
+msgid "The root account exists but has no usable password, so "
+msgstr ""
+
 msgid ""
 "The root partition grows to fill the virtual disk on first boot, so "
 "enlarging the image\n"
@@ -12528,6 +15499,12 @@ msgstr "เมนูบริบท Files แบบโค้งมนพร้�
 
 msgid "the same "
 msgstr "เช่นเดียวกัน "
+
+#, fuzzy
+msgid "The same address serves four architectures — "
+msgstr ""
+"ดัชนีที่มีเครื่องหมายสำหรับแต่ละ\n"
+"สถาปัตยกรรมคือ "
 
 msgid "The same menu, for keyboards with only one Super key"
 msgstr "เมนูเดียวกัน สำหรับคีย์บอร์ดที่มีปุ่ม Super เพียงปุ่มเดียว"
@@ -12544,6 +15521,13 @@ msgstr "แหล่งข้อมูลเดียวกัน คอนฟ�
 msgid ""
 "the same, plus the latest NVIDIA open GPU kernel modules as a third package"
 msgstr "เช่นเดียวกัน พร้อมโมดูลเคอร์เนล GPU open ล่าสุด NVIDIA ในฐานะแพ็กเกจที่สาม"
+
+#, fuzzy
+msgid "The screen"
+msgstr "ล็อกหน้าจอ"
+
+msgid "The screen locks me out when I connect remotely."
+msgstr ""
 
 msgid ""
 "The search field takes focus when available. Arrow keys move through results "
@@ -12592,6 +15576,16 @@ msgid ""
 msgstr ""
 "เซ็นชื่อ UFLinux repository สำหรับแพกเกจระบบ, เคอร์เนล และแอพพลิเคชัน, บวกกับ Alpine "
 "ที่ตรงกัน "
+
+#, fuzzy
+msgid "The signed, compressed index for one architecture."
+msgstr ""
+"ดัชนีที่มีเครื่องหมายสำหรับแต่ละ\n"
+"สถาปัตยกรรมคือ "
+
+#, fuzzy
+msgid "The signing key."
+msgstr "คีย์การลงนาม"
 
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
 msgstr "สเกม Simp1e และรูปแบบ Adwaita-dark ของมัน (สอง)"
@@ -12661,8 +15655,17 @@ msgstr ""
 "โดยค่าเริ่มต้น ร้านค้าจะซ่อนเครื่องมือระบบ ไลบรารี และองค์ประกอบอื่น ๆ จากการเรียกดูแอป\n"
 " เลือก "
 
+msgid ""
+"The Store page: summary, description, screenshots, licence, homepage, "
+"categories."
+msgstr ""
+
 msgid "The store's source is "
 msgstr "แหล่งที่มาของร้านคือ "
+
+#, fuzzy
+msgid "The swap file "
+msgstr "ไฟล์สวอป"
 
 msgid "The swapfile"
 msgstr "ไฟล์สวอป"
@@ -12706,6 +15709,11 @@ msgid "The two "
 msgstr "สอง "
 
 msgid ""
+"The UFLinux boot menu, what each entry does, and how to get a machine back "
+"when the desktop will not start."
+msgstr ""
+
+msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
 msgstr "UFLinux ไลบรารี C: runtime, dev, debug, utils, libintl (ห้า) — ดู "
 
@@ -12731,6 +15739,9 @@ msgstr ""
 "UFLinux รสชาติเคอร์เนล วิธีการสร้างและการลงนาม นโยบายการบรรเทาผลกระทบต่อ CPU "
 "ตามค่าเริ่มต้น และการปรับแต่ง I/O กับหน่วยความจำที่ระบบใช้"
 
+msgid "The UFLinux login screen with one account selected and a Login button"
+msgstr ""
+
 msgid ""
 "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\n"
 "with the taskbar panels, which use plain GTK4 inside the desktop shell."
@@ -12744,6 +15755,9 @@ msgstr "UFLinux แถบงานโดยมีเมนู Network เปิ�
 msgid "The UFLinux Web Browser in its dark appearance"
 msgstr "เว็บเบราว์เซอร์ UFLinux ในรูปลักษณ์โหมดมืด"
 
+msgid "The UFLinux web Store front page with featured apps"
+msgstr ""
+
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
 msgstr "รูปภาพที่ยังไม่ถูกบีบอัดมีขนาด 6144 MiB หรือ 5120 MiB สำหรับ "
 
@@ -12756,8 +15770,27 @@ msgstr "เดสก์ท็อปแบบรวมคือเซสชัน
 msgid "The upstream bootloader splash is kept unaltered as "
 msgstr "หน้าจอโหลดเบื้องต้นของบูตโหลดเดอร์ด้านต้นน้ำยังคงไม่เปลี่ยนแปลงเช่น "
 
+msgid "The upstream source is pinned to a release or commit with a checksum."
+msgstr ""
+
 msgid "The USB RTL8153 Ethernet device ("
 msgstr "อุปกรณ์อีเทอร์เน็ต USB RTL8153 ("
+
+msgid "The volume is encrypted. Enter its passphrase to open it."
+msgstr ""
+
+msgid "The volume is nearly full, so a copy into it may fail."
+msgstr ""
+
+msgid ""
+"The volume, brightness and mute verbs are what the keyboard's media keys "
+"run, so\n"
+"a binding you add yourself can use exactly the same command. A script that "
+"needs\n"
+"a password-free action passes JSON on standard input; the password is never "
+"an\n"
+"argument, so it cannot appear in a process list."
+msgstr ""
 
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
 msgstr "ตัวเลือกวอลเปเปอร์เริ่มต้นจากคอลเลกชันที่รวมมา และ\n"
@@ -12771,6 +15804,15 @@ msgstr ""
 
 msgid "The web Store"
 msgstr "ร้านเว็บ"
+
+msgid "The web Store lists apps you can install on UFLinux."
+msgstr ""
+
+msgid "The web, with uBlock Origin and a codec filter"
+msgstr ""
+
+msgid "The window layouts you saved."
+msgstr ""
 
 msgid ""
 "The wizard offers the same disk choices and software suites as the "
@@ -12818,6 +15860,10 @@ msgstr "จากนั้นตรวจสอบใบรับรองกา
 msgid "There is no "
 msgstr "ไม่มี "
 
+#, fuzzy
+msgid "There is no root password"
+msgstr "ไม่มี "
+
 msgid ""
 "These are QEMU software-rendering measurements. Background figures include "
 "the session service\n"
@@ -12835,11 +15881,21 @@ msgstr "เหล่านี้คือค่าเริ่มต้นที
 msgid "These controls help reproducibility, but "
 msgstr "ตัวควบคุมเหล่านี้ช่วยให้สามารถทำซ้ำได้ แต่ "
 
+msgid ""
+"These names are the ones the Start menu, the taskbar and Files show. The "
+"name in\n"
+"brackets is the upstream project, which is what a repository calls the same "
+"app."
+msgstr ""
+
 msgid "These pages are a reader-facing rewrite of the developer notes in "
 msgstr "เพจเหล่านี้คือการเขียนใหม่สำหรับผู้อ่านของโน้ตสำหรับนักพัฒนาใน "
 
 msgid "These steps describe the current installer. See "
 msgstr "ขั้นตอนเหล่านี้อธิบายไอน์สตอลเลอร์ปัจจุบัน ดู "
+
+msgid "third"
+msgstr ""
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr "เว็บไซต์เอกสารนี้มาจากบันทึกของนักพัฒนาใน\n"
@@ -12949,8 +16005,26 @@ msgstr ""
 "และไม่มีตัวอ่านหน้าจอหรือคีย์บอร์ดบนจอในตัว เครื่องมือช่วยเหลือระยะไกลที่ใช้ accessibility bus "
 "มาตรฐานของ Linux อาจใช้ได้กับบางแอป แต่ไม่ได้อยู่ในอิมเมจพื้นฐาน"
 
+msgid "Toggle the output and the input."
+msgstr ""
+
 msgid "Toggle the virtual desktop Overview"
 msgstr "สลับระหว่างพื้นที่ทำงานเสมือนต่าง ๆ"
+
+msgid "Torrents and magnet links"
+msgstr ""
+
+msgid ""
+"Translations come from the application when it ships them. Where it does "
+"not, UFLinux\n"
+"supplies the launcher wording, which is why the Start menu reads in one "
+"language\n"
+"instead of a mixture. Icons come from the installed icon theme, with Adwaita "
+"as the\n"
+"fallback; an application that ships no usable icon is the one case where a "
+"UFLinux\n"
+"recipe adds artwork of its own, and\n"
+msgstr ""
 
 msgid "Trash"
 msgstr "ถังขยะ"
@@ -12961,8 +16035,25 @@ msgstr "ถังขยะและ Bluetooth"
 msgid "Tray icons"
 msgstr "ไอคอนในถาดระบบ"
 
+msgid "Troubleshooting"
+msgstr ""
+
+msgid "Trust"
+msgstr ""
+
 msgid "Try again"
 msgstr "ลองอีกครั้ง"
+
+msgid ""
+"Try another port, and for an external drive another cable: most\n"
+"\"dead\" drives are a cable."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Try or\n"
+"install UFlinux"
+msgstr "ติดตั้ง UFlinux"
 
 msgid "Try the keys you plan to use in your password."
 msgstr "ลองใช้กุญแจที่คุณวางแผนจะใช้ในรหัสผ่านของคุณดู"
@@ -12975,11 +16066,28 @@ msgid ""
 "Document Scanner."
 msgstr "เปิดใช้การพิมพ์และการสแกนใน UFlinux เพิ่มเครื่องพิมพ์ และใช้ตัวสแกนเอกสาร"
 
+#, fuzzy
+msgid "Turn printing on to add a printer and share jobs on your network."
+msgstr "เปิดใช้การพิมพ์และการสแกนใน UFlinux เพิ่มเครื่องพิมพ์ และใช้ตัวสแกนเอกสาร"
+
+#, fuzzy
+msgid "Turn the CPU vulnerability workarounds back on from the next boot."
+msgstr "วิธีแก้ไขช่องโหว่ของ CPU"
+
+#, fuzzy
+msgid "Turning a repository source on or off"
+msgstr "เมื่อเรพโพซิทอรีไม่ตอบกลับ"
+
 msgid "Turning it off"
 msgstr "การปิดใช้งาน"
 
 msgid "Turning printing on"
 msgstr "การเปิดใช้การพิมพ์"
+
+msgid ""
+"Two app stores come ready to use on UFLinux. Where Flatpak apps come from, "
+"where they are installed, and how they update."
+msgstr ""
 
 msgid "Two consequences follow:"
 msgstr "จะมีผลที่ตามมาสองประการ:"
@@ -12987,8 +16095,31 @@ msgstr "จะมีผลที่ตามมาสองประการ:"
 msgid "Two decisions, both about what happens before the desktop appears."
 msgstr "การตัดสินใจสองข้อ ซึ่งทั้งสองเกี่ยวกับสิ่งที่เกิดขึ้นก่อนหน้าจอเดสก์ท็อปจะปรากฏ"
 
+msgid "Two deliberate trade-offs"
+msgstr ""
+
 msgid "Two levers make the desktop easier to read:"
 msgstr "สองอย่างทำให้เดสก์ท็อปอ่านง่ายขึ้น:"
+
+msgid ""
+"Two more choices are readable from a running machine. Transparent huge pages "
+"default\n"
+"to "
+msgstr ""
+
+msgid "Two small tools come with Disks for the same job from the other end:"
+msgstr ""
+
+msgid "Two things that look like bugs and are not"
+msgstr ""
+
+msgid "Two things worth knowing about the session"
+msgstr ""
+
+msgid ""
+"Two ways to\n"
+"install"
+msgstr ""
 
 msgid "Two websites cover the same software from two points of view: the "
 msgstr "สองเว็บไซต์ครอบคลุมซอฟต์แวร์เดียวกันจากสองมุมมอง: "
@@ -13054,6 +16185,10 @@ msgstr ""
 "เกสต์โดยปิดใช้งาน Secure Boot ลายเซ็น APK และ modloop เป็นกลไกแยกจากกัน และ\n"
 "ไม่ได้รับผลกระทบ"
 
+#, fuzzy
+msgid "UEFI firmware"
+msgstr "เฟิร์มแวร์"
+
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr "เมนู GRUB ของ UEFI การติดตั้งผ่านพอร์ตอนุกรม และการรีบูตหลังติดตั้ง XFS"
 
@@ -13074,6 +16209,14 @@ msgstr "UFLinux"
 
 msgid "UFLinux "
 msgstr "UFLinux "
+
+msgid ""
+"UFLinux boots through GRUB, which offers a small menu before the system "
+"starts.\n"
+"The installation writes the menu once and keeps it out of the way "
+"afterwards, so\n"
+"an ordinary restart shows the startup animation and then the sign-in screen."
+msgstr ""
 
 msgid "UFLinux boots with "
 msgstr "UFLinux บูตด้วย "
@@ -13146,6 +16289,14 @@ msgid ""
 msgstr ""
 "UFLinux เป็นดิสทริบิวชันลินุกซ์อิสระและมีน้ำหนักเบา สร้างขึ้นบน Alpine Linux พร้อมเดสก์ท็อป "
 "Wayland ของตัวเอง"
+
+msgid ""
+"UFLinux is built on Alpine and keeps its security model, with two changes "
+"you will\n"
+"notice straight away: the root account is locked, and almost everything that "
+"needs\n"
+"it happens through a prompt for "
+msgstr ""
 
 msgid "UFLinux ISO initramfs and signed modloop images use "
 msgstr "UFLinux ISO initramfs และไฟล์ modloop ที่ลงนามใช้ "
@@ -13320,6 +16471,12 @@ msgstr "UFlinux-project/store"
 msgid "UFLinux's own code and packages are "
 msgstr "UFLinux โค้ดและแพ็กเกจของตัวเองคือ "
 
+#, fuzzy
+msgid "Under "
+msgstr ""
+"\n"
+"ด้านล่าง "
+
 msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls "
 "the stock\n"
@@ -13329,6 +16486,9 @@ msgstr ""
 "โดยจะเรียกใช้เครื่องมือบรรทัดคำสั่งมาตรฐาน\n"
 " ("
 
+msgid "Undo the last change."
+msgstr ""
+
 msgid "Unmount"
 msgstr "เลิกเมานท์"
 
@@ -13336,6 +16496,14 @@ msgid ""
 "Unmount the target filesystems and remove the media before booting the "
 "installed system."
 msgstr "ถอดการเมานต์ระบบไฟล์เป้าหมายและนำสื่อออกก่อนบูตระบบที่ติดตั้งไว้"
+
+#, fuzzy
+msgid "Unsupported"
+msgstr "รองรับ"
+
+#, fuzzy
+msgid "Update All"
+msgstr "ปรับข้อมูล"
 
 msgid "Update the "
 msgstr "อัปเดต "
@@ -13422,6 +16590,9 @@ msgstr "user / user"
 msgid "User preferences live under "
 msgstr "การตั้งค่าผู้ใช้อยู่ภายใต้ "
 
+msgid "Users"
+msgstr ""
+
 msgid ""
 "userspace for the open NVIDIA kernel modules: driver, libraries, utilities, "
 "firmware, OpenCL (five)"
@@ -13463,6 +16634,12 @@ msgstr "การตรวจสอบการดาวน์โหลด"
 msgid "Verifying published artifacts"
 msgstr "การตรวจสอบอาร์ทิแฟกต์ที่เผยแพร่แล้ว"
 
+msgid "Video files and streams"
+msgstr ""
+
+msgid "Video Player"
+msgstr ""
+
 msgid "VideoCore firmware"
 msgstr "เฟิร์มแวร์ VideoCore"
 
@@ -13471,6 +16648,9 @@ msgstr "เฟิร์มแวร์ VideoCore พร้อมกับ "
 
 msgid "VideoCore firmware, which loads the kernel directly"
 msgstr "เฟิร์มแวร์ VideoCore ซึ่งโหลดเคอร์เนลโดยตรง"
+
+msgid "Videos"
+msgstr ""
 
 msgid "View and sort"
 msgstr "ดูและเรียงลำดับ"
@@ -13501,6 +16681,9 @@ msgstr ""
 "พร้อมตัวเลือกการปรับให้พอดี สี และ\n"
 "ต่อเอาต์พุต เชลล์เดสก์ท็อปที่ทำงานอยู่จะวาดวอลเปเปอร์เหล่านี้ด้วยตัวเองบนพื้นผิวพื้นหลัง\n"
 " — ไม่มีเด"
+
+msgid "Wallpaper, theme choice, sign-in picture."
+msgstr ""
 
 msgid "Wallpapers"
 msgstr "วอลเปเปอร์"
@@ -13539,11 +16722,19 @@ msgstr "แต่ละเซสชันมีค่าใช้จ่ายเ
 msgid "What about Secure Boot?"
 msgstr "แล้ว Secure Boot ล่ะ?"
 
+#, fuzzy
+msgid "What asks for a password"
+msgstr "โดยไม่มีรหัสผ่าน"
+
 msgid "What enabling does to the network"
 msgstr "การเปิดใช้มีผลต่อเครือข่ายอย่างไร"
 
 msgid "What every target does get checked"
 msgstr "แต่ละเป้าหมายจะถูกตรวจสอบอะไรบ้าง"
+
+#, fuzzy
+msgid "What Files says"
+msgstr "สิ่งที่มันเป็น"
 
 msgid "What gets written"
 msgstr "สิ่งที่ถูกเขียนลงไป"
@@ -13551,6 +16742,10 @@ msgstr "สิ่งที่ถูกเขียนลงไป"
 msgid ""
 "What has actually been tested, with the measured numbers — and what has not."
 msgstr "สิ่งที่ได้รับการทดสอบจริงแล้ว พร้อมตัวเลขที่วัดได้ — และสิ่งที่ยังไม่ได้รับการทดสอบ"
+
+#, fuzzy
+msgid "What is built"
+msgstr "สร้างขึ้นอย่างไร"
 
 msgid "What is covered"
 msgstr "สิ่งที่ครอบคลุม"
@@ -13561,17 +16756,41 @@ msgstr "สิ่งที่อยู่ในภาพ"
 msgid "What is in the library"
 msgstr "สิ่งที่อยู่ในไลบรารี"
 
+#, fuzzy
+msgid "What is reachable from the network"
+msgstr "การเปิดใช้มีผลต่อเครือข่ายอย่างไร"
+
 msgid "What is UFLinux?"
 msgstr "สิ่งที่ UFLinux คืออะไร?"
 
+#, fuzzy
+msgid "What it decides"
+msgstr "สิ่งที่มันทำ"
+
 msgid "What it does"
+msgstr "สิ่งที่มันทำ"
+
+#, fuzzy
+msgid "What it holds"
 msgstr "สิ่งที่มันทำ"
 
 msgid "What it is"
 msgstr "สิ่งที่มันเป็น"
 
+#, fuzzy
+msgid "What it is for"
+msgstr "มีไว้สำหรับใคร"
+
+#, fuzzy
+msgid "What it means"
+msgstr "สิ่งที่มันวัดได้"
+
 msgid "What it measured"
 msgstr "สิ่งที่มันวัดได้"
+
+#, fuzzy
+msgid "What it needs at runtime"
+msgstr "สิ่งที่อยู่ในภาพ"
 
 msgid "What lives there"
 msgstr "สิ่งที่อาศัยอยู่ที่นั่น"
@@ -13585,11 +16804,29 @@ msgstr "อะไรส่งการแจ้งเตือน"
 msgid "What starts when you sign in"
 msgstr "อะไรเริ่มเมื่อคุณเข้าสู่ระบบ"
 
+msgid "What the browser does by default"
+msgstr ""
+
+#, fuzzy
+msgid "What the entries actually change"
+msgstr "การทดสอบใช้งานจริงกับอะไร"
+
+msgid "What the feed holds, per package and architecture."
+msgstr ""
+
 msgid "What the initramfs carries"
 msgstr "สิ่งที่ initramfs บรรจุอยู่"
 
+#, fuzzy
+msgid "What the Install button does"
+msgstr "แต่ละการรันทำอะไร"
+
 msgid "What the lockfile pins"
 msgstr "lockfile ยึดอะไรไว้"
+
+#, fuzzy
+msgid "What the repository holds"
+msgstr "รีโพซิทอรี Pages ให้ "
 
 msgid "What the test suite checks"
 msgstr "ชุดทดสอบตรวจสอบอะไร"
@@ -13603,6 +16840,15 @@ msgid ""
 msgstr ""
 "เซสชัน UFLinux ประกอบด้วยอะไร — Pila, เชลล์ uflinux-desktop, บริการเซสชัน "
 "และแอปพลิเคชันที่ส่งมอบ"
+
+#, fuzzy
+msgid "What to do"
+msgstr "สิ่งที่มันทำ"
+
+msgid ""
+"What to do when something on a UFLinux desktop does not behave — by symptom, "
+"with the commands that answer the question."
+msgstr ""
 
 msgid "What to expect on unusual hardware"
 msgstr "ควรคาดหวังอะไรบนฮาร์ดแวร์ที่ผิดปกติ"
@@ -13654,8 +16900,21 @@ msgstr ""
 msgid "When installation finishes, choose "
 msgstr "เมื่อการติดตั้งเสร็จสิ้น ให้เลือก "
 
+msgid ""
+"When several sources offer one application, Store shows one page for it and "
+"lists\n"
+"the copies under "
+msgstr ""
+
 msgid "When something fails"
 msgstr "เมื่อมีบางอย่างล้มเหลว"
+
+#, fuzzy
+msgid "When the desktop will not start"
+msgstr "ถ้าเดสก์ท็อปไม่ปรากฏ"
+
+msgid "When the machine feels slow"
+msgstr ""
 
 msgid "When to use a PC image instead of the ISO"
 msgstr "เมื่อใดควรใช้ PC image แทน ISO"
@@ -13669,17 +16928,32 @@ msgstr "ที่ไหน"
 msgid "Where configuration lives"
 msgstr "ตำแหน่งที่การกำหนดค่าอยู่"
 
+msgid "Where do my desktop settings live, and how do I start over?"
+msgstr ""
+
 msgid "Where each asset comes from"
 msgstr "แต่ละ asset มาจากที่ไหน"
 
 msgid "Where is "
 msgstr "อยู่ที่ไหน "
 
+#, fuzzy
+msgid "Where it runs"
+msgstr "อยู่ที่ไหน "
+
 msgid "Where the files are"
+msgstr "ไฟล์อยู่ที่ไหน"
+
+#, fuzzy
+msgid "Where the files go"
 msgstr "ไฟล์อยู่ที่ไหน"
 
 msgid "Where the kernel comes from"
 msgstr "kernel มาจากที่ไหน"
+
+#, fuzzy
+msgid "Where things take space"
+msgstr "เวิร์กสเปซการตั้งค่า"
 
 msgid "Where to file things"
 msgstr "ควรจัดเก็บสิ่งต่างๆ ไว้ที่ไหน"
@@ -13698,9 +16972,18 @@ msgid ""
 msgstr "ที่ที่ UFlinux แสดงการแจ้งเตือน วิธีอ่านมันทีหลัง และวิธีล้างมัน"
 
 msgid ""
+"Where UFLinux software comes from: the signed repository, its signing key, "
+"what the server keeps, and how apk reads it."
+msgstr ""
+
+msgid ""
 "Where UFLinux's icons, wallpapers and logo come from, and what licences "
 "apply."
 msgstr "ไอคอน วอลเปเปอร์ และโลโก้ของ UFLinux มาจากที่ใด และมีใบอนุญาตใดบ้างที่ใช้บังคับ"
+
+#, fuzzy
+msgid "Where your own settings are"
+msgstr "ค่าตั้งของคุณอยู่ใน "
 
 msgid "Which artifact to trust most"
 msgstr "อาร์ทิแฟกต์ใดที่น่าเชื่อถือที่สุด"
@@ -13714,6 +16997,9 @@ msgid ""
 msgstr ""
 "UFLinux สร้าง ISO สำหรับสถาปัตยกรรม CPU ใดบ้าง "
 "และมีส่วนใดของสถาปัตยกรรมเหล่านั้นที่ผ่านการทดสอบการบูตจริง"
+
+msgid "Which graphics path the compositor is using."
+msgstr ""
 
 msgid "Which layout"
 msgstr "เลย์เอาต์ใด"
@@ -13745,6 +17031,12 @@ msgid ""
 msgstr ""
 "เหตุใด UFLinux ISO จึงใช้ Zstandard สำหรับ initramfs และ modloop "
 "และสิ่งนั้นเปลี่ยนอะไรเกี่ยวกับขนาดไอเมจบ้าง"
+
+msgid "Why you may not see the menu"
+msgstr ""
+
+msgid "Wi-Fi is blocked."
+msgstr ""
 
 # Matched against installed GNOME translation catalogs.
 msgid "Window"
@@ -13791,6 +17083,9 @@ msgstr "ทำงานกับไฟล์เก็บถาวร"
 msgid "Workarounds for CPU vulnerabilities."
 msgstr "วิธีแก้ปัญหาชั่วคราวสำหรับช่องโหว่ของ CPU"
 
+msgid "Write a hardware report without running any benchmark."
+msgstr ""
+
 msgid "Write the "
 msgstr "เขียน "
 
@@ -13798,6 +17093,10 @@ msgid "Write the ISO to a USB stick with GNOME Disks, "
 msgstr "เขียน ISO ลงบนแฟลชไดรฟ์ USB ด้วย GNOME Disks, "
 
 msgid "Writing an image"
+msgstr "การเขียนอิมเมจ"
+
+#, fuzzy
+msgid "Writing an image to a stick"
 msgstr "การเขียนอิมเมจ"
 
 msgid "Writing it"
@@ -13821,6 +17120,9 @@ msgstr "XFS"
 msgid "XFS on thin LVM"
 msgstr "XFS บน LVM แบบ thin"
 
+msgid "Yes — "
+msgstr ""
+
 msgid ""
 "Yes — put a file in the right place and it replaces the packaged default "
 "rather than\n"
@@ -13831,6 +17133,12 @@ msgstr ""
 
 msgid "Yes. The "
 msgstr "ใช่. การตั้งค่า "
+
+#, fuzzy
+msgid "Yes. The Store hides libraries and system tools from browsing, so "
+msgstr ""
+"โดยค่าเริ่มต้น ร้านค้าจะซ่อนเครื่องมือระบบ ไลบรารี และองค์ประกอบอื่น ๆ จากการเรียกดูแอป\n"
+" เลือก "
 
 msgid "You can change these preferences later in "
 msgstr "คุณสามารถเปลี่ยนการตั้งค่าเหล่านี้ภายหลังใน "
@@ -13856,6 +17164,14 @@ msgstr "คุณทำทั้งหมดนี้ผ่านภาพได
 
 msgid "You can finish setup without a network connection."
 msgstr "คุณสามารถเสร็จสิ้นการตั้งค่าได้โดยไม่ต้องเชื่อมต่อกับเครือข่าย"
+
+msgid "You can type the same words yourself. Highlight an entry, press "
+msgstr ""
+
+msgid ""
+"You edited that file and the update would have overwritten it. Compare the "
+"two and keep one. See "
+msgstr ""
 
 msgid ""
 "you want a re-flashable golden image: a known-good disk state you can put "
@@ -13896,8 +17212,33 @@ msgstr "ตัวเลือกของคุณ"
 msgid "Your installed system is unaffected"
 msgstr "ระบบที่ติดตั้งอยู่ของคุณไม่ได้รับผลกระทบ"
 
+#, fuzzy
+msgid "Your own compositor settings, if you added any."
+msgstr "ค่าตั้งของคุณอยู่ใน "
+
+#, fuzzy
+msgid "Your own files live in "
+msgstr "ค่าตั้งของคุณอยู่ใน "
+
+msgid "Your own files, ready to open"
+msgstr ""
+
 msgid "Your own settings live under "
 msgstr "ค่าตั้งของคุณอยู่ใน "
+
+#, fuzzy
+msgid "Your password"
+msgstr " รหัสผ่าน:"
+
+msgid "Your password, for that one tab."
+msgstr ""
+
+msgid "Your password, from the panel that changes it."
+msgstr ""
+
+#, fuzzy
+msgid "Your password."
+msgstr " รหัสผ่าน:"
 
 msgid ""
 "your preferences, including the source order and per-application choices"
@@ -13932,6 +17273,25 @@ msgstr "zswap"
 
 msgid "zswap "
 msgstr "ซวอป "
+
+#~ msgid ""
+#~ " — a single-window compositor used only for the\n"
+#~ "login screen, not for the desktop. Signing in runs "
+#~ msgstr ""
+#~ " — คอมโพไซเตอร์หน้าต่างเดียวที่ใช้เฉพาะสำหรับหน้าจอ\n"
+#~ "ล็อกอิน ไม่ใช้สำหรับเดสก์ท็อป การล็อกอินทำงาน "
+
+#~ msgid " option. Pila uses the "
+#~ msgstr " ตัวเลือก Pila ใช้ "
+
+#~ msgid "Greeter"
+#~ msgstr "ผู้ต้อนรับ"
+
+#~ msgid "ReGreet (one)"
+#~ msgstr "ReGreet (หนึ่ง)"
+
+#~ msgid "ReGreet with the adw-gtk3 dark theme"
+#~ msgstr "การต้อนรับด้วยธีมมืด adw-gtk3"
 
 #~ msgid ""
 #~ "\n"
@@ -14146,9 +17506,6 @@ msgstr "ซวอป "
 #~ msgid " DNS record (a "
 #~ msgstr " รีคอร์ด DNS (a "
 
-#~ msgid " elsewhere — "
-#~ msgstr " ที่อื่น — "
-
 #~ msgid " environment to allow deployment from version tags such as "
 #~ msgstr " สภาพแวดล้อมเพื่ออนุญาตการประกอบจากแท็กเวอร์ชัน เช่น "
 
@@ -14200,9 +17557,6 @@ msgstr "ซวอป "
 
 #~ msgid " for what else changes when you take over a fork."
 #~ msgstr " แล้วจะมีอะไรอีกที่เปลี่ยนไปเมื่อคุณเข้าควบคุมฟอร์ก"
-
-#~ msgid " from "
-#~ msgstr " จาก "
 
 #~ msgid ""
 #~ " from a plain public-key PEM, so an X.509 certificate is not accepted\n"
@@ -14349,9 +17703,6 @@ msgstr "ซวอป "
 #~ "ในส่วนอัปสตรีม\n"
 #~ "ไม่ได้ถูกโฮสต์บน Pages"
 
-#~ msgid " on "
-#~ msgstr " บน "
-
 #~ msgid ""
 #~ " on every architecture. Only x86_64 and aarch64 install a UFLinux kernel\n"
 #~ "flavour; ppc64le and riscv64 install Alpine's "
@@ -14419,9 +17770,6 @@ msgstr "ซวอป "
 #~ "สามารถจัดลำดับใหม่ได้โดยการลากปุ่มหนึ่งไปวางบนอีกปุ่มหนึ่ง "
 #~ "ลำดับใหม่จะถูกเขียนกลับไปยังไฟล์เดียวกัน\n"
 #~ " และหากไฟล์อ่านไม่ได้ ระบบจ"
-
-#~ msgid " record pointing at the repository's\n"
-#~ msgstr " บันทึกที่ชี้ไปยังรีโพซิทอรี\n"
 
 #~ msgid " release secrets."
 #~ msgstr " ปล่อยความลับ"
@@ -14657,9 +18005,6 @@ msgstr "ซวอป "
 #~ msgid ", from the apps repository)"
 #~ msgstr ", จากที่เก็บแอปพลิเคชัน)"
 
-#~ msgid ", label "
-#~ msgstr ", ป้าย "
-
 #~ msgid ", pinned in the "
 #~ msgstr ", ติดอยู่ใน "
 
@@ -14832,9 +18177,6 @@ msgstr "ซวอป "
 #~ msgstr ""
 #~ "แท็กเวอร์ชันจะสร้างชุดแพ็กเกจการปล่อย และเปิดเผยคีย์เฉพาะต่อจ็อบลงนาม\n"
 #~ "การรวม และการเผยแพร่ที่ไว้วางใจเท่านั้น"
-
-#~ msgid "Add the "
-#~ msgstr "เพิ่ม "
 
 #~ msgid ""
 #~ "An installed UFLinux system is an Alpine system. Updates are ordinary "
@@ -15178,9 +18520,6 @@ msgstr "ซวอป "
 #~ msgid "separate"
 #~ msgstr "แยก"
 
-#~ msgid "Settings → Pages"
-#~ msgstr "การตั้งค่า → หน้า"
-
 #~ msgid "Settings → Secrets and variables → Actions"
 #~ msgstr "การตั้งค่า → ความลับและตัวแปร → การกระทำ"
 
@@ -15214,14 +18553,6 @@ msgstr "ซวอป "
 #~ msgid "The distribution repository uses a custom Pages domain:"
 #~ msgstr "คลังจัดจำหน่ายใช้โดเมน Pages แบบกำหนดเอง:"
 
-#~ msgid ""
-#~ "the full stable update repository list — the signed UFLinux repository, "
-#~ "the matching\n"
-#~ "Alpine "
-#~ msgstr ""
-#~ "รายการที่เก็บอัปเดต Stable ฉบับเต็ม — ที่เก็บ UFLinux ที่ลงนามแล้ว, Alpine\n"
-#~ " ที่ตรงกัน "
-
 #~ msgid "The kernel repository is signed with its "
 #~ msgstr "ที่เก็บคอร์เนลได้รับการลงนามด้วยของมัน "
 
@@ -15247,9 +18578,6 @@ msgstr "ซวอป "
 #~ msgid ""
 #~ "the package project URL, which should point at your actual repository."
 #~ msgstr "URL ของโปรเจกต์แพ็กเกจ ซึ่งควรชี้ไปยังรีโพซิทอรีจริงของคุณ"
-
-#~ msgid "The Pages repository provides "
-#~ msgstr "รีโพซิทอรี Pages ให้ "
 
 #~ msgid "The repository keeps the current generation and "
 #~ msgstr "เรพโพซิทอรีจัดเก็บเจเนอเรชันปัจจุบันและ "
@@ -15339,9 +18667,6 @@ msgstr "ซวอป "
 #~ msgstr ""
 #~ "ตรวจสอบลายเซ็นการพัฒนาที่เข้ามา แทนที่เฉพาะสตรีมลายเซ็น APK v2 เซ็นดัชนี "
 #~ "และตรวจสอบผลลัพธ์"
-
-#~ msgid "What each run does"
-#~ msgstr "แต่ละการรันทำอะไร"
 
 #~ msgid "What they are"
 #~ msgstr "สิ่งเหล่านั้นคืออะไร"
@@ -15433,9 +18758,6 @@ msgstr "ซวอป "
 #~ "คอมพิวเตอร์สำหรับผู้อื่น เลือกรูปแบบการจัดเก็บ ตรวจสอบการเปลี่ยนแปลงของดิสก์\n"
 #~ " และยืนยันการติดตั้ง เลือก "
 
-#~ msgid " root at "
-#~ msgstr " รากที่ "
-
 #~ msgid ""
 #~ " to\n"
 #~ "request another check."
@@ -15510,9 +18832,6 @@ msgstr "ซวอป "
 #~ msgstr ""
 #~ ".\n"
 #~ "เลือก "
-
-#~ msgid ". Leave space for the installed files and package cache."
-#~ msgstr ". เว้นพื้นที่สำหรับไฟล์ที่ติดตั้งแล้วและแคชของแพ็กเกจ"
 
 #~ msgid ""
 #~ ". Live images unpack into a tmpfs root whose default capacity is 75% of "
@@ -15596,9 +18915,6 @@ msgstr "ซวอป "
 #~ msgid ""
 #~ "Right-click a folder for actions such as opening it in a new tab or pane."
 #~ msgstr "คลิกขวาที่โฟลเดอร์เพื่อดำเนินการ เช่น เปิดในแท็บหรือบานหน้าต่างใหม่"
-
-#~ msgid "Scan for networks"
-#~ msgstr "สแกนเครือข่าย"
 
 #~ msgid "Search key"
 #~ msgstr "คีย์การค้นหา"

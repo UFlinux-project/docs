@@ -1,0 +1,103 @@
+---
+title: Security and privileges
+description: How UFLinux handles the root account, passwords, polkit prompts, network exposure and the choices a desktop makes for privacy.
+---
+
+UFLinux is built on Alpine and keeps its security model, with two changes you will
+notice straight away: the root account is locked, and almost everything that needs
+it happens through a prompt for **your** password rather than a separate one.
+
+## There is no root password
+
+The root account exists but has no usable password, so `su -` to root does not
+work and a forgotten password cannot lock you out of administration. Instead:
+
+- In a terminal, prefix the command with `doas` (or `sudo`) and type your own
+  password. Your account was added to the `wheel` group during installation, which
+  is what makes you an administrator.
+- In the desktop, an action that needs privilege asks for the same password through
+  polkit. Nothing runs as root permanently on your behalf: a helper starts, does the
+  one job, and exits.
+- **Settings → Users** shows which accounts are administrators and which are
+  standard. A standard account can do everything except change the system.
+
+The actions that ask, and what they are allowed to do, are listed below.
+
+## What asks for a password
+
+| Action | Prompt |
+| --- | --- |
+| Mounting your own USB stick or card | Nothing. |
+| Formatting a drive or changing partitions | Your password. |
+| Installing or removing an application from an official source | Nothing in your own session; the first system change asks. |
+| Installing a package that is not signed by a key you trust | Administrator password. |
+| Turning a repository source on or off | Administrator password. |
+| Changing power, network, time, users, printing, Bluetooth or the NVIDIA driver | Your password, from the panel that changes it. |
+| Files' administrator mode | Your password, for that one tab. |
+
+Every one of these is a polkit action owned by the program that offers it, so a
+script cannot quietly do any of them without the same check.
+
+## What is reachable from the network
+
+The desktop image installs no SSH server, no web server and no print server of its
+own, so a machine sitting on a network listens to almost nothing: it asks for
+outgoing connections — DNS, time, updates — and does not accept incoming ones.
+Two things change that, and both are your decision:
+
+- **Remote Desktop** opens an RDP listener, and it is **off** until you turn it on
+  in Settings. Clients pair with a PIN you read out to them.
+  See [Remote Desktop](../desktop/remote-desktop.md).
+- Installing a server package, of course. There is no firewall enabled by default,
+  because there is nothing behind it to protect; if you install a listening service,
+  add the filtering you want with it.
+
+The clock matters here: certificates are only as good as the time they are checked
+against, and UFLinux keeps the clock in step with public time servers through
+ConnMan. See [Time sync](../desktop/settings.md#time-sync).
+
+## Encryption
+
+The installer writes the system unencrypted, which is what makes a system that
+boots everywhere also boot on a machine with an unusual controller. Encrypt the
+data that leaves the machine: **Disks** stores a partition as an encrypted device
+and [Files](../desktop/files.md) asks for the passphrase when it finds one. See
+[Disks and storage](../desktop/storage.md#encrypted-drives).
+
+Passwords you type into the desktop are kept where a desktop should keep them:
+Email uses the system keyring, and Files keeps network-share credentials in
+`~/.config/uflinux/filemanager/credentials.json`, in your own folder.
+
+## What the browser does by default
+
+The [Web Browser](../desktop/web-browser.md) is configured before you first start
+it: HTTPS-Only mode, tracking protection with cryptomining and fingerprinting
+blocked, uBlock Origin installed, telemetry and studies off, no sponsored content
+on the home page, no account or sync asked for at startup, and no third-party
+DNS override — the browser uses the network the machine uses.
+
+## Two deliberate trade-offs
+
+**CPU vulnerability workarounds are off by default.** They cost performance on
+machines whose threat model does not need them, and the choice is yours:
+**Settings → Performance** turns them on for the next boot. See
+[Kernel and system tuning](./kernel.md#cpu-vulnerability-workarounds).
+
+**The radio is off until you ask.** A new installation starts with Bluetooth
+switched off, so a machine in a café is not discoverable until you open
+**Settings → Bluetooth**. Wi-Fi and networking behave the same way from the
+network panel.
+
+## Keeping the machine honest
+
+- Software comes from one signed repository, and every package file is addressed by
+  its own checksum. See [Packages and repositories](./packages.md#trust).
+- Kernel modules are signed by a UFLinux key, so a module that did not come from a
+  UFLinux package is not loaded without a policy change. See
+  [Module signing](./kernel.md#module-signing).
+- Device firmware versions are listed by **System Information**, and `fwupdmgr`
+  will tell you when an update is available for a device that supports it.
+- Screen lock is on **Super+L**, and the display blanks on the timers in
+  **Settings → Power**. A remote session is not locked by that key, because ending
+  the session is the way to leave it. See
+  [Logging in and locking](../desktop/logging-in.md).

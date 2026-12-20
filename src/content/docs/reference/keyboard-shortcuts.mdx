@@ -6,6 +6,8 @@ source: README.md
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
+import Screenshot from '../../../components/Screenshot.astro';
+
 These are the packaged defaults. The compositor configuration lives in `/etc/xdg`, and
 `~/.config/pila/config.toml` overrides it — see [Appearance and themes](../desktop/appearance.md).
 
@@ -45,6 +47,8 @@ locks the session where those keys are available.
 | `Print Screen` | Screenshot and recording overlay |
 | `Shift` + `Print Screen` | Start a recording immediately |
 | `Ctrl` + `Print Screen` | Start a recording immediately |
+
+<Screenshot name="capture-overlay" />
 
 The overlay is `uflinux-screencapture`, launched on demand. Screenshots are saved as WebP
 in your Pictures folder and copied to the clipboard. Recording goes through a patched

@@ -20,6 +20,28 @@ zdroje: repozitáře UFLinux a Alpine a huby Flathub a FlatPark.
 
 <Screenshot name="web-store" />
 
+### Co dělá tlačítko Instalovat
+
+Tlačítko je odkaz ve tvaru `appstream://identifikator-aplikace`. Pracovní prostředí
+UFLinux je nastavené tak, že takový odkaz otevře v Centru softwaru UFLinux, takže odkaz
+otevře stránku té aplikace v Obchodu ve vašem počítači a instalace proběhne tam, s vašimi
+volbami zdroje i okruhu. Je to předání, ne stažení: na počítači bez Obchodu, nebo v
+operačním systému, který UFLinux není, nemá odkaz čemu aplikaci předat a nic se nestane.
+
+### Hledání ve webovém Obchodu
+
+Katalog se stáhne jednou a prochází se ve vašem prohlížeči, takže výsledky se objevují,
+jak píšete, a žádný hledaný výraz nikam neodchází. Stránka je snímek repozitářů,
+sestavovaný jednou denně, takže něco vydaného za posledních pár hodin tam ještě nemusí
+být — Obchod v počítači čte živý repozitář a uvidí to dřív. Webový Obchod záměrně v indexu
+vyhledávačů není, takže hledání balíčku UFLinux na webu obvykle najde tuhle dokumentaci,
+ne katalog.
+
+Každá karta nese nanejvýš jeden odznak, a sice **From the project**, **Two ways to
+install**, nebo název hubu, ze kterého položka přišla. Velikost stáhnutí se ukazuje jen u
+balíčkového softwaru: huby Flatpak velikost nevydávají, takže nabídka Flatpak ukazuje, co
+umí.
+
 ## Katalog balíčků
 
 [pkgs.uflinux.org](https://pkgs.uflinux.org/) je prohlížeč nad podepsaným repozitářem APK UFLinux.
@@ -27,6 +49,17 @@ Je méně obchodem a víc referencí: najděte jakýkoliv balíček, prohlédně
 architektury, přečtěte si, co balíček je, a odkazem se dostaňte přímo na `.apk` nebo na jeho zdroj v
 Alpine. Použijte ho, když chcete potvrdit, co vydání skutečně obsahuje, místo abyste něco vybírali
 k instalaci.
+
+Filtrujte podle repozitáře, větve Alpine, architektury nebo správce, a zaškrtnutím
+**Include older versions** uvidíte i verze, které vydání už nenabízí. Uvozovky hledají
+přesně takovou formulaci; název balíčku se porovnává přesně. Každý filtr i hledání je
+zapsaný v adrese, takže stránku katalogu lze záložkovat nebo někomu vložit a ukáže se mu
+stejný seznam. Stránka balíčku dává velikost stáhnutí i velikost po instalaci, datum
+sestavení, licenci a správce, jeho závislosti, co balíček poskytuje, a všechny verze,
+které byly dosud zaznamenány.
+
+Obě stránky jsou generované z vydaného repozitáře, ne psané ručně — proto souhlasí s
+počítačem: co je v datech, to na stránkách je, a co v nich není, tam není.
 
 ## Jak to souvisí
 

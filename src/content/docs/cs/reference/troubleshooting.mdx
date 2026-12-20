@@ -1,0 +1,104 @@
+---
+title: Řešení problémů
+description: Co dělat, když se něco v pracovním prostředí UFLinux nechová — podle příznaku, s příkazy, které odpoví.
+---
+
+Začněte dvěma řádky, které hlášení dají víc, než byste čekali:
+
+```sh
+uflinux-settingsctl status
+echo "$UFLINUX_RENDERER"
+```
+
+První řádek říká, co si relace myslí, že běží, druhý vypíše grafickou cestu, kterou
+kompozitor zvolil. **Informace o systému** sesbírají stejný druh detailů do souboru,
+který můžete přiložit: **Ctrl+S** v té aplikaci. [Bootování a obnova](./boot-and-recovery.md)
+se stará o počítač, který se k ploše vůbec nedostane.
+
+## Obrazovka
+
+| Příznak | Co s tím |
+| --- | --- |
+| Po logu firmwaru nic není. | Nastartujte **Console only** a přečtěte `/var/log/messages`. Viz [Bootování a obnova](./boot-and-recovery.md#when-the-desktop-will-not-start). |
+| Prostředí naběhne, ale animace sekají nebo je okno rozsypané. | Vypište `$UFLINUX_RENDERER`. Programová cesta znamená, že ovladač nebyl použitelný; grafický ovladač je pak to, co řešit. |
+| Změna displeje se sama vrátila. | To je patnáctisekundové vrácení: režim, který panel nedokáže potvrdit, se vrátí, aby monitor, který ho neumí, nenechal vás naslepo. Zkuste nižší rozlišení nebo menší škálu. |
+| Posuvník jasu u externího monitoru nedělá nic. | Tohle ovládání mluví na monitor přes DDC/CI a některé monitory ho ignorují. Použijte vlastní nabídku monitoru. |
+| Když se připojím vzdáleně, obrazovka mě vyřadí. | Vzdálenou relaci **Super+L** nezamkne: ukončete ji odhlášením. Viz [Vzdálená plocha](../desktop/remote-desktop.md). |
+
+## Zvuk a vstup
+
+Když nehraje zvuk, obvykle je vybraný špatný výstup — audio není rozbité. Otevřete
+**Nastavení → Zvuk**, podívejte se na **Výstup** a **Aplikace** a zkontrolujte klávesu
+ztlumení: ztlumení mikrofonu má vlastní stav a na některých klávesnicích i vlastní
+kontrolku. `uflinux-settingsctl status` ukáže, co relace vidí.
+
+Rozložení klávesnice, které je na přihlašovací obrazovce špatně, se nastavuje v
+**Nastavení → Jazyk a oblast**; rozložení, které tam zvolíte, používá i přihlašovač.
+
+## Síť
+
+**Rádio je zablokované.** Některé počítače mají hardwarový vypínač nebo funkční
+klávesu, která rádio vypne už v firmwaru; panel to řekne a žádné nastavení v softwaru
+to nepřepíše. Jinak zkuste `uflinux-settingsctl wifi on` a pak `scan`.
+
+**Síť se nepřipojí.** Heslo zadejte znovu v rozložení klávesnice, o kterém si myslíte,
+že ho používáte: špatné rozložení změní správné heslo na špatné. Firemní sítě potřebují
+identitu a metodu, které síť čeká, v **Nastavení → Síť → Firemní Wi-Fi**.
+
+**Připojeno, ale nic se nenačítá.** Zkontrolujte hodiny. Hodiny, které jsou daleko,
+vypadají všechny certifikáty neplatné a čerstvě připojená síť se k časovému serveru
+dostává pomalu. **Nastavení → Datum a čas** ukazuje, který časový server počítač používá.
+
+Pro cokoliv dalšího `connmanctl state` a `connmanctl technologies` řeknou, co vidí
+síťový zásobník. Viz [Práce s terminálem](../desktop/terminal.md#checking-the-network).
+
+## Získávání softwaru
+
+| Co vidíte | Co to znamená |
+| --- | --- |
+| Store říká, že katalog ještě nebyl sestaven. | Zmáčkněte **Build the catalogue now**. První seznam se musí ze zapnutých zdrojů sestavit, než se dá prohledávat. |
+| Jeden zdroj neodpověděl. | Store dál ukazuje zbytek. Zkontrolujte spojení a pak **Zkontrolovat aktualizace**; zdroj vypnutý v **Správa → Repozitáře** bude chybět, dokud ho nezapnete. |
+| Aplikace v seznamu vůbec není. | Možná existuje jen jako Flatpak, nebo jako balíček, který Store skrývá, protože je to systémový nástroj. Zapněte v nabídce **Show Packages** a hledejte znovu. |
+| Položka z FlatParku nemá popis ani obrázky. | Očekávejte to: FlatPark zveřejňuje méně metadat než Flathub. Viz [Aplikace Flatpak](../desktop/flatpak.md#two-things-that-look-like-bugs-and-are-not). |
+| `apk update` neumí přečíst index. | Správce balíčků je na formát repozitáře starý. Postupujte [příručkou migrace](https://github.com/UFlinux-project/uflinux/blob/main/docs/apkv3.md) a restartujte. |
+| Aktualizace se zastavila v půlce. | `doas apk update && doas apk upgrade` — správce balíčků naváže, kde skončil. |
+| Soubor v `/etc` má vedle sebe dvojníka `.apk-new`, tedy zálohu. | Ten soubor jste upravili a aktualizace by ho přepsala. Porovnejte obě verze a jednu si nechte. Viz [Balíčky a repozitáře](./packages.md#files-the-packager-did-not-want-to-overwrite). |
+
+## Samotné pracovní prostředí
+
+**Panel, nabídka Start nebo ikony na ploše se přestaly chovat.** Odejděte s nastavením
+pracovního prostředí jinam a znovu se přihlaste; relace napíše čerstvou kopii:
+
+```sh
+mv ~/.config/uflinux ~/.config/uflinux.bak
+```
+
+Když je teď všechno v pořádku, nastavení, které to způsobilo, je ve složce, kterou jste
+přemístili. [Reference příkazového řádku](./command-line.md#where-your-own-settings-are)
+říká, který soubor co obsahuje, takže si můžete vrátit jen to, co chcete.
+
+**Okno je špatně umístěné a tam i zůstává.** Zavřete ho a otevřete znovu; poslední
+velikost a poloha okna se pamatují pro každou aplikaci zvlášť.
+
+**Po stisku Print Screen se nic nestane.** Snímání obrazovky potřebuje pro video
+balíček nahrávače. **Nastavení → Snímání obrazovky** říká, jestli je podpůrná vrstva
+nainstalovaná a co umí.
+
+**Tisk neukazuje žádné tiskárny.** Tisk je vypnutý, dokud ho nezapnete:
+**Nastavení → Tisk** službu spustí a pak ukáže, co našla. Viz
+[Tisk a skenování](../desktop/printing.md).
+
+## Když je počítač pomalý
+
+Otevřete **Sledování systému** a než něco změníte, podívejte se, která ze čtyř věcí —
+procesor, paměť, disk, síť — je skutečně zaměstnaná. Počítač, který pořád odkládá, si
+obvykle chce jiný **profil spotřeby**, ne nový díl; komprese paměti je popsaná v
+[Komprese paměti](./memory-compression.md).
+
+## Kde získat pomoc
+
+Užitečné hlášení říká, co jste čekali, co se stalo místo toho, výstup
+`uflinux-settingsctl status`, hodnotu `$UFLINUX_RENDERER`, vydání, které máte
+(**Nastavení → O systému**), a hlášení z **Informací o systému**. Když je problém
+v protokolu, patří k němu řádky kolem selhání z `/var/log/messages`. Viz
+[Časté dotazy](./faq.md#how-do-i-report-a-problem).

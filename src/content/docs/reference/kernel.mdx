@@ -75,6 +75,35 @@ two flavours are installed side by side.
 just taints the kernel. That is a deliberate trade of strictness for the ability to build a
 driver yourself.
 
+## NVIDIA machines and gpu-unlock
+
+A flavour is published as two packages: `linux-uflinux-<flavour>`, which carries the
+boot files, and `linux-uflinux-<flavour>-modules`, which carries the module tree. The
+kernel package depends on the modules package at exactly its own release, so install
+the two together and the dependency keeps them together afterwards. The boot files
+are named after the flavour — `/boot/vmlinuz-uflinux-<flavour>`,
+`/boot/initramfs-uflinux-<flavour>`, the System map, the module certificate and, on
+board targets, a `dtbs-uflinux-<flavour>` directory — so two flavours can be installed
+side by side and you can point the bootloader at either while keeping the entry that
+works.
+
+The `nvidia` flavour adds a **third** package, `linux-uflinux-nvidia-nvidia-open-…`,
+holding the open GPU kernel modules. Installing the kernel package does not pull it:
+the driver version is a separate decision, and it is the one
+**Settings → NVIDIA Graphics** makes for you. Two things the driver needs are worth
+knowing when a machine has the package but no picture: `nvidia-drm` wants
+`modeset=1` to be passed as a module option, and the GPU firmware comes from the
+ordinary firmware package rather than from the driver.
+
+That third package also carries **gpu-unlock**, the module that lets a data-centre
+Tesla or Quadro card use the desktop features its firmware locks. It is inert until
+you ask for it: put `gpu_unlock.targets=all` — or a comma-separated list of PCI
+addresses — on the kernel command line or in a file under `/etc/modprobe.d`, and it
+loads ahead of the NVIDIA driver. Its firmware lives under
+`/lib/firmware/gpu-unlock/`, and a machine that needs the unlock before the root
+filesystem mounts adds `gpu-unlock` to the features list in
+`/etc/mkinitfs/mkinitfs.conf` and regenerates the initramfs.
+
 ## CPU vulnerability workarounds
 
 UFLinux boots with `mitigations=off` on every architecture and target, including the live image
@@ -117,6 +146,14 @@ The `60-uflinux-bfq.rules` rule selects low-latency BFQ where available and
 OpenRC applies `/etc/sysctl.d/60-uflinux.conf` at boot. TLP then sets both writeback
 timers from the active profile. Set other local overrides in a later drop-in in
 `/etc/sysctl.d` or in `/etc/sysctl.conf`.
+
+Two more choices are readable from a running machine. Transparent huge pages default
+to `madvise`, so a program has to ask for them rather than get them by default;
+`cat /sys/kernel/mm/transparent_hugepage/enabled` shows the setting, and
+`transparent_hugepage=always` or `never` on the kernel command line overrides it for
+one boot. And the queue discipline on a rotating disk is BFQ with low latency and
+128 KiB read-ahead, which `cat /sys/block/sda/queue/scheduler` confirms — the
+elevator on a solid-state drive is whatever the kernel chose.
 
 ## What the initramfs carries
 

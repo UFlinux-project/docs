@@ -1,0 +1,98 @@
+---
+title: Přidání aplikace
+description: Jak se program stane aplikací v UFLinux — recept, pin, metadata, která z něj udělají položku, a jak se dostane do Store uživatele.
+---
+
+Aplikace se k uživateli UFLinux dostává jednou ze dvou cest. Buď je **balíčková**,
+tedy sestavená projektem ze zdroje pro čtyři architektury a vydaná do stejného
+podepsaného repozitáře jako samotný systém, nebo ji **vydá sám původní projekt** jako
+Flatpak a Store ji jen nabídne vedle těch balíčkových. Obojí končí stejnou položkou v
+nabídce Start. Tahle stránka je o té první, složitější cestě, a o metadatech, která
+potřebují obě.
+
+## Recept
+
+Balíčkové aplikace jsou v repozitáři `apps`, jedna složka na balíček pod
+`aports/apps/`, a každá obsahuje recept Alpine `APKBUILD` a případné downstream záplaty.
+Recept říká:
+
+- **Co se sestavuje**: zdroj od původního projektu, přilepený na jeden commit nebo
+  vydání, s jeho kontrolním součtem. Pin je commit, ne větev, takže sestavení o měsíce
+  později dá tutéž binárku.
+- **Kde to běží**: `x86_64`, `aarch64`, `ppc64le`, `riscv64`. Balíček, který se na
+  emulované architektuře sestavit nedá, to řekne tady, místo aby pokazil vydání.
+- **Jak se to sestavuje**: většina receptů staví s Clangem a optimalizací při
+  linknutí a ty nejvytíženější používají optimalizaci podle profilu na nativních
+  architekturách, kde ten tréninkový běh jde změřit, ne emulovat.
+- **Co potřebuje za běhu**, balíček po balíčku. Seznam závislostí se bere jako popis
+  nabízených funkcí: aplikace, která umí ukazovat síťovou provoz na proces, závisí na
+  nástroji, který ho změří, protože jinak z toho je prázdný řádek, ne program.
+- **Podbalíčky**, má-li program část, která potřebuje jiná oprávnění nebo jinou sadu
+  knihoven než jeho okno.
+
+Záplaty jsou downstream změny, které upstream ještě nemá, vedené jako série místo
+forku. Každá má komentář, co dělá a proč ji UFLinux chce, a cílem je poslat ji upstream
+a soubor smazat.
+
+## Udržovat ji aktuální
+
+Piny jednou denně překontroluje skript na balíček: `scripts/update-files.py` pro
+správce souborů, `scripts/update-software.py` pro Store a tak dál. Každý skript ví, co
+jeho upstream vydává a jak poznat skutečné vydání, přepíše verzi a kontrolní součty,
+které patří jemu, a nic dalšího neosahá. Spusťte ho s `--check`, abyste viděli, co by
+změnil, aniž by něco změnil:
+
+```sh
+python3 scripts/update-software.py --check
+```
+
+Ručně se sahá na pin, když chce někdo přilepit něco *pod* nejnovější vydání, nebo když
+má vyjít oprava, aniž by čekala na denní běh.
+
+## Dostat se do repozitáře
+
+Sestavený balíček se vydá do projektu **applications** v zásobníku UFLinux, vedle
+systémových balíčků a pod stejným podepisovacím klíčem. Publikace kontroluje, že každá
+aplikace, kterou má vydání nést, tam pro každou architekturu skutečně je, takže vydání
+buď aplikaci má, nebo neexistuje. [CI a publikování](./ci-and-publishing.md) popisuje
+pipeline a [Balíčky a repozitáře](../reference/packages.md) to, co server pak vydává.
+
+## Aby to vypadalo správně
+
+Balíček, který nainstaluje binárku, ještě není aplikace, kterou člověk najde. Čtyři
+soubory rozhodují o tom, co uživatel uvidí:
+
+| Soubor | O čem rozhoduje |
+| --- | --- |
+| Položka `.desktop` pracovního prostředí | Název, ikona, komentář, kategorie a klíčová slova v nabídce Start, na panelu i v Souborech. |
+| Komponenta AppStream `.metainfo.xml` | Stránka v Store: shrnutí, popis, obrázky, licence, domovská stránka, kategorie. |
+| `launcher-names.json` | Jméno, které UFLinux ukáže, když jméno od upstreamu je název projektu, ne to, jak se program jmenuje. `io.bassi.Amberol.desktop` se stane **Přehrávač hudby**, `org.gnome.DiskUtility.desktop` se stane **Disky**. |
+| `aliases.json` | Řádka, která Store říká, že ten balíček je aplikace a o kterou komponentu jde. Alpine žádná metadata aplikací nevydává, takže bez té řádky je program balíček s názvem, ne položka katalogu. |
+
+Překlady přicházejí s aplikací, pokud ji má. Kde ne, doplňuje je UFLinux, a proto se
+nabídka Start čte jedním jazykem místo směsice. Ikony berou z nainstalovaného motivu
+ikon s Adwaitou jako zálohou; aplikace, která žádnou použitelnou ikonu nedává, je
+jediný případ, kdy recept UFLinux přidává grafiku sám, a
+[Artwork a licence](./artwork-and-licenses.md) je místo, kde se to zaznamenává.
+
+## Cesta Flatpak
+
+Aplikaci, kterou žádný repozitář nebalí, nainstalujete pořád, protože Flathub a
+FlatPark jsou nastavené na každém počítači. Tahle cesta výrobce stojí jeden nahrání a
+žádný recept, a aplikace přijde se vlastními knihovnami, což je i její nevýhoda: je
+větší, aktualizuje se ve svém rytmu a nesestavil ji ani nepodepsal projekt. Kde je
+aplikace důležitá pro samotné pracovní prostředí — správce souborů, Store, prohlížeč —
+tam se balí. Kde je to hra nebo nástroj výrobce, bývá Flatpak lepší dohoda pro všechny.
+[Aplikace Flatpak](../desktop/flatpak.md) je uživatelská polovina tohohle.
+
+## Kontrolní seznam návrhu
+
+1. Sestaví se a běží na všech čtyřech architekturách, nebo vysvětluje, proč ne.
+2. Zdroj od upstreamu je přilepený na vydání nebo commit s kontrolním součtem.
+3. Je nainstalovaná položka `.desktop` a komponenta AppStream, s licencí a domovskou
+   stránkou, které sedí s receptem.
+4. Jeho závislosti za běhu jsou nástroje, které jeho funkce skutečně používají.
+5. Řádka v aliasovém souboru Store, aby se aplikace dala najít podle jména.
+6. Jméno v `launcher-names.json`, pokud upstream název není to, čemu by člověk říkal.
+7. Vše, co bylo třeba záplatovat, je záplata s komentářem a odkazem na upstream
+   problém, kam byla poslána.

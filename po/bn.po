@@ -37,6 +37,13 @@ msgstr ""
 
 msgid ""
 "\n"
+"and asks for your password, because changing what a machine installs from is "
+"a\n"
+"system change."
+msgstr ""
+
+msgid ""
+"\n"
 "and is a setting in "
 msgstr ""
 "\n"
@@ -80,6 +87,13 @@ msgid ""
 msgstr ""
 "\n"
 "\\nবাটন দিয়ে প্ল্যানার থামানো যায়, বুট সেটিংস না বদলে।"
+
+msgid ""
+"\n"
+"by the project, built from source for four architectures and published to "
+"the same\n"
+"signed repository as the system itself, or it is "
+msgstr ""
 
 msgid ""
 "\n"
@@ -187,6 +201,16 @@ msgstr ""
 "\n"
 "তিন-বিন্দু মেনুতে অথবা ফাইলস থেকে এটি খুলুন। যে APK-এর স্বাক্ষর\n"
 "যাচাই করা যায় না, তার জন্য আলাদা অনুমোদন এবং নতুন অ্যাডমিনিস্ট্রেটর অনুমতি প্রয়োজন।"
+
+msgid ""
+"\n"
+"installs anything in the enabled repositories, including Alpine's, and\n"
+msgstr ""
+
+msgid ""
+"\n"
+"installs them, verifies the key digest above and "
+msgstr ""
 
 msgid ""
 "\n"
@@ -321,6 +345,12 @@ msgstr ""
 "\n"
 "সমর্থন"
 
+#, fuzzy
+msgid ""
+"\n"
+"tab, choose "
+msgstr ", নির্বাচন করুন "
+
 msgid ""
 "\n"
 "the image writes "
@@ -449,6 +479,11 @@ msgstr ""
 "originating-monitor টেস্টগুলো ডেস্কটপ হার্নেসে রাখুন।"
 
 msgid ""
+"\n"
+"will tell you when an update is available for a device that supports it."
+msgstr ""
+
+msgid ""
 " — a compressed cache in front of a compressed device would compress\n"
 "the same page twice. Above 4 GiB, the service can add disk swap at priority "
 "10 in the background.\n"
@@ -464,18 +499,16 @@ msgstr ""
 msgid " — a running list you can sort by any column."
 msgstr " — চলমান তালিকা, যেকোনো কলাম দিয়ে সাজানো যায়।"
 
-msgid ""
-" — a single-window compositor used only for the\n"
-"login screen, not for the desktop. Signing in runs "
-msgstr ""
-" — শুধুমাত্র লগইন স্ক্রিনের জন্য ব্যবহৃত একক-উইন্ডো কম্পোজিটর, ডেস্কটপের জন্য নয়। লগইন "
-"করা হচ্ছে "
-
 msgid " — Alpine's collection minus the Snapdragon-only\n"
 msgstr " — অ্যালপাইনের সংগ্রহ, শুধুমাত্র স্ন্যাপড্রাগন বাদ দিয়ে\n"
 
 msgid " — and Alpine's "
 msgstr " — এবং আলপাইনের "
+
+msgid ""
+" — and three kinds of content, recorded per package so a catalog can\n"
+"filter on them:"
+msgstr ""
 
 msgid ""
 " — apply exact advertised refresh modes, scaling, rotation and arrangement; "
@@ -538,6 +571,13 @@ msgstr ""
 "আপনি\n"
 "সাধারণত U-Boot আলাদাভাবে ফ্ল্যাশ করেন, তবে সেই ধাপ অপরিবর্তিত থাকে।"
 
+msgid ""
+" — empty it from Files, because deleted\n"
+"files still occupy the disk until you do — then remove applications you no "
+"longer\n"
+"use in "
+msgstr ""
+
 msgid " — how much is in use, cached, and swapped, including the "
 msgstr " — কতটা ব্যবহৃত, ক্যাশে আর সোয়াপে, যার মধ্যে "
 
@@ -585,6 +625,11 @@ msgstr ""
 "একটি মেশিনে আসল গতি কমিয়ে দেয় যেখানে শুধুমাত্র আপনার নিজের প্রোগ্রামগুলো চলে। এগুলো "
 "চালু করাই বরং একটি শেয়ার্ড লগইন সার্ভার, অথবা সরাসরি অনবিশ্বাসযোগ্য ওয়েবসাইট খোলা "
 "এমন একটি মেশিন চায়।"
+
+msgid ""
+" — or a comma-separated list of PCI\n"
+"addresses — on the kernel command line or in a file under "
+msgstr ""
 
 msgid ""
 " — or it will not appear in the\n"
@@ -684,6 +729,16 @@ msgstr ""
 " — রুট অ্যাকাউন্টটাই লক করা থাকে। লগইন স্ক্রিন সেই কীবোর্ড বিন্যাস ব্যবহার করে যা "
 "আপনি "
 
+msgid ""
+" — the source order, the choices you\n"
+"made per application, how often to refresh (hourly by default), whether to "
+"treat the\n"
+"connection as metered, which then hides screenshots and asks before a large\n"
+"download, and the size above which a download is confirmed. That file is "
+"where those\n"
+"are changed."
+msgstr ""
+
 msgid " — traffic per interface."
 msgstr " — প্রতি ইন্টারফেসে ট্রাফিক।"
 
@@ -719,17 +774,64 @@ msgstr ""
 " (ডিফল্টভাবে ৪ জিবি) সার্ভিসটি কেবল zram সেট আপ করে, প্রায়োরিটি ১০০-এ,\n"
 "এবং zswap রেখে দেয় "
 
+#, fuzzy
+msgid " (Amberol)"
+msgstr "Amberol"
+
+#, fuzzy
+msgid " (Celluloid)"
+msgstr "Celluloid"
+
 msgid " (default "
 msgstr " (ডিফল্ট "
 
 msgid " (eleven)"
 msgstr " (এগারো)"
 
+#, fuzzy
+msgid " (File Roller)"
+msgstr "File Roller"
+
+msgid " (Firefox ESR)"
+msgstr ""
+
+#, fuzzy
+msgid " (Fragments)"
+msgstr "Fragments"
+
+#, fuzzy
+msgid " (GNOME Text Editor)"
+msgstr "GNOME টেক্সট এডিটর"
+
 msgid " (HardInfo2),\n"
 msgstr " (হার্ডইনফো২),\n"
 
+#, fuzzy
+msgid " (htop)"
+msgstr "htop"
+
+#, fuzzy
+msgid " (Hylki)"
+msgstr "Hylki"
+
+#, fuzzy
+msgid " (Loupe)"
+msgstr "Loupe"
+
+#, fuzzy
+msgid " (Mission Center)"
+msgstr "Mission Center"
+
 msgid " (or "
 msgstr " (অথবা "
+
+#, fuzzy
+msgid " (Papers)"
+msgstr "জিএনওএম পেপারস"
+
+#, fuzzy
+msgid " (Ptyxis)"
+msgstr "Ptyxis"
 
 msgid " (RDP) ships in the image too, but "
 msgstr " (RDP) ছবিতেও শিপ করা হয়, কিন্তু "
@@ -737,8 +839,20 @@ msgstr " (RDP) ছবিতেও শিপ করা হয়, কিন্ত
 msgid " (released)"
 msgstr " (রিলিজড)"
 
+#, fuzzy
+msgid " (Snapshot)"
+msgstr "ক্যামেরা (GNOME Snapshot)"
+
 msgid " (the application is\n"
 msgstr " (অ্যাপটি\\n\n"
+
+#, fuzzy
+msgid " (UFLinux Files)"
+msgstr "UFLinux ফাইলসমূহ"
+
+#, fuzzy
+msgid " (UFLinux Software)"
+msgstr "UFLinux সফটওয়্যার"
 
 msgid " (verbose logging, splash off) and "
 msgstr " (ভার্বোস লগিং, স্প্ল্যাশ অফ) এবং "
@@ -767,6 +881,11 @@ msgid " 989,176 B, "
 msgstr " ৯৮৯,১৭৬ বি, "
 
 msgid ""
+" A new installation starts with Bluetooth\n"
+"switched off, so a machine in a café is not discoverable until you open\n"
+msgstr ""
+
+msgid ""
 " a release\n"
 "approval. The collector does not measure interactive frame latency, widget "
 "or D-Bus subscription\n"
@@ -780,6 +899,11 @@ msgstr ""
 
 msgid " accepts "
 msgstr " গ্রহণ করে "
+
+msgid ""
+" accepts up to thirty\n"
+"seconds, and "
+msgstr ""
 
 msgid " account can run "
 msgstr " অ্যাকাউন্ট চলতে পারে "
@@ -824,6 +948,12 @@ msgstr " কারণ সংশোধনের পর।"
 msgid " after restoring the UFLinux Files search service."
 msgstr " UFLinux ফাইল অনুসন্ধান সার্ভিস পুনরুদ্ধার করার পর।"
 
+msgid " again can finish an interrupted one.\n"
+msgstr ""
+
+msgid " again. The package manager picks up where it stopped."
+msgstr ""
+
 msgid ""
 " against a\n"
 "fake "
@@ -859,6 +989,10 @@ msgstr ""
 msgid " also open Start. Use "
 msgstr " আরম্ভও খোলো । Use "
 
+#, fuzzy
+msgid " also opens "
+msgstr " আরম্ভও খোলো । Use "
+
 msgid ""
 " also starts or stops the listeners — that is\n"
 "what the Settings switch promises — while any other field is adopted without "
@@ -874,6 +1008,12 @@ msgid ""
 "the master switch — the default runlevel and the "
 msgstr ""
 " সর্বদা রুট প্রয়োজন, কারণ এটি মাস্টার সুইচের উভয় অর্ধাংশ — ডিফল্ট রানলেভেল এবং "
+
+msgid ""
+" always shows the current user,\n"
+"the desktop background and a password field. Network status is read-only "
+"while locked."
+msgstr ""
 
 msgid ""
 " An installed machine draws no menu at all: the firmware's own picture\n"
@@ -946,6 +1086,10 @@ msgstr ""
 msgid " and a fresh "
 msgstr " এবং একটি তাজা "
 
+#, fuzzy
+msgid " and a short video in "
+msgstr " এবং কম্পাইল করা হয় "
+
 msgid ""
 " and accepts\n"
 "power-key press events only, with a bounded, debounced root hook. The hook "
@@ -992,6 +1136,9 @@ msgstr ""
 "আলাদাভাবে\n"
 " তালিকাভুক্ত থাকতে পারে।"
 
+msgid " and confirm."
+msgstr ""
+
 msgid ""
 " and drag a window to another\n"
 "desktop. The optional hot corner starts off and can be set to any corner "
@@ -1003,6 +1150,9 @@ msgstr ""
 
 msgid " and enables MTU probing, and it deliberately does\n"
 msgstr " এবং MTU প্রোবিং সক্ষম করে, এবং এটি ইচ্ছাকৃতভাবে করে\n"
+
+msgid " and enter your current password to set a new one."
+msgstr ""
 
 msgid " and find the result in\n"
 msgstr " এবং ফলাফলটি খুঁজে পান\n"
@@ -1025,6 +1175,10 @@ msgstr ""
 "PEAP/MSCHAPv2, TTLS/PAP ও EAP-TLS-এর জন্য hostapd পরীক্ষা, DHCP, পুনঃসংযোগ ও "
 "ভুলে যাওয়াসহ, পাশাপাশি route\n"
 "পুনরুদ্ধার, অসম্পর্কিত-রুট সংরক্ষণ"
+
+#, fuzzy
+msgid " and in its\n"
+msgstr " এবং একটি "
 
 msgid ""
 " and is published beside the\n"
@@ -1052,6 +1206,13 @@ msgid " and keep the computer powered on. If a download fails, choose\n"
 msgstr " এবং কম্পিউটারটি চালু অবস্থায় রাখুন। যদি ডাউনলোড ব্যর্থ হয়, নির্বাচন করুন\n"
 
 msgid ""
+" and look at which of CPU, memory, disk or network is\n"
+"actually busy before changing anything. A machine that swaps constantly "
+"usually\n"
+"wants a different "
+msgstr ""
+
+msgid ""
 " and never receive release\n"
 "keys."
 msgstr ""
@@ -1074,6 +1235,15 @@ msgid ""
 msgstr ""
 " এবং কোনো রেসিডেন্ট পলিসি স্ক্রিপ্ট নেই। TLP-এর OpenRC স্টার্টআপ\n"
 " এবং udev হুকগ"
+
+msgid ""
+" and nowhere else, and each architecture must carry\n"
+"exactly the kernel set that belongs to it. A release that fails that check "
+"is not\n"
+"published, which is why a half-updated mirror is not a state a machine "
+"normally\n"
+"sees."
+msgstr ""
 
 msgid ""
 " and pass both microcode images to the boot\n"
@@ -1114,6 +1284,24 @@ msgstr ""
 "প্রয়োগ করলে লাইভ সেশনগুলো ফেলে না। সার্ভিসটি সক্রিয় করা, এটি চালু করা এবং একটি\n"
 "সেশন ডিসকানেক্ট করা—এগুলো সম্পন্ন হয় "
 
+#, fuzzy
+msgid " and read "
+msgstr " এবং একটি "
+
+msgid ""
+" and reboot: OpenRC then\n"
+"starts services in order and stops at the one that fails, instead of hiding "
+"it\n"
+"behind three others. Put the line back when you are done."
+msgstr ""
+
+msgid " and reboot."
+msgstr ""
+
+#, fuzzy
+msgid " and regenerates the initramfs."
+msgstr ", এবং BOLT প্রোফাইলগুলো পুনরায় তৈর"
+
 msgid ""
 " and remove the installation\n"
 "media before handing over the computer. The mounted-target CLI accepts "
@@ -1127,6 +1315,10 @@ msgid ""
 msgstr ""
 " এবং ইনস্টলেশন মিডিয়া অপসারণ করুন। কম্পিউটার চালু করা পরবর্তী\n"
 "ব্যক্তি অ্যাডমিনিস্ট্রেটর অ্যাকাউন্ট তৈরি করেন।"
+
+msgid ""
+" and save to return to Dark Ivy. Unlock still uses the desktop background."
+msgstr ""
 
 msgid ""
 " and search for your language. The wizard changes\n"
@@ -1163,17 +1355,38 @@ msgstr ""
 "শত্রুভাবাপন্ন সোর্সের জন্য একটি\n"
 "নিরাপত্তা সীমানা নয়।"
 
-msgid " and sign in to a UFLinux account in ReGreet."
+msgid ""
+" and shows its\n"
+"path. To permanently delete their files, turn on "
+msgstr ""
+
+#, fuzzy
+msgid " and sign in to a UFLinux account."
 msgstr " এবং ReGreet-এ একটি UFLinux অ্যাকাউন্টে সাইন ইন করুন।"
+
+msgid ""
+" and sign in with your own\n"
+"account. Everything still works from there: the disk, the network, the\n"
+"package manager."
+msgstr ""
 
 msgid " and the board's "
 msgstr " এবং বোর্ডের "
+
+msgid ""
+" and the compressed memory that sits in front of it\n"
+"belong to the system, not to you. Both are described in\n"
+msgstr ""
 
 msgid " and the profile writes them into the initramfs."
 msgstr " এবং প্রোফাইলটি সেগুলোকে initramfs-এ লিখে দেয়।"
 
 msgid " and the project’s\n"
 msgstr " এবং প্রকল্পের\n"
+
+#, fuzzy
+msgid " and then "
+msgstr " এর উপর "
 
 msgid ""
 " and then rerun the command without that flag.\n"
@@ -1195,6 +1408,9 @@ msgstr ""
 
 msgid " and turn on "
 msgstr " এবং চালু করুন "
+
+msgid " and turn the boot menu on, or run:"
+msgstr ""
 
 msgid " and upgrade transactions retain\n"
 msgstr " এবং আপগ্রেড লেনদেন ধরে রাখে\n"
@@ -1219,6 +1435,11 @@ msgstr ""
 msgid " and, on x86_64,\n"
 msgstr " এবং, x86_64-এ,\n"
 
+msgid ""
+" appear in Start, in taskbar search and in Files'\n"
+"Applications page exactly like packaged ones."
+msgstr ""
+
 msgid " appears beside Network."
 msgstr " Network-এর পাশে দেখা যায়।"
 
@@ -1241,6 +1462,10 @@ msgstr ""
 msgid " are in the image, "
 msgstr " ছবিতে রয়েছে, "
 
+#, fuzzy
+msgid " are labelled "
+msgstr ", লেবেল "
+
 msgid ""
 " are on\n"
 "the same list, carried as Zstandard-compressed files. Without them the "
@@ -1249,6 +1474,42 @@ msgstr ""
 " একই তালিকায় রয়েছে, যা Zstandard-সংকুচিত ফাইল হিসেবে বহন করা হয়। এগুলো ছাড়া "
 "কার্নেল\n"
 " রিপোর্ট করতে পারে\n"
+
+msgid ""
+" are read as if they were written\n"
+"in the same file, which is how "
+msgstr ""
+
+#, fuzzy
+msgid ""
+" are the ones to\n"
+"include. See "
+msgstr ""
+" তিন-বিন্দু মেনুতে \n"
+"সেগুলোকে অন্তর্ভুক্ত করতে "
+
+msgid ""
+" are written by the\n"
+"session from your Settings. Edit "
+msgstr ""
+
+msgid ""
+" as a\n"
+"backup host, and each file is named after the release it belongs to. A "
+"release\n"
+"that has been retired redirects to its GitHub tag page, where the notes "
+"explain\n"
+"what replaced it. See "
+msgstr ""
+
+msgid ""
+" as a\n"
+"Flatpak and simply offered alongside the packaged ones. Both routes end at "
+"the same\n"
+"Start menu entry. This page is about the first, harder route, and about the "
+"metadata\n"
+"both need."
+msgstr ""
 
 msgid " as a separate process."
 msgstr " একটি পৃথক প্রক্রিয়া হিসেবে।"
@@ -1267,6 +1528,11 @@ msgstr ""
 "আকারে প্রদর্শিত হয়ে, হিসেবে\n"
 
 msgid ""
+" as two logical volumes in one thin pool, so this is where you\n"
+"can see and grow them. See "
+msgstr ""
+
+msgid ""
 " ask a running broker to open or close its listeners and therefore work\n"
 "without root; with no broker answering they fall back to "
 msgstr ""
@@ -1275,6 +1541,9 @@ msgstr ""
 
 msgid " ask for confirmation first, with "
 msgstr " আগে নিশ্চিততা চায়, "
+
+msgid " asks for the passphrase when it finds one. See\n"
+msgstr ""
 
 msgid ""
 " at\n"
@@ -1337,6 +1606,10 @@ msgstr ""
 " কারণ কোনো UFLinux ইমেজই একটি swap\n"
 "পার্টিশন তৈরি করে না। সার্ভিসটি ফাইলটি একবার ত "
 
+#, fuzzy
+msgid " becomes "
+msgstr " নামসমূহ "
+
 msgid " before checking it."
 msgstr " এটি যাচাই করার আগে।"
 
@@ -1395,6 +1668,11 @@ msgstr ""
 msgid " but disables "
 msgstr " কিন্তু নিষ্ক্রিয় করে "
 
+msgid ""
+" button that updates packaged software.\n"
+"On the command line:"
+msgstr ""
+
 msgid " button."
 msgstr " বাটন।"
 
@@ -1439,11 +1717,24 @@ msgstr ""
 "অ্যাপগুলোর StatusNotifier আইকনগুলো একটি একক চেভ্রনের পেছনে থাকে, তাই সেগুলো "
 "ঘড়িটিকে সংকীর্ণ প্যানেল থেকে বের করে দিতে পারে না।"
 
+msgid ""
+" can enable or\n"
+"disable a source without editing yours."
+msgstr ""
+
+msgid ""
+" can store a partition as an encrypted device, protected by a\n"
+"passphrase. The drive then appears in Files as "
+msgstr ""
+
 msgid " can undo the most recent supported file operation."
 msgstr " সর্বশেষ সমর্থিত ফাইল অপারেশন বাতিল করতে পারে।"
 
 msgid " cancels and "
 msgstr " বাতিল করে এব "
+
+msgid " cannot read an index."
+msgstr ""
 
 msgid ""
 " carefully before confirming. The\n"
@@ -1456,6 +1747,13 @@ msgstr ""
 
 msgid " certify wireless association."
 msgstr " ওয়্যারলেস অ্যাসোসিয়েশন সনদপ্রদান করুন।"
+
+msgid ""
+" Check the clock. A clock that is far out makes\n"
+"every certificate look invalid, and a network that has just come up can be "
+"slow to\n"
+"reach a time server. "
+msgstr ""
 
 msgid ""
 " checks for\n"
@@ -1489,12 +1787,27 @@ msgid " clock synchronizer — no "
 msgstr " ক্লক সিঙ্ক্রোনাইজার — না "
 
 msgid ""
+" Close it and open it again; a\n"
+"window's last size and position are remembered per application."
+msgstr ""
+
+msgid ""
 " closes the session and returns to the login screen, where you can sign in "
 "again or\n"
 "choose another account."
 msgstr ""
 " সেশন বন্ধ করে লগইন স্ক্রিনে ফিরিয়ে নেয়, যেখানে আপনি আবার ঢুকতে পারেন বা অন্য "
 "অ্যাকাউন্ট বেছে নিতে পারেন।"
+
+msgid ""
+" collects the hardware inventory, kernel, driver and sensor\n"
+"readings into one file you can attach to a report: press "
+msgstr ""
+
+msgid ""
+" collects the same kind of detail as a\n"
+"file you can attach: "
+msgstr ""
 
 msgid ""
 " colour scheme, and the\n"
@@ -1538,6 +1851,11 @@ msgstr ""
 
 msgid " configuration. See\n"
 msgstr " কনফিগারেশন। দেখুন\n"
+
+msgid ""
+" confirms — the\n"
+"elevator on a solid-state drive is whatever the kernel chose."
+msgstr ""
 
 msgid ""
 " connection the lock screen\n"
@@ -1589,11 +1907,34 @@ msgid " covering Pi 3, 4 and 5"
 msgstr " Pi 3, 4 এবং 5 অন্তর্ভুক্ত"
 
 msgid ""
+" covers a machine that does not\n"
+"reach the desktop at all."
+msgstr ""
+
+msgid ""
 " covers all three installer entry points. You can\n"
 "also use a preinstalled "
 msgstr ""
 " ইনস্টলারের তিনটি এন্ট্রি পয়েন্টই অন্তর্ভুক্ত করে। আপনি\n"
 "এছাড়া "
+
+msgid ""
+" covers everything that is not a file: partitions, formats, health\n"
+"checks and whole-drive images. "
+msgstr ""
+
+msgid ""
+" covers the everyday half of the same\n"
+"subject — mounting a stick, ejecting a card and seeing how much room is left."
+msgstr ""
+
+msgid " covers the pipeline, and\n"
+msgstr ""
+
+msgid ""
+" covers what the server then\n"
+"serves."
+msgstr ""
 
 msgid ""
 " creates the standard folders at login\n"
@@ -1636,12 +1977,29 @@ msgid " device tree."
 msgstr " ডিভাইস ট্রি।"
 
 msgid ""
+" directory — so two flavours can be installed\n"
+"side by side and you can point the bootloader at either while keeping the "
+"entry that\n"
+"works."
+msgstr ""
+
+msgid ""
 " disables animations when the renderer is software\n"
 "or unknown. Choose "
 msgstr " রেন্ডার সফটওয়্যার অথবা অজানা হলে অ্যানিমেশন নিষ্ক্রিয় করো । বেছে নাও "
 
 msgid " disables H.264 entirely. The frame rate is capped by "
 msgstr " H.264-কে সম্পূর্ণভাবে নিষ্ক্রিয় করে। ফ্রেম রেট দ্বারা সীমাবদ্ধ থাকে "
+
+#, fuzzy
+msgid ""
+" documents the graphical path and what the\n"
+"installer writes."
+msgstr " গ্রাফিক্যাল বা টেক্সট ইনস্টলারে।\n"
+
+#, fuzzy
+msgid " does the same thing from "
+msgstr " একই কাজ করে:"
 
 msgid " does the same:"
 msgstr " একই কাজ করে:"
@@ -1709,6 +2067,23 @@ msgid " encoder, which needs the optional\n"
 msgstr " এনকোডার, যার জন্য ঐচ্ছিক\n"
 
 msgid ""
+" ending, and it is your decision whether to\n"
+"look at it:"
+msgstr ""
+
+msgid " entry"
+msgstr ""
+
+msgid ""
+" entry and an AppStream component are installed, with a licence and a\n"
+"homepage that match the recipe."
+msgstr ""
+
+#, fuzzy
+msgid " entry beside it"
+msgstr " Network-এর পাশে দেখা যায়।"
+
+msgid ""
 " environment of all four projects. Compilation uses temporary keys. Back up "
 "the private key separately and keep it out of source control and off the "
 "nginx server."
@@ -1731,6 +2106,9 @@ msgid ""
 msgstr ""
 " ইভেন্ট। একবারে কেবল একটি ট্রে মেনু\n"
 "খোলা থাকে, এবং এর কোনো একটি মেনু উন্মুক্ত থাকাকালীন ফ্লাইআউটটি খোলা থাকে।"
+
+msgid " explains the rest of that screen."
+msgstr ""
 
 msgid ""
 " extracts\n"
@@ -1763,8 +2141,19 @@ msgstr ""
 msgid " feature verifies native renderer takeover; and\n"
 msgstr " ফিচারটি নেটিভ রেন্ডারার টেকওভার যাচাই করে; এবং\n"
 
+msgid " file and read what it says"
+msgstr ""
+
+msgid ""
+" file to a USB stick, which is\n"
+"how you make installation media."
+msgstr ""
+
 msgid " file:"
 msgstr " ফাইল:"
+
+msgid " file. Leaving them alone is safe: the system keeps using your copy."
+msgstr ""
 
 msgid ""
 " files and matching GSettings schema defaults.\n"
@@ -1788,6 +2177,9 @@ msgstr ""
 " এটি যে ফাইলগুলো ভিতরে কপি করে, তাই কার্নেলে\n"
 " অন্তর্নির্মিত একটি ড্রাইভা "
 
+msgid " files: choosing "
+msgstr ""
+
 msgid ""
 " filters. Use Up and Down to\n"
 "select a result and see its details, then press Enter to open it. On narrow\n"
@@ -1807,6 +2199,17 @@ msgstr ""
 " ফ্ল্যাগ। ওন\n"
 "উবুন্টু রানারসে:"
 
+msgid ""
+" FlatPark publishes a\n"
+"short list of its applications rather than the full metadata Flathub does, "
+"so\n"
+"Store can show what an application is called and where it came from, but not "
+"a\n"
+"gallery. Opening the application's own homepage from its page usually "
+"answers the\n"
+"question."
+msgstr ""
+
 msgid " flavour"
 msgstr " স্বাদ"
 
@@ -1817,6 +2220,10 @@ msgid ""
 " flavour (the newest 7.4 release, release candidate included, plus the RV2 "
 "patch set)"
 msgstr " প্রকরণ (সর্বশেষ 7.4 রিলিজ, রিলিজ প্রার্থী সহ, সাথে RV2 প্যাচ সেট)"
+
+#, fuzzy
+msgid " flavour adds a "
+msgstr " স্বাদ"
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
@@ -1840,9 +2247,35 @@ msgid ""
 msgstr " ফ্লেভারের কার্নেল ইমেজ এবং ওই দুটি পাথ থেকে ইনিট "
 
 msgid ""
+" folder holds blank documents — text, Markdown, web page, CSV\n"
+"table, JSON, shell script and the three OpenDocument formats — in your own "
+"language.\n"
+"That is what Files offers when you right-click an empty folder and choose a "
+"new\n"
+"document, so the first thing you create is already a file you can open."
+msgstr ""
+
+msgid ""
+" folder, which\n"
+"already holds a few sample tracks so the player has something to show. The\n"
+"samples are yours to delete."
+msgstr ""
+
+msgid ""
+" folders, and Files offers them in its sidebar from the\n"
+"first login. Three of them already hold something: a picture in "
+msgstr ""
+
+msgid ""
 " for\n"
 "live CPU, memory, or process activity, and\n"
 msgstr " লাইভ সিপিইউ, মেমরি বা প্রসেস অ্যাক্টিভিটির জন্য, এবং\n"
+
+#, fuzzy
+msgid ""
+" for\n"
+"the file manager, "
+msgstr "ফাইল ম্যানেজার"
 
 msgid ""
 " for\n"
@@ -1903,6 +2336,9 @@ msgstr " ছবির সামঞ্জস্যের জন্য।"
 msgid " for images and archives"
 msgstr " ছবি ও আর্কাইভের জন্য"
 
+msgid " for machine policy,\n"
+msgstr ""
+
 msgid ""
 " for measured\n"
 "numbers."
@@ -1942,6 +2378,15 @@ msgstr " PowerPC স্পষ্টভাবে কোনো মোড নির
 msgid " for screenshots and "
 msgstr " স্ক্ "
 
+#, fuzzy
+msgid ""
+" for sign-in and locking, starting the UFLinux desktop\n"
+"directly with no session selector;"
+msgstr ""
+"অ্যাডও-জিটিকে৩ ডার্ক থিম ব্যবহার করে গ্রিটার হিসেবে রিগ্রিট, কোনো সেশন সিলেক্টর "
+"ছাড়াই সরাসরি UFLinux ডেস্কটপ\n"
+" চালু করা;"
+
 msgid ""
 " for SMB, NFS, SFTP, WebDAV\n"
 "or FTP. Manual SMB and NFS mounts ask for your local account password.\n"
@@ -1969,8 +2414,18 @@ msgid ""
 "distribution itself. See "
 msgstr " বিতরণটির জন্যই। দেখুন "
 
+#, fuzzy
+msgid ""
+" for the animation\n"
+"itself."
+msgstr " বিতরণটির জন্যই। দেখুন "
+
 msgid " for the architecture — "
 msgstr " আর্কিটেকচারের জন্য — "
+
+#, fuzzy
+msgid " for the compositor defaults and\n"
+msgstr " সংযোগের বিবরণ এবং\n"
 
 msgid " for the configured coverage."
 msgstr " কনফিগার করা কভারেজের জন্য।"
@@ -1994,6 +2449,21 @@ msgstr " রিপোজিটরি কনফিগারেশনের জন
 
 msgid " for the stages and work-directory rules, and\n"
 msgstr " স্টেজ এবং ওয়ার্ক-ডিরেক্টরি নিয়মগুলোর জন্য, এবং\n"
+
+msgid ""
+" for the Store, and so on. Each script\n"
+"knows what its upstream publishes and how to recognise a real release, "
+"rewrites the\n"
+"version and the checksums it owns, and leaves everything else alone. Run one "
+"with\n"
+msgstr ""
+
+msgid ""
+" for the theme. Copy a file to your own\n"
+"configuration rather than editing the packaged one, or the next update will "
+"leave\n"
+"it behind as an "
+msgstr ""
 
 msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
@@ -2020,11 +2490,18 @@ msgstr ""
 "টেস্টগুলোকে আবার পাস করতে হয় — রিলিজ ঘটানোর জন্য ব্যর্থ টার্গেটগুলোকে ঐচ্ছিক হিসেবে "
 "চিহ্নিত করা হয় না।"
 
+#, fuzzy
+msgid " for what an update does."
+msgstr " ব্যাকএন্ড এবং হার্ডওয়্যারের বিবরণের জন্য।"
+
 msgid " for x86_64 legacy BIOS or\n"
 msgstr " x86_64 লিগ্যাসি BIOS-এর জন্য অথবা\n"
 
 msgid " freeze those repositories."
 msgstr " সেই রিপোজিটরিগুলো ফ্রিজ করো।"
+
+msgid " from "
+msgstr " থেকে "
 
 msgid ""
 " from an\n"
@@ -2032,6 +2509,11 @@ msgid ""
 msgstr ""
 " একটি\n"
 "ইন্টারঅ্যাকটিভ লাইভ কনসোল থেকে।"
+
+msgid ""
+" from Flathub or FlatPark install alongside\n"
+"packaged software. A downloaded "
+msgstr ""
 
 msgid ""
 " from Start. The overview lists the processor,\n"
@@ -2053,6 +2535,13 @@ msgid ""
 " from the Start menu to\n"
 "see what your machine is doing right now. Where "
 msgstr " স্টার্ট মেনু থেকে, দেখতে যে আপনার যন্ত্র এখন কী করছে। "
+
+msgid ""
+" from the Start menu. Pick a drive on the left and Disks shows its\n"
+"partitions, its size and what is stored in them. The menu over a drive and "
+"the\n"
+"menu over a partition between them offer:"
+msgstr ""
 
 msgid " from the taskbar or press "
 msgstr " টাস্কবার থেকে অথবা চাপুন "
@@ -2095,6 +2584,15 @@ msgstr ""
 " আপনা"
 
 msgid ""
+" gives the key fingerprint, the\n"
+"layout of the repository and the host the installation images are served "
+"from."
+msgstr ""
+
+msgid " goes to the end. Boot "
+msgstr ""
+
+msgid ""
 " GPT disk images for specific\n"
 "machines and boards. A device image is written straight to the disk, SD card "
 "or eMMC, boots\n"
@@ -2108,14 +2606,35 @@ msgstr ""
 "ফাইলসিস্টেম ব্যবহার করে। প্রথম বুটে প্রতিটি ইমেজ স্টোরেজ মিডিয়াম পূর্ণ করতে প্রসারিত "
 "হয়। এখানে কোনো squashfs modloop নেই, কোনো "
 
+msgid ""
+" group during installation, which\n"
+"is what makes you an administrator."
+msgstr ""
+
 msgid " GRUB is installed as "
 msgstr " GRUB ইনস্টল করা হয়েছে হিসেবে "
 
 msgid " GRUB's "
 msgstr " GRUB-এর "
 
+msgid ""
+" handles everything that is not a file: partitions, formats, swap,\n"
+"SMART health, and writing or mounting a saved image of a whole drive. It "
+"talks to\n"
+"the same "
+msgstr ""
+
 msgid " hands the screen to the\n"
 msgstr " স্ক্রিন হস্তান্তর করে\\n\n"
+
+#, fuzzy
+msgid " has an "
+msgstr " বাতিল করে এব "
+
+msgid ""
+" has not been migrated, and the migration removes\n"
+"them."
+msgstr ""
 
 msgid ""
 " has Output and Input tabs. Select a device name to change the default.\n"
@@ -2132,6 +2651,10 @@ msgid ""
 " has separate installation and reboot tests that gate\n"
 "publication."
 msgstr " এর আলাদা ইনস্টলেশন ও রিবুট পরীক্ষা রয়েছে, যা প্রকাশনাকে নিয়ন্ত্রণ করে।"
+
+#, fuzzy
+msgid " helper beside it"
+msgstr " Network-এর পাশে দেখা যায়।"
 
 msgid ""
 " holds the APKBUILD and the\n"
@@ -2161,6 +2684,22 @@ msgstr ""
 
 msgid " identifying device, method and observation. Then run:"
 msgstr " শনাক্তকরণ ডিভাইস, পদ্ধতি এবং পর্যবেক্ষণ। তারপর চালান:"
+
+msgid " If the machine hangs during boot, set\n"
+msgstr ""
+
+msgid " If the trouble began with an update,\n"
+msgstr ""
+
+msgid ""
+" if the upstream name is not what a person would\n"
+"call it."
+msgstr ""
+
+msgid ""
+" if you want to set something the\n"
+"panels do not offer: the session adds its own layers "
+msgstr ""
 
 msgid " image"
 msgstr " চিত্র"
@@ -2252,11 +2791,26 @@ msgstr " ইন\n"
 
 msgid ""
 " in\n"
+"its menu often finds the thing on the first try. Beyond that, "
+msgstr ""
+
+msgid ""
+" in\n"
 "Start. Select "
 msgstr " শুরুতে । "
 
 msgid " in "
 msgstr " এ-তে "
+
+msgid ""
+" in a terminal gives the same numbers for the whole machine. To make room,\n"
+"start with "
+msgstr ""
+
+msgid ""
+" in its menu before\n"
+"you unplug it. Mounting your own removable media needs no password."
+msgstr ""
 
 msgid ""
 " in one LVM thin pool.\n"
@@ -2305,6 +2859,10 @@ msgstr " সেটিংস → পাওয়ার-এ: নির্বাচ
 
 msgid " in Settings and run "
 msgstr " সেটিংস-এ এবং চালান "
+
+#, fuzzy
+msgid " in that application.\n"
+msgstr " (অ্যাপটি\\n\n"
 
 msgid ""
 " in that file when\n"
@@ -2363,6 +2921,9 @@ msgstr ""
 
 msgid " in the MBR, "
 msgstr " এমবিআর-এ, "
+
+msgid " in the menu and search again."
+msgstr ""
 
 msgid ""
 " in the Nura\n"
@@ -2431,11 +2992,29 @@ msgstr ""
 "করা VM প্রকৃত TLP\n"
 "ট্রানজিশন এবং ফিজিক্যাল-কীর “কিছু করবে না” ও “শাটডাউন” আচরণ যাচাই করে।"
 
+msgid " inside "
+msgstr ""
+
 msgid " installed, turn on "
 msgstr " ইনস্টল করুন, চালু করুন "
 
+msgid ""
+" installs into your own folder with no authentication at all, and hides\n"
+"those applications from other accounts. See\n"
+msgstr ""
+
 msgid " installs three configuration drop-ins."
 msgstr " তিনটি কনফিগারেশন ড্রপ-ইন ইনস্টল করে।"
+
+msgid " instead to watch the same messages during startup."
+msgstr ""
+
+msgid ""
+" instead: a self-contained bundle that carries its own\n"
+"libraries, so the same file runs on any Linux desktop. Two Flatpak "
+"catalogues are\n"
+"configured before you log in for the first time, and "
+msgstr ""
 
 msgid " into "
 msgstr " এর মধ্যে "
@@ -2486,6 +3065,11 @@ msgstr ""
 "প্যাকেজ কী, আর একটি লিংক সরাসরি অনুসরণ করুন "
 
 msgid ""
+" is also where you\n"
+"turn the CPU vulnerability workarounds back on; see\n"
+msgstr ""
+
+msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
 "exits after its last window closes — no shell processes poll for status."
 msgstr ""
@@ -2504,6 +3088,24 @@ msgstr ""
 " শুধুমাত্র সেই আর্কিটেকচারের জন্য প্রকাশিত; ম্যাট্রিক্স, মার্জ ধাপ এবং রিপোজিটরি—সবই "
 "অন্যত্র \n"
 " এটিকে বাদ দেয়।"
+
+msgid " is cheap."
+msgstr ""
+
+msgid ""
+" is configured before you first start\n"
+"it: HTTPS-Only mode, tracking protection with cryptomining and "
+"fingerprinting\n"
+"blocked, uBlock Origin installed, telemetry and studies off, no sponsored "
+"content\n"
+"on the home page, no account or sync asked for at startup, and no third-"
+"party\n"
+"DNS override — the browser uses the network the machine uses."
+msgstr ""
+
+#, fuzzy
+msgid " is described in "
+msgstr " -এ স্থাপিত\n"
 
 msgid " is dropped."
 msgstr " ফেলে দেওয়া হয়।"
@@ -2524,6 +3126,10 @@ msgid ""
 msgstr ""
 " শুধুমাত্র বিল্ড টাইমেই প্রয়োজন। স্পিনারটি ১৫-ডিগ্রি ধাপে ২৪ ফ্রেম\n"
 ", যা ... দ্বারা অ্যানিমেট করা হয় "
+
+#, fuzzy
+msgid " is not used here — "
+msgstr " অন্যত্র — "
 
 msgid ""
 " is on by\n"
@@ -2554,11 +3160,32 @@ msgid " is set in\n"
 msgstr " -এ স্থাপিত\n"
 
 msgid ""
+" is the installer without the window — the same engine the\n"
+"graphical installer drives, and the one to use for a machine you will not "
+"sit at."
+msgstr ""
+
+msgid ""
 " is the normal way in:\n"
 "it turns the service on and off, and every change it makes goes through the\n"
 msgstr ""
 " এটাই স্বাভাবিক পদ্ধতি: এটি সার্ভিসটি চালু ও বন্ধ করে, এবং এটি যে প্রতিটি পরিবর্তন "
 "করে তা\n"
+
+#, fuzzy
+msgid ""
+" is the normal way in. It offers the signed UFLinux\n"
+"repository, Alpine's "
+msgstr ""
+"সম্পূর্ণ স্টেবল আপডেট রিপোজিটরি তালিকা — স্বাক্ষরিত UFLinux রিপোজিটরি, মিলমাত্রা\n"
+" Alpine "
+
+msgid ""
+" is the normal way to install software on UFLinux, and most\n"
+"programs it offers come from the UFLinux package repository. Some "
+"applications are\n"
+"published as "
+msgstr ""
 
 msgid " is the online storefront for the same catalogue\n"
 msgstr " একই তালিকার অনলাইন দোকান\\n\n"
@@ -2571,6 +3198,14 @@ msgstr ""
 " সম্পাদনা করে। কয়েকটি সাধারণ মানও শে "
 
 msgid ""
+" is the UFLinux way to reach a text\n"
+"session. See "
+msgstr ""
+
+msgid " is the user-facing half of this."
+msgstr ""
+
+msgid ""
 " is what bounds the RAM zram actually consumes: once it is reached, further "
 "writes\n"
 "fail instead of pushing the system deeper into memory pressure. "
@@ -2578,6 +3213,17 @@ msgstr ""
 " এটিই সেই সীমা যা নির্ধারণ করে যে RAM zram আসলে কতটা ব্যবহার করে: একবার এটি "
 "অর্জিত হলে, আরও লেখা\n"
 "ব্যর্থ হয়, সিস্টেমকে মেমরি চাপের আরও গভীরে ঠেলে দেওয়ার বদলে। "
+
+msgid ""
+" is what skips\n"
+"them. See "
+msgstr ""
+
+#, fuzzy
+msgid " is where that is recorded."
+msgstr ""
+"\n"
+"\\nবাকি সব কোথায় জমা হয় তা দেখায়।"
 
 msgid ""
 " ISO, tested in QEMU with legacy BIOS and UEFI.\n"
@@ -2686,14 +3332,31 @@ msgstr ""
 "রিপোজিটরির তালিকা দেয়। ডিভাইস বিল্ডগুলো অ্যাপ ও ওয়েব-ব্রাউজার সাইনিং কীগুলো\n"
 "বিল্ড লক "
 
+msgid ""
+" lists which\n"
+"file holds which setting, so you can put back the parts you want."
+msgstr ""
+
 msgid " load the required modules first."
 msgstr " প্রথমে প্রয়োজনীয় মডিউলগুলো লোড করুন।"
 
 msgid " loads "
 msgstr " লোড করে "
 
+msgid ""
+" locks the screen. Inside a remote session it tells you the screen\n"
+"is not locked instead of locking you out, because that session ends when you "
+"log\n"
+"out of it."
+msgstr ""
+
 msgid " mail"
 msgstr " মেইল"
+
+msgid ""
+" makes for you. Two things the driver needs are worth\n"
+"knowing when a machine has the package but no picture: "
+msgstr ""
 
 msgid ""
 " may control\n"
@@ -2711,6 +3374,14 @@ msgstr ""
 
 msgid " media player and "
 msgstr " মিডিয়া প্লেয়ার এবং "
+
+msgid " Messages go to "
+msgstr ""
+
+msgid ""
+" mixes\n"
+"their applications into the same list as packaged ones."
+msgstr ""
 
 msgid ""
 " mkinitfs collects firmware by\n"
@@ -2759,6 +3430,11 @@ msgstr ""
 
 msgid " module with "
 msgstr " মডিউল যার সাথে "
+
+msgid ""
+" Move your desktop\n"
+"configuration away and log in again; the session writes a fresh copy:"
+msgstr ""
 
 msgid " moves focus between panes."
 msgstr " প্যানগুলোর মধ্যে ফোকাস সরায়।"
@@ -2811,6 +3487,16 @@ msgstr ""
 "যেকোনো ক্লায়েন্টে গেলেও চলবে।"
 
 msgid ""
+" offers two choices: who Flatpak applications are installed\n"
+"for, and whether the store checks for updates in the background when you log "
+"in and\n"
+"come online. The rest of its behaviour is recorded in\n"
+msgstr ""
+
+msgid " on "
+msgstr " এর উপর "
+
+msgid ""
 " on 17 November 2026. It appears on the\n"
 "taskbar Start button and as the "
 msgstr " ১৭ নভেম্বর ২০২৬-এ। এটি টাস্কবারের স্টার্ট বাটনে এবং ... হিসেবে দেখা যায় "
@@ -2833,6 +3519,11 @@ msgid " on all four targets"
 msgstr " চারটি লক্ষ্যের সবগুলোতে"
 
 msgid ""
+" On an NVIDIA machine, start the entry\n"
+"labelled "
+msgstr ""
+
+msgid ""
 " on every architecture and target, including the live image\n"
 "and device images. The reasoning is that this is a single-user desktop, and "
 "speculative-execution\n"
@@ -2853,6 +3544,15 @@ msgstr ""
 
 msgid " on it rather than trusting the shipped "
 msgstr " এতে, ডিলিভার করা "
+
+#, fuzzy
+msgid " on its own "
+msgstr " এর উপর খোলে "
+
+msgid ""
+" on one of those decompresses while it writes, so a downloaded image does\n"
+"not have to be unpacked first."
+msgstr ""
 
 msgid ""
 " on release tags. Release builds use Cargo's default\n"
@@ -2930,6 +3630,13 @@ msgstr ""
 "ডিস্ক নির্বাচন করুন, ডিস্ক পরিবর্তনগুলো পর্যালোচনা করুন এবং ইনস্টলেশন নিশ্চিত করুন। "
 "নির্বাচন করুন "
 
+msgid ""
+" on the kernel command line overrides it for\n"
+"one boot. And the queue discipline on a rotating disk is BFQ with low "
+"latency and\n"
+"128 KiB read-ahead, which "
+msgstr ""
+
 msgid " on the live desktop or choose "
 msgstr " লাইভ ডেস্কটপে অথবা নির্বাচন করুন "
 
@@ -2962,9 +3669,9 @@ msgid ""
 " once and owns it — otherwise the distro helper would rewrite the\n"
 "menu on every package update, and on a "
 msgstr ""
-" একবার করে এটি মালিকানা করে নেয় — অন্যথায় ডিস্ট্রো হেল্পার প্রতিটি প্যাকেজ আপডেটে "
-"�\n"
-"মেনুটি পুনর্লিখন করত, এবং একটি "
+"একবার এবং সেটি নিজের অধিকারে রাখে — অন্যথায় ডিস্ট্রো হেল্পার প্রতিটি প্যাকেজ "
+"আপডেটে\n"
+"মেনু নতুন করে লিখে ফেলবে, এবং একটি"
 
 msgid ""
 " Once enabled and started, the service opens the\n"
@@ -3001,12 +3708,23 @@ msgstr ""
 "প্রয়োজন।"
 
 msgid ""
+" opens an image file as a folder, so you can look inside\n"
+"it without writing anything."
+msgstr ""
+
+msgid " opens an RDP listener, and it is "
+msgstr ""
+
+msgid ""
 " opens first on live ISO\n"
 "boots. Choose "
 msgstr " লাইভ ISO বুট করার সময় প্রথমে খোলা হবে। বেছে নিন "
 
 msgid " opens hidden and enterprise Wi-Fi setup."
 msgstr " লুকানো এবং এন্টারপ্রাইজ Wi-Fi সেটআপ খোলে।"
+
+msgid " opens in the Store for review."
+msgstr ""
 
 msgid " opens on "
 msgstr " এর উপর খোলে "
@@ -3041,8 +3759,24 @@ msgstr ""
 msgid " opens the selection. "
 msgstr " নির্বাচন খোলে। "
 
+msgid " opens the Settings window, and is useful from a launcher:"
+msgstr ""
+
+msgid ""
+" opens the Start menu from a script, which is how a\n"
+"keybinding outside the compositor can reach it."
+msgstr ""
+
+#, fuzzy
+msgid " opens them and "
+msgstr " এর উপর খোলে "
+
 msgid " opens when you first start a new "
 msgstr " আপনি প্রথমবার নতুন একটি শুরু করলে খোলে "
+
+#, fuzzy
+msgid " opens your "
+msgstr " এর উপর খোলে "
 
 msgid " opens your first session. Use your new password on later boots."
 msgstr " আপনার প্রথম সেশন খোলে। পরবর্তী বুটে আপনা"
@@ -3059,9 +3793,6 @@ msgstr ""
 
 msgid " option in\n"
 msgstr " অপশন\n"
-
-msgid " option. Pila uses the "
-msgstr " অপশন। পিলা ব্যবহার করে "
 
 msgid " or\n"
 msgstr " অথবা\n"
@@ -3094,9 +3825,10 @@ msgstr " অথবা এর মধ্যে "
 msgid " or inspect published APKs in the "
 msgstr " অথবা-তে প্রকাশিত APKগুলি পরীক্ষা কর "
 
+#, fuzzy
 msgid ""
 " or log out\n"
-"to end the desktop. The next launch opens ReGreet for account selection."
+"to end the desktop. The next launch asks you to sign in again."
 msgstr ""
 " অথবা ডেস্কটপ শেষ করতে লগ আউট\n"
 " করুন। পরবর্তী চালু হওয়ায় অ"
@@ -3222,11 +3954,11 @@ msgstr " প্যাকেজটি সর্বদা ইনস্টল হ�
 msgid " package is what an installed system gets, and it pulls in:"
 msgstr " প্যাকেজটিই হলো একটি ইনস্টল করা সিস্টেম যা"
 
+#, fuzzy
 msgid ""
 " package so that selecting the variant\n"
 "also pulls the scheme it extends. GTK and GSettings pick it up from the drop-"
-"ins below,\n"
-"ReGreet from its "
+"ins below. Pila uses the "
 msgstr ""
 " প্যাকেজ, যাতে ভ্যারিয়েন্ট\n"
 " নির্বাচন করলে এটি যে স্কিম প্রসারিত করে তা-ও টেনে আনা হয়। GTK এবং GSettings "
@@ -3249,6 +3981,15 @@ msgid ""
 msgstr ""
 " প্যাকেজ সংস্করণ এবং ডিস্ট্রিবিউশনের ডিফল্ট সংস্করণ। \n"
 "প্রভাবিত ও "
+
+#, fuzzy
+msgid " package, "
+msgstr " প্যাকেজ। "
+
+msgid ""
+" package, and every index is signed\n"
+"with it. Older UFLinux keys are retired: a system that still carries\n"
+msgstr ""
 
 msgid ""
 " package, and falls back to software OpenH264 and then RemoteFX. The web\n"
@@ -3331,11 +4072,24 @@ msgstr ""
 " ডিফল্টগুলো দেখায়: স্টার্ট মেনু, অনুসন্ধান, ওভারভিউ, জানালা টাইলিং আর ওয়ার্কস্পেস বদল "
 "— সবারই কীবাইন্ডিং আছে। সেটিংসের ভিতরেই খোঁজা যায় "
 
+#, fuzzy
+msgid " page, and\n"
+msgstr ", এবং\n"
+
+msgid ""
+" page, where each drive reports what it holds and how much of it is\n"
+"free. Click a drive to open it; use "
+msgstr ""
+
 msgid " page."
 msgstr " পৃষ্ঠা।"
 
 msgid " panel to find more controls."
 msgstr " আরও নিয়ন্ত্রণ খুঁজে পেতে প্যানেল।"
+
+#, fuzzy
+msgid " password rather than a separate one."
+msgstr " একটি পৃথক প্রক্রিয়া হিসেবে।"
 
 msgid " password:"
 msgstr " রুট পাসওয়ার্ড:"
@@ -3367,11 +4121,11 @@ msgstr ""
 "চেকসামগুলো রিলিজ অ্যাসেট ডাইজেস্ট থেকে আসে, তাই একটি বিল্ড কিছু\n"
 "ইনস্টল করার আগে জানে যে এটি কী ডাউনলোড করেছে।"
 
+#, fuzzy
 msgid ""
 " pins minirootfs hashes, commit archive hashes for the vendored\n"
-"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the\n"
-"Pila and ReGreet), feature choices, and the default source epoch. Downloaded "
-"files are\n"
+"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and\n"
+"Pila), feature choices, and the default source epoch. Downloaded files are\n"
 "re-checked on every reuse."
 msgstr ""
 " পিন করে মিনিরুটএফএস হ্যাশগুলো, ভেন্ডরকৃত\n"
@@ -3433,11 +4187,27 @@ msgstr ""
 msgid " prefers the out-of-process "
 msgstr " প্রসেস-বাইরেরটিকে পছন্দ করে "
 
+msgid ""
+" prefix. Those are the ones this page lists:\n"
+"they are the command-line face of things you can also do in\n"
+msgstr ""
+
 msgid " prepares a computer for someone else to set up on first boot."
 msgstr " প্রথম বুটে অন্য কারও জন্য সেটআপ করার উদ্দেশ্যে একটি ক"
 
 msgid " printers and\n"
 msgstr " প্রিন্টার এবং\n"
+
+#, fuzzy
+msgid " Printing is off until you turn it on:\n"
+msgstr ""
+", তাই আপনি\n"
+"এটি চালু না করা পর্যন্ত কোনো পোর্টে কিছুই শোনে না — দেখ "
+
+msgid ""
+" prints the graphics path the compositor settled on. It\n"
+"is the first line to include in a graphics bug report."
+msgstr ""
 
 msgid " process"
 msgstr " প্রক্রিয়া"
@@ -3458,6 +4228,14 @@ msgstr ""
 "সেগুলো ধরে রাখে — ফলে মেনু\n"
 "সঙ্গে সঙ্গে দেখা যায়, এবং GTK ও কম্পোজিটর কেবল তখনই বাফার আঁকে যখন উইন্ডোটি\n"
 "ম্যাপ করা হয়।"
+
+msgid ""
+" project of the UFLinux feed, next\n"
+"to the system packages and under the same signing key. Publication checks "
+"that every\n"
+"application the release is supposed to ship is actually present for every\n"
+"architecture, so a release either has an application or does not exist.\n"
+msgstr ""
 
 msgid " prompts"
 msgstr " প্রম্পটস"
@@ -3496,11 +4274,23 @@ msgstr ""
 "ক্রমের ওপর ভরসা করার বদলে।"
 
 msgid ""
+" Re-enter the key with the keyboard layout you think\n"
+"you are using: a wrong layout turns a right key into a wrong one. "
+"Enterprise\n"
+"networks need the identity and method the network expects, in\n"
+msgstr ""
+
+msgid ""
 " reads its request from standard\n"
 "input; "
 msgstr ""
 " স্ট্যান্ডার্ড\n"
 "ইনপুট থেকে এর অনুরোধ পড়ে; "
+
+msgid ""
+" recipe plus any downstream patches.\n"
+"A recipe names:"
+msgstr ""
 
 msgid ""
 " records\n"
@@ -3523,6 +4313,10 @@ msgid ""
 msgstr ""
 " লগইনের সময় সেই ভিউটি রিফ্রেশ করে, ফলে পরে প্লাগ করা একটি\n"
 "স্ক্যানার"
+
+#, fuzzy
+msgid " reinstalls the files of one package."
+msgstr ". ইনস্টল করা ফাইল এবং প্যাকেজ ক্যাশের জন্য জায়গা রাখুন।"
 
 msgid " release references"
 msgstr " রেফারেন্স মুক্ত করুন"
@@ -3559,6 +4353,11 @@ msgstr ""
 "পুনরায় খুলতে হবে।"
 
 msgid ""
+" Rename your desktop configuration and log in\n"
+"again; the session writes a fresh copy:"
+msgstr ""
+
+msgid ""
 " renders the\n"
 "simplified website SVG into the fallback image at its native 220 × 220 size, "
 "keeping the white\n"
@@ -3582,6 +4381,17 @@ msgstr ""
 " অ্যালপাইনের সঙ্গে বিরোধপূর্ণ এমন রিপ্লেসমেন্ট, তাই apk-কে কখনোই একইসঙ্গে উভয়\n"
 "রিপোজিটরি জু "
 
+msgid ""
+" report. If the problem is in\n"
+"a log, the lines around the failure from "
+msgstr ""
+
+msgid ""
+" reports that it cannot\n"
+"read an index is a system that has not been given the current package tools. "
+"The\n"
+msgstr ""
+
 msgid " repositories (see "
 msgstr " রিপোজিটরি (দেখুন "
 
@@ -3590,6 +4400,9 @@ msgid ""
 "enabled, so ordinary Alpine packages work as usual."
 msgstr ""
 " রিপোজিটরিগুলো সক্রিয় থাকে, তাই সাধারণ আলপাইন প্যাকেজগুলো স্বাভাবিকভাবেই কাজ করে।"
+
+msgid " repository, one directory per package under\n"
+msgstr ""
 
 msgid " requests and "
 msgstr " অনুরোধ এবং "
@@ -3617,6 +4430,10 @@ msgid ""
 msgstr ""
 " রুলটি উপলব্ধ হলে কম-ল্যাটেন্সি BFQ নির্বাচন করে এবং রোটেটিং ডিস্কে\n"
 "128 KiB রিড-অ্যাডভান্স করে। SSD-গুলো তাদের ডিফল্ট স্কেজুলার বজায় রাখে।"
+
+#, fuzzy
+msgid " run the benchmarks first; "
+msgstr "প্রথমে রিপোজিটরি চেকগুলো চালান:"
 
 msgid ""
 " runlevel after\n"
@@ -3646,11 +4463,42 @@ msgstr " এতে চলে "
 msgid " runs on version tags and on manual runs with both "
 msgstr " ভার্সন ট্যাগে এবং উভয় "
 
+#, fuzzy
+msgid " runs the first form with the chooser; "
+msgstr " লাইভ ডেস্কটপে অথবা নির্বাচন করুন "
+
+msgid ""
+" say what the\n"
+"network stack can see. See "
+msgstr ""
+
+msgid ""
+" says the repository publishes the current index format. Alpine's own\n"
+"repositories are listed next to it, under their own trust root, so a package "
+"from\n"
+"Alpine is verified by Alpine's key and a package from UFLinux by UFLinux's:"
+msgstr ""
+
+msgid ""
+" says whether the backend is\n"
+"installed and what it can do."
+msgstr ""
+
+msgid ""
+" says which\n"
+"file holds what."
+msgstr ""
+
 msgid " scanners."
 msgstr " স্ক্যানার দিয়ে ম্যানুয়াল রানে চলে।"
 
 msgid " scans for 30 seconds. Select "
 msgstr " ৩০ সেকেন্ডের জন্য স্ক্যান করে। নির্বাচন করুন "
+
+msgid ""
+" Screen capture needs the recorder\n"
+"package for video. "
+msgstr ""
 
 msgid " secret. Configure\n"
 msgstr " গোপন। কনফিগার\n"
@@ -3709,6 +4557,11 @@ msgstr " সিরিয়াল কনসোল।"
 
 msgid " serves a login page and the wasm client on port "
 msgstr " পোর্টে একটি লগইন পেজ এবং wasm ক্লায়েন্ট সরবরাহ কর "
+
+msgid ""
+" service that Files uses for automounting, so a drive you\n"
+"format there shows up straight away. See\n"
+msgstr ""
 
 msgid ""
 " session — its own compositor, session bus and autostart —\n"
@@ -3783,6 +4636,31 @@ msgstr ""
 "যেখানে পাওয়ার মোড উপলব্ধ, সেখানে লিফটি Power saver নির্বাচন করে, স্কেলগুলো\n"
 "Balanced নির্বাচন করে, এবং স্পিডোমিটারটি Performance নির্বাচন করে।"
 
+msgid " shows free space on every drive in its "
+msgstr ""
+
+#, fuzzy
+msgid " shows the setting, and\n"
+msgstr " নির্বাচন খোলে। "
+
+#, fuzzy
+msgid " shows what is installed."
+msgstr " প্যাকেজটি সর্বদা ইনস্টল হয়।"
+
+#, fuzzy
+msgid " shows what the session can see."
+msgstr " — সেশনটি কী দিয়ে গঠিত।"
+
+msgid ""
+" shows which accounts are administrators and which are\n"
+"standard. A standard account can do everything except change the system."
+msgstr ""
+
+msgid ""
+" shows which time server the machine\n"
+"uses."
+msgstr ""
+
 msgid ""
 " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\n"
 "are available. The switch in the Wi-Fi tab controls that radio. "
@@ -3804,6 +4682,9 @@ msgstr ""
 " সাইডকার।\n"
 " নিম্নলিখিতে উল্লিখিত নামের অ্যাসেটগুলি ডাউনলোড করুন "
 
+msgid " skips the startup animation on one boot, and\n"
+msgstr ""
+
 msgid ""
 " slider steps from 50%\n"
 "to 400% in increments of 25 percentage points and includes the display's\n"
@@ -3820,11 +4701,24 @@ msgstr ""
 " সুতরাং একই ডিস্ক বুট ভেরিয়েবল ছাড়া একটি মেশিনে বুট হয়, এবং\n"
 "একটি এন্ট্রি জন্য "
 
+msgid ""
+" Some machines have a hardware switch or a function key that\n"
+"turns the radio off in the firmware; the panel says so, and no software "
+"setting\n"
+"overrides it. Otherwise "
+msgstr ""
+
 msgid " stack for printing and scanning"
 msgstr " মুদ্রণ ও স্ক্যানিংয়ের জন্য স্ট্যাক"
 
 msgid " starts\n"
 msgstr " শুরু হয়\n"
+
+#, fuzzy
+msgid ""
+" starts a\n"
+"recording. See "
+msgstr "অবিলম্বে রেকর্ডিং শুরু করুন"
 
 msgid ""
 " starts a screen recording directly when Screen is the mode selected here.\n"
@@ -3844,6 +4738,9 @@ msgstr ""
 " ডেস্কটপ লোড না করেই ইনস্টলেশন শুরু করে। আপনার আঞ্চলিক ফরম্যাট বেছে নিন, কীবোর্ড "
 "পরীক্ষা করুন এবং একটি টাইম জোন নির্বাচন করুন।"
 
+msgid " starts the service and then shows what it found. See\n"
+msgstr ""
+
 msgid " step uses the same controls as "
 msgstr " ধাপটি একই নিয়ন্ত্রণ ব্যবহার করে "
 
@@ -3858,6 +4755,11 @@ msgid ""
 msgstr ""
 " এখনও initramfs\n"
 " ড্রাইভারগুলোর জন্য ফার্মওয়্যার নির্বাচন করে, এবং লাই "
+
+msgid ""
+" stores a partition as an encrypted device\n"
+"and "
+msgstr ""
 
 msgid " subpackages "
 msgstr " সাবপ্যাকেজ "
@@ -3881,6 +4783,15 @@ msgstr ""
 "২৫৬ KiB-এর বেশি আকারের রিকোয়েস্ট প্রত্যাখ্যান করা হয় — এটি একটি প্রকল্প ইন্টারফেস, "
 "সাধারণ\n"
 "কমান্ড-ফরওয়ার্ডিং API নয়। "
+
+msgid ""
+" suite offered during installation is a Flatpak suite: it\n"
+"installs Steam and Discord from Flathub. On a machine with an NVIDIA card, "
+"the\n"
+"installer puts the driver in place first, so those applications see the "
+"graphics\n"
+"driver they were meant to run against."
+msgstr ""
 
 msgid " supports both BIOS and UEFI."
 msgstr " BIOS এবং UEFI উভয়কেই সমর্থন করে।"
@@ -3927,6 +4838,10 @@ msgstr " সুইচ একসাথে চারটি কাজ করে: �
 msgid " tab manages "
 msgstr " ট্যাব পরিচালনা করে "
 
+#, fuzzy
+msgid " tab, choose "
+msgstr ", নির্বাচন করুন "
+
 msgid ""
 " take\n"
 "precedence over the drop-in and may override the saved boot selection; the "
@@ -3939,6 +4854,17 @@ msgstr ""
 
 msgid " take precedence."
 msgstr " অগ্রাধিকার পায়।"
+
+msgid " takes "
+msgstr ""
+
+msgid " takes the shot without the flash or the sound. "
+msgstr ""
+
+msgid ""
+" talks to the running session. It changes the same settings\n"
+"the panels do, and it prints what it did."
+msgstr ""
 
 msgid ""
 " tap is a\n"
@@ -3988,6 +4914,12 @@ msgid ""
 msgstr " যেখানে স্টার্ট মেনু আর "
 
 msgid ""
+" That happens when a packaged\n"
+"copy and a Flatpak copy are both installed. They are separate programs with\n"
+"separate settings. Remove the one you do not use in "
+msgstr ""
+
+msgid ""
 " that signs\n"
 "those packages, and a build resolves one exact release tag ("
 msgstr ""
@@ -4000,6 +4932,11 @@ msgid ""
 msgstr ""
 " অ্যাড্রেনো ড্রাইভারটি এভাবেই অন্তর্নির্মিত\n"
 ", তাই "
+
+msgid ""
+" The choice is yours and it is\n"
+"remembered for that application:"
+msgstr ""
 
 msgid ""
 " the HDMI output stayed black — which is what prompted giving the\n"
@@ -4025,6 +4962,11 @@ msgid ""
 msgstr ""
 " কার্নেলটি Kbuild-এর নিজস্ব অপ্টিমাইজেশন স্তরেই থাকে, কারণ এর মডিউল\n"
 "লিঙ্ক একটি ফোর্টিফাইড "
+
+msgid ""
+" the newest release, or to ship a\n"
+"fix without waiting for the daily run."
+msgstr ""
 
 msgid ""
 " The page says\n"
@@ -4076,8 +5018,16 @@ msgstr ""
 msgid " theme, which ships as its own\n"
 msgstr " থিম, যা নিজস্ব হিসেবে ডেলিভার হয়\n"
 
+msgid " then tells you in one line whether the new index verifies.\n"
+msgstr ""
+
 msgid " therefore sets\n"
 msgstr " অতএব সেট\n"
+
+msgid ""
+" They cost performance on\n"
+"machines whose threat model does not need them, and the choice is yours:\n"
+msgstr ""
 
 msgid " thresholds rather than percentages — "
 msgstr " শতাংশের পরিবর্তে থ্রেশহোল্ড — "
@@ -4104,6 +5054,13 @@ msgid ""
 " to\n"
 "request another check. In a live session, use "
 msgstr " আরেকটি চেক করার অনুরোধ জানাতে। একটি লাইভ সেশনে, ব্যবহার করুন "
+
+msgid ""
+" to\n"
+"require a username and password at local and Moonlight sign-in. Unlocking a "
+"desktop\n"
+"still shows the current user."
+msgstr ""
 
 msgid ""
 " to\n"
@@ -4145,6 +5102,11 @@ msgstr ""
 
 msgid " to advance and "
 msgstr " এগিয়ে যাওয়ার জন্য এবং "
+
+msgid ""
+" to be passed as a module option, and the GPU firmware comes from the\n"
+"ordinary firmware package rather than from the driver."
+msgstr ""
 
 msgid ""
 " to bookmark it. To keep individual files handy,\n"
@@ -4223,6 +5185,15 @@ msgid " to continue without that suite."
 msgstr " সেই স্যুট ছাড়াই চালিয়ে যেতে।"
 
 msgid ""
+" to create a Standard account or an\n"
+"Administrator. Select another user to reset their password, edit their "
+"display\n"
+"name, change their role or remove their account. Settings asks for "
+"administrator\n"
+"approval when you save protected changes."
+msgstr ""
+
+msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
 "("
 msgstr ""
@@ -4234,6 +5205,11 @@ msgstr " একটি ভলিউম আলাদা করা অথবা "
 
 msgid " to edit or select."
 msgstr " সম্পাদনা করা বা নির্বাচন করা।"
+
+msgid ""
+" to edit your full name or review your account type.\n"
+"Choose "
+msgstr ""
 
 msgid " to enter a path or URI and "
 msgstr " একটি পাথ বা URI প্রবেশ করানো এবং "
@@ -4291,6 +5267,9 @@ msgid ""
 msgstr ""
 " এটি ইনস্টল করতে। অসমর্থিত NVIDIA কার্ডযুক্ত সিস্টেমগুলো স্টক গ্রাফিক্স স্ট্যাক ব্যবহার "
 "করে। পৃষ্ঠাটি শনাক্তকৃত কার্ড এবং সেগুলোর সমর্থন অবস্থা তালিকাভুক্ত করে।"
+
+msgid " to jump to it."
+msgstr ""
 
 msgid ""
 " to keep the desktop available for five minutes. The same\n"
@@ -4381,6 +5360,13 @@ msgid " to pair a device or receive files."
 msgstr " একটি ডিভাইস জোড়া লাগানো বা ফাইল গ্রহণ করার জন্য।"
 
 msgid ""
+" to preview a wallpaper or select a local\n"
+"PNG, JPEG or WebP picture. When you save with administrator approval, "
+"Settings\n"
+"stores a public copy for local and Moonlight sign-in. Choose "
+msgstr ""
+
+msgid ""
 " to preview Dark and Light with your wallpaper or a solid colour.\n"
 "The managed GTK theme, Pila decorations, and taskbar follow the selected "
 "colour scheme.\n"
@@ -4447,6 +5433,11 @@ msgstr ""
 "এবং চালান "
 
 msgid ""
+" to root does not\n"
+"work and a forgotten password cannot lock you out of administration. Instead:"
+msgstr ""
+
+msgid ""
 " to search\n"
 "the index. Press "
 msgstr ""
@@ -4465,6 +5456,22 @@ msgstr " বর্তমান টেবিল অনুসন্ধান ক�
 
 msgid " to see the installed extensions. See\n"
 msgstr " ইনস্টল করা এক্সটেনশনগুলি দেখতে। দেখুন\n"
+
+msgid ""
+" to see versions a release no longer offers. A quoted phrase searches\n"
+"for that exact wording; the package name itself is matched exactly. Every "
+"filter and\n"
+"search is kept in the address, so a catalog page can be bookmarked or pasted "
+"to\n"
+"someone else and shows them the same list. A package page gives the download "
+"size and\n"
+"the installed size, the build date, licence and maintainer, its "
+"dependencies, what it\n"
+"provides, and every version indexed so far."
+msgstr ""
+
+msgid " to see what it would change without changing it:"
+msgstr ""
 
 msgid ""
 " to see where\n"
@@ -4523,6 +5530,10 @@ msgstr " ডেস্কটপ সেশনের নাম পরিবর্�
 msgid " to take a screenshot or start a recording."
 msgstr " স্ক্রিনশট নিতে অথবা রেকর্ডিং শুরু করতে।"
 
+#, fuzzy
+msgid " to the features list in\n"
+msgstr " এবং ফলাফলটি খুঁজে পান\n"
+
 msgid ""
 " to the path above before upgrading the kernel, or the\n"
 "board will not boot after it."
@@ -4551,6 +5562,12 @@ msgstr ""
 "শেল পপ- আপ- এর জন্য ব্যক্তিগত সুইচগুলির মাধ্যমে পরিবর্তন পর্যবেক্ষণ করা যাবে ।"
 
 msgid ""
+" to use a\n"
+"different account. The network button shows wired status and lets you scan,\n"
+"join or disconnect Wi-Fi. Moonlight has no network or power controls."
+msgstr ""
+
+msgid ""
 " to view the system's repositories and Flatpak\n"
 "remotes or add a source. The store puts its own APK entries in\n"
 msgstr ""
@@ -4560,17 +5577,45 @@ msgstr ""
 msgid " turns the stack on."
 msgstr " স্ট্যাকটি চালু করে।"
 
+msgid " turns them on for the next boot. See\n"
+msgstr ""
+
+msgid " twin."
+msgstr ""
+
 msgid " UFLinux boots with them "
 msgstr " UFLinux সেগুলো দিয়ে বুট করে "
 
 msgid " UFLinux sets up."
 msgstr " UFLinux যেভাবে সাজায়।"
 
+msgid ""
+" until you turn it on\n"
+"in Settings. Clients pair with a PIN you read out to them.\n"
+"See "
+msgstr ""
+
+msgid ""
+" until you type that\n"
+"passphrase, and it locks again on unmount or restart. Nothing reads the "
+"contents\n"
+"without the passphrase, which is what makes a lost stick survivable. Keep a\n"
+"copy of the data elsewhere: a forgotten passphrase has no recovery path."
+msgstr ""
+
+msgid " URIs:"
+msgstr ""
+
 msgid " use "
 msgstr " ব্যবহার করে "
 
 msgid " user, and no live session."
 msgstr " ব্যবহারকারী, এবং কোনো লাইভ সেশন নে"
+
+msgid ""
+" uses that driver and\n"
+"the entries inside "
+msgstr ""
 
 msgid ""
 " using\n"
@@ -4599,6 +5644,9 @@ msgstr " ভার্সন প্রিফিক্স"
 
 msgid " wallpaper. See\n"
 msgstr " ওয়ালপেপার। দেখ\n"
+
+msgid " wants\n"
+msgstr ""
 
 msgid ""
 " was selected for\n"
@@ -4663,6 +5711,9 @@ msgstr ""
 " এবং UDP-টানেল সংক্রান্ত পূর্বশর্ত ঘোষণা করে। পুনরায় জেনারেট করলে নির্ভরতাগুলো "
 "পুনরুদ্ধার হয়, তাই mkinitfs এবং\n"
 "ইনস্টলকৃত "
+
+msgid " will stay missing until it is switched on."
+msgstr ""
 
 msgid ""
 " WireGuard tunnels. Import a client configuration\n"
@@ -4811,8 +5862,17 @@ msgstr ""
 "বন্ধ হবে। বন্ধ করা হলে অনুসন্ধান, নির্বাচন এবং নিশ্চিতকরণ পুনরায় নির্ধারণ করা হবে, "
 "কিন্তু ক্যাটালগ ধ্বংস করা হবে না।"
 
+#, fuzzy
+msgid " writes an "
+msgstr " প্রিন্টার এবং\n"
+
 msgid " you are signed in automatically as "
 msgstr " স্বয়ংক্রিয়ভাবে ঢুকে পড়েন "
+
+msgid ""
+" your file, so your\n"
+"wording always wins."
+msgstr ""
 
 msgid ""
 "-compressed rather than Zstandard, because that is what this\n"
@@ -4834,6 +5894,18 @@ msgid ""
 msgstr ""
 ",\n"
 "এবং এটিকে নিম্ন অগ্রাধিকারে সক্ষম করে, যাতে zram সর্বদা প্রথমে পূর"
+
+msgid ""
+",\n"
+"because the package manager runs from memory during the upgrade."
+msgstr ""
+
+msgid ""
+",\n"
+"holding the open GPU kernel modules. Installing the kernel package does not "
+"pull it:\n"
+"the driver version is a separate decision, and it is the one\n"
+msgstr ""
 
 msgid ""
 ",\n"
@@ -4880,6 +5952,11 @@ msgstr ""
 
 msgid ""
 ", a\n"
+"couple of audio tracks in "
+msgstr ""
+
+msgid ""
+", a\n"
 "device problem can never leave a release half published."
 msgstr ""
 ", এক\n"
@@ -4914,6 +5991,9 @@ msgstr ""
 "টাইলিং কভার করে। টাস্কবার আলাদা নেটওয়ার্ক, Bluetooth, সাউন্ড এবং পাওয়ার প্যানেল "
 "প্রদান করে।"
 
+msgid ", a read and write speed measurement for that partition."
+msgstr ""
+
 msgid ", a resident GTK4 process written for UFLinux"
 msgstr ", UFLinux-এর জন্য লেখা একটি রেসিডেন্ট GTK4 প্রসেস"
 
@@ -4924,8 +6004,16 @@ msgstr ""
 ", একটি স্ট্যান্ডঅ্যালোন GRUB ইমেজ যার এমবেডেড প্রারম্ভিক কনফিগ\n"
 " একটি মার্কার ফাইল "
 
+msgid ""
+", add them to\n"
+"the line that starts with "
+msgstr ""
+
 msgid ", adds your account to the "
 msgstr ", আপনার অ্যাকাউন্টটি নিম্নলিখিতে যোগ করে "
+
+msgid ", an administrator can enable\n"
+msgstr ""
 
 msgid ""
 ", an outside click, or a repeated taskbar click dismisses it. The taskbar "
@@ -4952,9 +6040,20 @@ msgid ", and a "
 msgstr ", এবং একটি "
 
 msgid ""
+", and a machine that needs the unlock before the root\n"
+"filesystem mounts adds "
+msgstr ""
+
+msgid ""
 ", and Banana Pi\n"
 "F3 with "
 msgstr ", এবং Banana Pi F3 সহ "
+
+msgid ""
+", and check the mute\n"
+"key: the microphone mute has its own state and its own light on some "
+"keyboards.\n"
+msgstr ""
 
 msgid ""
 ", and default manual runs build x86_64. Version tags\n"
@@ -4962,6 +6061,15 @@ msgid ""
 msgstr ""
 ", এবং ডিফল্ট ম্যানুয়াল রানগুলো বিল্ড x86_64। ভার্সন ট্যাগ\n"
 " এবং "
+
+msgid ""
+", and it\n"
+"loads ahead of the NVIDIA driver. Its firmware lives under\n"
+msgstr ""
+
+#, fuzzy
+msgid ", and it defaults to\n"
+msgstr "GTK এবং GSettings ডিফল্ট"
 
 msgid ", and its packaged configuration is\n"
 msgstr ", এবং এর প্যাকেজড কনফিগারেশন হলো\n"
@@ -4989,6 +6097,14 @@ msgstr ", এবং টাস্কবারের পিন করা পছন
 
 msgid ", and press "
 msgstr ", এবং চাপুন "
+
+msgid ""
+", and press the key the screen offers to boot.\n"
+"Two are worth knowing: "
+msgstr ""
+
+msgid ", and put the publisher's key in "
+msgstr ""
 
 msgid ", and regenerate the BOLT profiles."
 msgstr ", এবং BOLT প্রোফাইলগুলো পুনরায় তৈর"
@@ -5022,6 +6138,16 @@ msgstr ""
 
 msgid ", and the board vendor's tree for "
 msgstr ", এবং বোর্ড ভেন্ডরের ট্রি "
+
+msgid ", and the display blanks on the timers in\n"
+msgstr ""
+
+msgid ""
+", and the Flathub and FlatPark\n"
+"Flatpak remotes, and shows one page per application even when several "
+"sources\n"
+"offer it."
+msgstr ""
 
 msgid ""
 ", and the image also provides\n"
@@ -5065,6 +6191,11 @@ msgstr ""
 ", এবং সোর্স ও বিল্ড ইনভেন্টরিগুলো কম্প্রেশন\n"
 "পলিসি ও প্যাচ চেকসাম রেক"
 
+msgid ""
+", and they are what a script or a keyboard shortcut\n"
+"uses."
+msgstr ""
+
 msgid ", and used a "
 msgstr ", এবং একটি ব্যবহার করেছিল "
 
@@ -5090,12 +6221,13 @@ msgstr ""
 ", কারণ\n"
 "বিল্ড তৈরি করে "
 
+#, fuzzy
 msgid ""
 ", because the package is not in\n"
 "the pinned release's main and community repositories and Alpine's 49 scheme "
 "subpackages would be\n"
-"wasted space. GTK and GSettings pick the theme up from packaged drop-ins, "
-"ReGreet from its\n"
+"wasted space. GTK and GSettings pick the theme up from packaged drop-ins. "
+"Pila uses the "
 msgstr ""
 ", কারণ প্যাকেজটি পিন করা রিলিজের মেইন ও কমিউনিটি রিপোজিটরিতে নেই এবং Alpine-"
 "এর 49 স্কিম সাবপ্যাকেজগুলো অপচয়িত স্থান হবে। GTK ও GSettings থিমটি প্যাকেজড ড্রপ-"
@@ -5146,6 +6278,12 @@ msgstr ""
 msgid ", choose "
 msgstr ", নির্বাচন করুন "
 
+#, fuzzy
+msgid ""
+", choose a\n"
+"format and save. See "
+msgstr ", ছবির ফরম্যাট নির্বাচন করুন এবং "
+
 msgid ", choose the image format and "
 msgstr ", ছবির ফরম্যাট নির্বাচন করুন এবং "
 
@@ -5181,6 +6319,9 @@ msgstr ""
 "এবং এটি\n"
 "ক্লিপবোর্ডে কপি করতে পারে।"
 
+msgid ", each holding an Alpine "
+msgstr ""
+
 msgid ", each with a "
 msgstr ", প্রতিটির একটি "
 
@@ -5194,6 +6335,10 @@ msgstr ""
 ", আটটি কোডজেন ইউনিট, প্যানিকে অ্যাবর্ট, এবং ডাইনামিকলি লিঙ্কড আলপাইন লাইব্রেরি।\n"
 "সেটিংস, ইনস্টলার এবং প্রথম-বুট সেটআপ ফ্যাট LTO সক্ষম করে। ইনস্টলার\n"
 "কে স্বাধীনভাবে নির্মাণ করুন "
+
+#, fuzzy
+msgid ", enable "
+msgstr ", যার পিএএম-সক্ষম "
 
 msgid ""
 ", fat LTO,\n"
@@ -5215,6 +6360,9 @@ msgstr ", অ্যালপিন প্যাকেজের জন্য ।"
 msgid ", for Flatpak apps."
 msgstr ", ফ্ল্যাটপ্যাক অ্যাপলিকেশনের জন্য ।"
 
+msgid ", for growing or shrinking a partition into free space."
+msgstr ""
+
 msgid ", from the separate "
 msgstr ", আলাদা "
 
@@ -5223,6 +6371,9 @@ msgstr ", স্বাক্ষরিত UFLinux রিপোজিটরি থ
 
 msgid ", GTK4 and libadwaita"
 msgstr ", GTK4 এবং libadwaita"
+
+msgid ", in your own folder."
+msgstr ""
 
 msgid ""
 ", launched on demand. Screenshots are saved as WebP\n"
@@ -5249,6 +6400,10 @@ msgid ""
 msgstr ""
 ", আপনার অ্যাকাউন্টে ঢুকুন, আর সেখান থেকে সিস্টেম পরীক্ষা করুন। যে যন্ত্রে চলমান লোকাল "
 "স্ক্রিন নেই, সেখানে "
+
+#, fuzzy
+msgid ", look at "
+msgstr " রুট এ-তে "
 
 msgid ""
 ", matching the repository\n"
@@ -5278,8 +6433,22 @@ msgstr ""
 msgid ", no NetworkManager, and no "
 msgstr ", কোনো NetworkManager নেই, এবং কোনো "
 
+#, fuzzy
+msgid ", no session picker"
+msgstr "ReGreet, adw-gtk3 ডার্ক, কোনো সেশন পিকার নেই"
+
 msgid ", normally under "
 msgstr ", সাধারণত নিচে "
+
+msgid ""
+", not a new component; memory compression is\n"
+"documented in "
+msgstr ""
+
+msgid ""
+", on a logical volume of its own, so reinstalling\n"
+"the system does not have to touch them."
+msgstr ""
 
 msgid ", OpenRC service, PAM and D-Bus/polkit data"
 msgstr ", OpenRC সার্ভিস, PAM এবং D-Bus/polkit ডেটা"
@@ -5289,6 +6458,9 @@ msgstr ", অথবা\n"
 
 msgid ", or "
 msgstr ", অথবা "
+
+msgid ", or a file of your own under\n"
+msgstr ""
 
 msgid ", or another resolver alongside ConnMan."
 msgstr ", অথবা ConnMan-এর পাশাপাশি আরেকটি রিজলভার।"
@@ -5305,6 +6477,9 @@ msgstr ""
 msgid ", or open the Start menu and choose "
 msgstr ", বা স্টার্ট মেনু খুলে বেছে নিন "
 
+msgid ", or packaged software with\n"
+msgstr ""
+
 msgid ""
 ", or pair the current tab\n"
 "with the most recently used tab by pressing "
@@ -5314,6 +6489,13 @@ msgstr ""
 
 msgid ", or run "
 msgstr ", অথবা চালান "
+
+msgid ""
+", or the hub the entry came from. Download sizes are shown for packaged\n"
+"software only: the Flatpak hubs do not publish a size, so a Flatpak offer "
+"shows what\n"
+"it can."
+msgstr ""
 
 msgid ", or:"
 msgstr ", অথবা:"
@@ -5336,6 +6518,15 @@ msgstr ""
 "যেতে পারে, অথবা প্রথম ব্যবহারে এটি যে সেলফ-সাইনড সার্টিফিকেট তৈরি করে, তার বদলে "
 "আপনার নিজস্ব সার্টিফিকেট\n"
 " দেওয়া যেতে পারে।"
+
+msgid ""
+", package by package. The dependency list is treated as\n"
+"a description of advertised features: an application that offers per-process "
+"network\n"
+"usage depends on the tool that measures it, because otherwise the feature is "
+"a blank\n"
+"row rather than a program."
+msgstr ""
 
 msgid ""
 ", Pila chooses the monitor that received the keyboard activation;\n"
@@ -5385,6 +6576,10 @@ msgstr ""
 
 msgid ", runs "
 msgstr ", চলে "
+
+#, fuzzy
+msgid ", select the drive and read its "
+msgstr "এর মধ্যে একটি ড্রাইভ নির্বাচন করুন "
 
 msgid ""
 ", select your access point,\n"
@@ -5459,6 +6654,16 @@ msgstr ""
 "দুটি ফ্লেভার পাশাপাশি ইনস্টল থাকলে একটি পাথের জন্য লড়াই করে না।"
 
 msgid ""
+", so a player or\n"
+"a viewer has something to show before you have copied anything over. They "
+"are yours\n"
+"to delete."
+msgstr ""
+
+msgid ", so a program has to ask for them rather than get them by default;\n"
+msgstr ""
+
+msgid ""
 ", so from a serial console you can log in with your account, stop\n"
 "greetd if needed, and run "
 msgstr ""
@@ -5514,6 +6719,11 @@ msgstr ""
 ", তাই কোনো 3D এক্সিলারেশন নেই এবং ডেস্কটপ সফটওয়্যার রেন্ডারিং-এ চলে। সিরিয়াল "
 "কনসোল ("
 
+msgid ""
+", so you\n"
+"can start without the driver when it is the thing that broke."
+msgstr ""
+
 msgid ", so you can find a setting by name instead of hunting for it."
 msgstr ", তাই নাম দিয়ে সেটিংস খুঁজে পাওয়া যায়, ঘুরে ঘুরে খোঁজার বদলে।"
 
@@ -5534,8 +6744,30 @@ msgstr ""
 msgid ", the "
 msgstr ", দ্য "
 
+msgid ""
+", the drive's own health report: temperature, reallocated\n"
+"sectors, power-on hours and the drive's own verdict. A failing report is "
+"worth\n"
+"acting on while the machine still boots."
+msgstr ""
+
 msgid ", the IronRDP-based server that ships\n"
 msgstr ", আয়রনআরডিপি-ভিত্তিক সার্ভার যা ডেলিভার হয়\n"
+
+msgid ""
+", the module that lets a data-centre\n"
+"Tesla or Quadro card use the desktop features its firmware locks. It is "
+"inert until\n"
+"you ask for it: put "
+msgstr ""
+
+msgid ", the partitions inside a volume group. UFLinux installs\n"
+msgstr ""
+
+msgid ""
+", the release you are\n"
+"on ("
+msgstr ""
 
 msgid ""
 ", the signed APKv3 repository for UFLinux apps, system packages and kernels."
@@ -5543,8 +6775,16 @@ msgstr ""
 ", UFLinux অ্যাপলিকেশন, সিস্টেম প্যাকেজ এবং কার্নেলের জন্য স্বাক্ষরিত APKv3 "
 "রিপোজিটরি।"
 
+msgid ""
+", the System map, the module certificate and, on\n"
+"board targets, a "
+msgstr ""
+
 msgid ", the tool behind "
 msgstr ", যার পেছনে রয়েছে টুলটি "
+
+msgid ", the value of "
+msgstr ""
 
 msgid ""
 ", the VideoCore firmware, and the device-tree overlays, all\n"
@@ -5585,6 +6825,9 @@ msgstr ""
 "uid 1000-এর মালিকানাধীন ও mode 640 দিয়ে রেখে যায়, আর যে হোস্ট ব্যবহারকারী কোনো "
 "ক্যাশ\n"
 "ডিরেক্টরি আর্কাইভ বা পুনরুদ্ধার করে, সে অন্যথায় সেগুলো পড়তে পারত না।"
+
+msgid ", together with the package cache."
+msgstr ""
 
 msgid ""
 ", trained on\n"
@@ -5635,6 +6878,11 @@ msgid ", verify the new key and install Zstandard-enabled apk-tools using the "
 msgstr ", নতুন কী পরীক্ষা করুন এবং Zstandard-সক্রিয় apk-টুলস ব্যবহার করে ইনস্টল করুন "
 
 msgid ""
+", where a program has a part that needs different privileges or a\n"
+"different set of libraries than its window does."
+msgstr ""
+
+msgid ""
 ", which\n"
 "does need root. "
 msgstr ""
@@ -5648,11 +6896,39 @@ msgstr ""
 ", যা\n"
 "সাধারণ "
 
+#, fuzzy
+msgid ""
+", which carries the\n"
+"boot files, and "
+msgstr ", যা রিয়েল চালায় "
+
+msgid ""
+", which carries the module tree. The\n"
+"kernel package depends on the modules package at exactly its own release, so "
+"install\n"
+"the two together and the dependency keeps them together afterwards. The boot "
+"files\n"
+"are named after the flavour — "
+msgstr ""
+
 msgid ", which invokes "
 msgstr ", যা আহ্বান করে "
 
+msgid ""
+", which is why\n"
+"Store asks for your password the first time. To install without any "
+"authentication,\n"
+"change "
+msgstr ""
+
+msgid ", which is why the first Flatpak install asks for your password.\n"
+msgstr ""
+
 msgid ", which needs the "
 msgstr ", যার প্রয়োজন "
+
+msgid ", which only recommends the programs above."
+msgstr ""
 
 msgid ""
 ", which only ships in the Arrow\n"
@@ -5708,6 +6984,15 @@ msgstr ""
 ", যা পৃষ্ঠাটি বলেছে যাতে অনুপস্থিত স্ক্যানারকে ব্যর্থতা হিসেবে পড়া না হয়। পৃথক\n"
 
 msgid ""
+", which write a saved copy of a\n"
+"whole drive to a device, or save a device to a file."
+msgstr ""
+
+#, fuzzy
+msgid ", whichever scope you choose."
+msgstr " লাইভ ডেস্কটপে অথবা নির্বাচন করুন "
+
+msgid ""
 ", whose firmware reads an uncompressed or gzip\n"
 "initramfs. See "
 msgstr ""
@@ -5733,6 +7018,15 @@ msgstr ", যার সমর্থন যার চেয়ে আগে শ�
 msgid ", with\n"
 msgstr ", সহ\n"
 
+#, fuzzy
+msgid ", with "
+msgstr " সহ "
+
+msgid ""
+", with a choice of file system and an\n"
+"optional name. Formatting erases what is on it, so check the drive first."
+msgstr ""
+
 msgid ", with its modules in "
 msgstr ", এর মডিউলসসহ "
 
@@ -5746,8 +7040,15 @@ msgstr ""
 msgid ", writing below\n"
 msgstr ", নিচে লিখে\n"
 
+msgid "; a source that is switched off in "
+msgstr ""
+
 msgid "; each has its own "
 msgstr "; প্রত্যেকেরই নিজস্ব "
+
+#, fuzzy
+msgid "; for the network,\n"
+msgstr "নেটওয়ার্ক স্ক্যান করুন"
 
 msgid ""
 "; hardware encoding requires a supported GPU and driver. The desktop "
@@ -5771,6 +7072,11 @@ msgid ""
 msgstr ""
 "; সার্ভিস\n"
 "নির্ভরতাগুলো এখনও ক্রম নির্ধারণ করে। সেট "
+
+msgid ""
+"; the layout you choose there is the one the greeter\n"
+"uses."
+msgstr ""
 
 msgid ""
 "; the packaged schema override is what keeps the theme, icons, cursor and\n"
@@ -5834,6 +7140,10 @@ msgstr ""
 "শুধুমাত্র কার্নেলকে দূষিত করে। এটি কঠোরতার বিনিময়ে নিজে\n"
 "ই একটি ড্রাইভার তৈরি করার সক্ষমতার জন্য ইচ্ছাকৃতভাবে করা একটি আপস।"
 
+#, fuzzy
+msgid ": a system whose "
+msgstr "ইনস্টল করা সিস্টেম সেট করে "
+
 msgid ""
 ": Alpine annotations can contain non-SPDX strings or omit\n"
 "boolean operators, and the inventory does not guess how to reinterpret them."
@@ -5868,12 +7178,27 @@ msgstr ""
 "ছাড়াই একটি রয় জিপিটি ইমেজ লেখে। সংযুক্ত ডিস্কটি পুনরায় পড়া হয় এবং কম্প্রেশনের আগে "
 "জ্যামিতি, আইডেন্টিফায়ার, বুট ফাইল ও initramfs কম্প্রেশনের জন্য যাচাই করা হয়।"
 
+msgid ": log out to end it. See "
+msgstr ""
+
+msgid ""
+": most recipes build with Clang and link-time optimisation,\n"
+"and the busiest ones use profile-guided optimisation on the native "
+"architectures,\n"
+"where the training run can be measured rather than emulated."
+msgstr ""
+
 msgid ""
 ": Papirus and\n"
 "GNOME's "
 msgstr ""
 ": প্যাপিরাস এবং\n"
 "GNOME-এর "
+
+msgid ""
+": reallocated or\n"
+"pending sectors and a failing verdict mean the drive, not the software.\n"
+msgstr ""
 
 msgid ""
 ": screenshot format and\n"
@@ -5906,6 +7231,13 @@ msgstr ""
 ": প্যাকেজ\n"
 " পিন করা রিলিজের মেইন এবং কমিউনিটি রিপোজিটরিতে নেই, এবং Alpine-এর 49 স্কিম\n"
 " সাবপ্যাকেজগুলো অপচয় হওয়া জায়গা "
+
+msgid ""
+": the upstream source, pinned to one commit or release, with its\n"
+"checksum. A pin is a commit, not a branch, so a rebuild months later "
+"produces the\n"
+"same binary."
+msgstr ""
 
 msgid ""
 ": those APKs are built, signed and published so device disk images can\n"
@@ -6108,6 +7440,12 @@ msgstr ""
 "দুটি ফ্রি-স্পেস সংখ্যা "
 
 msgid ""
+".\n"
+"Those applications land in your own folder and only you can see or update "
+"them."
+msgstr ""
+
+msgid ""
 ". A\n"
 "live image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The "
 "PowerPC\n"
@@ -6119,11 +7457,45 @@ msgstr ""
 "কম্প্রেসড সোয়াপ সক্ষম করে। দেখুন\n"
 
 msgid ""
+". A drive that appears there but will not mount\n"
+"usually has a file system the machine does not know."
+msgstr ""
+
+msgid ""
+". A package that cannot\n"
+"build on an emulated architecture says so here rather than failing the "
+"release."
+msgstr ""
+
+msgid ""
 ". A regular installation creates the account during\n"
 "installation and goes straight to sign-in on the next boot."
 msgstr ""
 "একটি নিয়মিত ইনস্টলেশন \n"
 " ইনস্টলেশনের সময় অ্যাকাউন্ট তৈরি করে এবং পরবর্তী বুটে স"
+
+msgid ""
+". A remote session is not locked by that key, because ending\n"
+"the session is the way to leave it. See\n"
+msgstr ""
+
+msgid ""
+". A software path means the driver was not usable; the graphics driver is "
+"then the thing to look at."
+msgstr ""
+
+msgid ""
+". A UFLinux desktop is\n"
+"configured to open that with UFLinux Software, so the link opens the "
+"application's own\n"
+"page in the Store on your machine, and the install runs there with your "
+"source and\n"
+"scope choices. It is a handoff rather than a download: on a machine without "
+"the\n"
+"Store, or an operating system that is not UFLinux, the link has nothing to "
+"hand the\n"
+"application to and nothing happens."
+msgstr ""
 
 msgid ""
 ". Adding a board is a\n"
@@ -6249,6 +7621,11 @@ msgstr ""
 "অ্যানসাইনড\n"
 "APK নিয়ন্ত্রণ ও ডেটা পেলোডকে অন্তর্ভুক্ত করে, বাইট-সমান সম্পূর্ণ ISO বা সাইনিং "
 "স্ট্রিমকে নয়।"
+
+msgid ""
+". If that works, the driver is the place to\n"
+"look; "
+msgstr ""
 
 msgid ""
 ". Images also ship an SPDX inventory of what is\n"
@@ -6380,8 +7757,18 @@ msgstr ""
 "টেস্ট চারটি আর্কিটেকচারে 8 GiB RAM ব্যবহার করে। PowerPC ইমেজের ডিফল্ট আইকন সেট "
 "Adwaita।"
 
+msgid ""
+". Local and Moonlight sign-in then\n"
+"ask for a username and password. "
+msgstr ""
+
 msgid ". Mount the boot filesystem at "
 msgstr ". বুট ফাইলসিস্টেম মাউন্ট করুন "
+
+msgid ""
+". Move that folder\n"
+"away and log in again for a fresh session;\n"
+msgstr ""
 
 msgid ""
 ". No\n"
@@ -6414,6 +7801,10 @@ msgstr ""
 msgid ". Old repository addresses have no redirects."
 msgstr "পুরোনো রিপোজিটরি ঠিকানাগুলোর কোনো রিডাইরেক্ট নেই।"
 
+#, fuzzy
+msgid ". Old repository addresses have no redirects.\n"
+msgstr "পুরোনো রিপোজিটরি ঠিকানাগুলোর কোনো রিডাইরেক্ট নেই।"
+
 msgid ". On a serial console, use\n"
 msgstr ". একটি সিরিয়াল কনসোলে, ব্যবহার করুন\n"
 
@@ -6426,6 +7817,10 @@ msgstr ""
 
 msgid ". On device images, create your account on first boot."
 msgstr ". ডিভাইস ইমেজে, প্রথম বুটে আপনার অ্যাকাউন্ট তৈরি করুন।"
+
+#, fuzzy
+msgid ". On the "
+msgstr " এর উপর "
 
 msgid ". On the desktop, pick "
 msgstr ". ডেস্কটপে, নির্বাচন করুন "
@@ -6474,6 +7869,11 @@ msgstr ""
 "নির্বাচন করুন।"
 
 msgid ""
+". Reallocated or pending sectors mean the drive is\n"
+"failing, not the software."
+msgstr ""
+
+msgid ""
 ". Record immutable commits and actual archive hashes — avoid\n"
 "moving branches and tags as build inputs."
 msgstr ""
@@ -6509,6 +7909,10 @@ msgid ""
 msgstr ""
 ". শার্ড ওয়ার্ক এবং ক্যাশ ডিরেক্টরিগুলো \n"
 " সমকালীন বিল্ডের জন্য আলাদা থাকতে হবে। শার্ডগুলো কেবল "
+
+#, fuzzy
+msgid ". Signing in runs "
+msgstr "লগ ইন"
 
 msgid ""
 ". Some actions in\n"
@@ -6582,8 +7986,18 @@ msgstr ""
 msgid ". The configuration is generated by\n"
 msgstr ". কনফিগারেশনটি তৈরি হয়\n"
 
+msgid ""
+". The desktop itself is not part of the application set: the\n"
+"session needs "
+msgstr ""
+
 msgid ". The everyday commands:"
 msgstr "। প্রতিদিনের কমান্ড:"
+
+msgid ""
+". The first list has to be assembled from the enabled sources before it can "
+"be searched."
+msgstr ""
 
 msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, "
@@ -6592,6 +8006,12 @@ msgid ""
 msgstr ""
 "ফরম্যাটাররা ফাইলসিস্টেম UUID-কেও রুট পার্টিশন জিইউআইডি-তে সেট করে, এবং\n"
 "অ্যালপাইনের initramfs র "
+
+#, fuzzy
+msgid ". The four panels are "
+msgstr ""
+".\n"
+"ডিফল্টগুলো হলো "
 
 msgid ""
 ". The full matrix\n"
@@ -6777,11 +8197,25 @@ msgid ". This one switch does four things:"
 msgstr "। এই একটি সুইচ চারটি কাজ করে:"
 
 msgid ""
+". This page\n"
+"is the reference for where those packages come from and how the machine "
+"trusts\n"
+"them. For the everyday tasks, see\n"
+msgstr ""
+
+msgid ""
 ". UFlinux is already installed.\n"
 "You can complete setup without internet access."
 msgstr ""
 ". UFlinux ইতিমধ্যে ইনস্টল করা আছে।\n"
 "ইন্টারনেট অ্যাক্সেস ছাড়াই আপনি"
+
+msgid ""
+". UFLinux supplies the translations\n"
+"for its own tools and for the launchers whose upstream ships none, so the "
+"menu\n"
+"reads in one language rather than a mixture."
+msgstr ""
 
 msgid ""
 ". Uncommenting a value\n"
@@ -6793,6 +8227,17 @@ msgstr ""
 
 msgid ". Use "
 msgstr ". ব্যবহার করুন "
+
+#, fuzzy
+msgid ""
+". What the\n"
+"entries are for is in "
+msgstr "initramfs কী বহন করে"
+
+msgid ""
+". Wi-Fi and networking behave the same way from the\n"
+"network panel."
+msgstr ""
 
 msgid ". You can also install from a fresh image."
 msgstr ". আপনি একটি নতুন চিত্র থেকে ইনস্টল করতে পারেন।"
@@ -6814,6 +8259,10 @@ msgid ""
 msgstr ""
 "এখানে \"সমর্থিত\"-এর অর্থ হলো টার্গেটটি নিয়মিত বিল্ডের অংশ এবং রিলিজ ম্যাট্রিক্সে \n"
 "পরীক্ষামূলক "
+
+#, fuzzy
+msgid "(standard kernel)"
+msgstr "Zstandard লেভেল 12"
 
 msgid ""
 ")\n"
@@ -6850,6 +8299,11 @@ msgstr ""
 
 msgid ") and type "
 msgstr ") আর লিখুন "
+
+msgid ""
+") and type your own\n"
+"password. Your account was added to the "
+msgstr ""
 
 msgid ") had "
 msgstr ") ছিল "
@@ -6895,6 +8349,10 @@ msgstr ""
 "শিপকৃত\n"
 "মডিউলগুলো কার্নেলকে দূষিত না করে একটি বাস্তব সাইনার বহন করে। মিলমাত্রা সনদটি\n"
 "প্রতিটি কার্নেল প্যাকেজে এসে "
+
+#, fuzzy
+msgid "), and a "
+msgstr ", এবং একটি "
 
 msgid ""
 "), and caps the writeback backlog\n"
@@ -7097,6 +8555,24 @@ msgstr "৯৪২.০০ মিব"
 msgid "945.00 MiB"
 msgstr "৯৪৫.০০ মিব"
 
+msgid "a"
+msgstr ""
+
+msgid "A "
+msgstr ""
+
+#, fuzzy
+msgid "A built package is published to the "
+msgstr ""
+"\n"
+"প্যাকেজ এবং ...-এ সক্রিয় করা হয়েছে "
+
+msgid "A change to a display undid itself."
+msgstr ""
+
+msgid "A checklist for proposing one"
+msgstr ""
+
 msgid ""
 "a claim that overstates what upstream actually claims — the project is "
 "careful about hedging,\n"
@@ -7106,6 +8582,10 @@ msgstr ""
 "এমন একটি দাবি যা আপস্ট্রিম আসলে কী দাবি করে তাকে অতিরঞ্জিত করে — প্রকল্পটি হেজিং "
 "নিয়ে সতর্ক\n"
 ", এবং এমন একটি পৃষ্ঠা যেখানে \"supported\" লেখা আছ;"
+
+#, fuzzy
+msgid "A command line in the desktop; "
+msgstr "ডেস্কটপ রেকর্ড করুন"
 
 msgid ""
 "A controlled ConnMan D-Bus fixture for credentials, cancellation, network "
@@ -7128,8 +8608,40 @@ msgstr ""
 "linux, নেটওয়ার্ক\n"
 " অ্যাক্সেস, রুট প্রিভিলেজ, এবং অন্তত ১০ GiB ফ্রি — যদি আপনি এক"
 
+msgid "A drive can say more than one thing about itself:"
+msgstr ""
+
 msgid "A few UFLinux commands are handy on their own:"
 msgstr "কয়েকটি UFLinux কমান্ড নিজেই কাজের:"
+
+#, fuzzy
+msgid "A file in "
+msgstr " ফাইল:"
+
+msgid ""
+"A Flatpak can be installed for everyone on the machine or for you alone. "
+"The\n"
+"choice is "
+msgstr ""
+
+msgid ""
+"A Flatpak from a catalogue that is not the project's own repository is not "
+"built\n"
+"or signed by UFLinux. Store says which catalogue an entry came from."
+msgstr ""
+
+msgid ""
+"A Flatpak is larger, because it brings its own runtimes, and updates on its "
+"own\n"
+"schedule. It is often the only way to get an application that no repository\n"
+"packages."
+msgstr ""
+
+msgid "A FlatPark entry has no description or screenshots."
+msgstr ""
+
+msgid "A flavour is published as two packages: "
+msgstr ""
 
 msgid ""
 "A freshly installed or updated machine normally shows the login screen on "
@@ -7142,6 +8654,16 @@ msgstr ""
 "হার্ডওয়্যার বা ড্রাইভার বদলে ফেলে স্ক্রিন ফাঁকা থাকলে বা মৌলিক স্ক্রিনে ফিরে গেলে, "
 "টেক্সট কনসোলে যান "
 
+msgid "A group of notification banners above the taskbar clock"
+msgstr ""
+
+msgid "A keyboard layout that is wrong at the sign-in screen is set in\n"
+msgstr ""
+
+msgid ""
+"A line in the Store's alias file, so the application is findable by name."
+msgstr ""
+
 msgid "A lock means the suite needs a connection to download."
 msgstr "লক মানে স্যুটটির ডাউনলোডের জন্য একটি সংযোগ প্রয়োজন।"
 
@@ -7152,14 +8674,44 @@ msgstr ""
 "একটি লকফাইল পরিবর্তন\n"
 "-এর জন্য একটি নতুন ওয়ার্ক ডিরেক্টরি প্র"
 
+msgid "A maintainer bumps by hand to pin something "
+msgstr ""
+
 msgid "a missing step or wrong flag in a procedure;"
 msgstr "একটি প্রক্রিয়ায় অনুপস্থিত ধাপ বা ভুল ফ্ল্যাগ;"
+
+#, fuzzy
+msgid "A name in "
+msgstr " নামসমূহ "
+
+msgid "A network will not join."
+msgstr ""
+
+msgid "A new account starts with the usual "
+msgstr ""
 
 msgid "a new regular user with password-authenticated "
 msgstr "পাসওয়ার্ড-প্রমাণীকৃত একজন নতুন সাধারণ ব্যবহারকারী "
 
 msgid "A notification fades away on its own, but it is not gone. Open the "
 msgstr "একটি বিজ্ঞপ্তি নিজেই মিলিয়ে যায়, কিন্তু যায়নি। খুলুন "
+
+msgid ""
+"A package that installs a binary is not yet an application a person can "
+"find. Four\n"
+"files decide what a user sees:"
+msgstr ""
+
+msgid ""
+"A publication is checked before it goes out: the core packages must be "
+"present for\n"
+"every architecture, the applications UFLinux ships must all be there, the "
+"NVIDIA\n"
+"package must exist on "
+msgstr ""
+
+msgid "A remote session is not locked by "
+msgstr ""
 
 msgid ""
 "A repository that is down, unplugged or behind a captive portal is a fact "
@@ -7207,8 +8759,44 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "একটি ছোট সিস্টেম। আপনার ধারণার জন্য জায়গা।"
 
+msgid "A smaller catalogue maintained by the Flatpak community itself."
+msgstr ""
+
+msgid "A submenu with the entries below. Press "
+msgstr ""
+
+msgid ""
+"A UFLinux desktop arrives with a small set of applications that covers "
+"everyday\n"
+"work, plus the UFLinux tools that run the desktop itself. They are installed "
+"as\n"
+"separate packages, so removing one never pulls the desktop away and adding\n"
+"another never replaces what is already there."
+msgstr ""
+
+msgid ""
+"A UFLinux terminal has the ordinary Alpine and POSIX tools in it, plus one "
+"group\n"
+"of programs that carry the "
+msgstr ""
+
+msgid "A USB stick, memory card or phone shows up in the sidebar of "
+msgstr ""
+
+msgid ""
+"A useful report says: what you expected, what happened instead, the output "
+"of\n"
+msgstr ""
+
 msgid "A Wayland desktop"
 msgstr "একটি Wayland ডেস্কটপ"
+
+msgid "A window is placed badly and stays that way."
+msgstr ""
+
+#, fuzzy
+msgid "A year, unchanged."
+msgstr " সেটিংস অপরিবর্তিত।"
 
 msgid "aarch64"
 msgstr "aarch64"
@@ -7250,6 +8838,12 @@ msgstr ""
 "যে কাজগুলো আপনার যন্ত্র করতে পারে না, যেমন অসহায় হার্ডওয়্যারে সাসপেন্ড, ক্লিকের পর "
 "ব্যর্থ হওয়ার বদলে ধূসর দেখায়। শারীরিক পাওয়ার বোতামের আচরণ আলাদা সেটিংস "
 
+msgid "Add a line to "
+msgstr ""
+
+msgid "Add a mail account to start reading and writing your email."
+msgstr ""
+
 msgid ""
 "Add any of these to the kernel command line to disable the splash and keep "
 "normal boot\n"
@@ -7273,11 +8867,23 @@ msgstr ""
 "-এ Moonlight দ্বারা প্রদর্শিত PIN লিখুন। Moonlight Qt command\n"
 " line-এর জন্য, নির্বাচন করুন "
 
+#, fuzzy
+msgid "Add User"
+msgstr "যোগ করুন "
+
 msgid "Add-ons and themes"
 msgstr "অ্যাড-অন এবং থিম"
 
 msgid "Adding a printer"
 msgstr "প্রিন্টার যোগ করা"
+
+#, fuzzy
+msgid "Adding an application"
+msgstr " অ্যাপ,"
+
+#, fuzzy
+msgid "Adding another source"
+msgstr "একটি পিন করা সোর্স আপডেট করা"
 
 msgid "Additional requirements"
 msgstr "অতিরিক্ত প্রয়োজনীয়তা"
@@ -7292,8 +8898,16 @@ msgstr "শব্দ ও পাওয়ার সমন্বয় করু�
 msgid "Administration goes through a named user with "
 msgstr "প্রশাসন একটি নামকরণকৃত ব্যবহারকারীর মাধ্যমে সম্পন্ন হয় যার সাথে "
 
+#, fuzzy
+msgid "Administrator password."
+msgstr " পাসওয়ার্ড ছাড়া।"
+
 msgid "Adopting a fork"
 msgstr "একটি ফোর্ক গ্রহণ করা"
+
+#, fuzzy
+msgid "Advanced options"
+msgstr "আরও বিকল্প"
 
 msgid "Adwaita"
 msgstr "Adwaita"
@@ -7352,6 +8966,9 @@ msgstr "উভয় ফাইলসিস্টেম মাউন্ট কর
 msgid "After upgrading, review "
 msgstr "আপগ্রেড করার পর, পর্যালোচনা করুন "
 
+msgid "Algorithm"
+msgstr ""
+
 msgid "All"
 msgstr "সব"
 
@@ -7363,6 +8980,12 @@ msgstr "সব অ্যাপ"
 
 msgid "All desktops"
 msgstr "সব ডেস্কটপ"
+
+msgid "All users"
+msgstr ""
+
+msgid "All users or only you"
+msgstr ""
 
 msgid "Alpine"
 msgstr "Alpine"
@@ -7411,6 +9034,39 @@ msgstr "Alt+Up"
 msgid "Amberol"
 msgstr "Amberol"
 
+msgid "An application appears twice in the Start menu."
+msgstr ""
+
+msgid "An application is not in the list at all."
+msgstr ""
+
+msgid "An application reaches a UFLinux desktop by one of two routes. It is "
+msgstr ""
+
+msgid ""
+"An application that no repository packages can still be installed, because "
+"Flathub and\n"
+"FlatPark are configured on every desktop. That route costs the vendor one "
+"upload and\n"
+"no recipe, and the application arrives with its own libraries, which is also "
+"its\n"
+"drawback: it is larger, it updates on its own schedule, and it is not built "
+"or signed\n"
+"by the project. Where an application matters to the desktop itself — the "
+"file manager,\n"
+"the Store, the browser — it is packaged. Where it is a game or a vendor's "
+"own tool,\n"
+"Flatpak is usually the better deal for everyone.\n"
+msgstr ""
+
+msgid ""
+"An application's own settings and cache always go to your home folder, "
+"under\n"
+msgstr ""
+
+msgid "An AppStream "
+msgstr ""
+
 msgid ""
 "An architecture name does not guarantee an ISO can boot every board using "
 "that CPU.\n"
@@ -7454,6 +9110,9 @@ msgstr ""
 msgid "An installation from an earlier release has an "
 msgstr "একটি আগের রিলিজ থেকে ইনস্টলেশনের একটি "
 
+msgid "an installed Flatpak application's own settings and data"
+msgstr ""
+
 msgid ""
 "An installed machine lists no boot menu. It goes from the firmware straight "
 "to the startup\n"
@@ -7479,6 +9138,14 @@ msgstr "একটি ইনস্টল করা সিস্টেম বি�
 msgid "An unpacked package gets no triggers and "
 msgstr "একটি আনপ্যাক করা প্যাকেজ কোনো ট্রিগার পায় না এবং "
 
+msgid ""
+"An update never silently replaces a file you edited. It writes the packaged\n"
+"version beside it with an "
+msgstr ""
+
+msgid "An update stopped halfway."
+msgstr ""
+
 msgid "and every installed musl split package in one transaction"
 msgstr "এবং একটি ট্রানজ্"
 
@@ -7502,6 +9169,12 @@ msgstr ""
 "সিস্টেমটি যার উপর তৈরি হয়েছে সেই রিপোজিটরির আগে চলে যায় না।"
 
 msgid ""
+"Anything you had to patch is a patch with a comment, and a link to the "
+"upstream\n"
+"issue where it was sent."
+msgstr ""
+
+msgid ""
 "Anything you install can notify you. Out of the box you will most often see "
 "them from\n"
 msgstr ""
@@ -7517,8 +9190,25 @@ msgstr "চেহারা ও থিম"
 msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
 msgstr "ডার্ক নির্বাচিত অবস্থায় এবং ডার্ক আইভি ওয়ালপেপারসহ চেহারা সেটিংস"
 
+#, fuzzy
+msgid "Application"
+msgstr "অ্যাপলিকেশন"
+
+msgid ""
+"Application names, descriptions and search keywords are translated for the "
+"whole\n"
+"preinstalled set and shown in the display language you chose in\n"
+msgstr ""
+
+#, fuzzy
+msgid "applications"
+msgstr "অ্যাপলিকেশন"
+
 msgid "Applications"
 msgstr "অ্যাপলিকেশন"
+
+msgid "Applications and their data live under "
+msgstr ""
 
 msgid "Apply"
 msgstr "প্রয়োগ করুন"
@@ -7532,6 +9222,9 @@ msgstr "এমন একটি কনফিগারেশন প্রয়ো
 
 msgid "Apps"
 msgstr "অ্যাপসমূহ"
+
+msgid "Apps post notifications as banners in the corner of the screen."
+msgstr ""
 
 msgid "Architecture"
 msgstr "আর্কিটেকচার"
@@ -7548,8 +9241,15 @@ msgstr ""
 msgid "Architectures and boot"
 msgstr "আর্কিটেকচার এবং বুট"
 
+#, fuzzy
+msgid "Archive Manager"
+msgstr "ফাইল ম্যানেজার"
+
 msgid "Area"
 msgstr "এলাকা"
+
+msgid "Arithmetic, units and programming modes"
+msgstr ""
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr "অ্যারো ড্রাগন Q6A এবং অনুরূপ"
@@ -7568,6 +9268,12 @@ msgstr "আর্টওয়ার্ক এবং লাইসেন্স"
 
 msgid "Artwork and licenses"
 msgstr "আর্টওয়ার্ক এবং লাইসেন্স"
+
+msgid "Ask for a fresh list of networks."
+msgstr ""
+
+msgid "Asking for help"
+msgstr ""
 
 msgid "Aspect"
 msgstr "অ্যাসপেক্ট"
@@ -7596,6 +9302,10 @@ msgstr "অডিও এবং উজ্জ্বলতা"
 
 msgid "Audio controls speak the PulseAudio client protocol to "
 msgstr "অডিও নিয়ন্ত্রণগুলো PulseAudio ক্লায়েন্ট প্রোটোকল বলে "
+
+#, fuzzy
+msgid "Authentication"
+msgstr "ডকুমেন্টেশন"
 
 msgid "Authorized helper, its D-Bus service and polkit rules"
 msgstr "অনুমোদিত সহায়ক, এর D-Bus সেবা এবং polkit নিয়ম"
@@ -7643,6 +9353,19 @@ msgid "BBRv3 as the default congestion control"
 msgstr "BBRv3 ডিফল্ট কনজেস্টন কন্ট্রোল হিসেবে"
 
 msgid ""
+"Because a package file is named after its checksum, a new version can never\n"
+"overwrite a file a machine already has, and a partially downloaded package "
+"cannot\n"
+"look like a complete one. Each publication is a directory of its own and "
+"the\n"
+"server switches to it atomically; the current generation and the two before "
+"it\n"
+"stay available, so a machine that is mid-download during a publication "
+"finishes\n"
+"against the copy it started from."
+msgstr ""
+
+msgid ""
 "Before release, review PSS, idle CPU, mapped-frame latency, binary and ISO "
 "size, and physical\n"
 "hardware coverage separately. The x86_64 BIOS job exercises simulated Wi-Fi "
@@ -7674,6 +9397,13 @@ msgstr "আপনি ডিস্ট্রিবিউ"
 msgid "Before your first upgrade"
 msgstr "আপনার প্রথম আপগ্রেডের আগে"
 
+msgid "below"
+msgstr ""
+
+#, fuzzy
+msgid "Benchmark"
+msgstr "বেঞ্চমার্ক চালান"
+
 msgid ""
 "Beside the Start button, application buttons come from the pinned favourites "
 "in\n"
@@ -7693,6 +9423,10 @@ msgstr "BIOS (শুধুমাত্র PC ইমেজ)"
 
 msgid "BIOS and UEFI"
 msgstr "BIOS এবং UEFI"
+
+#, fuzzy
+msgid "BitTorrent Client"
+msgstr " বিটটরেন্ট ক্লায়েন্ট"
 
 msgid "Bluetooth"
 msgstr "ব্লুটুথ"
@@ -7749,6 +9483,9 @@ msgid "Boot an ISO that matches your architecture and firmware. Prebuilt\n"
 msgstr ""
 "আপনার আর্কিটেকচার ও ফার্মওয়্যারের সাথে মিলে যায় এমন একটি ISO বুট করুন। প্রিবিল্ট\n"
 
+msgid "Boot Console only"
+msgstr ""
+
 msgid "Boot files"
 msgstr "বুট ফাইলসমূহ"
 
@@ -7784,11 +9521,33 @@ msgstr "বুট-ইমেজ সংকোচন"
 msgid "Booting"
 msgstr "বুটিং"
 
+msgid "Booting and recovery"
+msgstr ""
+
+msgid ""
+"Boots with every kernel message on screen and no animation, so you can read "
+"what happened."
+msgstr ""
+
 msgid "both "
 msgstr "উভ "
 
+msgid ""
+"Both appear in the Start menu once an image file is selected in Files, and "
+"both\n"
+"ask which drive to write to before they touch anything."
+msgstr ""
+
 msgid "Both images ship "
 msgstr "উভয় ছবিই পাঠানো হয় "
+
+msgid ""
+"Both sites are generated from the published repository rather than written "
+"by hand,\n"
+"which is why they agree with the machine: what is in the feed is on the "
+"sites, and\n"
+"what is not in the feed is not."
+msgstr ""
 
 msgid "Both XFS volumes automatically expand to share the card."
 msgstr "উভয় XFS ভলিউম কার্ডটি শেয়ার করতে স্বয়ংক্রিয়ভাবে প্রসারিত হয়।"
@@ -7851,6 +9610,9 @@ msgstr "সমস্ত আর্কিটেকচার নির্মাণ 
 msgid "Build device images"
 msgstr "ডিভাইস ইমেজ নির্মাণ করুন"
 
+msgid "Build the catalogue now"
+msgstr ""
+
 msgid "Build-signed APKs and their public key"
 msgstr "বিল্ড-সাইনড APK এবং তাদের পাবলিক কী নির্মাণ করুন"
 
@@ -7866,6 +9628,9 @@ msgstr "Pila নির্মাণ"
 msgid "Built from"
 msgstr "থেকে নির্মিত"
 
+msgid "By default a Flatpak is installed "
+msgstr ""
+
 msgid "byte"
 msgstr "বাইট"
 
@@ -7874,6 +9639,24 @@ msgstr "বাইট-ফর-বাইট পুনরুৎপাদনযোগ
 
 msgid "Byte-identical whole-ISO rebuild"
 msgstr "বাইট-অভিন্ন সম্পূর্ণ-ISO পুনর্নির্মাণ"
+
+#, fuzzy
+msgid "Calculator"
+msgstr "ক্যালকুলেটর (GNOME)"
+
+# Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Calendar"
+msgstr "আদর্শ"
+
+msgid "Camera"
+msgstr ""
+
+msgid "Can I install software the Store does not list?"
+msgstr ""
+
+msgid "Can I see the boot menu again?"
+msgstr ""
 
 msgid "Can I use my own panel configuration?"
 msgstr "আমি কি আমার নিজস্ব প্যানেল কনফিগারেশন ব্যবহার করতে পারি?"
@@ -7884,6 +9667,16 @@ msgstr "বাতিল"
 msgid "cannot be upgraded with "
 msgstr "দিয়ে আপগ্রেড "
 
+msgid "Capture folder, format and recording settings."
+msgstr ""
+
+#, fuzzy
+msgid "Capturing the screen"
+msgstr "স্ক্রিন লক করুন"
+
+msgid "Catalogue"
+msgstr ""
+
 msgid "CC BY-SA 3.0"
 msgstr "CC BY-SA 3.0"
 
@@ -7893,8 +9686,21 @@ msgstr "CC0"
 msgid "Celluloid"
 msgstr "Celluloid"
 
+msgid "Certificate Viewer"
+msgstr ""
+
+#, fuzzy
+msgid "Change Password"
+msgstr " রুট পাসওয়ার্ড:"
+
 msgid "Change repositories or roll back on the command line"
 msgstr "কমান্ড লাইন থেকে রেপো বদলান বা পেছনে ফেরান"
+
+#, fuzzy
+msgid "Change the display language, region and keyboard layout here."
+msgstr ""
+" ডিসপ্লে ভাষা,\n"
+"আঞ্চলিক ফরম্যাট বা কীবোর্ড লেআউট পরিবর্তন করতে।"
 
 msgid "Change the search control and file options in "
 msgstr "অনুসন্ধানের নিয়ন্ত্রণ এবং ফাইল সংক্রান্ত অপশন পরিবর্তন করুন "
@@ -7902,14 +9708,31 @@ msgstr "অনুসন্ধানের নিয়ন্ত্রণ এব�
 msgid "Changes are written to "
 msgstr "পরিবর্তনগুলি লেখা হয় "
 
+msgid ""
+"Changing power, network, time, users, printing, Bluetooth or the NVIDIA "
+"driver"
+msgstr ""
+
 msgid "Changing the choice"
 msgstr "পছন্দ পরিবর্তন করা"
 
 msgid "Changing the theme"
 msgstr "থিম পরিবর্তন করা"
 
+#, fuzzy
+msgid "Characters"
+msgstr "চিহ্নসমূহ (GNOME)"
+
 msgid "Check again"
 msgstr "আবার পরীক্ষা করুন"
+
+msgid ""
+"Check drive health, format a stick, open an encrypted drive and write a disk "
+"image from the UFLinux desktop."
+msgstr ""
+
+msgid "Check for updates"
+msgstr ""
 
 msgid "Check GTK and compositor window buttons against the "
 msgstr "GTK এবং compositor উইন্ডো বাটনগুলি ⟦1⟧-এর সাথে মিলিয়ে যাচাই করুন "
@@ -7976,6 +9799,9 @@ msgstr ""
 "কোন টাস্কবার নিয়ন্ত্রণ প্রদর্শন করা হবে এবং ভার্চুয়াল ডেস্কটপ পরিচালনা করা হবে তা "
 "বেছে নিন । Name"
 
+msgid "Choose your account and enter your password to sign in."
+msgstr ""
+
 msgid ""
 "Choose your language and keyboard, then install UFlinux or try the desktop."
 msgstr ""
@@ -7985,6 +9811,10 @@ msgstr ""
 msgid "Choose your time zone using the map or search for a nearby city."
 msgstr ""
 "মানচিত্র ব্যবহার করে আপনার টাইম জোন নির্বাচন করুন অথবা কাছাকাছি কোনো শহর খুঁজুন।"
+
+#, fuzzy
+msgid "Choosing where an app comes from"
+msgstr "প্রতিটি অ্যাসেট কোথা থেকে আসে"
 
 msgid "CI and publishing"
 msgstr "CI এবং পাবলিশিং"
@@ -7997,6 +9827,9 @@ msgstr ""
 
 msgid "Clamp"
 msgstr "ক্ল্যাম্প"
+
+msgid "Clean up network shares left behind by a dead connection."
+msgstr ""
 
 msgid "clear them all at once,"
 msgstr "সব একসঙ্গে মুছে ফেলা,"
@@ -8076,6 +9909,10 @@ msgstr "রঙ"
 # Matched against installed GNOME translation catalogs.
 msgid "Command"
 msgstr "কমান্ড"
+
+#, fuzzy
+msgid "Command line reference"
+msgstr "কমান্ড-লাইন ইনস্টলার"
 
 msgid "Command-line installer"
 msgstr "কমান্ড-লাইন ইনস্টলার"
@@ -8179,6 +10016,9 @@ msgstr "সার্ভারের সাথে সংযোগ স্থাপ
 msgid "Connect to Wi-Fi or Bluetooth"
 msgstr "Wi-Fi অথবা Bluetooth-এর সাথে সংযুক্ত হন"
 
+msgid "Connected, but nothing loads."
+msgstr ""
+
 msgid "ConnMan"
 msgstr "ConnMan"
 
@@ -8230,6 +10070,9 @@ msgstr ""
 msgid "ConnMan's SNTP client only"
 msgstr "শুধুমাত্র ConnMan-এর SNTP ক্লায়েন্ট"
 
+msgid "Console only"
+msgstr ""
+
 msgid "Contents"
 msgstr "বিষয়বস্তু"
 
@@ -8248,6 +10091,10 @@ msgstr "Contributing হিসেবে রিপোর্ট করলে চ�
 msgid "Control a running MPRIS-compatible player"
 msgstr "একটি চলমান MPRIS-সামঞ্জস্যপূর্ণ প্লেয়ার নিয়ন্ত্রণ করুন"
 
+#, fuzzy
+msgid "Controlling the desktop"
+msgstr "রেসিডেন্ট প্রসেস নিয"
+
 msgid "Controlling the resident process"
 msgstr "রেসিডেন্ট প্রসেস নিয"
 
@@ -8259,6 +10106,9 @@ msgstr ""
 "ফাইলগুলো গন্তব্য প্যানে কপি বা সরান। যদি ট্রান্সফারে কিছুটা সময় লাগে,\n"
 "হেডারে থাকা প্রগ্রেস ইন্ডিকেটরটি খুলে এটি স্থগিত, পুনরায় শুরু বা বাতিল করুন।"
 
+msgid "Copy symbols and emoji"
+msgstr ""
+
 msgid "Covers the ISOs"
 msgstr "ISOগুলো অন্তর্ভুক্ত করে"
 
@@ -8268,8 +10118,15 @@ msgstr "CPU শ্রেণি"
 msgid "CPU vulnerability workarounds"
 msgstr "CPU দুর্বলতার কার্যকর সমাধান"
 
+#, fuzzy
+msgid "CPU vulnerability workarounds are off by default."
+msgstr "CPU দুর্বলতার কার্যকর সমাধান"
+
 msgid "Create Desktop Shortcut"
 msgstr "ডেস্কটপ শর্টকাট তৈরি করুন"
+
+msgid "Create Disk Image"
+msgstr ""
 
 msgid "Create your account"
 msgstr "আপনার অ্যাকাউন্ট তৈরি করুন"
@@ -8379,6 +10236,14 @@ msgstr ""
 "গ্যারেট লেসেজ-র ‘ডার্ক আইভি’; ইয়াকুব স্টাইনার-র ‘এন্ডলেস শেপস অ্যান্ড দ্য সিম্বলিকস’ "
 "চিত্রসমূহ —\n"
 
+msgid ""
+"Debug\n"
+"mode"
+msgstr ""
+
+msgid "Debug mode"
+msgstr ""
+
 msgid "Decides"
 msgstr "সিদ্ধান্ত নেয়"
 
@@ -8399,6 +10264,9 @@ msgid ""
 "Default keybindings in the UFLinux desktop, and how audio and brightness "
 "keys are wired."
 msgstr "UFLinux ডেস্কটপে ডিফল্ট কীবাইন্ডিং, এবং অডিও ও উজ্জ্ব"
+
+msgid "Delete home folder"
+msgstr ""
 
 msgid ""
 "Deleting the cache directory costs one round of downloads and loses nothing "
@@ -8472,6 +10340,10 @@ msgstr "ডিভাইস চেকসাম"
 
 msgid "Device disk images ("
 msgstr "ডিভাইস ডিস্ক ইমেজ ("
+
+#, fuzzy
+msgid "Device firmware versions are listed by "
+msgstr "ডিভাইস ইমেজগুলি ⟦1⟧-এ তালিকাভুক্ত নয় "
 
 msgid "device image"
 msgstr "ডিভাইস ইমেজ"
@@ -8562,8 +10434,23 @@ msgstr ""
 msgid "Disk"
 msgstr "ডিস্ক"
 
+#, fuzzy
+msgid "Disk Image Mounter"
+msgstr "ডিস্ক লেআউট"
+
+msgid "Disk Image Writer"
+msgstr ""
+
 msgid "Disk layout"
 msgstr "ডিস্ক লেআউট"
+
+#, fuzzy
+msgid "Disks"
+msgstr "ডিস্ক"
+
+#, fuzzy
+msgid "Disks and storage"
+msgstr "ড্রাইভ এবং নেটওয়ার্ক শেয়ার"
 
 msgid "dismiss one notification with its close button,"
 msgstr "একটি বিজ্ঞপ্তি তার বন্ধ বোতাম দিয়ে সরানো,"
@@ -8573,6 +10460,9 @@ msgstr "মেনুটি বন্ধ করুন"
 
 msgid "Display language"
 msgstr "ডিসপ্লে ভাষা"
+
+msgid "Display language and regional formats."
+msgstr ""
 
 msgid "Display manager"
 msgstr "ডিসপ্লে ম্যানেজার"
@@ -8602,6 +10492,9 @@ msgstr ""
 "প্রয়োজন করে এবং টাইমআউট, কলার হারিয়ে যাওয়া অথবা আউটপুট\n"
 "হারানোর ক্ষেত্রে পূর্ববর্তী লেআউট পুনরুদ্ধার করে। চূড়ান্ত ডিসপ্লে নিষ্ক্রিয় করা প্রত্যাখ্যান "
 "করা হয়।"
+
+msgid "Display settings with the scale slider"
+msgstr ""
 
 msgid "Displays"
 msgstr "প্রদর্শন"
@@ -8636,6 +10529,10 @@ msgstr ""
 msgid "Document Scanner"
 msgstr "নথি স্ক্যানার"
 
+#, fuzzy
+msgid "Document Viewer"
+msgstr "নথি স্ক্যানার"
+
 msgid "Documentation"
 msgstr "ডকুমেন্টেশন"
 
@@ -8644,6 +10541,13 @@ msgstr "DOCUMENTATION"
 
 msgid "Documentation contributions"
 msgstr "ডকুমেন্টেশন অবদান"
+
+#, fuzzy
+msgid "Documents"
+msgstr "ডকুমেন্টেশন"
+
+msgid "does"
+msgstr ""
 
 msgid "Does UFLinux use systemd?"
 msgstr "UFLinux কি systemd ব্যবহার করে?"
@@ -8696,6 +10600,18 @@ msgstr "ড্রাইভ এবং নেটওয়ার্ক শেয়
 msgid "Dynamic"
 msgstr "ডায়নামিক"
 
+msgid "e"
+msgstr ""
+
+msgid "Each card carries at most one badge, saying "
+msgstr ""
+
+msgid ""
+"Each entry boots the same kernel with a different set of arguments, so "
+"nothing is\n"
+"installed or configured by choosing one:"
+msgstr ""
+
 msgid ""
 "Each panel has a gear that opens its full Settings page. Short lists fit "
 "their\n"
@@ -8727,6 +10643,9 @@ msgstr "এই বোর্ডের জন্য নির্দিষ্ট �
 
 msgid "EC NIST P-384 key and SHA-384"
 msgstr "EC NIST P-384 কী এবং SHA-384"
+
+msgid "Edit Profile"
+msgstr ""
 
 msgid "Editing this site"
 msgstr "এই সাইট সম্পাদনা করা"
@@ -8766,6 +10685,14 @@ msgstr ""
 "আর শেয়ার করা নেটওয়ার্ক প্রিন্টার খুঁজে পেতে দেয়। আপনার লোকাল নেটওয়ার্কের বাইরে "
 "থেকে কিছুই ধরা দেয় না, আর ছাপা আবার বন্ধ করলে পোর্ট বন্ধ হয় আর ডিমন থামে।"
 
+msgid "Encrypted drives"
+msgstr ""
+
+# Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Encryption"
+msgstr "কাজ"
+
 msgid "End the process explicitly"
 msgstr "প্রক্রিয়াটি স্পষ্টভাবে শেষ করুন"
 
@@ -8790,6 +10717,9 @@ msgstr ""
 msgid "Enterprise Wi-Fi"
 msgstr "এন্টারপ্রাইজ Wi-Fi"
 
+msgid "Entry"
+msgstr ""
+
 msgid "Esc"
 msgstr "Esc"
 
@@ -8798,6 +10728,11 @@ msgstr "Escape"
 
 msgid "ESP"
 msgstr "ESP"
+
+msgid ""
+"Every application that comes with UFLinux, what each one is for, and how to "
+"add or remove programs."
+msgstr ""
 
 msgid "Every firmware class boots "
 msgstr "প্রতিটি ফার্মওয়্যার ক্লাস বুট হয় "
@@ -8839,6 +10774,12 @@ msgid "Every knob lives in "
 msgstr "প্রতিটি নব বাস করে "
 
 msgid ""
+"Every one of these is a polkit action owned by the program that offers it, "
+"so a\n"
+"script cannot quietly do any of them without the same check."
+msgstr ""
+
+msgid ""
 "Every size scales with installed RAM and is clamped, so a 1 GiB board and a "
 "64 GiB machine\n"
 "both get something sensible:"
@@ -8850,17 +10791,36 @@ msgstr ""
 msgid "Every target runs the Settings workspace unit tests ("
 msgstr "প্রতিটি টার্গেট Settings workspace ইউনিট টেস্ট চালায় ("
 
+msgid "Every UFLinux system names its repository in a single line:"
+msgstr ""
+
+#, fuzzy
+msgid "Everyday applications"
+msgstr " অ্যাপ,"
+
+msgid ""
+"Everything a user changes is in the home folder, and removing the file "
+"resets that\n"
+"one thing to its default."
+msgstr ""
+
 msgid "Everything reachable by mouse is reachable by keyboard, and the\n"
 msgstr "মাউস দিয়ে যা করা যায় তা কীবোর্ড দিয়েও করা যায়, আর\n"
 
 msgid "Everything that has a bootloader of its own uses "
 msgstr "যা কিছুর নিজস্ব বুটলোডার আছে তা ব্যবহার করে "
 
+msgid "Everything the session knows about itself, as text."
+msgstr ""
+
 msgid "exact upstream bytes in the artwork lock"
 msgstr "artwork lock-এ exact upstream bytes"
 
 msgid "except"
 msgstr "ব্যতীত"
+
+msgid "Expected: FlatPark publishes less metadata than Flathub. See "
+msgstr ""
 
 msgid "experimental"
 msgstr "পরীক্ষামূলক"
@@ -8885,6 +10845,10 @@ msgstr "UFLinux সফটওয়্যার অন্বেষণ করু�
 
 msgid "Explore UFLinux Web Browser"
 msgstr "UFLinux ওয়েব ব্রাউজার অন্বেষণ করুন"
+
+#, fuzzy
+msgid "Extra files in "
+msgstr "বিস্তারিত "
 
 msgid "F2"
 msgstr "F2"
@@ -8913,6 +10877,10 @@ msgstr ""
 msgid "fetched and unpacked"
 msgstr "সংগৃহীত ও আনপ্যাক করা"
 
+#, fuzzy
+msgid "File"
+msgstr "ফাইল"
+
 msgid "File manager"
 msgstr "ফাইল ম্যানেজার"
 
@@ -8928,11 +10896,28 @@ msgstr "ফাইল"
 msgid "Files (UFLinux Files)"
 msgstr "ফাইল (UFLinux ফাইল)"
 
+msgid "Files can read the format but has not mounted it yet. Click "
+msgstr ""
+
+msgid "Files the packager did not want to overwrite"
+msgstr ""
+
+msgid "Files, Store and reports"
+msgstr ""
+
+msgid "Files' administrator mode"
+msgstr ""
+
 msgid "Filesystem"
 msgstr "ফাইলসিস্টেম"
 
 msgid "Filesystem under "
 msgstr "ফাইলসিস্টেম অন্তর্গত "
+
+#, fuzzy
+msgid ""
+"Filter by repository, Alpine branch, architecture or maintainer, and tick "
+msgstr " রিপোজিটরির নাম, প্রতিটি আর্কিটেকচার যে টার্গেটগুলো ব্যবহার করতে পারে, এবং "
 
 msgid "Final signed APKs and "
 msgstr "চূড়ান্ত স্বাক্ষরিত APKs এবং "
@@ -8948,6 +10933,13 @@ msgstr "ব্রাউজারের নিয়ন্ত্রণগুল�
 
 msgid "FIND YOUR WAY"
 msgstr "আপনার পথ খুঁজে নিন"
+
+#, fuzzy
+msgid "Find, install and update applications"
+msgstr "ইনস্টল করা অ্যাপ্লিকেশনস"
+
+msgid "Fingerprint"
+msgstr ""
 
 msgid "Finish setup"
 msgstr "সেটআপ সম্পন্ন করুন"
@@ -8982,6 +10974,30 @@ msgstr "ঠিক করা হয়েছে"
 msgid "Flathub"
 msgstr "Flathub"
 
+#, fuzzy
+msgid "Flatpak"
+msgstr "FlatPark"
+
+msgid "Flatpak applications installed for all users"
+msgstr ""
+
+msgid "Flatpak applications installed for you alone"
+msgstr ""
+
+msgid ""
+"Flatpak applications share their runtimes, so Store updates all of them in "
+"one\n"
+"transaction — the same "
+msgstr ""
+
+#, fuzzy
+msgid "Flatpak apps"
+msgstr ", ফ্ল্যাটপ্যাক অ্যাপলিকেশনের জন্য ।"
+
+#, fuzzy
+msgid "Flatpak installs"
+msgstr "গ্রাফিক্যাল ইনস্টলার"
+
 msgid "FlatPark"
 msgstr "FlatPark"
 
@@ -9002,6 +11018,14 @@ msgstr "ফ্লাইআউট PSS"
 
 msgid "Folder actions"
 msgstr "ফোল্ডার অ্যাকশনসমূহ"
+
+#, fuzzy
+msgid "Folders, archives, drives and network shares"
+msgstr "ড্রাইভ এবং নেটওয়ার্ক শেয়ার"
+
+#, fuzzy
+msgid "Fonts"
+msgstr "ফন্টসমূহ (GNOME)"
 
 msgid "Footer links"
 msgstr "ফুটার লিঙ্কসমূহ"
@@ -9028,8 +11052,24 @@ msgstr ""
 "কী রুটিং এর জন্য, নতুন সংস্করণ সহ প্যাকেজগুলি উৎস থেকে পুনঃনির্মাণ করুন। অফলাইন "
 "পুনরুদ্ধার করার জন্য পুরনো স্ন্যাপশট সংরক্ষণ করুন।"
 
+msgid "for all users of this computer"
+msgstr ""
+
+msgid ""
+"For an encrypted volume that used to open, check the keyboard layout: the\n"
+"passphrase is typed exactly as it looks."
+msgstr ""
+
+#, fuzzy
+msgid "For anything further, "
+msgstr "কোনো মিলে যাওয়া ড্রাইভার নেই"
+
 msgid "For contributors"
 msgstr "অবদানকারীদের জন্য"
+
+#, fuzzy
+msgid "For packages, see "
+msgstr " সাবপ্যাকেজ "
 
 msgid ""
 "For the details of how the page is wired — the command-line tools it calls, "
@@ -9039,8 +11079,21 @@ msgstr ""
 "এই পাতাটি কীভাবে যুক্ত তার বিবরণে — কোন কমান্ড লাইন টুল ডাকে, প্রতি অপারেশনের "
 "পেছনের polkit কাজ, আর যে স্ক্যানার দেখায় তা — দেখুন\\n\n"
 
+#, fuzzy
+msgid "Force a second window."
+msgstr ""
+"\n"
+"ভেঙে যাওয়া উইন্ডো পুনরুদ্ধার করে।"
+
 msgid "Forget"
 msgstr "ভুলে যাও"
+
+msgid "Format Disk"
+msgstr ""
+
+#, fuzzy
+msgid "Format Partition"
+msgstr "পার্টিশন"
 
 msgid ""
 "Format, folder, clipboard, flash, cursor capture, delay, recording target, "
@@ -9049,6 +11102,17 @@ msgid ""
 msgstr ""
 "ফরম্যাট, ফোল্ডার, ক্লিপবোর্ড, ফ্ল্যাশ, কার্সর ক্যাপচার, ডিলে, রেকর্ডিং টার্গেট, "
 "কোয়ালিটি প্রিসেট, অডিও সোর্স এবং ফ্রেম রেট সবই কনফিগার করা হয়\n"
+
+msgid "Formatting a drive or changing partitions"
+msgstr ""
+
+msgid ""
+"Formatting a drive, or anything that changes a partition table, asks for "
+"your\n"
+"password first. The same rules protect the system partition, so a mistake "
+"in\n"
+"Files cannot make the machine unbootable."
+msgstr ""
 
 msgid "Formula"
 msgstr "সূত্র"
@@ -9065,11 +11129,18 @@ msgstr "Fragments"
 msgid "Frequently asked questions"
 msgstr "প্রায়শই জিজ্ঞাসিত প্রশ্ন"
 
+msgid "From a script, the store answers to "
+msgstr ""
+
 msgid "From a terminal, "
 msgstr "একটি টার্মিনাল থেকে, "
 
 msgid "From a terminal, without the GUI:"
 msgstr "একটি টার্মিনাল থেকে, GUI ছাড়া:"
+
+#, fuzzy
+msgid "From the project"
+msgstr " এবং প্রকল্পের\n"
 
 msgid "From your first boot to your own build."
 msgstr "আপনার প্রথম বুট থেকে আপনার নিজস্ব বিল্ড পর্যন্ত।"
@@ -9088,6 +11159,17 @@ msgid ""
 msgstr ""
 "ফুল-ম্যাট্রিক্স রান সিরিয়াল ইনস্টলেশন এবং রিবুট পরীক্ষা করে। aarch64 এবং ppc64le "
 "XFS ব্যবহার করে। riscv64 XFS ব্যবহার করে এবং UEFI GRUB মেনু পরীক্ষা করে।"
+
+msgid "G"
+msgstr ""
+
+#, fuzzy
+msgid "Games"
+msgstr " নামসমূহ "
+
+#, fuzzy
+msgid "Gaming"
+msgstr "নামকরণ"
 
 msgid "Generic ISO"
 msgstr "জেনেরিক ISO"
@@ -9110,6 +11192,22 @@ msgstr ""
 
 msgid "Get the ISO for your machine and its "
 msgstr "আপনার মেশিনের জন্য ISO সংগ্রহ করুন এবং এর "
+
+#, fuzzy
+msgid "Getting help"
+msgstr "ডিফল্ট GSettings"
+
+#, fuzzy
+msgid "Getting into the repository"
+msgstr " অ্যাপস রিপোজিটরি থেক"
+
+#, fuzzy
+msgid "Getting more applications"
+msgstr "সেটিংস → ডিফল্ট অ্যাপ্লিকেশনস"
+
+#, fuzzy
+msgid "Getting software"
+msgstr "সফটওয়্যার নির্বাচন করুন"
 
 msgid ""
 "GitHub schedules eleven independent package jobs for x86_64 and ten for each "
@@ -9162,14 +11260,14 @@ msgstr "GPL-3.0-only"
 msgid "gpu-screen-recorder"
 msgstr "gpu-screen-recorder"
 
+msgid "gpu-unlock"
+msgstr ""
+
 msgid "Graphical installer"
 msgstr "গ্রাফিক্যাল ইনস্টলার"
 
 msgid "Graphics"
 msgstr "গ্রাফিক্স"
-
-msgid "Greeter"
-msgstr "গ্রিটার"
 
 msgid "Group"
 msgstr "দল"
@@ -9203,17 +11301,18 @@ msgstr "GTK3 এবং GTK4"
 msgid "GTK3 and GTK4 read XDG "
 msgstr "GTK3 এবং GTK4 XDG পড়ে "
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.\n"
+"GTK3, GTK4 and Mako select the architecture's default icon theme.\n"
 "The desktop shell takes its application icons from the configured GTK icon "
 "theme."
 msgstr ""
 "GTK3, GTK4, ReGreet এবং Mako আর্কিটেকচারের ডিফল্ট আইকন থিম নির্বাচন করে।\n"
 "ডেস্কটপ শেল এর অ্যাপ্লিকেশন আইকনগুলো কনফিগার করা GTK আইক"
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the packaged theme for the "
-"architecture.\n"
+"GTK3, GTK4 and Mako select the packaged theme for the architecture.\n"
 "Adwaita supplies fallback icons, and personal preferences override defaults. "
 "The pointer uses the\n"
 "Adwaita dark scheme of the "
@@ -9241,6 +11340,9 @@ msgstr ""
 msgid "H.264 is for native clients such as mstsc, FreeRDP and Remmina. "
 msgstr "H.264 হলো mstsc, FreeRDP এবং Remmina-এর মতো নেটিভ ক্লায "
 
+msgid "Hands over to the firmware's own setup screen. Modern PCs only."
+msgstr ""
+
 msgid "hardinfo2"
 msgstr "hardinfo2"
 
@@ -9265,6 +11367,9 @@ msgstr ""
 " — সেখানে ক্যাপচার বাফারটি এনকোডারে পৌঁছানোর আগে 128 × 32-এ সারিবদ্ধ হয়, যা\n"
 " ওই ডিভাইসের প্রয়োজন এবং যা যেকোনো রেজোলিউশনে রেকর্ডিংয়ের ধারগুলোকে পরিষ্কার "
 "রাখে।"
+
+msgid "Hardware inventory, live sensors, and an export for support"
+msgstr ""
 
 msgid ""
 "Hardware support, available apps, and installer options vary by image. See\n"
@@ -9300,6 +11405,9 @@ msgstr ""
 "আর্কাইভগুলোর অতিরিক্ত আপলোড ও ডাউনলোড এড়াতে কম্পাইল আর্টিফ্যাক্টগুলো সরাসরি ডাউনলোড "
 "করে।"
 
+msgid "Hide user accounts on the sign-in screen"
+msgstr ""
+
 msgid "Historical artifacts"
 msgstr "ঐতিহাসিক নিদর্শন"
 
@@ -9334,6 +11442,14 @@ msgstr ""
 msgid "Hover over a tile to preview where the window will snap."
 msgstr "উইন্ডোটি কোথায় স্ন্যাপ হবে তা প্রিভিউ করতে একটি টাইলের ওপর হোভার করুন।"
 
+msgid ""
+"How a program becomes an application on UFLinux — the recipe, the pin, the "
+"metadata that makes it appear, and how it reaches a user's Store."
+msgstr ""
+
+msgid "How do I know a drive is about to fail?"
+msgstr ""
+
 msgid "How do I report a problem?"
 msgstr "আমি কীভাবে একটি সমস্যা রিপোর্ট করব?"
 
@@ -9344,6 +11460,10 @@ msgid "How it differs from plain Alpine"
 msgstr "এটি সাধারণ Alpine-এর থেকে কীভাবে আলাদা?"
 
 msgid "How it is built"
+msgstr "এটি কীভাবে বিল্ড করা হয়?"
+
+#, fuzzy
+msgid "How it is compiled"
 msgstr "এটি কীভাবে বিল্ড করা হয়?"
 
 msgid "How it is put together"
@@ -9358,6 +11478,9 @@ msgstr "পুরো সিস্টেম কীভাবে পড়বেন
 msgid "How it works"
 msgstr "এটি কীভাবে কাজ করে?"
 
+msgid "How long a copy may be cached"
+msgstr ""
+
 msgid "How much memory do I need?"
 msgstr "আমার কতটা মেমরি দরকার?"
 
@@ -9366,6 +11489,9 @@ msgstr "সফটওয়্যার কিভাবে উৎস নির্ব
 
 msgid "How solid is this?"
 msgstr "এটি কতটা নির্ভরযোগ্য?"
+
+msgid "How the server answers"
+msgstr ""
 
 msgid "how the swapfile is created"
 msgstr "swapfile কীভাবে তৈরি হয়?"
@@ -9384,6 +11510,11 @@ msgid ""
 msgstr ""
 "UFLinux-এ কীভাবে যুক্ত হবেন, ডকুমেন্টেশনের সমস্যা রিপোর্ট করা থেকে শুরু করে একটি "
 "প্যাকেজ পরিবর্তন পাঠানো পর্যন্ত।"
+
+msgid ""
+"How UFLinux handles the root account, passwords, polkit prompts, network "
+"exposure and the choices a desktop makes for privacy."
+msgstr ""
 
 msgid ""
 "How UFLinux images are built locally, the build stages, and what lands in "
@@ -9436,6 +11567,9 @@ msgstr "আইকন"
 msgid "Id"
 msgstr "আইডি"
 
+msgid "If a drive stops answering"
+msgstr ""
+
 msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it "
 "unmodified and\n"
@@ -9473,6 +11607,15 @@ msgstr ""
 msgid "If the desktop does not appear"
 msgstr "ডেস্কটপ না দেখালে"
 
+msgid ""
+"If the desktop now starts, the old folder holds the setting that broke it."
+msgstr ""
+
+msgid ""
+"If things are right now, the setting that caused it is in the folder you "
+"moved.\n"
+msgstr ""
+
 msgid "If you are the owner, go straight to the language selection below."
 msgstr "আপনি যদি মালিক হন, তাহলে সরাসরি নিচের ভাষা নির্বাচনে যান।"
 
@@ -9487,6 +11630,13 @@ msgstr ""
 
 msgid "Image compatibility"
 msgstr "ছবির সামঞ্জস্য"
+
+#, fuzzy
+msgid "Image Viewer"
+msgstr " ছবি ভিউয়ার এবং "
+
+msgid "Images are not served from the package repository. They come from\n"
+msgstr ""
 
 msgid "Images are published with Zstandard level 12 compression. See\n"
 msgstr "ছবিগুলি জেস্ট্যান্ডার্ড লেভেল ১২ কম্প্রেশনসহ প্রকাশিত হয়। দেখুন\n"
@@ -9515,6 +11665,10 @@ msgstr ""
 msgid "In "
 msgstr "ইন "
 
+#, fuzzy
+msgid "In a terminal, prefix the command with "
+msgstr " টার্মিনাল, দিয়ে খোলা "
+
 msgid "In Files, select local files and choose "
 msgstr "ফাইলস-এ, স্থানীয় ফাইলগুলি নির্বাচন করুন এবং বেছে নিন "
 
@@ -9526,11 +11680,27 @@ msgstr ""
 "RDP সেশনে সেশন শেষ করতে লগ আউট করুন। লক করা স্ক্রিনে Pila ভার্চুয়াল\n"
 "কীবোর্ড থেকে ইনপুট ব্লক করে, তাই RDP-এ Lock উপলব্ধ নয়।"
 
+msgid ""
+"In the desktop, an action that needs privilege asks for the same password "
+"through\n"
+"polkit. Nothing runs as root permanently on your behalf: a helper starts, "
+"does the\n"
+"one job, and exits."
+msgstr ""
+
 msgid "In the installer, use the network button or choose "
 msgstr "ইনস্টলারে, নেটওয়ার্ক বোতাম ব্যবহার করুন অথবা নির্বাচন করুন "
 
+msgid "In your home folder, under "
+msgstr ""
+
 msgid "Inactivity"
 msgstr "অকার্যকরতা"
+
+msgid ""
+"Include\n"
+"older versions"
+msgstr ""
 
 msgid "Include a PReP boot partition."
 msgstr "একটি PReP বুট পার্টিশন অন্তর্ভুক্ত করুন।"
@@ -9591,6 +11761,10 @@ msgstr "ইনস্টলে"
 msgid "Installation defaults"
 msgstr "ইনস্টলেশন ডিফল্টস"
 
+#, fuzzy
+msgid "Installation images"
+msgstr "ইনস্টলে"
+
 msgid "installed"
 msgstr "ইনস্টল করা হয়েছে"
 
@@ -9619,8 +11793,29 @@ msgstr "RAM ইনস্টল করা হয়েছে"
 msgid "Installed XFS roots have "
 msgstr "XFS রুটগুলো ইনস্টল করা হয়েছে, এদের "
 
+#, fuzzy
+msgid "Installing"
+msgstr "ইনস্টল"
+
+msgid "Installing a package that is not signed by a key you trust"
+msgstr ""
+
+msgid ""
+"Installing a server package, of course. There is no firewall enabled by "
+"default,\n"
+"because there is nothing behind it to protect; if you install a listening "
+"service,\n"
+"add the filtering you want with it."
+msgstr ""
+
 msgid "Installing and updating software"
 msgstr "সফটওয়্যার ইনস্টল ও আপডেট"
+
+msgid "Installing for everyone or just for you"
+msgstr ""
+
+msgid "Installing or removing an application from an official source"
+msgstr ""
 
 msgid ""
 "Installs the custom packages through apk, tests a headless desktop and "
@@ -9646,6 +11841,10 @@ msgstr "Bluetooth কি সমর্থিত?"
 
 msgid "Is GNOME or KDE required?"
 msgstr "GNOME বা KDE কি প্রয়োজন?"
+
+#, fuzzy
+msgid "Is there a firewall?"
+msgstr "VPN আছে কি?"
 
 msgid "Is there a VPN?"
 msgstr "VPN আছে কি?"
@@ -9687,8 +11886,22 @@ msgstr ""
 msgid "issue tracker of the documentation repo"
 msgstr "ডকুমেন্টেশন রেপোর ইস্যু ট্র্যাকার"
 
+msgid "It builds and runs on all four architectures, or explains why not."
+msgstr ""
+
 msgid "It is disabled by default."
 msgstr "এটি ডিফল্টভাবে নিষ্ক্রিয়।"
+
+msgid ""
+"It may only exist as a Flatpak, or as a package Store hides because it is a "
+"system tool. Turn on "
+msgstr ""
+
+msgid ""
+"It takes the target disk, the account to create, a hostname and any number "
+"of\n"
+"optional suites, and it refuses to touch a disk you have not named.\n"
+msgstr ""
 
 msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
 msgstr "এটি XFS ব্যবহার করে, যা x86_64 এবং aarch64-এ ISO ইনস্টলের জন্য ডিফল্ট।"
@@ -9722,11 +11935,20 @@ msgstr ""
 "CA ও সার্ভার\n"
 "যাচাই এড়িয়ে যাওয়া যাব "
 
+msgid "Its runtime dependencies are the tools its features actually use."
+msgstr ""
+
 msgid "iwd"
 msgstr "iwd"
 
 msgid "Keep the Alpine branch on a currently supported release with "
 msgstr "আলপাইন শাখাটি বর্তমানে সমর্থিত একটি রিলিজে রাখুন সহ "
+
+msgid "Keeping Flatpaks up to date"
+msgstr ""
+
+msgid "Keeping it current"
+msgstr ""
 
 msgid ""
 "Keeping the Alpine base current, upgrading pinned inputs, signing keys and "
@@ -9735,14 +11957,27 @@ msgstr ""
 "আলপাইন বেস হালনাগাদ রাখা, পিন করা ইনপুটগুলি আপগ্রেড করা, সাইনিং কী এবং কী "
 "রোটেশন।"
 
+msgid "Keeping the machine honest"
+msgstr ""
+
 msgid "Kernel"
 msgstr "কার্নেল"
 
 msgid "Kernel and system tuning"
 msgstr "কার্নেল ও সিস্টেম টিউনিং"
 
+#, fuzzy
+msgid "Kernel arguments it adds"
+msgstr "কার্নেলগুলি অন্তর্নির্মিত\n"
+
 msgid "kernel is not one of these origins."
 msgstr "কার্নেল এই উৎসগুলির মধ্যে একটি নয়।"
+
+msgid ""
+"Kernel modules are signed by a UFLinux key, so a module that did not come "
+"from a\n"
+"UFLinux package is not loaded without a policy change. See\n"
+msgstr ""
 
 msgid "Kernel names are UFLinux "
 msgstr "কার্নেলের নামগুলো হলো UFLinux "
@@ -9771,6 +12006,10 @@ msgstr "কী"
 msgid "Language & Region"
 msgstr "ভাষা ও অঞ্চল"
 
+#, fuzzy
+msgid "Language & Region settings with the display language selected"
+msgstr "UFlinux ডিসপ্লে ভাষা নির্বাচক দেখানো সেটআপ"
+
 msgid "Language, keyboard and time"
 msgstr "ভাষা, কীবোর্ড এবং সময়"
 
@@ -9791,6 +12030,9 @@ msgstr "সর্বশেষ স্থিতিশীল kernel.org রিল�
 
 msgid "Layer"
 msgstr "লেয়ার"
+
+msgid "Layout, rotation and scale of each display."
+msgstr ""
 
 msgid "Leaf logo"
 msgstr "লিফ লোগো"
@@ -9832,6 +12074,11 @@ msgstr ""
 "প্রতিটি কনফিগার করা রানে Live boot, installation এবং installed reboot। BIOS "
 "hwsim-এর মাধ্যমে Wi-Fi-ও অনুশীলন করে।"
 
+#, fuzzy
+msgid "Live CPU, memory, disk, network and process activity"
+msgstr ""
+"Mission Center-এ সরাসরি CPU, মেমরি, ডিস্ক, নেটওয়ার্ক ও প্রক্রিয়ার কার্যকলাপ দেখুন।"
+
 msgid "live image"
 msgstr "লাইভ ইমেজ"
 
@@ -9853,6 +12100,10 @@ msgstr "লাইভ সিরিয়াল লগইন"
 msgid "Live session credentials"
 msgstr "লাইভ সেশন ক্রেডেনশিয়াল"
 
+#, fuzzy
+msgid "Local audio"
+msgstr "অবস্থান"
+
 msgid "locale implementation notes"
 msgstr "লোকেল বাস্তবায়ন নোট"
 
@@ -9864,6 +12115,10 @@ msgstr "লক করুন"
 
 msgid "Lock the screen"
 msgstr "স্ক্রিন লক করুন"
+
+#, fuzzy
+msgid "Locked"
+msgstr "লক করুন"
 
 msgid "locked root"
 msgstr "লকড রুট"
@@ -9880,11 +12135,21 @@ msgstr "লগ আউট, রিস্টার্ট এবং শাটডা�
 msgid "Logging in and locking"
 msgstr "লগ ইন ও লক"
 
+msgid "Logical Volumes"
+msgstr ""
+
 msgid "login screen"
 msgstr "লগইন স্ক্রিন"
 
+#, fuzzy
+msgid "Look at the drive in "
+msgstr "এর মধ্যে একটি ড্রাইভ নির্বাচন করুন "
+
 msgid "Loupe"
 msgstr "Loupe"
+
+msgid "Low space"
+msgstr ""
 
 msgid "LVM"
 msgstr "LVM"
@@ -9897,6 +12162,10 @@ msgstr "মি"
 
 msgid "Machines and boards"
 msgstr "মেশিন এবং বোর্ড"
+
+#, fuzzy
+msgid "Mail, with a "
+msgstr ", প্রতিটির একটি "
 
 msgid "Main navigation"
 msgstr "প্রধান নেভিগেশন"
@@ -9925,6 +12194,9 @@ msgstr "ডিফল্ট করুন"
 msgid "Make default"
 msgstr "ডিফল্ট করুন"
 
+msgid "Making it look right"
+msgstr ""
+
 msgid "Mako"
 msgstr "Mako"
 
@@ -9939,6 +12211,13 @@ msgstr "পরিচালনা → পছন্দসমূহ"
 
 msgid "Manage → Repositories"
 msgstr "পরিচালনা → রেপোজিটরি"
+
+msgid "Manage → Sign-in background"
+msgstr ""
+
+#, fuzzy
+msgid "Manage → Sign-in screen"
+msgstr "পরিচালনা → পছন্দসমূহ"
 
 msgid "Manage → Updates"
 msgstr "পরিচালনা → আপডেট"
@@ -10005,6 +12284,14 @@ msgstr ""
 "চলে যা প্রতিটি প্রক্রিয়া মাপতে লাগে, আর জানালাটি সাধারণ অ্যাপই থাকে। তাই গ্রাফগুলো "
 "পুরো যন্ত্র ঢাকে, পুরো ইন্টারফেস অ্যাডমিন হিসেবে চালানো ছাড়াই।"
 
+msgid ""
+"Mission Center lists CPU, memory and disk activity and lets you end a "
+"process."
+msgstr ""
+
+msgid "Mission Center showing CPU graphs with process and memory details"
+msgstr ""
+
 msgid "Models"
 msgstr "মডেলস"
 
@@ -10043,12 +12330,19 @@ msgstr "বেশিরভাগ ডেস্কটপ মেশিন চায
 msgid "Motion"
 msgstr "নড়াচড়া"
 
+#, fuzzy
+msgid "Mount"
+msgstr "এখানে মাউন্ট করুন "
+
 msgid "Mount at "
 msgstr "এখানে মাউন্ট করুন "
 
 msgid ""
 "Mount two distinct, writable, empty XFS thin volumes from the same pool at\n"
 msgstr "একই পুল থেকে দুটি ভিন্ন, লেখযোগ্য, খালি XFS থিন ভলিউম মাউন্ট করুন\n"
+
+msgid "Mounting your own USB stick or card"
+msgstr ""
 
 msgid "Move the window to an adjacent display"
 msgstr "উইন্ডোটি পার্শ্ববর্তী ডিসপ্লেতে সরান"
@@ -10062,11 +12356,24 @@ msgstr "labwc থেকে Pila-তে সরানো"
 msgid "Multiple monitors"
 msgstr "একাধিক মনিটর"
 
+msgid "Music"
+msgstr ""
+
+msgid "Music Player"
+msgstr ""
+
 msgid "Mute"
 msgstr "মিউট"
 
+#, fuzzy
+msgid "My Account"
+msgstr " অ্যাকাউন্ট;"
+
 msgid "n"
 msgstr "ন"
+
+msgid "Names in your language"
+msgstr ""
 
 msgid "Naming"
 msgstr "নামকরণ"
@@ -10122,6 +12429,9 @@ msgstr ""
 "UFLinux Files-এ ফোল্ডার নেভিগেট করুন, ট্যাব ও স্প্লিট ভিউ ব্যবহার করুন, এবং ড্রাইভ ও "
 "নেটওয়ার্ক শেয়ার সংযুক্ত করুন।"
 
+msgid "needs a reboot afterwards"
+msgstr ""
+
 msgid "Neither. The session is Pila, the "
 msgstr "কোনোটিই নয়। সেশনটি হলো Pila, দ্য "
 
@@ -10130,6 +12440,9 @@ msgstr "নেটওয়ার্ক"
 
 msgid "Network setup with example Wi-Fi and the option to continue offline"
 msgstr "উদাহরণস্বরূপ Wi-Fi সহ নেটওয়ার্ক সেটআপ এবং অফলাইনে চালিয়ে যাওয়ার বিকল্প"
+
+msgid "Network, Bluetooth, sound, power, displays, users and the desktop"
+msgstr ""
 
 msgid "Networking"
 msgstr "নেটওয়ার্কিং"
@@ -10171,11 +12484,22 @@ msgstr "নতুন বিন্যাস"
 msgid "New Shortcut…"
 msgstr "নতুন শর্টকাট…"
 
+#, fuzzy
+msgid "NIST P-384, SHA-384"
+msgstr "EC NIST P-384 কী এবং SHA-384"
+
 msgid "No artificial delay is added to a normal boot either way."
 msgstr "স্বাভাবিক বুটে যেভাবেই হোক, কোনো কৃত্রিম বিলম্ব যোগ করা হয় না।"
 
 msgid "no automatic filesystem snapshots"
 msgstr "কোনো স্বয়ংক্রিয় ফাইলসিস্টেম স্ন্যাপশট নেই"
+
+msgid ""
+"No firewall is enabled, because the desktop installs no listening services "
+"for one to\n"
+"protect. What that means for a machine on a shared network, and what changes "
+"it, is in\n"
+msgstr ""
 
 msgid "No global "
 msgstr "কোনো গ্লোবাল "
@@ -10190,6 +12514,14 @@ msgstr "কোনো ভাষা পাওয়া যায়নি।"
 
 msgid "no matching driver"
 msgstr "কোনো মিলে যাওয়া ড্রাইভার নেই"
+
+msgid ""
+"No sound usually means the wrong output is selected, not that audio is "
+"broken. Open\n"
+msgstr ""
+
+msgid "No tool on this machine can read that format."
+msgstr ""
 
 msgid ""
 "No. It is OpenRC, as Alpine is. Boot services run in parallel where "
@@ -10210,6 +12542,9 @@ msgstr ""
 msgid "Non-native architectures need QEMU user emulation and "
 msgstr "নন-নেটিভ আর্কিটেকচারগুলোর জন্য QEMU ইউজার এমুলেশন এবং "
 
+msgid "None"
+msgstr ""
+
 msgid ""
 "None of this is a fork of Alpine. UFLinux builds a set of custom packages on "
 "top of a\n"
@@ -10224,6 +12559,9 @@ msgstr "কিছু নয়, GRUB BIOS বুট পার্টিশন"
 msgid "not"
 msgstr "নয়"
 
+msgid "Not mounted"
+msgstr ""
+
 msgid "Not supported. UEFI images boot with Secure Boot "
 msgstr "সমর্থিত নয়। UEFI ইমেজগুলি Secure Boot দিয়ে বুট হয় "
 
@@ -10235,6 +12573,15 @@ msgstr "নোটস"
 
 msgid "Notes for Pi users"
 msgstr "Pi ব্যবহারকারীদের জন্য নোটস"
+
+msgid "Nothing after the firmware logo."
+msgstr ""
+
+msgid "Nothing happens when I press Print Screen."
+msgstr ""
+
+msgid "Nothing in your own session; the first system change asks."
+msgstr ""
 
 msgid ""
 "Nothing is read from a board table. The service looks at the machine it is "
@@ -10256,6 +12603,12 @@ msgstr ""
 "থেকেই\n"
 "অফলাইনে ক্যাশগুলো পুনর্নির্মাণ করা হয়।"
 
+#, fuzzy
+msgid "Nothing."
+msgstr ""
+"কিছু\n"
+"ই করো না"
+
 msgid "notification centre"
 msgstr "বিজ্ঞপ্তি কেন্দ্র"
 
@@ -10270,6 +12623,9 @@ msgstr "নুরা, পোস্টমার্কেটওএস ডিস্
 
 msgid "NVIDIA Graphics"
 msgstr "NVIDIA গ্রাফিক্স"
+
+msgid "NVIDIA machines and gpu-unlock"
+msgstr ""
 
 msgid "NVIDIA-enabled x86_64 installations"
 msgstr "NVIDIA-সক্ষম x86_64 ইনস্টলেশন"
@@ -10306,6 +12662,10 @@ msgstr ""
 
 msgid "On a "
 msgstr "একটি "
+
+#, fuzzy
+msgid "On a machine that runs the NVIDIA driver, "
+msgstr "), এবং NVIDIA ড্রাইভার ইনস্টল বা অপসারণ করা ("
 
 msgid "On an Ubuntu 26.04 build host, install "
 msgstr "একটি উবুন্টু ২৬.০৪ বিল্ড হোস্টে, ইনস্টল করুন "
@@ -10354,6 +12714,10 @@ msgstr ""
 "ব্যবহারযোগ্য ডিসপ্লেযুক্ত সিস্টেমে, প্লাইমাউথ UFLinux স্পিনার এবং\n"
 "লোগোটাইপকে ফার্মওয়্ "
 
+#, fuzzy
+msgid "On the "
+msgstr "খুলুন "
+
 msgid "On the live image, the desktop logs in automatically as "
 msgstr "লাইভ ইমেজে, ডেস্কটপ স্বয়ংক্রিয়ভাবে লগ ইন হয় যেমন "
 
@@ -10396,8 +12760,18 @@ msgstr ""
 msgid "One disk, both firmware classes"
 msgstr "একটি ডিস্ক, উভয় ফার্মওয়্যার ক্লাস"
 
+msgid "One line, two publishers"
+msgstr ""
+
+msgid "One package, addressed by its own checksum."
+msgstr ""
+
 msgid "One sidecar per image"
 msgstr "প্রতি ইমেজে একটি সাইডকার"
+
+#, fuzzy
+msgid "One source did not answer."
+msgstr "যখন একটি রিপোজিটরি উত্"
 
 msgid "only"
 msgstr "শুধুমাত্র"
@@ -10419,6 +12793,9 @@ msgstr ""
 "কার্নেলে zswap নেই, তবুও কম্প্রেসড swap-এর সঙ্গে\n"
 "বুট হয় এবং এক "
 
+msgid "Only me"
+msgstr ""
+
 msgid ""
 "Only one screen can control setup at a time. To switch screens, return to\n"
 msgstr ""
@@ -10431,12 +12808,19 @@ msgstr "শুধুমাত্র PowerPC Alpine-এর জেনেরিক 
 msgid "Open "
 msgstr "খুলুন "
 
+#, fuzzy
+msgid "Open a "
+msgstr "খুলুন "
+
 msgid ""
 "Open a destination folder and a source folder in two tabs. Right-click the\n"
 "second tab and choose "
 msgstr ""
 "দুটি ট্যাবে একটি গন্তব্য ফোল্ডার এবং একটি উৎস ফোল্ডার খুলুন। দ্বিতীয়\n"
 "ট্যাবে রাইট-ক্লিক করুন এবং নির্বাচন করুন "
+
+msgid "Open a folder in Files, or a new tab in a running window."
+msgstr ""
 
 msgid ""
 "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, "
@@ -10475,8 +12859,15 @@ msgstr "ডকুমেন্ট স্ক্যানার খুলুন"
 msgid "Open Live Shell"
 msgstr "লাইভ শেল খুলুন"
 
+#, fuzzy
+msgid "Open one application's page."
+msgstr "অ্যাপ্লিকেশন খুলুন এবং পিন করুন"
+
 msgid "Open taskbar Search"
 msgstr "টাস্কবার খুলুন"
+
+msgid "Open that page and press its install button."
+msgstr ""
 
 msgid "Open the "
 msgstr "খুলুন "
@@ -10484,11 +12875,17 @@ msgstr "খুলুন "
 msgid "Open the app page. If it has more than one offer, use "
 msgstr "অ্যাপ পেজ খুলুন। যদি এতে একাধিক অফার থাকে, ব্যবহার করুন "
 
+msgid "Open the clock to see the calendar and everything you have missed."
+msgstr ""
+
 msgid "Open the overlay and select recording mode."
 msgstr "ওভারলে খুলুন এবং রেকর্ডিং মোড নির্বাচন করুন।"
 
 msgid "Open the Start menu"
 msgstr "Start মেনু খুলুন"
+
+msgid "Open, create and extract archives"
+msgstr ""
 
 msgid "Opening a terminal"
 msgstr "টার্মিনাল খোলা"
@@ -10574,6 +12971,10 @@ msgstr "অন্য কমান্ড লাইন টুল"
 msgid "out of process"
 msgstr "প্রক্রিয়ার বাইরে"
 
+#, fuzzy
+msgid "Output"
+msgstr "আউটপুট"
+
 msgid "Outputs"
 msgstr "আউটপুট"
 
@@ -10611,11 +13012,29 @@ msgstr "প্যাকেজ তালিকা"
 msgid "Package repository"
 msgstr "প্যাকেজ রিপোজিটরি"
 
+#, fuzzy
+msgid "packaged"
+msgstr "প্যাকেজ"
+
+#, fuzzy
+msgid "Packaged applications live in the "
+msgstr ""
+"\n"
+"প্যাকেজ এবং ...-এ সক্রিয় করা হয়েছে "
+
 msgid "Packaged desktop defaults"
 msgstr "প্যাকেজযুক্ত ডেস্কটপ ডিফল্টস"
 
+#, fuzzy
+msgid "packages"
+msgstr "প্যাকেজসমূহ"
+
 msgid "Packages"
 msgstr "প্যাকেজসমূহ"
+
+#, fuzzy
+msgid "Packages and repositories"
+msgstr "প্যাকেজ রিপোজিটরি"
 
 msgid "Packages catalog"
 msgstr "প্যাকেজ ক্যাটালগ"
@@ -10659,11 +13078,28 @@ msgstr ""
 msgid "Partition"
 msgstr "পার্টিশন"
 
+msgid "Partitions, file systems, encryption, health checks and disk images"
+msgstr ""
+
+msgid ""
+"Passwords you type into the desktop are kept where a desktop should keep "
+"them:\n"
+"Email uses the system keyring, and Files keeps network-share credentials in\n"
+msgstr ""
+
 msgid "patched ConnMan: runtime, OpenRC, dev, docs, debug (seven)"
 msgstr "প্যাচ করা ConnMan: রানটাইম, OpenRC, dev, docs, debug (সাত)"
 
 msgid "patched recorder: runtime, dev, docs, debug (four)"
 msgstr "প্যাচ করা রেকর্ডার: রানটাইম, dev, docs, debug (চার)"
+
+msgid ""
+"Patches are downstream changes that upstream does not have yet, kept as a "
+"series\n"
+"rather than a fork. Each one carries a comment saying what it does and why "
+"UFLinux\n"
+"wants it, and the goal is always to send it upstream and delete the file."
+msgstr ""
 
 msgid "Path"
 msgstr "পাথ"
@@ -10728,6 +13164,13 @@ msgstr ""
 "ব্যাটারি\n"
 " ট্রানজিশন এবং সাসপেন্ড/রিজুম আলাদা হার্ডওয়্যার পরীক্ষার প্রয়োজন — দেখুন\n"
 
+#, fuzzy
+msgid "Pictures"
+msgstr "আর্কিটেকচার"
+
+msgid "Pictures, with rotation and zoom"
+msgstr ""
+
 msgid "Pictures/Screenshots"
 msgstr "Pictures/Screenshots"
 
@@ -10755,6 +13198,12 @@ msgstr ""
 "Pila SDR আউটপুট সমর্থন করে।\n"
 "এই সংস্করণে টাচস্ক্রিন এবং ড্রয়িং ট্যাবলেট সমর্থিত নয়।"
 
+msgid "Pinned applications and the panel's position."
+msgstr ""
+
+msgid "Pins are re-checked once a day by a script per package: "
+msgstr ""
+
 msgid "PipeWire and WirePlumber, with "
 msgstr "PipeWire এবং WirePlumber, সহ "
 
@@ -10773,8 +13222,15 @@ msgstr "pipewire-pulse"
 msgid "pkgs.uflinux.org"
 msgstr "pkgs.uflinux.org"
 
+msgid "Plain text and source files"
+msgstr ""
+
 msgid "Playback controls"
 msgstr "প্লেব্যাক নিয়ন্ত্রণ"
+
+#, fuzzy
+msgid "Plugging something in"
+msgstr "যখন কিছু ব্যর্থ হয়"
 
 msgid "Pointer"
 msgstr "পয়েন্টার"
@@ -10796,6 +13252,10 @@ msgstr "পাওয়ার অ্যাকশনস"
 
 msgid "Power management"
 msgstr "পাওয়ার ম্যানেজমেন্ট"
+
+#, fuzzy
+msgid "power profile"
+msgstr "), পাওয়ার প্রোফাইল ("
 
 msgid "Power profile drop-ins"
 msgstr "পাওয়ার প্রোফাইল ড্রপ-ইনস"
@@ -10824,8 +13284,26 @@ msgstr "চাপুন "
 msgid "Press Print Screen to choose the part of the desktop to capture."
 msgstr "ডেস্কটপের যে অংশটি ক্যাপচার করতে হবে তা বেছে নিতে Print Screen চাপুন।"
 
+#, fuzzy
+msgid "Preview and install fonts"
+msgstr "একটি অ্যাপ খুঁজে ইনস্টল করুন"
+
 msgid "Previous gzip/XZ image"
 msgstr "পূর্ববর্তী gzip/XZ ইমেজ"
+
+#, fuzzy
+msgid ""
+"Print\n"
+"Screen"
+msgstr "Print Screen"
+
+#, fuzzy
+msgid "Print "
+msgstr "মুদ্রণ চলছে"
+
+#, fuzzy
+msgid "Print Preview"
+msgstr "Print Screen"
 
 msgid "Print Screen"
 msgstr "Print Screen"
@@ -10848,6 +13326,9 @@ msgstr "প্রতিটি UFLinux সিস্টেমে ছাপা ও 
 msgid "Printing and scanning ship "
 msgstr "প্রিন্টিং এবং স্ক্যানিং শিপ "
 
+msgid "Printing shows no printers."
+msgstr ""
+
 msgid "Privacy and video playback"
 msgstr "গোপনীয়তা এবং ভিডিও প্লেব্যাক"
 
@@ -10863,11 +13344,27 @@ msgstr "সমস্যা"
 msgid "Process"
 msgstr "প্রক্রিয়া"
 
+#, fuzzy
+msgid "Process Viewer"
+msgstr "প্রক্রিয়া"
+
 msgid "Processes"
 msgstr "প্রক্রিয়া"
 
+#, fuzzy
+msgid "Processes in a terminal"
+msgstr "টার্মিনাল খোলা"
+
 msgid "Processor"
 msgstr "প্রসেসর"
+
+#, fuzzy
+msgid "Project"
+msgstr "নির্গত"
+
+#, fuzzy
+msgid "Prompt"
+msgstr " প্রম্পটস"
 
 msgid "Provenance control"
 msgstr "উৎস নিয়ন্ত্রণ"
@@ -10889,6 +13386,9 @@ msgstr ""
 "ফার্মওয়্যার জবের জন্য বুট রিপোর্ট\n"
 " প্রয়োজন। নির্দিষ্ট একটি বিল্ডের ফলাফল\n"
 " জানতে ওয়ার্কফ্লো ফলাফল এবং সংযুক্ত রিপোর্টগুলো পরীক্ষা করুন।"
+
+msgid "published by its upstream"
+msgstr ""
 
 msgid "Pull requests, pushes to "
 msgstr "পুল রিকোয়েস্ট, পুশ করা "
@@ -10930,6 +13430,17 @@ msgstr "প্রস্থান"
 msgid "R"
 msgstr "R"
 
+msgid "Radio state and paired devices. The other verbs drive pairing."
+msgstr ""
+
+#, fuzzy
+msgid "Radios and the whole stack."
+msgstr "পুরো সিস্টেম কীভাবে পড়বেন"
+
+msgid ""
+"Raise the scale to make text and icons larger on a high-resolution display."
+msgstr ""
+
 msgid "RAM / 2"
 msgstr "RAM / 2"
 
@@ -10954,11 +13465,41 @@ msgstr ""
 " পুনরায় চালান। ডেস্কটপ পরীক্ষিত সংস্করণটি ফিক্স করে রাখে, যাতে\n"
 "অসম্পর্কিত কোনো অফিসিয়াল প্যাকেজ নীরবে ফিক্সটি বাদ দিতে না পারে।"
 
+msgid "Read "
+msgstr ""
+
+#, fuzzy
+msgid "Read a PDF, with a "
+msgstr ", প্রতিটির একটি "
+
 msgid "Read and send mail with the Email application on UFLinux."
 msgstr "UFLinux-এ Email অ্যাপ দিয়ে ইমেইল পড়ুন ও পাঠান।"
 
+#, fuzzy
+msgid "Read one JSON request on standard input and run it."
+msgstr ""
+" স্ট্যান্ডার্ড\n"
+"ইনপুট থেকে এর অনুরোধ পড়ে; "
+
+msgid ""
+"Read the two versions side by side, keep what you need, then delete the\n"
+msgstr ""
+
+msgid "Read what the machine has to say."
+msgstr ""
+
+#, fuzzy
+msgid "Read-only"
+msgstr "শুধুমাত্র"
+
 msgid "Reading notifications later"
 msgstr "বিজ্ঞপ্তি পরে পড়া"
+
+msgid ""
+"Reading the index needs a package manager that understands its compression. "
+"That\n"
+"is the capability "
+msgstr ""
 
 msgid "Real "
 msgstr "বাস্তব "
@@ -11032,24 +13573,6 @@ msgstr "রিফ্রেশ"
 msgid "Regional formats"
 msgstr "অঞ্চলভিত্তিক ফরম্যাট"
 
-msgid "ReGreet (one)"
-msgstr "রিগ্রিট (এক)"
-
-msgid ""
-"ReGreet as the greeter, using the adw-gtk3 dark theme, starting the UFLinux "
-"desktop\n"
-"directly with no session selector;"
-msgstr ""
-"অ্যাডও-জিটিকে৩ ডার্ক থিম ব্যবহার করে গ্রিটার হিসেবে রিগ্রিট, কোনো সেশন সিলেক্টর "
-"ছাড়াই সরাসরি UFLinux ডেস্কটপ\n"
-" চালু করা;"
-
-msgid "ReGreet with the adw-gtk3 dark theme"
-msgstr "adw-gtk3 ডার্ক থিম দিয়ে ReGreet"
-
-msgid "ReGreet, adw-gtk3 dark, no session picker"
-msgstr "ReGreet, adw-gtk3 ডার্ক, কোনো সেশন পিকার নেই"
-
 msgid "Relationship to Settings"
 msgstr "সেটিংসের সাথে সম্পর্ক"
 
@@ -11088,6 +13611,20 @@ msgstr "রিমোট ডেস্কটপ সার্ভিসেস কন
 msgid "Remove"
 msgstr "অপসারণ করুন"
 
+#, fuzzy
+msgid "Remove an app in "
+msgstr "একটি অ্যাপ অপসারণ করতে, এটি থেকে খুলুন "
+
+msgid ""
+"Removing a catalogue in Store does not remove the applications installed "
+"from it:\n"
+"they stay and keep working, they simply stop offering updates."
+msgstr ""
+
+#, fuzzy
+msgid "Removing an application"
+msgstr "অ্যাপ্লিকেশন খুলুন এবং পিন করুন"
+
 msgid "Renderer selection"
 msgstr "রেন্ডারার নির্বাচন"
 
@@ -11124,6 +13661,9 @@ msgstr "পুনরুৎপাদনযোগ্যতা ও রিগ্র�
 msgid "Require separate hardware tests"
 msgstr "আলাদা হার্ডওয়্যার পরীক্ষা প্রয়োজন"
 
+msgid "Resize"
+msgstr ""
+
 msgid "resolved-package inventory"
 msgstr "রিজলভড-প্যাকেজ ইনভেন্টরি"
 
@@ -11133,11 +13673,27 @@ msgstr "রিস্টার্ট"
 msgid "Restart now"
 msgstr "এখনই রিস্টার্ট করুন"
 
+#, fuzzy
+msgid ""
+"Restore default\n"
+"wallpaper"
+msgstr "ডিফল্ট ওয়ালপেপার পুনরুদ্ধার করুন"
+
 msgid "Restore default wallpaper"
 msgstr "ডিফল্ট ওয়ালপেপার পুনরুদ্ধার করুন"
 
 msgid "Restore Defaults"
 msgstr "ডিফল্ট ফিরিয়ে আনুন"
+
+#, fuzzy
+msgid ""
+"Restore Disk\n"
+"Image"
+msgstr "এটি পুনরুদ্ধার করুন"
+
+#, fuzzy
+msgid "Restore Disk Image"
+msgstr "এটি পুনরুদ্ধার করুন"
 
 msgid "Restore it"
 msgstr "এটি পুনরুদ্ধার করুন"
@@ -11154,8 +13710,18 @@ msgstr "ধারণ ও সীমাবদ্ধতা"
 msgid "Retry"
 msgstr "পুনরায় চেষ্টা করুন"
 
+msgid "Revalidated constantly, so "
+msgstr ""
+
+msgid "Revalidated constantly."
+msgstr ""
+
 msgid "reveals the "
 msgstr "দেখায় "
+
+#, fuzzy
+msgid "Review a downloaded package or bundle."
+msgstr "ডাউনলোড করা একটি পর্যালোচনা করতে "
 
 msgid "Review and finish"
 msgstr "পর্যালোচনা ও সমাপ্তি"
@@ -11218,11 +13784,20 @@ msgstr "রুট এফএস"
 msgid "Root installs recipe dependencies with "
 msgstr "রুট রেসিপি নির্ভরতাগুলো ইনস্টল করে ⟦1⟧ "
 
+msgid "Rule out the graphics driver."
+msgstr ""
+
+msgid "Rule out your own settings."
+msgstr ""
+
 msgid "Run "
 msgstr "চালান "
 
 msgid "Run Benchmark"
 msgstr "বেঞ্চমার্ক চালান"
+
+msgid "Run commands in the terminal to inspect and control your computer."
+msgstr ""
 
 msgid ""
 "Run privileged builds on a machine you are willing to destroy. The build "
@@ -11242,6 +13817,10 @@ msgstr "বর্তমান ডেস্কটপের জন্য চলম
 
 msgid "Running the UFLinux device image on Raspberry Pi 3, 4 and 5."
 msgstr "রাস্পবেরি পাই ৩, ৪ এবং ৫-এ UFLinux ডিভাইস ইমেজ চালানো।"
+
+msgid ""
+"Runs a memory test instead of booting. Appears when the test is installed."
+msgstr ""
 
 msgid "S"
 msgstr "S"
@@ -11264,13 +13843,27 @@ msgstr "স্কেল"
 msgid "Scan"
 msgstr "স্ক্যান"
 
+msgid "Scan on a local or network scanner; appears once printing is on"
+msgstr ""
+
 msgid "Scanning"
 msgstr "স্ক্যান"
+
+msgid "Scope"
+msgstr ""
 
 msgid "Screen"
 msgstr "স্ক্রিন"
 
+#, fuzzy
+msgid "Screen blanking and suspend timers."
+msgstr " ফাইল জোড়া করা এবং পাঠানোর জন্য।"
+
 msgid "Screen capture"
+msgstr "স্ক্রিন ক্যাপচার"
+
+#, fuzzy
+msgid "Screen Capture"
 msgstr "স্ক্রিন ক্যাপচার"
 
 msgid "Screen capture guide"
@@ -11278,6 +13871,9 @@ msgstr "স্ক্রিন ক্যাপচার গাইড"
 
 msgid "Screen capture settings"
 msgstr "স্ক্রিন ক্যাপচার সেটিংস"
+
+msgid "Screen lock is on "
+msgstr ""
 
 msgid "Screenshot and recording overlay"
 msgstr "স্ক্রিনশট এবং রেকর্ডিং ওভারলে"
@@ -11289,6 +13885,10 @@ msgid "Screenshot to be added"
 msgstr "স্ক্রিনশট যোগ হবে"
 
 msgid "Screenshots and recording"
+msgstr "স্ক্রিনশট"
+
+#, fuzzy
+msgid "Screenshots and short screen recordings"
 msgstr "স্ক্রিনশট"
 
 msgid "Search"
@@ -11310,8 +13910,15 @@ msgstr ""
 "অনুসন্ধান ফাইলের উপরে মিলে যাওয়া অ্যাপগুলোর তালিকা দেখায় এবং নির্বাচিত ফলাফলের "
 "জন্য কাজগুলো দেখায়।"
 
+#, fuzzy
+msgid "Searching the web Store"
+msgstr "ওয়েব দোকান"
+
 msgid "Secure Boot"
 msgstr "Secure Boot"
+
+msgid "Security and privileges"
+msgstr ""
 
 msgid "See "
 msgstr "দেখুন "
@@ -11321,6 +13928,9 @@ msgstr "দেখুন এটি "
 
 msgid "Select "
 msgstr "নির্বাচন করুন "
+
+msgid "Select a copy to manage it."
+msgstr ""
 
 msgid ""
 "Select a display in the preview or its matching tab. Drag it into place or\n"
@@ -11446,6 +14056,10 @@ msgstr "অ্যাকাউন্ট সাজানো"
 msgid "Settings"
 msgstr "সেটিংস"
 
+#, fuzzy
+msgid "Settings → About"
+msgstr "সেটিংস → পাওয়ার"
+
 msgid "Settings → Appearance"
 msgstr "সেটিংস → আউটলুক"
 
@@ -11454,6 +14068,10 @@ msgstr "সেটিংস → আউটলু"
 
 msgid "Settings → Bluetooth"
 msgstr "সেটিংস → Bluetooth"
+
+#, fuzzy
+msgid "Settings → Date & Time"
+msgstr "সেটিংস → পৃষ্ঠা"
 
 msgid "Settings → Default Applications"
 msgstr "সেটিংস → ডিফল্ট অ্যাপ্লিকেশনস"
@@ -11476,6 +14094,10 @@ msgstr "সেটিংস → ভাষা ও অঞ্চল"
 msgid "Settings → Network"
 msgstr "সেটিংস → নেটওয়ার্ক"
 
+#, fuzzy
+msgid "Settings → Network → Enterprise Wi-Fi"
+msgstr "সেটিংস → নেটওয়ার্ক"
+
 msgid "Settings → NVIDIA Graphics"
 msgstr "সেটিংস → NVIDIA গ্রাফিক্স"
 
@@ -11496,6 +14118,18 @@ msgstr "সেটিংস → স্ক্রিন ক্যাপচার"
 
 msgid "Settings → Screen Capture"
 msgstr "সেটিংস → স্ক্রিন ক্যাপচার"
+
+#, fuzzy
+msgid "Settings → Sound"
+msgstr "সেটিংস → পাওয়ার"
+
+#, fuzzy
+msgid "Settings → Users"
+msgstr "সেটিংস → পাওয়ার"
+
+#, fuzzy
+msgid "Settings → Users → Manage → Sign-in screen"
+msgstr "সেটিংস → আউটলু"
 
 msgid "Settings → Window Tiling"
 msgstr "সেটিংস → উইন্ডো টাইলিং"
@@ -11553,6 +14187,10 @@ msgstr "সেটআপ ব্যবহার করে "
 msgid "shared XFS root and home"
 msgstr "শেয়ার করা XFS রুট এবং হোম"
 
+#, fuzzy
+msgid "Shift+Print Screen"
+msgstr "Print Screen"
+
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
 "and release status."
@@ -11589,6 +14227,10 @@ msgstr "বুট মেনু দেখান।"
 msgid "Show the desktop"
 msgstr "ডেস্কটপ দেখান"
 
+#, fuzzy
+msgid "Show the GRUB menu again. See "
+msgstr "বুট মেনু দেখান।"
+
 msgid "Show the virtual desktop Overview"
 msgstr "ভার্চুয়াল ডেস্কটপ সারসংক্ষেপ দেখাও"
 
@@ -11597,6 +14239,18 @@ msgstr "বন্ধ করুন"
 
 msgid "Shut Down"
 msgstr "শাট ডাউন করুন"
+
+msgid ""
+"Sign the user out before removing their account. By default, Settings moves "
+"their\n"
+"home folder to a protected location under "
+msgstr ""
+
+msgid "Sign-in screen and desktop lock"
+msgstr ""
+
+msgid "Sign-in screen and desktop lock (one)"
+msgstr ""
 
 msgid "Signed APKs plus "
 msgstr "সাইনড APKs প্লাস "
@@ -11614,6 +14268,10 @@ msgid ""
 msgstr ""
 "লগ ইন একটি ছোট সেশন স্টার্টার চালায়, যা আপনার ডেস্কটপ পরিবেশ সাজায় আর তারপর "
 "কম্পোজিটর চালু করে। সাউন্ড, ছাপার সাহায্যকারী, আর "
+
+#, fuzzy
+msgid "Signing key"
+msgstr "সাইনিং কী"
 
 msgid "Signing keys"
 msgstr "সাইনিং কী"
@@ -11662,6 +14320,9 @@ msgstr "মূলে ছোট। অন্বেষণ করার জন্�
 msgid "Small footprint."
 msgstr "ছোট ফুটপ্রিন্ট।"
 
+msgid "SMART attributes"
+msgstr ""
+
 msgid "Snap the focused window to that screen edge"
 msgstr "ফোকাসড উইন্ডোটি সেই স্ক্রিনের প্রান্তে স্ন্যাপ করুন"
 
@@ -11670,6 +14331,15 @@ msgstr "Software"
 
 msgid "Software centre"
 msgstr "সফটওয়্যার সেন্টার"
+
+msgid ""
+"Software comes from one signed repository, and every package file is "
+"addressed by\n"
+"its own checksum. See "
+msgstr ""
+
+msgid "Software on UFLinux is installed, updated and removed as "
+msgstr ""
 
 msgid "Software suites with downloads unavailable offline"
 msgstr "অফলাইনে ডাউনলোড অনুপলব্ধ সফটওয়্যার স্যুট"
@@ -11688,6 +14358,10 @@ msgid "Sound"
 msgstr "শব্দ"
 
 msgid "Sound and audio"
+msgstr "শব্দ ও অডিও"
+
+#, fuzzy
+msgid "Sound and input"
 msgstr "শব্দ ও অডিও"
 
 msgid "Source"
@@ -11775,8 +14449,23 @@ msgstr "লুকানো রেসিডেন্ট প্রসেস শু
 msgid "Start service"
 msgstr "সার্ভিস শুরু করুন"
 
+#, fuzzy
+msgid "Start services one at a time."
+msgstr "সার্ভিস শুরু করুন"
+
+#, fuzzy
+msgid "Start UFlinux"
+msgstr "UFlinux পরীক্ষা করুন"
+
 msgid "Start with the essentials."
 msgstr "অপরিহার্য বিষয়গুলো দিয়ে শুরু করুন।"
+
+msgid "Start with the two lines that tell you most of what a report needs:"
+msgstr ""
+
+msgid ""
+"Starts the machine without the desktop: a text login, with the network up."
+msgstr ""
 
 msgid "starts the print scheduler and the network discovery service,"
 msgstr "ছাপার প্ল্যানার আর নেটওয়ার্ক আবিষ্কার পরিষেবা চালায়,"
@@ -11810,6 +14499,9 @@ msgstr "সমর্থিত বেসে থাকা"
 msgid "Staying on a supported combination"
 msgstr "সমর্থিত সংমিশ্রণে থাকা"
 
+msgid "Steps of five, in either direction."
+msgstr ""
+
 msgid "Still open"
 msgstr "এখনও খোলা"
 
@@ -11822,8 +14514,25 @@ msgstr "স্টোর"
 msgid "Store → Discover"
 msgstr "স্টোর → ডিসকভার"
 
+#, fuzzy
+msgid "Store → Manage → Installed"
+msgstr "পরিচালনা → ইনস্টল করা"
+
+#, fuzzy
+msgid "Store → Manage → Preferences"
+msgstr "পরিচালনা → পছন্দসমূহ"
+
 msgid "Store and package catalog online"
 msgstr "অনলাইন দোকান ও প্যাকেজ তালিকা"
+
+msgid "Store says the catalogue has not been built yet."
+msgstr ""
+
+msgid "Store sources, refresh interval, install scope."
+msgstr ""
+
+msgid "Store still shows the rest. Check the connection, then "
+msgstr ""
 
 msgid "Store the same PEM pair as "
 msgstr "একই PEM জুটিকে এই নামে সংরক্ষণ করুন "
@@ -11833,6 +14542,10 @@ msgstr "store.uflinux.org"
 
 msgid "Stripped executables: "
 msgstr "স্ট্রিপড এক্সিকিউটেবলস: "
+
+#, fuzzy
+msgid "Subpackages"
+msgstr " সাবপ্যাকেজ "
 
 msgid "Super+Down"
 msgstr "Super+Down"
@@ -11867,7 +14580,14 @@ msgstr "সমর্থিত"
 msgid "Suspend"
 msgstr "স্থগিত "
 
+msgid "Switch the power profile without opening a panel."
+msgstr ""
+
 msgid "Switch to "
+msgstr "এর দিকে সুইচ করুন "
+
+#, fuzzy
+msgid "Switch user"
 msgstr "এর দিকে সুইচ করুন "
 
 msgid "Switch workspace"
@@ -11876,7 +14596,24 @@ msgstr "ওয়ার্কস্পেস পরিবর্তন করু�
 msgid "switched off by default"
 msgstr "ডিফল্টে বন্ধ"
 
+msgid "Symptom"
+msgstr ""
+
+#, fuzzy
+msgid "System"
+msgstr "ফাইলসিস্টেম"
+
 msgid "System Information"
+msgstr "সিস্টেম তথ্য"
+
+msgid ""
+"System Information lists every storage device the kernel found, with its "
+"model,\n"
+"capacity and driver, and exports the list as a report — see\n"
+msgstr ""
+
+#, fuzzy
+msgid "System Monitor"
 msgstr "সিস্টেম তথ্য"
 
 msgid ""
@@ -11884,14 +14621,25 @@ msgid ""
 msgstr ""
 "সিস্টেম প্যাকেজ, কার্নেল, অ্যাপ্লিকেশন এবং ব্রাউজার একটি P-384 কী শেয়ার করে, "
 
+#, fuzzy
+msgid "System tools"
+msgstr "সিস্টেম টুল এবং কম্পোনেন্ট"
+
 msgid "System tools and components"
 msgstr "সিস্টেম টুল এবং কম্পোনেন্ট"
+
+#, fuzzy
+msgid "System-wide defaults live under "
+msgstr "ব্যবহারকারীর পছন্দসমূহ "
 
 msgid "Systems obtain kernel updates from "
 msgstr "সিস্টেমগুলি কার্নেল আপডেট পায় "
 
 msgid "Tab"
 msgstr "Tab"
+
+msgid "Take a picture with the machine's camera"
+msgstr ""
 
 msgid ""
 "Take screenshots or record part of your UFLinux desktop using the Print "
@@ -11924,6 +14672,10 @@ msgstr "মিলে যাওয়া অ্যাপ এবং একটি �
 msgid "Tasks"
 msgstr "কাজসমূহ"
 
+#, fuzzy
+msgid "Templates"
+msgstr "আপডেট"
+
 msgid ""
 "Ten package origins run independently on each architecture. They include "
 msgstr "দশটি প্যাকেজ উৎস প্রতিটি আর্কিটেকচারে স্বাধীনভাবে চলে। এগুলির মধ্যে রয়েছে "
@@ -11933,6 +14685,9 @@ msgstr "টার্মিনাল"
 
 msgid "Terminal (Ptyxis)"
 msgstr "টার্মিন"
+
+msgid "Test memory (Memtest86+)"
+msgstr ""
 
 msgid ""
 "Test-only hostapd and dnsmasq packages are not desktop dependencies, and the "
@@ -11947,6 +14702,14 @@ msgstr ""
 "টেস্ট\n"
 "ফ্যাসিলিটিগুলো নীরবে কভারেজ দাবি করার বদলে গেট ব্যর্থ করে।"
 
+#, fuzzy
+msgid "Text Editor"
+msgstr "GNOME টেক্সট এডিটর"
+
+#, fuzzy
+msgid "Text installer"
+msgstr "টেক্সট-ভিত্তিক ইনস্টলার"
+
 msgid "text setup wizard"
 msgstr "টেক্সট সেটআপ উইজার্ড"
 
@@ -11955,6 +14718,11 @@ msgstr "টেক্সট-ভিত্তিক ইনস্টলার"
 
 msgid "Text-based Installer"
 msgstr "টেক্সট-ভিত্তিক ইনস্টলার"
+
+msgid ""
+"That control talks to the monitor over DDC/CI, and some monitors ignore it. "
+"Use the monitor's own menu."
+msgstr ""
 
 msgid ""
 "That device tree describes the display pipeline and its HDMI output, so a "
@@ -11969,6 +14737,12 @@ msgid "That driver is "
 msgstr "সেই ড্রাইভারটি হলো "
 
 msgid ""
+"That is the fifteen-second rollback: a mode the panel cannot confirm is "
+"reverted, so a monitor that cannot show it does not leave you blind. Try a "
+"lower resolution or a smaller scale."
+msgstr ""
+
+msgid ""
 "That is why two of the six targets are labelled experimental and why release "
 "notes describe\n"
 "device images as a preview."
@@ -11976,6 +14750,10 @@ msgstr ""
 "এ কারণেই ছয়টি টার্গেটের মধ্যে দুটিকে পরীক্ষামূলক হিসেবে চিহ্নিত করা হয়েছে এবং এ "
 "কারণেই রিলিজ নোটগুলো\n"
 "ডিভাইস ইমেজগুলোকে প্রিভিউ হিসেবে বর্ণনা করে।"
+
+#, fuzzy
+msgid "That third package also carries "
+msgstr "ডেস্কটপ প্যাকেজটিও ইনস্টল করে "
 
 msgid "the "
 msgstr "দ্য "
@@ -11999,10 +14777,18 @@ msgstr ""
 "সরবরাহ করে না; ওয়ার্কফ্লো\n"
 " গিটহাব-হোস্টেড রানার অনুরোধ করতে থাকে।"
 
+msgid ""
+"The actions that ask, and what they are allowed to do, are listed below."
+msgstr ""
+
 msgid "The Adreno GPU firmware is in the initramfs too."
 msgstr "অ্যাড্রেনো GPU ফার্মওয়্যারটি initramfs-এও রয়েছে।"
 
 msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr "ইনস্টল করা অ্যাপ দেখানো UFlinux ফাইলসের অ্যাপলিকেশন পৃষ্ঠা"
+
+#, fuzzy
+msgid "The applications UFLinux builds or republishes itself."
 msgstr "ইনস্টল করা অ্যাপ দেখানো UFlinux ফাইলসের অ্যাপলিকেশন পৃষ্ঠা"
 
 msgid ""
@@ -12027,6 +14813,9 @@ msgstr ""
 "একটি সংশোধন প্রয়োজন, যা প্যাকেজকৃত বিল্ডে নেই; তাই বিল্ডটি একটি ছোট প্যাচ\n"
 "সহ GRUB কম্পাইল করে এবং একটি স্ট্যান্ডঅ্যালোন ইমেজ লিখে "
 
+msgid "The brightness slider does nothing on an external monitor."
+msgstr ""
+
 msgid "The browser client"
 msgstr "ব্রাউজার ক্লায়েন্ট"
 
@@ -12041,6 +14830,9 @@ msgstr "বিল্ডটি সেট করে "
 
 msgid "The build uses Clang, ThinLTO where supported, and "
 msgstr "বিল্ডটি Clang, ThinLTO ব্যবহার করে যেখানে সমর্থিত, এব "
+
+msgid "The button is a link of the form "
+msgstr ""
 
 msgid ""
 "The card waits briefly for its first images and shows icons for windows it "
@@ -12057,6 +14849,21 @@ msgstr ""
 " অনুমোদন করে এবং প্রতি কার্ডে সর্বোচ্চ ৬৪টি থাম্বনেইল ধরে রাখে, যার প্রতিটি সর্বোচ্চ "
 "৩২০ × ১৮০ পিক্সেল।\n"
 
+msgid ""
+"The catalogue is downloaded once and searched inside your browser, so "
+"results appear\n"
+"while you type and no search term is sent anywhere. The site is a snapshot "
+"of the\n"
+"repositories, rebuilt once a day, so something published in the last few "
+"hours may\n"
+"not be listed yet — the Store on the machine reads the live repository and "
+"will see\n"
+"it first. The web Store is deliberately not indexed by search engines, so\n"
+"searching the web for a UFLinux package usually finds this documentation "
+"rather than\n"
+"the catalog."
+msgstr ""
+
 msgid "the catalogue, the search index, the downloaded indexes and the icons"
 msgstr "ক্যাটালগ, সার্চ ইনডেক্স, ডাউনলোড করা ইনডেক্স এবং আইকনসমূহ"
 
@@ -12066,6 +14873,14 @@ msgid ""
 msgstr ""
 "ঘড়ি ConnMan-এর নিজস্ব SNTP ক্লায়েন্ট দিয়ে মিলিয়ে রাখা হয়, তাই আলাদা সময় ডিমন "
 "চলছে না।"
+
+msgid ""
+"The clock matters here: certificates are only as good as the time they are "
+"checked\n"
+"against, and UFLinux keeps the clock in step with public time servers "
+"through\n"
+"ConnMan. See "
+msgstr ""
 
 msgid ""
 "The clock opens a popover with a month-navigable calendar and a notification "
@@ -12082,6 +14897,14 @@ msgstr ""
 "একসাথে বাতিল করে। মাকো নিজেই সারসংক্ষেপ অনুযায়ী গ্রুপভুক্ত ডার্ক রাউন্ডেড কার্ড "
 "হিসেবে স্টাইল করা হয়েছে, যা\n"
 "টাস্কবারের উপরে নিচ-ডানে অ্যাঙ্কর করা আছে।"
+
+msgid "The clock popover with a calendar and the notification list"
+msgstr ""
+
+msgid ""
+"The commands UFLinux adds to a standard Alpine system, what each one takes, "
+"and where your own settings are stored."
+msgstr ""
 
 msgid "the compressor"
 msgstr "কম্প্রেসর"
@@ -12178,6 +15001,16 @@ msgstr ""
 "আসে\\n\n"
 
 msgid ""
+"The desktop image installs no SSH server, no web server and no print server "
+"of its\n"
+"own, so a machine sitting on a network listens to almost nothing: it asks "
+"for\n"
+"outgoing connections — DNS, time, updates — and does not accept incoming "
+"ones.\n"
+"Two things change that, and both are your decision:"
+msgstr ""
+
+msgid ""
 "The desktop includes Files, Software, System Information, Mission Center, "
 "Ptyxis,\n"
 "and media tools. Try the Firefox ESR-based UFLinux Web Browser from the "
@@ -12195,6 +15028,10 @@ msgstr ""
 "লাইভ অ্যাকাউন্টে নমুনা ছবি, সংগীত ও একটি ভিডিও রয়েছে। থাম্বনেইল বা পূর্বরূপ দেখতে "
 "ফাইল অ্যাপে একটি নমুনা খুলুন। অথবা সঙ্গে দেওয়া টেমপ্লেট থেকে একটি নথি তৈরি করতে "
 "ফোল্ডারের ভিতরে ডান ক্লিক করুন। দেখুন "
+
+#, fuzzy
+msgid "The desktop itself"
+msgstr "সব ডেস্কটপ"
 
 msgid "The desktop meta package pulls in "
 msgstr "ডেস্কটপ মেটা প্যাকেজটি টেনে আনে "
@@ -12233,6 +15070,12 @@ msgstr ""
 "টাস্কবার\n"
 "পছন্দগুলো থাকে "
 
+msgid "The desktop starts, but animations stutter or a window is garbled."
+msgstr ""
+
+msgid "The desktop, its settings, the session, defaults, installer and tools."
+msgstr ""
+
 msgid ""
 "The device build stage has tests for disk geometry, identifiers, package "
 "set, boot\n"
@@ -12244,6 +15087,13 @@ msgstr ""
 "কনফিগারেশন এবং বিল্ড-পরবর্তী ডিস্ক যাচাইয়ের জন্য পরীক্ষা থাকে, এবং প্রতিটি "
 "প্যাকেজের নাম\n"
 "লাইভ আলপাইন ও পিন করা নুরা ইনডেক্সের সঙ্গে যাচাই করা হয়।"
+
+msgid "The Email app asking you to add your first account"
+msgstr ""
+
+#, fuzzy
+msgid "The entries"
+msgstr "স্টেজসমূহ"
 
 msgid "The ESP carries both boot chains, and both read the same generated "
 msgstr "ESP উভয় বুট চেইন বহন করে, এবং উভয়ই একই জেনারেটেড "
@@ -12274,6 +15124,21 @@ msgstr "Orange Pi RV2-এর মতো SpacemiT K1 বোর্ডের জন�
 
 msgid "The Files index also powers "
 msgstr "ফাইল সূচীও ক্ষমতা প্রদান করে "
+
+msgid "The files that begin "
+msgstr ""
+
+msgid ""
+"The first is what the session thinks it is running, the second is the "
+"graphics path\n"
+"the compositor chose. "
+msgstr ""
+
+msgid "The first plain launch of "
+msgstr ""
+
+msgid "The Flatpak route"
+msgstr ""
 
 msgid ""
 "The flyout is a grid of square icons above the panel, four to eight columns "
@@ -12348,9 +15213,6 @@ msgstr ""
 "হার্ডওয়্যার পরীক্ষণ প্রয়োজন। Bluetooth (BlueZ) এবং ConnMan-এর WireGuard VPN "
 "সার্ভিস \n"
 "ডেস্কটপ মেটাতে অন্তর্ভুক্ত থাকে, কিন্তু এগুলোর কেবল ফিক্সচার-স্তরের যাচাই রয়েছে।"
-
-msgid "The greeter is ReGreet, running inside "
-msgstr "গ্রিটারটি হলো ReGreet, যা ভেতরে চলছে "
 
 msgid ""
 "The GRUB package installs a trigger that regenerates the bootloader "
@@ -12517,6 +15379,27 @@ msgid "The installer storage page listing example disks and partition options"
 msgstr "উদাহরণ ডিস্ক এবং পার্টিশন অপশনের তালিকাসহ ইনস্টলার স্টোরেজ পৃষ্ঠা"
 
 msgid ""
+"The installer turns the menu off when it finishes, because the machine boots "
+"the\n"
+"same way every time and the countdown only slows it down. To bring it back, "
+"open\n"
+msgstr ""
+
+msgid ""
+"The installer writes the system unencrypted, which is what makes a system "
+"that\n"
+"boots everywhere also boot on a machine with an unusual controller. Encrypt "
+"the\n"
+"data that leaves the machine: "
+msgstr ""
+
+msgid ""
+"The installer's optional suites — Office, Graphics, Development, HTPC,\n"
+"Virtualization and Gaming — add larger collections in one step. Choose them\n"
+"while installing, or install the same packages later from Store."
+msgstr ""
+
+msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
 "browser client, codecs, and how to enable it."
 msgstr ""
@@ -12529,6 +15412,9 @@ msgstr ""
 
 msgid "The kernel command line uses "
 msgstr "কার্নেল কমান্ড লাইন ব্যবহার করে "
+
+msgid "The kernel flavours, their modules and the NVIDIA driver pair."
+msgstr ""
 
 msgid ""
 "The kernel is installed from an APK and its version is pinned on the device "
@@ -12550,6 +15436,10 @@ msgstr ""
 "কার্নেলটি এখানে কম্পাইল করা হয় না। একটি রানের প্রথম ধাপে \n"
 " কার্নেল রিপোজিটরির সর্বশেষ রিলিজ নির্ণয় "
 
+#, fuzzy
+msgid "The key is installed by the "
+msgstr "ইনস্টল করা কার্নেল হলো "
+
 msgid "the layout, and every size"
 msgstr "লেআউট, এবং প্রতিটি আকার"
 
@@ -12559,6 +15449,13 @@ msgstr "পাতাটি হলো সরলীকৃত লোগো, যা 
 msgid "The leaf logo"
 msgstr "লিফ লোগো"
 
+msgid ""
+"The line that tells the Store this package is an application and which "
+"component it is. Alpine publishes no application metadata of its own, so "
+"without this line a program is a package with a name, not an entry in a "
+"catalogue."
+msgstr ""
+
 msgid "The live image includes the "
 msgstr "লাইভ ইমেজটি অন্তর্ভুক্ত করে "
 
@@ -12567,6 +15464,9 @@ msgstr "লাইভ ইমেজটি এর রুট ফাইলসিস�
 
 msgid "The live media carries "
 msgstr "লাইভ মিডিয়া বহন করে "
+
+msgid "The live media shows its own menu for thirty seconds on every boot: "
+msgstr ""
 
 msgid ""
 "The live root unpacks the desktop into tmpfs, whose default capacity is 75% "
@@ -12598,6 +15498,13 @@ msgstr ""
 "লাইভ সেশনটি সম্পূর্ণভাবে মিডিয়া থেকে চলে এবং ডেস্কটপে\n"
 " পৌঁছানোর জন্য নেটওয়ার্ক সংযো"
 
+#, fuzzy
+msgid "The local greeter runs inside "
+msgstr "গ্রিটারটি হলো ReGreet, যা ভেতরে চলছে "
+
+msgid "The local sign-in screen selects the last user. Choose "
+msgstr ""
+
 msgid ""
 "The login form posts to the gateway, which authenticates through the same "
 "PAM service, mints\n"
@@ -12613,8 +15520,17 @@ msgstr ""
 "চালায়, ফলে ব্রাউজার আসল RDP কথা বলে। টোকেন ছাড়া সেশন সম্পর্কিত কিছুই সার্ভার-"
 "সাইডে সংরক্ষিত হয় না।"
 
+msgid "The main Flatpak site. Most vendors publish here first."
+msgstr ""
+
 msgid "The mapping is handled by "
 msgstr "ম্যাপিংটি দ্বারা পরিচালিত হয় "
+
+msgid "The media is write-protected or mounted read-only."
+msgstr ""
+
+msgid "The menu then waits five seconds. "
+msgstr ""
 
 msgid "The module index is regenerated for the installed kernel."
 msgstr "ইনস্টল করা কার্নেলের জন্য মডিউল ইনডেক্স পুনরুৎপাদিত হয়।"
@@ -12632,6 +15548,16 @@ msgid ""
 "same\n"
 msgstr ""
 "মাল্টিমিডিয়া কীগুলি সরবরাহকৃত কম্পোজিটর কনফিগারেশনে একই-এর সাথে বাউন্ড করা আছে\n"
+
+msgid ""
+"The name UFLinux shows, when the upstream name is a project name rather than "
+"what the program is. "
+msgstr ""
+
+msgid ""
+"The name, icon, comment, categories and search keywords in the Start menu, "
+"the panel and Files."
+msgstr ""
 
 msgid ""
 "The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, "
@@ -12652,8 +15578,15 @@ msgstr ""
 "7.4 সিরিজের সর্বশেষ রিলিজ, রিলিজ প্রার্থীসহ, কারণ এর প্যাচ সেট 7.4-এর জন্য লেখা, "
 "সাথে Orange Pi RV2 প্যাচ সেট এবং ট্রিতে থাকা "
 
+msgid "The normal boot: graphical desktop, quiet messages, startup animation."
+msgstr ""
+
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr "অনবোর্ড AIC USB Wi-Fi ডিভাইস ("
+
+#, fuzzy
+msgid "The optional "
+msgstr " অপশন\n"
 
 msgid ""
 "The optional Nura repository is a separate distribution. When the Alpine "
@@ -12717,8 +15650,22 @@ msgstr "প্যাকেজ তালিকা"
 msgid "The package manager is "
 msgstr "প্যাকেজ ম্যানেজার হল "
 
+msgid "The package manager is too old for the repository format. Follow the "
+msgstr ""
+
 msgid "The package set is the desktop meta plus the UFLinux "
 msgstr "প্যাকেজ সেটটি হলো ডেস্কটপ মেটা এবং UFLinux "
+
+msgid ""
+"The packaged copy is smaller, uses the system libraries, and updates with\n"
+"everything else."
+msgstr ""
+
+#, fuzzy
+msgid "The page names are "
+msgstr ""
+". স্যুটের নাম\n"
+"গুলো হলো "
 
 msgid ""
 "The page tells you the truth in words: whether printing is off, enabled at "
@@ -12754,6 +15701,9 @@ msgstr ""
 "করা হয় না। বর্তমান IPv4 এবং IPv6\n"
 "রুটগুলো UI-তে দৃশ্যমান থাকে।"
 
+msgid "The panel, Start menu or desktop icons stopped behaving."
+msgstr ""
+
 msgid "The physical power button"
 msgstr "ফিজিক্যাল পাওয়ার বাটন"
 
@@ -12786,6 +15736,9 @@ msgstr ""
 "x86_64 মেশিনের জন্য প্রিইনস্টলড UFLinux ডিস্ক ইমেজ, যেখানে BIOS এবং UEFI একটি "
 "ডিস্কে বুট হয়।"
 
+msgid "The Printing page in Settings with the enable switch"
+msgstr ""
+
 msgid ""
 "The progress bar shows the current installation stage. You can retry or "
 "skip\n"
@@ -12801,8 +15754,18 @@ msgstr ""
 "এর পাওয়ার মেনু নিষ্ক্রিয় করে। ডেস্কটপ সংস্করণে, আপনি উইন্ডো\n"
 "টি বন্ধ করে অগ্রগতি দেখার জন্য আবার খুলতে পারেন।"
 
+msgid "The Ptyxis terminal running a few commands"
+msgstr ""
+
+msgid "The radio is off until you ask."
+msgstr ""
+
 msgid "The real BusyBox "
 msgstr "প্রকৃত বাজিবক্স "
+
+#, fuzzy
+msgid "The recipe"
+msgstr "ব্রাউজার ক্লায়েন্ট"
 
 msgid ""
 "The recorder reads state and metadata; it does not change hardware settings "
@@ -12842,6 +15805,9 @@ msgstr ""
 msgid "the repositories themselves, which stay the system's"
 msgstr "রিপোজিটরিগুলো নিজেরাই, যা সিস্টেমের"
 
+msgid "The root account exists but has no usable password, so "
+msgstr ""
+
 msgid ""
 "The root partition grows to fill the virtual disk on first boot, so "
 "enlarging the image\n"
@@ -12856,6 +15822,12 @@ msgstr "নির্বাচিত ফোল্ডারের জন্য অ
 
 msgid "the same "
 msgstr "একই "
+
+#, fuzzy
+msgid "The same address serves four architectures — "
+msgstr ""
+"প্রতিটি\n"
+"আর্কিটেকচারের স্বাক্ষরিত ইনডেক্স হলো "
 
 msgid "The same menu, for keyboards with only one Super key"
 msgstr "একই মেনু, কেবল একটি Super কীযুক্ত কিবোর্ডের জন্য"
@@ -12874,6 +15846,13 @@ msgstr "একই সোর্স, Alpine-এর স্থিতিশীল Vir
 msgid ""
 "the same, plus the latest NVIDIA open GPU kernel modules as a third package"
 msgstr "একই, সাথে সর্বশেষ NVIDIA ওপেন GPU কার্নেল মডিউলস তৃতীয় প্যাকেজ হিসেবে"
+
+#, fuzzy
+msgid "The screen"
+msgstr "স্ক্রিন লক করুন"
+
+msgid "The screen locks me out when I connect remotely."
+msgstr ""
 
 msgid ""
 "The search field takes focus when available. Arrow keys move through results "
@@ -12925,6 +15904,16 @@ msgid ""
 msgstr ""
 "সিস্টেম প্যাকেজ, কার্নেল এবং অ্যাপ্লিকেশনের জন্য স্বাক্ষরিত UFLinux রিপোজিটরি, এবং "
 "সাথে সাথে Alpine "
+
+#, fuzzy
+msgid "The signed, compressed index for one architecture."
+msgstr ""
+"প্রতিটি\n"
+"আর্কিটেকচারের স্বাক্ষরিত ইনডেক্স হলো "
+
+#, fuzzy
+msgid "The signing key."
+msgstr "সাইনিং কী"
 
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
 msgstr "Simp1e স্কিম এবং এর Adwaita-dark ভ্যারিয়েন্ট (দুটি)"
@@ -12996,8 +15985,17 @@ msgstr ""
 "স্টোরটি ডিফল্টভাবে অ্যাপ\n"
 "ব্রাউজিং থেকে সিস্টেম টুল, লাইব্রেরি এবং অন্যান্য ক "
 
+msgid ""
+"The Store page: summary, description, screenshots, licence, homepage, "
+"categories."
+msgstr ""
+
 msgid "The store's source is "
 msgstr "স্টোরের উৎস হলো "
+
+#, fuzzy
+msgid "The swap file "
+msgstr "সোয়াপফাইল"
 
 msgid "The swapfile"
 msgstr "সোয়াপফাইল"
@@ -13041,6 +16039,11 @@ msgid "The two "
 msgstr "দুটি "
 
 msgid ""
+"The UFLinux boot menu, what each entry does, and how to get a machine back "
+"when the desktop will not start."
+msgstr ""
+
+msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
 msgstr "UFLinux C লাইব্রেরি: runtime, dev, debug, utils, libintl (পাঁচ) — দেখুন "
 
@@ -13067,6 +16070,9 @@ msgstr ""
 "UFLinux কার্নেল ফ্লেভার, সেগুলো কীভাবে বিল্ড ও সাইন করা হয়, ডিফল্ট CPU-মিটিগেশন "
 "নীতি, এবং সিস্টেম যে I/O ও মেমরি টিউনিং প্রয়োগ করে।"
 
+msgid "The UFLinux login screen with one account selected and a Login button"
+msgstr ""
+
 msgid ""
 "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\n"
 "with the taskbar panels, which use plain GTK4 inside the desktop shell."
@@ -13081,6 +16087,9 @@ msgstr "নেটওয়ার্ক মেনু খোলা অবস্থ
 msgid "The UFLinux Web Browser in its dark appearance"
 msgstr "ডার্ক লুকে থাকা UFLinux ওয়েব ব্রাউজার"
 
+msgid "The UFLinux web Store front page with featured apps"
+msgstr ""
+
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
 msgstr "আনকম্প্রেসড ছবিটি 6144 MiB, অথবা 5120 MiB এর জন্য "
 
@@ -13093,8 +16102,27 @@ msgstr "একীভূত ডেস্কটপটি হলো ডিফল্
 msgid "The upstream bootloader splash is kept unaltered as "
 msgstr "আপস্ট্রিম বুটলোডার স্প্ল্যাশটি অপরিবর্তিত রাখা হয় যেহেতু "
 
+msgid "The upstream source is pinned to a release or commit with a checksum."
+msgstr ""
+
 msgid "The USB RTL8153 Ethernet device ("
 msgstr "USB RTL8153 ইথারনেট ডিভাইস ("
+
+msgid "The volume is encrypted. Enter its passphrase to open it."
+msgstr ""
+
+msgid "The volume is nearly full, so a copy into it may fail."
+msgstr ""
+
+msgid ""
+"The volume, brightness and mute verbs are what the keyboard's media keys "
+"run, so\n"
+"a binding you add yourself can use exactly the same command. A script that "
+"needs\n"
+"a password-free action passes JSON on standard input; the password is never "
+"an\n"
+"argument, so it cannot appear in a process list."
+msgstr ""
 
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
 msgstr "ওয়ালপেপার নির্বাচক বান্ডেলকৃত সংগ্রহ থেকে শুরু হয়, এবং\n"
@@ -13108,6 +16136,15 @@ msgstr ""
 
 msgid "The web Store"
 msgstr "ওয়েব দোকান"
+
+msgid "The web Store lists apps you can install on UFLinux."
+msgstr ""
+
+msgid "The web, with uBlock Origin and a codec filter"
+msgstr ""
+
+msgid "The window layouts you saved."
+msgstr ""
 
 msgid ""
 "The wizard offers the same disk choices and software suites as the "
@@ -13158,6 +16195,10 @@ msgstr "তারপর বিল্ড অ্যাটেস্টেশনট�
 msgid "There is no "
 msgstr "কিছু নেই "
 
+#, fuzzy
+msgid "There is no root password"
+msgstr "কিছু নেই "
+
 msgid ""
 "These are QEMU software-rendering measurements. Background figures include "
 "the session service\n"
@@ -13177,11 +16218,21 @@ msgstr "এগুলো হলো প্যাকেজকৃত ডিফল্
 msgid "These controls help reproducibility, but "
 msgstr "এই নিয়ন্ত্রণগুলো পুনরুৎপাদনযোগ্যতায় সহায়তা করে, কিন্তু "
 
+msgid ""
+"These names are the ones the Start menu, the taskbar and Files show. The "
+"name in\n"
+"brackets is the upstream project, which is what a repository calls the same "
+"app."
+msgstr ""
+
 msgid "These pages are a reader-facing rewrite of the developer notes in "
 msgstr "এই পৃষ্ঠাগুলো ডেভেলপার নোটসমূহের পাঠক-অভিমুখী প "
 
 msgid "These steps describe the current installer. See "
 msgstr "এই ধাপগুলো বর্তমান ইনস্টলারকে বর্ণনা করে। দেখুন "
+
+msgid "third"
+msgstr ""
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr "এই ডকুমেন্টেশন সাইটটি ...-এর ডেভেলপার নোট থেকে উদ্ভূত\n"
@@ -13295,8 +16346,26 @@ msgstr ""
 "ইন স্ক্রিন রিডার বা অন-স্ক্রিন কীবোর্ড নেই। লিনাক্সের আদর্শ অ্যাক্সেসিবিলিটি বাসে কথা "
 "বলা দূরবর্তী সহায়ক টুল আলাদা আলাদা অ্যাপে কাজ করতে পারে, কিন্তু মূল ছবির অংশ নয়।"
 
+msgid "Toggle the output and the input."
+msgstr ""
+
 msgid "Toggle the virtual desktop Overview"
 msgstr "ভার্চুয়াল ডেস্কটপ সামগ্রিক বিবরণ প্রদর্শন/ আড়াল করো"
+
+msgid "Torrents and magnet links"
+msgstr ""
+
+msgid ""
+"Translations come from the application when it ships them. Where it does "
+"not, UFLinux\n"
+"supplies the launcher wording, which is why the Start menu reads in one "
+"language\n"
+"instead of a mixture. Icons come from the installed icon theme, with Adwaita "
+"as the\n"
+"fallback; an application that ships no usable icon is the one case where a "
+"UFLinux\n"
+"recipe adds artwork of its own, and\n"
+msgstr ""
 
 msgid "Trash"
 msgstr "ট্র্যাশ"
@@ -13307,8 +16376,25 @@ msgstr "ট্র্যাশ এবং Bluetooth"
 msgid "Tray icons"
 msgstr "ট্রে আইকন"
 
+msgid "Troubleshooting"
+msgstr ""
+
+msgid "Trust"
+msgstr ""
+
 msgid "Try again"
 msgstr "পুনরায় চেষ্টা"
+
+msgid ""
+"Try another port, and for an external drive another cable: most\n"
+"\"dead\" drives are a cable."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Try or\n"
+"install UFlinux"
+msgstr "UFlinux ইনস্টল করুন"
 
 msgid "Try the keys you plan to use in your password."
 msgstr ""
@@ -13325,11 +16411,30 @@ msgstr ""
 "UFLinux-এ ছাপা ও স্ক্যান চালু করুন, একটি প্রিন্টার যোগ করুন, আর নথি স্ক্যানার ব্যবহার "
 "করুন।"
 
+#, fuzzy
+msgid "Turn printing on to add a printer and share jobs on your network."
+msgstr ""
+"UFLinux-এ ছাপা ও স্ক্যান চালু করুন, একটি প্রিন্টার যোগ করুন, আর নথি স্ক্যানার ব্যবহার "
+"করুন।"
+
+#, fuzzy
+msgid "Turn the CPU vulnerability workarounds back on from the next boot."
+msgstr "CPU দুর্বলতার কার্যকর সমাধান"
+
+#, fuzzy
+msgid "Turning a repository source on or off"
+msgstr "যখন একটি রিপোজিটরি উত্"
+
 msgid "Turning it off"
 msgstr "এটি বন্ধ করা"
 
 msgid "Turning printing on"
 msgstr "ছাপা চালু করা"
+
+msgid ""
+"Two app stores come ready to use on UFLinux. Where Flatpak apps come from, "
+"where they are installed, and how they update."
+msgstr ""
 
 msgid "Two consequences follow:"
 msgstr "দুটি পরিণতি অনুসরণ করে:"
@@ -13337,8 +16442,31 @@ msgstr "দুটি পরিণতি অনুসরণ করে:"
 msgid "Two decisions, both about what happens before the desktop appears."
 msgstr "দুটি সিদ্ধান্ত, উভয়ই ডেস্কটপ প্রদর্শিত হওয়ার আগে কী ঘটে তা নিয়ে।"
 
+msgid "Two deliberate trade-offs"
+msgstr ""
+
 msgid "Two levers make the desktop easier to read:"
 msgstr "দুটি লিভার ডেস্কটপকে বেশি পাঠযোগ্য করে:"
+
+msgid ""
+"Two more choices are readable from a running machine. Transparent huge pages "
+"default\n"
+"to "
+msgstr ""
+
+msgid "Two small tools come with Disks for the same job from the other end:"
+msgstr ""
+
+msgid "Two things that look like bugs and are not"
+msgstr ""
+
+msgid "Two things worth knowing about the session"
+msgstr ""
+
+msgid ""
+"Two ways to\n"
+"install"
+msgstr ""
 
 msgid "Two websites cover the same software from two points of view: the "
 msgstr "দুটি ওয়েবসাইট একই সফটওয়্যার দুটি দিক থেকে ঢাকে: "
@@ -13391,10 +16519,10 @@ msgid ""
 "mechanisms and are\n"
 "unaffected."
 msgstr ""
-"UEFI বুট কাজ করে, কিন্তু এই ইমেজগুলো নিবন্ধিত UEFI Secure Boot সিগনেচার প্রদান করে "
-"না� Secure Boot নিষ্ক্রিয় রেখে \n"
-" বুট করুন। APK এবং modloop সিগনেচার আলাদা পদ্ধতি এবং এগুলো\n"
-" অক্ষত থাকে।"
+"UEFI বুট কাজ করে, কিন্তু এই ইমেজগুলোতে এনরোল করা UEFI Secure Boot স্বাক্ষর দেওয়া "
+"নেই।\n"
+"Secure Boot নিষ্ক্রিয় রেখে বুট করুন। APK ও modloop স্বাক্ষর আলাদা প্রক্রিয়া এবং তার\n"
+"কোনও প্রভাব পড়বে না।"
 
 msgid ""
 "UEFI boot works, but these images do not provide enrolled UEFI Secure Boot "
@@ -13407,6 +16535,10 @@ msgstr ""
 "না। Secure Boot নিষ্ক্রিয় করে\n"
 "গেস্টটি চালান। APK এবং modloop সিগনেচার আলাদা পদ্ধতি এবং\n"
 "এ"
+
+#, fuzzy
+msgid "UEFI firmware"
+msgstr "ফার্মওয়্যার"
 
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr "UEFI GRUB মেনু, সিরিয়াল ইনস্টলেশন এবং ইনস্টল করা XFS রিবুট"
@@ -13428,6 +16560,14 @@ msgstr "UFLinux"
 
 msgid "UFLinux "
 msgstr "UFLinux "
+
+msgid ""
+"UFLinux boots through GRUB, which offers a small menu before the system "
+"starts.\n"
+"The installation writes the menu once and keeps it out of the way "
+"afterwards, so\n"
+"an ordinary restart shows the startup animation and then the sign-in screen."
+msgstr ""
 
 msgid "UFLinux boots with "
 msgstr "UFLinux এর সাথে বুট হয় "
@@ -13501,6 +16641,14 @@ msgid ""
 msgstr ""
 "UFLinux হলো একটি স্বাধীন, হালকা ওজনের লিনাক্স ডিস্ট্রিবিউশন যা আলপাইন লিনাক্সের "
 "উপর নির্মিত এবং এর নিজস্ব Wayland ডেস্কটপ রয়েছে।"
+
+msgid ""
+"UFLinux is built on Alpine and keeps its security model, with two changes "
+"you will\n"
+"notice straight away: the root account is locked, and almost everything that "
+"needs\n"
+"it happens through a prompt for "
+msgstr ""
 
 msgid "UFLinux ISO initramfs and signed modloop images use "
 msgstr "UFLinux ISO initramfs এবং সাইনড modloop ইমেজগুলো ব্যবহার করে "
@@ -13682,6 +16830,12 @@ msgstr "UFlinux-project/store"
 msgid "UFLinux's own code and packages are "
 msgstr "UFLinux-এর নিজস্ব কোড এ "
 
+#, fuzzy
+msgid "Under "
+msgstr ""
+"\n"
+"নিচে "
+
 msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls "
 "the stock\n"
@@ -13689,6 +16843,9 @@ msgid ""
 msgstr ""
 "নিচে, সেশন সার্ভিস libcups বা libsane-এর কোনোটির সঙ্গেই লিঙ্ক করে না: এটি স্টক\n"
 "কমান্ড-লাইন টুল"
+
+msgid "Undo the last change."
+msgstr ""
 
 msgid "Unmount"
 msgstr "আনমাউন্ট"
@@ -13699,6 +16856,14 @@ msgid ""
 msgstr ""
 "ইনস্টল করা সিস্টেম বুট করার আগে টার্গেট ফাইলসিস্টেমগুলো আনমাউন্ট করুন এবং মিডিয়াটি "
 "অপসারণ করুন।"
+
+#, fuzzy
+msgid "Unsupported"
+msgstr "সমর্থিত"
+
+#, fuzzy
+msgid "Update All"
+msgstr "আপডেট"
 
 msgid "Update the "
 msgstr "আপডেট করুন "
@@ -13789,6 +16954,9 @@ msgstr "user / user"
 msgid "User preferences live under "
 msgstr "ব্যবহারকারীর পছন্দসমূহ "
 
+msgid "Users"
+msgstr ""
+
 msgid ""
 "userspace for the open NVIDIA kernel modules: driver, libraries, utilities, "
 "firmware, OpenCL (five)"
@@ -13834,6 +17002,12 @@ msgstr "একটি ডাউনলোড যাচাই করা"
 msgid "Verifying published artifacts"
 msgstr "প্রকাশিত আর্টিফ্যাক্টগুলি যাচাই করা"
 
+msgid "Video files and streams"
+msgstr ""
+
+msgid "Video Player"
+msgstr ""
+
 msgid "VideoCore firmware"
 msgstr "VideoCore ফার্মওয়্যার"
 
@@ -13842,6 +17016,9 @@ msgstr "VideoCore ফার্মওয়্যার সহ "
 
 msgid "VideoCore firmware, which loads the kernel directly"
 msgstr "VideoCore ফার্মওয়্যার, যা সরাসরি কার্নেল লোড করে"
+
+msgid "Videos"
+msgstr ""
 
 msgid "View and sort"
 msgstr "দেখুন ও সাজান"
@@ -13872,6 +17049,9 @@ msgstr ""
 "ফিট, রঙ এবং\n"
 "প্রতি-আউটপুট পছন্দ। রেসিডেন্ট ডেস্কটপ শেল নিজেই ব্যাকগ্রাউন্ড\n"
 "পৃষ্ঠে সেগুলো আঁকে — কোনো আলাদা ওয়ালপেপার ডেমন নেই।"
+
+msgid "Wallpaper, theme choice, sign-in picture."
+msgstr ""
 
 # Matched against installed GNOME translation catalogs.
 msgid "Wallpapers"
@@ -13913,11 +17093,19 @@ msgstr "একটি সেশনের খরচ কত"
 msgid "What about Secure Boot?"
 msgstr "সিকিউর বুট ব্যাপারে কী?"
 
+#, fuzzy
+msgid "What asks for a password"
+msgstr "পাসওয়ার্ড ছাড়া"
+
 msgid "What enabling does to the network"
 msgstr "চালু করলে নেটওয়ার্কের জন্য কী হয়"
 
 msgid "What every target does get checked"
 msgstr "প্রতিটি টার্গেট কী কী যাচাই করা হয়"
+
+#, fuzzy
+msgid "What Files says"
+msgstr "এটি কী"
 
 msgid "What gets written"
 msgstr "কী লেখা হয়"
@@ -13925,6 +17113,10 @@ msgstr "কী লেখা হয়"
 msgid ""
 "What has actually been tested, with the measured numbers — and what has not."
 msgstr "পরিমাপ করা সংখ্যাসহ আসলে কী কী পরীক্ষা করা হয়েছে — এবং কী কী হয়নি।"
+
+#, fuzzy
+msgid "What is built"
+msgstr "এটি কীভাবে বিল্ড করা হয়?"
 
 msgid "What is covered"
 msgstr "কী অন্তর্ভুক্ত"
@@ -13935,17 +17127,41 @@ msgstr "ছবিতে কী আছে"
 msgid "What is in the library"
 msgstr "লাইব্রেরিতে কী আছে"
 
+#, fuzzy
+msgid "What is reachable from the network"
+msgstr "চালু করলে নেটওয়ার্কের জন্য কী হয়"
+
 msgid "What is UFLinux?"
 msgstr "UFLinux কী?"
 
+#, fuzzy
+msgid "What it decides"
+msgstr "এটি কী করে"
+
 msgid "What it does"
+msgstr "এটি কী করে"
+
+#, fuzzy
+msgid "What it holds"
 msgstr "এটি কী করে"
 
 msgid "What it is"
 msgstr "এটি কী"
 
+#, fuzzy
+msgid "What it is for"
+msgstr "এটি কার জন্য"
+
+#, fuzzy
+msgid "What it means"
+msgstr "এটি কী পরিমাপ করেছে"
+
 msgid "What it measured"
 msgstr "এটি কী পরিমাপ করেছে"
+
+#, fuzzy
+msgid "What it needs at runtime"
+msgstr "ছবিতে কী আছে"
 
 msgid "What lives there"
 msgstr "সেখানে কী বাস করে"
@@ -13959,11 +17175,29 @@ msgstr "বিজ্ঞপ্তি কে পাঠায়"
 msgid "What starts when you sign in"
 msgstr "ঢোকার সময় যা চলে"
 
+msgid "What the browser does by default"
+msgstr ""
+
+#, fuzzy
+msgid "What the entries actually change"
+msgstr "পরীক্ষাগুলো আসলে কী অনুশীলন করে"
+
+msgid "What the feed holds, per package and architecture."
+msgstr ""
+
 msgid "What the initramfs carries"
 msgstr "initramfs কী বহন করে"
 
+#, fuzzy
+msgid "What the Install button does"
+msgstr "প্রতিটি রান কী করে"
+
 msgid "What the lockfile pins"
 msgstr "lockfile কী ফিক্স করে"
+
+#, fuzzy
+msgid "What the repository holds"
+msgstr "পেজেস রিপোজিটরি সরবরাহ করে "
 
 msgid "What the test suite checks"
 msgstr "টেস্ট স্যুট কী পরীক্ষা করে"
@@ -13977,6 +17211,15 @@ msgid ""
 msgstr ""
 "UFLinux সেশনটি কী কী নিয়ে গঠিত — Pila, uflinux-desktop শেল, সেশন সার্ভিস, এবং "
 "ডেলিভার করা অ্যাপ্লিকেশনগুলো।"
+
+#, fuzzy
+msgid "What to do"
+msgstr "এটি কী করে"
+
+msgid ""
+"What to do when something on a UFLinux desktop does not behave — by symptom, "
+"with the commands that answer the question."
+msgstr ""
 
 msgid "What to expect on unusual hardware"
 msgstr "অস্বাভাবিক হার্ডওয়্যারে কী আশা করা যায়"
@@ -14032,8 +17275,21 @@ msgstr ""
 msgid "When installation finishes, choose "
 msgstr "ইনস্টলেশন শেষ হলে, নির্বাচন করুন "
 
+msgid ""
+"When several sources offer one application, Store shows one page for it and "
+"lists\n"
+"the copies under "
+msgstr ""
+
 msgid "When something fails"
 msgstr "যখন কিছু ব্যর্থ হয়"
+
+#, fuzzy
+msgid "When the desktop will not start"
+msgstr "ডেস্কটপ না দেখালে"
+
+msgid "When the machine feels slow"
+msgstr ""
 
 msgid "When to use a PC image instead of the ISO"
 msgstr "ISO-এর পরিবর্তে PC ইমেজ কখন ব্যবহার করবেন"
@@ -14047,17 +17303,32 @@ msgstr "কোথায়"
 msgid "Where configuration lives"
 msgstr "কনফিগারেশন কোথায় থাকে"
 
+msgid "Where do my desktop settings live, and how do I start over?"
+msgstr ""
+
 msgid "Where each asset comes from"
 msgstr "প্রতিটি অ্যাসেট কোথা থেকে আসে"
 
 msgid "Where is "
 msgstr "কোথায় আছে "
 
+#, fuzzy
+msgid "Where it runs"
+msgstr "কোথায় আছে "
+
 msgid "Where the files are"
+msgstr "ফাইলগুলো কোথায় আছে"
+
+#, fuzzy
+msgid "Where the files go"
 msgstr "ফাইলগুলো কোথায় আছে"
 
 msgid "Where the kernel comes from"
 msgstr "কার্নেল কোথা থেকে আসে"
+
+#, fuzzy
+msgid "Where things take space"
+msgstr "সেটিংস ওয়ার্কস্পেস"
 
 msgid "Where to file things"
 msgstr "বিষয়গুলো কোথায় ফাইল করবেন"
@@ -14078,10 +17349,19 @@ msgid ""
 msgstr "UFLinux কোথায় বিজ্ঞপ্তি দেখায়, কীভাবে পরে পড়বেন, আর কীভাবে মুছে ফেলবেন।"
 
 msgid ""
+"Where UFLinux software comes from: the signed repository, its signing key, "
+"what the server keeps, and how apk reads it."
+msgstr ""
+
+msgid ""
 "Where UFLinux's icons, wallpapers and logo come from, and what licences "
 "apply."
 msgstr ""
 "UFLinux-এর আইকন, ওয়ালপেপার ও লোগো কোথা থেকে আসে, এবং কোন লাইসেন্সগুলো প্রযোজ্য।"
+
+#, fuzzy
+msgid "Where your own settings are"
+msgstr "আপনার নিজস্ব সেটিংস থাকে "
 
 msgid "Which artifact to trust most"
 msgstr "কোন আর্টিফ্যাক্টকে সবচেয়ে বেশি বিশ্বাস করা উচিত"
@@ -14095,6 +17375,9 @@ msgid ""
 msgstr ""
 "UFLinux কোন কোন CPU আর্কিটেকচারের জন্য ISO তৈরি করে, এবং তার মধ্যে কতটা আসলে বুট-"
 "টেস্ট করা হয়েছে।"
+
+msgid "Which graphics path the compositor is using."
+msgstr ""
 
 msgid "Which layout"
 msgstr "কোন লেআউট"
@@ -14126,6 +17409,12 @@ msgid ""
 msgstr ""
 "কেন UFLinux ISO-গুলো initramfs এবং modloop-এর জন্য Zstandard ব্যবহার করে, এবং "
 "তা image আকারে কী পরিবর্তন এনেছে।"
+
+msgid "Why you may not see the menu"
+msgstr ""
+
+msgid "Wi-Fi is blocked."
+msgstr ""
 
 # Matched against installed GNOME translation catalogs.
 msgid "Window"
@@ -14174,6 +17463,9 @@ msgstr "আর্কাইভের সাথে কাজ করা"
 msgid "Workarounds for CPU vulnerabilities."
 msgstr "CPU দুর্বলতার জন্য ওয়ার্কঅরাউন্ড।"
 
+msgid "Write a hardware report without running any benchmark."
+msgstr ""
+
 msgid "Write the "
 msgstr "লিখুন "
 
@@ -14181,6 +17473,10 @@ msgid "Write the ISO to a USB stick with GNOME Disks, "
 msgstr "GNOME Disks দিয়ে ISO-টি USB স্টিকে লিখুন, "
 
 msgid "Writing an image"
+msgstr "ইমেজ লেখা"
+
+#, fuzzy
+msgid "Writing an image to a stick"
 msgstr "ইমেজ লেখা"
 
 msgid "Writing it"
@@ -14205,6 +17501,9 @@ msgstr "HFS"
 msgid "XFS on thin LVM"
 msgstr "থিন LVM-এ XFS"
 
+msgid "Yes — "
+msgstr ""
+
 msgid ""
 "Yes — put a file in the right place and it replaces the packaged default "
 "rather than\n"
@@ -14216,6 +17515,12 @@ msgstr ""
 
 msgid "Yes. The "
 msgstr "হ্যাঁ। দ্য "
+
+#, fuzzy
+msgid "Yes. The Store hides libraries and system tools from browsing, so "
+msgstr ""
+"স্টোরটি ডিফল্টভাবে অ্যাপ\n"
+"ব্রাউজিং থেকে সিস্টেম টুল, লাইব্রেরি এবং অন্যান্য ক "
 
 msgid "You can change these preferences later in "
 msgstr "আপনি এই পছন্দগুলো পরে পরিবর্তন করতে পারেন "
@@ -14241,6 +17546,14 @@ msgstr "এসবই চাক্ষুষভাবে করা যায় "
 
 msgid "You can finish setup without a network connection."
 msgstr "আপনি নেটওয়ার্ক সংযোগ ছাড"
+
+msgid "You can type the same words yourself. Highlight an entry, press "
+msgstr ""
+
+msgid ""
+"You edited that file and the update would have overwritten it. Compare the "
+"two and keep one. See "
+msgstr ""
 
 msgid ""
 "you want a re-flashable golden image: a known-good disk state you can put "
@@ -14283,8 +17596,33 @@ msgstr "আপনার পছন্দ"
 msgid "Your installed system is unaffected"
 msgstr "আপনার ইনস্টল করা সিস্টেম অক্ষুণ্ণ থাকে"
 
+#, fuzzy
+msgid "Your own compositor settings, if you added any."
+msgstr "আপনার নিজস্ব সেটিংস থাকে "
+
+#, fuzzy
+msgid "Your own files live in "
+msgstr "আপনার নিজস্ব সেটিংস থাকে "
+
+msgid "Your own files, ready to open"
+msgstr ""
+
 msgid "Your own settings live under "
 msgstr "আপনার নিজস্ব সেটিংস থাকে "
+
+#, fuzzy
+msgid "Your password"
+msgstr " রুট পাসওয়ার্ড:"
+
+msgid "Your password, for that one tab."
+msgstr ""
+
+msgid "Your password, from the panel that changes it."
+msgstr ""
+
+#, fuzzy
+msgid "Your password."
+msgstr " রুট পাসওয়ার্ড:"
 
 msgid ""
 "your preferences, including the source order and per-application choices"
@@ -14319,6 +17657,25 @@ msgstr "zswap"
 
 msgid "zswap "
 msgstr "জেডসোয়াপ "
+
+#~ msgid ""
+#~ " — a single-window compositor used only for the\n"
+#~ "login screen, not for the desktop. Signing in runs "
+#~ msgstr ""
+#~ " — শুধুমাত্র লগইন স্ক্রিনের জন্য ব্যবহৃত একক-উইন্ডো কম্পোজিটর, ডেস্কটপের জন্য নয়। "
+#~ "লগইন করা হচ্ছে "
+
+#~ msgid " option. Pila uses the "
+#~ msgstr " অপশন। পিলা ব্যবহার করে "
+
+#~ msgid "Greeter"
+#~ msgstr "গ্রিটার"
+
+#~ msgid "ReGreet (one)"
+#~ msgstr "রিগ্রিট (এক)"
+
+#~ msgid "ReGreet with the adw-gtk3 dark theme"
+#~ msgstr "adw-gtk3 ডার্ক থিম দিয়ে ReGreet"
 
 #~ msgid ""
 #~ "\n"
@@ -14534,9 +17891,6 @@ msgstr "জেডসোয়াপ "
 #~ msgid " DNS record (a "
 #~ msgstr " DNS রেকর্ড (একটি "
 
-#~ msgid " elsewhere — "
-#~ msgstr " অন্যত্র — "
-
 #~ msgid " environment to allow deployment from version tags such as "
 #~ msgstr " এমন ভার্সন ট্যাগ থেকে ডিপ্লয়মেন্ট অনুমোদন করার জন্য পরিবেশ, যেমন "
 
@@ -14589,9 +17943,6 @@ msgstr "জেডসোয়াপ "
 
 #~ msgid " for what else changes when you take over a fork."
 #~ msgstr " ফোর্ক নিজের দখলে নিলে আর কী বদলায়?"
-
-#~ msgid " from "
-#~ msgstr " থেকে "
 
 #~ msgid ""
 #~ " from a plain public-key PEM, so an X.509 certificate is not accepted\n"
@@ -14731,9 +18082,6 @@ msgstr "জেডসোয়াপ "
 #~ " কাস্টম APK-এর।\n"
 #~ "পরবর্তী প্রকাশনা এর ইতিহাস বিদ্যমান Pages রিপোজিটরি থেকে সংগ্রহ করে। আপস্ট্রিম\n"
 #~ "প্যাকেজ এবং ISO গু"
-
-#~ msgid " on "
-#~ msgstr " এর উপর "
 
 #~ msgid ""
 #~ " on every architecture. Only x86_64 and aarch64 install a UFLinux kernel\n"
@@ -15022,9 +18370,6 @@ msgstr "জেডসোয়াপ "
 #~ msgid ", from the apps repository)"
 #~ msgstr ", অ্যাপস রিপোজিটরি থেকে)"
 
-#~ msgid ", label "
-#~ msgstr ", লেবেল "
-
 #~ msgid ", pinned in the "
 #~ msgstr ", এ-তে আটকে আছে "
 
@@ -15177,9 +18522,6 @@ msgstr "জেডসোয়াপ "
 #~ msgstr ""
 #~ "একটি ভার্সন ট্যাগ রিলিজ প্যাকেজ সেট তৈরি করে এবং কীটি কেবল বিশ্বস্ত সাইনিং,\n"
 #~ "অ্যাসেম্বলি ও পা"
-
-#~ msgid "Add the "
-#~ msgstr "যোগ করুন "
 
 #~ msgid ""
 #~ "An installed UFLinux system is an Alpine system. Updates are ordinary "
@@ -15517,9 +18859,6 @@ msgstr "জেডসোয়াপ "
 #~ msgid "separate"
 #~ msgstr "আলাদা করুন"
 
-#~ msgid "Settings → Pages"
-#~ msgstr "সেটিংস → পৃষ্ঠা"
-
 #~ msgid "Settings → Secrets and variables → Actions"
 #~ msgstr "সেটিংস → সিক্রেটস এবং ভেরিয়েবলস → অ্যাকশনস"
 
@@ -15546,15 +18885,6 @@ msgstr "জেডসোয়াপ "
 #~ msgid "The distribution repository uses a custom Pages domain:"
 #~ msgstr "ডিস্ট্রিবিউশন রেপোজিটরি একটি কাস্টম পেজেস ডোমেইন ব্যবহার করে:"
 
-#~ msgid ""
-#~ "the full stable update repository list — the signed UFLinux repository, "
-#~ "the matching\n"
-#~ "Alpine "
-#~ msgstr ""
-#~ "সম্পূর্ণ স্টেবল আপডেট রিপোজিটরি তালিকা — স্বাক্ষরিত UFLinux রিপোজিটরি, "
-#~ "মিলমাত্রা\n"
-#~ " Alpine "
-
 #~ msgid "The kernel repository is signed with its "
 #~ msgstr "কার্নেল রিপোজিটরিটি এর দ্বারা স্বাক্ষরিত "
 
@@ -15580,9 +18910,6 @@ msgstr "জেডসোয়াপ "
 #~ msgid ""
 #~ "the package project URL, which should point at your actual repository."
 #~ msgstr "প্যাকেজ প্রকল্প URL, যা আপনার প্রকৃত রিপোজিটরির দিকে নির্দেশ করা উচিত।"
-
-#~ msgid "The Pages repository provides "
-#~ msgstr "পেজেস রিপোজিটরি সরবরাহ করে "
 
 #~ msgid "The repository keeps the current generation and "
 #~ msgstr "রিপোজিটরিটি বর্তমান জেনারেশন ধরে রাখে এবং "
@@ -15664,9 +18991,6 @@ msgstr "জেডসোয়াপ "
 #~ msgstr ""
 #~ "আগত ডেভেলপমেন্ট সিগনেচারগুলি যাচাই করে, শুধুমাত্র APK v2 সিগনেচার স্ট্রিমটি "
 #~ "প্রতিস্থাপন করে, ইনডেক্সগুলি সিগন করে এবং ফলাফলগুলি যাচাই করে।"
-
-#~ msgid "What each run does"
-#~ msgstr "প্রতিটি রান কী করে"
 
 #~ msgid "What they are"
 #~ msgstr "সেগুলো কী"
@@ -15750,9 +19074,6 @@ msgstr "জেডসোয়াপ "
 #~ " এটি সেই প্রকাশিত অ্যাসেটগুলোর তালিকা দেয়, যাদের জন্য এটির রিলিজ মেটাডেটা "
 #~ "রয়েছে। v0.3.0 ইমেজগুলো labwc এবং Alpine-এর Firefox ESR ব্যবহার করে। এটি "
 
-#~ msgid " mail from the apps repository"
-#~ msgstr " অ্যাপস রিপোজিটরি থেক"
-
 #~ msgid ""
 #~ " on the graphical or text welcome screen to prepare a\n"
 #~ "computer for another person. Select the storage layout, review the disk "
@@ -15762,9 +19083,6 @@ msgstr "জেডসোয়াপ "
 #~ " গ্রাফিক্যাল বা টেক্সট ওয়েলকাম স্ক্রিনে, অন্য একজনের জন্য একটি\n"
 #~ "কম্পিউটার প্রস্তুত করতে। স্টোরেজ লেআউট নির্বাচন করুন, ডিস্ক পরিবর্তনগুলো\n"
 #~ "পর্যালোচনা করুন এবং ইনস্টলেশন নিশ্চিত করুন। নির্বাচন করুন "
-
-#~ msgid " root at "
-#~ msgstr " রুট এ-তে "
 
 #~ msgid ""
 #~ " to\n"
@@ -15838,9 +19156,6 @@ msgstr "জেডসোয়াপ "
 #~ msgstr ""
 #~ ".\n"
 #~ "নির্বাচন করুন "
-
-#~ msgid ". Leave space for the installed files and package cache."
-#~ msgstr ". ইনস্টল করা ফাইল এবং প্যাকেজ ক্যাশের জন্য জায়গা রাখুন।"
 
 #~ msgid ""
 #~ ". Live images unpack into a tmpfs root whose default capacity is 75% of "
@@ -15930,9 +19245,6 @@ msgstr "জেডসোয়াপ "
 #~ msgstr ""
 #~ "একটি ফোল্ডারে রাইট-ক্লিক করুন, যাতে নতুন ট্যাব বা প্যানে এটি খোলার মতো কাজ করা "
 #~ "যায়।"
-
-#~ msgid "Scan for networks"
-#~ msgstr "নেটওয়ার্ক স্ক্যান করুন"
 
 #~ msgid "Search key"
 #~ msgstr "অনুসন্ধান কী"

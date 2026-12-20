@@ -74,6 +74,32 @@ o jedinou cestu, když jsou vedle sebe nainstalovány dvě.
 `MODULE_SIG_FORCE` je **vypnuto**: lokálně sestavený modul, například ovladač z DKMS, se načte
 také — jen kernel znečistí. To je záměrná výměna přísnosti za možnost sestrojit si ovladač sám.
 
+## Počítače s NVIDIA a gpu-unlock
+
+Každá varianta je vydaná jako dva balíčky: `linux-uflinux-<varianta>`, který nese soubory
+pro start, a `linux-uflinux-<varianta>-modules`, který nese strom modulů. Balíček jádra
+závisí na balíčku modulů přesně ve své vlastní revizi, takže nainstalujte oba najednou a
+závislost je pak drží pohromadě. Soubory pro start se pojmenovávají po variantě —
+`/boot/vmlinuz-uflinux-<varianta>`, `/boot/initramfs-uflinux-<varianta>`, systémová mapa,
+certifikát modulů a na deskových cílích složka `dtbs-uflinux-<varianta>` — takže dvě
+varianty lze mít vedle sebe a zavaděč namířit na kteroukoli, zatímco položka, která
+funguje, zůstává.
+
+Varianta `nvidia` přidává **třetí** balíček, `linux-uflinux-nvidia-nvidia-open-…`, který
+nese otevřené moduly jádra pro GPU. Instalace balíčku jádra ho za sebou netáhne: verze
+ovladače je samostatné rozhodnutí a to za vás udělá **Nastavení → NVIDIA Graphics**. Dvě
+věci, které ovladač potřebuje, stojí za to znát, když počítač balíček má, ale žádný obraz:
+`nvidia-drm` chce jako volbu modulu předat `modeset=1` a firmware grafického čipu pochází z
+běžného balíčku firmwaru, ne z ovladače.
+
+Ten třetí balíček nese i **gpu-unlock**, modul, díky kterému může karta Tesla z datového
+centra nebo Quadro použít funkce pracovního prostředí, které jí firmware zamyká. Je nečinný,
+dokud si ho nevyžádáte: na příkazový řádek jádra nebo do souboru pod `/etc/modprobe.d`
+napište `gpu_unlock.targets=all` — nebo seznam PCI adres oddělených čárkou — a modul se
+načte před ovladačem NVIDIA. Jeho firmware je pod `/lib/firmware/gpu-unlock/` a počítač,
+který ten odemek potřebuje dřív, než se připojí kořenový systém, přidá `gpu-unlock` do
+seznamu funkcí v `/etc/mkinitfs/mkinitfs.conf` a initramfs znovu sestaví.
+
 ## Opatření proti zranitelnostem procesoru
 
 UFLinux startuje s `mitigations=off` na všech architekturách i cílech, včetně live obrazu a
@@ -115,6 +141,13 @@ jen pro rotační disky, které BFQ nabízejí. SSD si ponechávají výchozí p
 Služba sysctl v OpenRC načítá `/etc/sysctl.d/60-uflinux.conf` při startu. TLP pak
 nastaví oba časovače zápisu podle aktivního profilu. Vlastní
 hodnoty lze nastavit v pozdějším souboru v `/etc/sysctl.d` nebo v `/etc/sysctl.conf`.
+
+Ještě dvě volby lze z běžícího počítače přečíst. Transparentní obří stránky jsou ve
+výchozím stavu na `madvise`, takže si o ně program musí sám říct;
+`cat /sys/kernel/mm/transparent_hugepage/enabled` ukáže, jak jsou na tom, a
+`transparent_hugepage=always` nebo `never` na příkazovém řádku jádra to přebije pro jeden
+start. A řídicí fronta na rotujícím disku je BFQ s nízkou latencí a předčítáním 128 KiB, což
+potvrdí `cat /sys/block/sda/queue/scheduler` — na SSD je plánovač ten, který si vybral kernel.
 
 ## Co nese initramfs
 

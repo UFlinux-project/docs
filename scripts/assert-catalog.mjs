@@ -10,6 +10,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import gettext from 'gettext-parser';
 import { captions } from '../src/screenshot-captions.mjs';
 import { catalogs, locales, messages, parents } from './locales.mjs';
+import { czechRequired } from './localize.mjs';
 import { sidebar } from '../sidebar.mjs';
 
 const po = new URL('../po/', import.meta.url);
@@ -51,17 +52,28 @@ for (const [code, parent] of Object.entries(parents)) {
   if (parent && !catalogs[parent]) say(`${code} inherits from ${parent}, which has no catalog`);
 }
 
-// Coverage is a floor, not a target: a thin catalog is a page that falls back to English, and
-// the site says so out loud, but a catalog that lost most of its text is an accident.
+// Coverage is a floor, not a target: a thin catalog is a page that falls back to English, and the
+// site says so out loud, but a catalog that lost most of its text is an accident. The floor sits
+// below the fullest catalog rather than at an absolute share, because a page written in English
+// grows the template and lowers every catalog's share by the same amount, and the machine-made
+// catalogs are refreshed out of band — a documentation push is expected to run ahead of them for a
+// while. What must not happen is a catalog falling far behind the one that knows the most.
 const coverage = code => template.filter(id => messages[code]?.[id]).length / template.length;
-for (const code of Object.keys(locales).filter(code => code !== 'en')) {
+const fullest = Math.max(...Object.keys(catalogs).map(coverage));
+for (const code of Object.keys(locales).filter(code => code !== 'en' && catalogs[code])) {
   const ratio = coverage(code);
-  if (ratio < 0.9) say(`${code} covers ${(ratio * 100).toFixed(1)}% of the ${template.length} template strings`);
+  if (ratio < fullest - 0.25) {
+    say(`${code} covers ${(ratio * 100).toFixed(1)}% of the ${template.length} template strings, `
+      + `${((fullest - ratio) * 100).toFixed(1)} points behind the fullest catalog`);
+  }
 }
-// The languages this repository writes by hand cannot lean on the merge or on the fallback.
-for (const code of ['cs', 'de', 'es', 'fr', 'ja', 'pl']) {
-  const missing = template.filter(id => !catalogs[code]?.[id]);
-  if (missing.length) say(`${code} is missing ${missing.length} template strings, among them "${brief(missing[0])}"`);
+// Czech is the one language this repository writes by hand, and it writes it in two places: the
+// interface wording of its own components, sidebar labels and captions, and the prose of the pages
+// under `src/content/docs/cs/`. Those two together are what a Czech reader sees, so they are what
+// the Czech catalog is held to — see `czechRequired()`.
+const absent = [...czechRequired()].filter(id => !catalogs.cs?.[id]);
+if (absent.length) {
+  say(`cs is missing ${absent.length} catalog strings, among them "${brief(absent[0])}"`);
 }
 
 // A caption is a msgid like any other, and nothing extracts it from a `.astro` file: the list

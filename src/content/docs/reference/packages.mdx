@@ -1,0 +1,137 @@
+---
+title: Packages and repositories
+description: "Where UFLinux software comes from: the signed repository, its signing key, what the server keeps, and how apk reads it."
+---
+
+import ScreenshotPlaceholder from '../../../components/ScreenshotPlaceholder.astro';
+
+Software on UFLinux is installed, updated and removed as **packages**. This page
+is the reference for where those packages come from and how the machine trusts
+them. For the everyday tasks, see
+[Updates and packages](../updating.md).
+
+<ScreenshotPlaceholder name="store-repositories-page" title="The repository list in the software installer's management page" czech="Seznam repozitářů na stránce Správa v instalátoru softwaru" />
+
+## One line, two publishers
+
+Every UFLinux system names its repository in a single line:
+
+```text title="/etc/apk/repositories"
+v3 https://repo.uflinux.org/apk/v3.25/uflinux
+```
+
+The `v3` says the repository publishes the current index format. Alpine's own
+repositories are listed next to it, under their own trust root, so a package from
+Alpine is verified by Alpine's key and a package from UFLinux by UFLinux's:
+
+```text title="/etc/apk/repositories"
+https://cdn.alpinelinux.org/v3.25/main
+https://cdn.alpinelinux.org/v3.25/community
+```
+
+Extra files in `/etc/apk/repositories.d/*.list` are read as if they were written
+in the same file, which is how [Store](../desktop/software.md) can enable or
+disable a source without editing yours.
+
+## What the repository holds
+
+The same address serves four architectures — `x86_64`, `aarch64`, `ppc64le` and
+`riscv64` — and three kinds of content, recorded per package so a catalog can
+filter on them:
+
+| Project | What it is |
+| --- | --- |
+| **System** | The desktop, its settings, the session, defaults, installer and tools. |
+| **Applications** | The applications UFLinux builds or republishes itself. |
+| **Kernel** | The kernel flavours, their modules and the NVIDIA driver pair. |
+
+A publication is checked before it goes out: the core packages must be present for
+every architecture, the applications UFLinux ships must all be there, the NVIDIA
+package must exist on `x86_64` and nowhere else, and each architecture must carry
+exactly the kernel set that belongs to it. A release that fails that check is not
+published, which is why a half-updated mirror is not a state a machine normally
+sees.
+
+## Trust
+
+| | |
+| --- | --- |
+| Signing key | `/etc/apk/keys/uflinux-2026.ec384.pub` |
+| Fingerprint | `c0889f8c7cf1fcc23effb93bf58eba4673334ffa8bf238fb42f8f647d42718c5` |
+| Algorithm | NIST P-384, SHA-384 |
+
+The key is installed by the `uflinux-release` package, and every index is signed
+with it. Older UFLinux keys are retired: a system that still carries
+`uflinux.ec.pub`, `uflinux3.ec384.pub`, `uflinux-kernel.ec.pem.pub` or
+`uflinux-webbrowser.ec384.pub` has not been migrated, and the migration removes
+them.
+
+Reading the index needs a package manager that understands its compression. That
+is the capability `uflinux-apk-zstd`: a system whose `apk` reports that it cannot
+read an index is a system that has not been given the current package tools. The
+[migration guide](https://github.com/UFlinux-project/uflinux/blob/main/docs/apkv3.md)
+installs them, verifies the key digest above and **needs a reboot afterwards**,
+because the package manager runs from memory during the upgrade.
+
+## How the server answers
+
+| Path | What it holds | How long a copy may be cached |
+| --- | --- | --- |
+| `x86_64/Packages.adb` | The signed, compressed index for one architecture. | Revalidated constantly, so `apk update` is cheap. |
+| `x86_64/<checksum>/name-version.apk` | One package, addressed by its own checksum. | A year, unchanged. |
+| `uflinux-2026.ec384.pub` | The signing key. | A year, unchanged. |
+| `manifest.json` | What the feed holds, per package and architecture. | Revalidated constantly. |
+
+Because a package file is named after its checksum, a new version can never
+overwrite a file a machine already has, and a partially downloaded package cannot
+look like a complete one. Each publication is a directory of its own and the
+server switches to it atomically; the current generation and the two before it
+stay available, so a machine that is mid-download during a publication finishes
+against the copy it started from.
+
+## Installation images
+
+Images are not served from the package repository. They come from
+`https://download.uflinux.org/<tag>/`, with `https://download2.uflinux.org` as a
+backup host, and each file is named after the release it belongs to. A release
+that has been retired redirects to its GitHub tag page, where the notes explain
+what replaced it. See [Downloads and verification](./releases.md).
+
+## Command line reference
+
+```sh
+doas apk update                     # refresh the indexes
+doas apk upgrade                    # install every available update
+doas apk add NAME                   # install, from any enabled source
+doas apk add ./somewhere/name.apk   # install a file you downloaded
+doas apk del NAME                   # remove; dependencies nothing else needs go too
+doas apk search KEYWORD             # names and descriptions that match
+doas apk info NAME                  # what a package is and where it came from
+doas apk info -r NAME               # what depends on it
+doas apk info -W /usr/bin/thing     # which package installed a file
+doas apk policy NAME                # which source this package would come from
+doas apk fix NAME                   # reinstall the files of one package
+doas apk version -v -l '<'          # what has a newer version available
+```
+
+### Files the packager did not want to overwrite
+
+An update never silently replaces a file you edited. It writes the packaged
+version beside it with an `.apk-new` ending, and it is your decision whether to
+look at it:
+
+```sh
+find /etc -name '*.apk-new'
+```
+
+Read the two versions side by side, keep what you need, then delete the
+`.apk-new` file. Leaving them alone is safe: the system keeps using your copy.
+
+### Adding another source
+
+Add a line to `/etc/apk/repositories`, or a file of your own under
+`/etc/apk/repositories.d/`, and put the publisher's key in `/etc/apk/keys`.
+`doas apk update` then tells you in one line whether the new index verifies.
+[Store](../desktop/software.md) does the same thing from **Manage → Repositories**
+and asks for your password, because changing what a machine installs from is a
+system change.

@@ -39,6 +39,13 @@ msgstr ""
 
 msgid ""
 "\n"
+"and asks for your password, because changing what a machine installs from is "
+"a\n"
+"system change."
+msgstr ""
+
+msgid ""
+"\n"
 "and is a setting in "
 msgstr ""
 "\n"
@@ -82,6 +89,13 @@ msgid ""
 msgstr ""
 "\n"
 "us permeten pausar el planificador sense canviar la configuració d'arrencada."
+
+msgid ""
+"\n"
+"by the project, built from source for four architectures and published to "
+"the same\n"
+"signed repository as the system itself, or it is "
+msgstr ""
 
 msgid ""
 "\n"
@@ -196,6 +210,16 @@ msgstr ""
 "no es pot\n"
 "verificar requereix una confirmació separada i una autorització nova com a "
 "administrador."
+
+msgid ""
+"\n"
+"installs anything in the enabled repositories, including Alpine's, and\n"
+msgstr ""
+
+msgid ""
+"\n"
+"installs them, verifies the key digest above and "
+msgstr ""
 
 msgid ""
 "\n"
@@ -332,6 +356,12 @@ msgstr ""
 "\n"
 "suport"
 
+#, fuzzy
+msgid ""
+"\n"
+"tab, choose "
+msgstr ", tria "
+
 msgid ""
 "\n"
 "the image writes "
@@ -466,6 +496,11 @@ msgstr ""
 "harness d'escriptori."
 
 msgid ""
+"\n"
+"will tell you when an update is available for a device that supports it."
+msgstr ""
+
+msgid ""
 " — a compressed cache in front of a compressed device would compress\n"
 "the same page twice. Above 4 GiB, the service can add disk swap at priority "
 "10 in the background.\n"
@@ -482,18 +517,16 @@ msgstr ""
 msgid " — a running list you can sort by any column."
 msgstr " — una llista viva que podeu ordenar per qualsevol columna."
 
-msgid ""
-" — a single-window compositor used only for the\n"
-"login screen, not for the desktop. Signing in runs "
-msgstr ""
-" — un compositor d'una sola finestra utilitzat només per a la pantalla de\n"
-"connexió, no per al escritori. La connexió s'exectua "
-
 msgid " — Alpine's collection minus the Snapdragon-only\n"
 msgstr " —La col·lecció d'Alpine menys la de només Snapdragon\n"
 
 msgid " — and Alpine's "
 msgstr " — i el d'Alpine "
+
+msgid ""
+" — and three kinds of content, recorded per package so a catalog can\n"
+"filter on them:"
+msgstr ""
 
 msgid ""
 " — apply exact advertised refresh modes, scaling, rotation and arrangement; "
@@ -563,6 +596,13 @@ msgstr ""
 "configuració existent d'U-Boot continua funcionant. Si normalment flashegeu "
 "U-Boot per separat, aquest pas no canvia."
 
+msgid ""
+" — empty it from Files, because deleted\n"
+"files still occupy the disk until you do — then remove applications you no "
+"longer\n"
+"use in "
+msgstr ""
+
 msgid " — how much is in use, cached, and swapped, including the "
 msgstr ""
 " — quanta n'hi ha en ús, a la memòria cau i intercanviada, incloent-hi l' "
@@ -613,6 +653,11 @@ msgstr ""
 "només executa els teus propis programes. Encendre-les és el que, en canvi, "
 "vol un servidor d'inici de sessió compartit, o una màquina que obre "
 "directament llocs web no fiables."
+
+msgid ""
+" — or a comma-separated list of PCI\n"
+"addresses — on the kernel command line or in a file under "
+msgstr ""
 
 msgid ""
 " — or it will not appear in the\n"
@@ -720,6 +765,16 @@ msgstr ""
 " — el compte root roman bloquejat. La pantalla d'inici de sessió utilitza la "
 "distribució de teclat que vau triar durant la "
 
+msgid ""
+" — the source order, the choices you\n"
+"made per application, how often to refresh (hourly by default), whether to "
+"treat the\n"
+"connection as metered, which then hides screenshots and asks before a large\n"
+"download, and the size above which a download is confirmed. That file is "
+"where those\n"
+"are changed."
+msgstr ""
+
 msgid " — traffic per interface."
 msgstr " — trànsit per interfície."
 
@@ -757,17 +812,64 @@ msgstr ""
 " (4 GiB per defecte) el servei configura només zram, amb prioritat 100,\n"
 "i deixa zswap "
 
+#, fuzzy
+msgid " (Amberol)"
+msgstr "Amberol"
+
+#, fuzzy
+msgid " (Celluloid)"
+msgstr "Celluloid"
+
 msgid " (default "
 msgstr " (per defecte "
 
 msgid " (eleven)"
 msgstr " (onze)"
 
+#, fuzzy
+msgid " (File Roller)"
+msgstr "File Roller"
+
+msgid " (Firefox ESR)"
+msgstr ""
+
+#, fuzzy
+msgid " (Fragments)"
+msgstr "Fragments"
+
+#, fuzzy
+msgid " (GNOME Text Editor)"
+msgstr "Editor de text de GNOME"
+
 msgid " (HardInfo2),\n"
 msgstr " (HardInfo2),\n"
 
+#, fuzzy
+msgid " (htop)"
+msgstr "htop"
+
+#, fuzzy
+msgid " (Hylki)"
+msgstr "Hylki"
+
+#, fuzzy
+msgid " (Loupe)"
+msgstr "Loupe"
+
+#, fuzzy
+msgid " (Mission Center)"
+msgstr "Mission Center"
+
 msgid " (or "
 msgstr " (o "
+
+#, fuzzy
+msgid " (Papers)"
+msgstr "Papers de GNOME"
+
+#, fuzzy
+msgid " (Ptyxis)"
+msgstr "Ptyxis"
 
 msgid " (RDP) ships in the image too, but "
 msgstr " (RDP) vaixells a l'imatge també, però "
@@ -775,8 +877,20 @@ msgstr " (RDP) vaixells a l'imatge també, però "
 msgid " (released)"
 msgstr " (alliberat)"
 
+#, fuzzy
+msgid " (Snapshot)"
+msgstr "Càmera (GNOME Snapshot)"
+
 msgid " (the application is\n"
 msgstr " (l'aplicació és\n"
+
+#, fuzzy
+msgid " (UFLinux Files)"
+msgstr "UFLinux Arxius"
+
+#, fuzzy
+msgid " (UFLinux Software)"
+msgstr "UFLinux Programari"
 
 msgid " (verbose logging, splash off) and "
 msgstr " (registre verbós, splash off) i "
@@ -805,6 +919,11 @@ msgid " 989,176 B, "
 msgstr " 989.176 B, "
 
 msgid ""
+" A new installation starts with Bluetooth\n"
+"switched off, so a machine in a café is not discoverable until you open\n"
+msgstr ""
+
+msgid ""
 " a release\n"
 "approval. The collector does not measure interactive frame latency, widget "
 "or D-Bus subscription\n"
@@ -819,6 +938,11 @@ msgstr ""
 
 msgid " accepts "
 msgstr " accepta "
+
+msgid ""
+" accepts up to thirty\n"
+"seconds, and "
+msgstr ""
 
 msgid " account can run "
 msgstr " la compte pot funcionar "
@@ -868,6 +992,12 @@ msgstr " després de corregir la causa."
 msgid " after restoring the UFLinux Files search service."
 msgstr " després de restaurar el servei de cerca de fitxers UFLinux."
 
+msgid " again can finish an interrupted one.\n"
+msgstr ""
+
+msgid " again. The package manager picks up where it stopped."
+msgstr ""
+
 msgid ""
 " against a\n"
 "fake "
@@ -903,6 +1033,10 @@ msgstr ""
 msgid " also open Start. Use "
 msgstr " També obre Inici. Use "
 
+#, fuzzy
+msgid " also opens "
+msgstr " També obre Inici. Use "
+
 msgid ""
 " also starts or stops the listeners — that is\n"
 "what the Settings switch promises — while any other field is adopted without "
@@ -920,6 +1054,12 @@ msgid ""
 msgstr ""
 " Sempre cal tenir drets d'administrador, perquè mouen les dues meitats de\n"
 "el commutador principal — el nivell d'execució predeterminat i el "
+
+msgid ""
+" always shows the current user,\n"
+"the desktop background and a password field. Network status is read-only "
+"while locked."
+msgstr ""
 
 msgid ""
 " An installed machine draws no menu at all: the firmware's own picture\n"
@@ -991,6 +1131,10 @@ msgstr ""
 msgid " and a fresh "
 msgstr " i un fresc "
 
+#, fuzzy
+msgid " and a short video in "
+msgstr " i es compilen en "
+
 msgid ""
 " and accepts\n"
 "power-key press events only, with a bounded, debounced root hook. The hook "
@@ -1040,6 +1184,9 @@ msgstr ""
 "poden aparèixer\n"
 "separadament."
 
+msgid " and confirm."
+msgstr ""
+
 msgid ""
 " and drag a window to another\n"
 "desktop. The optional hot corner starts off and can be set to any corner "
@@ -1052,6 +1199,9 @@ msgstr ""
 
 msgid " and enables MTU probing, and it deliberately does\n"
 msgstr " i permet la prova de MTU, i ho fa deliberadament\n"
+
+msgid " and enter your current password to set a new one."
+msgstr ""
 
 msgid " and find the result in\n"
 msgstr " i troba el resultat en\n"
@@ -1076,6 +1226,10 @@ msgstr ""
 "restauració de ruta\n"
 ", preservació de rutes no relacionades i rejecció de desajust entre servidor "
 "i domini."
+
+#, fuzzy
+msgid " and in its\n"
+msgstr " i "
 
 msgid ""
 " and is published beside the\n"
@@ -1103,6 +1257,13 @@ msgid " and keep the computer powered on. If a download fails, choose\n"
 msgstr " i mantingues l'ordinador encès. Si una descàrrega falla, tria\n"
 
 msgid ""
+" and look at which of CPU, memory, disk or network is\n"
+"actually busy before changing anything. A machine that swaps constantly "
+"usually\n"
+"wants a different "
+msgstr ""
+
+msgid ""
 " and never receive release\n"
 "keys."
 msgstr ""
@@ -1126,6 +1287,15 @@ msgid ""
 msgstr ""
 " i cap script de política resident. L'inici d'OpenRC de TLP\n"
 "i els hooks d'udev apliquen la política triada."
+
+msgid ""
+" and nowhere else, and each architecture must carry\n"
+"exactly the kernel set that belongs to it. A release that fails that check "
+"is not\n"
+"published, which is why a half-updated mirror is not a state a machine "
+"normally\n"
+"sees."
+msgstr ""
 
 msgid ""
 " and pass both microcode images to the boot\n"
@@ -1166,6 +1336,24 @@ msgstr ""
 "que caiguin les sessions actives. Activar el servei, iniciar-lo i "
 "desconectar una sessió es duen a terme "
 
+#, fuzzy
+msgid " and read "
+msgstr " i "
+
+msgid ""
+" and reboot: OpenRC then\n"
+"starts services in order and stops at the one that fails, instead of hiding "
+"it\n"
+"behind three others. Put the line back when you are done."
+msgstr ""
+
+msgid " and reboot."
+msgstr ""
+
+#, fuzzy
+msgid " and regenerates the initramfs."
+msgstr ", i regenera els perfils BOLT."
+
 msgid ""
 " and remove the installation\n"
 "media before handing over the computer. The mounted-target CLI accepts "
@@ -1179,6 +1367,10 @@ msgid ""
 msgstr ""
 " i retira el mitjà d'instal·lació. La següent\n"
 "persona que encengui l'ordinador crea la compte d'administrador."
+
+msgid ""
+" and save to return to Dark Ivy. Unlock still uses the desktop background."
+msgstr ""
 
 msgid ""
 " and search for your language. The wizard changes\n"
@@ -1215,17 +1407,38 @@ msgstr ""
 "de compilació, no una\n"
 "frontiera de seguretat per a font hostil."
 
-msgid " and sign in to a UFLinux account in ReGreet."
+msgid ""
+" and shows its\n"
+"path. To permanently delete their files, turn on "
+msgstr ""
+
+#, fuzzy
+msgid " and sign in to a UFLinux account."
 msgstr " i inicia sessió en una UFLinux compte a ReGreet."
+
+msgid ""
+" and sign in with your own\n"
+"account. Everything still works from there: the disk, the network, the\n"
+"package manager."
+msgstr ""
 
 msgid " and the board's "
 msgstr " i el del consell "
+
+msgid ""
+" and the compressed memory that sits in front of it\n"
+"belong to the system, not to you. Both are described in\n"
+msgstr ""
 
 msgid " and the profile writes them into the initramfs."
 msgstr " i el perfil els escriu a l'initramfs."
 
 msgid " and the project’s\n"
 msgstr " i del projecte\n"
+
+#, fuzzy
+msgid " and then "
+msgstr " sobre el "
 
 msgid ""
 " and then rerun the command without that flag.\n"
@@ -1247,6 +1460,9 @@ msgstr ""
 
 msgid " and turn on "
 msgstr " i activeu "
+
+msgid " and turn the boot menu on, or run:"
+msgstr ""
 
 msgid " and upgrade transactions retain\n"
 msgstr " i les transaccions de millora conserven\n"
@@ -1271,6 +1487,11 @@ msgstr ""
 
 msgid " and, on x86_64,\n"
 msgstr " i, sobre x86_64,\n"
+
+msgid ""
+" appear in Start, in taskbar search and in Files'\n"
+"Applications page exactly like packaged ones."
+msgstr ""
 
 msgid " appears beside Network."
 msgstr " apareix al costat de Xarxa."
@@ -1298,6 +1519,10 @@ msgstr ""
 msgid " are in the image, "
 msgstr " estan a la imatge, "
 
+#, fuzzy
+msgid " are labelled "
+msgstr ", etiqueta "
+
 msgid ""
 " are on\n"
 "the same list, carried as Zstandard-compressed files. Without them the "
@@ -1306,6 +1531,42 @@ msgstr ""
 " estan en\n"
 "la mateixa llista, transportats com a fitxers comprimits amb Zstandard. "
 "Sense ells, el kernel pot informar\n"
+
+msgid ""
+" are read as if they were written\n"
+"in the same file, which is how "
+msgstr ""
+
+#, fuzzy
+msgid ""
+" are the ones to\n"
+"include. See "
+msgstr ""
+" al menú de tres punts per\n"
+"incloure'ls en "
+
+msgid ""
+" are written by the\n"
+"session from your Settings. Edit "
+msgstr ""
+
+msgid ""
+" as a\n"
+"backup host, and each file is named after the release it belongs to. A "
+"release\n"
+"that has been retired redirects to its GitHub tag page, where the notes "
+"explain\n"
+"what replaced it. See "
+msgstr ""
+
+msgid ""
+" as a\n"
+"Flatpak and simply offered alongside the packaged ones. Both routes end at "
+"the same\n"
+"Start menu entry. This page is about the first, harder route, and about the "
+"metadata\n"
+"both need."
+msgstr ""
 
 msgid " as a separate process."
 msgstr " com un procés separat."
@@ -1325,6 +1586,11 @@ msgstr ""
 " i, renderitzat a la seva mida nativa, com el\n"
 
 msgid ""
+" as two logical volumes in one thin pool, so this is where you\n"
+"can see and grow them. See "
+msgstr ""
+
+msgid ""
 " ask a running broker to open or close its listeners and therefore work\n"
 "without root; with no broker answering they fall back to "
 msgstr ""
@@ -1334,6 +1600,9 @@ msgstr ""
 
 msgid " ask for confirmation first, with "
 msgstr " demanen confirmació primer, amb "
+
+msgid " asks for the passphrase when it finds one. See\n"
+msgstr ""
 
 msgid ""
 " at\n"
@@ -1401,6 +1670,10 @@ msgstr ""
 " perquè cap imatge UFLinux crea una partició\n"
 " d'intercanvi. El servei crea el fitxer una sola vegada, el marca "
 
+#, fuzzy
+msgid " becomes "
+msgstr " noms "
+
 msgid " before checking it."
 msgstr " abans de comprovar-ho."
 
@@ -1461,6 +1734,11 @@ msgstr ""
 msgid " but disables "
 msgstr " però desactiva "
 
+msgid ""
+" button that updates packaged software.\n"
+"On the command line:"
+msgstr ""
+
 msgid " button."
 msgstr " botó."
 
@@ -1508,11 +1786,24 @@ msgstr ""
 "se situen darrere d'un sol chevron, de manera que no poden empènyer el "
 "rellotge fora d'un panell estret."
 
+msgid ""
+" can enable or\n"
+"disable a source without editing yours."
+msgstr ""
+
+msgid ""
+" can store a partition as an encrypted device, protected by a\n"
+"passphrase. The drive then appears in Files as "
+msgstr ""
+
 msgid " can undo the most recent supported file operation."
 msgstr " pot desfer l'operació de fitxer més recent suportada."
 
 msgid " cancels and "
 msgstr " cancel·la i "
+
+msgid " cannot read an index."
+msgstr ""
 
 msgid ""
 " carefully before confirming. The\n"
@@ -1526,6 +1817,13 @@ msgstr ""
 
 msgid " certify wireless association."
 msgstr " Certificar associació sense fil."
+
+msgid ""
+" Check the clock. A clock that is far out makes\n"
+"every certificate look invalid, and a network that has just come up can be "
+"slow to\n"
+"reach a time server. "
+msgstr ""
 
 msgid ""
 " checks for\n"
@@ -1563,12 +1861,27 @@ msgid " clock synchronizer — no "
 msgstr " sincronitzador d'horari — no "
 
 msgid ""
+" Close it and open it again; a\n"
+"window's last size and position are remembered per application."
+msgstr ""
+
+msgid ""
 " closes the session and returns to the login screen, where you can sign in "
 "again or\n"
 "choose another account."
 msgstr ""
 " tanca la sessió i torna a la pantalla d'inici de sessió, on podeu tornar a "
 "entrar o triar un altre compte."
+
+msgid ""
+" collects the hardware inventory, kernel, driver and sensor\n"
+"readings into one file you can attach to a report: press "
+msgstr ""
+
+msgid ""
+" collects the same kind of detail as a\n"
+"file you can attach: "
+msgstr ""
 
 msgid ""
 " colour scheme, and the\n"
@@ -1613,6 +1926,11 @@ msgstr ""
 
 msgid " configuration. See\n"
 msgstr " configuració. Vegeu\n"
+
+msgid ""
+" confirms — the\n"
+"elevator on a solid-state drive is whatever the kernel chose."
+msgstr ""
 
 msgid ""
 " connection the lock screen\n"
@@ -1664,11 +1982,34 @@ msgid " covering Pi 3, 4 and 5"
 msgstr " cobrint Pi 3, 4 i 5"
 
 msgid ""
+" covers a machine that does not\n"
+"reach the desktop at all."
+msgstr ""
+
+msgid ""
 " covers all three installer entry points. You can\n"
 "also use a preinstalled "
 msgstr ""
 " cobreix tots tres punts d'entrada de l'instal·lador. També pots\n"
 "utilitzar un preinstal·lat "
+
+msgid ""
+" covers everything that is not a file: partitions, formats, health\n"
+"checks and whole-drive images. "
+msgstr ""
+
+msgid ""
+" covers the everyday half of the same\n"
+"subject — mounting a stick, ejecting a card and seeing how much room is left."
+msgstr ""
+
+msgid " covers the pipeline, and\n"
+msgstr ""
+
+msgid ""
+" covers what the server then\n"
+"serves."
+msgstr ""
 
 msgid ""
 " creates the standard folders at login\n"
@@ -1714,6 +2055,13 @@ msgid " device tree."
 msgstr " arbre de dispositius."
 
 msgid ""
+" directory — so two flavours can be installed\n"
+"side by side and you can point the bootloader at either while keeping the "
+"entry that\n"
+"works."
+msgstr ""
+
+msgid ""
 " disables animations when the renderer is software\n"
 "or unknown. Choose "
 msgstr ""
@@ -1723,6 +2071,16 @@ msgstr ""
 msgid " disables H.264 entirely. The frame rate is capped by "
 msgstr ""
 " desactiva completament H.264. La taxa de fotogrames està limitada per "
+
+#, fuzzy
+msgid ""
+" documents the graphical path and what the\n"
+"installer writes."
+msgstr " a l'instal·lador gràfic o de text.\n"
+
+#, fuzzy
+msgid " does the same thing from "
+msgstr " fa el mateix:"
 
 msgid " does the same:"
 msgstr " fa el mateix:"
@@ -1793,6 +2151,23 @@ msgid " encoder, which needs the optional\n"
 msgstr " codificador, que necessita l'opcional\n"
 
 msgid ""
+" ending, and it is your decision whether to\n"
+"look at it:"
+msgstr ""
+
+msgid " entry"
+msgstr ""
+
+msgid ""
+" entry and an AppStream component are installed, with a licence and a\n"
+"homepage that match the recipe."
+msgstr ""
+
+#, fuzzy
+msgid " entry beside it"
+msgstr " apareix al costat de Xarxa."
+
+msgid ""
 " environment of all four projects. Compilation uses temporary keys. Back up "
 "the private key separately and keep it out of source control and off the "
 "nginx server."
@@ -1816,6 +2191,9 @@ msgid ""
 msgstr ""
 " event. Només un menú de bandeja està\n"
 "obert alhora, i el pop-up roman obert mentre un dels seus menús està visible."
+
+msgid " explains the rest of that screen."
+msgstr ""
 
 msgid ""
 " extracts\n"
@@ -1849,8 +2227,19 @@ msgstr ""
 msgid " feature verifies native renderer takeover; and\n"
 msgstr " la funció verifica la presa de control pel renderitzador natiu; i\n"
 
+msgid " file and read what it says"
+msgstr ""
+
+msgid ""
+" file to a USB stick, which is\n"
+"how you make installation media."
+msgstr ""
+
 msgid " file:"
 msgstr " fitxer:"
+
+msgid " file. Leaving them alone is safe: the system keeps using your copy."
+msgstr ""
 
 msgid ""
 " files and matching GSettings schema defaults.\n"
@@ -1877,6 +2266,9 @@ msgstr ""
 "controlador que està integrat en\n"
 "el nucli no té "
 
+msgid " files: choosing "
+msgstr ""
+
 msgid ""
 " filters. Use Up and Down to\n"
 "select a result and see its details, then press Enter to open it. On narrow\n"
@@ -1896,6 +2288,17 @@ msgstr ""
 " bandera. En\n"
 "executors d'Ubuntu:"
 
+msgid ""
+" FlatPark publishes a\n"
+"short list of its applications rather than the full metadata Flathub does, "
+"so\n"
+"Store can show what an application is called and where it came from, but not "
+"a\n"
+"gallery. Opening the application's own homepage from its page usually "
+"answers the\n"
+"question."
+msgstr ""
+
 msgid " flavour"
 msgstr " sabor"
 
@@ -1908,6 +2311,10 @@ msgid ""
 msgstr ""
 " variant (la versió 7.4 més recenta, candidata de llançament inclosa, més el "
 "conjunt de pegats de l'RV2)"
+
+#, fuzzy
+msgid " flavour adds a "
+msgstr " sabor"
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
@@ -1937,11 +2344,37 @@ msgstr ""
 "amb "
 
 msgid ""
+" folder holds blank documents — text, Markdown, web page, CSV\n"
+"table, JSON, shell script and the three OpenDocument formats — in your own "
+"language.\n"
+"That is what Files offers when you right-click an empty folder and choose a "
+"new\n"
+"document, so the first thing you create is already a file you can open."
+msgstr ""
+
+msgid ""
+" folder, which\n"
+"already holds a few sample tracks so the player has something to show. The\n"
+"samples are yours to delete."
+msgstr ""
+
+msgid ""
+" folders, and Files offers them in its sidebar from the\n"
+"first login. Three of them already hold something: a picture in "
+msgstr ""
+
+msgid ""
 " for\n"
 "live CPU, memory, or process activity, and\n"
 msgstr ""
 " per\n"
 "activitat de CPU, memòria o procés en temps real, i\n"
+
+#, fuzzy
+msgid ""
+" for\n"
+"the file manager, "
+msgstr "Gestor de fitxers"
 
 msgid ""
 " for\n"
@@ -2004,6 +2437,9 @@ msgstr " per a la compatibilitat d'imatges."
 msgid " for images and archives"
 msgstr " per a imatges i arxius"
 
+msgid " for machine policy,\n"
+msgstr ""
+
 msgid ""
 " for measured\n"
 "numbers."
@@ -2046,6 +2482,15 @@ msgstr " per PowerPC si s'ellegeix un mode explícitament. Repetir "
 msgid " for screenshots and "
 msgstr " per captures de pantalla i "
 
+#, fuzzy
+msgid ""
+" for sign-in and locking, starting the UFLinux desktop\n"
+"directly with no session selector;"
+msgstr ""
+"ReGreet com a receptor d'acollida, utilitzant el tema fosc adw-gtk3, "
+"iniciant l'UFLinux escritori\n"
+" directament sense selector de sessió;"
+
 msgid ""
 " for SMB, NFS, SFTP, WebDAV\n"
 "or FTP. Manual SMB and NFS mounts ask for your local account password.\n"
@@ -2075,8 +2520,20 @@ msgstr ""
 " per a la mateixa distribució\n"
 ". Vegeu "
 
+#, fuzzy
+msgid ""
+" for the animation\n"
+"itself."
+msgstr ""
+" per a la mateixa distribució\n"
+". Vegeu "
+
 msgid " for the architecture — "
 msgstr " per a l'arquitectura — "
+
+#, fuzzy
+msgid " for the compositor defaults and\n"
+msgstr " per a les dades de connexió i\n"
 
 msgid " for the configured coverage."
 msgstr " per a la cobertura configurada."
@@ -2103,6 +2560,21 @@ msgid " for the stages and work-directory rules, and\n"
 msgstr " per les regles d'etapes i de directori de treball, i\n"
 
 msgid ""
+" for the Store, and so on. Each script\n"
+"knows what its upstream publishes and how to recognise a real release, "
+"rewrites the\n"
+"version and the checksums it owns, and leaves everything else alone. Run one "
+"with\n"
+msgstr ""
+
+msgid ""
+" for the theme. Copy a file to your own\n"
+"configuration rather than editing the packaged one, or the next update will "
+"leave\n"
+"it behind as an "
+msgstr ""
+
+msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
 "which bounds per-block decompression memory, and XZ-specific BCJ filters are "
 "removed."
@@ -2127,11 +2599,18 @@ msgstr ""
 "tests corresponents han de superar-se de nou —els objectius fallits no es "
 "marquen com opcionals perquè es produeixi una sortida."
 
+#, fuzzy
+msgid " for what an update does."
+msgstr " per als detalls de backend i d'hardware."
+
 msgid " for x86_64 legacy BIOS or\n"
 msgstr " per x86_64 llegat BIOS o\n"
 
 msgid " freeze those repositories."
 msgstr " congelar aquests repositoris."
+
+msgid " from "
+msgstr " des de "
 
 msgid ""
 " from an\n"
@@ -2139,6 +2618,11 @@ msgid ""
 msgstr ""
 " des d'una\n"
 "consola en directe interactiva."
+
+msgid ""
+" from Flathub or FlatPark install alongside\n"
+"packaged software. A downloaded "
+msgstr ""
 
 msgid ""
 " from Start. The overview lists the processor,\n"
@@ -2162,6 +2646,13 @@ msgid ""
 "see what your machine is doing right now. Where "
 msgstr ""
 " del menú Inici per veure què fa la vostra màquina ara mateix. Mentre que "
+
+msgid ""
+" from the Start menu. Pick a drive on the left and Disks shows its\n"
+"partitions, its size and what is stored in them. The menu over a drive and "
+"the\n"
+"menu over a partition between them offer:"
+msgstr ""
 
 msgid " from the taskbar or press "
 msgstr " des de la barra de tasques o prem "
@@ -2207,6 +2698,15 @@ msgstr ""
 "segueix el teu tema d'icones."
 
 msgid ""
+" gives the key fingerprint, the\n"
+"layout of the repository and the host the installation images are served "
+"from."
+msgstr ""
+
+msgid " goes to the end. Boot "
+msgstr ""
+
+msgid ""
 " GPT disk images for specific\n"
 "machines and boards. A device image is written straight to the disk, SD card "
 "or eMMC, boots\n"
@@ -2221,14 +2721,35 @@ msgstr ""
 "instal·lat. Cada imatge s'expandeix per omplir el mitjà d'emmagatzematge en "
 "el primer arrencada. No hi ha modloop squashfs, no "
 
+msgid ""
+" group during installation, which\n"
+"is what makes you an administrator."
+msgstr ""
+
 msgid " GRUB is installed as "
 msgstr " GRUB està instal·lat com "
 
 msgid " GRUB's "
 msgstr " de GRUB "
 
+msgid ""
+" handles everything that is not a file: partitions, formats, swap,\n"
+"SMART health, and writing or mounting a saved image of a whole drive. It "
+"talks to\n"
+"the same "
+msgstr ""
+
 msgid " hands the screen to the\n"
 msgstr " cedeix la pantalla a la\n"
+
+#, fuzzy
+msgid " has an "
+msgstr " cancel·la i "
+
+msgid ""
+" has not been migrated, and the migration removes\n"
+"them."
+msgstr ""
 
 msgid ""
 " has Output and Input tabs. Select a device name to change the default.\n"
@@ -2248,6 +2769,10 @@ msgid ""
 msgstr ""
 " té proves d'instal·lació i de reinici separades que bloquegen\n"
 "la publicació."
+
+#, fuzzy
+msgid " helper beside it"
+msgstr " apareix al costat de Xarxa."
 
 msgid ""
 " holds the APKBUILD and the\n"
@@ -2280,6 +2805,22 @@ msgstr ""
 
 msgid " identifying device, method and observation. Then run:"
 msgstr " dispositiu d'identificació, mètode i observació. Després executa:"
+
+msgid " If the machine hangs during boot, set\n"
+msgstr ""
+
+msgid " If the trouble began with an update,\n"
+msgstr ""
+
+msgid ""
+" if the upstream name is not what a person would\n"
+"call it."
+msgstr ""
+
+msgid ""
+" if you want to set something the\n"
+"panels do not offer: the session adds its own layers "
+msgstr ""
 
 msgid " image"
 msgstr " imatge"
@@ -2375,11 +2916,26 @@ msgstr " en\n"
 
 msgid ""
 " in\n"
+"its menu often finds the thing on the first try. Beyond that, "
+msgstr ""
+
+msgid ""
+" in\n"
 "Start. Select "
 msgstr " a Inici. Seleccioneu "
 
 msgid " in "
 msgstr " en "
+
+msgid ""
+" in a terminal gives the same numbers for the whole machine. To make room,\n"
+"start with "
+msgstr ""
+
+msgid ""
+" in its menu before\n"
+"you unplug it. Mounting your own removable media needs no password."
+msgstr ""
 
 msgid ""
 " in one LVM thin pool.\n"
@@ -2435,6 +2991,10 @@ msgstr " en Configuració → Alimentació: tria "
 
 msgid " in Settings and run "
 msgstr " en Configuració i executa "
+
+#, fuzzy
+msgid " in that application.\n"
+msgstr " (l'aplicació és\n"
 
 msgid ""
 " in that file when\n"
@@ -2499,6 +3059,9 @@ msgstr ""
 
 msgid " in the MBR, "
 msgstr " a la MBR, "
+
+msgid " in the menu and search again."
+msgstr ""
 
 msgid ""
 " in the Nura\n"
@@ -2573,11 +3136,29 @@ msgstr ""
 "VM instal·lada verifica transicions reals TLP\n"
 " i el comportament de les tecles físiques No fer res i Aturar."
 
+msgid " inside "
+msgstr ""
+
 msgid " installed, turn on "
 msgstr " Instal·lat, encén "
 
+msgid ""
+" installs into your own folder with no authentication at all, and hides\n"
+"those applications from other accounts. See\n"
+msgstr ""
+
 msgid " installs three configuration drop-ins."
 msgstr " instala tres drop-ins de configuració."
+
+msgid " instead to watch the same messages during startup."
+msgstr ""
+
+msgid ""
+" instead: a self-contained bundle that carries its own\n"
+"libraries, so the same file runs on any Linux desktop. Two Flatpak "
+"catalogues are\n"
+"configured before you log in for the first time, and "
+msgstr ""
 
 msgid " into "
 msgstr " a "
@@ -2630,6 +3211,11 @@ msgstr ""
 "directament cap al "
 
 msgid ""
+" is also where you\n"
+"turn the CPU vulnerability workarounds back on; see\n"
+msgstr ""
+
+msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
 "exits after its last window closes — no shell processes poll for status."
 msgstr ""
@@ -2648,6 +3234,24 @@ msgstr ""
 "publicats només per a aquella arquitectura; la matriu, l'etapa de fusió i el "
 "repositori tots ho ometen\n"
 "en altres llocs."
+
+msgid " is cheap."
+msgstr ""
+
+msgid ""
+" is configured before you first start\n"
+"it: HTTPS-Only mode, tracking protection with cryptomining and "
+"fingerprinting\n"
+"blocked, uBlock Origin installed, telemetry and studies off, no sponsored "
+"content\n"
+"on the home page, no account or sync asked for at startup, and no third-"
+"party\n"
+"DNS override — the browser uses the network the machine uses."
+msgstr ""
+
+#, fuzzy
+msgid " is described in "
+msgstr " està situat en\n"
 
 msgid " is dropped."
 msgstr " se suprimeix."
@@ -2669,6 +3273,10 @@ msgstr ""
 " només es necessita en el moment de la compilació. El spinner és de 24 "
 "quadres\n"
 "amb un pas de 15 graus, animat per la "
+
+#, fuzzy
+msgid " is not used here — "
+msgstr " en altres llocs — "
 
 msgid ""
 " is on by\n"
@@ -2703,11 +3311,32 @@ msgid " is set in\n"
 msgstr " està situat en\n"
 
 msgid ""
+" is the installer without the window — the same engine the\n"
+"graphical installer drives, and the one to use for a machine you will not "
+"sit at."
+msgstr ""
+
+msgid ""
 " is the normal way in:\n"
 "it turns the service on and off, and every change it makes goes through the\n"
 msgstr ""
 " és la manera normal d'entrar:\n"
 "engega i apaga el servei, i cada canvi que fa passa pel\n"
+
+#, fuzzy
+msgid ""
+" is the normal way in. It offers the signed UFLinux\n"
+"repository, Alpine's "
+msgstr ""
+"la llista completa dels repositoris d'actualitzacions de Stable — el "
+"repositori signat UFLinux, l'Alpine corresponent "
+
+msgid ""
+" is the normal way to install software on UFLinux, and most\n"
+"programs it offers come from the UFLinux package repository. Some "
+"applications are\n"
+"published as "
+msgstr ""
 
 msgid " is the online storefront for the same catalogue\n"
 msgstr " és la botiga en línia del mateix catàleg que\n"
@@ -2720,6 +3349,14 @@ msgstr ""
 ". També es poden definir uns quants valors comuns en sintaxi de shell a "
 
 msgid ""
+" is the UFLinux way to reach a text\n"
+"session. See "
+msgstr ""
+
+msgid " is the user-facing half of this."
+msgstr ""
+
+msgid ""
 " is what bounds the RAM zram actually consumes: once it is reached, further "
 "writes\n"
 "fail instead of pushing the system deeper into memory pressure. "
@@ -2727,6 +3364,17 @@ msgstr ""
 " és el que limita el consum real de RAM de zram: un cop s’assoleix, les "
 "escritures posteriors\n"
 "fallen en lloc de fer que el sistema s’enfonsi més en la pressió de memòria. "
+
+msgid ""
+" is what skips\n"
+"them. See "
+msgstr ""
+
+#, fuzzy
+msgid " is where that is recorded."
+msgstr ""
+"\n"
+"indica on es desa la resta."
 
 msgid ""
 " ISO, tested in QEMU with legacy BIOS and UEFI.\n"
@@ -2838,14 +3486,31 @@ msgstr ""
 "aplicacions i del navegador web respecte al\n"
 "lock de compilació i les instal·len amb els mateixos noms que "
 
+msgid ""
+" lists which\n"
+"file holds which setting, so you can put back the parts you want."
+msgstr ""
+
 msgid " load the required modules first."
 msgstr " carrega primer els modules necessaris."
 
 msgid " loads "
 msgstr " carrega "
 
+msgid ""
+" locks the screen. Inside a remote session it tells you the screen\n"
+"is not locked instead of locking you out, because that session ends when you "
+"log\n"
+"out of it."
+msgstr ""
+
 msgid " mail"
 msgstr " correu"
+
+msgid ""
+" makes for you. Two things the driver needs are worth\n"
+"knowing when a machine has the package but no picture: "
+msgstr ""
 
 msgid ""
 " may control\n"
@@ -2863,6 +3528,14 @@ msgstr ""
 
 msgid " media player and "
 msgstr " reproductor de mitjans i "
+
+msgid " Messages go to "
+msgstr ""
+
+msgid ""
+" mixes\n"
+"their applications into the same list as packaged ones."
+msgstr ""
 
 msgid ""
 " mkinitfs collects firmware by\n"
@@ -2912,6 +3585,11 @@ msgstr ""
 
 msgid " module with "
 msgstr " mòdul amb "
+
+msgid ""
+" Move your desktop\n"
+"configuration away and log in again; the session writes a fresh copy:"
+msgstr ""
 
 msgid " moves focus between panes."
 msgstr " mou el focus entre panells."
@@ -2966,6 +3644,16 @@ msgstr ""
 "— funcionarà a qualsevol client al qual canvieu."
 
 msgid ""
+" offers two choices: who Flatpak applications are installed\n"
+"for, and whether the store checks for updates in the background when you log "
+"in and\n"
+"come online. The rest of its behaviour is recorded in\n"
+msgstr ""
+
+msgid " on "
+msgstr " sobre "
+
+msgid ""
 " on 17 November 2026. It appears on the\n"
 "taskbar Start button and as the "
 msgstr ""
@@ -2991,6 +3679,11 @@ msgid " on all four targets"
 msgstr " sobre tots els quatre objectius"
 
 msgid ""
+" On an NVIDIA machine, start the entry\n"
+"labelled "
+msgstr ""
+
+msgid ""
 " on every architecture and target, including the live image\n"
 "and device images. The reasoning is that this is a single-user desktop, and "
 "speculative-execution\n"
@@ -3011,6 +3704,15 @@ msgstr ""
 
 msgid " on it rather than trusting the shipped "
 msgstr " en aquest en lloc de confiar en el que s'envia "
+
+#, fuzzy
+msgid " on its own "
+msgstr " s'obre a "
+
+msgid ""
+" on one of those decompresses while it writes, so a downloaded image does\n"
+"not have to be unpacked first."
+msgstr ""
 
 msgid ""
 " on release tags. Release builds use Cargo's default\n"
@@ -3092,6 +3794,13 @@ msgstr ""
 "canvis del disc\n"
 "i confirmeu la instal·lació. Trieu "
 
+msgid ""
+" on the kernel command line overrides it for\n"
+"one boot. And the queue discipline on a rotating disk is BFQ with low "
+"latency and\n"
+"128 KiB read-ahead, which "
+msgstr ""
+
 msgid " on the live desktop or choose "
 msgstr " a la taula de treball en directe o tria "
 
@@ -3168,12 +3877,23 @@ msgstr ""
 "la contrasenya."
 
 msgid ""
+" opens an image file as a folder, so you can look inside\n"
+"it without writing anything."
+msgstr ""
+
+msgid " opens an RDP listener, and it is "
+msgstr ""
+
+msgid ""
 " opens first on live ISO\n"
 "boots. Choose "
 msgstr " obre primer en arrencar l' ISO en viu. Escolliu "
 
 msgid " opens hidden and enterprise Wi-Fi setup."
 msgstr " obre la configuració oculta i empresarial Wi-Fi."
+
+msgid " opens in the Store for review."
+msgstr ""
 
 msgid " opens on "
 msgstr " s'obre a "
@@ -3208,8 +3928,24 @@ msgstr ""
 msgid " opens the selection. "
 msgstr " obre la selecció. "
 
+msgid " opens the Settings window, and is useful from a launcher:"
+msgstr ""
+
+msgid ""
+" opens the Start menu from a script, which is how a\n"
+"keybinding outside the compositor can reach it."
+msgstr ""
+
+#, fuzzy
+msgid " opens them and "
+msgstr " s'obre a "
+
 msgid " opens when you first start a new "
 msgstr " s'obre quan comences per primera vegada un nou "
+
+#, fuzzy
+msgid " opens your "
+msgstr " s'obre a "
 
 msgid " opens your first session. Use your new password on later boots."
 msgstr ""
@@ -3229,9 +3965,6 @@ msgstr ""
 
 msgid " option in\n"
 msgstr " Opció en\n"
-
-msgid " option. Pila uses the "
-msgstr " opció. Pila utilitza el "
 
 msgid " or\n"
 msgstr " o\n"
@@ -3264,9 +3997,10 @@ msgstr " o en "
 msgid " or inspect published APKs in the "
 msgstr " o inspeccionar APKs publicats en el "
 
+#, fuzzy
 msgid ""
 " or log out\n"
-"to end the desktop. The next launch opens ReGreet for account selection."
+"to end the desktop. The next launch asks you to sign in again."
 msgstr ""
 " o sortir\n"
 "per tancar el escritori. La propera execució obre ReGreet per seleccionar la "
@@ -3402,11 +4136,11 @@ msgstr " paquet sempre s'instal·la."
 msgid " package is what an installed system gets, and it pulls in:"
 msgstr " paquet és el que rep un sistema instal·lat, i atrau:"
 
+#, fuzzy
 msgid ""
 " package so that selecting the variant\n"
 "also pulls the scheme it extends. GTK and GSettings pick it up from the drop-"
-"ins below,\n"
-"ReGreet from its "
+"ins below. Pila uses the "
 msgstr ""
 " paquet de manera que seleccionar la variant\n"
 "també arrossega el esquema que extreu. GTK i GSettings el prenen dels drop-"
@@ -3430,6 +4164,15 @@ msgstr ""
 " versió del paquet i la versió predeterminada de la distribució. Augmenta "
 "la\n"
 "de les originis afectades "
+
+#, fuzzy
+msgid " package, "
+msgstr " paquet. "
+
+msgid ""
+" package, and every index is signed\n"
+"with it. Older UFLinux keys are retired: a system that still carries\n"
+msgstr ""
 
 msgid ""
 " package, and falls back to software OpenH264 and then RemoteFX. The web\n"
@@ -3516,11 +4259,24 @@ msgstr ""
 "Visió general, l'acoblament de finestres i el canvi d'escriptoris en tenen "
 "totes. La mateixa Configuració es pot cercar amb "
 
+#, fuzzy
+msgid " page, and\n"
+msgstr ", i\n"
+
+msgid ""
+" page, where each drive reports what it holds and how much of it is\n"
+"free. Click a drive to open it; use "
+msgstr ""
+
 msgid " page."
 msgstr " pàgina."
 
 msgid " panel to find more controls."
 msgstr " panell per trobar més controls."
+
+#, fuzzy
+msgid " password rather than a separate one."
+msgstr " com un procés separat."
 
 msgid " password:"
 msgstr " contrasenya:"
@@ -3553,11 +4309,11 @@ msgstr ""
 "compilació sap què ha descarregat abans que\n"
 "instal·li res."
 
+#, fuzzy
 msgid ""
 " pins minirootfs hashes, commit archive hashes for the vendored\n"
-"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the\n"
-"Pila and ReGreet), feature choices, and the default source epoch. Downloaded "
-"files are\n"
+"sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and\n"
+"Pila), feature choices, and the default source epoch. Downloaded files are\n"
 "re-checked on every reuse."
 msgstr ""
 " pins hashos de minirootfs, hashos d'arxiu de commit per a les fonts "
@@ -3625,12 +4381,28 @@ msgstr ""
 msgid " prefers the out-of-process "
 msgstr " prefereix el fora-del-proces "
 
+msgid ""
+" prefix. Those are the ones this page lists:\n"
+"they are the command-line face of things you can also do in\n"
+msgstr ""
+
 msgid " prepares a computer for someone else to set up on first boot."
 msgstr ""
 " prepara un ordinador perquè algú altre el configuri en la primera iniciació."
 
 msgid " printers and\n"
 msgstr " impresores i\n"
+
+#, fuzzy
+msgid " Printing is off until you turn it on:\n"
+msgstr ""
+", així que res no escolta en cap porta fins que ho\n"
+"activis — vegeu "
+
+msgid ""
+" prints the graphics path the compositor settled on. It\n"
+"is the first line to include in a graphics bug report."
+msgstr ""
 
 msgid " process"
 msgstr " procés"
@@ -3653,6 +4425,14 @@ msgstr ""
 "apareix immediatament, i GTK i el compositor dibuixen buffers només quan la "
 "finestra està\n"
 "mappada."
+
+msgid ""
+" project of the UFLinux feed, next\n"
+"to the system packages and under the same signing key. Publication checks "
+"that every\n"
+"application the release is supposed to ship is actually present for every\n"
+"architecture, so a release either has an application or does not exist.\n"
+msgstr ""
 
 msgid " prompts"
 msgstr " prompts"
@@ -3691,11 +4471,23 @@ msgstr ""
 "."
 
 msgid ""
+" Re-enter the key with the keyboard layout you think\n"
+"you are using: a wrong layout turns a right key into a wrong one. "
+"Enterprise\n"
+"networks need the identity and method the network expects, in\n"
+msgstr ""
+
+msgid ""
 " reads its request from standard\n"
 "input; "
 msgstr ""
 " llegeix la seva sol·licitud de l'entrada estàndard\n"
 "; "
+
+msgid ""
+" recipe plus any downstream patches.\n"
+"A recipe names:"
+msgstr ""
 
 msgid ""
 " records\n"
@@ -3719,6 +4511,11 @@ msgid ""
 msgstr ""
 " Actualitza aquella vista en iniciar sessió, de manera que un\n"
 "escàner connectat més tard aparegui sense reiniciar."
+
+#, fuzzy
+msgid " reinstalls the files of one package."
+msgstr ""
+". Deixar espai per als fitxers instal·lats i la memòria cau del paquet."
 
 msgid " release references"
 msgstr " alliberar referències"
@@ -3757,6 +4554,11 @@ msgstr ""
 "reobrir-se des de Xarxa després de iniciar sessió."
 
 msgid ""
+" Rename your desktop configuration and log in\n"
+"again; the session writes a fresh copy:"
+msgstr ""
+
+msgid ""
 " renders the\n"
 "simplified website SVG into the fallback image at its native 220 × 220 size, "
 "keeping the white\n"
@@ -3783,6 +4585,17 @@ msgstr ""
 "de resoldre a través de tots dos\n"
 "repositoris alhora. Nura mai no s'inclou en "
 
+msgid ""
+" report. If the problem is in\n"
+"a log, the lines around the failure from "
+msgstr ""
+
+msgid ""
+" reports that it cannot\n"
+"read an index is a system that has not been given the current package tools. "
+"The\n"
+msgstr ""
+
 msgid " repositories (see "
 msgstr " Repositoris (vegeu "
 
@@ -3792,6 +4605,9 @@ msgid ""
 msgstr ""
 " Els repositoris romanen\n"
 "activats, de manera que els paquets normals d'Alpine funcionen com de costum."
+
+msgid " repository, one directory per package under\n"
+msgstr ""
 
 msgid " requests and "
 msgstr " sol·licituds i "
@@ -3822,6 +4638,10 @@ msgstr ""
 " La regla selecciona BFQ de baixa latència quan està disponible i\n"
 "128 KiB de lectura anticipada en discs rotatius. Els SSD mantenen el seu "
 "programador predeterminat."
+
+#, fuzzy
+msgid " run the benchmarks first; "
+msgstr "Executa primer les comprovacions del repositori:"
 
 msgid ""
 " runlevel after\n"
@@ -3854,11 +4674,42 @@ msgid " runs on version tags and on manual runs with both "
 msgstr ""
 " s'executa sobre etiquetes de versió i sobre execucions manuals amb tots dos "
 
+#, fuzzy
+msgid " runs the first form with the chooser; "
+msgstr " a la taula de treball en directe o tria "
+
+msgid ""
+" say what the\n"
+"network stack can see. See "
+msgstr ""
+
+msgid ""
+" says the repository publishes the current index format. Alpine's own\n"
+"repositories are listed next to it, under their own trust root, so a package "
+"from\n"
+"Alpine is verified by Alpine's key and a package from UFLinux by UFLinux's:"
+msgstr ""
+
+msgid ""
+" says whether the backend is\n"
+"installed and what it can do."
+msgstr ""
+
+msgid ""
+" says which\n"
+"file holds what."
+msgstr ""
+
 msgid " scanners."
 msgstr " escàners."
 
 msgid " scans for 30 seconds. Select "
 msgstr " escaneja durant 30 segons. Selecciona "
+
+msgid ""
+" Screen capture needs the recorder\n"
+"package for video. "
+msgstr ""
 
 msgid " secret. Configure\n"
 msgstr " secret. Configura\n"
@@ -3919,6 +4770,11 @@ msgstr " consola seriada."
 
 msgid " serves a login page and the wasm client on port "
 msgstr " ofereix una pàgina d'inici de sessió i el client wasm a la porta "
+
+msgid ""
+" service that Files uses for automounting, so a drive you\n"
+"format there shows up straight away. See\n"
+msgstr ""
 
 msgid ""
 " session — its own compositor, session bus and autostart —\n"
@@ -3999,6 +4855,31 @@ msgstr ""
 "d'energia, les scales\n"
 "seleccionen Equilibrat, i el velocímetre selecciona Rendiment."
 
+msgid " shows free space on every drive in its "
+msgstr ""
+
+#, fuzzy
+msgid " shows the setting, and\n"
+msgstr " obre la selecció. "
+
+#, fuzzy
+msgid " shows what is installed."
+msgstr " paquet sempre s'instal·la."
+
+#, fuzzy
+msgid " shows what the session can see."
+msgstr " — de què consta la sessió."
+
+msgid ""
+" shows which accounts are administrators and which are\n"
+"standard. A standard account can do everything except change the system."
+msgstr ""
+
+msgid ""
+" shows which time server the machine\n"
+"uses."
+msgstr ""
+
 msgid ""
 " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\n"
 "are available. The switch in the Wi-Fi tab controls that radio. "
@@ -4021,6 +4902,9 @@ msgstr ""
 " sidecar.\n"
 "Descarrega els actius anomenats en "
 
+msgid " skips the startup animation on one boot, and\n"
+msgstr ""
+
 msgid ""
 " slider steps from 50%\n"
 "to 400% in increments of 25 percentage points and includes the display's\n"
@@ -4038,11 +4922,24 @@ msgstr ""
 " així, el mateix disc s'inicia en una màquina sense variable d'inici, i\n"
 "una entrada per "
 
+msgid ""
+" Some machines have a hardware switch or a function key that\n"
+"turns the radio off in the firmware; the panel says so, and no software "
+"setting\n"
+"overrides it. Otherwise "
+msgstr ""
+
 msgid " stack for printing and scanning"
 msgstr " pila per a impressió i escaneig"
 
 msgid " starts\n"
 msgstr " comença\n"
+
+#, fuzzy
+msgid ""
+" starts a\n"
+"recording. See "
+msgstr "Iniciar una gravació immediatament"
 
 msgid ""
 " starts a screen recording directly when Screen is the mode selected here.\n"
@@ -4065,6 +4962,9 @@ msgstr ""
 "els vostres formats regionals, proveu el teclat i seleccioneu una zona "
 "horària."
 
+msgid " starts the service and then shows what it found. See\n"
+msgstr ""
+
 msgid " step uses the same controls as "
 msgstr " pas utilitza els mateixos controls que "
 
@@ -4079,6 +4979,11 @@ msgid ""
 msgstr ""
 " encara selecciona el firmware per als controladors d'initramfs\n"
 ", i la arrel en viu inclou el "
+
+msgid ""
+" stores a partition as an encrypted device\n"
+"and "
+msgstr ""
 
 msgid " subpackages "
 msgstr " subpaquets "
@@ -4102,6 +5007,15 @@ msgstr ""
 "sol·licituds més grans de 256 KiB són rebutjades — aquesta és una interfície "
 "de projecte, no una API general de reenviament d'ordres\n"
 ". "
+
+msgid ""
+" suite offered during installation is a Flatpak suite: it\n"
+"installs Steam and Discord from Flathub. On a machine with an NVIDIA card, "
+"the\n"
+"installer puts the driver in place first, so those applications see the "
+"graphics\n"
+"driver they were meant to run against."
+msgstr ""
 
 msgid " supports both BIOS and UEFI."
 msgstr " admet tant BIOS com UEFI."
@@ -4151,6 +5065,10 @@ msgstr " El commutador fa quatre coses alhora: inicia "
 msgid " tab manages "
 msgstr " la pestanya gestiona "
 
+#, fuzzy
+msgid " tab, choose "
+msgstr ", tria "
+
 msgid ""
 " take\n"
 "precedence over the drop-in and may override the saved boot selection; the "
@@ -4164,6 +5082,17 @@ msgstr ""
 
 msgid " take precedence."
 msgstr " té prioritat."
+
+msgid " takes "
+msgstr ""
+
+msgid " takes the shot without the flash or the sound. "
+msgstr ""
+
+msgid ""
+" talks to the running session. It changes the same settings\n"
+"the panels do, and it prints what it did."
+msgstr ""
 
 msgid ""
 " tap is a\n"
@@ -4216,6 +5145,12 @@ msgid ""
 msgstr " on hi ha el menú Inici i el "
 
 msgid ""
+" That happens when a packaged\n"
+"copy and a Flatpak copy are both installed. They are separate programs with\n"
+"separate settings. Remove the one you do not use in "
+msgstr ""
+
+msgid ""
 " that signs\n"
 "those packages, and a build resolves one exact release tag ("
 msgstr ""
@@ -4228,6 +5163,11 @@ msgid ""
 msgstr ""
 " El controlador Adreno està integrat\n"
 "també, així que "
+
+msgid ""
+" The choice is yours and it is\n"
+"remembered for that application:"
+msgstr ""
 
 msgid ""
 " the HDMI output stayed black — which is what prompted giving the\n"
@@ -4254,6 +5194,11 @@ msgstr ""
 " el nucli es manté al propi nivell d'optimització de Kbuild perquè el seu "
 "enllaç de mòdul\n"
 " va fallar una comprovació de lectura fortificada a "
+
+msgid ""
+" the newest release, or to ship a\n"
+"fix without waiting for the daily run."
+msgstr ""
 
 msgid ""
 " The page says\n"
@@ -4307,8 +5252,16 @@ msgstr ""
 msgid " theme, which ships as its own\n"
 msgstr " tema, que s'envia com a tal\n"
 
+msgid " then tells you in one line whether the new index verifies.\n"
+msgstr ""
+
 msgid " therefore sets\n"
 msgstr " per tant estableix\n"
+
+msgid ""
+" They cost performance on\n"
+"machines whose threat model does not need them, and the choice is yours:\n"
+msgstr ""
 
 msgid " thresholds rather than percentages — "
 msgstr " llindars en lloc de percentatges — "
@@ -4338,6 +5291,13 @@ msgid ""
 " to\n"
 "request another check. In a live session, use "
 msgstr " per a demanar una altra comprovació. En una sessió en viu, useu "
+
+msgid ""
+" to\n"
+"require a username and password at local and Moonlight sign-in. Unlocking a "
+"desktop\n"
+"still shows the current user."
+msgstr ""
 
 msgid ""
 " to\n"
@@ -4383,6 +5343,11 @@ msgstr ""
 
 msgid " to advance and "
 msgstr " per avançar i "
+
+msgid ""
+" to be passed as a module option, and the GPU firmware comes from the\n"
+"ordinary firmware package rather than from the driver."
+msgstr ""
 
 msgid ""
 " to bookmark it. To keep individual files handy,\n"
@@ -4464,6 +5429,15 @@ msgid " to continue without that suite."
 msgstr " per continuar sense aquella suite."
 
 msgid ""
+" to create a Standard account or an\n"
+"Administrator. Select another user to reset their password, edit their "
+"display\n"
+"name, change their role or remove their account. Settings asks for "
+"administrator\n"
+"approval when you save protected changes."
+msgstr ""
+
+msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
 "("
 msgstr ""
@@ -4475,6 +5449,11 @@ msgstr " per desenganxar un volum o "
 
 msgid " to edit or select."
 msgstr " per editar o seleccionar."
+
+msgid ""
+" to edit your full name or review your account type.\n"
+"Choose "
+msgstr ""
 
 msgid " to enter a path or URI and "
 msgstr " per introduir una ruta o URI i "
@@ -4539,6 +5518,9 @@ msgstr ""
 "targetes NVIDIA no suportades utilitzen l'empaquetat gràfic de sèrie. La "
 "pàgina enumera\n"
 "les targetes detectades i el seu estat de suport."
+
+msgid " to jump to it."
+msgstr ""
 
 msgid ""
 " to keep the desktop available for five minutes. The same\n"
@@ -4634,6 +5616,13 @@ msgid " to pair a device or receive files."
 msgstr " per emparellar un dispositiu o rebre fitxers."
 
 msgid ""
+" to preview a wallpaper or select a local\n"
+"PNG, JPEG or WebP picture. When you save with administrator approval, "
+"Settings\n"
+"stores a public copy for local and Moonlight sign-in. Choose "
+msgstr ""
+
+msgid ""
 " to preview Dark and Light with your wallpaper or a solid colour.\n"
 "The managed GTK theme, Pila decorations, and taskbar follow the selected "
 "colour scheme.\n"
@@ -4705,6 +5694,11 @@ msgstr ""
 "i executeu "
 
 msgid ""
+" to root does not\n"
+"work and a forgotten password cannot lock you out of administration. Instead:"
+msgstr ""
+
+msgid ""
 " to search\n"
 "the index. Press "
 msgstr ""
@@ -4724,6 +5718,22 @@ msgstr " per cercar la taula actual."
 
 msgid " to see the installed extensions. See\n"
 msgstr " per veure les extensions instal·lades. Vegeu\n"
+
+msgid ""
+" to see versions a release no longer offers. A quoted phrase searches\n"
+"for that exact wording; the package name itself is matched exactly. Every "
+"filter and\n"
+"search is kept in the address, so a catalog page can be bookmarked or pasted "
+"to\n"
+"someone else and shows them the same list. A package page gives the download "
+"size and\n"
+"the installed size, the build date, licence and maintainer, its "
+"dependencies, what it\n"
+"provides, and every version indexed so far."
+msgstr ""
+
+msgid " to see what it would change without changing it:"
+msgstr ""
 
 msgid ""
 " to see where\n"
@@ -4784,6 +5794,10 @@ msgstr " per iniciar la sessió d' escriptori com a "
 msgid " to take a screenshot or start a recording."
 msgstr " per fer una captura de pantalla o iniciar una gravació."
 
+#, fuzzy
+msgid " to the features list in\n"
+msgstr " i troba el resultat en\n"
+
 msgid ""
 " to the path above before upgrading the kernel, or the\n"
 "board will not boot after it."
@@ -4816,6 +5830,12 @@ msgstr ""
 "general i emergents de l' intèrpret d' ordres."
 
 msgid ""
+" to use a\n"
+"different account. The network button shows wired status and lets you scan,\n"
+"join or disconnect Wi-Fi. Moonlight has no network or power controls."
+msgstr ""
+
+msgid ""
 " to view the system's repositories and Flatpak\n"
 "remotes or add a source. The store puts its own APK entries in\n"
 msgstr ""
@@ -4826,17 +5846,45 @@ msgstr ""
 msgid " turns the stack on."
 msgstr " encén la pila."
 
+msgid " turns them on for the next boot. See\n"
+msgstr ""
+
+msgid " twin."
+msgstr ""
+
 msgid " UFLinux boots with them "
 msgstr " UFLinux s'inicia amb elles "
 
 msgid " UFLinux sets up."
 msgstr " que configura l'UFlinux."
 
+msgid ""
+" until you turn it on\n"
+"in Settings. Clients pair with a PIN you read out to them.\n"
+"See "
+msgstr ""
+
+msgid ""
+" until you type that\n"
+"passphrase, and it locks again on unmount or restart. Nothing reads the "
+"contents\n"
+"without the passphrase, which is what makes a lost stick survivable. Keep a\n"
+"copy of the data elsewhere: a forgotten passphrase has no recovery path."
+msgstr ""
+
+msgid " URIs:"
+msgstr ""
+
 msgid " use "
 msgstr " utilitzar "
 
 msgid " user, and no live session."
 msgstr " usuari, i cap sessió activa."
+
+msgid ""
+" uses that driver and\n"
+"the entries inside "
+msgstr ""
 
 msgid ""
 " using\n"
@@ -4868,6 +5916,9 @@ msgstr " prefix de versió"
 
 msgid " wallpaper. See\n"
 msgstr " paper pintat. Vegeu\n"
+
+msgid " wants\n"
+msgstr ""
 
 msgid ""
 " was selected for\n"
@@ -4938,6 +5989,9 @@ msgstr ""
 "i els de túnel UDP. La regeneració restaura les dependències, per tant tant "
 "mkinitfs com el\n"
 "instal·lat "
+
+msgid " will stay missing until it is switched on."
+msgstr ""
 
 msgid ""
 " WireGuard tunnels. Import a client configuration\n"
@@ -5108,8 +6162,17 @@ msgstr ""
 "menú. Els clics fora el tanquen immediatament. Tancar reinicia la cerca, la "
 "selecció i les confirmacions, però no destrueix el catàleg."
 
+#, fuzzy
+msgid " writes an "
+msgstr " impresores i\n"
+
 msgid " you are signed in automatically as "
 msgstr " entreu automàticament com a "
+
+msgid ""
+" your file, so your\n"
+"wording always wins."
+msgstr ""
 
 msgid ""
 "-compressed rather than Zstandard, because that is what this\n"
@@ -5132,6 +6195,18 @@ msgstr ""
 ",\n"
 "i el fa possible amb prioritat inferior, de manera que zram es ompli sempre "
 "primer."
+
+msgid ""
+",\n"
+"because the package manager runs from memory during the upgrade."
+msgstr ""
+
+msgid ""
+",\n"
+"holding the open GPU kernel modules. Installing the kernel package does not "
+"pull it:\n"
+"the driver version is a separate decision, and it is the one\n"
+msgstr ""
 
 msgid ""
 ",\n"
@@ -5178,6 +6253,11 @@ msgstr ""
 
 msgid ""
 ", a\n"
+"couple of audio tracks in "
+msgstr ""
+
+msgid ""
+", a\n"
 "device problem can never leave a release half published."
 msgstr ""
 ", un problema de dispositiu a\n"
@@ -5214,6 +6294,9 @@ msgstr ""
 ". La barra de tasques proporciona panells separats de Xarxa, Bluetooth, So i "
 "Alimentació."
 
+msgid ", a read and write speed measurement for that partition."
+msgstr ""
+
 msgid ", a resident GTK4 process written for UFLinux"
 msgstr ", un procés GTK4 resident escrit per UFLinux"
 
@@ -5225,8 +6308,16 @@ msgstr ""
 "inclosa\n"
 ", localitza l'ESP mitjançant un fitxer marcador i després carrega "
 
+msgid ""
+", add them to\n"
+"the line that starts with "
+msgstr ""
+
 msgid ", adds your account to the "
 msgstr ", afgeix la teva compte al "
+
+msgid ", an administrator can enable\n"
+msgstr ""
 
 msgid ""
 ", an outside click, or a repeated taskbar click dismisses it. The taskbar "
@@ -5254,11 +6345,22 @@ msgid ", and a "
 msgstr ", i un "
 
 msgid ""
+", and a machine that needs the unlock before the root\n"
+"filesystem mounts adds "
+msgstr ""
+
+msgid ""
 ", and Banana Pi\n"
 "F3 with "
 msgstr ""
 ", i Banana Pi\n"
 "F3 amb "
+
+msgid ""
+", and check the mute\n"
+"key: the microphone mute has its own state and its own light on some "
+"keyboards.\n"
+msgstr ""
 
 msgid ""
 ", and default manual runs build x86_64. Version tags\n"
@@ -5267,6 +6369,15 @@ msgstr ""
 ", i les execucions manuals per defecte construeixen x86_64. Etiquetes de "
 "versió\n"
 "i execucions manuals amb "
+
+msgid ""
+", and it\n"
+"loads ahead of the NVIDIA driver. Its firmware lives under\n"
+msgstr ""
+
+#, fuzzy
+msgid ", and it defaults to\n"
+msgstr "Valors per defecte del GTK i del GSettings"
 
 msgid ", and its packaged configuration is\n"
 msgstr ", i la seva configuració empaquetada és\n"
@@ -5296,6 +6407,14 @@ msgstr ", i els favorits fixats de la barra de tasques en "
 
 msgid ", and press "
 msgstr ", i prem "
+
+msgid ""
+", and press the key the screen offers to boot.\n"
+"Two are worth knowing: "
+msgstr ""
+
+msgid ", and put the publisher's key in "
+msgstr ""
 
 msgid ", and regenerate the BOLT profiles."
 msgstr ", i regenera els perfils BOLT."
@@ -5330,6 +6449,16 @@ msgstr ""
 
 msgid ", and the board vendor's tree for "
 msgstr ", i l'arbre del fabricant de la placa per a "
+
+msgid ", and the display blanks on the timers in\n"
+msgstr ""
+
+msgid ""
+", and the Flathub and FlatPark\n"
+"Flatpak remotes, and shows one page per application even when several "
+"sources\n"
+"offer it."
+msgstr ""
 
 msgid ""
 ", and the image also provides\n"
@@ -5374,6 +6503,11 @@ msgstr ""
 "compressió\n"
 "i la suma de comprovació del patch."
 
+msgid ""
+", and they are what a script or a keyboard shortcut\n"
+"uses."
+msgstr ""
+
 msgid ", and used a "
 msgstr ", i va utilitzar un "
 
@@ -5398,12 +6532,13 @@ msgstr ""
 ", perquè la construcció\n"
 " genera "
 
+#, fuzzy
 msgid ""
 ", because the package is not in\n"
 "the pinned release's main and community repositories and Alpine's 49 scheme "
 "subpackages would be\n"
-"wasted space. GTK and GSettings pick the theme up from packaged drop-ins, "
-"ReGreet from its\n"
+"wasted space. GTK and GSettings pick the theme up from packaged drop-ins. "
+"Pila uses the "
 msgstr ""
 ", perquè el paquet no es troba\n"
 "als repositoris main i community de la versió fixada, i els subpaquets del "
@@ -5457,6 +6592,12 @@ msgstr ""
 msgid ", choose "
 msgstr ", tria "
 
+#, fuzzy
+msgid ""
+", choose a\n"
+"format and save. See "
+msgstr ", tria el format d'imatge i "
+
 msgid ", choose the image format and "
 msgstr ", tria el format d'imatge i "
 
@@ -5490,6 +6631,9 @@ msgstr ""
 "format WebP i copiar-la a\n"
 "l'almacén d'enganxos segons les teves preferències."
 
+msgid ", each holding an Alpine "
+msgstr ""
+
 msgid ", each with a "
 msgstr ", cadascun amb un "
 
@@ -5505,6 +6649,10 @@ msgstr ""
 "Les configuracions, l'instal·lador i la configuració de la primera iniciació "
 "permeten LTO fat. Construeix l'instal·lador\n"
 "de manera independent amb "
+
+#, fuzzy
+msgid ", enable "
+msgstr ", el qual té habilitat PAM "
 
 msgid ""
 ", fat LTO,\n"
@@ -5527,6 +6675,9 @@ msgstr ", per als paquets Alpine."
 msgid ", for Flatpak apps."
 msgstr ", per a aplicacions Flatpak."
 
+msgid ", for growing or shrinking a partition into free space."
+msgstr ""
+
 msgid ", from the separate "
 msgstr ", de la separada "
 
@@ -5535,6 +6686,9 @@ msgstr ", des del repositori signat UFLinux)"
 
 msgid ", GTK4 and libadwaita"
 msgstr ", GTK4 i libadwaita"
+
+msgid ", in your own folder."
+msgstr ""
 
 msgid ""
 ", launched on demand. Screenshots are saved as WebP\n"
@@ -5564,6 +6718,10 @@ msgstr ""
 ", entreu amb el vostre compte i comproveu el sistema des d'allà. En una "
 "màquina sense pantalla local funcional, s'hi accedeix amb "
 
+#, fuzzy
+msgid ", look at "
+msgstr " arrel a "
+
 msgid ""
 ", matching the repository\n"
 "licence."
@@ -5592,8 +6750,22 @@ msgstr ""
 msgid ", no NetworkManager, and no "
 msgstr ", sense NetworkManager, i sense "
 
+#, fuzzy
+msgid ", no session picker"
+msgstr "ReGreet, adw-gtk3 fosc, sense selector de sessió"
+
 msgid ", normally under "
 msgstr ", normalment sota "
+
+msgid ""
+", not a new component; memory compression is\n"
+"documented in "
+msgstr ""
+
+msgid ""
+", on a logical volume of its own, so reinstalling\n"
+"the system does not have to touch them."
+msgstr ""
 
 msgid ", OpenRC service, PAM and D-Bus/polkit data"
 msgstr ", servei OpenRC, PAM i dades D-Bus/polkit"
@@ -5603,6 +6775,9 @@ msgstr ", o\n"
 
 msgid ", or "
 msgstr ", o "
+
+msgid ", or a file of your own under\n"
+msgstr ""
 
 msgid ", or another resolver alongside ConnMan."
 msgstr ", o un altre resolutor juntament amb ConnMan."
@@ -5620,6 +6795,9 @@ msgstr ""
 msgid ", or open the Start menu and choose "
 msgstr ", o obriu el menú Inici i trieu "
 
+msgid ", or packaged software with\n"
+msgstr ""
+
 msgid ""
 ", or pair the current tab\n"
 "with the most recently used tab by pressing "
@@ -5629,6 +6807,13 @@ msgstr ""
 
 msgid ", or run "
 msgstr ", o executar "
+
+msgid ""
+", or the hub the entry came from. Download sizes are shown for packaged\n"
+"software only: the Flatpak hubs do not publish a size, so a Flatpak offer "
+"shows what\n"
+"it can."
+msgstr ""
 
 msgid ", or:"
 msgstr ", o:"
@@ -5650,6 +6835,15 @@ msgstr ""
 "La pàgina es pot desactivar completament, canviar a HTTP senzill, o assignar-"
 "li el teu propi certificat\n"
 "en lloc del autofirmat que genera en la primera utilització."
+
+msgid ""
+", package by package. The dependency list is treated as\n"
+"a description of advertised features: an application that offers per-process "
+"network\n"
+"usage depends on the tool that measures it, because otherwise the feature is "
+"a blank\n"
+"row rather than a program."
+msgstr ""
 
 msgid ""
 ", Pila chooses the monitor that received the keyboard activation;\n"
@@ -5700,6 +6894,10 @@ msgstr ""
 
 msgid ", runs "
 msgstr ", corre "
+
+#, fuzzy
+msgid ", select the drive and read its "
+msgstr "Selecciona un disc en "
 
 msgid ""
 ", select your access point,\n"
@@ -5777,6 +6975,16 @@ msgstr ""
 "dos sabors estan instal·lats costat a costat."
 
 msgid ""
+", so a player or\n"
+"a viewer has something to show before you have copied anything over. They "
+"are yours\n"
+"to delete."
+msgstr ""
+
+msgid ", so a program has to ask for them rather than get them by default;\n"
+msgstr ""
+
+msgid ""
 ", so from a serial console you can log in with your account, stop\n"
 "greetd if needed, and run "
 msgstr ""
@@ -5836,6 +7044,11 @@ msgstr ""
 "renderitzat per programari. Planifiqueu\n"
 "controlar la placa a través de la consola sèrie ("
 
+msgid ""
+", so you\n"
+"can start without the driver when it is the thing that broke."
+msgstr ""
+
 msgid ", so you can find a setting by name instead of hunting for it."
 msgstr ", així podeu trobar una opció pel nom sense haver de caçar-la."
 
@@ -5859,8 +7072,30 @@ msgstr ""
 msgid ", the "
 msgstr ", el "
 
+msgid ""
+", the drive's own health report: temperature, reallocated\n"
+"sectors, power-on hours and the drive's own verdict. A failing report is "
+"worth\n"
+"acting on while the machine still boots."
+msgstr ""
+
 msgid ", the IronRDP-based server that ships\n"
 msgstr ", el servidor basat en IronRDP que s'envia\n"
+
+msgid ""
+", the module that lets a data-centre\n"
+"Tesla or Quadro card use the desktop features its firmware locks. It is "
+"inert until\n"
+"you ask for it: put "
+msgstr ""
+
+msgid ", the partitions inside a volume group. UFLinux installs\n"
+msgstr ""
+
+msgid ""
+", the release you are\n"
+"on ("
+msgstr ""
 
 msgid ""
 ", the signed APKv3 repository for UFLinux apps, system packages and kernels."
@@ -5868,8 +7103,16 @@ msgstr ""
 ", el repositori APKv3 signat per a aplicacions UFLinux, paquets de sistema i "
 "nuclis."
 
+msgid ""
+", the System map, the module certificate and, on\n"
+"board targets, a "
+msgstr ""
+
 msgid ", the tool behind "
 msgstr ", l'eina que hi ha darrere "
+
+msgid ", the value of "
+msgstr ""
 
 msgid ""
 ", the VideoCore firmware, and the device-tree overlays, all\n"
@@ -5910,6 +7153,9 @@ msgstr ""
 "tothom, perquè abuild els deixa propietat d'uid 1000 amb mode 640, i "
 "l'usuari host que arxiva o restaura un directori de cache no podria llegir-"
 "los d'altra manera."
+
+msgid ", together with the package cache."
+msgstr ""
 
 msgid ""
 ", trained on\n"
@@ -5965,6 +7211,11 @@ msgstr ""
 "Zstandard uzant el "
 
 msgid ""
+", where a program has a part that needs different privileges or a\n"
+"different set of libraries than its window does."
+msgstr ""
+
+msgid ""
 ", which\n"
 "does need root. "
 msgstr ""
@@ -5978,11 +7229,39 @@ msgstr ""
 ", que\n"
 "el genèric "
 
+#, fuzzy
+msgid ""
+", which carries the\n"
+"boot files, and "
+msgstr ", que executa el real "
+
+msgid ""
+", which carries the module tree. The\n"
+"kernel package depends on the modules package at exactly its own release, so "
+"install\n"
+"the two together and the dependency keeps them together afterwards. The boot "
+"files\n"
+"are named after the flavour — "
+msgstr ""
+
 msgid ", which invokes "
 msgstr ", que invoca "
 
+msgid ""
+", which is why\n"
+"Store asks for your password the first time. To install without any "
+"authentication,\n"
+"change "
+msgstr ""
+
+msgid ", which is why the first Flatpak install asks for your password.\n"
+msgstr ""
+
 msgid ", which needs the "
 msgstr ", que necessita el "
+
+msgid ", which only recommends the programs above."
+msgstr ""
 
 msgid ""
 ", which only ships in the Arrow\n"
@@ -6040,6 +7319,15 @@ msgstr ""
 "error. Separar\n"
 
 msgid ""
+", which write a saved copy of a\n"
+"whole drive to a device, or save a device to a file."
+msgstr ""
+
+#, fuzzy
+msgid ", whichever scope you choose."
+msgstr " a la taula de treball en directe o tria "
+
+msgid ""
 ", whose firmware reads an uncompressed or gzip\n"
 "initramfs. See "
 msgstr ""
@@ -6068,6 +7356,15 @@ msgstr ""
 msgid ", with\n"
 msgstr ", amb\n"
 
+#, fuzzy
+msgid ", with "
+msgstr " amb "
+
+msgid ""
+", with a choice of file system and an\n"
+"optional name. Formatting erases what is on it, so check the drive first."
+msgstr ""
+
 msgid ", with its modules in "
 msgstr ", amb els seus mòduls en "
 
@@ -6081,8 +7378,15 @@ msgstr ""
 msgid ", writing below\n"
 msgstr ", escriure a continuació\n"
 
+msgid "; a source that is switched off in "
+msgstr ""
+
 msgid "; each has its own "
 msgstr "; cadascun té el seu propi "
+
+#, fuzzy
+msgid "; for the network,\n"
+msgstr "Cerca xarxes"
 
 msgid ""
 "; hardware encoding requires a supported GPU and driver. The desktop "
@@ -6104,6 +7408,11 @@ msgid ""
 msgstr ""
 "; dependències de servei\n"
 " encara determinen l'ordre. Conjunt "
+
+msgid ""
+"; the layout you choose there is the one the greeter\n"
+"uses."
+msgstr ""
 
 msgid ""
 "; the packaged schema override is what keeps the theme, icons, cursor and\n"
@@ -6172,6 +7481,10 @@ msgstr ""
 "construir tu mateix un\n"
 "controlador."
 
+#, fuzzy
+msgid ": a system whose "
+msgstr "El sistema instal·lat estableix "
+
 msgid ""
 ": Alpine annotations can contain non-SPDX strings or omit\n"
 "boolean operators, and the inventory does not guess how to reinterpret them."
@@ -6207,12 +7520,27 @@ msgstr ""
 "es relegeix i s'inspecciona per a la geometria, els identificadors, els "
 "fitxers d'inici i la compressió de l'initramfs abans de la compressió."
 
+msgid ": log out to end it. See "
+msgstr ""
+
+msgid ""
+": most recipes build with Clang and link-time optimisation,\n"
+"and the busiest ones use profile-guided optimisation on the native "
+"architectures,\n"
+"where the training run can be measured rather than emulated."
+msgstr ""
+
 msgid ""
 ": Papirus and\n"
 "GNOME's "
 msgstr ""
 ": Papiro i\n"
 "GNOME's "
+
+msgid ""
+": reallocated or\n"
+"pending sectors and a failing verdict mean the drive, not the software.\n"
+msgstr ""
 
 msgid ""
 ": screenshot format and\n"
@@ -6247,6 +7575,13 @@ msgstr ""
 "no es troba als repositoris main i community de la versió fixada, i els "
 "subpaquets del esquema 49 d'Alpine\n"
 "serien espai malgastat. La variant s'envia com a pròpia "
+
+msgid ""
+": the upstream source, pinned to one commit or release, with its\n"
+"checksum. A pin is a commit, not a branch, so a rebuild months later "
+"produces the\n"
+"same binary."
+msgstr ""
 
 msgid ""
 ": those APKs are built, signed and published so device disk images can\n"
@@ -6454,6 +7789,12 @@ msgstr ""
 "Les dues xifres d'espai lliure de "
 
 msgid ""
+".\n"
+"Those applications land in your own folder and only you can see or update "
+"them."
+msgstr ""
+
+msgid ""
 ". A\n"
 "live image unpacks the desktop into RAM. Plan for 4 GiB on x86_64. The "
 "PowerPC\n"
@@ -6465,11 +7806,45 @@ msgstr ""
 "instal·lats i les imatges de dispositius permeten el swap comprimit. Vegeu\n"
 
 msgid ""
+". A drive that appears there but will not mount\n"
+"usually has a file system the machine does not know."
+msgstr ""
+
+msgid ""
+". A package that cannot\n"
+"build on an emulated architecture says so here rather than failing the "
+"release."
+msgstr ""
+
+msgid ""
 ". A regular installation creates the account during\n"
 "installation and goes straight to sign-in on the next boot."
 msgstr ""
 "Una instal·lació normal crea l' compte durant\n"
 "la instal·lació i passa directament a iniciar sessió en el proper arranque."
+
+msgid ""
+". A remote session is not locked by that key, because ending\n"
+"the session is the way to leave it. See\n"
+msgstr ""
+
+msgid ""
+". A software path means the driver was not usable; the graphics driver is "
+"then the thing to look at."
+msgstr ""
+
+msgid ""
+". A UFLinux desktop is\n"
+"configured to open that with UFLinux Software, so the link opens the "
+"application's own\n"
+"page in the Store on your machine, and the install runs there with your "
+"source and\n"
+"scope choices. It is a handoff rather than a download: on a machine without "
+"the\n"
+"Store, or an operating system that is not UFLinux, the link has nothing to "
+"hand the\n"
+"application to and nothing happens."
+msgstr ""
 
 msgid ""
 ". Adding a board is a\n"
@@ -6600,6 +7975,11 @@ msgstr ""
 "comparacions de clean-build cobreixen el control d'APK\n"
 "sense signatura i les càrregues de dades, no ISOs senceres idèntiques byte a "
 "byte ni fluxos de signatura."
+
+msgid ""
+". If that works, the driver is the place to\n"
+"look; "
+msgstr ""
 
 msgid ""
 ". Images also ship an SPDX inventory of what is\n"
@@ -6739,8 +8119,18 @@ msgstr ""
 "per defecte del 75% de la RAM. Les proves d'imatge en viu utilitzen 8 GiB de "
 "RAM en les quatre arquitectures. La imatge PowerPC per defecte és Adwaita."
 
+msgid ""
+". Local and Moonlight sign-in then\n"
+"ask for a username and password. "
+msgstr ""
+
 msgid ". Mount the boot filesystem at "
 msgstr ". Munteu el sistema de fitxers d'arrencada a "
+
+msgid ""
+". Move that folder\n"
+"away and log in again for a fresh session;\n"
+msgstr ""
 
 msgid ""
 ". No\n"
@@ -6777,6 +8167,10 @@ msgstr ""
 msgid ". Old repository addresses have no redirects."
 msgstr "Els antics adreces de repositori no tenen redireccions."
 
+#, fuzzy
+msgid ". Old repository addresses have no redirects.\n"
+msgstr "Els antics adreces de repositori no tenen redireccions."
+
 msgid ". On a serial console, use\n"
 msgstr ". En una consola seriella, utilitza\n"
 
@@ -6790,6 +8184,10 @@ msgstr ""
 msgid ". On device images, create your account on first boot."
 msgstr ""
 ". A les imatges de dispositiu, crea la teva compte en el primer arranque."
+
+#, fuzzy
+msgid ". On the "
+msgstr " sobre el "
 
 msgid ". On the desktop, pick "
 msgstr ". A l'escriptori, tria "
@@ -6841,6 +8239,11 @@ msgstr ""
 "triar un altre dispositiu."
 
 msgid ""
+". Reallocated or pending sectors mean the drive is\n"
+"failing, not the software."
+msgstr ""
+
+msgid ""
 ". Record immutable commits and actual archive hashes — avoid\n"
 "moving branches and tags as build inputs."
 msgstr ""
@@ -6876,6 +8279,10 @@ msgstr ""
 ". El treball amb fragments i els directoris de caché han de romandre "
 "separats per a\n"
 "compilacions concurrents. Els fragments només admeten "
+
+#, fuzzy
+msgid ". Signing in runs "
+msgstr "Iniciar sessió executa"
 
 msgid ""
 ". Some actions in\n"
@@ -6954,8 +8361,18 @@ msgstr ""
 msgid ". The configuration is generated by\n"
 msgstr ". La configuració es genera per\n"
 
+msgid ""
+". The desktop itself is not part of the application set: the\n"
+"session needs "
+msgstr ""
+
 msgid ". The everyday commands:"
 msgstr "Els comandaments de cada dia:"
+
+msgid ""
+". The first list has to be assembled from the enabled sources before it can "
+"be searched."
+msgstr ""
 
 msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, "
@@ -6965,6 +8382,12 @@ msgstr ""
 "Els formatters també estableixen el sistema de fitxers UUID en la GUID de la "
 "partició arrel, i\n"
 "l initramfs d'Alpine transmet arrel a BusyBox "
+
+#, fuzzy
+msgid ". The four panels are "
+msgstr ""
+".\n"
+"Les valors predeterminats són "
 
 msgid ""
 ". The full matrix\n"
@@ -7157,11 +8580,25 @@ msgid ". This one switch does four things:"
 msgstr "Aquest sol interruptor fa quatre coses:"
 
 msgid ""
+". This page\n"
+"is the reference for where those packages come from and how the machine "
+"trusts\n"
+"them. For the everyday tasks, see\n"
+msgstr ""
+
+msgid ""
 ". UFlinux is already installed.\n"
 "You can complete setup without internet access."
 msgstr ""
 ". UFlinux ja està instal·lat.\n"
 "Podeu completar la configuració sense accés a Internet."
+
+msgid ""
+". UFLinux supplies the translations\n"
+"for its own tools and for the launchers whose upstream ships none, so the "
+"menu\n"
+"reads in one language rather than a mixture."
+msgstr ""
 
 msgid ""
 ". Uncommenting a value\n"
@@ -7174,6 +8611,17 @@ msgstr ""
 
 msgid ". Use "
 msgstr ". Utilitza "
+
+#, fuzzy
+msgid ""
+". What the\n"
+"entries are for is in "
+msgstr "Què porta l'initramfs"
+
+msgid ""
+". Wi-Fi and networking behave the same way from the\n"
+"network panel."
+msgstr ""
 
 msgid ". You can also install from a fresh image."
 msgstr ". També podeu instal· lar des d' una imatge nova."
@@ -7198,6 +8646,10 @@ msgstr ""
 "\"Suportat\" aquí significa que l'objectiu forma part de la compilació "
 "regular i no està marcat\n"
 "com experimental en la matriu de llançaments. Fa "
+
+#, fuzzy
+msgid "(standard kernel)"
+msgstr "Nivell 12 de Zstandard"
 
 msgid ""
 ")\n"
@@ -7236,6 +8688,11 @@ msgstr ""
 
 msgid ") and type "
 msgstr ") i escriviu la "
+
+msgid ""
+") and type your own\n"
+"password. Your account was added to the "
+msgstr ""
 
 msgid ") had "
 msgstr ") havia "
@@ -7284,6 +8741,10 @@ msgstr ""
 "contenen un signant real en lloc de contaminar el kernel. El certificat "
 "corresponent s'envia en\n"
 "cada paquet del kernel a "
+
+#, fuzzy
+msgid "), and a "
+msgstr ", i un "
 
 msgid ""
 "), and caps the writeback backlog\n"
@@ -7488,6 +8949,24 @@ msgstr "942,00 MiB"
 msgid "945.00 MiB"
 msgstr "945,00 MiB"
 
+msgid "a"
+msgstr ""
+
+msgid "A "
+msgstr ""
+
+#, fuzzy
+msgid "A built package is published to the "
+msgstr ""
+"\n"
+"paquet i està activat en el "
+
+msgid "A change to a display undid itself."
+msgstr ""
+
+msgid "A checklist for proposing one"
+msgstr ""
+
 msgid ""
 "a claim that overstates what upstream actually claims — the project is "
 "careful about hedging,\n"
@@ -7498,6 +8977,10 @@ msgstr ""
 "prudent amb l'hedging,\n"
 "— i una pàgina que diu \"supported\" quan upstream diu \"built but never "
 "booted\" és un bug;"
+
+#, fuzzy
+msgid "A command line in the desktop; "
+msgstr "Enregistra el tauler de treball"
 
 msgid ""
 "A controlled ConnMan D-Bus fixture for credentials, cancellation, network "
@@ -7522,8 +9005,40 @@ msgstr ""
 "、privilegis de root i almenys 10 GiB lliures — més si tens diverses "
 "compilacions a mà."
 
+msgid "A drive can say more than one thing about itself:"
+msgstr ""
+
 msgid "A few UFLinux commands are handy on their own:"
 msgstr "Uns quants comandaments d'UFlinux són útils per si sols:"
+
+#, fuzzy
+msgid "A file in "
+msgstr " fitxer:"
+
+msgid ""
+"A Flatpak can be installed for everyone on the machine or for you alone. "
+"The\n"
+"choice is "
+msgstr ""
+
+msgid ""
+"A Flatpak from a catalogue that is not the project's own repository is not "
+"built\n"
+"or signed by UFLinux. Store says which catalogue an entry came from."
+msgstr ""
+
+msgid ""
+"A Flatpak is larger, because it brings its own runtimes, and updates on its "
+"own\n"
+"schedule. It is often the only way to get an application that no repository\n"
+"packages."
+msgstr ""
+
+msgid "A FlatPark entry has no description or screenshots."
+msgstr ""
+
+msgid "A flavour is published as two packages: "
+msgstr ""
 
 msgid ""
 "A freshly installed or updated machine normally shows the login screen on "
@@ -7537,6 +9052,16 @@ msgstr ""
 "controladors i la pantalla queda en blanc o cau en una pantalla bàsica, "
 "canvieu a una consola de text amb "
 
+msgid "A group of notification banners above the taskbar clock"
+msgstr ""
+
+msgid "A keyboard layout that is wrong at the sign-in screen is set in\n"
+msgstr ""
+
+msgid ""
+"A line in the Store's alias file, so the application is findable by name."
+msgstr ""
+
 msgid "A lock means the suite needs a connection to download."
 msgstr ""
 "Un bloqueig significa que la suite necessita una connexió per descarregar-se."
@@ -7548,14 +9073,44 @@ msgstr ""
 "Un canvi de lockfile\n"
 "requereix un directori de treball nou"
 
+msgid "A maintainer bumps by hand to pin something "
+msgstr ""
+
 msgid "a missing step or wrong flag in a procedure;"
 msgstr "un pas mancant o una bandera incorrecta en un procediment;"
+
+#, fuzzy
+msgid "A name in "
+msgstr " noms "
+
+msgid "A network will not join."
+msgstr ""
+
+msgid "A new account starts with the usual "
+msgstr ""
 
 msgid "a new regular user with password-authenticated "
 msgstr "un nou usuari habitual amb autenticació per contrasenya "
 
 msgid "A notification fades away on its own, but it is not gone. Open the "
 msgstr "Una notificació es va sola, però no ha desaparegut. Obriu el "
+
+msgid ""
+"A package that installs a binary is not yet an application a person can "
+"find. Four\n"
+"files decide what a user sees:"
+msgstr ""
+
+msgid ""
+"A publication is checked before it goes out: the core packages must be "
+"present for\n"
+"every architecture, the applications UFLinux ships must all be there, the "
+"NVIDIA\n"
+"package must exist on "
+msgstr ""
+
+msgid "A remote session is not locked by "
+msgstr ""
 
 msgid ""
 "A repository that is down, unplugged or behind a captive portal is a fact "
@@ -7602,8 +9157,44 @@ msgstr ""
 msgid "A small system. Room for your ideas."
 msgstr "Un sistema petit. Espai per a les teves idees."
 
+msgid "A smaller catalogue maintained by the Flatpak community itself."
+msgstr ""
+
+msgid "A submenu with the entries below. Press "
+msgstr ""
+
+msgid ""
+"A UFLinux desktop arrives with a small set of applications that covers "
+"everyday\n"
+"work, plus the UFLinux tools that run the desktop itself. They are installed "
+"as\n"
+"separate packages, so removing one never pulls the desktop away and adding\n"
+"another never replaces what is already there."
+msgstr ""
+
+msgid ""
+"A UFLinux terminal has the ordinary Alpine and POSIX tools in it, plus one "
+"group\n"
+"of programs that carry the "
+msgstr ""
+
+msgid "A USB stick, memory card or phone shows up in the sidebar of "
+msgstr ""
+
+msgid ""
+"A useful report says: what you expected, what happened instead, the output "
+"of\n"
+msgstr ""
+
 msgid "A Wayland desktop"
 msgstr "Una Wayland estació de treball"
+
+msgid "A window is placed badly and stays that way."
+msgstr ""
+
+#, fuzzy
+msgid "A year, unchanged."
+msgstr " les configuracions no han canviat."
 
 msgid "aarch64"
 msgstr "aarch64"
@@ -7648,6 +9239,12 @@ msgstr ""
 "sense suport, es mostren atenuades en lloc de fallar després del clic. El "
 "comportament del botó físic d'encesa és una opció a part, a "
 
+msgid "Add a line to "
+msgstr ""
+
+msgid "Add a mail account to start reading and writing your email."
+msgstr ""
+
 msgid ""
 "Add any of these to the kernel command line to disable the splash and keep "
 "normal boot\n"
@@ -7674,11 +9271,23 @@ msgstr ""
 "d'ordres Qt de Moonlight \n"
 ", seleccioneu "
 
+#, fuzzy
+msgid "Add User"
+msgstr "Afegir el "
+
 msgid "Add-ons and themes"
 msgstr "Add-ons i temes"
 
 msgid "Adding a printer"
 msgstr "Afegir una impressora"
+
+#, fuzzy
+msgid "Adding an application"
+msgstr " aplicació,"
+
+#, fuzzy
+msgid "Adding another source"
+msgstr "Actualitzar una font fixada"
 
 msgid "Additional requirements"
 msgstr "Requisits addicionals"
@@ -7694,8 +9303,18 @@ msgstr "Ajustar so i potència"
 msgid "Administration goes through a named user with "
 msgstr "L'administració es fa mitjançant un usuari amb nom amb "
 
+#, fuzzy
+msgid "Administrator password."
+msgstr ""
+" sense\n"
+"una contrasenya."
+
 msgid "Adopting a fork"
 msgstr "Adoptar una branca"
+
+#, fuzzy
+msgid "Advanced options"
+msgstr "Més opcions"
 
 msgid "Adwaita"
 msgstr "Adwaita"
@@ -7756,6 +9375,9 @@ msgstr "Després de muntar ambdós sistemes de fitxers, el servei OpenRC "
 msgid "After upgrading, review "
 msgstr "Després de la actualització, revisa "
 
+msgid "Algorithm"
+msgstr ""
+
 msgid "All"
 msgstr "Tots"
 
@@ -7767,6 +9389,12 @@ msgstr "Totes les aplicacions"
 
 msgid "All desktops"
 msgstr "Tots els escriptoris"
+
+msgid "All users"
+msgstr ""
+
+msgid "All users or only you"
+msgstr ""
 
 msgid "Alpine"
 msgstr "Alpine"
@@ -7815,6 +9443,39 @@ msgstr "Alt+Up"
 msgid "Amberol"
 msgstr "Amberol"
 
+msgid "An application appears twice in the Start menu."
+msgstr ""
+
+msgid "An application is not in the list at all."
+msgstr ""
+
+msgid "An application reaches a UFLinux desktop by one of two routes. It is "
+msgstr ""
+
+msgid ""
+"An application that no repository packages can still be installed, because "
+"Flathub and\n"
+"FlatPark are configured on every desktop. That route costs the vendor one "
+"upload and\n"
+"no recipe, and the application arrives with its own libraries, which is also "
+"its\n"
+"drawback: it is larger, it updates on its own schedule, and it is not built "
+"or signed\n"
+"by the project. Where an application matters to the desktop itself — the "
+"file manager,\n"
+"the Store, the browser — it is packaged. Where it is a game or a vendor's "
+"own tool,\n"
+"Flatpak is usually the better deal for everyone.\n"
+msgstr ""
+
+msgid ""
+"An application's own settings and cache always go to your home folder, "
+"under\n"
+msgstr ""
+
+msgid "An AppStream "
+msgstr ""
+
 msgid ""
 "An architecture name does not guarantee an ISO can boot every board using "
 "that CPU.\n"
@@ -7859,6 +9520,9 @@ msgstr ""
 msgid "An installation from an earlier release has an "
 msgstr "Una instal·lació d'una versió anterior té un "
 
+msgid "an installed Flatpak application's own settings and data"
+msgstr ""
+
 msgid ""
 "An installed machine lists no boot menu. It goes from the firmware straight "
 "to the startup\n"
@@ -7883,6 +9547,14 @@ msgstr "Un sistema instal·lat es desenvolupa i s'accepta a "
 
 msgid "An unpacked package gets no triggers and "
 msgstr "Un paquet desempaquetat no rep triggers i "
+
+msgid ""
+"An update never silently replaces a file you edited. It writes the packaged\n"
+"version beside it with an "
+msgstr ""
+
+msgid "An update stopped halfway."
+msgstr ""
 
 msgid "and every installed musl split package in one transaction"
 msgstr "i cada paquet musl split instal·lat en una sola transacció"
@@ -7910,6 +9582,12 @@ msgstr ""
 "des del qual es va construir el sistema."
 
 msgid ""
+"Anything you had to patch is a patch with a comment, and a link to the "
+"upstream\n"
+"issue where it was sent."
+msgstr ""
+
+msgid ""
 "Anything you install can notify you. Out of the box you will most often see "
 "them from\n"
 msgstr ""
@@ -7926,8 +9604,25 @@ msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
 msgstr ""
 "Configuracions d'aparició amb Fosc seleccionat i la imatge de fons Dark Ivy"
 
+#, fuzzy
+msgid "Application"
+msgstr "Aplicacions"
+
+msgid ""
+"Application names, descriptions and search keywords are translated for the "
+"whole\n"
+"preinstalled set and shown in the display language you chose in\n"
+msgstr ""
+
+#, fuzzy
+msgid "applications"
+msgstr "Aplicacions"
+
 msgid "Applications"
 msgstr "Aplicacions"
+
+msgid "Applications and their data live under "
+msgstr ""
 
 msgid "Apply"
 msgstr "Aplica"
@@ -7942,6 +9637,9 @@ msgstr "Aplicar una configuració que canvia "
 
 msgid "Apps"
 msgstr "Aplicacions"
+
+msgid "Apps post notifications as banners in the corner of the screen."
+msgstr ""
 
 msgid "Architecture"
 msgstr "Arquitectura"
@@ -7958,8 +9656,15 @@ msgstr ""
 msgid "Architectures and boot"
 msgstr "Arquitectures i arrancada"
 
+#, fuzzy
+msgid "Archive Manager"
+msgstr "Gestor de fitxers"
+
 msgid "Area"
 msgstr "Àrea"
+
+msgid "Arithmetic, units and programming modes"
+msgstr ""
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr "Arrow Dragon Q6A i similars"
@@ -7978,6 +9683,12 @@ msgstr "Obres d'art i llicències"
 
 msgid "Artwork and licenses"
 msgstr "Disseny i licències"
+
+msgid "Ask for a fresh list of networks."
+msgstr ""
+
+msgid "Asking for help"
+msgstr ""
 
 msgid "Aspect"
 msgstr "Aspecte"
@@ -8007,6 +9718,10 @@ msgstr "Audio i brillantor"
 msgid "Audio controls speak the PulseAudio client protocol to "
 msgstr ""
 "Els controls d'audio utilitzen el protocol del client PulseAudio per a "
+
+#, fuzzy
+msgid "Authentication"
+msgstr "Documentació"
 
 msgid "Authorized helper, its D-Bus service and polkit rules"
 msgstr "L'ajudant autoritzat, el seu servei D-Bus i les regles de polkit"
@@ -8054,6 +9769,19 @@ msgid "BBRv3 as the default congestion control"
 msgstr "BBRv3 com a control de congestió per defecte"
 
 msgid ""
+"Because a package file is named after its checksum, a new version can never\n"
+"overwrite a file a machine already has, and a partially downloaded package "
+"cannot\n"
+"look like a complete one. Each publication is a directory of its own and "
+"the\n"
+"server switches to it atomically; the current generation and the two before "
+"it\n"
+"stay available, so a machine that is mid-download during a publication "
+"finishes\n"
+"against the copy it started from."
+msgstr ""
+
+msgid ""
 "Before release, review PSS, idle CPU, mapped-frame latency, binary and ISO "
 "size, and physical\n"
 "hardware coverage separately. The x86_64 BIOS job exercises simulated Wi-Fi "
@@ -8087,6 +9815,13 @@ msgstr "Abans de canviar la distribució"
 msgid "Before your first upgrade"
 msgstr "Abans de la primera actualització"
 
+msgid "below"
+msgstr ""
+
+#, fuzzy
+msgid "Benchmark"
+msgstr "Executar benchmark"
+
 msgid ""
 "Beside the Start button, application buttons come from the pinned favourites "
 "in\n"
@@ -8108,6 +9843,10 @@ msgstr "BIOS (imatges per PC només)"
 
 msgid "BIOS and UEFI"
 msgstr "BIOS i UEFI"
+
+#, fuzzy
+msgid "BitTorrent Client"
+msgstr " Client BitTorrent"
 
 msgid "Bluetooth"
 msgstr "Bluetooth"
@@ -8165,6 +9904,9 @@ msgstr ""
 "Inicia una ISO que coincideixi amb la teva arquitectura i el teu firmware. "
 "Preconstruït\n"
 
+msgid "Boot Console only"
+msgstr ""
+
 msgid "Boot files"
 msgstr "Fitxers d'arrancada"
 
@@ -8200,11 +9942,33 @@ msgstr "Compresió de l'imatge d'arrancada"
 msgid "Booting"
 msgstr "Arrancada"
 
+msgid "Booting and recovery"
+msgstr ""
+
+msgid ""
+"Boots with every kernel message on screen and no animation, so you can read "
+"what happened."
+msgstr ""
+
 msgid "both "
 msgstr "tots dos "
 
+msgid ""
+"Both appear in the Start menu once an image file is selected in Files, and "
+"both\n"
+"ask which drive to write to before they touch anything."
+msgstr ""
+
 msgid "Both images ship "
 msgstr "Totes dues imatges es lliuren "
+
+msgid ""
+"Both sites are generated from the published repository rather than written "
+"by hand,\n"
+"which is why they agree with the machine: what is in the feed is on the "
+"sites, and\n"
+"what is not in the feed is not."
+msgstr ""
 
 msgid "Both XFS volumes automatically expand to share the card."
 msgstr ""
@@ -8269,6 +10033,9 @@ msgstr "Construeix i prova totes les arquitectures"
 msgid "Build device images"
 msgstr "Construeix imatges de dispositiu"
 
+msgid "Build the catalogue now"
+msgstr ""
+
 msgid "Build-signed APKs and their public key"
 msgstr "Construeix APKs signats i la seva clau pública"
 
@@ -8284,6 +10051,9 @@ msgstr "Construcció de Pila"
 msgid "Built from"
 msgstr "Construït a partir de"
 
+msgid "By default a Flatpak is installed "
+msgstr ""
+
 msgid "byte"
 msgstr "byte"
 
@@ -8292,6 +10062,23 @@ msgstr "no es reclama la reproductibilitat byte a byte"
 
 msgid "Byte-identical whole-ISO rebuild"
 msgstr "Reconstrucció de l'ISO sencera byte-identic"
+
+#, fuzzy
+msgid "Calculator"
+msgstr "Calculadora (GNOME)"
+
+#, fuzzy
+msgid "Calendar"
+msgstr "Estàndard"
+
+msgid "Camera"
+msgstr ""
+
+msgid "Can I install software the Store does not list?"
+msgstr ""
+
+msgid "Can I see the boot menu again?"
+msgstr ""
 
 msgid "Can I use my own panel configuration?"
 msgstr "Puc utilitzar la meva pròpia configuració de panell?"
@@ -8302,6 +10089,16 @@ msgstr "Cancel·la"
 msgid "cannot be upgraded with "
 msgstr "no es pot actualitzar amb "
 
+msgid "Capture folder, format and recording settings."
+msgstr ""
+
+#, fuzzy
+msgid "Capturing the screen"
+msgstr "Bloquejar la pantalla"
+
+msgid "Catalogue"
+msgstr ""
+
 msgid "CC BY-SA 3.0"
 msgstr "CC BY-SA 3.0"
 
@@ -8311,8 +10108,21 @@ msgstr "CC0"
 msgid "Celluloid"
 msgstr "Celluloid"
 
+msgid "Certificate Viewer"
+msgstr ""
+
+#, fuzzy
+msgid "Change Password"
+msgstr " contrasenya:"
+
 msgid "Change repositories or roll back on the command line"
 msgstr "Canviar repositoris o tornar enrere des de la línia d'ordres"
+
+#, fuzzy
+msgid "Change the display language, region and keyboard layout here."
+msgstr ""
+" per canviar el llenguatge de visualització,\n"
+"els formats regionals o la disposició del teclat."
 
 msgid "Change the search control and file options in "
 msgstr "Canvia el control de cerca i les opcions de fitxer en "
@@ -8320,14 +10130,31 @@ msgstr "Canvia el control de cerca i les opcions de fitxer en "
 msgid "Changes are written to "
 msgstr "Els canvis s'escriuen a "
 
+msgid ""
+"Changing power, network, time, users, printing, Bluetooth or the NVIDIA "
+"driver"
+msgstr ""
+
 msgid "Changing the choice"
 msgstr "Canviar l'opció"
 
 msgid "Changing the theme"
 msgstr "Canviar el tema"
 
+#, fuzzy
+msgid "Characters"
+msgstr "Caràcters (GNOME)"
+
 msgid "Check again"
 msgstr "Torna a comprovar"
+
+msgid ""
+"Check drive health, format a stick, open an encrypted drive and write a disk "
+"image from the UFLinux desktop."
+msgstr ""
+
+msgid "Check for updates"
+msgstr ""
 
 msgid "Check GTK and compositor window buttons against the "
 msgstr "Comprova els botons de finestra de GTK i del compositor respecte al "
@@ -8400,6 +10227,9 @@ msgstr ""
 "Escolliu quins controls de la barra de tasques mostrar i com es gestionen "
 "els escriptoris virtuals."
 
+msgid "Choose your account and enter your password to sign in."
+msgstr ""
+
 msgid ""
 "Choose your language and keyboard, then install UFlinux or try the desktop."
 msgstr ""
@@ -8409,6 +10239,10 @@ msgstr ""
 msgid "Choose your time zone using the map or search for a nearby city."
 msgstr ""
 "Tria la teva zona horària utilitzant el mapa o cerca una ciutat propera."
+
+#, fuzzy
+msgid "Choosing where an app comes from"
+msgstr "D'on prové cada recurs"
 
 msgid "CI and publishing"
 msgstr "CI i publicació"
@@ -8422,6 +10256,9 @@ msgstr ""
 
 msgid "Clamp"
 msgstr "Abraçadora"
+
+msgid "Clean up network shares left behind by a dead connection."
+msgstr ""
 
 msgid "clear them all at once,"
 msgstr "esborreu-les totes alhora,"
@@ -8504,6 +10341,10 @@ msgstr "Color"
 # Matched against installed GNOME translation catalogs.
 msgid "Command"
 msgstr "Ordre"
+
+#, fuzzy
+msgid "Command line reference"
+msgstr "Instal·lador de línia d'ordres"
 
 msgid "Command-line installer"
 msgstr "Instal·lador de línia d'ordres"
@@ -8608,6 +10449,9 @@ msgstr "Connecta a un servidor"
 msgid "Connect to Wi-Fi or Bluetooth"
 msgstr "Connecta a Wi-Fi o Bluetooth"
 
+msgid "Connected, but nothing loads."
+msgstr ""
+
 msgid "ConnMan"
 msgstr "ConnMan"
 
@@ -8662,6 +10506,9 @@ msgstr ""
 msgid "ConnMan's SNTP client only"
 msgstr "Només el client SNTP de ConnMan"
 
+msgid "Console only"
+msgstr ""
+
 msgid "Contents"
 msgstr "Contingut"
 
@@ -8680,6 +10527,10 @@ msgstr "Contribuint"
 msgid "Control a running MPRIS-compatible player"
 msgstr "Controla un reproductor compatible amb MPRIS en execució"
 
+#, fuzzy
+msgid "Controlling the desktop"
+msgstr "Controlar el procés resident"
+
 msgid "Controlling the resident process"
 msgstr "Controlar el procés resident"
 
@@ -8693,6 +10544,9 @@ msgstr ""
 "obre l'indicador d'avancement de la capçalera per pausar-la, reprendre-la o "
 "cancel·lar-la."
 
+msgid "Copy symbols and emoji"
+msgstr ""
+
 msgid "Covers the ISOs"
 msgstr "Cobreix les ISOs"
 
@@ -8702,8 +10556,15 @@ msgstr "Classe de CPU"
 msgid "CPU vulnerability workarounds"
 msgstr "Solucions alternatives per a vulnerabilitats de la CPU"
 
+#, fuzzy
+msgid "CPU vulnerability workarounds are off by default."
+msgstr "Solucions alternatives per a vulnerabilitats de la CPU"
+
 msgid "Create Desktop Shortcut"
 msgstr "Crear atal de escritori"
+
+msgid "Create Disk Image"
+msgstr ""
 
 msgid "Create your account"
 msgstr "Crea el teu compte"
@@ -8815,6 +10676,14 @@ msgstr ""
 "Dark Ivy, de Garrett LeSage; Imatges Endless Shapes and the Symbolics, de "
 "Jakub Steiner —\n"
 
+msgid ""
+"Debug\n"
+"mode"
+msgstr ""
+
+msgid "Debug mode"
+msgstr ""
+
 msgid "Decides"
 msgstr "Decideix"
 
@@ -8838,6 +10707,9 @@ msgid ""
 msgstr ""
 "Aturadors de teclat per defecte a l'UFLinux escritori, i com estan "
 "configurades les tecles d'àudio i de brillantor."
+
+msgid "Delete home folder"
+msgstr ""
 
 msgid ""
 "Deleting the cache directory costs one round of downloads and loses nothing "
@@ -8913,6 +10785,10 @@ msgstr "Sumes de comprovació del dispositiu"
 
 msgid "Device disk images ("
 msgstr "Imatges de disc del dispositiu ("
+
+#, fuzzy
+msgid "Device firmware versions are listed by "
+msgstr "Les imatges de dispositiu no es troben en "
 
 msgid "device image"
 msgstr "imatge del dispositiu"
@@ -9008,8 +10884,23 @@ msgstr ""
 msgid "Disk"
 msgstr "Disc"
 
+#, fuzzy
+msgid "Disk Image Mounter"
+msgstr "Disposició del disc"
+
+msgid "Disk Image Writer"
+msgstr ""
+
 msgid "Disk layout"
 msgstr "Disposició del disc"
+
+#, fuzzy
+msgid "Disks"
+msgstr "Disc"
+
+#, fuzzy
+msgid "Disks and storage"
+msgstr "Unitats d'arrencada i comparticions de xarxa"
 
 msgid "dismiss one notification with its close button,"
 msgstr "descarteu una notificació amb el seu botó de tancament,"
@@ -9019,6 +10910,9 @@ msgstr "Tancar el menú"
 
 msgid "Display language"
 msgstr "Idioma de la pantalla"
+
+msgid "Display language and regional formats."
+msgstr ""
 
 msgid "Display manager"
 msgstr "Gestor d'aparats d'entrada/sortida"
@@ -9049,6 +10943,9 @@ msgstr ""
 "dins de 15 segons i restaura la disposició anterior en cas de temps d'espera "
 "esgotat, pèrdua de trucant o pèrdua d'exportació\n"
 ". Es rebutja desactivar la visualització final."
+
+msgid "Display settings with the scale slider"
+msgstr ""
 
 msgid "Displays"
 msgstr "Pantalles"
@@ -9083,6 +10980,10 @@ msgstr ""
 msgid "Document Scanner"
 msgstr "Escàner de documents"
 
+#, fuzzy
+msgid "Document Viewer"
+msgstr "Escàner de documents"
+
 msgid "Documentation"
 msgstr "Documentació"
 
@@ -9091,6 +10992,13 @@ msgstr "DOCUMENTATION"
 
 msgid "Documentation contributions"
 msgstr "Contribucions de documentació"
+
+#, fuzzy
+msgid "Documents"
+msgstr "Documentació"
+
+msgid "does"
+msgstr ""
 
 msgid "Does UFLinux use systemd?"
 msgstr "¿Utilitza UFLinux systemd?"
@@ -9144,6 +11052,18 @@ msgstr "Unitats d'arrencada i comparticions de xarxa"
 msgid "Dynamic"
 msgstr "Dinàmica"
 
+msgid "e"
+msgstr ""
+
+msgid "Each card carries at most one badge, saying "
+msgstr ""
+
+msgid ""
+"Each entry boots the same kernel with a different set of arguments, so "
+"nothing is\n"
+"installed or configured by choosing one:"
+msgstr ""
+
 msgid ""
 "Each panel has a gear that opens its full Settings page. Short lists fit "
 "their\n"
@@ -9175,6 +11095,9 @@ msgstr "Detalls d'inici primerenc específics d'aquesta placa"
 
 msgid "EC NIST P-384 key and SHA-384"
 msgstr "Clau EC NIST P-384 i SHA-384"
+
+msgid "Edit Profile"
+msgstr ""
 
 msgid "Editing this site"
 msgstr "Editar aquest lloc"
@@ -9216,6 +11139,14 @@ msgstr ""
 "no és accessible des de fora de la xarxa local, i tornar a apagar la "
 "impressió tanca el port i atura el dimoni."
 
+msgid "Encrypted drives"
+msgstr ""
+
+# Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Encryption"
+msgstr "Acció"
+
 msgid "End the process explicitly"
 msgstr "Finalitzar el procés explícitament"
 
@@ -9240,6 +11171,9 @@ msgstr ""
 msgid "Enterprise Wi-Fi"
 msgstr "Empresarial Wi-Fi"
 
+msgid "Entry"
+msgstr ""
+
 msgid "Esc"
 msgstr "Esc"
 
@@ -9248,6 +11182,11 @@ msgstr "Escape"
 
 msgid "ESP"
 msgstr "ESP"
+
+msgid ""
+"Every application that comes with UFLinux, what each one is for, and how to "
+"add or remove programs."
+msgstr ""
 
 msgid "Every firmware class boots "
 msgstr "Tota classe de firmware s'inicialitza "
@@ -9293,6 +11232,12 @@ msgid "Every knob lives in "
 msgstr "Tota maneta viu en "
 
 msgid ""
+"Every one of these is a polkit action owned by the program that offers it, "
+"so a\n"
+"script cannot quietly do any of them without the same check."
+msgstr ""
+
+msgid ""
 "Every size scales with installed RAM and is clamped, so a 1 GiB board and a "
 "64 GiB machine\n"
 "both get something sensible:"
@@ -9305,17 +11250,36 @@ msgid "Every target runs the Settings workspace unit tests ("
 msgstr ""
 "Cada target executa les proves unitàries de l'espai de treball Settings ("
 
+msgid "Every UFLinux system names its repository in a single line:"
+msgstr ""
+
+#, fuzzy
+msgid "Everyday applications"
+msgstr " aplicació,"
+
+msgid ""
+"Everything a user changes is in the home folder, and removing the file "
+"resets that\n"
+"one thing to its default."
+msgstr ""
+
 msgid "Everything reachable by mouse is reachable by keyboard, and the\n"
 msgstr "Tot allò accessible amb el ratolí és accessible amb el teclat, i la\n"
 
 msgid "Everything that has a bootloader of its own uses "
 msgstr "Tot allò que té un bootloader propi utilitza "
 
+msgid "Everything the session knows about itself, as text."
+msgstr ""
+
 msgid "exact upstream bytes in the artwork lock"
 msgstr "bytes exactes upstream en el lock de l'artwork"
 
 msgid "except"
 msgstr "excepte"
+
+msgid "Expected: FlatPark publishes less metadata than Flathub. See "
+msgstr ""
 
 msgid "experimental"
 msgstr "experimental"
@@ -9340,6 +11304,10 @@ msgstr "Explora UFLinux Software"
 
 msgid "Explore UFLinux Web Browser"
 msgstr "Explora UFLinux Web Browser"
+
+#, fuzzy
+msgid "Extra files in "
+msgstr "Detalls en "
 
 msgid "F2"
 msgstr "F2"
@@ -9369,6 +11337,10 @@ msgstr ""
 msgid "fetched and unpacked"
 msgstr "obtinguts i desempaquetats"
 
+#, fuzzy
+msgid "File"
+msgstr "Fitxers"
+
 msgid "File manager"
 msgstr "Gestor de fitxers"
 
@@ -9384,11 +11356,30 @@ msgstr "Fitxers"
 msgid "Files (UFLinux Files)"
 msgstr "Fitxers (UFLinux Fitxers)"
 
+msgid "Files can read the format but has not mounted it yet. Click "
+msgstr ""
+
+msgid "Files the packager did not want to overwrite"
+msgstr ""
+
+msgid "Files, Store and reports"
+msgstr ""
+
+msgid "Files' administrator mode"
+msgstr ""
+
 msgid "Filesystem"
 msgstr "Sistema de fitxers"
 
 msgid "Filesystem under "
 msgstr "Sistema de fitxers sota "
+
+#, fuzzy
+msgid ""
+"Filter by repository, Alpine branch, architecture or maintainer, and tick "
+msgstr ""
+" nomena el\n"
+"repositori, els objectius que pot utilitzar cada arquitectura, i el "
 
 msgid "Final signed APKs and "
 msgstr "APKs signats finals i "
@@ -9404,6 +11395,13 @@ msgstr "Troba els controls del navegador"
 
 msgid "FIND YOUR WAY"
 msgstr "TROBA EL TEU CAMÍ"
+
+#, fuzzy
+msgid "Find, install and update applications"
+msgstr "Aplicacions instal·lades"
+
+msgid "Fingerprint"
+msgstr ""
 
 msgid "Finish setup"
 msgstr "Acaba la configuració"
@@ -9438,6 +11436,30 @@ msgstr "fixat"
 msgid "Flathub"
 msgstr "Flathub"
 
+#, fuzzy
+msgid "Flatpak"
+msgstr "FlatPark"
+
+msgid "Flatpak applications installed for all users"
+msgstr ""
+
+msgid "Flatpak applications installed for you alone"
+msgstr ""
+
+msgid ""
+"Flatpak applications share their runtimes, so Store updates all of them in "
+"one\n"
+"transaction — the same "
+msgstr ""
+
+#, fuzzy
+msgid "Flatpak apps"
+msgstr ", per a aplicacions Flatpak."
+
+#, fuzzy
+msgid "Flatpak installs"
+msgstr "Instal·lador gràfic"
+
 msgid "FlatPark"
 msgstr "FlatPark"
 
@@ -9458,6 +11480,14 @@ msgstr "Flyout PSS"
 
 msgid "Folder actions"
 msgstr "Accions de carpeta"
+
+#, fuzzy
+msgid "Folders, archives, drives and network shares"
+msgstr "Unitats d'arrencada i comparticions de xarxa"
+
+#, fuzzy
+msgid "Fonts"
+msgstr "Tipus de lletra (GNOME)"
 
 msgid "Footer links"
 msgstr "Enllaços del peu de pàgina"
@@ -9486,8 +11516,24 @@ msgstr ""
 "noves revisions. Preserva les instantànies antigues fora de línia per a la "
 "recuperació."
 
+msgid "for all users of this computer"
+msgstr ""
+
+msgid ""
+"For an encrypted volume that used to open, check the keyboard layout: the\n"
+"passphrase is typed exactly as it looks."
+msgstr ""
+
+#, fuzzy
+msgid "For anything further, "
+msgstr "no hi ha controlador corresponent"
+
 msgid "For contributors"
 msgstr "Per als contribuïdors"
+
+#, fuzzy
+msgid "For packages, see "
+msgstr " subpaquets "
 
 msgid ""
 "For the details of how the page is wired — the command-line tools it calls, "
@@ -9498,8 +11544,21 @@ msgstr ""
 "que crida, l'acció de polkit darrere de cada operació i la vista d'escàner "
 "que manté — els trobareu a\n"
 
+#, fuzzy
+msgid "Force a second window."
+msgstr ""
+"\n"
+"Restaura una finestra trencada."
+
 msgid "Forget"
 msgstr "Ometre"
+
+msgid "Format Disk"
+msgstr ""
+
+#, fuzzy
+msgid "Format Partition"
+msgstr "Partició"
 
 msgid ""
 "Format, folder, clipboard, flash, cursor capture, delay, recording target, "
@@ -9509,6 +11568,17 @@ msgstr ""
 "Format, carpeta, àrea d'aplec, flash, captura del cursor, retard, destinació "
 "d'enregistrament, preselecció de qualitat, font d'àudio i taxa de fotogrames "
 "estan tots configurats en\n"
+
+msgid "Formatting a drive or changing partitions"
+msgstr ""
+
+msgid ""
+"Formatting a drive, or anything that changes a partition table, asks for "
+"your\n"
+"password first. The same rules protect the system partition, so a mistake "
+"in\n"
+"Files cannot make the machine unbootable."
+msgstr ""
 
 msgid "Formula"
 msgstr "Fórmula"
@@ -9525,11 +11595,18 @@ msgstr "Fragments"
 msgid "Frequently asked questions"
 msgstr "Preguntes freqüents"
 
+msgid "From a script, the store answers to "
+msgstr ""
+
 msgid "From a terminal, "
 msgstr "Des d'un terminal, "
 
 msgid "From a terminal, without the GUI:"
 msgstr "Des d'un terminal, sense la GUI:"
+
+#, fuzzy
+msgid "From the project"
+msgstr " i del projecte\n"
 
 msgid "From your first boot to your own build."
 msgstr "Des del teu primer arranque fins a la teva pròpia compilació."
@@ -9552,6 +11629,17 @@ msgstr ""
 "reinici. aarch64 i ppc64le utilitzen XFS. riscv64 utilitza XFS i comprova el "
 "menú UEFI GRUB."
 
+msgid "G"
+msgstr ""
+
+#, fuzzy
+msgid "Games"
+msgstr " noms "
+
+#, fuzzy
+msgid "Gaming"
+msgstr "Només"
+
 msgid "Generic ISO"
 msgstr "ISO genèric"
 
@@ -9573,6 +11661,22 @@ msgstr ""
 
 msgid "Get the ISO for your machine and its "
 msgstr "Obtén l'ISO per a la teva màquina i la seva "
+
+#, fuzzy
+msgid "Getting help"
+msgstr "Valors per defecte de GSettings"
+
+#, fuzzy
+msgid "Getting into the repository"
+msgstr " registre que assenyala el repositori's\n"
+
+#, fuzzy
+msgid "Getting more applications"
+msgstr "Configuració → Aplicacions predeterminades"
+
+#, fuzzy
+msgid "Getting software"
+msgstr "Tria el programari"
 
 msgid ""
 "GitHub schedules eleven independent package jobs for x86_64 and ten for each "
@@ -9627,14 +11731,14 @@ msgstr "GPL-3.0-only"
 msgid "gpu-screen-recorder"
 msgstr "gpu-screen-recorder"
 
+msgid "gpu-unlock"
+msgstr ""
+
 msgid "Graphical installer"
 msgstr "Instal·lador gràfic"
 
 msgid "Graphics"
 msgstr "Targeta gràfica"
-
-msgid "Greeter"
-msgstr "Benvinguda"
 
 msgid "Group"
 msgstr "Grup"
@@ -9670,8 +11774,9 @@ msgstr "GTK3 i GTK4"
 msgid "GTK3 and GTK4 read XDG "
 msgstr "GTK3 i GTK4 llegeixen XDG "
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the architecture's default icon theme.\n"
+"GTK3, GTK4 and Mako select the architecture's default icon theme.\n"
 "The desktop shell takes its application icons from the configured GTK icon "
 "theme."
 msgstr ""
@@ -9680,9 +11785,9 @@ msgstr ""
 "La closca de la taula de treball pren les seves icones d'aplicacions del "
 "tema d'icones GTK configurat."
 
+#, fuzzy
 msgid ""
-"GTK3, GTK4, ReGreet and Mako select the packaged theme for the "
-"architecture.\n"
+"GTK3, GTK4 and Mako select the packaged theme for the architecture.\n"
 "Adwaita supplies fallback icons, and personal preferences override defaults. "
 "The pointer uses the\n"
 "Adwaita dark scheme of the "
@@ -9713,6 +11818,9 @@ msgstr ""
 msgid "H.264 is for native clients such as mstsc, FreeRDP and Remmina. "
 msgstr "H.264 és per a clients natius com mstsc, FreeRDP i Remmina. "
 
+msgid "Hands over to the firmware's own setup screen. Modern PCs only."
+msgstr ""
+
 msgid "hardinfo2"
 msgstr "hardinfo2"
 
@@ -9738,6 +11846,9 @@ msgstr ""
 "cosa que\n"
 "exigeix aquest dispositiu i que manté els marges de l'enregistrament nets en "
 "qualsevol resolució."
+
+msgid "Hardware inventory, live sensors, and an export for support"
+msgstr ""
 
 msgid ""
 "Hardware support, available apps, and installer options vary by image. See\n"
@@ -9776,6 +11887,9 @@ msgstr ""
 "signar, i descarrega directament els artefactes de compilació\n"
 " per evitar una càrrega i una descàrrega addicionals de les\n"
 "arxius combinats."
+
+msgid "Hide user accounts on the sign-in screen"
+msgstr ""
 
 msgid "Historical artifacts"
 msgstr "Artefactes històrics"
@@ -9816,6 +11930,14 @@ msgid "Hover over a tile to preview where the window will snap."
 msgstr ""
 "Posa el cursor sobre una peca per previsualitzar on s'encaixarà la finestra."
 
+msgid ""
+"How a program becomes an application on UFLinux — the recipe, the pin, the "
+"metadata that makes it appear, and how it reaches a user's Store."
+msgstr ""
+
+msgid "How do I know a drive is about to fail?"
+msgstr ""
+
 msgid "How do I report a problem?"
 msgstr "Com puc informar d'un problema?"
 
@@ -9827,6 +11949,10 @@ msgid "How it differs from plain Alpine"
 msgstr "Com es diferencia de l'Alpine normal"
 
 msgid "How it is built"
+msgstr "Com es construeix"
+
+#, fuzzy
+msgid "How it is compiled"
 msgstr "Com es construeix"
 
 msgid "How it is put together"
@@ -9841,6 +11967,9 @@ msgstr "Com llegeix tot el sistema"
 msgid "How it works"
 msgstr "Com funciona"
 
+msgid "How long a copy may be cached"
+msgstr ""
+
 msgid "How much memory do I need?"
 msgstr "Quanta memòria necessito?"
 
@@ -9849,6 +11978,9 @@ msgstr "Com el programari tria una font"
 
 msgid "How solid is this?"
 msgstr "Quina solidesa té això?"
+
+msgid "How the server answers"
+msgstr ""
 
 msgid "how the swapfile is created"
 msgstr "com es crea el swapfile"
@@ -9869,6 +12001,11 @@ msgid ""
 msgstr ""
 "Com implicar-se amb UFLinux, des de reportar problemes de documentació fins "
 "a enviar un canvi de paquet."
+
+msgid ""
+"How UFLinux handles the root account, passwords, polkit prompts, network "
+"exposure and the choices a desktop makes for privacy."
+msgstr ""
 
 msgid ""
 "How UFLinux images are built locally, the build stages, and what lands in "
@@ -9922,6 +12059,9 @@ msgstr "Ícones"
 msgid "Id"
 msgstr "Id"
 
+msgid "If a drive stops answering"
+msgstr ""
+
 msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it "
 "unmodified and\n"
@@ -9961,6 +12101,15 @@ msgstr ""
 msgid "If the desktop does not appear"
 msgstr "Si l'escriptori no apareix"
 
+msgid ""
+"If the desktop now starts, the old folder holds the setting that broke it."
+msgstr ""
+
+msgid ""
+"If things are right now, the setting that caused it is in the folder you "
+"moved.\n"
+msgstr ""
+
 msgid "If you are the owner, go straight to the language selection below."
 msgstr ""
 "Si ets el propietari, passa directament a la selecció de llengua que hi ha "
@@ -9977,6 +12126,13 @@ msgstr ""
 
 msgid "Image compatibility"
 msgstr "Compatibilitat d'imatges"
+
+#, fuzzy
+msgid "Image Viewer"
+msgstr " visualitzador d'imatges i "
+
+msgid "Images are not served from the package repository. They come from\n"
+msgstr ""
 
 msgid "Images are published with Zstandard level 12 compression. See\n"
 msgstr "Les imatges es publiquen amb compressió Zstandard nivell 12. Vegeu\n"
@@ -10005,6 +12161,10 @@ msgstr ""
 msgid "In "
 msgstr "En "
 
+#, fuzzy
+msgid "In a terminal, prefix the command with "
+msgstr " terminal, obert amb "
+
 msgid "In Files, select local files and choose "
 msgstr "En Fitxers, selecciona fitxers locals i tria "
 
@@ -10018,11 +12178,27 @@ msgstr ""
 " en una pantalla bloquejada, per tant, Bloquejar no està disponible a través "
 "de RDP."
 
+msgid ""
+"In the desktop, an action that needs privilege asks for the same password "
+"through\n"
+"polkit. Nothing runs as root permanently on your behalf: a helper starts, "
+"does the\n"
+"one job, and exits."
+msgstr ""
+
 msgid "In the installer, use the network button or choose "
 msgstr "A l'instal·lador, utilitza el botó de xarxa o tria "
 
+msgid "In your home folder, under "
+msgstr ""
+
 msgid "Inactivity"
 msgstr "Inactivitat"
+
+msgid ""
+"Include\n"
+"older versions"
+msgstr ""
 
 msgid "Include a PReP boot partition."
 msgstr "Inclou una PReP partició d'arrancada."
@@ -10085,6 +12261,10 @@ msgstr "Instal·lació"
 msgid "Installation defaults"
 msgstr "Valors predeterminats de la instal·lació"
 
+#, fuzzy
+msgid "Installation images"
+msgstr "Instal·lació"
+
 msgid "installed"
 msgstr "instal·lat"
 
@@ -10113,8 +12293,29 @@ msgstr "S'ha instal·lat RAM"
 msgid "Installed XFS roots have "
 msgstr "Les arrels XFS tenen "
 
+#, fuzzy
+msgid "Installing"
+msgstr "Instal·la"
+
+msgid "Installing a package that is not signed by a key you trust"
+msgstr ""
+
+msgid ""
+"Installing a server package, of course. There is no firewall enabled by "
+"default,\n"
+"because there is nothing behind it to protect; if you install a listening "
+"service,\n"
+"add the filtering you want with it."
+msgstr ""
+
 msgid "Installing and updating software"
 msgstr "Instal·lar i actualitzar programari"
+
+msgid "Installing for everyone or just for you"
+msgstr ""
+
+msgid "Installing or removing an application from an official source"
+msgstr ""
 
 msgid ""
 "Installs the custom packages through apk, tests a headless desktop and "
@@ -10142,6 +12343,10 @@ msgstr "És Bluetooth compatible?"
 
 msgid "Is GNOME or KDE required?"
 msgstr "Es requereix GNOME o KDE?"
+
+#, fuzzy
+msgid "Is there a firewall?"
+msgstr "Hi ha una VPN?"
 
 msgid "Is there a VPN?"
 msgstr "Hi ha una VPN?"
@@ -10183,8 +12388,22 @@ msgstr ""
 msgid "issue tracker of the documentation repo"
 msgstr "rastrejador d'incidències del repositori de documentació"
 
+msgid "It builds and runs on all four architectures, or explains why not."
+msgstr ""
+
 msgid "It is disabled by default."
 msgstr "Està desactivat per defecte."
+
+msgid ""
+"It may only exist as a Flatpak, or as a package Store hides because it is a "
+"system tool. Turn on "
+msgstr ""
+
+msgid ""
+"It takes the target disk, the account to create, a hostname and any number "
+"of\n"
+"optional suites, and it refuses to touch a disk you have not named.\n"
+msgstr ""
 
 msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
 msgstr ""
@@ -10221,11 +12440,20 @@ msgstr ""
 "de circumvenir l'autenticació ni la verificació CA i servidor\n"
 ". Mantingues les regles D-Bus del paquet: grup "
 
+msgid "Its runtime dependencies are the tools its features actually use."
+msgstr ""
+
 msgid "iwd"
 msgstr "iwd"
 
 msgid "Keep the Alpine branch on a currently supported release with "
 msgstr "Mantingues la branca Alpine en una versió actualment suportada amb "
+
+msgid "Keeping Flatpaks up to date"
+msgstr ""
+
+msgid "Keeping it current"
+msgstr ""
 
 msgid ""
 "Keeping the Alpine base current, upgrading pinned inputs, signing keys and "
@@ -10234,14 +12462,27 @@ msgstr ""
 "Mantenir la base Alpine actualitzada, actualitzar les entrades fixades, "
 "signar claus i rotació de claus."
 
+msgid "Keeping the machine honest"
+msgstr ""
+
 msgid "Kernel"
 msgstr "Nucleu"
 
 msgid "Kernel and system tuning"
 msgstr "Ajustament del kernel i del sistema"
 
+#, fuzzy
+msgid "Kernel arguments it adds"
+msgstr "Els nuclis estan integrats\n"
+
 msgid "kernel is not one of these origins."
 msgstr "el kernel no és cap d'aquestes origins."
+
+msgid ""
+"Kernel modules are signed by a UFLinux key, so a module that did not come "
+"from a\n"
+"UFLinux package is not loaded without a policy change. See\n"
+msgstr ""
 
 msgid "Kernel names are UFLinux "
 msgstr "Els noms del kernel són UFLinux "
@@ -10270,6 +12511,10 @@ msgstr "Teclats"
 msgid "Language & Region"
 msgstr "Idioma i regió"
 
+#, fuzzy
+msgid "Language & Region settings with the display language selected"
+msgstr "UFlinux Instal·lació que mostra el selector de llengua de la pantalla"
+
 msgid "Language, keyboard and time"
 msgstr "Idioma, teclat i temps"
 
@@ -10293,6 +12538,9 @@ msgstr ""
 
 msgid "Layer"
 msgstr "Capa"
+
+msgid "Layout, rotation and scale of each display."
+msgstr ""
 
 msgid "Leaf logo"
 msgstr "Logotip Leaf"
@@ -10334,6 +12582,12 @@ msgstr ""
 "Arrancament en viu, instal·lació i reinici després de l'instal·lació en cada "
 "execució configurada. BIOS també exerceix Wi-Fi mitjançant hwsim."
 
+#, fuzzy
+msgid "Live CPU, memory, disk, network and process activity"
+msgstr ""
+"Observeu en directe l'activitat de CPU, memòria, disc, xarxa i processos a "
+"Mission Center."
+
 msgid "live image"
 msgstr "imatge live"
 
@@ -10355,6 +12609,10 @@ msgstr "Inici de sessió per sèrie en viu"
 msgid "Live session credentials"
 msgstr "Credencials de sessió en viu"
 
+#, fuzzy
+msgid "Local audio"
+msgstr "Ubicació"
+
 msgid "locale implementation notes"
 msgstr "Notes d'implementació de locale"
 
@@ -10366,6 +12624,10 @@ msgstr "Bloqueja"
 
 msgid "Lock the screen"
 msgstr "Bloquejar la pantalla"
+
+#, fuzzy
+msgid "Locked"
+msgstr "Bloqueja"
 
 msgid "locked root"
 msgstr "root bloquejat"
@@ -10382,11 +12644,21 @@ msgstr "Sortir, Reiniciar i Tancar sol·liciten confirmació amb "
 msgid "Logging in and locking"
 msgstr "Iniciar sessió i bloqueig"
 
+msgid "Logical Volumes"
+msgstr ""
+
 msgid "login screen"
 msgstr "pantalla d'inici de sessió"
 
+#, fuzzy
+msgid "Look at the drive in "
+msgstr "Selecciona un disc en "
+
 msgid "Loupe"
 msgstr "Loupe"
+
+msgid "Low space"
+msgstr ""
 
 msgid "LVM"
 msgstr "LVM"
@@ -10399,6 +12671,10 @@ msgstr "m"
 
 msgid "Machines and boards"
 msgstr "Màquines i placa"
+
+#, fuzzy
+msgid "Mail, with a "
+msgstr ", cadascun amb un "
 
 msgid "Main navigation"
 msgstr "Navegació principal"
@@ -10427,6 +12703,9 @@ msgstr "Fes-la predeterminada"
 msgid "Make default"
 msgstr "Fes-la predeterminada"
 
+msgid "Making it look right"
+msgstr ""
+
 msgid "Mako"
 msgstr "Mako"
 
@@ -10441,6 +12720,13 @@ msgstr "Gestionar → Preferències"
 
 msgid "Manage → Repositories"
 msgstr "Gestionar → Repositoris"
+
+msgid "Manage → Sign-in background"
+msgstr ""
+
+#, fuzzy
+msgid "Manage → Sign-in screen"
+msgstr "Gestionar → Preferències"
 
 msgid "Manage → Updates"
 msgstr "Gestionar → Actualitzacions"
@@ -10509,6 +12795,14 @@ msgstr ""
 "aplicació normal. Per això els gràfics cobreixen tota la màquina sense que "
 "executeu tota la interfície com a administrador."
 
+msgid ""
+"Mission Center lists CPU, memory and disk activity and lets you end a "
+"process."
+msgstr ""
+
+msgid "Mission Center showing CPU graphs with process and memory details"
+msgstr ""
+
 msgid "Models"
 msgstr "Models"
 
@@ -10547,6 +12841,10 @@ msgstr "La majoria de màquines de sobretaula volen el "
 msgid "Motion"
 msgstr "Moviment"
 
+#, fuzzy
+msgid "Mount"
+msgstr "Montar a "
+
 msgid "Mount at "
 msgstr "Montar a "
 
@@ -10555,6 +12853,9 @@ msgid ""
 msgstr ""
 "Munta dos volums XFS primers diferents, escriptibles i buits del mateix grup "
 "a\n"
+
+msgid "Mounting your own USB stick or card"
+msgstr ""
 
 msgid "Move the window to an adjacent display"
 msgstr "Moure la finestra a una pantalla adjacent"
@@ -10568,12 +12869,25 @@ msgstr "Mover-se de labwc a Pila"
 msgid "Multiple monitors"
 msgstr "Múltiples monitors"
 
+msgid "Music"
+msgstr ""
+
+msgid "Music Player"
+msgstr ""
+
 # Matched against installed GNOME translation catalogs.
 msgid "Mute"
 msgstr "Silencia"
 
+#, fuzzy
+msgid "My Account"
+msgstr " compte;"
+
 msgid "n"
 msgstr "n"
+
+msgid "Names in your language"
+msgstr ""
 
 msgid "Naming"
 msgstr "Només"
@@ -10629,6 +12943,9 @@ msgstr ""
 "Navega per carpetes, utilitza pestanyes i vistes dividides, i connecta "
 "unitats i comparticions de xarxa a UFLinux Fitxers."
 
+msgid "needs a reboot afterwards"
+msgstr ""
+
 msgid "Neither. The session is Pila, the "
 msgstr "Cap dels dos. La sessió és Pila, el "
 
@@ -10639,6 +12956,9 @@ msgid "Network setup with example Wi-Fi and the option to continue offline"
 msgstr ""
 "Configuració de la xarxa amb Wi-Fi d'exemple i l'opció de continuar sense "
 "connexió"
+
+msgid "Network, Bluetooth, sound, power, displays, users and the desktop"
+msgstr ""
 
 msgid "Networking"
 msgstr "Xarxes"
@@ -10681,6 +13001,10 @@ msgstr "Nova disposició"
 msgid "New Shortcut…"
 msgstr "Nova atal…"
 
+#, fuzzy
+msgid "NIST P-384, SHA-384"
+msgstr "Clau EC NIST P-384 i SHA-384"
+
 msgid "No artificial delay is added to a normal boot either way."
 msgstr ""
 "No s'afegeix cap retard artificial a un arrancament normal, d'una manera o "
@@ -10688,6 +13012,13 @@ msgstr ""
 
 msgid "no automatic filesystem snapshots"
 msgstr "no hi ha captures automàtiques del sistema de fitxers"
+
+msgid ""
+"No firewall is enabled, because the desktop installs no listening services "
+"for one to\n"
+"protect. What that means for a machine on a shared network, and what changes "
+"it, is in\n"
+msgstr ""
 
 msgid "No global "
 msgstr "No global "
@@ -10704,6 +13035,14 @@ msgstr "No s'han trobat idiomes."
 
 msgid "no matching driver"
 msgstr "no hi ha controlador corresponent"
+
+msgid ""
+"No sound usually means the wrong output is selected, not that audio is "
+"broken. Open\n"
+msgstr ""
+
+msgid "No tool on this machine can read that format."
+msgstr ""
 
 msgid ""
 "No. It is OpenRC, as Alpine is. Boot services run in parallel where "
@@ -10724,6 +13063,9 @@ msgstr ""
 msgid "Non-native architectures need QEMU user emulation and "
 msgstr "Les arquitectures no natives necessiten l'emulació d'usuari de QEMU i "
 
+msgid "None"
+msgstr ""
+
 msgid ""
 "None of this is a fork of Alpine. UFLinux builds a set of custom packages on "
 "top of a\n"
@@ -10739,6 +13081,9 @@ msgstr "cap, partició d'arrancada de GRUB BIOS"
 msgid "not"
 msgstr "no"
 
+msgid "Not mounted"
+msgstr ""
+
 msgid "Not supported. UEFI images boot with Secure Boot "
 msgstr "No es supporta. UEFI Les imatges s'arrenquen amb Secure Boot "
 
@@ -10750,6 +13095,15 @@ msgstr "Notes"
 
 msgid "Notes for Pi users"
 msgstr "Notes per a usuaris de Pi"
+
+msgid "Nothing after the firmware logo."
+msgstr ""
+
+msgid "Nothing happens when I press Print Screen."
+msgstr ""
+
+msgid "Nothing in your own session; the first system change asks."
+msgstr ""
 
 msgid ""
 "Nothing is read from a board table. The service looks at the machine it is "
@@ -10773,6 +13127,12 @@ msgstr ""
 "reconstrueixen a partir d'ells\n"
 "offline si ho sol·licites."
 
+#, fuzzy
+msgid "Nothing."
+msgstr ""
+"No fer\n"
+"res"
+
 msgid "notification centre"
 msgstr "centre de notificacions"
 
@@ -10787,6 +13147,9 @@ msgstr "Nura, la distribució postmarketOS, ara s'utilitza "
 
 msgid "NVIDIA Graphics"
 msgstr "NVIDIA Targeta gràfica"
+
+msgid "NVIDIA machines and gpu-unlock"
+msgstr ""
 
 msgid "NVIDIA-enabled x86_64 installations"
 msgstr "instal·lacions NVIDIA-habilitades x86_64"
@@ -10824,6 +13187,10 @@ msgstr ""
 
 msgid "On a "
 msgstr "En una "
+
+#, fuzzy
+msgid "On a machine that runs the NVIDIA driver, "
+msgstr "), i instal·lar o eliminar el controlador NVIDIA ("
 
 msgid "On an Ubuntu 26.04 build host, install "
 msgstr "En un host de compilació d'Ubuntu 26.04, instala "
@@ -10877,6 +13244,10 @@ msgstr ""
 "UFLinux i el logotip \n"
 " per sota del logotip del firmware quan l'ACPI "
 
+#, fuzzy
+msgid "On the "
+msgstr "Obre el "
+
 msgid "On the live image, the desktop logs in automatically as "
 msgstr ""
 "A l'imatge en directe, el escritori s'inicia sessió automàticament com "
@@ -10924,8 +13295,18 @@ msgstr ""
 msgid "One disk, both firmware classes"
 msgstr "Un disc, tots dos tipus de firmware"
 
+msgid "One line, two publishers"
+msgstr ""
+
+msgid "One package, addressed by its own checksum."
+msgstr ""
+
 msgid "One sidecar per image"
 msgstr "Un sidecar per imatge"
+
+#, fuzzy
+msgid "One source did not answer."
+msgstr "Quan un repositori no respon"
 
 msgid "only"
 msgstr "només"
@@ -10947,6 +13328,9 @@ msgstr ""
 "de la qual no té zswap encara s'arranca\n"
 "amb swap comprimit i un "
 
+msgid "Only me"
+msgstr ""
+
 msgid ""
 "Only one screen can control setup at a time. To switch screens, return to\n"
 msgstr ""
@@ -10959,6 +13343,10 @@ msgstr "Només PowerPC utilitza el nucli genèric d'Alpine."
 msgid "Open "
 msgstr "Obre "
 
+#, fuzzy
+msgid "Open a "
+msgstr "Obre "
+
 msgid ""
 "Open a destination folder and a source folder in two tabs. Right-click the\n"
 "second tab and choose "
@@ -10966,6 +13354,9 @@ msgstr ""
 "Obre una carpeta de destinació i una carpeta d'origen en dues pestanyes. Fes "
 "clic amb el botó dret a la segona pestanya\n"
 "i selecciona "
+
+msgid "Open a folder in Files, or a new tab in a running window."
+msgstr ""
 
 msgid ""
 "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, "
@@ -11005,8 +13396,15 @@ msgstr "Obre l'escanejador de documents"
 msgid "Open Live Shell"
 msgstr "Obre el terminal en viu"
 
+#, fuzzy
+msgid "Open one application's page."
+msgstr "Obriu i fixeu aplicacions"
+
 msgid "Open taskbar Search"
 msgstr "Obre la cerca a la barra de tasques"
+
+msgid "Open that page and press its install button."
+msgstr ""
 
 msgid "Open the "
 msgstr "Obre el "
@@ -11014,11 +13412,17 @@ msgstr "Obre el "
 msgid "Open the app page. If it has more than one offer, use "
 msgstr "Obre la pàgina de l'aplicació. Si té més d'una oferta, utilitza "
 
+msgid "Open the clock to see the calendar and everything you have missed."
+msgstr ""
+
 msgid "Open the overlay and select recording mode."
 msgstr "Obre la superposició i selecciona el mode d'enregistrament."
 
 msgid "Open the Start menu"
 msgstr "Obre el menú Iniciar"
+
+msgid "Open, create and extract archives"
+msgstr ""
 
 msgid "Opening a terminal"
 msgstr "Obrir un terminal"
@@ -11115,6 +13519,11 @@ msgid "out of process"
 msgstr "fora del procés"
 
 # Matched against installed GNOME translation catalogs.
+#, fuzzy
+msgid "Output"
+msgstr "Sortides"
+
+# Matched against installed GNOME translation catalogs.
 msgid "Outputs"
 msgstr "Sortides"
 
@@ -11153,11 +13562,29 @@ msgstr "catàleg de paquets"
 msgid "Package repository"
 msgstr "Repositori de paquets"
 
+#, fuzzy
+msgid "packaged"
+msgstr "Paquet"
+
+#, fuzzy
+msgid "Packaged applications live in the "
+msgstr ""
+"\n"
+"paquet i està activat en el "
+
 msgid "Packaged desktop defaults"
 msgstr "Valors predeterminats de l'escriptori empaquetats"
 
+#, fuzzy
+msgid "packages"
+msgstr "Paquets"
+
 msgid "Packages"
 msgstr "Paquets"
+
+#, fuzzy
+msgid "Packages and repositories"
+msgstr "Repositori de paquets"
 
 msgid "Packages catalog"
 msgstr "Catàleg de paquets"
@@ -11202,11 +13629,28 @@ msgstr ""
 msgid "Partition"
 msgstr "Partició"
 
+msgid "Partitions, file systems, encryption, health checks and disk images"
+msgstr ""
+
+msgid ""
+"Passwords you type into the desktop are kept where a desktop should keep "
+"them:\n"
+"Email uses the system keyring, and Files keeps network-share credentials in\n"
+msgstr ""
+
 msgid "patched ConnMan: runtime, OpenRC, dev, docs, debug (seven)"
 msgstr "ConnMan corregit: runtime, OpenRC, dev, docs, debug (set)"
 
 msgid "patched recorder: runtime, dev, docs, debug (four)"
 msgstr "gravador corregit: runtime, dev, docs, debug (quatre)"
+
+msgid ""
+"Patches are downstream changes that upstream does not have yet, kept as a "
+"series\n"
+"rather than a fork. Each one carries a comment saying what it does and why "
+"UFLinux\n"
+"wants it, and the goal is always to send it upstream and delete the file."
+msgstr ""
 
 msgid "Path"
 msgstr "Camí"
@@ -11273,6 +13717,13 @@ msgstr ""
 "retroil·luminacions de portàtils, transicions de bateria\n"
 " i suspensió/reprendre requereixen proves de maquinari separades — vegeu\n"
 
+#, fuzzy
+msgid "Pictures"
+msgstr "Arquitectura"
+
+msgid "Pictures, with rotation and zoom"
+msgstr ""
+
 msgid "Pictures/Screenshots"
 msgstr "Pictures/Screenshots"
 
@@ -11304,6 +13755,12 @@ msgstr ""
 "pantalles tàctils i les tauletes de dibuix no estan suportades en aquesta "
 "versió."
 
+msgid "Pinned applications and the panel's position."
+msgstr ""
+
+msgid "Pins are re-checked once a day by a script per package: "
+msgstr ""
+
 msgid "PipeWire and WirePlumber, with "
 msgstr "PipeWire i WirePlumber, amb "
 
@@ -11322,8 +13779,15 @@ msgstr "pipewire-pulse"
 msgid "pkgs.uflinux.org"
 msgstr "pkgs.uflinux.org"
 
+msgid "Plain text and source files"
+msgstr ""
+
 msgid "Playback controls"
 msgstr "Controls de reproducció"
+
+#, fuzzy
+msgid "Plugging something in"
+msgstr "Quan alguna cosa falli"
 
 msgid "Pointer"
 msgstr "Punter"
@@ -11345,6 +13809,10 @@ msgstr "Accions d'energia"
 
 msgid "Power management"
 msgstr "Gestió d'energia"
+
+#, fuzzy
+msgid "power profile"
+msgstr "), el perfil d'alimentació ("
 
 msgid "Power profile drop-ins"
 msgstr "Insertables de perfil d'energia"
@@ -11374,8 +13842,26 @@ msgid "Press Print Screen to choose the part of the desktop to capture."
 msgstr ""
 "Prem Print Screen per triar la part de l'escriptori que s'ha de capturar."
 
+#, fuzzy
+msgid "Preview and install fonts"
+msgstr "Troba i instal·la una app"
+
 msgid "Previous gzip/XZ image"
 msgstr "Imatge gzip/XZ anterior"
+
+#, fuzzy
+msgid ""
+"Print\n"
+"Screen"
+msgstr "Print Screen"
+
+#, fuzzy
+msgid "Print "
+msgstr "Imprimint"
+
+#, fuzzy
+msgid "Print Preview"
+msgstr "Print Screen"
 
 msgid "Print Screen"
 msgstr "Print Screen"
@@ -11399,6 +13885,9 @@ msgstr ""
 msgid "Printing and scanning ship "
 msgstr "L'impressió i l'escaneig envien "
 
+msgid "Printing shows no printers."
+msgstr ""
+
 msgid "Privacy and video playback"
 msgstr "Privadesa i reproducció de vídeo"
 
@@ -11414,11 +13903,27 @@ msgstr "Problema"
 msgid "Process"
 msgstr "Procés"
 
+#, fuzzy
+msgid "Process Viewer"
+msgstr "Processos"
+
 msgid "Processes"
 msgstr "Processos"
 
+#, fuzzy
+msgid "Processes in a terminal"
+msgstr "Obrir un terminal"
+
 msgid "Processor"
 msgstr "Processador"
+
+#, fuzzy
+msgid "Project"
+msgstr "Expulsa"
+
+#, fuzzy
+msgid "Prompt"
+msgstr " prompts"
 
 msgid "Provenance control"
 msgstr "Control de provenència"
@@ -11441,6 +13946,9 @@ msgstr ""
 "per a tots els cinc treballs de firmware. Comprova els resultats del flux de "
 "treball i els informes adjunts per obtenir el resultat\n"
 "d'una compilació concreta."
+
+msgid "published by its upstream"
+msgstr ""
 
 msgid "Pull requests, pushes to "
 msgstr "Sol·licituds de pull, empentes a "
@@ -11482,6 +13990,17 @@ msgstr "Surt"
 msgid "R"
 msgstr "R"
 
+msgid "Radio state and paired devices. The other verbs drive pairing."
+msgstr ""
+
+#, fuzzy
+msgid "Radios and the whole stack."
+msgstr "Com llegeix tot el sistema"
+
+msgid ""
+"Raise the scale to make text and icons larger on a high-resolution display."
+msgstr ""
+
 msgid "RAM / 2"
 msgstr "RAM / 2"
 
@@ -11507,11 +14026,41 @@ msgstr ""
 "escritori fixa la revisió provada, de manera que un\n"
 "paquet oficial no relacionat no pugui eliminar silenciosament la correcció."
 
+msgid "Read "
+msgstr ""
+
+#, fuzzy
+msgid "Read a PDF, with a "
+msgstr ", cadascun amb un "
+
 msgid "Read and send mail with the Email application on UFLinux."
 msgstr "Llegiu i envieu correu amb l'aplicació Correu a UFlinux."
 
+#, fuzzy
+msgid "Read one JSON request on standard input and run it."
+msgstr ""
+" llegeix la seva sol·licitud de l'entrada estàndard\n"
+"; "
+
+msgid ""
+"Read the two versions side by side, keep what you need, then delete the\n"
+msgstr ""
+
+msgid "Read what the machine has to say."
+msgstr ""
+
+#, fuzzy
+msgid "Read-only"
+msgstr "només"
+
 msgid "Reading notifications later"
 msgstr "Llegir notificacions més tard"
+
+msgid ""
+"Reading the index needs a package manager that understands its compression. "
+"That\n"
+"is the capability "
+msgstr ""
 
 msgid "Real "
 msgstr "Real "
@@ -11589,24 +14138,6 @@ msgstr "Actualitza"
 msgid "Regional formats"
 msgstr "Formats regionals"
 
-msgid "ReGreet (one)"
-msgstr "ReGreet (un)"
-
-msgid ""
-"ReGreet as the greeter, using the adw-gtk3 dark theme, starting the UFLinux "
-"desktop\n"
-"directly with no session selector;"
-msgstr ""
-"ReGreet com a receptor d'acollida, utilitzant el tema fosc adw-gtk3, "
-"iniciant l'UFLinux escritori\n"
-" directament sense selector de sessió;"
-
-msgid "ReGreet with the adw-gtk3 dark theme"
-msgstr "ReGreet amb el tema fosc adw-gtk3"
-
-msgid "ReGreet, adw-gtk3 dark, no session picker"
-msgstr "ReGreet, adw-gtk3 fosc, sense selector de sessió"
-
 msgid "Relationship to Settings"
 msgstr "Relació amb Configuracions"
 
@@ -11647,6 +14178,20 @@ msgstr "Configuració dels Serveis de Tauler remot"
 msgid "Remove"
 msgstr "Suprimeix"
 
+#, fuzzy
+msgid "Remove an app in "
+msgstr "Per eliminar una aplicació, obre-la des de "
+
+msgid ""
+"Removing a catalogue in Store does not remove the applications installed "
+"from it:\n"
+"they stay and keep working, they simply stop offering updates."
+msgstr ""
+
+#, fuzzy
+msgid "Removing an application"
+msgstr "Obriu i fixeu aplicacions"
+
 msgid "Renderer selection"
 msgstr "Selecció del renderitzador"
 
@@ -11683,6 +14228,9 @@ msgstr "Reproducibilitat i revisió de regressions"
 msgid "Require separate hardware tests"
 msgstr "Exigeix proves de hardware separades"
 
+msgid "Resize"
+msgstr ""
+
 msgid "resolved-package inventory"
 msgstr "inventari de paquets resolts"
 
@@ -11692,11 +14240,27 @@ msgstr "Reinicia"
 msgid "Restart now"
 msgstr "Reinicia ara"
 
+#, fuzzy
+msgid ""
+"Restore default\n"
+"wallpaper"
+msgstr "Restaura el fons de pantalla predeterminat"
+
 msgid "Restore default wallpaper"
 msgstr "Restaura el fons de pantalla predeterminat"
 
 msgid "Restore Defaults"
 msgstr "Restaura els valors predeterminats"
+
+#, fuzzy
+msgid ""
+"Restore Disk\n"
+"Image"
+msgstr "Restaura-ho"
+
+#, fuzzy
+msgid "Restore Disk Image"
+msgstr "Restaura-ho"
 
 msgid "Restore it"
 msgstr "Restaura-ho"
@@ -11713,8 +14277,18 @@ msgstr "Retenció i límits"
 msgid "Retry"
 msgstr "Torna-ho a provar"
 
+msgid "Revalidated constantly, so "
+msgstr ""
+
+msgid "Revalidated constantly."
+msgstr ""
+
 msgid "reveals the "
 msgstr "mostra l' "
+
+#, fuzzy
+msgid "Review a downloaded package or bundle."
+msgstr "Per revisar un descarregat "
 
 msgid "Review and finish"
 msgstr "Revisió i finalització"
@@ -11779,11 +14353,20 @@ msgstr "fs de root"
 msgid "Root installs recipe dependencies with "
 msgstr "Root instala les dependències de la recepta amb "
 
+msgid "Rule out the graphics driver."
+msgstr ""
+
+msgid "Rule out your own settings."
+msgstr ""
+
 msgid "Run "
 msgstr "Executar "
 
 msgid "Run Benchmark"
 msgstr "Executar benchmark"
+
+msgid "Run commands in the terminal to inspect and control your computer."
+msgstr ""
 
 msgid ""
 "Run privileged builds on a machine you are willing to destroy. The build "
@@ -11805,6 +14388,10 @@ msgstr ""
 
 msgid "Running the UFLinux device image on Raspberry Pi 3, 4 and 5."
 msgstr "Execució de la UFLinux imatge del dispositiu a Raspberry Pi 3, 4 i 5."
+
+msgid ""
+"Runs a memory test instead of booting. Appears when the test is installed."
+msgstr ""
 
 msgid "S"
 msgstr "S"
@@ -11828,13 +14415,27 @@ msgstr "Escala"
 msgid "Scan"
 msgstr "Escaneja"
 
+msgid "Scan on a local or network scanner; appears once printing is on"
+msgstr ""
+
 msgid "Scanning"
 msgstr "Escaneig"
+
+msgid "Scope"
+msgstr ""
 
 msgid "Screen"
 msgstr "Pantalla"
 
+#, fuzzy
+msgid "Screen blanking and suspend timers."
+msgstr " per emparellar i enviar fitxers."
+
 msgid "Screen capture"
+msgstr "Captura de pantalla"
+
+#, fuzzy
+msgid "Screen Capture"
 msgstr "Captura de pantalla"
 
 msgid "Screen capture guide"
@@ -11842,6 +14443,9 @@ msgstr "Guia de captura de pantalla"
 
 msgid "Screen capture settings"
 msgstr "Configuració de la captura de pantalla"
+
+msgid "Screen lock is on "
+msgstr ""
 
 msgid "Screenshot and recording overlay"
 msgstr "Superposició de captura de pantalla i enregistrament"
@@ -11853,6 +14457,10 @@ msgid "Screenshot to be added"
 msgstr "Captura de pantalla pendent d'afegir"
 
 msgid "Screenshots and recording"
+msgstr "Captures de pantalla i enregistrament"
+
+#, fuzzy
+msgid "Screenshots and short screen recordings"
 msgstr "Captures de pantalla i enregistrament"
 
 msgid "Search"
@@ -11874,8 +14482,15 @@ msgstr ""
 "La cerca llista les aplicacions coincidents per sobre dels fitxers i mostra "
 "les accions per al resultat seleccionat."
 
+#, fuzzy
+msgid "Searching the web Store"
+msgstr "La botiga web"
+
 msgid "Secure Boot"
 msgstr "Secure Boot"
+
+msgid "Security and privileges"
+msgstr ""
 
 msgid "See "
 msgstr "Veure "
@@ -11885,6 +14500,9 @@ msgstr "Veure el "
 
 msgid "Select "
 msgstr "Seleccionar "
+
+msgid "Select a copy to manage it."
+msgstr ""
 
 msgid ""
 "Select a display in the preview or its matching tab. Drag it into place or\n"
@@ -12010,6 +14628,10 @@ msgstr "Configurar un compte"
 msgid "Settings"
 msgstr "Paràmetres"
 
+#, fuzzy
+msgid "Settings → About"
+msgstr "Configuració → Energia"
+
 msgid "Settings → Appearance"
 msgstr "Configuració → Aparició"
 
@@ -12018,6 +14640,10 @@ msgstr "Configuració → Aparició → Previsualitzacions de finestres"
 
 msgid "Settings → Bluetooth"
 msgstr "Configuració → Bluetooth"
+
+#, fuzzy
+msgid "Settings → Date & Time"
+msgstr "Configuració → Pàgines"
 
 msgid "Settings → Default Applications"
 msgstr "Configuració → Aplicacions predeterminades"
@@ -12040,6 +14666,10 @@ msgstr "Configuració → Idioma i regió"
 msgid "Settings → Network"
 msgstr "Configuració → Xarxa"
 
+#, fuzzy
+msgid "Settings → Network → Enterprise Wi-Fi"
+msgstr "Configuració → Xarxa"
+
 msgid "Settings → NVIDIA Graphics"
 msgstr "Configuració → NVIDIA Gràfics"
 
@@ -12060,6 +14690,18 @@ msgstr "Configuració → Captura de pantalla"
 
 msgid "Settings → Screen Capture"
 msgstr "Configuració → Captura de pantalla"
+
+#, fuzzy
+msgid "Settings → Sound"
+msgstr "Configuració → Energia"
+
+#, fuzzy
+msgid "Settings → Users"
+msgstr "Configuració → Energia"
+
+#, fuzzy
+msgid "Settings → Users → Manage → Sign-in screen"
+msgstr "Configuració → Aparició → Previsualitzacions de finestres"
 
 msgid "Settings → Window Tiling"
 msgstr "Configuració → Distribució de finestres"
@@ -12122,6 +14764,10 @@ msgstr "L'instal·lador utilitza la "
 msgid "shared XFS root and home"
 msgstr "arrel i home XFS compartits"
 
+#, fuzzy
+msgid "Shift+Print Screen"
+msgstr "Print Screen"
+
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
 "and release status."
@@ -12160,6 +14806,10 @@ msgstr "Mostrar el menú d'arrancada."
 msgid "Show the desktop"
 msgstr "Mostrar el escritori"
 
+#, fuzzy
+msgid "Show the GRUB menu again. See "
+msgstr "Mostrar el menú d'arrancada."
+
 msgid "Show the virtual desktop Overview"
 msgstr "Mostra la vista general de l' escriptori virtual"
 
@@ -12168,6 +14818,18 @@ msgstr "Apaga"
 
 msgid "Shut Down"
 msgstr "Atura l’ordinador"
+
+msgid ""
+"Sign the user out before removing their account. By default, Settings moves "
+"their\n"
+"home folder to a protected location under "
+msgstr ""
+
+msgid "Sign-in screen and desktop lock"
+msgstr ""
+
+msgid "Sign-in screen and desktop lock (one)"
+msgstr ""
 
 msgid "Signed APKs plus "
 msgstr "APKs signats més "
@@ -12186,6 +14848,10 @@ msgstr ""
 "Iniciar sessió executa un petit arrencador de sessió que prepara l'entorn "
 "d'escriptori i després llança el compositor. Arrenca el so, l'ajudant "
 "d'impressió i la "
+
+#, fuzzy
+msgid "Signing key"
+msgstr "Claus de signatura"
 
 msgid "Signing keys"
 msgstr "Claus de signatura"
@@ -12238,6 +14904,9 @@ msgstr "PETIT EN EL COR. PER A TU EXPLORACIÓ."
 msgid "Small footprint."
 msgstr "Petita petjada."
 
+msgid "SMART attributes"
+msgstr ""
+
 msgid "Snap the focused window to that screen edge"
 msgstr "Enganxa la finestra enfocada a aquell extrem de la pantalla"
 
@@ -12246,6 +14915,15 @@ msgstr "Programari"
 
 msgid "Software centre"
 msgstr "Centre de programari"
+
+msgid ""
+"Software comes from one signed repository, and every package file is "
+"addressed by\n"
+"its own checksum. See "
+msgstr ""
+
+msgid "Software on UFLinux is installed, updated and removed as "
+msgstr ""
 
 msgid "Software suites with downloads unavailable offline"
 msgstr "Conjunts de programari amb descàrregues no disponibles fora de línia"
@@ -12266,6 +14944,10 @@ msgid "Sound"
 msgstr "So"
 
 msgid "Sound and audio"
+msgstr "So i audio"
+
+#, fuzzy
+msgid "Sound and input"
 msgstr "So i audio"
 
 msgid "Source"
@@ -12359,8 +15041,23 @@ msgstr "Iniciar o assegurar el procés resident amagat"
 msgid "Start service"
 msgstr "Inicia el servei"
 
+#, fuzzy
+msgid "Start services one at a time."
+msgstr "Inicia el servei"
+
+#, fuzzy
+msgid "Start UFlinux"
+msgstr "Prova UFlinux"
+
 msgid "Start with the essentials."
 msgstr "Començar amb l'essencial."
+
+msgid "Start with the two lines that tell you most of what a report needs:"
+msgstr ""
+
+msgid ""
+"Starts the machine without the desktop: a text login, with the network up."
+msgstr ""
 
 msgid "starts the print scheduler and the network discovery service,"
 msgstr ""
@@ -12398,6 +15095,9 @@ msgstr "Romandre sobre una base suportada"
 msgid "Staying on a supported combination"
 msgstr "Romandre sobre una combinació suportada"
 
+msgid "Steps of five, in either direction."
+msgstr ""
+
 msgid "Still open"
 msgstr "Encara obert"
 
@@ -12410,8 +15110,25 @@ msgstr "Botiga"
 msgid "Store → Discover"
 msgstr "Emmagatzemar → Descobrir"
 
+#, fuzzy
+msgid "Store → Manage → Installed"
+msgstr "Gestionar → Instal·lat"
+
+#, fuzzy
+msgid "Store → Manage → Preferences"
+msgstr "Gestionar → Preferències"
+
 msgid "Store and package catalog online"
 msgstr "Botiga i catàleg de paquets en línia"
+
+msgid "Store says the catalogue has not been built yet."
+msgstr ""
+
+msgid "Store sources, refresh interval, install scope."
+msgstr ""
+
+msgid "Store still shows the rest. Check the connection, then "
+msgstr ""
 
 msgid "Store the same PEM pair as "
 msgstr "Desa la mateixa parella PEM com a "
@@ -12421,6 +15138,10 @@ msgstr "store.uflinux.org"
 
 msgid "Stripped executables: "
 msgstr "Executables desproveïts: "
+
+#, fuzzy
+msgid "Subpackages"
+msgstr " subpaquets "
 
 msgid "Super+Down"
 msgstr "Super+Down"
@@ -12456,7 +15177,14 @@ msgstr "Compatible"
 msgid "Suspend"
 msgstr "Suspèn"
 
+msgid "Switch the power profile without opening a panel."
+msgstr ""
+
 msgid "Switch to "
+msgstr "Canviar a "
+
+#, fuzzy
+msgid "Switch user"
 msgstr "Canviar a "
 
 msgid "Switch workspace"
@@ -12465,7 +15193,24 @@ msgstr "Canviar espai de treball"
 msgid "switched off by default"
 msgstr "apagats per defecte"
 
+msgid "Symptom"
+msgstr ""
+
+#, fuzzy
+msgid "System"
+msgstr "Sistema de fitxers"
+
 msgid "System Information"
+msgstr "Informació del sistema"
+
+msgid ""
+"System Information lists every storage device the kernel found, with its "
+"model,\n"
+"capacity and driver, and exports the list as a report — see\n"
+msgstr ""
+
+#, fuzzy
+msgid "System Monitor"
 msgstr "Informació del sistema"
 
 msgid ""
@@ -12474,14 +15219,25 @@ msgstr ""
 "Els paquets del sistema, el nucli, les aplicacions i el navegador "
 "comparteixen una clau P-384, "
 
+#, fuzzy
+msgid "System tools"
+msgstr "Eines i components del sistema"
+
 msgid "System tools and components"
 msgstr "Eines i components del sistema"
+
+#, fuzzy
+msgid "System-wide defaults live under "
+msgstr "Les preferències de l'usuari es troben sota "
 
 msgid "Systems obtain kernel updates from "
 msgstr "Els sistemes obtenen actualitzacions del kernel de "
 
 msgid "Tab"
 msgstr "Tab"
+
+msgid "Take a picture with the machine's camera"
+msgstr ""
 
 msgid ""
 "Take screenshots or record part of your UFLinux desktop using the Print "
@@ -12516,6 +15272,10 @@ msgstr ""
 msgid "Tasks"
 msgstr "Tasques"
 
+#, fuzzy
+msgid "Templates"
+msgstr "Actualitzacions"
+
 msgid ""
 "Ten package origins run independently on each architecture. They include "
 msgstr ""
@@ -12527,6 +15287,9 @@ msgstr "Terminal"
 
 msgid "Terminal (Ptyxis)"
 msgstr "Terminal (Ptyxis)"
+
+msgid "Test memory (Memtest86+)"
+msgstr ""
 
 msgid ""
 "Test-only hostapd and dnsmasq packages are not desktop dependencies, and the "
@@ -12541,6 +15304,14 @@ msgstr ""
 "Les facilitats de prova mancants\n"
 " fan fallar la porta en lloc de declarar silenciosament cobertura."
 
+#, fuzzy
+msgid "Text Editor"
+msgstr "Editor de text de GNOME"
+
+#, fuzzy
+msgid "Text installer"
+msgstr "instal·lador basat en text"
+
 msgid "text setup wizard"
 msgstr "assistent de configuració de text"
 
@@ -12549,6 +15320,11 @@ msgstr "instal·lador basat en text"
 
 msgid "Text-based Installer"
 msgstr "instal·lador basat en text"
+
+msgid ""
+"That control talks to the monitor over DDC/CI, and some monitors ignore it. "
+"Use the monitor's own menu."
+msgstr ""
 
 msgid ""
 "That device tree describes the display pipeline and its HDMI output, so a "
@@ -12564,6 +15340,12 @@ msgid "That driver is "
 msgstr "Aquest controlador és "
 
 msgid ""
+"That is the fifteen-second rollback: a mode the panel cannot confirm is "
+"reverted, so a monitor that cannot show it does not leave you blind. Try a "
+"lower resolution or a smaller scale."
+msgstr ""
+
+msgid ""
 "That is why two of the six targets are labelled experimental and why release "
 "notes describe\n"
 "device images as a preview."
@@ -12571,6 +15353,10 @@ msgstr ""
 "Per això dos dels sis objectius estan etiquetats com experimentals i per "
 "això les notes de llançament descriuen les imatges de dispositiu\n"
 "com una vista prèvia."
+
+#, fuzzy
+msgid "That third package also carries "
+msgstr "El paquet de l'escriptori també instala "
 
 msgid "the "
 msgstr "el "
@@ -12594,10 +15380,20 @@ msgstr ""
 "provisiona runners autohostats; el flux de treball\n"
 "continua sol·licitant runners hostats a GitHub."
 
+msgid ""
+"The actions that ask, and what they are allowed to do, are listed below."
+msgstr ""
+
 msgid "The Adreno GPU firmware is in the initramfs too."
 msgstr "El firmware de la Adreno GPU també es troba a l'initramfs."
 
 msgid "The Applications page in UFLinux Files showing installed apps"
+msgstr ""
+"La pàgina Aplicacions de Fitxers d'UFlinux que mostra les aplicacions "
+"instal·lades"
+
+#, fuzzy
+msgid "The applications UFLinux builds or republishes itself."
 msgstr ""
 "La pàgina Aplicacions de Fitxers d'UFlinux que mostra les aplicacions "
 "instal·lades"
@@ -12627,6 +15423,9 @@ msgstr ""
 "compila GRUB amb una petita patch\n"
 "i escriu una imatge autònoma a "
 
+msgid "The brightness slider does nothing on an external monitor."
+msgstr ""
+
 msgid "The browser client"
 msgstr "El client del navegador"
 
@@ -12643,6 +15442,9 @@ msgstr "La compilació estableix "
 msgid "The build uses Clang, ThinLTO where supported, and "
 msgstr "La compilació utilitza Clang, ThinLTO on estigui suportat, i "
 
+msgid "The button is a link of the form "
+msgstr ""
+
 msgid ""
 "The card waits briefly for its first images and shows icons for windows it "
 "cannot capture\n"
@@ -12658,6 +15460,21 @@ msgstr ""
 "per segon rodant i emmagatzema fins a 64 miniatures per targeta, cadascuna "
 "com a màxim de 320 × 180 píxels.\n"
 
+msgid ""
+"The catalogue is downloaded once and searched inside your browser, so "
+"results appear\n"
+"while you type and no search term is sent anywhere. The site is a snapshot "
+"of the\n"
+"repositories, rebuilt once a day, so something published in the last few "
+"hours may\n"
+"not be listed yet — the Store on the machine reads the live repository and "
+"will see\n"
+"it first. The web Store is deliberately not indexed by search engines, so\n"
+"searching the web for a UFLinux package usually finds this documentation "
+"rather than\n"
+"the catalog."
+msgstr ""
+
 msgid "the catalogue, the search index, the downloaded indexes and the icons"
 msgstr "el catàleg, l'índex de cerca, els índexos descarregats i les icones"
 
@@ -12667,6 +15484,14 @@ msgid ""
 msgstr ""
 "El rellotge el manté en hora el client SNTP propi de ConnMan, així que no "
 "cal un dimoni de temps separat."
+
+msgid ""
+"The clock matters here: certificates are only as good as the time they are "
+"checked\n"
+"against, and UFLinux keeps the clock in step with public time servers "
+"through\n"
+"ConnMan. See "
+msgstr ""
 
 msgid ""
 "The clock opens a popover with a month-navigable calendar and a notification "
@@ -12684,6 +15509,14 @@ msgstr ""
 "de manera conjunta. El mateix Mako té un disseny de targetes arrodonides "
 "fosques agrupades per resum, ancorat\n"
 "a la part inferior dreta per sobre de la barra de tasques."
+
+msgid "The clock popover with a calendar and the notification list"
+msgstr ""
+
+msgid ""
+"The commands UFLinux adds to a standard Alpine system, what each one takes, "
+"and where your own settings are stored."
+msgstr ""
 
 msgid "the compressor"
 msgstr "el compressor"
@@ -12789,6 +15622,16 @@ msgstr ""
 "una connexió o llegir un registre. UFlinux inclou\n"
 
 msgid ""
+"The desktop image installs no SSH server, no web server and no print server "
+"of its\n"
+"own, so a machine sitting on a network listens to almost nothing: it asks "
+"for\n"
+"outgoing connections — DNS, time, updates — and does not accept incoming "
+"ones.\n"
+"Two things change that, and both are your decision:"
+msgstr ""
+
+msgid ""
 "The desktop includes Files, Software, System Information, Mission Center, "
 "Ptyxis,\n"
 "and media tools. Try the Firefox ESR-based UFLinux Web Browser from the "
@@ -12808,6 +15651,10 @@ msgstr ""
 "mostra en Fitxers per a provar les miniatures o la vista prèvia, o clics "
 "dret dins d' una carpeta per a crear un document des d' una planificació "
 "inclosa. Veure "
+
+#, fuzzy
+msgid "The desktop itself"
+msgstr "Tots els escriptoris"
 
 msgid "The desktop meta package pulls in "
 msgstr "El paquet meta de l'escriptori incorpora "
@@ -12849,6 +15696,12 @@ msgstr ""
 "substitueix la disposició del panell enpaquetada en lloc d'ampliar-la. Els "
 "favorits de la barra de tasques fixats es troben en "
 
+msgid "The desktop starts, but animations stutter or a window is garbled."
+msgstr ""
+
+msgid "The desktop, its settings, the session, defaults, installer and tools."
+msgstr ""
+
 msgid ""
 "The device build stage has tests for disk geometry, identifiers, package "
 "set, boot\n"
@@ -12861,6 +15714,13 @@ msgstr ""
 "i verificació del disc després de la construcció, i cada nom de paquet es "
 "verifica contra\n"
 "els índexs live d'Alpine i Nura fixats."
+
+msgid "The Email app asking you to add your first account"
+msgstr ""
+
+#, fuzzy
+msgid "The entries"
+msgstr "Les etapes"
 
 msgid "The ESP carries both boot chains, and both read the same generated "
 msgstr ""
@@ -12898,6 +15758,21 @@ msgstr ""
 
 msgid "The Files index also powers "
 msgstr "L' índex de fitxers també pot "
+
+msgid "The files that begin "
+msgstr ""
+
+msgid ""
+"The first is what the session thinks it is running, the second is the "
+"graphics path\n"
+"the compositor chose. "
+msgstr ""
+
+msgid "The first plain launch of "
+msgstr ""
+
+msgid "The Flatpak route"
+msgstr ""
 
 msgid ""
 "The flyout is a grid of square icons above the panel, four to eight columns "
@@ -12974,9 +15849,6 @@ msgstr ""
 ". Bluetooth (BlueZ) i el servei VPN WireGuard de ConnMan s'inclouen en la "
 "meta de escritori\n"
 ", però només tenen verificació a nivell de fixture."
-
-msgid "The greeter is ReGreet, running inside "
-msgstr "El sistema de benvinguda és ReGreet, que s'executa a l'interior "
 
 msgid ""
 "The GRUB package installs a trigger that regenerates the bootloader "
@@ -13158,6 +16030,27 @@ msgstr ""
 "partició d'exemple"
 
 msgid ""
+"The installer turns the menu off when it finishes, because the machine boots "
+"the\n"
+"same way every time and the countdown only slows it down. To bring it back, "
+"open\n"
+msgstr ""
+
+msgid ""
+"The installer writes the system unencrypted, which is what makes a system "
+"that\n"
+"boots everywhere also boot on a machine with an unusual controller. Encrypt "
+"the\n"
+"data that leaves the machine: "
+msgstr ""
+
+msgid ""
+"The installer's optional suites — Office, Graphics, Development, HTPC,\n"
+"Virtualization and Gaming — add larger collections in one step. Choose them\n"
+"while installing, or install the same packages later from Store."
+msgstr ""
+
+msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
 "browser client, codecs, and how to enable it."
 msgstr ""
@@ -13171,6 +16064,9 @@ msgstr ""
 
 msgid "The kernel command line uses "
 msgstr "La línia d'ordres del kernel utilitza "
+
+msgid "The kernel flavours, their modules and the NVIDIA driver pair."
+msgstr ""
 
 msgid ""
 "The kernel is installed from an APK and its version is pinned on the device "
@@ -13194,6 +16090,10 @@ msgstr ""
 "més recent del repositori de\n"
 "kernel i exporta aquest tag com "
 
+#, fuzzy
+msgid "The key is installed by the "
+msgstr "El kernel instal·lat és el "
+
 msgid "the layout, and every size"
 msgstr "la disposició, i cada mida"
 
@@ -13202,6 +16102,13 @@ msgstr "La fulla és el logotip simplificat copiat sense canvis de la\n"
 
 msgid "The leaf logo"
 msgstr "El logotip de fulla"
+
+msgid ""
+"The line that tells the Store this package is an application and which "
+"component it is. Alpine publishes no application metadata of its own, so "
+"without this line a program is a package with a name, not an entry in a "
+"catalogue."
+msgstr ""
 
 msgid "The live image includes the "
 msgstr "La imatge en directe inclou el "
@@ -13213,6 +16120,9 @@ msgstr ""
 
 msgid "The live media carries "
 msgstr "El suport en viu porta "
+
+msgid "The live media shows its own menu for thirty seconds on every boot: "
+msgstr ""
 
 msgid ""
 "The live root unpacks the desktop into tmpfs, whose default capacity is 75% "
@@ -13247,6 +16157,13 @@ msgstr ""
 "necessita una connexió a xarxa per\n"
 "arribar al escritori. Dos punts a tenir en compte:"
 
+#, fuzzy
+msgid "The local greeter runs inside "
+msgstr "El sistema de benvinguda és ReGreet, que s'executa a l'interior "
+
+msgid "The local sign-in screen selects the last user. Choose "
+msgstr ""
+
 msgid ""
 "The login form posts to the gateway, which authenticates through the same "
 "PAM service, mints\n"
@@ -13264,8 +16181,17 @@ msgstr ""
 "nativa, de manera que el navegador parla\n"
 "RDP real. Res de la sessió s'emmagatzema al servidor més enllà del token."
 
+msgid "The main Flatpak site. Most vendors publish here first."
+msgstr ""
+
 msgid "The mapping is handled by "
 msgstr "La mapeig és gestionat per "
+
+msgid "The media is write-protected or mounted read-only."
+msgstr ""
+
+msgid "The menu then waits five seconds. "
+msgstr ""
 
 msgid "The module index is regenerated for the installed kernel."
 msgstr "L'índex del mòdul es regenera per al kernel instal·lat."
@@ -13286,6 +16212,16 @@ msgid ""
 msgstr ""
 "Les tecles multimèdia estan vinculades, en la configuració del compositor "
 "inclòs amb el producte, a la mateixa\n"
+
+msgid ""
+"The name UFLinux shows, when the upstream name is a project name rather than "
+"what the program is. "
+msgstr ""
+
+msgid ""
+"The name, icon, comment, categories and search keywords in the Start menu, "
+"the panel and Files."
+msgstr ""
 
 msgid ""
 "The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, "
@@ -13309,8 +16245,15 @@ msgstr ""
 "de pedaços està escrit per al 7.4, més el conjunt de pedaços de l'Orange Pi "
 "RV2 i un "
 
+msgid "The normal boot: graphical desktop, quiet messages, startup animation."
+msgstr ""
+
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr "El dispositiu USB AIC integrat Wi-Fi ("
+
+#, fuzzy
+msgid "The optional "
+msgstr " Opció en\n"
 
 msgid ""
 "The optional Nura repository is a separate distribution. When the Alpine "
@@ -13380,8 +16323,22 @@ msgstr "El catàleg de paquets"
 msgid "The package manager is "
 msgstr "El gestor de paquets és "
 
+msgid "The package manager is too old for the repository format. Follow the "
+msgstr ""
+
 msgid "The package set is the desktop meta plus the UFLinux "
 msgstr "El conjunt de paquets és el meta de escritori més el UFLinux "
+
+msgid ""
+"The packaged copy is smaller, uses the system libraries, and updates with\n"
+"everything else."
+msgstr ""
+
+#, fuzzy
+msgid "The page names are "
+msgstr ""
+". Els noms de les suites\n"
+"són "
 
 msgid ""
 "The page tells you the truth in words: whether printing is off, enabled at "
@@ -13419,6 +16376,9 @@ msgstr ""
 "Les rutes IPv4 i IPv6\n"
 " actuals són visibles a la interfície d'usuari."
 
+msgid "The panel, Start menu or desktop icons stopped behaving."
+msgstr ""
+
 msgid "The physical power button"
 msgstr "El botó físic d'alimentació"
 
@@ -13452,6 +16412,9 @@ msgstr ""
 "Les imatges de disc UFLinux preinstal·lades per a màquines x86_64, amb BIOS "
 "i UEFI d'arrancament en un sol disc."
 
+msgid "The Printing page in Settings with the enable switch"
+msgstr ""
+
 msgid ""
 "The progress bar shows the current installation stage. You can retry or "
 "skip\n"
@@ -13469,8 +16432,18 @@ msgstr ""
 "podeu tancar la finestra\n"
 "i tornar a obrir-la per veure el progrés."
 
+msgid "The Ptyxis terminal running a few commands"
+msgstr ""
+
+msgid "The radio is off until you ask."
+msgstr ""
+
 msgid "The real BusyBox "
 msgstr "El veritable BusyBox "
+
+#, fuzzy
+msgid "The recipe"
+msgstr "El client del navegador"
 
 msgid ""
 "The recorder reads state and metadata; it does not change hardware settings "
@@ -13511,6 +16484,9 @@ msgstr ""
 msgid "the repositories themselves, which stay the system's"
 msgstr "els propis repositoris, que romanen el sistema's"
 
+msgid "The root account exists but has no usable password, so "
+msgstr ""
+
 msgid ""
 "The root partition grows to fill the virtual disk on first boot, so "
 "enlarging the image\n"
@@ -13527,6 +16503,12 @@ msgstr ""
 
 msgid "the same "
 msgstr "el mateix "
+
+#, fuzzy
+msgid "The same address serves four architectures — "
+msgstr ""
+". L'índex signat per a cada\n"
+"arquitectura és "
 
 msgid "The same menu, for keyboards with only one Super key"
 msgstr "El mateix menú, per a teclats amb només una tecla Super"
@@ -13548,6 +16530,13 @@ msgid ""
 msgstr ""
 "el mateix, més els mòduls del kernel GPU oberts més recents NVIDIA com a "
 "tercer paquet"
+
+#, fuzzy
+msgid "The screen"
+msgstr "Bloquejar la pantalla"
+
+msgid "The screen locks me out when I connect remotely."
+msgstr ""
 
 msgid ""
 "The search field takes focus when available. Arrow keys move through results "
@@ -13602,6 +16591,16 @@ msgid ""
 msgstr ""
 "el repositori signat UFLinux per a paquets del sistema, nuclis i "
 "aplicacions, més l'Alpine que coincideix "
+
+#, fuzzy
+msgid "The signed, compressed index for one architecture."
+msgstr ""
+". L'índex signat per a cada\n"
+"arquitectura és "
+
+#, fuzzy
+msgid "The signing key."
+msgstr "Claus de signatura"
 
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
 msgstr "el esquema Simp1e i la seva variant Adwaita-dark (dos)"
@@ -13678,8 +16677,17 @@ msgstr ""
 "components de la navegació per aplicacions\n"
 ". Tria "
 
+msgid ""
+"The Store page: summary, description, screenshots, licence, homepage, "
+"categories."
+msgstr ""
+
 msgid "The store's source is "
 msgstr "La font de la botiga és "
+
+#, fuzzy
+msgid "The swap file "
+msgstr "El swapfile"
 
 msgid "The swapfile"
 msgstr "El swapfile"
@@ -13727,6 +16735,11 @@ msgid "The two "
 msgstr "Els dos "
 
 msgid ""
+"The UFLinux boot menu, what each entry does, and how to get a machine back "
+"when the desktop will not start."
+msgstr ""
+
+msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
 msgstr ""
 "la UFLinux biblioteca C: runtime, dev, debug, utils, libintl (cinc) — vegeu "
@@ -13756,6 +16769,9 @@ msgstr ""
 "predeterminada de mitigació de CPU, i el ajustament d'E/S i de memòria que "
 "aplica el sistema."
 
+msgid "The UFLinux login screen with one account selected and a Login button"
+msgstr ""
+
 msgid ""
 "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\n"
 "with the taskbar panels, which use plain GTK4 inside the desktop shell."
@@ -13771,6 +16787,9 @@ msgstr "La barra de tasques UFLinux amb el menú Xarxa obert"
 msgid "The UFLinux Web Browser in its dark appearance"
 msgstr "El UFLinux navegador web en la seva aparença fosca"
 
+msgid "The UFLinux web Store front page with featured apps"
+msgstr ""
+
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
 msgstr "La imatge no comprimida és de 6144 MiB, o de 5120 MiB per a "
 
@@ -13783,8 +16802,27 @@ msgstr "L'escritori unificat és la sessió per defecte: "
 msgid "The upstream bootloader splash is kept unaltered as "
 msgstr "La pantalla inicial del bootloader upstream es manté sense canvis com "
 
+msgid "The upstream source is pinned to a release or commit with a checksum."
+msgstr ""
+
 msgid "The USB RTL8153 Ethernet device ("
 msgstr "El dispositiu Ethernet USB RTL8153 ("
+
+msgid "The volume is encrypted. Enter its passphrase to open it."
+msgstr ""
+
+msgid "The volume is nearly full, so a copy into it may fail."
+msgstr ""
+
+msgid ""
+"The volume, brightness and mute verbs are what the keyboard's media keys "
+"run, so\n"
+"a binding you add yourself can use exactly the same command. A script that "
+"needs\n"
+"a password-free action passes JSON on standard input; the password is never "
+"an\n"
+"argument, so it cannot appear in a process list."
+msgstr ""
 
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
 msgstr "El selector de paper pintat comença a la col·lecció inclosa, i\n"
@@ -13800,6 +16838,15 @@ msgstr ""
 
 msgid "The web Store"
 msgstr "La botiga web"
+
+msgid "The web Store lists apps you can install on UFLinux."
+msgstr ""
+
+msgid "The web, with uBlock Origin and a codec filter"
+msgstr ""
+
+msgid "The window layouts you saved."
+msgstr ""
 
 msgid ""
 "The wizard offers the same disk choices and software suites as the "
@@ -13853,6 +16900,10 @@ msgstr "Llavors verifica l'attestació de compilació amb el "
 msgid "There is no "
 msgstr "No hi ha "
 
+#, fuzzy
+msgid "There is no root password"
+msgstr "No hi ha "
+
 msgid ""
 "These are QEMU software-rendering measurements. Background figures include "
 "the session service\n"
@@ -13874,6 +16925,13 @@ msgstr ""
 msgid "These controls help reproducibility, but "
 msgstr "Aquests controls ajuden a la reproductibilitat, però "
 
+msgid ""
+"These names are the ones the Start menu, the taskbar and Files show. The "
+"name in\n"
+"brackets is the upstream project, which is what a repository calls the same "
+"app."
+msgstr ""
+
 msgid "These pages are a reader-facing rewrite of the developer notes in "
 msgstr ""
 "Aquestes pàgines són una reescritura adreçada als lectors de les notes del "
@@ -13881,6 +16939,9 @@ msgstr ""
 
 msgid "These steps describe the current installer. See "
 msgstr "Aquests passos descriuen l'instal·lador actual. Vegeu "
+
+msgid "third"
+msgstr ""
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr ""
@@ -14006,8 +17067,26 @@ msgstr ""
 "l'autobús d'accessibilità estàndard de Linux poden funcionar amb aplicacions "
 "individuals, però no formen part de la imatge base."
 
+msgid "Toggle the output and the input."
+msgstr ""
+
 msgid "Toggle the virtual desktop Overview"
 msgstr "Commuta l' escriptori virtual"
+
+msgid "Torrents and magnet links"
+msgstr ""
+
+msgid ""
+"Translations come from the application when it ships them. Where it does "
+"not, UFLinux\n"
+"supplies the launcher wording, which is why the Start menu reads in one "
+"language\n"
+"instead of a mixture. Icons come from the installed icon theme, with Adwaita "
+"as the\n"
+"fallback; an application that ships no usable icon is the one case where a "
+"UFLinux\n"
+"recipe adds artwork of its own, and\n"
+msgstr ""
 
 msgid "Trash"
 msgstr "Paperera"
@@ -14018,8 +17097,25 @@ msgstr "Paperera i Bluetooth"
 msgid "Tray icons"
 msgstr "Ícones de la bandeja"
 
+msgid "Troubleshooting"
+msgstr ""
+
+msgid "Trust"
+msgstr ""
+
 msgid "Try again"
 msgstr "Torna-ho a intentar"
+
+msgid ""
+"Try another port, and for an external drive another cable: most\n"
+"\"dead\" drives are a cable."
+msgstr ""
+
+#, fuzzy
+msgid ""
+"Try or\n"
+"install UFlinux"
+msgstr "Instal·la UFlinux"
 
 msgid "Try the keys you plan to use in your password."
 msgstr ""
@@ -14035,11 +17131,30 @@ msgstr ""
 "Activa la impressió i l'escaneig a UFlinux, afegeix una impressora i fes "
 "servir l'Escàner de documents."
 
+#, fuzzy
+msgid "Turn printing on to add a printer and share jobs on your network."
+msgstr ""
+"Activa la impressió i l'escaneig a UFlinux, afegeix una impressora i fes "
+"servir l'Escàner de documents."
+
+#, fuzzy
+msgid "Turn the CPU vulnerability workarounds back on from the next boot."
+msgstr "Solucions alternatives per a vulnerabilitats de la CPU"
+
+#, fuzzy
+msgid "Turning a repository source on or off"
+msgstr "Quan un repositori no respon"
+
 msgid "Turning it off"
 msgstr "Apagar-lo"
 
 msgid "Turning printing on"
 msgstr "Activar la impressió"
+
+msgid ""
+"Two app stores come ready to use on UFLinux. Where Flatpak apps come from, "
+"where they are installed, and how they update."
+msgstr ""
 
 msgid "Two consequences follow:"
 msgstr "Segueixen dues conseqüències:"
@@ -14048,8 +17163,31 @@ msgid "Two decisions, both about what happens before the desktop appears."
 msgstr ""
 "Dos decisions, tots dos sobre el que passa abans que aparegui el escritori."
 
+msgid "Two deliberate trade-offs"
+msgstr ""
+
 msgid "Two levers make the desktop easier to read:"
 msgstr "Dues palanques fan l'escriptori més llegible:"
+
+msgid ""
+"Two more choices are readable from a running machine. Transparent huge pages "
+"default\n"
+"to "
+msgstr ""
+
+msgid "Two small tools come with Disks for the same job from the other end:"
+msgstr ""
+
+msgid "Two things that look like bugs and are not"
+msgstr ""
+
+msgid "Two things worth knowing about the session"
+msgstr ""
+
+msgid ""
+"Two ways to\n"
+"install"
+msgstr ""
 
 msgid "Two websites cover the same software from two points of view: the "
 msgstr ""
@@ -14122,6 +17260,10 @@ msgstr ""
 "mecanismes separats i\n"
 " no se'n veuen afectades."
 
+#, fuzzy
+msgid "UEFI firmware"
+msgstr "Firmware"
+
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr "menú GRUB UEFI, instal·lació sèrie i reinici amb XFS instal·lat"
 
@@ -14142,6 +17284,14 @@ msgstr "UFLinux"
 
 msgid "UFLinux "
 msgstr "UFLinux "
+
+msgid ""
+"UFLinux boots through GRUB, which offers a small menu before the system "
+"starts.\n"
+"The installation writes the menu once and keeps it out of the way "
+"afterwards, so\n"
+"an ordinary restart shows the startup animation and then the sign-in screen."
+msgstr ""
 
 msgid "UFLinux boots with "
 msgstr "UFLinux s'inicia amb "
@@ -14224,6 +17374,14 @@ msgid ""
 msgstr ""
 "UFLinux és una distribució Linux independent i lleugera construïda sobre "
 "Alpine Linux amb el seu propi Wayland entorn de treball."
+
+msgid ""
+"UFLinux is built on Alpine and keeps its security model, with two changes "
+"you will\n"
+"notice straight away: the root account is locked, and almost everything that "
+"needs\n"
+"it happens through a prompt for "
+msgstr ""
 
 msgid "UFLinux ISO initramfs and signed modloop images use "
 msgstr "UFLinux les imatges initramfs ISO i modloop signades utilitzen "
@@ -14421,6 +17579,12 @@ msgstr "UFlinux-project/store"
 msgid "UFLinux's own code and packages are "
 msgstr "UFLinux El propi codi i paquets de són "
 
+#, fuzzy
+msgid "Under "
+msgstr ""
+"\n"
+"sota "
+
 msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls "
 "the stock\n"
@@ -14429,6 +17593,9 @@ msgstr ""
 "A sota, el servei de sessió no enllaça ni amb libcups ni amb libsane: crida "
 "les eines de línia d'ordres estàndard\n"
 " ("
+
+msgid "Undo the last change."
+msgstr ""
 
 msgid "Unmount"
 msgstr "Desmunta"
@@ -14439,6 +17606,14 @@ msgid ""
 msgstr ""
 "Desmuntar els sistemes de fitxers d'objectiu i eliminar el suport abans "
 "d'iniciar el sistema instal·lat."
+
+#, fuzzy
+msgid "Unsupported"
+msgstr "suportat"
+
+#, fuzzy
+msgid "Update All"
+msgstr "Actualitzacions"
 
 msgid "Update the "
 msgstr "Actualitzar el "
@@ -14535,6 +17710,9 @@ msgstr "user / user"
 msgid "User preferences live under "
 msgstr "Les preferències de l'usuari es troben sota "
 
+msgid "Users"
+msgstr ""
+
 msgid ""
 "userspace for the open NVIDIA kernel modules: driver, libraries, utilities, "
 "firmware, OpenCL (five)"
@@ -14580,6 +17758,12 @@ msgstr "Verificació d'una descàrrega"
 msgid "Verifying published artifacts"
 msgstr "Verificació d'artefactes publicats"
 
+msgid "Video files and streams"
+msgstr ""
+
+msgid "Video Player"
+msgstr ""
+
 msgid "VideoCore firmware"
 msgstr "Firmware VideoCore"
 
@@ -14588,6 +17772,9 @@ msgstr "Firmware VideoCore amb "
 
 msgid "VideoCore firmware, which loads the kernel directly"
 msgstr "Firmware VideoCore, que carrega el kernel directament"
+
+msgid "Videos"
+msgstr ""
 
 msgid "View and sort"
 msgstr "Visualització i ordenació"
@@ -14619,6 +17806,9 @@ msgstr ""
 "per sortida. La closca d'escriptori resident les dibuixa ella mateixa sobre "
 "superfícies de fons\n"
 " — no hi ha un daemon de fons d'escriptori separat."
+
+msgid "Wallpaper, theme choice, sign-in picture."
+msgstr ""
 
 msgid "Wallpapers"
 msgstr "Fons de pantalla"
@@ -14659,11 +17849,19 @@ msgstr "Què costa una sessió"
 msgid "What about Secure Boot?"
 msgstr "I què passa amb Secure Boot?"
 
+#, fuzzy
+msgid "What asks for a password"
+msgstr "sense contrasenya"
+
 msgid "What enabling does to the network"
 msgstr "Què fa activar-ho a la xarxa"
 
 msgid "What every target does get checked"
 msgstr "Què es verifica en cada destinació"
+
+#, fuzzy
+msgid "What Files says"
+msgstr "Què és"
 
 msgid "What gets written"
 msgstr "Què s'escriu"
@@ -14671,6 +17869,10 @@ msgstr "Què s'escriu"
 msgid ""
 "What has actually been tested, with the measured numbers — and what has not."
 msgstr "Què s'ha provat realment, amb els números mesurats — i què no."
+
+#, fuzzy
+msgid "What is built"
+msgstr "Com es construeix"
 
 msgid "What is covered"
 msgstr "Què s'abasta"
@@ -14681,17 +17883,41 @@ msgstr "Què hi ha a la imatge"
 msgid "What is in the library"
 msgstr "Què hi ha a la biblioteca"
 
+#, fuzzy
+msgid "What is reachable from the network"
+msgstr "Què fa activar-ho a la xarxa"
+
 msgid "What is UFLinux?"
 msgstr "Què és UFLinux?"
 
+#, fuzzy
+msgid "What it decides"
+msgstr "Què fa"
+
 msgid "What it does"
+msgstr "Què fa"
+
+#, fuzzy
+msgid "What it holds"
 msgstr "Què fa"
 
 msgid "What it is"
 msgstr "Què és"
 
+#, fuzzy
+msgid "What it is for"
+msgstr "A qui va adreçat"
+
+#, fuzzy
+msgid "What it means"
+msgstr "Què va mesurar"
+
 msgid "What it measured"
 msgstr "Què va mesurar"
+
+#, fuzzy
+msgid "What it needs at runtime"
+msgstr "Què hi ha a la imatge"
 
 msgid "What lives there"
 msgstr "Què hi viu"
@@ -14705,11 +17931,29 @@ msgstr "Què envia notificacions"
 msgid "What starts when you sign in"
 msgstr "Què s'inicia quan entreu"
 
+msgid "What the browser does by default"
+msgstr ""
+
+#, fuzzy
+msgid "What the entries actually change"
+msgstr "Què exerceixen realment les proves"
+
+msgid "What the feed holds, per package and architecture."
+msgstr ""
+
 msgid "What the initramfs carries"
 msgstr "Què porta l'initramfs"
 
+#, fuzzy
+msgid "What the Install button does"
+msgstr "Què fa cada execució"
+
 msgid "What the lockfile pins"
 msgstr "Què fixa el lockfile"
+
+#, fuzzy
+msgid "What the repository holds"
+msgstr "El repositori Pages proporciona "
 
 msgid "What the test suite checks"
 msgstr "Què verifica el conjunt de proves"
@@ -14723,6 +17967,15 @@ msgid ""
 msgstr ""
 "De què consta la UFLinux sessió — Pila, l'uflinux-desktop shell, el servei "
 "de sessions i les aplicacions que s'envien."
+
+#, fuzzy
+msgid "What to do"
+msgstr "Què fa"
+
+msgid ""
+"What to do when something on a UFLinux desktop does not behave — by symptom, "
+"with the commands that answer the question."
+msgstr ""
 
 msgid "What to expect on unusual hardware"
 msgstr "Què esperar en hardware inusual"
@@ -14780,8 +18033,21 @@ msgstr ""
 msgid "When installation finishes, choose "
 msgstr "Quan s'acabi la instal·lació, tria "
 
+msgid ""
+"When several sources offer one application, Store shows one page for it and "
+"lists\n"
+"the copies under "
+msgstr ""
+
 msgid "When something fails"
 msgstr "Quan alguna cosa falli"
+
+#, fuzzy
+msgid "When the desktop will not start"
+msgstr "Si l'escriptori no apareix"
+
+msgid "When the machine feels slow"
+msgstr ""
 
 msgid "When to use a PC image instead of the ISO"
 msgstr "Quan utilitzar una imatge de PC en lloc de l'ISO"
@@ -14795,17 +18061,32 @@ msgstr "On"
 msgid "Where configuration lives"
 msgstr "On es troba la configuració"
 
+msgid "Where do my desktop settings live, and how do I start over?"
+msgstr ""
+
 msgid "Where each asset comes from"
 msgstr "D'on prové cada recurs"
 
 msgid "Where is "
 msgstr "On és "
 
+#, fuzzy
+msgid "Where it runs"
+msgstr "On és "
+
 msgid "Where the files are"
+msgstr "On són els fitxers"
+
+#, fuzzy
+msgid "Where the files go"
 msgstr "On són els fitxers"
 
 msgid "Where the kernel comes from"
 msgstr "D'on prové el kernel"
+
+#, fuzzy
+msgid "Where things take space"
+msgstr "L'espai de treball Configuracions"
 
 msgid "Where to file things"
 msgstr "On arxivar les coses"
@@ -14828,11 +18109,20 @@ msgstr ""
 "les."
 
 msgid ""
+"Where UFLinux software comes from: the signed repository, its signing key, "
+"what the server keeps, and how apk reads it."
+msgstr ""
+
+msgid ""
 "Where UFLinux's icons, wallpapers and logo come from, and what licences "
 "apply."
 msgstr ""
 "On proven les icones, les fons d'escriptori i el logotip de UFLinux, i "
 "quines llicències s'apliquen."
+
+#, fuzzy
+msgid "Where your own settings are"
+msgstr "Les vostres opcions són sota "
 
 msgid "Which artifact to trust most"
 msgstr "Quin artefacte cal confiar-hi més"
@@ -14846,6 +18136,9 @@ msgid ""
 msgstr ""
 "Per a quines arquitectures de CPU UFLinux construeix ISOs, i quina part "
 "d'això està realment provada amb arrancament."
+
+msgid "Which graphics path the compositor is using."
+msgstr ""
 
 msgid "Which layout"
 msgstr "Quin disseny"
@@ -14877,6 +18170,12 @@ msgid ""
 msgstr ""
 "Per què UFLinux les ISO utilitzen Zstandard per a l'initramfs i modloop, i "
 "què va canviar això en les mides de les imatges."
+
+msgid "Why you may not see the menu"
+msgstr ""
+
+msgid "Wi-Fi is blocked."
+msgstr ""
 
 # Matched against installed GNOME translation catalogs.
 msgid "Window"
@@ -14928,6 +18227,9 @@ msgstr "Treballar amb arxius"
 msgid "Workarounds for CPU vulnerabilities."
 msgstr "Solucions alternatives per a vulnerabilitats de la CPU."
 
+msgid "Write a hardware report without running any benchmark."
+msgstr ""
+
 msgid "Write the "
 msgstr "Escriu el "
 
@@ -14935,6 +18237,10 @@ msgid "Write the ISO to a USB stick with GNOME Disks, "
 msgstr "Escriure l'ISO en un pen drive amb GNOME Disks, "
 
 msgid "Writing an image"
+msgstr "Escriure una imatge"
+
+#, fuzzy
+msgid "Writing an image to a stick"
 msgstr "Escriure una imatge"
 
 msgid "Writing it"
@@ -14958,6 +18264,9 @@ msgstr "XFS"
 msgid "XFS on thin LVM"
 msgstr "XFS en LVM prim"
 
+msgid "Yes — "
+msgstr ""
+
 msgid ""
 "Yes — put a file in the right place and it replaces the packaged default "
 "rather than\n"
@@ -14969,6 +18278,13 @@ msgstr ""
 
 msgid "Yes. The "
 msgstr "Sí. El "
+
+#, fuzzy
+msgid "Yes. The Store hides libraries and system tools from browsing, so "
+msgstr ""
+"La botiga amaga per defecte les eines del sistema, les biblioteques i altres "
+"components de la navegació per aplicacions\n"
+". Tria "
 
 msgid "You can change these preferences later in "
 msgstr "Podeu canviar aquestes preferències més endavant en "
@@ -14997,6 +18313,14 @@ msgstr "Tot això també es pot fer gràficament a "
 
 msgid "You can finish setup without a network connection."
 msgstr "Podeu finalitzar la configuració sense connexió a xarxa."
+
+msgid "You can type the same words yourself. Highlight an entry, press "
+msgstr ""
+
+msgid ""
+"You edited that file and the update would have overwritten it. Compare the "
+"two and keep one. See "
+msgstr ""
 
 msgid ""
 "you want a re-flashable golden image: a known-good disk state you can put "
@@ -15040,8 +18364,33 @@ msgstr "la teva elecció"
 msgid "Your installed system is unaffected"
 msgstr "El teu sistema instal·lat no es veu afectat"
 
+#, fuzzy
+msgid "Your own compositor settings, if you added any."
+msgstr "Les vostres opcions són sota "
+
+#, fuzzy
+msgid "Your own files live in "
+msgstr "Les vostres opcions són sota "
+
+msgid "Your own files, ready to open"
+msgstr ""
+
 msgid "Your own settings live under "
 msgstr "Les vostres opcions són sota "
+
+#, fuzzy
+msgid "Your password"
+msgstr " contrasenya:"
+
+msgid "Your password, for that one tab."
+msgstr ""
+
+msgid "Your password, from the panel that changes it."
+msgstr ""
+
+#, fuzzy
+msgid "Your password."
+msgstr " contrasenya:"
 
 msgid ""
 "your preferences, including the source order and per-application choices"
@@ -15080,6 +18429,26 @@ msgstr "zswap"
 
 msgid "zswap "
 msgstr "zswap "
+
+#~ msgid ""
+#~ " — a single-window compositor used only for the\n"
+#~ "login screen, not for the desktop. Signing in runs "
+#~ msgstr ""
+#~ " — un compositor d'una sola finestra utilitzat només per a la pantalla "
+#~ "de\n"
+#~ "connexió, no per al escritori. La connexió s'exectua "
+
+#~ msgid " option. Pila uses the "
+#~ msgstr " opció. Pila utilitza el "
+
+#~ msgid "Greeter"
+#~ msgstr "Benvinguda"
+
+#~ msgid "ReGreet (one)"
+#~ msgstr "ReGreet (un)"
+
+#~ msgid "ReGreet with the adw-gtk3 dark theme"
+#~ msgstr "ReGreet amb el tema fosc adw-gtk3"
 
 #~ msgid ""
 #~ "\n"
@@ -15293,9 +18662,6 @@ msgstr "zswap "
 #~ msgid " DNS record (a "
 #~ msgstr " registre DNS (un "
 
-#~ msgid " elsewhere — "
-#~ msgstr " en altres llocs — "
-
 #~ msgid " environment to allow deployment from version tags such as "
 #~ msgstr ""
 #~ " entorn per permetre el desplegament a partir de etiquetes de versió com "
@@ -15353,9 +18719,6 @@ msgstr "zswap "
 
 #~ msgid " for what else changes when you take over a fork."
 #~ msgstr " per què més canvia quan prens el control d'una forquilla?"
-
-#~ msgid " from "
-#~ msgstr " des de "
 
 #~ msgid ""
 #~ " from a plain public-key PEM, so an X.509 certificate is not accepted\n"
@@ -15536,9 +18899,6 @@ msgstr "zswap "
 #~ "de Pages. Els paquets i les ISOs d'upstream\n"
 #~ "no s'allotgen a Pages."
 
-#~ msgid " on "
-#~ msgstr " sobre "
-
 #~ msgid ""
 #~ " on every architecture. Only x86_64 and aarch64 install a UFLinux kernel\n"
 #~ "flavour; ppc64le and riscv64 install Alpine's "
@@ -15612,9 +18972,6 @@ msgstr "zswap "
 #~ "de nou a el mateix\n"
 #~ "fitxer, i un fitxer il·legible recorre als valors predeterminats en lloc "
 #~ "de bloquejar el panell."
-
-#~ msgid " record pointing at the repository's\n"
-#~ msgstr " registre que assenyala el repositori's\n"
 
 #~ msgid " release secrets."
 #~ msgstr " alliberar secrets."
@@ -15878,9 +19235,6 @@ msgstr "zswap "
 #~ msgid ", from the apps repository)"
 #~ msgstr ", del repositori d'aplicacions)"
 
-#~ msgid ", label "
-#~ msgstr ", etiqueta "
-
 #~ msgid ", pinned in the "
 #~ msgstr ", enganxat al "
 
@@ -16067,9 +19421,6 @@ msgstr "zswap "
 #~ "Una etiqueta de versió construeix el conjunt de paquets de llançament i "
 #~ "exposa la clau només a tasques de signatura,\n"
 #~ "muntatge i publicació de confiança."
-
-#~ msgid "Add the "
-#~ msgstr "Afegir el "
 
 #~ msgid ""
 #~ "An installed UFLinux system is an Alpine system. Updates are ordinary "
@@ -16471,9 +19822,6 @@ msgstr "zswap "
 #~ msgid "separate"
 #~ msgstr "separar"
 
-#~ msgid "Settings → Pages"
-#~ msgstr "Configuració → Pàgines"
-
 #~ msgid "Settings → Secrets and variables → Actions"
 #~ msgstr "Configuració → Secrets i variables → Accions"
 
@@ -16514,14 +19862,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ "El repositori de distribució utilitza un domini Pages personalitzat:"
 
-#~ msgid ""
-#~ "the full stable update repository list — the signed UFLinux repository, "
-#~ "the matching\n"
-#~ "Alpine "
-#~ msgstr ""
-#~ "la llista completa dels repositoris d'actualitzacions de Stable — el "
-#~ "repositori signat UFLinux, l'Alpine corresponent "
-
 #~ msgid "The kernel repository is signed with its "
 #~ msgstr "El repositori del kernel està signat amb el seu "
 
@@ -16550,9 +19890,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ "la URL del projecte del paquet, que hauria de dirigir-se al teu "
 #~ "repositori real."
-
-#~ msgid "The Pages repository provides "
-#~ msgstr "El repositori Pages proporciona "
 
 #~ msgid "The repository keeps the current generation and "
 #~ msgstr "El repositori conserva la generació actual i "
@@ -16648,9 +19985,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ "Verifica les signatures de desenvolupament entrants, substitueix només el "
 #~ "flux de signatures APK v2, signa els índexos i verifica els resultats."
-
-#~ msgid "What each run does"
-#~ msgstr "Què fa cada execució"
 
 #~ msgid "What they are"
 #~ msgstr "Què són"
@@ -16753,9 +20087,6 @@ msgstr "zswap "
 #~ "d'emmagatzematge, reviseu els canvis al disc\n"
 #~ "i confirmeu la instal·lació. Trieu "
 
-#~ msgid " root at "
-#~ msgstr " arrel a "
-
 #~ msgid ""
 #~ " to\n"
 #~ "request another check."
@@ -16836,10 +20167,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ ".\n"
 #~ "Selecciona "
-
-#~ msgid ". Leave space for the installed files and package cache."
-#~ msgstr ""
-#~ ". Deixar espai per als fitxers instal·lats i la memòria cau del paquet."
 
 #~ msgid ""
 #~ ". Live images unpack into a tmpfs root whose default capacity is 75% of "
@@ -16935,9 +20262,6 @@ msgstr "zswap "
 #~ msgstr ""
 #~ "Fes clic amb el botó dret en una carpeta per a accions com obrir-la en "
 #~ "una nova pestaña o panell."
-
-#~ msgid "Scan for networks"
-#~ msgstr "Cerca xarxes"
 
 #~ msgid "Search key"
 #~ msgstr "Tecla de cerca"
