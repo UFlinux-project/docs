@@ -9,9 +9,37 @@
  * language this file can carry, the same way `sidebar.mjs` carries its labels.
  */
 export const captions = {
+  'boot-menu': [
+    ['The UFLinux boot menu with Start UFlinux, Advanced options, UEFI firmware, and a countdown', 'Bootovací nabídka UFLinux s položkami Start UFlinux, Advanced options a UEFI firmware a s odpočtem'],
+    ['The installed system starts automatically when the countdown ends.', 'Nainstalovaný systém se spustí automaticky po skončení odpočtu.'],
+  ],
+  'bootsplash-spinner': [
+    ['The UFLinux startup spinner and wordmark below the TianoCore firmware logo', 'Indikátor spouštění a logotyp UFLinux pod logem firmwaru TianoCore'],
+    ['The spinner appears below the logo supplied by the firmware.', 'Indikátor spouštění se zobrazí pod logem, které poskytuje firmware.'],
+  ],
+  'downloads-page': [
+    ['The UFLinux download page listing the live ISOs and installed disk images in one release', 'Stránka stahování UFLinuxu se seznamem živých ISO a obrazů nainstalovaného systému pro jedno vydání'],
+    ['The download list groups images by format and links to the release notes.', 'Seznam ke stažení seskupuje obrazy podle formátu a odkazuje na poznámky k vydání.'],
+  ],
+  'storage-disks': [
+    ['Disks showing a selected USB drive, its partition details, and the open drive menu', 'Disky s vybraným USB diskem, podrobnostmi o jeho oddílu a otevřenou nabídkou disku'],
+    ['The drive menu contains disk-wide actions. Expand a volume to see its partition details.', 'Nabídka disku obsahuje akce pro celý disk. Rozbalením svazku zobrazíte podrobnosti o jeho oddílu.'],
+  ],
+  'flatpak-application-page': [
+    ['The VLC page in Store with the APK and Flathub choices visible in the open source menu', 'Stránka VLC v Obchodě s otevřenou nabídkou zdroje, která nabízí balíček APK a verzi z Flathubu'],
+    ['Open Source to choose which copy of VLC to install.', 'V nabídce Zdroj vyberte, kterou verzi VLC chcete nainstalovat.'],
+  ],
+  'store-repositories-page': [
+    ['Store Repositories lists APK sources and Flatpak remotes above the refresh report', 'Stránka Repozitáře v Obchodě zobrazuje zdroje APK a Flatpak nad výsledkem obnovení katalogu'],
+    ['Catalogue status shows the result of the last refresh for each source.', 'Stav katalogu uvádí výsledek posledního obnovení pro každý zdroj.'],
+  ],
   'start-menu': [
     ['The Start menu and taskbar on the UFLinux desktop', 'Nabídka Start a hlavní panel na ploše UFLinux'],
     ['The Start menu opens above the pinned apps on the taskbar.', 'Nabídka Start se otevře nad připnutými aplikacemi na hlavním panelu.'],
+  ],
+  'applications-start': [
+    ['The Start menu showing installed applications', 'Nabídka Start s instalovanými aplikacemi'],
+    ['Open All Applications in Start to browse the applications installed on your desktop.', 'V nabídce Start otevřete Všechny aplikace a prohlédněte si nainstalované aplikace.'],
   ],
   'taskbar-search': [
     ['Taskbar Search showing matching apps and a file', 'Hledání na hlavním panelu s nalezenými aplikacemi a souborem'],
@@ -66,7 +94,7 @@ export const captions = {
     ['Discover shows featured software. The catalog depends on your sources and architecture.', 'Stránka Objevovat ukazuje vybrané aplikace. Katalog závisí na zdrojích a architektuře.'],
   ],
   'software-updates': [
-    ['UFLinux Software showing two example application updates', 'Centrum softwaru UFLinux se dvěma ukázkovými aktualizacemi'],
+    ['UFLinux Software showing an available package update', 'Centrum softwaru UFLinux s dostupnou aktualizací balíčku'],
     ['Manage → Updates lists installed and available versions and download sizes.', 'Správa → Aktualizace uvádí nainstalované a dostupné verze i velikosti ke stažení.'],
   ],
   'web-browser': [
@@ -90,7 +118,7 @@ export const captions = {
     ['Choose your language and keyboard, then install UFlinux or try the desktop.', 'Vyberte jazyk a klávesnici a poté UFlinux nainstalujte nebo vyzkoušejte.'],
   ],
   'installer-network': [
-    ['The Network step of the live installer with the offline option', 'Krok Síť v instalátoru s možností pokračovat offline'],
+    ['The live installer showing an active wired connection', 'Instalátor zobrazuje aktivní kabelové připojení'],
     ['You can connect later using the network button in the toolbar.', 'Později se můžete připojit tlačítkem sítě v horní liště.'],
   ],
   'installer-storage': [
@@ -110,7 +138,7 @@ export const captions = {
     ['Try the keys you plan to use in your password.', 'Vyzkoušejte klávesy, které chcete použít v hesle.'],
   ],
   'oobe-network': [
-    ['Network setup with example Wi-Fi and the option to continue offline', 'Nastavení sítě s ukázkovou sítí Wi-Fi a možností pokračovat offline'],
+    ['First-boot network setup showing an active wired connection', 'Nastavení sítě při prvním spuštění s aktivním kabelovým připojením'],
     ['You can finish setup without a network connection.', 'Průvodce můžete dokončit i bez připojení k síti.'],
   ],
   'oobe-account': [
@@ -118,8 +146,8 @@ export const captions = {
     ['Your username is also your console login.', 'Uživatelským jménem se přihlašujete také na konzoli.'],
   ],
   'oobe-software': [
-    ['Software suites with downloads unavailable offline', 'Sady softwaru s nedostupným stahováním v režimu offline'],
-    ['A lock means the suite needs a connection to download.', 'Zámek označuje sadu, ke které je potřeba připojení k internetu.'],
+    ['The optional software suites available during first-boot setup', 'Volitelné sady softwaru dostupné při prvním spuštění'],
+    ['Select the software suites you want to install.', 'Vyberte sady softwaru, které chcete nainstalovat.'],
   ],
   'oobe-review': [
     ['Setup summary with editable region, keyboard, account and software choices', 'Přehled nastavení oblasti, klávesnice, účtu a softwaru'],
@@ -130,8 +158,12 @@ export const captions = {
     ['Get Started opens the new desktop.', 'Tlačítkem Začít otevřete novou plochu.'],
   ],
   'login-screen': [
-    ['The UFLinux login screen with one account selected and a Login button', 'Přihlašovací obrazovka UFLinux s vybraným účtem a tlačítkem Přihlásit'],
+    ['The UFLinux login screen with one account selected and a Sign in button', 'Přihlašovací obrazovka UFLinux s vybraným účtem a tlačítkem Přihlásit se'],
     ['Choose your account and enter your password to sign in.', 'Vyberte účet a zadejte heslo pro přihlášení.'],
+  ],
+  'lock-screen': [
+    ['The UFLinux lock screen showing the signed-in account and an Unlock button', 'Zamčená obrazovka UFLinux s přihlášeným účtem a tlačítkem Odemknout'],
+    ['Enter your password to return to the session.', 'Zadejte heslo a vraťte se do relace.'],
   ],
   'settings-language': [
     ['Language & Region settings with the display language selected', 'Nastavení Jazyk a oblast s vybraným jazykem prostředí'],

@@ -12,7 +12,9 @@ const code = codeForRoute(Astro.locals.starlightRoute.locale ?? '');
 // Every caption is a catalog entry: see src/screenshot-captions.mjs.
 const [alt, caption] = captions[name].map(([english]) => translated(code, english));
 const [width, height] = dimensions[name];
-const hasCzech = /^(oobe|installer)-/.test(name) || name === 'settings-desktop';
+const hasCzech = /^(oobe|installer)-/.test(name) ||
+	['applications-start', 'settings-desktop', 'downloads-page', 'storage-disks', 'flatpak-application-page',
+		'store-repositories-page', 'login-screen', 'lock-screen'].includes(name);
 const image = code === 'cs' && hasCzech ? name.replace('-', '-cs-') : name;
 const base = '/screenshots/' + image;
 ---

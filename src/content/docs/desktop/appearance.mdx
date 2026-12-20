@@ -18,8 +18,8 @@ GNOME's *Dark Ivy*.
 | Icons | Papirus-Dark on x86_64, aarch64 and riscv64. Adwaita on ppc64le. | Alpine icon theme packages |
 | Pointer | `simp1e-cursors-adw-dark` | `simp1e-cursors`, built from pinned upstream source |
 | GTK3 and GTK4 | `adw-gtk3-dark` | Alpine's signed `adw-gtk3` |
-| Interface font | Ubuntu Nerd Font 10 | GTK and GSettings defaults |
-| Monospace font | UbuntuMono Nerd Font Mono 10 | GSettings defaults |
+| Interface font | Ubuntu Sans 10 (450) | GTK and GSettings defaults |
+| Monospace font | Ubuntu Sans Mono 10 | GSettings defaults |
 | Window decorations | GTK3 | Pila |
 | Wallpaper | Dark Ivy | GNOME 3.38 artwork |
 | Fallback icons | Adwaita | Alpine |
@@ -37,6 +37,19 @@ also pulls the scheme it extends. GTK and GSettings pick it up from the drop-ins
 
 No global `GTK_THEME` override is set, so personal themes and accessibility preferences
 can take precedence.
+
+## Font rendering
+
+Open **Settings → Appearance → Text**. The default **Balanced** preset adapts
+rendering to the display. **Natural** preserves letter shapes and spacing.
+**Sharp** aligns small text to pixels.
+
+Change text size from 80% to 200% in five percentage point steps independently
+of display scale. **Reset** restores Balanced and 100%. Some applications
+need to be reopened.
+
+Noto fonts cover missing characters, including Chinese, Japanese, Korean and
+colour emoji. Symbols Nerd Font Mono supplies terminal icons.
 
 ## Changing the theme
 
