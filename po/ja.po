@@ -40,7 +40,7 @@ msgid ""
 "and asks for your password, because changing what a machine installs from is "
 "a\n"
 "system change."
-msgstr ""
+msgstr "\nから操作でき、パスワードを求められます。インストール元を変えるのはシステム変更だからです。"
 
 msgid ""
 "\n"
@@ -94,7 +94,7 @@ msgid ""
 "by the project, built from source for four architectures and published to "
 "the same\n"
 "signed repository as the system itself, or it is "
-msgstr ""
+msgstr "\nして、4つのアーキテクチャ向けにソースからビルドし、システム自体と同じ署名済みリポジトリに公開する方法と、上流が "
 
 msgid ""
 "\n"
@@ -207,12 +207,12 @@ msgstr ""
 msgid ""
 "\n"
 "installs anything in the enabled repositories, including Alpine's, and\n"
-msgstr ""
+msgstr "\nは有効なリポジトリにあるものならAlpineのものも含めてインストールでき、\n"
 
 msgid ""
 "\n"
 "installs them, verifies the key digest above and "
-msgstr ""
+msgstr "\nはそれらをインストールし、上記の鍵のダイジェストを検証します。そして "
 
 msgid ""
 "\n"
@@ -349,11 +349,10 @@ msgstr ""
 "\n"
 "サポート"
 
-#, fuzzy
 msgid ""
 "\n"
 "tab, choose "
-msgstr "、「」を選択します "
+msgstr "\nタブで "
 
 msgid ""
 "\n"
@@ -487,7 +486,7 @@ msgstr ""
 msgid ""
 "\n"
 "will tell you when an update is available for a device that supports it."
-msgstr ""
+msgstr "\nに表示され、対応デバイスに更新がある場合は通知されます。"
 
 msgid ""
 " — a compressed cache in front of a compressed device would compress\n"
@@ -517,7 +516,7 @@ msgstr ""
 msgid ""
 " — and three kinds of content, recorded per package so a catalog can\n"
 "filter on them:"
-msgstr ""
+msgstr " — と3種類のコンテンツを扱います。パッケージごとに記録されているため、カタログで絞り込めます："
 
 msgid ""
 " — apply exact advertised refresh modes, scaling, rotation and arrangement; "
@@ -585,7 +584,7 @@ msgid ""
 "files still occupy the disk until you do — then remove applications you no "
 "longer\n"
 "use in "
-msgstr ""
+msgstr " を整理し、次にゴミ箱を空にします。削除したファイルもゴミ箱を空にするまでディスクを占有するため、Filesで空にしてください。その後、使わなくなったアプリケーションを "
 
 msgid " — how much is in use, cached, and swapped, including the "
 msgstr " — 使用中・キャッシュ済み・スワップ済みの量で、 "
@@ -636,7 +635,7 @@ msgstr ""
 msgid ""
 " — or a comma-separated list of PCI\n"
 "addresses — on the kernel command line or in a file under "
-msgstr ""
+msgstr " （またはカンマ区切りのPCIアドレス一覧）をカーネルコマンドラインに指定するか、 "
 
 msgid ""
 " — or it will not appear in the\n"
@@ -742,7 +741,7 @@ msgid ""
 "download, and the size above which a download is confirmed. That file is "
 "where those\n"
 "are changed."
-msgstr ""
+msgstr " に記録されます。ソースの順序、アプリケーションごとの選択、更新間隔（既定では1時間ごと）、接続を従量制として扱うかどうか（有効にするとスクリーンショットが非表示になり、大きなダウンロードの前に確認されます）、ダウンロードを確認するサイズです。これらを変更する場所もこのファイルです。"
 
 msgid " — traffic per interface."
 msgstr " — インターフェース別のトラフィック。"
@@ -778,13 +777,11 @@ msgstr ""
 " （デフォルトでは 4 GiB）サービスは zram のみを設定し、優先度は 100 で、"
 "zswap は "
 
-#, fuzzy
 msgid " (Amberol)"
-msgstr "Amberol"
+msgstr " (Amberol)"
 
-#, fuzzy
 msgid " (Celluloid)"
-msgstr "Celluloid"
+msgstr " (Celluloid)"
 
 msgid " (default "
 msgstr " （デフォルトは "
@@ -792,50 +789,41 @@ msgstr " （デフォルトは "
 msgid " (eleven)"
 msgstr " (11 個)"
 
-#, fuzzy
 msgid " (File Roller)"
-msgstr "File Roller"
+msgstr " (File Roller)"
 
 msgid " (Firefox ESR)"
-msgstr ""
+msgstr " (Firefox ESR)"
 
-#, fuzzy
 msgid " (Fragments)"
-msgstr "Fragments"
+msgstr " (Fragments)"
 
-#, fuzzy
 msgid " (GNOME Text Editor)"
-msgstr "GNOME テキストエディタ"
+msgstr " (GNOME Text Editor)"
 
 msgid " (HardInfo2),\n"
 msgstr " （HardInfo2）、\n"
 
-#, fuzzy
 msgid " (htop)"
-msgstr "htop"
+msgstr " (htop)"
 
-#, fuzzy
 msgid " (Hylki)"
-msgstr "Hylki"
+msgstr " (Hylki)"
 
-#, fuzzy
 msgid " (Loupe)"
-msgstr "ルーペ"
+msgstr " (Loupe)"
 
-#, fuzzy
 msgid " (Mission Center)"
-msgstr "ミッションセンター"
+msgstr " (Mission Center)"
 
 msgid " (or "
 msgstr " （または "
 
-#, fuzzy
 msgid " (Papers)"
-msgstr "GNOME Papers"
+msgstr " (Papers)"
 
-#, fuzzy
 msgid " (Ptyxis)"
-msgstr "Ptyxis"
+msgstr " (Ptyxis)"
 
 msgid " (RDP) ships in the image too, but "
 msgstr " （RDP）もイメージに同梱されていますが、 "
@@ -843,20 +831,17 @@ msgstr " （RDP）もイメージに同梱されていますが、 "
 msgid " (released)"
 msgstr " （リリース済み）"
 
-#, fuzzy
 msgid " (Snapshot)"
-msgstr "カメラ (GNOME Snapshot)"
+msgstr " (Snapshot)"
 
 msgid " (the application is\n"
 msgstr " (アプリケーションは\n"
 
-#, fuzzy
 msgid " (UFLinux Files)"
-msgstr "UFLinux ファイル"
+msgstr " (UFLinux Files)"
 
-#, fuzzy
 msgid " (UFLinux Software)"
-msgstr "UFLinux ソフトウェア"
+msgstr " (UFLinux Software)"
 
 msgid " (verbose logging, splash off) and "
 msgstr " （詳細ログ、スプラッシュ無効）および "
@@ -886,7 +871,7 @@ msgstr " 989,176 B、 "
 msgid ""
 " A new installation starts with Bluetooth\n"
 "switched off, so a machine in a café is not discoverable until you open\n"
-msgstr ""
+msgstr " 新規インストールではBluetoothがオフで始まるため、カフェにあるマシンでも、\n"
 
 msgid ""
 " a release\n"
@@ -905,7 +890,7 @@ msgstr " は受け入れます "
 msgid ""
 " accepts up to thirty\n"
 "seconds, and "
-msgstr ""
+msgstr " を受け付けます。録画は最大30秒で、 "
 
 msgid " account can run "
 msgstr " アカウントは を実行できます "
@@ -953,10 +938,10 @@ msgid " after restoring the UFLinux Files search service."
 msgstr " UFLinux Files 検索サービスを復元した後"
 
 msgid " again can finish an interrupted one.\n"
-msgstr ""
+msgstr " をもう一度実行すると、中断した処理を完了できます。\n"
 
 msgid " again. The package manager picks up where it stopped."
-msgstr ""
+msgstr " をもう一度実行してください。パッケージマネージャーは止まった場所から再開します。"
 
 msgid ""
 " against a\n"
@@ -989,9 +974,8 @@ msgstr ""
 msgid " also open Start. Use "
 msgstr " スタートを開きます。 "
 
-#, fuzzy
 msgid " also opens "
-msgstr " スタートを開きます。 "
+msgstr " は "
 
 msgid ""
 " also starts or stops the listeners — that is\n"
@@ -1013,7 +997,7 @@ msgid ""
 " always shows the current user,\n"
 "the desktop background and a password field. Network status is read-only "
 "while locked."
-msgstr ""
+msgstr " は常に現在のユーザー、デスクトップの背景、パスワード入力欄を表示します。ロック中はネットワーク状態が読み取り専用になります。"
 
 msgid ""
 " An installed machine draws no menu at all: the firmware's own picture\n"
@@ -1080,9 +1064,8 @@ msgstr ""
 msgid " and a fresh "
 msgstr " および新しい "
 
-#, fuzzy
 msgid " and a short video in "
-msgstr " および、 "
+msgstr " には短い動画があり "
 
 msgid ""
 " and accepts\n"
@@ -1128,7 +1111,7 @@ msgstr ""
 "Flatpak が別々にリスト表示される場合があります。"
 
 msgid " and confirm."
-msgstr ""
+msgstr " を有効にして確認してください。"
 
 msgid ""
 " and drag a window to another\n"
@@ -1142,9 +1125,8 @@ msgstr ""
 msgid " and enables MTU probing, and it deliberately does\n"
 msgstr " および MTU 探索を有効にし、意図的に\n"
 
-#, fuzzy
 msgid " and enter your current password to set a new one."
-msgstr "アカウントを選択してパスワードを入力し、サインインします。"
+msgstr " を選び、現在のパスワードを入力して新しいパスワードを設定します。"
 
 msgid " and find the result in\n"
 msgstr " を見つけて、結果を で確認します。\n"
@@ -1168,9 +1150,8 @@ msgstr ""
 "ルートの復元、無関係なルートの保持、およびサーバードメインの不一致による拒否"
 "を含みます。"
 
-#, fuzzy
 msgid " and in its\n"
-msgstr " と "
+msgstr " のサイドバーと\n"
 
 msgid ""
 " and is published beside the\n"
@@ -1200,7 +1181,7 @@ msgid ""
 "actually busy before changing anything. A machine that swaps constantly "
 "usually\n"
 "wants a different "
-msgstr ""
+msgstr " を開き、何か変更する前に、CPU、メモリー、ディスク、ネットワークのどれが実際にビジーかを確認してください。常にスワップしているマシンは、たいてい新しい部品ではなく、別の "
 
 msgid ""
 " and never receive release\n"
@@ -1230,7 +1211,7 @@ msgid ""
 "published, which is why a half-updated mirror is not a state a machine "
 "normally\n"
 "sees."
-msgstr ""
+msgstr " にだけ存在すること、各アーキテクチャに該当するカーネル一式が正確に揃っていることなどです。この検査を通らなかったリリースは公開されません。そのため、半分だけ更新されたミラーという状態をマシンが目にするのは通常ありません。"
 
 msgid ""
 " and pass both microcode images to the boot\n"
@@ -1266,24 +1247,21 @@ msgstr ""
 " と、実行中のブローカーにプッシュされるため、適用してもライブセッションは切断"
 "されません。サービスの有効化、起動、セッションの切断は「 を通して行われます "
 
-#, fuzzy
 msgid " and read "
-msgstr " と "
+msgstr " を起動して "
 
 msgid ""
 " and reboot: OpenRC then\n"
 "starts services in order and stops at the one that fails, instead of hiding "
 "it\n"
 "behind three others. Put the line back when you are done."
-msgstr ""
+msgstr " に設定して再起動します。OpenRCはサービスを順番に起動し、失敗したものを他の3つに隠すのではなく、そこで停止します。作業が終わったら行を元に戻してください。"
 
-#, fuzzy
 msgid " and reboot."
-msgstr "、および 両方\n"
+msgstr " に従って移行し、再起動してください。"
 
-#, fuzzy
 msgid " and regenerates the initramfs."
-msgstr "、および BOLT プロファイルを再生成します。"
+msgstr " を再生成します。"
 
 msgid ""
 " and remove the installation\n"
@@ -1302,7 +1280,7 @@ msgstr ""
 
 msgid ""
 " and save to return to Dark Ivy. Unlock still uses the desktop background."
-msgstr ""
+msgstr " を選んで保存すると、Dark Ivyに戻ります。ロック解除画面には引き続きデスクトップの背景が使われます。"
 
 msgid ""
 " and search for your language. The wizard changes\n"
@@ -1341,17 +1319,16 @@ msgstr ""
 msgid ""
 " and shows its\n"
 "path. To permanently delete their files, turn on "
-msgstr ""
+msgstr " 以下の保護された場所に移動し、そのパスを表示します。ファイルを完全に削除するには、 "
 
-#, fuzzy
 msgid " and sign in to a UFLinux account."
-msgstr " 、ReGreet で UFLinux アカウントにサインインします。"
+msgstr " UFLinuxアカウントにサインインします。"
 
 msgid ""
 " and sign in with your own\n"
 "account. Everything still works from there: the disk, the network, the\n"
 "package manager."
-msgstr ""
+msgstr " の中にあります。自分のアカウントでサインインすれば、ディスク、ネットワーク、パッケージマネージャーはすべて使えます。"
 
 msgid " and the board's "
 msgstr " およびボードの "
@@ -1359,7 +1336,7 @@ msgstr " およびボードの "
 msgid ""
 " and the compressed memory that sits in front of it\n"
 "belong to the system, not to you. Both are described in\n"
-msgstr ""
+msgstr " と、その手前に配置された圧縮メモリーはシステムに属し、自分のものではありません。詳しくは\n"
 
 msgid " and the profile writes them into the initramfs."
 msgstr " およびプロファイルはそれらを initramfs に書き込みます。"
@@ -1367,9 +1344,8 @@ msgstr " およびプロファイルはそれらを initramfs に書き込みま
 msgid " and the project’s\n"
 msgstr " と、プロジェクトの\n"
 
-#, fuzzy
 msgid " and then "
-msgstr " の "
+msgstr " を実行し、次に "
 
 msgid ""
 " and then rerun the command without that flag.\n"
@@ -1392,7 +1368,7 @@ msgid " and turn on "
 msgstr " をオンにする "
 
 msgid " and turn the boot menu on, or run:"
-msgstr ""
+msgstr " で起動メニューを有効にするか、次を実行します："
 
 msgid " and upgrade transactions retain\n"
 msgstr " およびアップグレードトランザクションは保持します\n"
@@ -1419,7 +1395,7 @@ msgstr " および、x86_64 上で、\n"
 msgid ""
 " appear in Start, in taskbar search and in Files'\n"
 "Applications page exactly like packaged ones."
-msgstr ""
+msgstr " パッケージ版と同じように、スタートメニュー、タスクバー検索、Filesのアプリケーションページに表示されます。"
 
 msgid " appears beside Network."
 msgstr " はネットワークの横に表示されます。"
@@ -1445,9 +1421,8 @@ msgstr ""
 msgid " are in the image, "
 msgstr " はイメージに含まれています。 "
 
-#, fuzzy
 msgid " are labelled "
-msgstr "、ラベルは "
+msgstr " 内の項目には "
 
 msgid ""
 " are on\n"
@@ -1460,18 +1435,17 @@ msgstr ""
 msgid ""
 " are read as if they were written\n"
 "in the same file, which is how "
-msgstr ""
+msgstr " に置くと、同じファイルに書かれたかのように読み込まれます。これにより、 "
 
-#, fuzzy
 msgid ""
 " are the ones to\n"
 "include. See "
-msgstr " 三点リーダーメニューで、これらを に含めるようにします "
+msgstr " のうち、障害の前後の行を含めてください。詳しくは "
 
 msgid ""
 " are written by the\n"
 "session from your Settings. Edit "
-msgstr ""
+msgstr " 内のファイルとして、セッションがSettingsの内容から書き込みます。 "
 
 msgid ""
 " as a\n"
@@ -1480,7 +1454,7 @@ msgid ""
 "that has been retired redirects to its GitHub tag page, where the notes "
 "explain\n"
 "what replaced it. See "
-msgstr ""
+msgstr " です。各ファイルは、属するリリースの名前で命名されます。廃止されたリリースはGitHubのタグページにリダイレクトされ、リリースノートで置き換え先が説明されています。詳しくは "
 
 msgid ""
 " as a\n"
@@ -1489,7 +1463,7 @@ msgid ""
 "Start menu entry. This page is about the first, harder route, and about the "
 "metadata\n"
 "both need."
-msgstr ""
+msgstr " したFlatpakを、パッケージ版と並べて提供する方法です。どちらの経路も、最終的には同じスタートメニュー項目になります。このページでは、より難しい前者と、どちらにも必要なメタデータを扱います。"
 
 msgid " as a separate process."
 msgstr " を独立したプロセスとして表示します。"
@@ -1510,7 +1484,7 @@ msgstr ""
 msgid ""
 " as two logical volumes in one thin pool, so this is where you\n"
 "can see and grow them. See "
-msgstr ""
+msgstr " を1つのシンプールに2つの論理ボリュームとしてインストールします。ここで内容を確認し、容量を増やせます。詳しくは "
 
 msgid ""
 " ask a running broker to open or close its listeners and therefore work\n"
@@ -1523,7 +1497,7 @@ msgid " ask for confirmation first, with "
 msgstr " はまず確認を求め、そのときに "
 
 msgid " asks for the passphrase when it finds one. See\n"
-msgstr ""
+msgstr " は見かけるとパスフレーズを求めます。詳しくは\n"
 
 msgid ""
 " at\n"
@@ -1579,9 +1553,8 @@ msgstr ""
 " は、UFLinux イメージがスワップパーティションを作成しないため。このサービスは"
 "ファイルを一度作成し、 "
 
-#, fuzzy
 msgid " becomes "
-msgstr " 名前 "
+msgstr " に、 "
 
 msgid " before checking it."
 msgstr " に記載されたファイルをダウンロードしてから検証してください。"
@@ -1643,7 +1616,7 @@ msgstr " ですが、 "
 msgid ""
 " button that updates packaged software.\n"
 "On the command line:"
-msgstr ""
+msgstr " ボタンと同じです。コマンドラインでは次のようにします。"
 
 msgid " button."
 msgstr " ボタン。"
@@ -1689,12 +1662,12 @@ msgstr ""
 msgid ""
 " can enable or\n"
 "disable a source without editing yours."
-msgstr ""
+msgstr " は、あなたのファイルを編集せずにソースを有効化・無効化できます。"
 
 msgid ""
 " can store a partition as an encrypted device, protected by a\n"
 "passphrase. The drive then appears in Files as "
-msgstr ""
+msgstr " はパーティションをパスフレーズで保護された暗号化デバイスとして保存できます。ドライブはFilesで "
 
 msgid " can undo the most recent supported file operation."
 msgstr " は、サポートされている最新のファイル操作を取り消すことができます。"
@@ -1703,7 +1676,7 @@ msgid " cancels and "
 msgstr " はキャンセルし、 "
 
 msgid " cannot read an index."
-msgstr ""
+msgstr " がインデックスを読み込めない。"
 
 msgid ""
 " carefully before confirming. The\n"
@@ -1722,7 +1695,7 @@ msgid ""
 "every certificate look invalid, and a network that has just come up can be "
 "slow to\n"
 "reach a time server. "
-msgstr ""
+msgstr " 時刻を確認してください。時刻が大きくずれていると、すべての証明書が無効に見えます。接続したばかりのネットワークは、タイムサーバーに届くまで時間がかかることがあります。 "
 
 msgid ""
 " checks for\n"
@@ -1757,7 +1730,7 @@ msgstr " 時計同期ツール — "
 msgid ""
 " Close it and open it again; a\n"
 "window's last size and position are remembered per application."
-msgstr ""
+msgstr " 閉じてもう一度開いてください。ウィンドウの最後のサイズと位置は、アプリケーションごとに記憶されています。"
 
 msgid ""
 " closes the session and returns to the login screen, where you can sign in "
@@ -1770,12 +1743,12 @@ msgstr ""
 msgid ""
 " collects the hardware inventory, kernel, driver and sensor\n"
 "readings into one file you can attach to a report: press "
-msgstr ""
+msgstr " は、ハードウェア一覧、カーネル、ドライバー、センサー値を1つのファイルにまとめ、レポートに添付できます。 "
 
 msgid ""
 " collects the same kind of detail as a\n"
 "file you can attach: "
-msgstr ""
+msgstr " は、同じ種の詳細情報を添付用のファイルにまとめます。 "
 
 msgid ""
 " colour scheme, and the\n"
@@ -1823,7 +1796,7 @@ msgstr " 設定。詳細は\n"
 msgid ""
 " confirms — the\n"
 "elevator on a solid-state drive is whatever the kernel chose."
-msgstr ""
+msgstr " で確認できます。ソリッドステートドライブのエレベーターは、カーネルが選んだものそのままです。"
 
 msgid ""
 " connection the lock screen\n"
@@ -1877,7 +1850,7 @@ msgstr " Pi 3、4 および 5 をカバーします"
 msgid ""
 " covers a machine that does not\n"
 "reach the desktop at all."
-msgstr ""
+msgstr " は、デスクトップにまったく到達しないマシンを扱います。"
 
 msgid ""
 " covers all three installer entry points. You can\n"
@@ -1889,20 +1862,20 @@ msgstr ""
 msgid ""
 " covers everything that is not a file: partitions, formats, health\n"
 "checks and whole-drive images. "
-msgstr ""
+msgstr " は、ファイル以外のすべてを扱います。パーティション、フォーマット、健全性チェック、ドライブ全体のイメージです。 "
 
 msgid ""
 " covers the everyday half of the same\n"
 "subject — mounting a stick, ejecting a card and seeing how much room is left."
-msgstr ""
+msgstr " は、同じテーマの日常的な部分を扱います。USBメモリのマウント、カードの取り出し、残り容量の確認です。"
 
 msgid " covers the pipeline, and\n"
-msgstr ""
+msgstr " ではパイプラインについて、\n"
 
 msgid ""
 " covers what the server then\n"
 "serves."
-msgstr ""
+msgstr " ではサーバーが配信する内容について説明します。"
 
 msgid ""
 " creates the standard folders at login\n"
@@ -1947,7 +1920,7 @@ msgid ""
 "side by side and you can point the bootloader at either while keeping the "
 "entry that\n"
 "works."
-msgstr ""
+msgstr " ディレクトリです。そのため2つのフレーバーを並べてインストールでき、動作するエントリを残したまま、ブートローダーでどちらかを指定できます。"
 
 msgid ""
 " disables animations when the renderer is software\n"
@@ -1957,15 +1930,13 @@ msgstr " レンダラーがソフトウェアか未知の場合はアニメー�
 msgid " disables H.264 entirely. The frame rate is capped by "
 msgstr " は H.264 を完全に無効にします。フレームレートは "
 
-#, fuzzy
 msgid ""
 " documents the graphical path and what the\n"
 "installer writes."
-msgstr " グラフィカルまたはテキストインストーラーで。\n"
+msgstr " では、グラフィカルな手順とインストーラーが書き込む内容を説明しています。"
 
-#, fuzzy
 msgid " does the same thing from "
-msgstr " は同じことをします："
+msgstr " も同じことができます。 "
 
 msgid " does the same:"
 msgstr " は同じことをします："
@@ -2032,19 +2003,18 @@ msgstr " エンコーダー、これはオプションの\n"
 msgid ""
 " ending, and it is your decision whether to\n"
 "look at it:"
-msgstr ""
+msgstr " という末尾を付けたファイルとして隣に書き込まれます。確認するかどうかはあなたの判断です："
 
 msgid " entry"
-msgstr ""
+msgstr " エントリ"
 
 msgid ""
 " entry and an AppStream component are installed, with a licence and a\n"
 "homepage that match the recipe."
-msgstr ""
+msgstr " エントリとAppStreamコンポーネントがインストールされ、ライセンスとホームページはレシピと一致しているか。"
 
-#, fuzzy
 msgid " entry beside it"
-msgstr " はネットワークの横に表示されます。"
+msgstr " も並んでいます"
 
 msgid ""
 " environment of all four projects. Compilation uses temporary keys. Back up "
@@ -2070,7 +2040,7 @@ msgstr ""
 "いる間、フライアウトは開いたままになります。"
 
 msgid " explains the rest of that screen."
-msgstr ""
+msgstr " では、その画面の他の部分を説明しています。"
 
 msgid ""
 " extracts\n"
@@ -2101,18 +2071,18 @@ msgid " feature verifies native renderer takeover; and\n"
 msgstr " 機能でネイティブレンダラーの引き継ぎを検証します。また、\n"
 
 msgid " file and read what it says"
-msgstr ""
+msgstr " ファイルの内容を確認します"
 
 msgid ""
 " file to a USB stick, which is\n"
 "how you make installation media."
-msgstr ""
+msgstr " ファイルをUSBメモリに書き込み、インストールメディアを作成します。"
 
 msgid " file:"
 msgstr " ファイル："
 
 msgid " file. Leaving them alone is safe: the system keeps using your copy."
-msgstr ""
+msgstr " ファイルを削除してください。そのままにしても安全です。システムはあなたのコピーを使い続けます。"
 
 msgid ""
 " files and matching GSettings schema defaults.\n"
@@ -2138,7 +2108,7 @@ msgstr ""
 "ウェアには "
 
 msgid " files: choosing "
-msgstr ""
+msgstr " ファイルも開けます。どちらかを選んで "
 
 msgid ""
 " filters. Use Up and Down to\n"
@@ -2167,7 +2137,7 @@ msgid ""
 "gallery. Opening the application's own homepage from its page usually "
 "answers the\n"
 "question."
-msgstr ""
+msgstr " FlatParkはFlathubのような完全なメタデータではなく、掲載アプリケーションを短い一覧で公開しています。そのためStoreにはアプリケーション名と提供元は表示されますが、画像一覧はありません。通常は、そのページからアプリケーションの公式ホームページを開けば疑問を解決できます。"
 
 msgid " flavour"
 msgstr " フレーバー"
@@ -2181,9 +2151,8 @@ msgid ""
 msgstr ""
 " フレーバー（最新の 7.4 リリース、リリース候補を含む、RV2 パッチセット付き）"
 
-#, fuzzy
 msgid " flavour adds a "
-msgstr " フレーバー"
+msgstr " フレーバーには "
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
@@ -2216,29 +2185,28 @@ msgid ""
 "That is what Files offers when you right-click an empty folder and choose a "
 "new\n"
 "document, so the first thing you create is already a file you can open."
-msgstr ""
+msgstr " フォルダーには、テキスト、Markdown、ウェブページ、CSVテーブル、JSON、シェルスクリプト、3種類のOpenDocument形式の空の文書が、選択した言語で用意されています。Filesで空のフォルダーを右クリックして新しい文書を選ぶと、これらが表示されます。最初に作成した文書も、すぐに開けるファイルになります。"
 
 msgid ""
 " folder, which\n"
 "already holds a few sample tracks so the player has something to show. The\n"
 "samples are yours to delete."
-msgstr ""
+msgstr " フォルダーです。ここにはプレーヤーですぐ再生できるよう、サンプル曲がいくつか入っています。サンプルは削除できます。"
 
 msgid ""
 " folders, and Files offers them in its sidebar from the\n"
 "first login. Three of them already hold something: a picture in "
-msgstr ""
+msgstr " フォルダーが作成され、初回ログイン時からFilesのサイドバーに表示されます。そのうち3つには、あらかじめファイルが入っています。Picturesには画像が、 "
 
 msgid ""
 " for\n"
 "live CPU, memory, or process activity, and\n"
 msgstr " は、ライブの CPU、メモリ、またはプロセスのアクティビティに使用し、\n"
 
-#, fuzzy
 msgid ""
 " for\n"
 "the file manager, "
-msgstr "ファイルマネージャー"
+msgstr " ファイルマネージャー用の "
 
 msgid ""
 " for\n"
@@ -2296,7 +2264,7 @@ msgid " for images and archives"
 msgstr " イメージとアーカイブ用"
 
 msgid " for machine policy,\n"
-msgstr ""
+msgstr " がマシンポリシー用、\n"
 
 msgid ""
 " for measured\n"
@@ -2340,13 +2308,10 @@ msgstr ""
 msgid " for screenshots and "
 msgstr " は、スクリーンショットに使用し、 "
 
-#, fuzzy
 msgid ""
 " for sign-in and locking, starting the UFLinux desktop\n"
 "directly with no session selector;"
-msgstr ""
-"ReGreet を greeter として使用し、adw-gtk3 ダークテーマを適用して、セッション"
-"セレクターなしで UFLinux デスクトップを直接起動します;"
+msgstr " を参照）。セッションセレクターなしでUFLinuxデスクトップを直接起動;"
 
 msgid ""
 " for SMB, NFS, SFTP, WebDAV\n"
@@ -2375,18 +2340,16 @@ msgid ""
 "distribution itself. See "
 msgstr " ディストリビューション自体について。参照 "
 
-#, fuzzy
 msgid ""
 " for the animation\n"
 "itself."
-msgstr " ディストリビューション自体について。参照 "
+msgstr " を参照してください。"
 
 msgid " for the architecture — "
 msgstr " アーキテクチャについて — "
 
-#, fuzzy
 msgid " for the compositor defaults and\n"
-msgstr " は、接続の詳細に使用し、\n"
+msgstr " がコンポジターの既定値用、\n"
 
 msgid " for the configured coverage."
 msgstr " 設定されたカバレッジに使用します。"
@@ -2415,14 +2378,14 @@ msgid ""
 "rewrites the\n"
 "version and the checksums it owns, and leaves everything else alone. Run one "
 "with\n"
-msgstr ""
+msgstr " 、Store用のなどです。各スクリプトは上流が公開するものと正式リリースの見分け方を把握し、自分が管理するバージョンとチェックサムだけを更新して、他はそのままにします。変更せずに確認するには、このコマンドを\n"
 
 msgid ""
 " for the theme. Copy a file to your own\n"
 "configuration rather than editing the packaged one, or the next update will "
 "leave\n"
 "it behind as an "
-msgstr ""
+msgstr " がテーマ用です。パッケージ版のファイルを編集するのではなく、自分の設定にコピーしてください。さもないと次回の更新で、元のファイルが "
 
 msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
@@ -2448,9 +2411,8 @@ msgstr ""
 "場合、関連するテストが再度合格する必要があります。リリースを実現するために、"
 "失敗したターゲットをオプションとしてマークすることはしません。"
 
-#, fuzzy
 msgid " for what an update does."
-msgstr " は、バックエンドとハードウェアの詳細に使用します。"
+msgstr " 更新によって何が行われるかについては、"
 
 msgid " for x86_64 legacy BIOS or\n"
 msgstr " x86_64 レガシー BIOS の場合、\n"
@@ -2469,7 +2431,7 @@ msgstr " インタラクティブなライブコンソールから使用しま�
 msgid ""
 " from Flathub or FlatPark install alongside\n"
 "packaged software. A downloaded "
-msgstr ""
+msgstr " はFlathubやFlatParkから、パッケージ版と並べてインストールできます。ダウンロードした "
 
 msgid ""
 " from Start. The overview lists the processor,\n"
@@ -2499,7 +2461,7 @@ msgid ""
 "partitions, its size and what is stored in them. The menu over a drive and "
 "the\n"
 "menu over a partition between them offer:"
-msgstr ""
+msgstr " スタートメニューからDisksを開きます。左側でドライブを選ぶと、パーティション、サイズ、保存内容が表示されます。ドライブのメニューとパーティションのメニューには、次の機能があります："
 
 msgid " from the taskbar or press "
 msgstr " タスクバーから、または "
@@ -2546,10 +2508,10 @@ msgid ""
 " gives the key fingerprint, the\n"
 "layout of the repository and the host the installation images are served "
 "from."
-msgstr ""
+msgstr " には、鍵のフィンガープリント、リポジトリの構成、インストールイメージの配信元ホストが記載されています。"
 
 msgid " goes to the end. Boot "
-msgstr ""
+msgstr " で最後に移動します。 "
 
 msgid ""
 " GPT disk images for specific\n"
@@ -2568,7 +2530,7 @@ msgstr ""
 msgid ""
 " group during installation, which\n"
 "is what makes you an administrator."
-msgstr ""
+msgstr " グループに追加されており、これが管理者である理由です。"
 
 msgid " GRUB is installed as "
 msgstr " GRUB のインストール先は "
@@ -2581,19 +2543,18 @@ msgid ""
 "SMART health, and writing or mounting a saved image of a whole drive. It "
 "talks to\n"
 "the same "
-msgstr ""
+msgstr " は、ファイル以外のものをすべて扱います。パーティション、フォーマット、スワップ、SMARTの状態、ドライブ全体のイメージの書き込みやマウントができます。Filesが自動マウントに使うものと同じ "
 
 msgid " hands the screen to the\n"
 msgstr " が画面を\n"
 
-#, fuzzy
 msgid " has an "
-msgstr " はキャンセルし、 "
+msgstr " という "
 
 msgid ""
 " has not been migrated, and the migration removes\n"
 "them."
-msgstr ""
+msgstr " をまだ保持するシステムは移行されておらず、移行時にそれらが削除されます。"
 
 msgid ""
 " has Output and Input tabs. Select a device name to change the default.\n"
@@ -2612,9 +2573,8 @@ msgid ""
 msgstr ""
 " には、公開を制御する個別のインストールテストと再起動テストがあります。"
 
-#, fuzzy
 msgid " helper beside it"
-msgstr " はネットワークの横に表示されます。"
+msgstr " も利用できます"
 
 msgid ""
 " holds the APKBUILD and the\n"
@@ -2645,20 +2605,20 @@ msgid " identifying device, method and observation. Then run:"
 msgstr " デバイス、メソッド、観測値を識別します。次に実行します："
 
 msgid " If the machine hangs during boot, set\n"
-msgstr ""
+msgstr " 起動中にマシンが固まる場合は、\n"
 
 msgid " If the trouble began with an update,\n"
-msgstr ""
+msgstr " 問題が更新で始まった場合は、\n"
 
 msgid ""
 " if the upstream name is not what a person would\n"
 "call it."
-msgstr ""
+msgstr " に適切な名前があるか。"
 
 msgid ""
 " if you want to set something the\n"
 "panels do not offer: the session adds its own layers "
-msgstr ""
+msgstr " を編集すると、パネルにない項目を設定できます。セッションは自分用のレイヤーを次の位置に追加します： "
 
 msgid " image"
 msgstr " イメージ"
@@ -2748,7 +2708,7 @@ msgstr " に\n"
 msgid ""
 " in\n"
 "its menu often finds the thing on the first try. Beyond that, "
-msgstr ""
+msgstr " をメニューから使うと、たいてい最初で見つかります。それ以外では、 "
 
 msgid ""
 " in\n"
@@ -2761,12 +2721,12 @@ msgstr " 内の "
 msgid ""
 " in a terminal gives the same numbers for the whole machine. To make room,\n"
 "start with "
-msgstr ""
+msgstr " ターミナルではマシン全体の同じ数値を確認できます。空き容量を増やすには、まず "
 
 msgid ""
 " in its menu before\n"
 "you unplug it. Mounting your own removable media needs no password."
-msgstr ""
+msgstr " を使ってください。自分のリムーバブルメディアをマウントするのにパスワードは必要ありません。"
 
 msgid ""
 " in one LVM thin pool.\n"
@@ -2823,9 +2783,8 @@ msgstr " 設定 → 電源： "
 msgid " in Settings and run "
 msgstr " 設定で、 "
 
-#, fuzzy
 msgid " in that application.\n"
-msgstr " (アプリケーションは\n"
+msgstr " をそのアプリケーションで押します。\n"
 
 msgid ""
 " in that file when\n"
@@ -2888,7 +2847,7 @@ msgid " in the MBR, "
 msgstr " は MBR にあり、 "
 
 msgid " in the menu and search again."
-msgstr ""
+msgstr " をメニューで有効にして、もう一度検索してください。"
 
 msgid ""
 " in the Nura\n"
@@ -2955,7 +2914,7 @@ msgstr ""
 "作を検証します。"
 
 msgid " inside "
-msgstr ""
+msgstr " で始まり、 "
 
 msgid " installed, turn on "
 msgstr " です。インストール済みの場合は、次の設定を有効にします。 "
@@ -2963,20 +2922,20 @@ msgstr " です。インストール済みの場合は、次の設定を有効�
 msgid ""
 " installs into your own folder with no authentication at all, and hides\n"
 "those applications from other accounts. See\n"
-msgstr ""
+msgstr " は自分のフォルダーにインストールされ、認証は一切不要で、他のアカウントからは見えません。詳しくは\n"
 
 msgid " installs three configuration drop-ins."
 msgstr " 3 つの設定ドロップインをインストールします。"
 
 msgid " instead to watch the same messages during startup."
-msgstr ""
+msgstr " で起動すると、起動中に同じメッセージを観察できます。"
 
 msgid ""
 " instead: a self-contained bundle that carries its own\n"
 "libraries, so the same file runs on any Linux desktop. Two Flatpak "
 "catalogues are\n"
 "configured before you log in for the first time, and "
-msgstr ""
+msgstr " として公開されています。Flatpakは独自のライブラリを含む自己完結型のバンドルなので、同じファイルをどのLinuxデスクトップでも実行できます。初回ログイン前に2つのFlatpakカタログが設定され、 "
 
 msgid " into "
 msgstr " に "
@@ -3030,7 +2989,7 @@ msgstr ""
 msgid ""
 " is also where you\n"
 "turn the CPU vulnerability workarounds back on; see\n"
-msgstr ""
+msgstr " でもCPU脆弱性対策を再度有効にできます。詳しくは\n"
 
 msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
@@ -3051,7 +3010,7 @@ msgstr ""
 "テップ、リポジトリはいずれも他の場所でこれをスキップします。"
 
 msgid " is cheap."
-msgstr ""
+msgstr " は低コストです。"
 
 msgid ""
 " is configured before you first start\n"
@@ -3062,13 +3021,10 @@ msgid ""
 "on the home page, no account or sync asked for at startup, and no third-"
 "party\n"
 "DNS override — the browser uses the network the machine uses."
-msgstr ""
+msgstr " は初回の起動前に設定が済んでいます。HTTPS-Onlyモード、暗号資産マイニングとフィンガープリント採取をブロックするトラッキング保護、uBlock Originのインストール、テレメトリと調査の無効、ホームページにスポンサー付きコンテンツなし、起動時のアカウントや同期の要求なし、サードパーティDNSの上書きなしです。ブラウザーはマシンが使うネットワークを使います。"
 
-#, fuzzy
 msgid " is described in "
-msgstr ""
-" は\n"
-"で設定されています\n"
+msgstr " について詳しくは "
 
 msgid " is dropped."
 msgstr " は削除されます。"
@@ -3090,9 +3046,8 @@ msgstr ""
 " はビルド時のみ必要です。スピナーは 24 フレームで 15 度のステップでアニメー"
 "ションされ、 によって "
 
-#, fuzzy
 msgid " is not used here — "
-msgstr " 他では — "
+msgstr " はここでは使いません。 "
 
 msgid ""
 " is on by\n"
@@ -3128,7 +3083,7 @@ msgid ""
 " is the installer without the window — the same engine the\n"
 "graphical installer drives, and the one to use for a machine you will not "
 "sit at."
-msgstr ""
+msgstr " はウィンドウのないインストーラーです。グラフィカルインストーラーが動かすのと同じエンジンで、前に座っていないマシンに使うのはこれです。"
 
 msgid ""
 " is the normal way in:\n"
@@ -3138,21 +3093,17 @@ msgstr ""
 "サービスをオンとオフにし、行われるすべての変更が\n"
 "を通じて行われます\n"
 
-#, fuzzy
 msgid ""
 " is the normal way in. It offers the signed UFLinux\n"
 "repository, Alpine's "
-msgstr ""
-"完全な安定版更新リポジトリのリスト — 署名済みの UFLinux リポジトリ、対応す"
-"る\n"
-"Alpine "
+msgstr " は通常のインストール方法です。署名済みのUFLinuxリポジトリ、Alpineの "
 
 msgid ""
 " is the normal way to install software on UFLinux, and most\n"
 "programs it offers come from the UFLinux package repository. Some "
 "applications are\n"
 "published as "
-msgstr ""
+msgstr " は、UFLinuxでソフトウェアをインストールする通常の方法です。提供されるプログラムの多くはUFLinuxパッケージリポジトリから入手できます。一部のアプリケーションは "
 
 msgid " is the online storefront for the same catalogue\n"
 msgstr ""
@@ -3169,10 +3120,10 @@ msgstr ""
 msgid ""
 " is the UFLinux way to reach a text\n"
 "session. See "
-msgstr ""
+msgstr " がテキストセッションを使うためのUFLinuxの方法です。アニメーション自体については "
 
 msgid " is the user-facing half of this."
-msgstr ""
+msgstr " は、このうちユーザー向けの内容を説明します。"
 
 msgid ""
 " is what bounds the RAM zram actually consumes: once it is reached, further "
@@ -3185,13 +3136,10 @@ msgstr ""
 msgid ""
 " is what skips\n"
 "them. See "
-msgstr ""
+msgstr " で省略できます。詳しくは "
 
-#, fuzzy
 msgid " is where that is recorded."
-msgstr ""
-"\n"
-"その他がどこに保存されているかを列挙します。"
+msgstr " にあります。"
 
 msgid ""
 " ISO, tested in QEMU with legacy BIOS and UEFI.\n"
@@ -3301,7 +3249,7 @@ msgstr ""
 msgid ""
 " lists which\n"
 "file holds which setting, so you can put back the parts you want."
-msgstr ""
+msgstr " には、どの設定がどのファイルにあるかの一覧があり、必要な部分だけ戻せます。"
 
 msgid " load the required modules first."
 msgstr " まず必要なモジュールを読み込みます。"
@@ -3314,7 +3262,7 @@ msgid ""
 "is not locked instead of locking you out, because that session ends when you "
 "log\n"
 "out of it."
-msgstr ""
+msgstr " は画面をロックします。リモートセッション内では、ロックする代わりに画面がロックされていないことを通知します。そのセッションはログアウトで終了するためです。"
 
 msgid " mail"
 msgstr " メール"
@@ -3322,7 +3270,7 @@ msgstr " メール"
 msgid ""
 " makes for you. Two things the driver needs are worth\n"
 "knowing when a machine has the package but no picture: "
-msgstr ""
+msgstr " がその選択を代行します。パッケージはあるのに画面が出ないマシンでは、ドライバーが必要とする次の2点を確認する価値があります。 "
 
 msgid ""
 " may control\n"
@@ -3338,12 +3286,12 @@ msgid " media player and "
 msgstr " メディアプレーヤーと "
 
 msgid " Messages go to "
-msgstr ""
+msgstr " メッセージは "
 
 msgid ""
 " mixes\n"
 "their applications into the same list as packaged ones."
-msgstr ""
+msgstr " はそれらのアプリケーションをパッケージ版と同じ一覧に表示します。"
 
 msgid ""
 " mkinitfs collects firmware by\n"
@@ -3395,7 +3343,7 @@ msgstr " モジュールです。設定には "
 msgid ""
 " Move your desktop\n"
 "configuration away and log in again; the session writes a fresh copy:"
-msgstr ""
+msgstr " デスクトップの設定を他所へ移動して再ログインしてください。セッションが新しいコピーを作成します："
 
 msgid " moves focus between panes."
 msgstr " でペイン間のフォーカスを移動します。"
@@ -3450,7 +3398,7 @@ msgid ""
 "for, and whether the store checks for updates in the background when you log "
 "in and\n"
 "come online. The rest of its behaviour is recorded in\n"
-msgstr ""
+msgstr " では2つの設定を選択できます。Flatpakアプリケーションを誰にインストールするか、ログイン時やオンラインになったときにストアがバックグラウンドで更新を確認するかどうかです。それ以外の動作は\n"
 
 msgid " on "
 msgstr " 上 "
@@ -3481,7 +3429,7 @@ msgstr " 4 つのターゲットすべてで"
 msgid ""
 " On an NVIDIA machine, start the entry\n"
 "labelled "
-msgstr ""
+msgstr " NVIDIAマシンでは、 "
 
 msgid ""
 " on every architecture and target, including the live image\n"
@@ -3502,14 +3450,13 @@ msgstr ""
 msgid " on it rather than trusting the shipped "
 msgstr " それを信頼するのではなく、同梱の "
 
-#, fuzzy
 msgid " on its own "
-msgstr " を開きます "
+msgstr " 単独では "
 
 msgid ""
 " on one of those decompresses while it writes, so a downloaded image does\n"
 "not have to be unpacked first."
-msgstr ""
+msgstr " すると、書き込みながら展開するため、ダウンロードしたイメージを先に解凍する必要はありません。"
 
 msgid ""
 " on release tags. Release builds use Cargo's default\n"
@@ -3592,7 +3539,7 @@ msgid ""
 "one boot. And the queue discipline on a rotating disk is BFQ with low "
 "latency and\n"
 "128 KiB read-ahead, which "
-msgstr ""
+msgstr " をカーネルコマンドラインに指定すると、1回の起動だけ上書きできます。回転ディスクのキュー規則はBFQで、低遅延と128 KiBの先読みを有効にしており、これは "
 
 msgid " on the live desktop or choose "
 msgstr " ライブデスクトップで、または を選択します "
@@ -3665,10 +3612,10 @@ msgstr ""
 msgid ""
 " opens an image file as a folder, so you can look inside\n"
 "it without writing anything."
-msgstr ""
+msgstr " はイメージファイルをフォルダーとして開き、何も書き込まずに中を確認できます。"
 
 msgid " opens an RDP listener, and it is "
-msgstr ""
+msgstr " はRDPリスナーを開きますが、既定では "
 
 msgid ""
 " opens first on live ISO\n"
@@ -3681,7 +3628,7 @@ msgstr ""
 "す。"
 
 msgid " opens in the Store for review."
-msgstr ""
+msgstr " はStoreで確認できます。"
 
 msgid " opens on "
 msgstr " を開きます "
@@ -3715,23 +3662,21 @@ msgid " opens the selection. "
 msgstr " 選択を開きます。 "
 
 msgid " opens the Settings window, and is useful from a launcher:"
-msgstr ""
+msgstr " はSettingsウィンドウを開きます。ランチャーから使うと便利です："
 
 msgid ""
 " opens the Start menu from a script, which is how a\n"
 "keybinding outside the compositor can reach it."
-msgstr ""
+msgstr " はスクリプトからスタートメニューを開きます。コンポジターの外にあるキー割り当てからメニューを開くにはこれを使います。"
 
-#, fuzzy
 msgid " opens them and "
-msgstr " を開きます "
+msgstr " で開き、 "
 
 msgid " opens when you first start a new "
 msgstr " は、新しい "
 
-#, fuzzy
 msgid " opens your "
-msgstr " を開きます "
+msgstr " が開くのは "
 
 msgid " opens your first session. Use your new password on later boots."
 msgstr ""
@@ -3784,13 +3729,10 @@ msgstr " または "
 msgid " or inspect published APKs in the "
 msgstr " または の公開 APK を検査します "
 
-#, fuzzy
 msgid ""
 " or log out\n"
 "to end the desktop. The next launch asks you to sign in again."
-msgstr ""
-" またはログアウトして\n"
-"デスクトップを終了します。次回起動時に ReGreet がアカウント選択を開きます。"
+msgstr " か、ログアウトしてデスクトップを終了します。次回起動時には再度サインインが求められます。"
 
 msgid " or NetworkManager"
 msgstr " または NetworkManager"
@@ -3916,14 +3858,11 @@ msgstr " パッケージがインストールされている場合。"
 msgid " package is what an installed system gets, and it pulls in:"
 msgstr " パッケージはインストール済みシステムに適用され、以下を引き込みます:"
 
-#, fuzzy
 msgid ""
 " package so that selecting the variant\n"
 "also pulls the scheme it extends. GTK and GSettings pick it up from the drop-"
 "ins below. Pila uses the "
-msgstr ""
-" パッケージにより、バリアントを選択すると、それが拡張するスキームも引き込まれ"
-"ます。GTK と GSettings は以下のドロップインから、ReGreet はその "
+msgstr " パッケージに依存するため、バリアントを選択すると、拡張元のスキームもインストールされます。GTKとGSettingsは、以下のドロップイン設定からこれを読み込みます。Pilaは "
 
 msgid ""
 " package uses optimization level 3, full LTO, PGO and LLVM BOLT on\n"
@@ -3943,14 +3882,13 @@ msgstr ""
 " パッケージのバージョンとディストリビューションのデフォルトバージョン。影響を"
 "受ける origin の "
 
-#, fuzzy
 msgid " package, "
-msgstr " パッケージ。 "
+msgstr " パッケージが加わります。 "
 
 msgid ""
 " package, and every index is signed\n"
 "with it. Older UFLinux keys are retired: a system that still carries\n"
-msgstr ""
+msgstr " パッケージによってインストールされ、すべてのインデックスはこの鍵で署名されます。古いUFLinuxの鍵は廃止されています。\n"
 
 msgid ""
 " package, and falls back to software OpenH264 and then RemoteFX. The web\n"
@@ -4032,14 +3970,13 @@ msgstr ""
 "ぞれショートカットが\n"
 "あります。設定自体も "
 
-#, fuzzy
 msgid " page, and\n"
-msgstr "、および\n"
+msgstr " ページに各ドライブの空き容量を表示し、\n"
 
 msgid ""
 " page, where each drive reports what it holds and how much of it is\n"
 "free. Click a drive to open it; use "
-msgstr ""
+msgstr " ページに表示され、それぞれのドライブの内容と空き容量が分かります。ドライブをクリックすると開きます。取り外す前に、メニューの "
 
 msgid " page."
 msgstr " ページ。"
@@ -4047,9 +3984,8 @@ msgstr " ページ。"
 msgid " panel to find more controls."
 msgstr " パネルでさらに多くのコントロールを探します。"
 
-#, fuzzy
 msgid " password rather than a separate one."
-msgstr " を独立したプロセスとして表示します。"
+msgstr " パスワードを求められることで、専用のパスワードは使いません。"
 
 msgid " password:"
 msgstr " パスワード:"
@@ -4080,19 +4016,12 @@ msgstr ""
 "チェックサムはリリースアセットのダイジェストから取得されるため、ビルドは何か"
 "をインストールする前に、ダウンロードした内容を知ることができます。"
 
-#, fuzzy
 msgid ""
 " pins minirootfs hashes, commit archive hashes for the vendored\n"
 "sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and\n"
 "Pila), feature choices, and the default source epoch. Downloaded files are\n"
 "re-checked on every reuse."
-msgstr ""
-" には、minirootfs のハッシュ、取り込んだソースの\n"
-"コミットアーカイブのハッシュ (aports、ConnMan、gnome-backgrounds、gpu-screen-"
-"recorder、\n"
-"Pila、ReGreet)、機能の選択、および既定のソースエポックを固定しています。ダウ"
-"ンロード済みの\n"
-"ファイルは再利用するたびに検証します。"
+msgstr " には、minirootfsのハッシュ、同梱ソース（aports、ConnMan、gnome-backgrounds、gpu-screen-recorder、Pila）のコミットアーカイブのハッシュ、機能の選択、既定のソースエポックが固定されています。ダウンロードしたファイルは、再利用のたびに再検証されます。"
 
 msgid ""
 " plays the\n"
@@ -4149,7 +4078,7 @@ msgstr " はプロセス外の "
 msgid ""
 " prefix. Those are the ones this page lists:\n"
 "they are the command-line face of things you can also do in\n"
-msgstr ""
+msgstr " という接頭辞が付くプログラム群があります。このページで扱うのはそれらで、\n"
 
 msgid " prepares a computer for someone else to set up on first boot."
 msgstr ""
@@ -4159,14 +4088,13 @@ msgstr ""
 msgid " printers and\n"
 msgstr " プリンターと\n"
 
-#, fuzzy
 msgid " Printing is off until you turn it on:\n"
-msgstr "。そのため、有効にするまでどのポートでもリッスンされません — 詳細は "
+msgstr " 印刷は、有効にするまでオフです。\n"
 
 msgid ""
 " prints the graphics path the compositor settled on. It\n"
 "is the first line to include in a graphics bug report."
-msgstr ""
+msgstr " は、コンポジターが選択したグラフィックス経路を表示します。グラフィックスの不具合を報告するとき、最初に含めるべき行です。"
 
 msgid " process"
 msgstr " プロセス"
@@ -4193,7 +4121,7 @@ msgid ""
 "that every\n"
 "application the release is supposed to ship is actually present for every\n"
 "architecture, so a release either has an application or does not exist.\n"
-msgstr ""
+msgstr " プロジェクトに公開されます。システムパッケージの隣にあり、同じ署名鍵を使います。公開時には、リリースで提供する予定のすべてのアプリケーションが、すべてのアーキテクチャに実際に存在するか確認します。リリースにはアプリケーションが揃っているか、存在しないかのどちらかです。\n"
 
 msgid " prompts"
 msgstr " プロンプト"
@@ -4232,7 +4160,7 @@ msgid ""
 "you are using: a wrong layout turns a right key into a wrong one. "
 "Enterprise\n"
 "networks need the identity and method the network expects, in\n"
-msgstr ""
+msgstr " キーボード配列が使用中だと考えるものに合わせて、キーをもう一度入力してください。配列が違えば、正しいキーでも間違ったキーになります。企業ネットワークでは、ネットワーク側が期待するIDと方式を次の場所で指定します。\n"
 
 msgid ""
 " reads its request from standard\n"
@@ -4242,7 +4170,7 @@ msgstr " 標準入力からリクエストを読み取ります。 "
 msgid ""
 " recipe plus any downstream patches.\n"
 "A recipe names:"
-msgstr ""
+msgstr " レシピと、下流のパッチが含まれます。レシピでは次を指定します："
 
 msgid ""
 " records\n"
@@ -4264,11 +4192,8 @@ msgstr ""
 " ログイン時にそのビューを更新するため、後から接続されたスキャナーも再起動なし"
 "で表示されます。"
 
-#, fuzzy
 msgid " reinstalls the files of one package."
-msgstr ""
-"。インストール済みファイルとパッケージキャッシュのスペースを確保してくださ"
-"い。"
+msgstr " は1つのパッケージのファイルを再インストールします。"
 
 msgid " release references"
 msgstr " リリース参照"
@@ -4303,7 +4228,7 @@ msgstr ""
 msgid ""
 " Rename your desktop configuration and log in\n"
 "again; the session writes a fresh copy:"
-msgstr ""
+msgstr " デスクトップの設定の名前を変更して再度ログインします。セッションが新しいコピーを作成します："
 
 msgid ""
 " renders the\n"
@@ -4330,13 +4255,13 @@ msgstr ""
 msgid ""
 " report. If the problem is in\n"
 "a log, the lines around the failure from "
-msgstr ""
+msgstr " レポートです。問題がログにある場合は、 "
 
 msgid ""
 " reports that it cannot\n"
 "read an index is a system that has not been given the current package tools. "
 "The\n"
-msgstr ""
+msgstr " がインデックスを読めないと報告するシステムは、現行のパッケージツールが導入されていません。\n"
 
 msgid " repositories (see "
 msgstr " 資料保管所（参照： "
@@ -4349,7 +4274,7 @@ msgstr ""
 "す。"
 
 msgid " repository, one directory per package under\n"
-msgstr ""
+msgstr " リポジトリの\n"
 
 msgid " requests and "
 msgstr " リクエストと "
@@ -4377,9 +4302,8 @@ msgstr ""
 " ルールは、利用可能な場合に低レイテンシーの BFQ を選択し、回転ディスクでは "
 "128 KiB のリードエヘッドを使用します。SSD は既定のスケジューラを維持します。"
 
-#, fuzzy
 msgid " run the benchmarks first; "
-msgstr "最初にリポジトリのチェックを実行します："
+msgstr " ベンチマークが先に実行されますが、 "
 
 msgid ""
 " runlevel after\n"
@@ -4408,31 +4332,30 @@ msgstr " は "
 msgid " runs on version tags and on manual runs with both "
 msgstr " バージョンタグおよび両方の "
 
-#, fuzzy
 msgid " runs the first form with the chooser; "
-msgstr " ライブデスクトップで、または を選択します "
+msgstr " は選択画面付きの最初の形式を実行し、 "
 
 msgid ""
 " say what the\n"
 "network stack can see. See "
-msgstr ""
+msgstr " でネットワークスタックの認識状況を確認できます。詳しくは "
 
 msgid ""
 " says the repository publishes the current index format. Alpine's own\n"
 "repositories are listed next to it, under their own trust root, so a package "
 "from\n"
 "Alpine is verified by Alpine's key and a package from UFLinux by UFLinux's:"
-msgstr ""
+msgstr " は、そのリポジトリが現行のインデックス形式を公開していることを示します。Alpine自身のリポジトリも、それぞれの信頼ルートの下に並びます。Alpine由来のパッケージはAlpineの鍵で、UFLinux由来のパッケージはUFLinuxの鍵で検証されます："
 
 msgid ""
 " says whether the backend is\n"
 "installed and what it can do."
-msgstr ""
+msgstr " では、バックエンドがインストール済みか、何ができるかを確認できます。"
 
 msgid ""
 " says which\n"
 "file holds what."
-msgstr ""
+msgstr " には、どのファイルに何が入るかが書かれています。"
 
 msgid " scanners."
 msgstr " スキャナ。"
@@ -4443,7 +4366,7 @@ msgstr " 30 秒間スキャンします。 "
 msgid ""
 " Screen capture needs the recorder\n"
 "package for video. "
-msgstr ""
+msgstr " スクリーンキャプチャで動画を扱うには、recorderパッケージが必要です。 "
 
 msgid " secret. Configure\n"
 msgstr " 秘密。設定\n"
@@ -4507,7 +4430,7 @@ msgstr " ポート "
 msgid ""
 " service that Files uses for automounting, so a drive you\n"
 "format there shows up straight away. See\n"
-msgstr ""
+msgstr " サービスを利用するため、ここでフォーマットしたドライブはすぐに表示されます。詳しくは\n"
 
 msgid ""
 " session — its own compositor, session bus and autostart —\n"
@@ -4585,29 +4508,26 @@ msgstr ""
 "メーターアイコンでパフォーマンスを選択します。"
 
 msgid " shows free space on every drive in its "
-msgstr ""
+msgstr " は "
 
-#, fuzzy
 msgid " shows the setting, and\n"
-msgstr " 選択を開きます。 "
+msgstr " で設定を表示でき、\n"
 
-#, fuzzy
 msgid " shows what is installed."
-msgstr " パッケージがインストールされている場合。"
+msgstr " にはインストール済みのものが表示されます。"
 
-#, fuzzy
 msgid " shows what the session can see."
-msgstr " — セッションの構成要素です。"
+msgstr " には、セッションが認識できる機器が表示されます。"
 
 msgid ""
 " shows which accounts are administrators and which are\n"
 "standard. A standard account can do everything except change the system."
-msgstr ""
+msgstr " では、どのアカウントが管理者でどれが標準かを確認できます。標準アカウントでは、システムの変更以外はすべて可能です。"
 
 msgid ""
 " shows which time server the machine\n"
 "uses."
-msgstr ""
+msgstr " には、マシンが使うタイムサーバーが表示されます。"
 
 msgid ""
 " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\n"
@@ -4631,7 +4551,7 @@ msgstr ""
 "まず、 "
 
 msgid " skips the startup animation on one boot, and\n"
-msgstr ""
+msgstr " は1回の起動だけ起動アニメーションを省略し、\n"
 
 msgid ""
 " slider steps from 50%\n"
@@ -4654,7 +4574,7 @@ msgid ""
 "turns the radio off in the firmware; the panel says so, and no software "
 "setting\n"
 "overrides it. Otherwise "
-msgstr ""
+msgstr " マシンによっては、ハードウェアスイッチやファンクションキーがファームウェアレベルで無線をオフにします。その場合はパネルに表示され、ソフトウェアの設定では上書きできません。そうでなければ "
 
 msgid " stack for printing and scanning"
 msgstr " の組み合わせ"
@@ -4662,11 +4582,10 @@ msgstr " の組み合わせ"
 msgid " starts\n"
 msgstr " が開始されます\n"
 
-#, fuzzy
 msgid ""
 " starts a\n"
 "recording. See "
-msgstr "すぐに録画を開始する"
+msgstr " は録画を開始します。詳しくは "
 
 msgid ""
 " starts a screen recording directly when Screen is the mode selected here.\n"
@@ -4687,7 +4606,7 @@ msgstr ""
 "地域別フォーマットを選び、キーボードをテストして、タイムゾーンを指定します。"
 
 msgid " starts the service and then shows what it found. See\n"
-msgstr ""
+msgstr " がサービスを起動し、見つかったものを表示します。詳しくは\n"
 
 msgid " step uses the same controls as "
 msgstr " の手順で使う操作項目は次の画面と同じです。 "
@@ -4709,7 +4628,7 @@ msgstr ""
 msgid ""
 " stores a partition as an encrypted device\n"
 "and "
-msgstr ""
+msgstr " はパーティションを暗号化デバイスとして保存し、 "
 
 msgid " subpackages "
 msgstr " サブパッケージ "
@@ -4740,7 +4659,7 @@ msgid ""
 "installer puts the driver in place first, so those applications see the "
 "graphics\n"
 "driver they were meant to run against."
-msgstr ""
+msgstr " スイートはFlatpakスイートで、FlathubからSteamとDiscordをインストールします。NVIDIAカードを搭載したマシンでは、インストーラーが先にドライバーを設定するため、これらのアプリケーションは想定されたグラフィックスドライバーを利用できます。"
 
 msgid " supports both BIOS and UEFI."
 msgstr " BIOSとUEFIの両方をサポートしています。"
@@ -4787,9 +4706,8 @@ msgstr " スイッチは同時に 4 つのことを行います： を開始し�
 msgid " tab manages "
 msgstr " タブで管理します "
 
-#, fuzzy
 msgid " tab, choose "
-msgstr "、「」を選択します "
+msgstr " タブで "
 
 msgid ""
 " take\n"
@@ -4804,15 +4722,15 @@ msgid " take precedence."
 msgstr " 優先されます。"
 
 msgid " takes "
-msgstr ""
+msgstr " は "
 
 msgid " takes the shot without the flash or the sound. "
-msgstr ""
+msgstr " は、フラッシュも音もなしで撮影します。 "
 
 msgid ""
 " talks to the running session. It changes the same settings\n"
 "the panels do, and it prints what it did."
-msgstr ""
+msgstr " は実行中のセッションと通信します。パネルと同じ設定を変更し、変更内容を表示します。"
 
 msgid ""
 " tap is a\n"
@@ -4864,7 +4782,7 @@ msgid ""
 " That happens when a packaged\n"
 "copy and a Flatpak copy are both installed. They are separate programs with\n"
 "separate settings. Remove the one you do not use in "
-msgstr ""
+msgstr " パッケージ版とFlatpak版の両方がインストールされている場合に起こります。これらは設定も別々の、独立したプログラムです。使わない方を "
 
 msgid ""
 " that signs\n"
@@ -4881,7 +4799,7 @@ msgstr " Adreno ドライバーも組み込まれているため、 "
 msgid ""
 " The choice is yours and it is\n"
 "remembered for that application:"
-msgstr ""
+msgstr " の下にそれぞれ表示します。どれを使うかは自分で選べ、その選択はアプリケーションごとに記憶されます。"
 
 msgid ""
 " the HDMI output stayed black — which is what prompted giving the\n"
@@ -4910,7 +4828,7 @@ msgstr ""
 msgid ""
 " the newest release, or to ship a\n"
 "fix without waiting for the daily run."
-msgstr ""
+msgstr " のリリースに固定する場合や、日次実行を待たずに修正を出す場合です。"
 
 msgid ""
 " The page says\n"
@@ -4963,7 +4881,7 @@ msgid " theme, which ships as its own\n"
 msgstr " テーマは、独自の\n"
 
 msgid " then tells you in one line whether the new index verifies.\n"
-msgstr ""
+msgstr " に入れてください。実行すると、新しいインデックスが検証できるかどうかが1行で表示されます。\n"
 
 msgid " therefore sets\n"
 msgstr " したがって、以下を設定します\n"
@@ -4971,7 +4889,7 @@ msgstr " したがって、以下を設定します\n"
 msgid ""
 " They cost performance on\n"
 "machines whose threat model does not need them, and the choice is yours:\n"
-msgstr ""
+msgstr " 脅威モデル上それらを必要としないマシンでは性能を消費するため、有効にするかどうかはあなたの判断です。\n"
 
 msgid " thresholds rather than percentages — "
 msgstr " パーセンテージではなく閾値です — "
@@ -5003,7 +4921,7 @@ msgid ""
 "require a username and password at local and Moonlight sign-in. Unlocking a "
 "desktop\n"
 "still shows the current user."
-msgstr ""
+msgstr " を有効にすると、ローカルおよびMoonlightでのサインイン時にユーザー名とパスワードが必要になります。デスクトップのロック解除時には、引き続き現在のユーザーが表示されます。"
 
 msgid ""
 " to\n"
@@ -5045,7 +4963,7 @@ msgstr " で進み、 "
 msgid ""
 " to be passed as a module option, and the GPU firmware comes from the\n"
 "ordinary firmware package rather than from the driver."
-msgstr ""
+msgstr " をモジュールオプションとして渡す必要があり、GPUファームウェアはドライバーではなく通常のファームウェアパッケージから提供されます。"
 
 msgid ""
 " to bookmark it. To keep individual files handy,\n"
@@ -5127,7 +5045,7 @@ msgid ""
 "name, change their role or remove their account. Settings asks for "
 "administrator\n"
 "approval when you save protected changes."
-msgstr ""
+msgstr " を選ぶと、標準アカウントまたは管理者アカウントを作成できます。別のユーザーを選ぶと、そのユーザーのパスワードのリセット、表示名や役割の変更、アカウントの削除ができます。保護された変更を保存するときは、Settingsで管理者の承認が求められます。"
 
 msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
@@ -5145,7 +5063,7 @@ msgstr " を編集または選択します。"
 msgid ""
 " to edit your full name or review your account type.\n"
 "Choose "
-msgstr ""
+msgstr " を選ぶと、フルネームの編集やアカウントの種類を確認できます。 "
 
 msgid " to enter a path or URI and "
 msgstr " パスまたは URI を入力するには "
@@ -5208,7 +5126,7 @@ msgstr ""
 "とそのサポート状況がリストされます。"
 
 msgid " to jump to it."
-msgstr ""
+msgstr " を押します。"
 
 msgid ""
 " to keep the desktop available for five minutes. The same\n"
@@ -5307,7 +5225,7 @@ msgid ""
 "PNG, JPEG or WebP picture. When you save with administrator approval, "
 "Settings\n"
 "stores a public copy for local and Moonlight sign-in. Choose "
-msgstr ""
+msgstr " で壁紙をプレビューするか、ローカルのPNG、JPEG、WebP画像を選択します。管理者の承認を得て保存すると、SettingsはローカルおよびMoonlightのサインイン用に公開コピーを保存します。 "
 
 msgid ""
 " to preview Dark and Light with your wallpaper or a solid colour.\n"
@@ -5378,7 +5296,7 @@ msgstr ""
 msgid ""
 " to root does not\n"
 "work and a forgotten password cannot lock you out of administration. Instead:"
-msgstr ""
+msgstr " への切り替えは機能せず、パスワードを忘れても管理ができなくなることはありません。代わりに次のようにします。"
 
 msgid ""
 " to search\n"
@@ -5407,10 +5325,10 @@ msgid ""
 "the installed size, the build date, licence and maintainer, its "
 "dependencies, what it\n"
 "provides, and every version indexed so far."
-msgstr ""
+msgstr " にチェックを入れると、リリースでは提供されなくなったバージョンも見られます。引用符で囲んだフレーズはその文言どおりに検索され、パッケージ名は完全一致で検索されます。フィルターと検索条件はすべてURLに保持されるため、カタログのページはブックマークしたり他の人に貼ったりすれば同じ一覧が表示されます。パッケージのページには、ダウンロードサイズとインストール後のサイズ、ビルド日、ライセンス、メンテナー、依存関係、提供するもの、これまでに登録されたすべてのバージョンが分かります。"
 
 msgid " to see what it would change without changing it:"
-msgstr ""
+msgstr " で実行すると、何が変わるかが分かります："
 
 msgid ""
 " to see where\n"
@@ -5465,9 +5383,8 @@ msgstr " デスクトップセッションを "
 msgid " to take a screenshot or start a recording."
 msgstr " スクリーンショットの撮影や録画を開始するには「」を使用します。"
 
-#, fuzzy
 msgid " to the features list in\n"
-msgstr " を見つけて、結果を で確認します。\n"
+msgstr " を機能一覧に追加して\n"
 
 msgid ""
 " to the path above before upgrading the kernel, or the\n"
@@ -5502,7 +5419,7 @@ msgid ""
 " to use a\n"
 "different account. The network button shows wired status and lets you scan,\n"
 "join or disconnect Wi-Fi. Moonlight has no network or power controls."
-msgstr ""
+msgstr " を選択してください。ネットワークボタンには有線接続の状態が表示され、Wi-Fiの検索、接続、切断ができます。Moonlightにはネットワークや電源の操作機能はありません。"
 
 msgid ""
 " to view the system's repositories and Flatpak\n"
@@ -5517,10 +5434,10 @@ msgid " turns the stack on."
 msgstr " スタックをオンにします。"
 
 msgid " turns them on for the next boot. See\n"
-msgstr ""
+msgstr " で次回起動時から有効にできます。詳しくは\n"
 
 msgid " twin."
-msgstr ""
+msgstr " のコピーがある。"
 
 msgid " UFLinux boots with them "
 msgstr " UFLinux はこれらを使用して起動します "
@@ -5532,7 +5449,7 @@ msgid ""
 " until you turn it on\n"
 "in Settings. Clients pair with a PIN you read out to them.\n"
 "See "
-msgstr ""
+msgstr " です。Settingsで有効にするまで待ち受けません。クライアントは、あなたが読み上げるPINを使ってペアリングします。詳しくは "
 
 msgid ""
 " until you type that\n"
@@ -5540,10 +5457,10 @@ msgid ""
 "contents\n"
 "without the passphrase, which is what makes a lost stick survivable. Keep a\n"
 "copy of the data elsewhere: a forgotten passphrase has no recovery path."
-msgstr ""
+msgstr " として表示され、パスフレーズを入力するまで開けません。アンマウントまたは再起動すると再びロックされます。パスフレーズなしでは内容を読み取れないため、メモリーを紛失しても大事には至りません。データのコピーを別の場所にも保存してください。パスフレーズを忘れた場合、復旧する方法はありません。"
 
 msgid " URIs:"
-msgstr ""
+msgstr " URIに応答します："
 
 msgid " use "
 msgstr " を使用します "
@@ -5554,7 +5471,7 @@ msgstr " ユーザー、そしてライブセッションはありません。"
 msgid ""
 " uses that driver and\n"
 "the entries inside "
-msgstr ""
+msgstr " はそのドライバーを使い、 "
 
 msgid ""
 " using\n"
@@ -5587,7 +5504,7 @@ msgstr ""
 "「」\n"
 
 msgid " wants\n"
-msgstr ""
+msgstr " は\n"
 
 msgid ""
 " was selected for\n"
@@ -5653,7 +5570,7 @@ msgstr ""
 "とインストール済みの "
 
 msgid " will stay missing until it is switched on."
-msgstr ""
+msgstr " でオフにしているソースは、オンにするまで表示されません。"
 
 msgid ""
 " WireGuard tunnels. Import a client configuration\n"
@@ -5806,9 +5723,8 @@ msgstr ""
 "ンから戻り、最後にメニューを閉じます。 外部をクリックするとすぐに閉じます。 "
 "閉じると検索、選択、確認はリセットされますが、カタログは破壊されません。"
 
-#, fuzzy
 msgid " writes an "
-msgstr " プリンターと\n"
+msgstr " は "
 
 msgid " you are signed in automatically as "
 msgstr " では自動的に "
@@ -5816,7 +5732,7 @@ msgstr " では自動的に "
 msgid ""
 " your file, so your\n"
 "wording always wins."
-msgstr ""
+msgstr " 自分のファイルより下になるため、あなたの記述が常に優先されます。"
 
 msgid ""
 "-compressed rather than Zstandard, because that is what this\n"
@@ -5841,14 +5757,14 @@ msgstr ""
 msgid ""
 ",\n"
 "because the package manager runs from memory during the upgrade."
-msgstr ""
+msgstr "です。アップグレード中にパッケージマネージャーはメモリーから実行されるためです。"
 
 msgid ""
 ",\n"
 "holding the open GPU kernel modules. Installing the kernel package does not "
 "pull it:\n"
 "the driver version is a separate decision, and it is the one\n"
-msgstr ""
+msgstr "これはオープンGPUカーネルモジュールを含みます。カーネルパッケージをインストールしても自動的に付いてはきません。ドライバーのバージョンは別の判断で、\n"
 
 msgid ""
 ",\n"
@@ -5893,7 +5809,7 @@ msgstr "、デフォルトでは 30 です。"
 msgid ""
 ", a\n"
 "couple of audio tracks in "
-msgstr ""
+msgstr "には音声トラックが2つほど "
 
 msgid ""
 ", a\n"
@@ -5928,7 +5844,7 @@ msgstr ""
 "源のパネルが個別に提供されます。"
 
 msgid ", a read and write speed measurement for that partition."
-msgstr ""
+msgstr "。そのパーティションの読み書き速度を測定します。"
 
 msgid ", a resident GTK4 process written for UFLinux"
 msgstr "、UFLinux 向けに書かれた常駐 GTK4 プロセス"
@@ -5943,13 +5859,13 @@ msgstr ""
 msgid ""
 ", add them to\n"
 "the line that starts with "
-msgstr ""
+msgstr "を押して、\nで始まる行に "
 
 msgid ", adds your account to the "
 msgstr "、アカウントを に追加します "
 
 msgid ", an administrator can enable\n"
-msgstr ""
+msgstr "で、管理者は\n"
 
 msgid ""
 ", an outside click, or a repeated taskbar click dismisses it. The taskbar "
@@ -5978,7 +5894,7 @@ msgstr "、および "
 msgid ""
 ", and a machine that needs the unlock before the root\n"
 "filesystem mounts adds "
-msgstr ""
+msgstr "にあり、ルートファイルシステムのマウント前にロック解除が必要なマシンでは、 "
 
 msgid ""
 ", and Banana Pi\n"
@@ -5989,7 +5905,7 @@ msgid ""
 ", and check the mute\n"
 "key: the microphone mute has its own state and its own light on some "
 "keyboards.\n"
-msgstr ""
+msgstr "を確認し、ミュートキーも調べてください。マイクミュートは、キーボードによっては状態が別で、専用のランプもあります。\n"
 
 msgid ""
 ", and default manual runs build x86_64. Version tags\n"
@@ -6001,11 +5917,10 @@ msgstr ""
 msgid ""
 ", and it\n"
 "loads ahead of the NVIDIA driver. Its firmware lives under\n"
-msgstr ""
+msgstr "内のファイルに書き込むと、NVIDIAドライバーより先に読み込まれます。ファームウェアは\n"
 
-#, fuzzy
 msgid ", and it defaults to\n"
-msgstr "GTKとGSettingsのデフォルト"
+msgstr "で、既定値は\n"
 
 msgid ", and its packaged configuration is\n"
 msgstr "、およびパッケージ化された設定は\n"
@@ -6036,10 +5951,10 @@ msgstr "、そして「」を押します "
 msgid ""
 ", and press the key the screen offers to boot.\n"
 "Two are worth knowing: "
-msgstr ""
+msgstr "を追加し、画面に表示されるキーを押して起動します。\n知っておくとよいものが2つあります。 "
 
 msgid ", and put the publisher's key in "
-msgstr ""
+msgstr "、公開者の鍵を "
 
 msgid ", and regenerate the BOLT profiles."
 msgstr "、および BOLT プロファイルを再生成します。"
@@ -6073,14 +5988,14 @@ msgid ", and the board vendor's tree for "
 msgstr "、およびボードベンダーの "
 
 msgid ", and the display blanks on the timers in\n"
-msgstr ""
+msgstr "で行い、画面オフは\n"
 
 msgid ""
 ", and the Flathub and FlatPark\n"
 "Flatpak remotes, and shows one page per application even when several "
 "sources\n"
 "offer it."
-msgstr ""
+msgstr "、FlathubとFlatParkのFlatpakリモートを提供し、複数のソースにあるアプリケーションも1つのページにまとめて表示します。"
 
 msgid ""
 ", and the image also provides\n"
@@ -6123,7 +6038,7 @@ msgstr ""
 msgid ""
 ", and they are what a script or a keyboard shortcut\n"
 "uses."
-msgstr ""
+msgstr "と同じ操作をコマンドラインで行えるもので、スクリプトやキーボードショートカットが使うのもこれらです。"
 
 msgid ", and used a "
 msgstr "、および "
@@ -6149,19 +6064,13 @@ msgstr ""
 "を設定します。\n"
 "ビルド時に "
 
-#, fuzzy
 msgid ""
 ", because the package is not in\n"
 "the pinned release's main and community repositories and Alpine's 49 scheme "
 "subpackages would be\n"
 "wasted space. GTK and GSettings pick the theme up from packaged drop-ins. "
 "Pila uses the "
-msgstr ""
-"。これは、パッケージが固定されたリリースの main リポジトリおよび community リ"
-"ポジトリに存在せず、Alpine の 49 スキームのサブパッケージが無駄な容量を占める"
-"ためです。GTK および GSettings はパッケージ化されたドロップインからテーマを取"
-"得し、ReGreet はその\n"
-" から取得します\n"
+msgstr "のトリミング版です。パッケージが固定したリリースのmainおよびcommunityリポジトリに含まれず、Alpineの49種類のスキームサブパッケージは容量の無駄になるためです。GTKとGSettingsは、パッケージ化されたドロップイン設定からテーマを読み込みます。Pilaは "
 
 msgid ", built from pinned upstream source"
 msgstr "、固定されたアップストリームのソースからビルド"
@@ -6209,11 +6118,10 @@ msgstr ""
 msgid ", choose "
 msgstr "、「」を選択します "
 
-#, fuzzy
 msgid ""
 ", choose a\n"
 "format and save. See "
-msgstr "、イメージ形式と「」を選択します "
+msgstr "を押して形式を選び、保存します。詳しくは "
 
 msgid ", choose the image format and "
 msgstr "、イメージ形式と「」を選択します "
@@ -6248,7 +6156,7 @@ msgstr ""
 "画像を WebP として保存し、クリップボードにコピーできます。"
 
 msgid ", each holding an Alpine "
-msgstr ""
+msgstr "の下に、パッケージごとに1つのディレクトリとして置かれます。それぞれにAlpineの "
 
 msgid ", each with a "
 msgstr "、それぞれ "
@@ -6266,9 +6174,8 @@ msgstr ""
 "トーラーを\n"
 "単独でビルドするには、次を指定します。 "
 
-#, fuzzy
 msgid ", enable "
-msgstr "もインストールし、PAM 対応の "
+msgstr "で "
 
 msgid ""
 ", fat LTO,\n"
@@ -6292,7 +6199,7 @@ msgid ", for Flatpak apps."
 msgstr ", これは Flatpak アプリケーションのための"
 
 msgid ", for growing or shrinking a partition into free space."
-msgstr ""
+msgstr "。空き領域を使ってパーティションを拡張または縮小します。"
 
 msgid ", from the separate "
 msgstr "、個別の "
@@ -6304,7 +6211,7 @@ msgid ", GTK4 and libadwaita"
 msgstr "、GTK4 と libadwaita"
 
 msgid ", in your own folder."
-msgstr ""
+msgstr "下の、あなたのフォルダー内に保存します。"
 
 msgid ""
 ", launched on demand. Screenshots are saved as WebP\n"
@@ -6333,9 +6240,8 @@ msgstr ""
 "に自分のアカウントでログインし、\n"
 "そこからシステムを点検します。ローカルの表示が機能していないマシンでは、 "
 
-#, fuzzy
 msgid ", look at "
-msgstr " のルートは "
+msgstr "を開き、 "
 
 msgid ""
 ", matching the repository\n"
@@ -6360,9 +6266,8 @@ msgstr "、矢印キーで移動するか、 "
 msgid ", no NetworkManager, and no "
 msgstr "、NetworkManager、 "
 
-#, fuzzy
 msgid ", no session picker"
-msgstr "ReGreet、adw-gtk3 のダークテーマ、セッション選択画面なし"
+msgstr "、セッションピッカーなし"
 
 msgid ", normally under "
 msgstr " です。通常、このファイルは "
@@ -6370,12 +6275,12 @@ msgstr " です。通常、このファイルは "
 msgid ""
 ", not a new component; memory compression is\n"
 "documented in "
-msgstr ""
+msgstr "を必要としています。メモリー圧縮については "
 
 msgid ""
 ", on a logical volume of its own, so reinstalling\n"
 "the system does not have to touch them."
-msgstr ""
+msgstr "に保存されます。専用の論理ボリューム上にあるため、システムを再インストールしても触れる必要がありません。"
 
 msgid ", OpenRC service, PAM and D-Bus/polkit data"
 msgstr "、OpenRC サービス、PAM と D-Bus/polkit のデータ"
@@ -6387,7 +6292,7 @@ msgid ", or "
 msgstr "、または "
 
 msgid ", or a file of your own under\n"
-msgstr ""
+msgstr "の下に自分のファイルを置き、\n"
 
 msgid ", or another resolver alongside ConnMan."
 msgstr "、または ConnMan と並行して動作する別のリゾルバー。"
@@ -6404,7 +6309,7 @@ msgid ", or open the Start menu and choose "
 msgstr "か、スタートメニューを開いて "
 
 msgid ", or packaged software with\n"
-msgstr ""
+msgstr "から削除するか、パッケージソフトウェアは\n"
 
 msgid ""
 ", or pair the current tab\n"
@@ -6419,7 +6324,7 @@ msgid ""
 "software only: the Flatpak hubs do not publish a size, so a Flatpak offer "
 "shows what\n"
 "it can."
-msgstr ""
+msgstr "、または項目の提供元ハブです。ダウンロードサイズが表示されるのはパッケージ版のソフトウェアだけです。Flatpakハブはサイズを公開しないため、Flatpakの項目には分かる範囲の情報だけが表示されます。"
 
 msgid ", or:"
 msgstr "、または次のコマンドを参照してください。"
@@ -6447,7 +6352,7 @@ msgid ""
 "usage depends on the tool that measures it, because otherwise the feature is "
 "a blank\n"
 "row rather than a program."
-msgstr ""
+msgstr "。パッケージごとに指定します。依存関係の一覧は、うたっている機能の説明として扱われます。プロセスごとのネットワーク使用量を表示するアプリケーションは、それを測定するツールに依存します。そうでなければ、その機能はプログラムではなく空欄になってしまいます。"
 
 msgid ""
 ", Pila chooses the monitor that received the keyboard activation;\n"
@@ -6496,9 +6401,8 @@ msgstr ""
 msgid ", runs "
 msgstr "、実行 "
 
-#, fuzzy
 msgid ", select the drive and read its "
-msgstr "でドライブを選択します "
+msgstr "を開き、ドライブを選択して "
 
 msgid ""
 ", select your access point,\n"
@@ -6577,10 +6481,10 @@ msgid ""
 "a viewer has something to show before you have copied anything over. They "
 "are yours\n"
 "to delete."
-msgstr ""
+msgstr "ます。そのため、何もコピーしていなくてもプレーヤーやビューアーですぐに内容を表示できます。これらは削除できます。"
 
 msgid ", so a program has to ask for them rather than get them by default;\n"
-msgstr ""
+msgstr "で、プログラムは既定で与えられるのではなく明示的に要求する必要があります。\n"
 
 msgid ""
 ", so from a serial console you can log in with your account, stop\n"
@@ -6635,7 +6539,7 @@ msgstr ""
 msgid ""
 ", so you\n"
 "can start without the driver when it is the thing that broke."
-msgstr ""
+msgstr "と付けられ、ドライバーが原因で問題が起きたときはドライバーなしで起動できます。"
 
 msgid ", so you can find a setting by name instead of hunting for it."
 msgstr "を使えば、設定を探し回るのではなく名前で呼び出せます。"
@@ -6664,7 +6568,7 @@ msgid ""
 "sectors, power-on hours and the drive's own verdict. A failing report is "
 "worth\n"
 "acting on while the machine still boots."
-msgstr ""
+msgstr "。ドライブ自身による健全性レポートです。温度、再割り当て済みセクター、通電時間、ドライブ自身の判定が表示されます。不良の判定が出たら、マシンがまだ起動するうちに対処する価値があります。"
 
 msgid ", the IronRDP-based server that ships\n"
 msgstr "を管理します。この IronRDP ベースのサーバーは既定で\n"
@@ -6674,15 +6578,15 @@ msgid ""
 "Tesla or Quadro card use the desktop features its firmware locks. It is "
 "inert until\n"
 "you ask for it: put "
-msgstr ""
+msgstr "も含まれています。データセンター向けのTeslaやQuadroカードで、ファームウェアにロックされたデスクトップ機能を使えるようにするモジュールです。明示的に有効化するまで動作せず、 "
 
 msgid ", the partitions inside a volume group. UFLinux installs\n"
-msgstr ""
+msgstr "。ボリュームグループ内のパーティションです。UFLinuxは\n"
 
 msgid ""
 ", the release you are\n"
 "on ("
-msgstr ""
+msgstr "の値、使用中のリリース（"
 
 msgid ""
 ", the signed APKv3 repository for UFLinux apps, system packages and kernels."
@@ -6693,13 +6597,13 @@ msgstr ""
 msgid ""
 ", the System map, the module certificate and, on\n"
 "board targets, a "
-msgstr ""
+msgstr "、System map、モジュール証明書、ボード向けターゲットでは "
 
 msgid ", the tool behind "
 msgstr "、 の背後にあるツール "
 
 msgid ", the value of "
-msgstr ""
+msgstr "の出力、 "
 
 msgid ""
 ", the VideoCore firmware, and the device-tree overlays, all\n"
@@ -6742,9 +6646,8 @@ msgstr ""
 "または復元する\n"
 "ホスト側のユーザーが読み取れません。"
 
-#, fuzzy
 msgid ", together with the package cache."
-msgstr " とその\n"
+msgstr "にあり、パッケージキャッシュも同じ場所にあります。"
 
 msgid ""
 ", trained on\n"
@@ -6806,7 +6709,7 @@ msgstr ", キーを確認し Zstandard 対応の apk-tools をインストール
 msgid ""
 ", where a program has a part that needs different privileges or a\n"
 "different set of libraries than its window does."
-msgstr ""
+msgstr "。ウィンドウ部分とは異なる権限やライブラリを必要とする部品があるプログラムで使います。"
 
 msgid ""
 ", which\n"
@@ -6822,11 +6725,10 @@ msgstr ""
 "として記述され、\n"
 "汎用ドライバーの "
 
-#, fuzzy
 msgid ""
 ", which carries the\n"
 "boot files, and "
-msgstr "、実際の を実行します "
+msgstr "はブートファイルを、 "
 
 msgid ""
 ", which carries the module tree. The\n"
@@ -6835,7 +6737,7 @@ msgid ""
 "the two together and the dependency keeps them together afterwards. The boot "
 "files\n"
 "are named after the flavour — "
-msgstr ""
+msgstr "はモジュールツリーを含みます。カーネルパッケージはモジュールパッケージに、自分とまったく同じリリースで依存するため、2つを一緒にインストールすれば、その後も依存関係によって一緒に保たれます。ブートファイルはフレーバーにちなんで名前が付けられます — "
 
 msgid ", which invokes "
 msgstr "、これは を呼び出します "
@@ -6845,16 +6747,16 @@ msgid ""
 "Store asks for your password the first time. To install without any "
 "authentication,\n"
 "change "
-msgstr ""
+msgstr "そのため、初回はStoreでパスワードを求められます。認証なしでインストールするには、 "
 
 msgid ", which is why the first Flatpak install asks for your password.\n"
-msgstr ""
+msgstr "です。そのため、最初のFlatpakインストールではパスワードが求められます。\n"
 
 msgid ", which needs the "
 msgstr "が制御します。このドライバーには "
 
 msgid ", which only recommends the programs above."
-msgstr ""
+msgstr "が必要で、上記のプログラムだけを推奨します。"
 
 msgid ""
 ", which only ships in the Arrow\n"
@@ -6910,11 +6812,10 @@ msgstr ""
 msgid ""
 ", which write a saved copy of a\n"
 "whole drive to a device, or save a device to a file."
-msgstr ""
+msgstr "。ドライブ全体の保存済みコピーをデバイスに書き込むか、デバイスをファイルに保存します。"
 
-#, fuzzy
 msgid ", whichever scope you choose."
-msgstr " ライブデスクトップで、または を選択します "
+msgstr "以下に保存されます。"
 
 msgid ""
 ", whose firmware reads an uncompressed or gzip\n"
@@ -6944,14 +6845,13 @@ msgstr ""
 msgid ", with\n"
 msgstr "、\n"
 
-#, fuzzy
 msgid ", with "
-msgstr " 、 "
+msgstr "で、バックアップホストが "
 
 msgid ""
 ", with a choice of file system and an\n"
 "optional name. Formatting erases what is on it, so check the drive first."
-msgstr ""
+msgstr "。ファイルシステムを選び、必要なら名前を付けます。フォーマットすると内容が消去されるため、先にドライブを確認してください。"
 
 msgid ", with its modules in "
 msgstr "で指定したディスク全体に書き込まれます。モジュールの配置先は "
@@ -6967,14 +6867,13 @@ msgid ", writing below\n"
 msgstr "を使い、次のパスの下に 書き込みます。\n"
 
 msgid "; a source that is switched off in "
-msgstr ""
+msgstr "を実行してください。 "
 
 msgid "; each has its own "
 msgstr " には記載されず、各イメージには個別の "
 
-#, fuzzy
 msgid "; for the network,\n"
-msgstr "ネットワークをスキャン"
+msgstr "を参照してください。\nネットワークについては\n"
 
 msgid ""
 "; hardware encoding requires a supported GPU and driver. The desktop "
@@ -6998,7 +6897,7 @@ msgstr "; サービスの依存関係が引き続き順序を決定します。�
 msgid ""
 "; the layout you choose there is the one the greeter\n"
 "uses."
-msgstr ""
+msgstr "です。ここで選んだ配列がグリーターでも使われます。"
 
 msgid ""
 "; the packaged schema override is what keeps the theme, icons, cursor and\n"
@@ -7062,9 +6961,8 @@ msgstr ""
 ": 本地構建的模塊，例如 DKMS 驅動程序，仍然可以加載——它\n"
 "只是會使內核受到污染。這是為了能夠自行構建驅動程序而有意犧牲嚴格性的權衡。"
 
-#, fuzzy
 msgid ": a system whose "
-msgstr "インストールされたシステムは "
+msgstr "です。 "
 
 msgid ""
 ": Alpine annotations can contain non-SPDX strings or omit\n"
@@ -7100,14 +6998,14 @@ msgstr ""
 "縮。"
 
 msgid ": log out to end it. See "
-msgstr ""
+msgstr "ではロックされません。ログアウトすると終了します。詳しくは "
 
 msgid ""
 ": most recipes build with Clang and link-time optimisation,\n"
 "and the busiest ones use profile-guided optimisation on the native "
 "architectures,\n"
 "where the training run can be measured rather than emulated."
-msgstr ""
+msgstr "：ほとんどのレシピはClangとリンク時最適化でビルドし、負荷の高いものはネイティブアーキテクチャでプロファイル指向最適化を使います。ネイティブならトレーニング実行をエミュレートせずに測定できるためです。"
 
 msgid ""
 ": Papirus and\n"
@@ -7119,7 +7017,7 @@ msgstr ""
 msgid ""
 ": reallocated or\n"
 "pending sectors and a failing verdict mean the drive, not the software.\n"
-msgstr ""
+msgstr "を確認してください。再割り当て済みセクター、保留中のセクター、不良という判定は、ソフトウェアではなくドライブの問題を意味します。\n"
 
 msgid ""
 ": screenshot format and\n"
@@ -7157,7 +7055,7 @@ msgid ""
 "checksum. A pin is a commit, not a branch, so a rebuild months later "
 "produces the\n"
 "same binary."
-msgstr ""
+msgstr "：上流のソースを1つのコミットまたはリリースに固定し、チェックサムを記録します。ブランチではなくコミットに固定するため、何カ月後に再ビルドしても同じバイナリが生成されます。"
 
 msgid ""
 ": those APKs are built, signed and published so device disk images can\n"
@@ -7355,7 +7253,7 @@ msgid ""
 ".\n"
 "Those applications land in your own folder and only you can see or update "
 "them."
-msgstr ""
+msgstr "に設定してください。アプリケーションは自分のフォルダーに置かれ、表示や更新ができるのは自分だけです。"
 
 msgid ""
 ". A\n"
@@ -7371,13 +7269,13 @@ msgstr ""
 msgid ""
 ". A drive that appears there but will not mount\n"
 "usually has a file system the machine does not know."
-msgstr ""
+msgstr "で確認してください。ここに表示されるのにマウントできない場合、そのファイルシステムをマシンが認識していないことがよくあります。"
 
 msgid ""
 ". A package that cannot\n"
 "build on an emulated architecture says so here rather than failing the "
 "release."
-msgstr ""
+msgstr "。エミュレートされたアーキテクチャでビルドできないパッケージは、リリースを失敗させるのではなく、ここにその旨を記します。"
 
 msgid ""
 ". A regular installation creates the account during\n"
@@ -7390,12 +7288,12 @@ msgstr ""
 msgid ""
 ". A remote session is not locked by that key, because ending\n"
 "the session is the way to leave it. See\n"
-msgstr ""
+msgstr "で設定したタイマーに従います。リモートセッションはこのキーではロックされません。離れるときはセッションを終了します。詳しくは\n"
 
 msgid ""
 ". A software path means the driver was not usable; the graphics driver is "
 "then the thing to look at."
-msgstr ""
+msgstr "。ソフトウェア経路と表示された場合、ドライバーが使える状態ではなかったことを意味します。グラフィックスドライバーを確認してください。"
 
 msgid ""
 ". A UFLinux desktop is\n"
@@ -7408,7 +7306,7 @@ msgid ""
 "Store, or an operating system that is not UFLinux, the link has nothing to "
 "hand the\n"
 "application to and nothing happens."
-msgstr ""
+msgstr "。UFLinuxデスクトップではこれをUFLinux Softwareで開くように設定されているため、リンクを開くと自分のマシンのStoreでそのアプリケーションのページが表示され、選んだソースとインストール対象でインストールが実行されます。これはダウンロードではなく引き渡しです。StoreがないマシンやUFLinux以外のOSでは、リンクがアプリケーションを手渡す先がなく、何も起きません。"
 
 msgid ""
 ". Adding a board is a\n"
@@ -7530,7 +7428,7 @@ msgstr ""
 msgid ""
 ". If that works, the driver is the place to\n"
 "look; "
-msgstr ""
+msgstr "と表示された項目を起動します。これで動作するなら、ドライバーを確認します。 "
 
 msgid ""
 ". Images also ship an SPDX inventory of what is\n"
@@ -7669,7 +7567,7 @@ msgstr ""
 msgid ""
 ". Local and Moonlight sign-in then\n"
 "ask for a username and password. "
-msgstr ""
+msgstr "を有効にできます。この場合、ローカルおよびMoonlightでのサインイン時にユーザー名とパスワードが求められます。 "
 
 msgid ". Mount the boot filesystem at "
 msgstr "。ブートファイルシステムを "
@@ -7677,7 +7575,7 @@ msgstr "。ブートファイルシステムを "
 msgid ""
 ". Move that folder\n"
 "away and log in again for a fresh session;\n"
-msgstr ""
+msgstr "の下にあります。そのフォルダーを移動して再ログインすると、新しいセッションが始まります。\n"
 
 msgid ""
 ". No\n"
@@ -7713,9 +7611,8 @@ msgstr ""
 msgid ". Old repository addresses have no redirects."
 msgstr ". 古いリポジトリアドレスにはリダイレクトがない。"
 
-#, fuzzy
 msgid ". Old repository addresses have no redirects.\n"
-msgstr ". 古いリポジトリアドレスにはリダイレクトがない。"
+msgstr "です。古いリポジトリアドレスにリダイレクトはありません。\n"
 
 msgid ". On a serial console, use\n"
 msgstr "。シリアルコンソールでは、\n"
@@ -7731,9 +7628,8 @@ msgstr ""
 " を実行できます。デバイスイメージでは初回起動時にアカウントを作成してくださ"
 "い。"
 
-#, fuzzy
 msgid ". On the "
-msgstr " の "
+msgstr "を実行します。 "
 
 msgid ". On the desktop, pick "
 msgstr "を選びます。デスクトップでは、 "
@@ -7783,7 +7679,7 @@ msgstr ""
 msgid ""
 ". Reallocated or pending sectors mean the drive is\n"
 "failing, not the software."
-msgstr ""
+msgstr "を読み取ってください。再割り当て済みセクターや保留中のセクターがあれば、ソフトウェアではなくドライブが故障しています。"
 
 msgid ""
 ". Record immutable commits and actual archive hashes — avoid\n"
@@ -7821,9 +7717,8 @@ msgstr ""
 "。シャードの作業ディレクトリとキャッシュディレクトリは、並行ビルドのために区"
 "別されていなければなりません。シャードは のみサポートします。 "
 
-#, fuzzy
 msgid ". Signing in runs "
-msgstr "ログイン"
+msgstr "の内部で実行されます。サインインすると "
 
 msgid ""
 ". Some actions in\n"
@@ -7902,7 +7797,7 @@ msgstr "を起動します。設定を生成するのは\n"
 msgid ""
 ". The desktop itself is not part of the application set: the\n"
 "session needs "
-msgstr ""
+msgstr "で削除してください。デスクトップ自体はアプリケーションの一部ではありません。セッションには "
 
 msgid ". The everyday commands:"
 msgstr "。日常の操作は次のとおりです:"
@@ -7910,7 +7805,7 @@ msgstr "。日常の操作は次のとおりです:"
 msgid ""
 ". The first list has to be assembled from the enabled sources before it can "
 "be searched."
-msgstr ""
+msgstr "。検索できる状態にするには、有効なソースから最初の一覧を組み立てる必要があります。"
 
 msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, "
@@ -7921,11 +7816,8 @@ msgstr ""
 "そろえます。\n"
 "Alpine の initramfs はルートの指定を BusyBox の "
 
-#, fuzzy
 msgid ". The four panels are "
-msgstr ""
-"。\n"
-"デフォルトは "
+msgstr "です。4つのパネルは "
 
 msgid ""
 ". The full matrix\n"
@@ -8109,7 +8001,7 @@ msgid ""
 "is the reference for where those packages come from and how the machine "
 "trusts\n"
 "them. For the everyday tasks, see\n"
-msgstr ""
+msgstr "としてインストール、更新、削除されます。パッケージの入手元と、マシンがそれをどう信頼するかの参照先がこのページです。日常の操作については\n"
 
 msgid ""
 ". UFlinux is already installed.\n"
@@ -8124,7 +8016,7 @@ msgid ""
 "for its own tools and for the launchers whose upstream ships none, so the "
 "menu\n"
 "reads in one language rather than a mixture."
-msgstr ""
+msgstr "で選択した表示言語で表示されます。UFLinux独自のツールと、上流で翻訳が提供されていないランチャーについては、UFLinuxが翻訳を用意しています。そのため、メニューが複数の言語の混在ではなく、選択した言語で表示されます。"
 
 msgid ""
 ". Uncommenting a value\n"
@@ -8137,16 +8029,15 @@ msgstr ""
 msgid ". Use "
 msgstr "。 "
 
-#, fuzzy
 msgid ""
 ". What the\n"
 "entries are for is in "
-msgstr "initramfs に含まれる内容"
+msgstr "で再度有効にできます。各項目の目的は "
 
 msgid ""
 ". Wi-Fi and networking behave the same way from the\n"
 "network panel."
-msgstr ""
+msgstr "を開くまで検出されません。Wi-Fiとネットワークも、ネットワークパネルから同じように操作します。"
 
 msgid ". You can also install from a fresh image."
 msgstr ". また、新しいイメージからインストールすることもできます。"
@@ -8173,9 +8064,8 @@ msgstr ""
 "ここで「サポート対象」とは、ターゲットが通常のビルドの一部であり、リリースマ"
 "トリックスで実験的とマークされていないことを意味します。 "
 
-#, fuzzy
 msgid "(standard kernel)"
-msgstr "Zstandard レベル 12"
+msgstr "（標準カーネル）"
 
 msgid ""
 ")\n"
@@ -8213,7 +8103,7 @@ msgstr ") と入力 "
 msgid ""
 ") and type your own\n"
 "password. Your account was added to the "
-msgstr ""
+msgstr "）を付けて、自分のパスワードを入力します。あなたのアカウントはインストール時に "
 
 msgid ") had "
 msgstr "）は "
@@ -8258,9 +8148,8 @@ msgstr ""
 "証明書は\n"
 "各カーネルパッケージ内の次のパスに含まれます。 "
 
-#, fuzzy
 msgid "), and a "
-msgstr "、および "
+msgstr "）と、 "
 
 msgid ""
 "), and caps the writeback backlog\n"
@@ -8457,23 +8346,19 @@ msgid "945.00 MiB"
 msgstr "945.00 MiB"
 
 msgid "a"
-msgstr ""
+msgstr "a"
 
 msgid "A "
 msgstr "「 "
 
-#, fuzzy
 msgid "A built package is published to the "
-msgstr ""
-"\n"
-"パッケージであり、\n"
-"で有効になっています。 "
+msgstr "ビルド済みパッケージは、UFLinuxフィードの "
 
 msgid "A change to a display undid itself."
-msgstr ""
+msgstr "ディスプレイの変更が勝手に元に戻る。"
 
 msgid "A checklist for proposing one"
-msgstr ""
+msgstr "アプリケーションの提案チェックリスト"
 
 msgid ""
 "a claim that overstates what upstream actually claims — the project is "
@@ -8485,9 +8370,8 @@ msgstr ""
 "あり、上流が「ビルドはしたが起動したことはない」としている箇所で「サポート済"
 "み」と記載されているページはバグです;"
 
-#, fuzzy
 msgid "A command line in the desktop; "
-msgstr "デスクトップを録画"
+msgstr "デスクトップ上のコマンドライン。 "
 
 msgid ""
 "A controlled ConnMan D-Bus fixture for credentials, cancellation, network "
@@ -8511,39 +8395,38 @@ msgstr ""
 "ストです。複数のビルドを保持する場合は、それ以上の容量が必要です。"
 
 msgid "A drive can say more than one thing about itself:"
-msgstr ""
+msgstr "ドライブは、自分について複数の状態を示すことがあります："
 
 msgid "A few UFLinux commands are handy on their own:"
 msgstr "UFLinux コマンドには、それ自体で便利なものがいくつかあります:"
 
-#, fuzzy
 msgid "A file in "
-msgstr " ファイル："
+msgstr "のファイルに "
 
 msgid ""
 "A Flatpak can be installed for everyone on the machine or for you alone. "
 "The\n"
 "choice is "
-msgstr ""
+msgstr "Flatpakは、このマシンの全ユーザー向けにも、自分だけ向けにもインストールできます。選択する設定は "
 
 msgid ""
 "A Flatpak from a catalogue that is not the project's own repository is not "
 "built\n"
 "or signed by UFLinux. Store says which catalogue an entry came from."
-msgstr ""
+msgstr "プロジェクト自身のリポジトリ以外のカタログから入手したFlatpakは、UFLinuxによるビルドでも署名でもありません。Storeには、各項目の提供元カタログが表示されます。"
 
 msgid ""
 "A Flatpak is larger, because it brings its own runtimes, and updates on its "
 "own\n"
 "schedule. It is often the only way to get an application that no repository\n"
 "packages."
-msgstr ""
+msgstr "Flatpakは独自のランタイムを含むためサイズが大きく、独自のスケジュールで更新されます。リポジトリにパッケージがないアプリケーションを入手する唯一の方法であることもよくあります。"
 
 msgid "A FlatPark entry has no description or screenshots."
-msgstr ""
+msgstr "FlatParkの項目には説明やスクリーンショットがありません。"
 
 msgid "A flavour is published as two packages: "
-msgstr ""
+msgstr "フレーバーは2つのパッケージとして公開されます。 "
 
 msgid ""
 "A freshly installed or updated machine normally shows the login screen on "
@@ -8562,11 +8445,11 @@ msgid "A group of notification banners above the taskbar clock"
 msgstr "タスクバーの時計の上にある通知バナーのグループ"
 
 msgid "A keyboard layout that is wrong at the sign-in screen is set in\n"
-msgstr ""
+msgstr "サインイン画面でキーボード配列が違う場合、設定は\n"
 
 msgid ""
 "A line in the Store's alias file, so the application is findable by name."
-msgstr ""
+msgstr "Storeのエイリアスファイルに行があり、アプリケーションを名前で見つけられるか。"
 
 msgid "A lock means the suite needs a connection to download."
 msgstr ""
@@ -8579,20 +8462,19 @@ msgid ""
 msgstr "ロックファイルの変更には、新しい作業ディレクトリが必要です"
 
 msgid "A maintainer bumps by hand to pin something "
-msgstr ""
+msgstr "メンテナーが手動でバージョンを上げるのは、 "
 
 msgid "a missing step or wrong flag in a procedure;"
 msgstr "手順における手順の欠落や誤ったフラグ;"
 
-#, fuzzy
 msgid "A name in "
-msgstr " 名前 "
+msgstr "上流の名前が一般に呼ばれる名前と異なる場合、 "
 
 msgid "A network will not join."
-msgstr ""
+msgstr "ネットワークに接続できない。"
 
 msgid "A new account starts with the usual "
-msgstr ""
+msgstr "新しいアカウントには、標準の "
 
 msgid "a new regular user with password-authenticated "
 msgstr "パスワード認証の新しい通常ユーザー "
@@ -8606,7 +8488,7 @@ msgid ""
 "A package that installs a binary is not yet an application a person can "
 "find. Four\n"
 "files decide what a user sees:"
-msgstr ""
+msgstr "バイナリをインストールするパッケージだけでは、ユーザーが見つけられるアプリケーションにはなりません。ユーザーに見える情報は、次の4つのファイルで決まります："
 
 msgid ""
 "A publication is checked before it goes out: the core packages must be "
@@ -8614,10 +8496,10 @@ msgid ""
 "every architecture, the applications UFLinux ships must all be there, the "
 "NVIDIA\n"
 "package must exist on "
-msgstr ""
+msgstr "公開の前には検査を行います。コアパッケージがすべてのアーキテクチャに揃っていること、UFLinuxが提供するアプリケーションがすべて存在すること、NVIDIAパッケージが "
 
 msgid "A remote session is not locked by "
-msgstr ""
+msgstr "リモートセッションは "
 
 msgid ""
 "A repository that is down, unplugged or behind a captive portal is a fact "
@@ -8664,10 +8546,10 @@ msgid "A small system. Room for your ideas."
 msgstr "小さなシステム。あなたのアイデアのためのスペース。"
 
 msgid "A smaller catalogue maintained by the Flatpak community itself."
-msgstr ""
+msgstr "Flatpakコミュニティ自身が管理する、より小規模なカタログです。"
 
 msgid "A submenu with the entries below. Press "
-msgstr ""
+msgstr "以下の項目を含むサブメニューです。ジャンプするには "
 
 msgid ""
 "A UFLinux desktop arrives with a small set of applications that covers "
@@ -8676,31 +8558,30 @@ msgid ""
 "as\n"
 "separate packages, so removing one never pulls the desktop away and adding\n"
 "another never replaces what is already there."
-msgstr ""
+msgstr "UFLinuxのデスクトップには、日常の作業に必要なアプリケーションと、デスクトップ自体を動かすUFLinuxツールが少数含まれています。これらは個別のパッケージとしてインストールされるため、削除してもデスクトップが取り除かれることはなく、別のアプリケーションを追加しても既存のものが置き換わることはありません。"
 
 msgid ""
 "A UFLinux terminal has the ordinary Alpine and POSIX tools in it, plus one "
 "group\n"
 "of programs that carry the "
-msgstr ""
+msgstr "UFLinuxのターミナルには、通常のAlpineおよびPOSIXツールに加え、 "
 
 msgid "A USB stick, memory card or phone shows up in the sidebar of "
-msgstr ""
+msgstr "USBメモリ、メモリーカード、スマートフォンは、 "
 
 msgid ""
 "A useful report says: what you expected, what happened instead, the output "
 "of\n"
-msgstr ""
+msgstr "役に立つレポートには、期待した結果、実際に起きたこと、\n"
 
 msgid "A Wayland desktop"
 msgstr "Wayland デスクトップ"
 
 msgid "A window is placed badly and stays that way."
-msgstr ""
+msgstr "ウィンドウの位置が悪く、そのまま変わらない。"
 
-#, fuzzy
 msgid "A year, unchanged."
-msgstr " 設定は変更されません。"
+msgstr "1年間、変化なし。"
 
 msgid "aarch64"
 msgstr "aarch64"
@@ -8746,7 +8627,7 @@ msgstr ""
 "失敗するのではなくグレーアウトして表示されます。電源ボタンの挙動は "
 
 msgid "Add a line to "
-msgstr ""
+msgstr "に1行を追加するか、 "
 
 msgid "Add a mail account to start reading and writing your email."
 msgstr "メールアカウントを追加して、メールの送受信を始めましょう。"
@@ -8774,9 +8655,8 @@ msgstr ""
 "Moonlight が表示する PIN を Enter します。Moonlight Qt コマンドラインでは、 "
 "を選択します。 "
 
-#, fuzzy
 msgid "Add User"
-msgstr "を追加します "
+msgstr "ユーザーを追加"
 
 msgid "Add-ons and themes"
 msgstr "アドオンとテーマ"
@@ -8784,13 +8664,11 @@ msgstr "アドオンとテーマ"
 msgid "Adding a printer"
 msgstr "プリンタの追加"
 
-#, fuzzy
 msgid "Adding an application"
-msgstr " アプリケーション、"
+msgstr "アプリケーションの追加"
 
-#, fuzzy
 msgid "Adding another source"
-msgstr "ピン留めされたソースの更新"
+msgstr "別のソースを追加する"
 
 msgid "Additional requirements"
 msgstr "追加要件"
@@ -8804,16 +8682,14 @@ msgstr "サウンドと電源の調整"
 msgid "Administration goes through a named user with "
 msgstr "管理は、 を持つ名前付きユーザーを通じて行われます "
 
-#, fuzzy
 msgid "Administrator password."
-msgstr " パスワードなしで。"
+msgstr "管理者パスワード。"
 
 msgid "Adopting a fork"
 msgstr "フォークの採用"
 
-#, fuzzy
 msgid "Advanced options"
-msgstr "その他のオプション"
+msgstr "Advanced options"
 
 msgid "Adwaita"
 msgstr "Adwaita"
@@ -8871,7 +8747,7 @@ msgid "After upgrading, review "
 msgstr "アップグレード後、 "
 
 msgid "Algorithm"
-msgstr ""
+msgstr "アルゴリズム"
 
 msgid "All"
 msgstr "すべて"
@@ -8886,10 +8762,10 @@ msgid "All desktops"
 msgstr "すべてのデスクトップ"
 
 msgid "All users"
-msgstr ""
+msgstr "全ユーザー"
 
 msgid "All users or only you"
-msgstr ""
+msgstr "全ユーザーまたは自分だけ"
 
 msgid "Alpine"
 msgstr "Alpine"
@@ -8937,13 +8813,13 @@ msgid "Amberol"
 msgstr "Amberol"
 
 msgid "An application appears twice in the Start menu."
-msgstr ""
+msgstr "スタートメニューにアプリケーションが2つ表示されます。"
 
 msgid "An application is not in the list at all."
-msgstr ""
+msgstr "アプリケーションが一覧にまったく無い。"
 
 msgid "An application reaches a UFLinux desktop by one of two routes. It is "
-msgstr ""
+msgstr "アプリケーションがUFLinuxのデスクトップに届く経路は2つあります。プロジェクトが "
 
 msgid ""
 "An application that no repository packages can still be installed, because "
@@ -8959,15 +8835,15 @@ msgid ""
 "the Store, the browser — it is packaged. Where it is a game or a vendor's "
 "own tool,\n"
 "Flatpak is usually the better deal for everyone.\n"
-msgstr ""
+msgstr "どのリポジトリにもパッケージがないアプリケーションでもインストールできます。各デスクトップにFlathubとFlatParkが設定されているためです。この経路ではベンダーは1回アップロードするだけで、レシピも不要です。アプリケーションが独自のライブラリを持ち込むのは利点である一方、欠点でもあります。容量が大きく、独自のスケジュールで更新され、プロジェクトによるビルドや署名ではありません。ファイルマネージャー、Store、ブラウザーなど、デスクトップ自体に重要なアプリケーションはパッケージ化します。ゲームやベンダー独自のツールなら、通常Flatpakのほうが誰にとっても有利です。\n"
 
 msgid ""
 "An application's own settings and cache always go to your home folder, "
 "under\n"
-msgstr ""
+msgstr "アプリケーション固有の設定とキャッシュは、インストール対象にかかわらず、ホームフォルダーの\n"
 
 msgid "An AppStream "
-msgstr ""
+msgstr "AppStream "
 
 msgid ""
 "An architecture name does not guarantee an ISO can boot every board using "
@@ -9010,7 +8886,7 @@ msgid "An installation from an earlier release has an "
 msgstr "以前のリリースからのインストールには "
 
 msgid "an installed Flatpak application's own settings and data"
-msgstr ""
+msgstr "インストール済みFlatpakアプリケーション固有の設定とデータ"
 
 msgid ""
 "An installed machine lists no boot menu. It goes from the firmware straight "
@@ -9037,10 +8913,10 @@ msgstr "展開されたパッケージにはトリガーが適用されず、 "
 msgid ""
 "An update never silently replaces a file you edited. It writes the packaged\n"
 "version beside it with an "
-msgstr ""
+msgstr "更新では、編集したファイルが黙って置き換えられることはありません。パッケージ版が、 "
 
 msgid "An update stopped halfway."
-msgstr ""
+msgstr "更新が途中で止まった。"
 
 msgid "and every installed musl split package in one transaction"
 msgstr ""
@@ -9071,7 +8947,7 @@ msgid ""
 "Anything you had to patch is a patch with a comment, and a link to the "
 "upstream\n"
 "issue where it was sent."
-msgstr ""
+msgstr "必要なパッチにはコメントが付いており、送付先の上流issueへのリンクがあるか。"
 
 msgid ""
 "Anything you install can notify you. Out of the box you will most often see "
@@ -9089,7 +8965,6 @@ msgstr "外観とテーマ"
 msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
 msgstr "Dark が選択され、Dark Ivy ウォールペーパーが設定された外観設定"
 
-#, fuzzy
 msgid "Application"
 msgstr "アプリケーション"
 
@@ -9097,17 +8972,16 @@ msgid ""
 "Application names, descriptions and search keywords are translated for the "
 "whole\n"
 "preinstalled set and shown in the display language you chose in\n"
-msgstr ""
+msgstr "プリインストールされたすべてのアプリケーションについて、名前、説明、検索キーワードが翻訳され、\n"
 
-#, fuzzy
 msgid "applications"
-msgstr "アプリケーション"
+msgstr "applications"
 
 msgid "Applications"
 msgstr "アプリケーション"
 
 msgid "Applications and their data live under "
-msgstr ""
+msgstr "アプリケーションとそのデータは "
 
 msgid "Apply"
 msgstr "適用"
@@ -9139,15 +9013,14 @@ msgstr ""
 msgid "Architectures and boot"
 msgstr "アーキテクチャとブート"
 
-#, fuzzy
 msgid "Archive Manager"
-msgstr "ファイルマネージャー"
+msgstr "アーカイブマネージャー"
 
 msgid "Area"
 msgstr "領域"
 
 msgid "Arithmetic, units and programming modes"
-msgstr ""
+msgstr "算術、単位、プログラミングモード"
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr "Arrow Dragon Q6A など"
@@ -9167,12 +9040,11 @@ msgstr "アートワークとライセンス"
 msgid "Artwork and licenses"
 msgstr "アートワークとライセンス"
 
-#, fuzzy
 msgid "Ask for a fresh list of networks."
-msgstr " ファイルの完全なリストについて。"
+msgstr "ネットワーク一覧の再取得を要求します。"
 
 msgid "Asking for help"
-msgstr ""
+msgstr "ヘルプを求める"
 
 msgid "Aspect"
 msgstr "アスペクト"
@@ -9200,9 +9072,8 @@ msgstr "音声と明るさ"
 msgid "Audio controls speak the PulseAudio client protocol to "
 msgstr "音声コントロールは PulseAudio クライアントプロトコルを に送信します "
 
-#, fuzzy
 msgid "Authentication"
-msgstr "ドキュメント"
+msgstr "認証"
 
 msgid "Authorized helper, its D-Bus service and polkit rules"
 msgstr "認可されたヘルパー、その D-Bus サービスおよび polkit ルール"
@@ -9258,7 +9129,7 @@ msgid ""
 "stay available, so a machine that is mid-download during a publication "
 "finishes\n"
 "against the copy it started from."
-msgstr ""
+msgstr "パッケージファイルはチェックサムを名前に使うため、新しいバージョンがマシン内の既存ファイルを上書きすることはなく、ダウンロード途中のパッケージが完全なものに見えることもありません。公開物はそれぞれ独自のディレクトリに置かれ、サーバーはそれをアトミックに切り替えます。現在の世代とその前の2世代が引き続き利用できるため、公開の最中にダウンロードしていたマシンも、開始した時点のコピーで完了できます。"
 
 msgid ""
 "Before release, review PSS, idle CPU, mapped-frame latency, binary and ISO "
@@ -9292,11 +9163,10 @@ msgid "Before your first upgrade"
 msgstr "初めてアップグレードする前に"
 
 msgid "below"
-msgstr ""
+msgstr "より前"
 
-#, fuzzy
 msgid "Benchmark"
-msgstr "ベンチマークを実行"
+msgstr "ベンチマーク"
 
 msgid ""
 "Beside the Start button, application buttons come from the pinned favourites "
@@ -9318,9 +9188,8 @@ msgstr "BIOS（PC イメージのみ）"
 msgid "BIOS and UEFI"
 msgstr "BIOS と UEFI"
 
-#, fuzzy
 msgid "BitTorrent Client"
-msgstr " (BitTorrent クライアント)"
+msgstr "BitTorrentクライアント"
 
 msgid "Bluetooth"
 msgstr "Bluetooth"
@@ -9378,7 +9247,7 @@ msgstr ""
 "アーキテクチャとファームウェアに一致する ISO をブートします。プリビルト\n"
 
 msgid "Boot Console only"
-msgstr ""
+msgstr "コンソールのみは"
 
 msgid "Boot files"
 msgstr "ブートファイル"
@@ -9416,12 +9285,12 @@ msgid "Booting"
 msgstr "ブート"
 
 msgid "Booting and recovery"
-msgstr ""
+msgstr "起動と復旧"
 
 msgid ""
 "Boots with every kernel message on screen and no animation, so you can read "
 "what happened."
-msgstr ""
+msgstr "アニメーションなしで、すべてのカーネルメッセージを画面に表示して起動するため、何が起きたか確認できます。"
 
 msgid "both "
 msgstr "両方の "
@@ -9430,7 +9299,7 @@ msgid ""
 "Both appear in the Start menu once an image file is selected in Files, and "
 "both\n"
 "ask which drive to write to before they touch anything."
-msgstr ""
+msgstr "Filesでイメージファイルを選択すると、両方ともスタートメニューに表示され、処理を行う前に書き込み先のドライブを尋ねます。"
 
 msgid "Both images ship "
 msgstr "両方のイメージには  が同梱されています。 "
@@ -9441,7 +9310,7 @@ msgid ""
 "which is why they agree with the machine: what is in the feed is on the "
 "sites, and\n"
 "what is not in the feed is not."
-msgstr ""
+msgstr "両サイトとも手作業で書かれず、公開済みのリポジトリから生成されるため、マシンと内容が一致します。フィードにあるものはサイトに載り、フィードにないものは載りません。"
 
 msgid "Both XFS volumes automatically expand to share the card."
 msgstr "XFS ボリュームの両方が自動的に拡張され、カードを共有します。"
@@ -9500,7 +9369,7 @@ msgid "Build device images"
 msgstr "デバイスイメージをビルドする"
 
 msgid "Build the catalogue now"
-msgstr ""
+msgstr "今すぐカタログを作成"
 
 msgid "Build-signed APKs and their public key"
 msgstr "署名付き APK とその公開鍵をビルドする"
@@ -9518,7 +9387,7 @@ msgid "Built from"
 msgstr "ビルド元"
 
 msgid "By default a Flatpak is installed "
-msgstr ""
+msgstr "Flatpakは既定で "
 
 msgid "byte"
 msgstr "バイト"
@@ -9529,22 +9398,20 @@ msgstr "バイト単位での再現性は主張されていません"
 msgid "Byte-identical whole-ISO rebuild"
 msgstr "バイト単位で同一の ISO 全体の再ビルド"
 
-#, fuzzy
 msgid "Calculator"
-msgstr "電卓 (GNOME)"
+msgstr "電卓"
 
-#, fuzzy
 msgid "Calendar"
-msgstr "標準"
+msgstr "カレンダー"
 
 msgid "Camera"
-msgstr ""
+msgstr "カメラ"
 
 msgid "Can I install software the Store does not list?"
-msgstr ""
+msgstr "Storeに表示されないソフトウェアもインストールできますか？"
 
 msgid "Can I see the boot menu again?"
-msgstr ""
+msgstr "起動メニューをまた表示できますか？"
 
 msgid "Can I use my own panel configuration?"
 msgstr "独自のパネル設定を使用できますか？"
@@ -9556,14 +9423,13 @@ msgid "cannot be upgraded with "
 msgstr "は、でアップグレードできません "
 
 msgid "Capture folder, format and recording settings."
-msgstr ""
+msgstr "キャプチャフォルダー、形式、録画の設定。"
 
-#, fuzzy
 msgid "Capturing the screen"
-msgstr "画面のロック"
+msgstr "画面をキャプチャする"
 
 msgid "Catalogue"
-msgstr ""
+msgstr "カタログ"
 
 msgid "CC BY-SA 3.0"
 msgstr "CC BY-SA 3.0"
@@ -9575,11 +9441,10 @@ msgid "Celluloid"
 msgstr "Celluloid"
 
 msgid "Certificate Viewer"
-msgstr ""
+msgstr "証明書ビューアー"
 
-#, fuzzy
 msgid "Change Password"
-msgstr " パスワード:"
+msgstr "パスワードを変更"
 
 msgid "Change repositories or roll back on the command line"
 msgstr "コマンドラインでリポジトリを変更したりバージョンを戻す"
@@ -9596,7 +9461,7 @@ msgstr "変更は に書き込まれます "
 msgid ""
 "Changing power, network, time, users, printing, Bluetooth or the NVIDIA "
 "driver"
-msgstr ""
+msgstr "電源、ネットワーク、時刻、ユーザー、印刷、Bluetooth、NVIDIAドライバーの変更"
 
 msgid "Changing the choice"
 msgstr "選択の変更"
@@ -9604,9 +9469,8 @@ msgstr "選択の変更"
 msgid "Changing the theme"
 msgstr "テーマの変更"
 
-#, fuzzy
 msgid "Characters"
-msgstr "文字 (GNOME)"
+msgstr "文字"
 
 msgid "Check again"
 msgstr "再確認"
@@ -9614,10 +9478,10 @@ msgstr "再確認"
 msgid ""
 "Check drive health, format a stick, open an encrypted drive and write a disk "
 "image from the UFLinux desktop."
-msgstr ""
+msgstr "UFLinuxデスクトップから、ドライブの健全性確認、USBメモリのフォーマット、暗号化ドライブを開く操作、ディスクイメージの書き込みができます。"
 
 msgid "Check for updates"
-msgstr ""
+msgstr "更新を確認"
 
 msgid "Check GTK and compositor window buttons against the "
 msgstr "GTK とコンポジターウィンドウのボタンを「 "
@@ -9697,9 +9561,8 @@ msgstr ""
 msgid "Choose your time zone using the map or search for a nearby city."
 msgstr "地図を使用してタイムゾーンを選択するか、近くの都市を検索します。"
 
-#, fuzzy
 msgid "Choosing where an app comes from"
-msgstr "各アセットの由来"
+msgstr "アプリケーションの提供元を選ぶ"
 
 msgid "CI and publishing"
 msgstr "CI と公開"
@@ -9715,7 +9578,7 @@ msgid "Clamp"
 msgstr "クランプ"
 
 msgid "Clean up network shares left behind by a dead connection."
-msgstr ""
+msgstr "切断された接続が残したネットワーク共有をクリーンアップします。"
 
 msgid "clear them all at once,"
 msgstr "すべて一度に消す、"
@@ -9800,9 +9663,8 @@ msgstr "色"
 msgid "Command"
 msgstr "コマンド"
 
-#, fuzzy
 msgid "Command line reference"
-msgstr "コマンドラインインストーラー"
+msgstr "コマンドラインリファレンス"
 
 msgid "Command-line installer"
 msgstr "コマンドラインインストーラー"
@@ -9905,7 +9767,7 @@ msgid "Connect to Wi-Fi or Bluetooth"
 msgstr "Wi-Fi または Bluetooth に接続"
 
 msgid "Connected, but nothing loads."
-msgstr ""
+msgstr "接続しているのに何も読み込めない。"
 
 msgid "ConnMan"
 msgstr "ConnMan"
@@ -9957,7 +9819,7 @@ msgid "ConnMan's SNTP client only"
 msgstr "ConnMan の SNTP クライアントのみ"
 
 msgid "Console only"
-msgstr ""
+msgstr "コンソールのみ"
 
 msgid "Contents"
 msgstr "内容"
@@ -9977,9 +9839,8 @@ msgstr "貢献"
 msgid "Control a running MPRIS-compatible player"
 msgstr "実行中の MPRIS 互換プレイヤーを制御"
 
-#, fuzzy
 msgid "Controlling the desktop"
-msgstr "常駐プロセスの制御"
+msgstr "デスクトップを操作する"
 
 msgid "Controlling the resident process"
 msgstr "常駐プロセスの制御"
@@ -9994,7 +9855,7 @@ msgstr ""
 "ンセルします。"
 
 msgid "Copy symbols and emoji"
-msgstr ""
+msgstr "記号と絵文字のコピー"
 
 msgid "Covers the ISOs"
 msgstr "ISO を対象とします"
@@ -10005,15 +9866,14 @@ msgstr "CPU の種類"
 msgid "CPU vulnerability workarounds"
 msgstr "CPU 脆弱性の回避策"
 
-#, fuzzy
 msgid "CPU vulnerability workarounds are off by default."
-msgstr "CPU 脆弱性の回避策"
+msgstr "CPU脆弱性への対策は既定でオフです。"
 
 msgid "Create Desktop Shortcut"
 msgstr "デスクトップにショートカットを作成"
 
 msgid "Create Disk Image"
-msgstr ""
+msgstr "ディスクイメージを作成"
 
 msgid "Create your account"
 msgstr "アカウントの作成"
@@ -10126,10 +9986,10 @@ msgstr ""
 msgid ""
 "Debug\n"
 "mode"
-msgstr ""
+msgstr "デバッグモード"
 
 msgid "Debug mode"
-msgstr ""
+msgstr "デバッグモード"
 
 msgid "Decides"
 msgstr "決定します"
@@ -10155,7 +10015,7 @@ msgstr ""
 "の接続方法。"
 
 msgid "Delete home folder"
-msgstr ""
+msgstr "ホームフォルダーを削除"
 
 msgid ""
 "Deleting the cache directory costs one round of downloads and loses nothing "
@@ -10230,9 +10090,8 @@ msgstr "デバイスのチェックサム"
 msgid "Device disk images ("
 msgstr "デバイスのディスクイメージ（"
 
-#, fuzzy
 msgid "Device firmware versions are listed by "
-msgstr "デバイスイメージは "
+msgstr "デバイスのファームウェアのバージョンは "
 
 msgid "device image"
 msgstr "デバイスイメージ"
@@ -10324,23 +10183,20 @@ msgstr ""
 msgid "Disk"
 msgstr "ディスク"
 
-#, fuzzy
 msgid "Disk Image Mounter"
-msgstr "ディスクレイアウト"
+msgstr "ディスクイメージマウンター"
 
 msgid "Disk Image Writer"
-msgstr ""
+msgstr "ディスクイメージライター"
 
 msgid "Disk layout"
 msgstr "ディスクレイアウト"
 
-#, fuzzy
 msgid "Disks"
 msgstr "ディスク"
 
-#, fuzzy
 msgid "Disks and storage"
-msgstr "ドライブとネットワーク共有"
+msgstr "ディスクとストレージ"
 
 msgid "dismiss one notification with its close button,"
 msgstr "閉じるボタンで通知を 1 つ消す、"
@@ -10352,7 +10208,7 @@ msgid "Display language"
 msgstr "表示言語"
 
 msgid "Display language and regional formats."
-msgstr ""
+msgstr "表示言語と地域別の形式。"
 
 msgid "Display manager"
 msgstr "ディスプレイマネージャー"
@@ -10414,9 +10270,8 @@ msgstr ""
 msgid "Document Scanner"
 msgstr "Document Scanner"
 
-#, fuzzy
 msgid "Document Viewer"
-msgstr "Document Scanner"
+msgstr "ドキュメントビューアー"
 
 msgid "Documentation"
 msgstr "ドキュメント"
@@ -10427,12 +10282,11 @@ msgstr "ドキュメント"
 msgid "Documentation contributions"
 msgstr "ドキュメントへの貢献"
 
-#, fuzzy
 msgid "Documents"
-msgstr "ドキュメント"
+msgstr "Documents"
 
 msgid "does"
-msgstr ""
+msgstr "確かに"
 
 msgid "Does UFLinux use systemd?"
 msgstr "UFLinux は systemd を使用しますか？"
@@ -10485,16 +10339,16 @@ msgid "Dynamic"
 msgstr "動的"
 
 msgid "e"
-msgstr ""
+msgstr "e"
 
 msgid "Each card carries at most one badge, saying "
-msgstr ""
+msgstr "各カードには最大で1つのバッジが付きます。表示は "
 
 msgid ""
 "Each entry boots the same kernel with a different set of arguments, so "
 "nothing is\n"
 "installed or configured by choosing one:"
-msgstr ""
+msgstr "各項目は同じカーネルを異なる引数で起動するだけなので、どれを選んでもインストールや設定は行われません："
 
 msgid ""
 "Each panel has a gear that opens its full Settings page. Short lists fit "
@@ -10528,7 +10382,7 @@ msgid "EC NIST P-384 key and SHA-384"
 msgstr "EC NIST P-384 鍵と SHA-384"
 
 msgid "Edit Profile"
-msgstr ""
+msgstr "プロフィールを編集"
 
 msgid "Editing this site"
 msgstr "このサイトの編集"
@@ -10574,12 +10428,11 @@ msgstr ""
 "す。"
 
 msgid "Encrypted drives"
-msgstr ""
+msgstr "暗号化ドライブ"
 
 # Matched against installed GNOME translation catalogs.
-#, fuzzy
 msgid "Encryption"
-msgstr "アクション"
+msgstr "暗号化"
 
 msgid "End the process explicitly"
 msgstr "プロセスを明示的に終了する"
@@ -10606,7 +10459,7 @@ msgid "Enterprise Wi-Fi"
 msgstr "エンタープライズ Wi-Fi"
 
 msgid "Entry"
-msgstr ""
+msgstr "項目"
 
 msgid "Esc"
 msgstr "Esc"
@@ -10620,7 +10473,7 @@ msgstr "ESP"
 msgid ""
 "Every application that comes with UFLinux, what each one is for, and how to "
 "add or remove programs."
-msgstr ""
+msgstr "UFLinuxに付属するすべてのアプリケーション、その用途、プログラムの追加や削除の方法を説明します。"
 
 msgid "Every firmware class boots "
 msgstr "どの種類のファームウェアでも "
@@ -10665,7 +10518,7 @@ msgid ""
 "Every one of these is a polkit action owned by the program that offers it, "
 "so a\n"
 "script cannot quietly do any of them without the same check."
-msgstr ""
+msgstr "これらはすべて、それを提供するプログラムが所有するpolkitアクションです。同じ確認を飛ばしてスクリプトが内緒で実行することはできません。"
 
 msgid ""
 "Every size scales with installed RAM and is clamped, so a 1 GiB board and a "
@@ -10679,17 +10532,16 @@ msgid "Every target runs the Settings workspace unit tests ("
 msgstr "すべてのターゲットは、Settings ワークスペースのユニットテスト（"
 
 msgid "Every UFLinux system names its repository in a single line:"
-msgstr ""
+msgstr "すべてのUFLinuxシステムは、リポジトリを1行で指定します："
 
-#, fuzzy
 msgid "Everyday applications"
-msgstr " アプリケーション、"
+msgstr "日常的に使うアプリケーション"
 
 msgid ""
 "Everything a user changes is in the home folder, and removing the file "
 "resets that\n"
 "one thing to its default."
-msgstr ""
+msgstr "ユーザーが変更するものはすべてホームフォルダー内にあり、ファイルを削除すると、その項目だけが既定値に戻ります。"
 
 msgid "Everything reachable by mouse is reachable by keyboard, and the\n"
 msgstr "マウスで到達できるものはすべてキーボードでも到達でき、\n"
@@ -10698,7 +10550,7 @@ msgid "Everything that has a bootloader of its own uses "
 msgstr "独自のブートローダーを持つものはすべて、 を使用します "
 
 msgid "Everything the session knows about itself, as text."
-msgstr ""
+msgstr "セッションが自身について知っているすべてをテキストで出力します。"
 
 msgid "exact upstream bytes in the artwork lock"
 msgstr "アートワークロック内の正確なアップストリームバイト"
@@ -10707,7 +10559,7 @@ msgid "except"
 msgstr "例外"
 
 msgid "Expected: FlatPark publishes less metadata than Flathub. See "
-msgstr ""
+msgstr "想定どおりです。FlatParkはFlathubよりメタデータが少なめです。詳しくは "
 
 msgid "experimental"
 msgstr "実験的"
@@ -10733,9 +10585,8 @@ msgstr "UFLinux ソフトウェアを探索"
 msgid "Explore UFLinux Web Browser"
 msgstr "UFLinux Web ブラウザの探索"
 
-#, fuzzy
 msgid "Extra files in "
-msgstr "詳細は "
+msgstr "追加のファイルは "
 
 msgid "F2"
 msgstr "F2"
@@ -10765,7 +10616,6 @@ msgstr ""
 msgid "fetched and unpacked"
 msgstr "取得して展開"
 
-#, fuzzy
 msgid "File"
 msgstr "ファイル"
 
@@ -10785,16 +10635,16 @@ msgid "Files (UFLinux Files)"
 msgstr "ファイル (UFLinux 個のファイル)"
 
 msgid "Files can read the format but has not mounted it yet. Click "
-msgstr ""
+msgstr "Filesは形式を読み取れますが、まだマウントしていません。 "
 
 msgid "Files the packager did not want to overwrite"
-msgstr ""
+msgstr "パッケージャーが上書きしなかったファイル"
 
 msgid "Files, Store and reports"
-msgstr ""
+msgstr "Files、Store、レポート"
 
 msgid "Files' administrator mode"
-msgstr ""
+msgstr "Filesの管理者モード"
 
 msgid "Filesystem"
 msgstr "ファイルシステム"
@@ -10802,10 +10652,9 @@ msgstr "ファイルシステム"
 msgid "Filesystem under "
 msgstr "の下のファイルシステム "
 
-#, fuzzy
 msgid ""
 "Filter by repository, Alpine branch, architecture or maintainer, and tick "
-msgstr " 名前、リポジトリ、各アーキテクチャで使用できるターゲット、および "
+msgstr "リポジトリ、Alpineブランチ、アーキテクチャ、メンテナーで絞り込めます。 "
 
 msgid "Final signed APKs and "
 msgstr "最終的な署名済み APK と "
@@ -10822,12 +10671,11 @@ msgstr "ブラウザのコントロールを見つける"
 msgid "FIND YOUR WAY"
 msgstr "道順を見つける"
 
-#, fuzzy
 msgid "Find, install and update applications"
-msgstr "インストール済みのアプリケーション"
+msgstr "アプリケーションの検索、インストール、更新"
 
 msgid "Fingerprint"
-msgstr ""
+msgstr "フィンガープリント"
 
 msgid "Finish setup"
 msgstr "セットアップを完了"
@@ -10862,29 +10710,26 @@ msgstr "固定"
 msgid "Flathub"
 msgstr "Flathub"
 
-#, fuzzy
 msgid "Flatpak"
-msgstr "FlatPark"
+msgstr "Flatpak"
 
 msgid "Flatpak applications installed for all users"
-msgstr ""
+msgstr "全ユーザー向けにインストールされたFlatpakアプリケーション"
 
 msgid "Flatpak applications installed for you alone"
-msgstr ""
+msgstr "自分だけにインストールされたFlatpakアプリケーション"
 
 msgid ""
 "Flatpak applications share their runtimes, so Store updates all of them in "
 "one\n"
 "transaction — the same "
-msgstr ""
+msgstr "Flatpakアプリケーションはランタイムを共有するため、Storeはすべてを1回のトランザクションで更新します。これはパッケージソフトウェアを更新する "
 
-#, fuzzy
 msgid "Flatpak apps"
-msgstr ", これは Flatpak アプリケーションのための"
+msgstr "Flatpakアプリは"
 
-#, fuzzy
 msgid "Flatpak installs"
-msgstr "グラフィカルインストーラー"
+msgstr "Flatpakのインストール先"
 
 msgid "FlatPark"
 msgstr "FlatPark"
@@ -10907,13 +10752,11 @@ msgstr "フライアウトの PSS"
 msgid "Folder actions"
 msgstr "フォルダ操作"
 
-#, fuzzy
 msgid "Folders, archives, drives and network shares"
-msgstr "ドライブとネットワーク共有"
+msgstr "フォルダー、アーカイブ、ドライブ、ネットワーク共有"
 
-#, fuzzy
 msgid "Fonts"
-msgstr "フォント (GNOME)"
+msgstr "フォント"
 
 msgid "Footer links"
 msgstr "フッターリンク"
@@ -10940,23 +10783,21 @@ msgstr ""
 "のために古いスナップショットをオフラインに保存します。"
 
 msgid "for all users of this computer"
-msgstr ""
+msgstr "このコンピューターの全ユーザー向けにインストールされます"
 
 msgid ""
 "For an encrypted volume that used to open, check the keyboard layout: the\n"
 "passphrase is typed exactly as it looks."
-msgstr ""
+msgstr "以前開けた暗号化ボリュームの場合、キーボード配列を確認してください。パスフレーズは見たとおりに入力されています。"
 
-#, fuzzy
 msgid "For anything further, "
-msgstr "対応するドライバーなし"
+msgstr "それ以外の場合は "
 
 msgid "For contributors"
 msgstr "コントリビューター向け"
 
-#, fuzzy
 msgid "For packages, see "
-msgstr " サブパッケージ "
+msgstr "パッケージについては "
 
 msgid ""
 "For the details of how the page is wired — the command-line tools it calls, "
@@ -10967,21 +10808,17 @@ msgstr ""
 "にある polkit\n"
 "アクション、維持しているスキャナ表示 — は次を参照してください\n"
 
-#, fuzzy
 msgid "Force a second window."
-msgstr ""
-"\n"
-"snapped ウィンドウを復元します。"
+msgstr "2つ目のウィンドウを強制的に開きます。"
 
 msgid "Forget"
 msgstr "忘れる"
 
 msgid "Format Disk"
-msgstr ""
+msgstr "ディスクをフォーマット"
 
-#, fuzzy
 msgid "Format Partition"
-msgstr "パーティション"
+msgstr "パーティションをフォーマット"
 
 msgid ""
 "Format, folder, clipboard, flash, cursor capture, delay, recording target, "
@@ -10993,7 +10830,7 @@ msgstr ""
 "す。\n"
 
 msgid "Formatting a drive or changing partitions"
-msgstr ""
+msgstr "ドライブのフォーマットやパーティションの変更"
 
 msgid ""
 "Formatting a drive, or anything that changes a partition table, asks for "
@@ -11001,7 +10838,7 @@ msgid ""
 "password first. The same rules protect the system partition, so a mistake "
 "in\n"
 "Files cannot make the machine unbootable."
-msgstr ""
+msgstr "ドライブをフォーマットする操作や、パーティションテーブルを変更する操作では、最初にパスワードが求められます。同じルールがシステムパーティションも保護しているため、Filesで誤操作してもマシンが起動しなくなることはありません。"
 
 msgid "Formula"
 msgstr "数式"
@@ -11019,7 +10856,7 @@ msgid "Frequently asked questions"
 msgstr "よくある質問"
 
 msgid "From a script, the store answers to "
-msgstr ""
+msgstr "スクリプトからは、ストアは次の "
 
 msgid "From a terminal, "
 msgstr "ターミナルから、 "
@@ -11027,9 +10864,8 @@ msgstr "ターミナルから、 "
 msgid "From a terminal, without the GUI:"
 msgstr "GUI を使わずにターミナルから："
 
-#, fuzzy
 msgid "From the project"
-msgstr " と、プロジェクトの\n"
+msgstr "プロジェクト提供"
 
 msgid "From your first boot to your own build."
 msgstr "初回起動から、独自のビルドまで。"
@@ -11051,15 +10887,13 @@ msgstr ""
 "チェックします。"
 
 msgid "G"
-msgstr ""
+msgstr "G"
 
-#, fuzzy
 msgid "Games"
-msgstr " 名前 "
+msgstr "ゲーム"
 
-#, fuzzy
 msgid "Gaming"
-msgstr "命名"
+msgstr "Gaming"
 
 msgid "Generic ISO"
 msgstr "汎用 ISO"
@@ -11083,21 +10917,17 @@ msgstr ""
 msgid "Get the ISO for your machine and its "
 msgstr "お使いの機器とその "
 
-#, fuzzy
 msgid "Getting help"
-msgstr "GSettings デフォルト"
+msgstr "ヘルプを求める"
 
-#, fuzzy
 msgid "Getting into the repository"
-msgstr " リポジトリを指すレコード\n"
+msgstr "リポジトリへの登録"
 
-#, fuzzy
 msgid "Getting more applications"
-msgstr "設定 → デフォルトのアプリケーション"
+msgstr "アプリケーションを追加する"
 
-#, fuzzy
 msgid "Getting software"
-msgstr "ソフトウェアの選択"
+msgstr "ソフトウェアを入手する"
 
 msgid ""
 "GitHub schedules eleven independent package jobs for x86_64 and ten for each "
@@ -11152,7 +10982,7 @@ msgid "gpu-screen-recorder"
 msgstr "gpu-screen-recorder"
 
 msgid "gpu-unlock"
-msgstr ""
+msgstr "gpu-unlock"
 
 msgid "Graphical installer"
 msgstr "グラフィカルインストーラー"
@@ -11194,29 +11024,18 @@ msgstr "GTK3 と GTK4"
 msgid "GTK3 and GTK4 read XDG "
 msgstr "GTK3 と GTK4 は XDG を読み取ります "
 
-#, fuzzy
 msgid ""
 "GTK3, GTK4 and Mako select the architecture's default icon theme.\n"
 "The desktop shell takes its application icons from the configured GTK icon "
 "theme."
-msgstr ""
-"GTK3、GTK4、ReGreet および Mako は、アーキテクチャのデフォルトのアイコンテー"
-"マを選択します。\n"
-"デスクトップシェルは、設定された GTK アイコンテーマからアプリケーションのアイ"
-"コンを取得します。"
+msgstr "GTK3、GTK4、Makoは、アーキテクチャの既定のアイコンテーマを選択します。\nデスクトップシェルは、設定されたGTKアイコンテーマからアプリケーションアイコンを取得します。"
 
-#, fuzzy
 msgid ""
 "GTK3, GTK4 and Mako select the packaged theme for the architecture.\n"
 "Adwaita supplies fallback icons, and personal preferences override defaults. "
 "The pointer uses the\n"
 "Adwaita dark scheme of the "
-msgstr ""
-"GTK3、GTK4、ReGreet および Mako は、アーキテクチャにパッケージ化されたテーマ"
-"を選択します。\n"
-"Adwaita はフォールバックアイコンを提供し、個人設定はデフォルトを上書きしま"
-"す。ポインタには、\n"
-" の Adwaita ダークテーマが使用されます "
+msgstr "GTK3、GTK4、Makoは、アーキテクチャ向けにパッケージ化されたテーマを選択します。\nAdwaitaはフォールバック用のアイコンを提供し、個人の設定が既定値より優先されます。ポインターには、 "
 
 msgid ""
 "GUI, desktop shell, capture tool, daemon compatibility package, system "
@@ -11239,7 +11058,7 @@ msgstr ""
 "H.264 は、mstsc、FreeRDP、Remmina などのネイティブクライアント向けです。 "
 
 msgid "Hands over to the firmware's own setup screen. Modern PCs only."
-msgstr ""
+msgstr "ファームウェア自身の設定画面に引き継ぎます。最近のPCのみです。"
 
 msgid "hardinfo2"
 msgstr "hardinfo2"
@@ -11265,7 +11084,7 @@ msgstr ""
 "をクリーンに保つために必要です。"
 
 msgid "Hardware inventory, live sensors, and an export for support"
-msgstr ""
+msgstr "ハードウェア一覧、リアルタイムセンサー、サポート用のエクスポート"
 
 msgid ""
 "Hardware support, available apps, and installer options vary by image. See\n"
@@ -11300,7 +11119,7 @@ msgstr ""
 "統合アーカイブの追加アップロードとダウンロードを回避します。"
 
 msgid "Hide user accounts on the sign-in screen"
-msgstr ""
+msgstr "サインイン画面でユーザーアカウントを非表示"
 
 msgid "Historical artifacts"
 msgstr "過去の成果物"
@@ -11342,10 +11161,10 @@ msgstr ""
 msgid ""
 "How a program becomes an application on UFLinux — the recipe, the pin, the "
 "metadata that makes it appear, and how it reaches a user's Store."
-msgstr ""
+msgstr "プログラムがUFLinuxのアプリケーションになるまで — レシピ、固定、表示に使うメタデータ、ユーザーのStoreに届くまでを説明します。"
 
 msgid "How do I know a drive is about to fail?"
-msgstr ""
+msgstr "ドライブが故障する前兆はどうやって分かりますか？"
 
 msgid "How do I report a problem?"
 msgstr "問題を報告するにはどうすればよいですか？"
@@ -11360,9 +11179,8 @@ msgstr "プレーンな Alpine との違い"
 msgid "How it is built"
 msgstr "ビルド方法"
 
-#, fuzzy
 msgid "How it is compiled"
-msgstr "ビルド方法"
+msgstr "コンパイル方法"
 
 msgid "How it is put together"
 msgstr "構成方法"
@@ -11377,7 +11195,7 @@ msgid "How it works"
 msgstr "動作原理"
 
 msgid "How long a copy may be cached"
-msgstr ""
+msgstr "コピーをキャッシュできる期間"
 
 msgid "How much memory do I need?"
 msgstr "どのくらいのメモリが必要ですか？"
@@ -11389,7 +11207,7 @@ msgid "How solid is this?"
 msgstr "このシステムはどの程度堅牢ですか？"
 
 msgid "How the server answers"
-msgstr ""
+msgstr "サーバーの応答方法"
 
 msgid "how the swapfile is created"
 msgstr "スワップファイルの作成方法"
@@ -11414,7 +11232,7 @@ msgstr ""
 msgid ""
 "How UFLinux handles the root account, passwords, polkit prompts, network "
 "exposure and the choices a desktop makes for privacy."
-msgstr ""
+msgstr "UFLinuxでのrootアカウント、パスワード、polkitの確認、ネットワークへの露出、デスクトップがプライバシーについて選ぶ方針を説明します。"
 
 msgid ""
 "How UFLinux images are built locally, the build stages, and what lands in "
@@ -11468,7 +11286,7 @@ msgid "Id"
 msgstr "ID"
 
 msgid "If a drive stops answering"
-msgstr ""
+msgstr "ドライブが応答しなくなったら"
 
 msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it "
@@ -11507,12 +11325,12 @@ msgstr "デスクトップが現れないとき"
 
 msgid ""
 "If the desktop now starts, the old folder holds the setting that broke it."
-msgstr ""
+msgstr "デスクトップが起動するようになったなら、古いフォルダーに問題の原因となる設定が残っています。"
 
 msgid ""
 "If things are right now, the setting that caused it is in the folder you "
 "moved.\n"
-msgstr ""
+msgstr "正常に戻ったなら、原因となった設定は、移動したフォルダーにあります。\n"
 
 msgid "If you are the owner, go straight to the language selection below."
 msgstr "所有者の場合は、以下の言語選択に直接進んでください。"
@@ -11528,12 +11346,11 @@ msgstr ""
 msgid "Image compatibility"
 msgstr "イメージの互換性"
 
-#, fuzzy
 msgid "Image Viewer"
-msgstr " イメージビューアと "
+msgstr "画像ビューアー"
 
 msgid "Images are not served from the package repository. They come from\n"
-msgstr ""
+msgstr "イメージはパッケージリポジトリからは配信されません。配信元は\n"
 
 msgid "Images are published with Zstandard level 12 compression. See\n"
 msgstr "イメージは Zstandard レベル 12 圧縮で公開されます。参照\n"
@@ -11559,9 +11376,8 @@ msgstr ""
 msgid "In "
 msgstr "内 "
 
-#, fuzzy
 msgid "In a terminal, prefix the command with "
-msgstr " ターミナルは、 "
+msgstr "ターミナルでは、コマンドの前に "
 
 msgid "In Files, select local files and choose "
 msgstr "ファイルで、ローカルファイルを選択し、 "
@@ -11581,22 +11397,21 @@ msgid ""
 "polkit. Nothing runs as root permanently on your behalf: a helper starts, "
 "does the\n"
 "one job, and exits."
-msgstr ""
+msgstr "デスクトップでは、権限が必要な操作でpolkitを通じて同じパスワードを求められます。あなたの代わりにrootとして常駐するものはなく、ヘルパーが起動して1つの作業を行い、終了します。"
 
 msgid "In the installer, use the network button or choose "
 msgstr "インストーラーではネットワークボタンを使うか、 "
 
 msgid "In your home folder, under "
-msgstr ""
+msgstr "ホームフォルダー内の "
 
 msgid "Inactivity"
 msgstr "無操作"
 
-#, fuzzy
 msgid ""
 "Include\n"
 "older versions"
-msgstr "含まれる拡張機能"
+msgstr "古いバージョンも含める"
 
 msgid "Include a PReP boot partition."
 msgstr "PReP ブートパーティションを含める。"
@@ -11659,9 +11474,8 @@ msgstr "インストール"
 msgid "Installation defaults"
 msgstr "インストール時のデフォルト"
 
-#, fuzzy
 msgid "Installation images"
-msgstr "インストール"
+msgstr "インストールイメージ"
 
 msgid "installed"
 msgstr "インストール済み"
@@ -11691,12 +11505,11 @@ msgstr "インストール済み RAM"
 msgid "Installed XFS roots have "
 msgstr "インストール済みの XFS ルートには "
 
-#, fuzzy
 msgid "Installing"
 msgstr "インストール"
 
 msgid "Installing a package that is not signed by a key you trust"
-msgstr ""
+msgstr "信頼する鍵で署名されていないパッケージのインストール"
 
 msgid ""
 "Installing a server package, of course. There is no firewall enabled by "
@@ -11704,16 +11517,16 @@ msgid ""
 "because there is nothing behind it to protect; if you install a listening "
 "service,\n"
 "add the filtering you want with it."
-msgstr ""
+msgstr "もちろん、サーバーパッケージをインストールする場合です。ファイアウォールは既定では有効になっていません。守るべきものが後ろにないためです。待ち受けサービスをインストールするなら、望むフィルタリングも併せて追加してください。"
 
 msgid "Installing and updating software"
 msgstr "ソフトウェアのインストールと更新"
 
 msgid "Installing for everyone or just for you"
-msgstr ""
+msgstr "全員または自分だけにインストールする"
 
 msgid "Installing or removing an application from an official source"
-msgstr ""
+msgstr "公式ソースからのアプリケーションのインストールまたは削除"
 
 msgid ""
 "Installs the custom packages through apk, tests a headless desktop and "
@@ -11740,9 +11553,8 @@ msgstr "Bluetooth はサポートされていますか？"
 msgid "Is GNOME or KDE required?"
 msgstr "GNOME または KDE は必須ですか？"
 
-#, fuzzy
 msgid "Is there a firewall?"
-msgstr "VPN はありますか？"
+msgstr "ファイアウォールはありますか？"
 
 msgid "Is there a VPN?"
 msgstr "VPN はありますか？"
@@ -11785,7 +11597,7 @@ msgid "issue tracker of the documentation repo"
 msgstr "ドキュメントリポジトリの問題トラッカー"
 
 msgid "It builds and runs on all four architectures, or explains why not."
-msgstr ""
+msgstr "4つのアーキテクチャすべてでビルドして実行できるか。できない場合は理由が説明されているか。"
 
 msgid "It is disabled by default."
 msgstr "デフォルトでは無効です。"
@@ -11793,13 +11605,13 @@ msgstr "デフォルトでは無効です。"
 msgid ""
 "It may only exist as a Flatpak, or as a package Store hides because it is a "
 "system tool. Turn on "
-msgstr ""
+msgstr "Flatpakとしてしか存在しないか、システムツールとしてStoreが隠しているパッケージのどちらかです。 "
 
 msgid ""
 "It takes the target disk, the account to create, a hostname and any number "
 "of\n"
 "optional suites, and it refuses to touch a disk you have not named.\n"
-msgstr ""
+msgstr "対象ディスク、作成するアカウント、ホスト名、任意の数のオプションスイートを受け付け、名前を指定していないディスクには触れません。\n"
 
 msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
 msgstr ""
@@ -11836,7 +11648,7 @@ msgstr ""
 "ジの D-Bus ルールを保持してください: グループ "
 
 msgid "Its runtime dependencies are the tools its features actually use."
-msgstr ""
+msgstr "実行時の依存関係は、機能が実際に使うツールになっているか。"
 
 msgid "iwd"
 msgstr "iwd"
@@ -11845,10 +11657,10 @@ msgid "Keep the Alpine branch on a currently supported release with "
 msgstr "Alpine ブランチは、現在サポートされているリリースで "
 
 msgid "Keeping Flatpaks up to date"
-msgstr ""
+msgstr "Flatpakを最新の状態に保つ"
 
 msgid "Keeping it current"
-msgstr ""
+msgstr "最新の状態を保つ"
 
 msgid ""
 "Keeping the Alpine base current, upgrading pinned inputs, signing keys and "
@@ -11858,7 +11670,7 @@ msgstr ""
 "アップグレード。"
 
 msgid "Keeping the machine honest"
-msgstr ""
+msgstr "マシンを正しく保つ"
 
 msgid "Kernel"
 msgstr "カーネル"
@@ -11866,9 +11678,8 @@ msgstr "カーネル"
 msgid "Kernel and system tuning"
 msgstr "カーネルとシステムチューニング"
 
-#, fuzzy
 msgid "Kernel arguments it adds"
-msgstr "カーネルは以下でビルドされます\n"
+msgstr "追加するカーネル引数"
 
 msgid "kernel is not one of these origins."
 msgstr "カーネルはこれらのソースのいずれにも該当しません。"
@@ -11877,7 +11688,7 @@ msgid ""
 "Kernel modules are signed by a UFLinux key, so a module that did not come "
 "from a\n"
 "UFLinux package is not loaded without a policy change. See\n"
-msgstr ""
+msgstr "カーネルモジュールはUFLinuxの鍵で署名されているため、ポリシーを変更しない限り、UFLinuxパッケージ由来でないモジュールは読み込まれません。詳しくは\n"
 
 msgid "Kernel names are UFLinux "
 msgstr "カーネル名は UFLinux です "
@@ -11931,7 +11742,7 @@ msgid "Layer"
 msgstr "レイヤー"
 
 msgid "Layout, rotation and scale of each display."
-msgstr ""
+msgstr "各ディスプレイのレイアウト、回転、スケール。"
 
 msgid "Leaf logo"
 msgstr "リーフのロゴ"
@@ -11974,11 +11785,8 @@ msgstr ""
 "設定されたすべての実行で、ライブブート、インストール、およびインストール後の"
 "再起動を行います。BIOS は hwsim を通じて Wi-Fi も検証します。"
 
-#, fuzzy
 msgid "Live CPU, memory, disk, network and process activity"
-msgstr ""
-"Mission Center で CPU、メモリ、ディスク、ネットワーク、プロセスの活動をリアル"
-"タイムに確認します。"
+msgstr "CPU、メモリー、ディスク、ネットワーク、プロセスの状態をリアルタイム表示"
 
 msgid "live image"
 msgstr "ライブ イメージ"
@@ -12001,9 +11809,8 @@ msgstr "ライブシリアルログイン"
 msgid "Live session credentials"
 msgstr "ライブセッションの認証情報"
 
-#, fuzzy
 msgid "Local audio"
-msgstr "場所"
+msgstr "ローカルの音声"
 
 msgid "locale implementation notes"
 msgstr "ロケールの実装に関する説明を参照してください"
@@ -12017,9 +11824,8 @@ msgstr "ロック"
 msgid "Lock the screen"
 msgstr "画面をロック"
 
-#, fuzzy
 msgid "Locked"
-msgstr "ロック"
+msgstr "ロック中"
 
 msgid "locked root"
 msgstr "ロックされた root"
@@ -12037,20 +11843,19 @@ msgid "Logging in and locking"
 msgstr "ログインとロック"
 
 msgid "Logical Volumes"
-msgstr ""
+msgstr "論理ボリューム"
 
 msgid "login screen"
 msgstr "ログイン画面"
 
-#, fuzzy
 msgid "Look at the drive in "
-msgstr "でドライブを選択します "
+msgstr "ドライブを "
 
 msgid "Loupe"
 msgstr "ルーペ"
 
 msgid "Low space"
-msgstr ""
+msgstr "空き容量不足"
 
 msgid "LVM"
 msgstr "LVM"
@@ -12064,9 +11869,8 @@ msgstr "m"
 msgid "Machines and boards"
 msgstr "マシンとボード"
 
-#, fuzzy
 msgid "Mail, with a "
-msgstr "、それぞれ "
+msgstr "メール。 "
 
 msgid "Main navigation"
 msgstr "メインナビゲーション"
@@ -12096,7 +11900,7 @@ msgid "Make default"
 msgstr "既定に設定"
 
 msgid "Making it look right"
-msgstr ""
+msgstr "見た目を正しく整える"
 
 msgid "Mako"
 msgstr "Mako"
@@ -12114,11 +11918,10 @@ msgid "Manage → Repositories"
 msgstr "管理 → リポジトリ"
 
 msgid "Manage → Sign-in background"
-msgstr ""
+msgstr "Manage → Sign-in background"
 
-#, fuzzy
 msgid "Manage → Sign-in screen"
-msgstr "管理 → 環境設定"
+msgstr "Manage → Sign-in screen"
 
 msgid "Manage → Updates"
 msgstr "管理 → 更新"
@@ -12235,9 +12038,8 @@ msgstr "ほとんどのデスクトップマシンには、 "
 msgid "Motion"
 msgstr "モーション"
 
-#, fuzzy
 msgid "Mount"
-msgstr "マウント先: "
+msgstr "マウント"
 
 msgid "Mount at "
 msgstr "マウント先: "
@@ -12249,7 +12051,7 @@ msgstr ""
 "ます\n"
 
 msgid "Mounting your own USB stick or card"
-msgstr ""
+msgstr "自分のUSBメモリまたはカードのマウント"
 
 msgid "Move the window to an adjacent display"
 msgstr "ウィンドウを隣接するディスプレイに移動"
@@ -12264,24 +12066,23 @@ msgid "Multiple monitors"
 msgstr "マルチモニター"
 
 msgid "Music"
-msgstr ""
+msgstr "Music"
 
 msgid "Music Player"
-msgstr ""
+msgstr "音楽プレーヤー"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Mute"
 msgstr "ミュート"
 
-#, fuzzy
 msgid "My Account"
-msgstr " アカウント;"
+msgstr "自分のアカウント"
 
 msgid "n"
 msgstr "n"
 
 msgid "Names in your language"
-msgstr ""
+msgstr "各言語での名前"
 
 msgid "Naming"
 msgstr "命名"
@@ -12336,7 +12137,7 @@ msgstr ""
 "ワーク共有に接続します。"
 
 msgid "needs a reboot afterwards"
-msgstr ""
+msgstr "その後に再起動が必要"
 
 msgid "Neither. The session is Pila, the "
 msgstr "どちらもありません。セッションは Pila、 "
@@ -12348,7 +12149,7 @@ msgid "Network setup with example Wi-Fi and the option to continue offline"
 msgstr "Wi-Fi の例とオフラインで続行するオプションを備えたネットワーク設定"
 
 msgid "Network, Bluetooth, sound, power, displays, users and the desktop"
-msgstr ""
+msgstr "ネットワーク、Bluetooth、サウンド、電源、ディスプレイ、ユーザー、デスクトップ"
 
 msgid "Networking"
 msgstr "ネットワーク"
@@ -12389,9 +12190,8 @@ msgstr "新しいレイアウト"
 msgid "New Shortcut…"
 msgstr "新しいショートカット…"
 
-#, fuzzy
 msgid "NIST P-384, SHA-384"
-msgstr "EC NIST P-384 鍵と SHA-384"
+msgstr "NIST P-384、SHA-384"
 
 msgid "No artificial delay is added to a normal boot either way."
 msgstr "通常の起動には、どちらの場合も人工的な遅延は追加されません。"
@@ -12404,7 +12204,7 @@ msgid ""
 "for one to\n"
 "protect. What that means for a machine on a shared network, and what changes "
 "it, is in\n"
-msgstr ""
+msgstr "ファイアウォールは有効になっていません。デスクトップでは保護対象となる待ち受けサービスをインストールしないためです。共有ネットワーク上のマシンにとっての意味と、状況を変えるものは\n"
 
 msgid "No global "
 msgstr "グローバル な "
@@ -12425,10 +12225,10 @@ msgstr "対応するドライバーなし"
 msgid ""
 "No sound usually means the wrong output is selected, not that audio is "
 "broken. Open\n"
-msgstr ""
+msgstr "音が出ない場合、たいていは音声が壊れているのではなく、出力先の選択が違います。\n"
 
 msgid "No tool on this machine can read that format."
-msgstr ""
+msgstr "このマシンには、その形式を読み取れるツールがありません。"
 
 msgid ""
 "No. It is OpenRC, as Alpine is. Boot services run in parallel where "
@@ -12449,7 +12249,7 @@ msgid "Non-native architectures need QEMU user emulation and "
 msgstr "ネイティブ以外のアーキテクチャには QEMU ユーザーエミュレーションと "
 
 msgid "None"
-msgstr ""
+msgstr "なし"
 
 msgid ""
 "None of this is a fork of Alpine. UFLinux builds a set of custom packages on "
@@ -12467,7 +12267,7 @@ msgid "not"
 msgstr "しない"
 
 msgid "Not mounted"
-msgstr ""
+msgstr "未マウント"
 
 msgid "Not supported. UEFI images boot with Secure Boot "
 msgstr ""
@@ -12484,13 +12284,13 @@ msgid "Notes for Pi users"
 msgstr "Pi ユーザー向けの注記"
 
 msgid "Nothing after the firmware logo."
-msgstr ""
+msgstr "ファームウェアのロゴの後、何も表示されない。"
 
 msgid "Nothing happens when I press Print Screen."
-msgstr ""
+msgstr "Print Screenを押しても何も起きない。"
 
 msgid "Nothing in your own session; the first system change asks."
-msgstr ""
+msgstr "自分のセッションでは不要で、最初のシステム変更時に求められます。"
 
 msgid ""
 "Nothing is read from a board table. The service looks at the machine it is "
@@ -12511,9 +12311,8 @@ msgstr ""
 "ません。ダウンロードされたインデックスは届いたまま保持され、要求があればオフ"
 "ラインでそれらからキャッシュが再構築されます。"
 
-#, fuzzy
 msgid "Nothing."
-msgstr "何もしない"
+msgstr "不要。"
 
 msgid "notification centre"
 msgstr "通知センター"
@@ -12532,7 +12331,7 @@ msgid "NVIDIA Graphics"
 msgstr "NVIDIA グラフィックス"
 
 msgid "NVIDIA machines and gpu-unlock"
-msgstr ""
+msgstr "NVIDIAマシンとgpu-unlock"
 
 msgid "NVIDIA-enabled x86_64 installations"
 msgstr "NVIDIA 有効な x86_64 インストール"
@@ -12571,9 +12370,8 @@ msgstr ""
 msgid "On a "
 msgstr "次の "
 
-#, fuzzy
 msgid "On a machine that runs the NVIDIA driver, "
-msgstr "）、および NVIDIA ドライバーのインストールまたは削除（"
+msgstr "NVIDIAドライバーで動作するマシンでは、 "
 
 msgid "On an Ubuntu 26.04 build host, install "
 msgstr "Ubuntu 26.04 ビルドホストでは、インストールします "
@@ -12619,9 +12417,8 @@ msgid ""
 "logotype below the firmware logo when the ACPI "
 msgstr "利用可能なディスプレイがあるシステムでは、Plymouth は ACPI の "
 
-#, fuzzy
 msgid "On the "
-msgstr "を開く "
+msgstr "次の "
 
 msgid "On the live image, the desktop logs in automatically as "
 msgstr "ライブイメージでは、デスクトップは として自動的にログインします "
@@ -12667,17 +12464,16 @@ msgid "One disk, both firmware classes"
 msgstr "1 つのディスク、両方のファームウェアクラス"
 
 msgid "One line, two publishers"
-msgstr ""
+msgstr "1行に2つの公開者"
 
 msgid "One package, addressed by its own checksum."
-msgstr ""
+msgstr "パッケージ1つ分。自身のチェックサムで指定します。"
 
 msgid "One sidecar per image"
 msgstr "イメージごとに 1 つのサイドカー"
 
-#, fuzzy
 msgid "One source did not answer."
-msgstr "リポジトリが応答しない場合"
+msgstr "あるソースが応答しなかった。"
 
 msgid "only"
 msgstr "のみ"
@@ -12697,7 +12493,7 @@ msgstr ""
 "ため、カーネルに zswap がないボードでも、圧縮スワップと 付きで起動します "
 
 msgid "Only me"
-msgstr ""
+msgstr "自分だけ"
 
 msgid ""
 "Only one screen can control setup at a time. To switch screens, return to\n"
@@ -12711,9 +12507,8 @@ msgstr "PowerPC のみが Alpine の汎用カーネルを使用します。"
 msgid "Open "
 msgstr "メニューから "
 
-#, fuzzy
 msgid "Open a "
-msgstr "メニューから "
+msgstr "次のいずれかのファイルを開いて "
 
 msgid ""
 "Open a destination folder and a source folder in two tabs. Right-click the\n"
@@ -12722,7 +12517,7 @@ msgstr ""
 "宛先フォルダと元フォルダを2つのタブで開きます。2番目のタブを右クリックして "
 
 msgid "Open a folder in Files, or a new tab in a running window."
-msgstr ""
+msgstr "Filesでフォルダーを開きます。実行中のウィンドウでは新しいタブを開きます。"
 
 msgid ""
 "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, "
@@ -12761,15 +12556,14 @@ msgstr "ドキュメントスキャナーを開く"
 msgid "Open Live Shell"
 msgstr "ライブシェルを開く"
 
-#, fuzzy
 msgid "Open one application's page."
-msgstr "アプリケーションを開いてピン留めする"
+msgstr "指定したアプリケーションのページを開きます。"
 
 msgid "Open taskbar Search"
 msgstr "タスクバーを開く 検索"
 
 msgid "Open that page and press its install button."
-msgstr ""
+msgstr "そのページを開いてインストールボタンを押します。"
 
 msgid "Open the "
 msgstr "を開く "
@@ -12787,7 +12581,7 @@ msgid "Open the Start menu"
 msgstr "スタートメニューを開く"
 
 msgid "Open, create and extract archives"
-msgstr ""
+msgstr "アーカイブの展開、作成、抽出"
 
 msgid "Opening a terminal"
 msgstr "ターミナルを開く"
@@ -12876,7 +12670,6 @@ msgid "out of process"
 msgstr "プロセス外"
 
 # Matched against installed GNOME translation catalogs.
-#, fuzzy
 msgid "Output"
 msgstr "出力"
 
@@ -12919,30 +12712,23 @@ msgstr "パッケージ カタログ"
 msgid "Package repository"
 msgstr "パッケージリポジトリ"
 
-#, fuzzy
 msgid "packaged"
-msgstr "パッケージ"
+msgstr "パッケージ化"
 
-#, fuzzy
 msgid "Packaged applications live in the "
-msgstr ""
-"\n"
-"パッケージであり、\n"
-"で有効になっています。 "
+msgstr "パッケージ化されたアプリケーションは、 "
 
 msgid "Packaged desktop defaults"
 msgstr "パッケージ化されたデスクトップの既定値"
 
-#, fuzzy
 msgid "packages"
 msgstr "パッケージ"
 
 msgid "Packages"
 msgstr "パッケージ"
 
-#, fuzzy
 msgid "Packages and repositories"
-msgstr "パッケージリポジトリ"
+msgstr "パッケージとリポジトリ"
 
 msgid "Packages catalog"
 msgstr "パッケージカタログ"
@@ -12987,13 +12773,13 @@ msgid "Partition"
 msgstr "パーティション"
 
 msgid "Partitions, file systems, encryption, health checks and disk images"
-msgstr ""
+msgstr "パーティション、ファイルシステム、暗号化、健全性チェック、ディスクイメージ"
 
 msgid ""
 "Passwords you type into the desktop are kept where a desktop should keep "
 "them:\n"
 "Email uses the system keyring, and Files keeps network-share credentials in\n"
-msgstr ""
+msgstr "デスクトップに入力したパスワードは、デスクトップとしてあるべき場所に保存されます。\nEmailはシステムキーリングを使い、Filesはネットワーク共有の認証情報を\n"
 
 msgid "patched ConnMan: runtime, OpenRC, dev, docs, debug (seven)"
 msgstr ""
@@ -13010,7 +12796,7 @@ msgid ""
 "rather than a fork. Each one carries a comment saying what it does and why "
 "UFLinux\n"
 "wants it, and the goal is always to send it upstream and delete the file."
-msgstr ""
+msgstr "パッチは、上流にまだ存在しない下流の変更を、フォークではなく一連のパッチとして保持するものです。それぞれに何をするか、なぜUFLinuxが必要とするかを説明するコメントを付け、常に上流に送ってファイルを削除することを目指します。"
 
 msgid "Path"
 msgstr "パス"
@@ -13074,12 +12860,11 @@ msgstr ""
 "のバックライト、バッテリーの遷移およびサスペンド/レジュームには、個別のハード"
 "ウェアテストが必要です — 参照：\n"
 
-#, fuzzy
 msgid "Pictures"
-msgstr "アーキテクチャ"
+msgstr "Pictures"
 
 msgid "Pictures, with rotation and zoom"
-msgstr ""
+msgstr "回転や拡大・縮小に対応した画像表示"
 
 msgid "Pictures/Screenshots"
 msgstr "Pictures/Screenshots"
@@ -13112,10 +12897,10 @@ msgstr ""
 "ではサポートされていません。"
 
 msgid "Pinned applications and the panel's position."
-msgstr ""
+msgstr "ピン留めしたアプリケーションとパネルの位置。"
 
 msgid "Pins are re-checked once a day by a script per package: "
-msgstr ""
+msgstr "パッケージごとのスクリプトが、毎日1回固定先を確認し直します： "
 
 msgid "PipeWire and WirePlumber, with "
 msgstr "PipeWire と WirePlumber、および "
@@ -13135,14 +12920,13 @@ msgid "pkgs.uflinux.org"
 msgstr "pkgs.uflinux.org"
 
 msgid "Plain text and source files"
-msgstr ""
+msgstr "プレーンテキストとソースファイル"
 
 msgid "Playback controls"
 msgstr "再生コントロール"
 
-#, fuzzy
 msgid "Plugging something in"
-msgstr "問題が発生した場合"
+msgstr "デバイスを接続する"
 
 msgid "Pointer"
 msgstr "ポインタ"
@@ -13165,9 +12949,8 @@ msgstr "電源アクション"
 msgid "Power management"
 msgstr "電源管理"
 
-#, fuzzy
 msgid "power profile"
-msgstr "）、電力プロファイル（"
+msgstr "電源プロファイル"
 
 msgid "Power profile drop-ins"
 msgstr "電源プロファイルのドロップイン"
@@ -13197,26 +12980,22 @@ msgid "Press Print Screen to choose the part of the desktop to capture."
 msgstr ""
 "Print Screen キーを押して、キャプチャするデスクトップの領域を選択します。"
 
-#, fuzzy
 msgid "Preview and install fonts"
-msgstr "アプリの検索とインストール"
+msgstr "フォントのプレビューとインストール"
 
 msgid "Previous gzip/XZ image"
 msgstr "従来の gzip/XZ イメージ"
 
-#, fuzzy
 msgid ""
 "Print\n"
 "Screen"
 msgstr "Print Screen"
 
-#, fuzzy
 msgid "Print "
-msgstr "印刷"
+msgstr "次のコマンドを実行します： "
 
-#, fuzzy
 msgid "Print Preview"
-msgstr "Print Screen"
+msgstr "印刷プレビュー"
 
 msgid "Print Screen"
 msgstr "Print Screen"
@@ -13241,7 +13020,7 @@ msgid "Printing and scanning ship "
 msgstr "印刷とスキャンは "
 
 msgid "Printing shows no printers."
-msgstr ""
+msgstr "印刷にプリンターが表示されない。"
 
 msgid "Privacy and video playback"
 msgstr "プライバシーと動画再生"
@@ -13258,27 +13037,23 @@ msgstr "問題"
 msgid "Process"
 msgstr "プロセス"
 
-#, fuzzy
 msgid "Process Viewer"
-msgstr "プロセス"
+msgstr "プロセスビューアー"
 
 msgid "Processes"
 msgstr "プロセス"
 
-#, fuzzy
 msgid "Processes in a terminal"
-msgstr "ターミナルを開く"
+msgstr "ターミナル内のプロセス"
 
 msgid "Processor"
 msgstr "プロセッサ"
 
-#, fuzzy
 msgid "Project"
-msgstr "取り出し"
+msgstr "プロジェクト"
 
-#, fuzzy
 msgid "Prompt"
-msgstr " プロンプト"
+msgstr "認証"
 
 msgid "Provenance control"
 msgstr "プロベナンス制御"
@@ -13302,7 +13077,7 @@ msgstr ""
 "い。"
 
 msgid "published by its upstream"
-msgstr ""
+msgstr "自ら公開"
 
 msgid "Pull requests, pushes to "
 msgstr "Pull リクエスト、へのプッシュ "
@@ -13345,11 +13120,10 @@ msgid "R"
 msgstr "R"
 
 msgid "Radio state and paired devices. The other verbs drive pairing."
-msgstr ""
+msgstr "無線の状態とペアリング済みデバイスを表示します。それ以外の動詞はペアリングを操作します。"
 
-#, fuzzy
 msgid "Radios and the whole stack."
-msgstr "システム全体をどう読み取るか"
+msgstr "無線とネットワークスタック全体を表示します。"
 
 msgid ""
 "Raise the scale to make text and icons larger on a high-resolution display."
@@ -13381,29 +13155,26 @@ msgstr ""
 "に削除することがありません。"
 
 msgid "Read "
-msgstr ""
+msgstr "次に "
 
-#, fuzzy
 msgid "Read a PDF, with a "
-msgstr "、それぞれ "
+msgstr "PDFを読むためのアプリ。 "
 
 msgid "Read and send mail with the Email application on UFLinux."
 msgstr "UFLinux で Email アプリケーションを使ってメールの読み書きをします。"
 
-#, fuzzy
 msgid "Read one JSON request on standard input and run it."
-msgstr " 標準入力からリクエストを読み取ります。 "
+msgstr "標準入力からJSONリクエストを1件読み取って実行します。"
 
 msgid ""
 "Read the two versions side by side, keep what you need, then delete the\n"
-msgstr ""
+msgstr "2つの版を並べて読み、必要なものを残したうえで、\n"
 
 msgid "Read what the machine has to say."
-msgstr ""
+msgstr "マシンが発するメッセージを読みます。"
 
-#, fuzzy
 msgid "Read-only"
-msgstr "のみ"
+msgstr "読み取り専用"
 
 msgid "Reading notifications later"
 msgstr "後で通知を読む"
@@ -13412,7 +13183,7 @@ msgid ""
 "Reading the index needs a package manager that understands its compression. "
 "That\n"
 "is the capability "
-msgstr ""
+msgstr "インデックスを読むには、その圧縮形式を理解できるパッケージマネージャーが必要です。その機能が "
 
 msgid "Real "
 msgstr "実際の "
@@ -13524,19 +13295,17 @@ msgstr "リモートデスクトップサービスの設定"
 msgid "Remove"
 msgstr "削除"
 
-#, fuzzy
 msgid "Remove an app in "
-msgstr "アプリを削除するには、 から開き、 "
+msgstr "アプリは、 "
 
 msgid ""
 "Removing a catalogue in Store does not remove the applications installed "
 "from it:\n"
 "they stay and keep working, they simply stop offering updates."
-msgstr ""
+msgstr "Storeでカタログを削除しても、そこからインストールしたアプリケーションは削除されません。引き続き動作しますが、更新が提供されなくなります。"
 
-#, fuzzy
 msgid "Removing an application"
-msgstr "アプリケーションを開いてピン留めする"
+msgstr "アプリケーションの削除"
 
 msgid "Renderer selection"
 msgstr "レンダラーの選択"
@@ -13574,7 +13343,7 @@ msgid "Require separate hardware tests"
 msgstr "個別のハードウェアテストを必須とする"
 
 msgid "Resize"
-msgstr ""
+msgstr "リサイズ"
 
 msgid "resolved-package inventory"
 msgstr "解決済みパッケージのインベントリ"
@@ -13585,11 +13354,10 @@ msgstr "再起動"
 msgid "Restart now"
 msgstr "今すぐ再起動"
 
-#, fuzzy
 msgid ""
 "Restore default\n"
 "wallpaper"
-msgstr "デフォルトの壁紙を復元"
+msgstr "既定の壁紙に戻す"
 
 msgid "Restore default wallpaper"
 msgstr "デフォルトの壁紙を復元"
@@ -13597,15 +13365,13 @@ msgstr "デフォルトの壁紙を復元"
 msgid "Restore Defaults"
 msgstr "デフォルトを復元"
 
-#, fuzzy
 msgid ""
 "Restore Disk\n"
 "Image"
-msgstr "復元する"
+msgstr "ディスクイメージを復元"
 
-#, fuzzy
 msgid "Restore Disk Image"
-msgstr "復元する"
+msgstr "ディスクイメージを復元"
 
 msgid "Restore it"
 msgstr "復元する"
@@ -13623,17 +13389,16 @@ msgid "Retry"
 msgstr "再試行"
 
 msgid "Revalidated constantly, so "
-msgstr ""
+msgstr "絶えず再検証されるため、 "
 
 msgid "Revalidated constantly."
-msgstr ""
+msgstr "絶えず再検証。"
 
 msgid "reveals the "
 msgstr "を表示します "
 
-#, fuzzy
 msgid "Review a downloaded package or bundle."
-msgstr "ダウンロードした "
+msgstr "ダウンロードしたパッケージまたはバンドルを確認します。"
 
 msgid "Review and finish"
 msgstr "確認して完了"
@@ -13701,10 +13466,10 @@ msgid "Root installs recipe dependencies with "
 msgstr "ルートはレシピの依存関係をインストールします "
 
 msgid "Rule out the graphics driver."
-msgstr ""
+msgstr "グラフィックスドライバーが原因でないことを確認します。"
 
 msgid "Rule out your own settings."
-msgstr ""
+msgstr "自分の設定が原因でないことを確認します。"
 
 msgid "Run "
 msgstr "実行 "
@@ -13737,7 +13502,7 @@ msgstr "Raspberry Pi 3、4 および 5 上で UFLinux デバイスイメージ�
 
 msgid ""
 "Runs a memory test instead of booting. Appears when the test is installed."
-msgstr ""
+msgstr "起動の代わりにメモリーテストを実行します。テストがインストールされている場合に表示されます。"
 
 msgid "S"
 msgstr "S"
@@ -13761,25 +13526,23 @@ msgid "Scan"
 msgstr "スキャン"
 
 msgid "Scan on a local or network scanner; appears once printing is on"
-msgstr ""
+msgstr "ローカルまたはネットワーク上のスキャナーで読み取ります。印刷を有効にすると表示されます"
 
 msgid "Scanning"
 msgstr "スキャン"
 
 msgid "Scope"
-msgstr ""
+msgstr "対象"
 
 msgid "Screen"
 msgstr "画面"
 
-#, fuzzy
 msgid "Screen blanking and suspend timers."
-msgstr " は、ペアリングとファイル送信に使用します。"
+msgstr "画面オフとサスペンドのタイマー。"
 
 msgid "Screen capture"
 msgstr "スクリーンキャプチャ"
 
-#, fuzzy
 msgid "Screen Capture"
 msgstr "スクリーンキャプチャ"
 
@@ -13790,7 +13553,7 @@ msgid "Screen capture settings"
 msgstr "スクリーンキャプチャ設定"
 
 msgid "Screen lock is on "
-msgstr ""
+msgstr "画面ロックは "
 
 msgid "Screenshot and recording overlay"
 msgstr "スクリーンショットおよび録画オーバーレイ"
@@ -13804,9 +13567,8 @@ msgstr "スクリーンショットは後で追加"
 msgid "Screenshots and recording"
 msgstr "スクリーンショットおよび録画"
 
-#, fuzzy
 msgid "Screenshots and short screen recordings"
-msgstr "スクリーンショットおよび録画"
+msgstr "スクリーンショットと短い画面録画"
 
 msgid "Search"
 msgstr "検索"
@@ -13827,15 +13589,14 @@ msgstr ""
 "検索では、一致するアプリがファイルの上にリストされ、選択した結果に対するアク"
 "ションが表示されます。"
 
-#, fuzzy
 msgid "Searching the web Store"
-msgstr "オンライン ストア"
+msgstr "ウェブStoreで検索する"
 
 msgid "Secure Boot"
 msgstr "セキュアブート"
 
 msgid "Security and privileges"
-msgstr ""
+msgstr "セキュリティと特権"
 
 msgid "See "
 msgstr "詳しくは "
@@ -13847,7 +13608,7 @@ msgid "Select "
 msgstr "選択 "
 
 msgid "Select a copy to manage it."
-msgstr ""
+msgstr "コピーを選択"
 
 msgid ""
 "Select a display in the preview or its matching tab. Drag it into place or\n"
@@ -13970,9 +13731,8 @@ msgstr "アカウントの設定"
 msgid "Settings"
 msgstr "設定"
 
-#, fuzzy
 msgid "Settings → About"
-msgstr "設定 → 電源"
+msgstr "設定 → バージョン情報"
 
 msgid "Settings → Appearance"
 msgstr "設定 → 外観"
@@ -13983,9 +13743,8 @@ msgstr "設定 → 外観 → ウィンドウプレビュー"
 msgid "Settings → Bluetooth"
 msgstr "設定 → Bluetooth"
 
-#, fuzzy
 msgid "Settings → Date & Time"
-msgstr "設定 → ページ"
+msgstr "設定 → 日付と時刻"
 
 msgid "Settings → Default Applications"
 msgstr "設定 → デフォルトのアプリケーション"
@@ -14008,9 +13767,8 @@ msgstr "設定 → 言語と地域"
 msgid "Settings → Network"
 msgstr "設定 → ネットワーク"
 
-#, fuzzy
 msgid "Settings → Network → Enterprise Wi-Fi"
-msgstr "設定 → ネットワーク"
+msgstr "設定 → ネットワーク → エンタープライズWi-Fi"
 
 msgid "Settings → NVIDIA Graphics"
 msgstr "設定 → NVIDIA グラフィックス"
@@ -14033,17 +13791,14 @@ msgstr "設定 → スクリーンキャプチャ"
 msgid "Settings → Screen Capture"
 msgstr "設定 → スクリーンキャプチャ"
 
-#, fuzzy
 msgid "Settings → Sound"
-msgstr "設定 → 電源"
+msgstr "設定 → サウンド"
 
-#, fuzzy
 msgid "Settings → Users"
-msgstr "設定 → 電源"
+msgstr "Settings → Users"
 
-#, fuzzy
 msgid "Settings → Users → Manage → Sign-in screen"
-msgstr "設定 → 外観 → ウィンドウプレビュー"
+msgstr "Settings → Users → Manage → Sign-in screen"
 
 msgid "Settings → Window Tiling"
 msgstr "設定 → ウィンドウタイル"
@@ -14100,9 +13855,8 @@ msgstr "初期設定では、設定にある次のページを使用します。
 msgid "shared XFS root and home"
 msgstr "共有 XFS ルートとホーム"
 
-#, fuzzy
 msgid "Shift+Print Screen"
-msgstr "Print Screen"
+msgstr "Shift+Print Screen"
 
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
@@ -14141,9 +13895,8 @@ msgstr "ブートメニューを表示します。"
 msgid "Show the desktop"
 msgstr "デスクトップを表示"
 
-#, fuzzy
 msgid "Show the GRUB menu again. See "
-msgstr "ブートメニューを表示します。"
+msgstr "GRUBメニューを再度表示します。詳しくは "
 
 msgid "Show the virtual desktop Overview"
 msgstr "仮想デスクトップを表示する 概要"
@@ -14158,13 +13911,13 @@ msgid ""
 "Sign the user out before removing their account. By default, Settings moves "
 "their\n"
 "home folder to a protected location under "
-msgstr ""
+msgstr "ユーザーのアカウントを削除する前に、そのユーザーをログアウトさせてください。既定では、Settingsはホームフォルダーを "
 
 msgid "Sign-in screen and desktop lock"
-msgstr ""
+msgstr "サインイン画面とデスクトップのロック"
 
 msgid "Sign-in screen and desktop lock (one)"
-msgstr ""
+msgstr "サインイン画面とデスクトップロック（1つ）"
 
 msgid "Signed APKs plus "
 msgstr "署名済み APK と "
@@ -14183,7 +13936,6 @@ msgstr ""
 "ログインすると小さなセッション起動プログラムが動き、デスクトップ\n"
 "環境を準備してからコンポジタを起動します。音声、印刷ヘルパー、そして "
 
-#, fuzzy
 msgid "Signing key"
 msgstr "署名鍵"
 
@@ -14237,7 +13989,7 @@ msgid "Small footprint."
 msgstr "フットプリントが小さい。"
 
 msgid "SMART attributes"
-msgstr ""
+msgstr "SMART属性"
 
 msgid "Snap the focused window to that screen edge"
 msgstr "フォーカスされたウィンドウをその画面の端にスナップ"
@@ -14252,10 +14004,10 @@ msgid ""
 "Software comes from one signed repository, and every package file is "
 "addressed by\n"
 "its own checksum. See "
-msgstr ""
+msgstr "ソフトウェアは1つの署名済みリポジトリから得られ、すべてのパッケージファイルは自身のチェックサムで識別されます。詳しくは "
 
 msgid "Software on UFLinux is installed, updated and removed as "
-msgstr ""
+msgstr "UFLinuxのソフトウェアは "
 
 msgid "Software suites with downloads unavailable offline"
 msgstr "オフラインではダウンロードできないソフトウェアスイート"
@@ -14278,9 +14030,8 @@ msgstr "サウンド"
 msgid "Sound and audio"
 msgstr "サウンドとオーディオ"
 
-#, fuzzy
 msgid "Sound and input"
-msgstr "サウンドとオーディオ"
+msgstr "サウンドと入力"
 
 msgid "Source"
 msgstr "転送元"
@@ -14367,23 +14118,21 @@ msgstr "非表示の常駐プロセスを開始または確認する"
 msgid "Start service"
 msgstr "サービスの開始"
 
-#, fuzzy
 msgid "Start services one at a time."
-msgstr "サービスの開始"
+msgstr "サービスを1つずつ起動します。"
 
-#, fuzzy
 msgid "Start UFlinux"
-msgstr "UFlinux を試す"
+msgstr "Start UFlinux"
 
 msgid "Start with the essentials."
 msgstr "基本から始めましょう。"
 
 msgid "Start with the two lines that tell you most of what a report needs:"
-msgstr ""
+msgstr "まずは、レポートに必要なたいていのことが分かる2行を実行してください。"
 
 msgid ""
 "Starts the machine without the desktop: a text login, with the network up."
-msgstr ""
+msgstr "デスクトップなしでマシンを起動します。ネットワークが有効なテキストログインです。"
 
 msgid "starts the print scheduler and the network discovery service,"
 msgstr "印刷スケジューラとネットワーク検出サービスを起動します、"
@@ -14419,7 +14168,7 @@ msgid "Staying on a supported combination"
 msgstr "サポートされている組み合わせを維持する"
 
 msgid "Steps of five, in either direction."
-msgstr ""
+msgstr "どちらの方向にも5刻みで変更します。"
 
 msgid "Still open"
 msgstr "まだ開いている"
@@ -14433,25 +14182,23 @@ msgstr "ストア"
 msgid "Store → Discover"
 msgstr "ストア → アプリを探す"
 
-#, fuzzy
 msgid "Store → Manage → Installed"
-msgstr "管理 → インストール済み"
+msgstr "Store → Manage → Installed"
 
-#, fuzzy
 msgid "Store → Manage → Preferences"
-msgstr "管理 → 環境設定"
+msgstr "Store → Manage → Preferences"
 
 msgid "Store and package catalog online"
 msgstr "オンラインのストアとパッケージ カタログ"
 
 msgid "Store says the catalogue has not been built yet."
-msgstr ""
+msgstr "Storeに、カタログがまだ作成されていないと表示される。"
 
 msgid "Store sources, refresh interval, install scope."
-msgstr ""
+msgstr "Storeのソース、更新間隔、インストール対象。"
 
 msgid "Store still shows the rest. Check the connection, then "
-msgstr ""
+msgstr "Storeは他のソースをそのまま表示します。接続を確認してから "
 
 msgid "Store the same PEM pair as "
 msgstr "同じ PEM ペアを以下のように保存します "
@@ -14462,9 +14209,8 @@ msgstr "store.uflinux.org"
 msgid "Stripped executables: "
 msgstr "ストリップされた実行ファイル: "
 
-#, fuzzy
 msgid "Subpackages"
-msgstr " サブパッケージ "
+msgstr "サブパッケージ"
 
 msgid "Super+Down"
 msgstr "Super+Down"
@@ -14501,14 +14247,13 @@ msgid "Suspend"
 msgstr "サスペンド"
 
 msgid "Switch the power profile without opening a panel."
-msgstr ""
+msgstr "パネルを開かずに電源プロファイルを切り替えます。"
 
 msgid "Switch to "
 msgstr "に切り替え "
 
-#, fuzzy
 msgid "Switch user"
-msgstr "に切り替え "
+msgstr "ユーザーを切り替える"
 
 msgid "Switch workspace"
 msgstr "ワークスペースを切り替え"
@@ -14517,11 +14262,10 @@ msgid "switched off by default"
 msgstr "既定ではオフ"
 
 msgid "Symptom"
-msgstr ""
+msgstr "症状"
 
-#, fuzzy
 msgid "System"
-msgstr "ファイルシステム"
+msgstr "システム"
 
 msgid "System Information"
 msgstr "システム情報"
@@ -14530,11 +14274,10 @@ msgid ""
 "System Information lists every storage device the kernel found, with its "
 "model,\n"
 "capacity and driver, and exports the list as a report — see\n"
-msgstr ""
+msgstr "システム情報には、カーネルが検出したすべてのストレージデバイスが、モデル、容量、ドライバーとともに表示されます。一覧をレポートとしてエクスポートできます。詳しくは\n"
 
-#, fuzzy
 msgid "System Monitor"
-msgstr "システムツール"
+msgstr "システムモニター"
 
 msgid ""
 "System packages, kernels, applications and the browser share one P-384 key, "
@@ -14542,16 +14285,14 @@ msgstr ""
 "システムパッケージ、カーネル、アプリケーション、およびブラウザは 1 つの "
 "P-384 キーを共有します。 "
 
-#, fuzzy
 msgid "System tools"
 msgstr "システムツール"
 
 msgid "System tools and components"
 msgstr "システムツールとコンポーネント"
 
-#, fuzzy
 msgid "System-wide defaults live under "
-msgstr "ユーザー設定はの下にあります "
+msgstr "システム全体の既定値は、 "
 
 msgid "Systems obtain kernel updates from "
 msgstr "システムはカーネルの更新を次の場所から取得します。 "
@@ -14560,7 +14301,7 @@ msgid "Tab"
 msgstr "Tab"
 
 msgid "Take a picture with the machine's camera"
-msgstr ""
+msgstr "このマシンのカメラで撮影"
 
 msgid ""
 "Take screenshots or record part of your UFLinux desktop using the Print "
@@ -14593,9 +14334,8 @@ msgstr "タスクバー検索に一致するアプリとファイルが表示さ
 msgid "Tasks"
 msgstr "タスク"
 
-#, fuzzy
 msgid "Templates"
-msgstr "更新"
+msgstr "Templates"
 
 msgid ""
 "Ten package origins run independently on each architecture. They include "
@@ -14610,7 +14350,7 @@ msgid "Terminal (Ptyxis)"
 msgstr "端末 (Ptyxis)"
 
 msgid "Test memory (Memtest86+)"
-msgstr ""
+msgstr "メモリーテスト (Memtest86+)"
 
 msgid ""
 "Test-only hostapd and dnsmasq packages are not desktop dependencies, and the "
@@ -14625,13 +14365,11 @@ msgstr ""
 "スト機能の欠落は、カバレッジを静かに主張するのではなく、ゲートを失敗させま"
 "す。"
 
-#, fuzzy
 msgid "Text Editor"
-msgstr "GNOME テキストエディタ"
+msgstr "テキストエディター"
 
-#, fuzzy
 msgid "Text installer"
-msgstr "テキストベースのインストーラー"
+msgstr "テキストインストーラー"
 
 msgid "text setup wizard"
 msgstr "テキスト設定ウィザード"
@@ -14645,7 +14383,7 @@ msgstr "テキストベースのインストーラー"
 msgid ""
 "That control talks to the monitor over DDC/CI, and some monitors ignore it. "
 "Use the monitor's own menu."
-msgstr ""
+msgstr "この操作はDDC/CIでモニターと通信しますが、一部のモニターは応答しません。モニター自身のメニューを使ってください。"
 
 msgid ""
 "That device tree describes the display pipeline and its HDMI output, so a "
@@ -14664,7 +14402,7 @@ msgid ""
 "That is the fifteen-second rollback: a mode the panel cannot confirm is "
 "reverted, so a monitor that cannot show it does not leave you blind. Try a "
 "lower resolution or a smaller scale."
-msgstr ""
+msgstr "15秒間のロールバックが働いた状態です。パネルで確認できないモードは元に戻されるため、表示できないモニターでも画面が見えなくなることはありません。もっと低い解像度や、小さいスケールで試してください。"
 
 msgid ""
 "That is why two of the six targets are labelled experimental and why release "
@@ -14674,9 +14412,8 @@ msgstr ""
 "そのため、6 つのターゲットのうち 2 つが実験的とラベル付けされており、リリース"
 "ノートではデバイスイメージがプレビューとして説明されています。"
 
-#, fuzzy
 msgid "That third package also carries "
-msgstr "デスクトップパッケージは "
+msgstr "3つ目のパッケージには "
 
 msgid "the "
 msgstr "印刷・スキャン基盤の "
@@ -14701,7 +14438,7 @@ msgstr ""
 
 msgid ""
 "The actions that ask, and what they are allowed to do, are listed below."
-msgstr ""
+msgstr "確認を求める操作と、それぞれに何が許可されているかを以下に示します。"
 
 msgid "The Adreno GPU firmware is in the initramfs too."
 msgstr "Adreno GPU ファームウェアも initramfs に含まれています。"
@@ -14710,10 +14447,8 @@ msgid "The Applications page in UFLinux Files showing installed apps"
 msgstr ""
 "インストール済みアプリを表示する UFLinux ファイルのアプリケーションページ"
 
-#, fuzzy
 msgid "The applications UFLinux builds or republishes itself."
-msgstr ""
-"インストール済みアプリを表示する UFLinux ファイルのアプリケーションページ"
+msgstr "UFLinux自身がビルドまたは再公開するアプリケーション。"
 
 msgid ""
 "The base system installs from the signed media repository. After "
@@ -14740,7 +14475,7 @@ msgstr ""
 "アロンイメージを に書き込みます "
 
 msgid "The brightness slider does nothing on an external monitor."
-msgstr ""
+msgstr "外部モニターで明るさスライダーが効かない。"
 
 msgid "The browser client"
 msgstr "ブラウザクライアント"
@@ -14759,7 +14494,7 @@ msgid "The build uses Clang, ThinLTO where supported, and "
 msgstr "ビルドは Clang、サポートされている場合の ThinLTO、および を使用します "
 
 msgid "The button is a link of the form "
-msgstr ""
+msgstr "ボタンは、次の形式のリンクです。 "
 
 msgid ""
 "The card waits briefly for its first images and shows icons for windows it "
@@ -14787,7 +14522,7 @@ msgid ""
 "searching the web for a UFLinux package usually finds this documentation "
 "rather than\n"
 "the catalog."
-msgstr ""
+msgstr "カタログは一度だけダウンロードされ、ブラウザー内で検索されます。入力中に結果が表示され、検索語がどこにも送信されません。サイトはリポジトリのスナップショットで1日1回再構築されるため、数時間以内に公開されたものはまだ載っていないことがあります。マシン上のStoreはライブのリポジトリを読むので、そちらが先に見つけます。ウェブStoreは検索エンジンに意図的に登録させていないため、ウェブでUFLinuxのパッケージを検索すると、通常はカタログではなくこのドキュメントが見つかります。"
 
 msgid "the catalogue, the search index, the downloaded indexes and the icons"
 msgstr ""
@@ -14806,7 +14541,7 @@ msgid ""
 "against, and UFLinux keeps the clock in step with public time servers "
 "through\n"
 "ConnMan. See "
-msgstr ""
+msgstr "ここでは時刻が重要です。証明書の有効性は、照合する時刻しだいだからです。UFLinuxはConnManを通じて公開タイムサーバーと時刻を同期しています。詳しくは "
 
 msgid ""
 "The clock opens a popover with a month-navigable calendar and a notification "
@@ -14829,7 +14564,7 @@ msgstr "カレンダーと通知リストのある時計のポップオーバー
 msgid ""
 "The commands UFLinux adds to a standard Alpine system, what each one takes, "
 "and where your own settings are stored."
-msgstr ""
+msgstr "UFLinuxが標準のAlpineシステムに追加するコマンド、それぞれの引数、自分の設定の保存場所を説明します。"
 
 msgid "the compressor"
 msgstr "コンプレッサー"
@@ -14934,7 +14669,7 @@ msgid ""
 "outgoing connections — DNS, time, updates — and does not accept incoming "
 "ones.\n"
 "Two things change that, and both are your decision:"
-msgstr ""
+msgstr "デスクトップイメージには、SSHサーバー、ウェブサーバー、印刷サーバーが独自にインストールされません。そのため、ネットワークにつながったマシンが待ち受けるものはほぼなく、DNS、時刻、更新などについて外向きの接続を開始するだけで、着信接続は受け付けません。これを変えるものは2つあり、どちらもあなたの判断です。"
 
 msgid ""
 "The desktop includes Files, Software, System Information, Mission Center, "
@@ -14956,9 +14691,8 @@ msgstr ""
 "サムネイルやプレビューを試してみるか、フォルダ内を右クリックして、テンプレー"
 "トから文書を作成します。 海 "
 
-#, fuzzy
 msgid "The desktop itself"
-msgstr "すべてのデスクトップ"
+msgstr "デスクトップ自体"
 
 msgid "The desktop meta package pulls in "
 msgstr "デスクトップメタパッケージは を引き込みます "
@@ -14998,10 +14732,10 @@ msgstr ""
 "は にあります "
 
 msgid "The desktop starts, but animations stutter or a window is garbled."
-msgstr ""
+msgstr "デスクトップは起動するが、アニメーションが途切れたりウィンドウが乱れたりする。"
 
 msgid "The desktop, its settings, the session, defaults, installer and tools."
-msgstr ""
+msgstr "デスクトップ、その設定、セッション、既定値、インストーラー、ツール。"
 
 msgid ""
 "The device build stage has tests for disk geometry, identifiers, package "
@@ -15017,9 +14751,8 @@ msgstr ""
 msgid "The Email app asking you to add your first account"
 msgstr "最初のアカウントの追加を促すメールアプリ"
 
-#, fuzzy
 msgid "The entries"
-msgstr "ステージ"
+msgstr "メニューの項目"
 
 msgid "The ESP carries both boot chains, and both read the same generated "
 msgstr ""
@@ -15057,19 +14790,19 @@ msgid "The Files index also powers "
 msgstr "ファイルインデックスは "
 
 msgid "The files that begin "
-msgstr ""
+msgstr "ファイル名が "
 
 msgid ""
 "The first is what the session thinks it is running, the second is the "
 "graphics path\n"
 "the compositor chose. "
-msgstr ""
+msgstr "1行目はセッションが実行中と認識している内容、2行目はコンポジターが選んだグラフィックス経路です。 "
 
 msgid "The first plain launch of "
-msgstr ""
+msgstr "音楽プレーヤーを初めて通常起動すると、 "
 
 msgid "The Flatpak route"
-msgstr ""
+msgstr "Flatpakの経路"
 
 msgid ""
 "The flyout is a grid of square icons above the panel, four to eight columns "
@@ -15314,7 +15047,7 @@ msgid ""
 "the\n"
 "same way every time and the countdown only slows it down. To bring it back, "
 "open\n"
-msgstr ""
+msgstr "インストーラーは完了時にメニューを無効にします。マシンは毎回同じように起動し、カウントダウンは起動を遅くするだけだからです。再度表示するには、\n"
 
 msgid ""
 "The installer writes the system unencrypted, which is what makes a system "
@@ -15322,13 +15055,13 @@ msgid ""
 "boots everywhere also boot on a machine with an unusual controller. Encrypt "
 "the\n"
 "data that leaves the machine: "
-msgstr ""
+msgstr "インストーラーはシステムを暗号化せずに書き込みます。これにより、どこでも起動するシステムが、変わったコントローラーを持つマシンでも起動します。マシンから持ち出すデータは暗号化してください。 "
 
 msgid ""
 "The installer's optional suites — Office, Graphics, Development, HTPC,\n"
 "Virtualization and Gaming — add larger collections in one step. Choose them\n"
 "while installing, or install the same packages later from Store."
-msgstr ""
+msgstr "インストーラーで選択できるオプションのスイート（Office、Graphics、Development、HTPC、Virtualization、Gaming）は、より大きなアプリケーション群をまとめて追加します。インストール中に選ぶか、後からStoreで同じパッケージをインストールしてください。"
 
 msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
@@ -15345,7 +15078,7 @@ msgid "The kernel command line uses "
 msgstr "カーネルのコマンドラインには次の指定を使います。 "
 
 msgid "The kernel flavours, their modules and the NVIDIA driver pair."
-msgstr ""
+msgstr "カーネルのフレーバー、そのモジュール、NVIDIAドライバーのペア。"
 
 msgid ""
 "The kernel is installed from an APK and its version is pinned on the device "
@@ -15367,9 +15100,8 @@ msgstr ""
 "カーネルはここでコンパイルされません。実行の最初のステップでは、カーネルリポ"
 "ジトリの最新リリースを解決し、そのタグを "
 
-#, fuzzy
 msgid "The key is installed by the "
-msgstr "インストールされたカーネルは "
+msgstr "鍵は "
 
 msgid "the layout, and every size"
 msgstr "レイアウト、およびすべてのサイズ"
@@ -15385,7 +15117,7 @@ msgid ""
 "component it is. Alpine publishes no application metadata of its own, so "
 "without this line a program is a package with a name, not an entry in a "
 "catalogue."
-msgstr ""
+msgstr "パッケージがアプリケーションであることと、どのコンポーネントかをStoreに知らせる行です。Alpineはアプリケーションのメタデータを独自に公開していないため、この行がなければプログラムは名前が付いただけのパッケージであり、カタログには掲載されません。"
 
 msgid "The live image includes the "
 msgstr "ライブイメージには "
@@ -15397,7 +15129,7 @@ msgid "The live media carries "
 msgstr "ライブメディアは "
 
 msgid "The live media shows its own menu for thirty seconds on every boot: "
-msgstr ""
+msgstr "ライブメディアは、起動のたびに独自のメニューを30秒間表示します： "
 
 msgid ""
 "The live root unpacks the desktop into tmpfs, whose default capacity is 75% "
@@ -15430,12 +15162,11 @@ msgstr ""
 "ライブセッションは完全にメディアから実行され、デスクトップに到達するために"
 "ネットワーク接続は必要ありません。2 つの注意点:"
 
-#, fuzzy
 msgid "The local greeter runs inside "
-msgstr "グリーターは ReGreet で、 の内部で実行されます "
+msgstr "ローカルのグリーターは "
 
 msgid "The local sign-in screen selects the last user. Choose "
-msgstr ""
+msgstr "ローカルのサインイン画面では、最後に使用したユーザーが選択されています。別のアカウントを使うには "
 
 msgid ""
 "The login form posts to the gateway, which authenticates through the same "
@@ -15453,16 +15184,16 @@ msgstr ""
 "セッションに関する情報は、トークン以外にサーバー側に保存されません。"
 
 msgid "The main Flatpak site. Most vendors publish here first."
-msgstr ""
+msgstr "主要なFlatpakサイトです。ほとんどのベンダーはまずここで公開します。"
 
 msgid "The mapping is handled by "
 msgstr "マッピングは "
 
 msgid "The media is write-protected or mounted read-only."
-msgstr ""
+msgstr "メディアが書き込み禁止になっているか、読み取り専用でマウントされています。"
 
 msgid "The menu then waits five seconds. "
-msgstr ""
+msgstr "メニューは5秒間待機します。 "
 
 msgid "The module index is regenerated for the installed kernel."
 msgstr ""
@@ -15485,12 +15216,12 @@ msgstr "マルチメディアキーは、出荷時のコンポジタ設定で、
 msgid ""
 "The name UFLinux shows, when the upstream name is a project name rather than "
 "what the program is. "
-msgstr ""
+msgstr "上流の名前がプログラムではなくプロジェクト名の場合に、UFLinuxが表示する名前です。 "
 
 msgid ""
 "The name, icon, comment, categories and search keywords in the Start menu, "
 "the panel and Files."
-msgstr ""
+msgstr "スタートメニュー、パネル、Filesで表示する名前、アイコン、コメント、カテゴリ、検索キーワード。"
 
 msgid ""
 "The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, "
@@ -15512,14 +15243,13 @@ msgstr ""
 "るため）、外加えて Orange Pi RV2 のパッチセット、およびツリー内の "
 
 msgid "The normal boot: graphical desktop, quiet messages, startup animation."
-msgstr ""
+msgstr "通常の起動です。グラフィカルデスクトップ、最小限のメッセージ、起動アニメーションが表示されます。"
 
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr "オンボードの AIC USB Wi-Fi デバイス ("
 
-#, fuzzy
 msgid "The optional "
-msgstr " 選択肢を入力\n"
+msgstr "インストール時に選べるオプションの "
 
 msgid ""
 "The optional Nura repository is a separate distribution. When the Alpine "
@@ -15587,7 +15317,7 @@ msgid "The package manager is "
 msgstr "パッケージ マネージャは "
 
 msgid "The package manager is too old for the repository format. Follow the "
-msgstr ""
+msgstr "パッケージマネージャーがリポジトリ形式に対して古すぎます。 "
 
 msgid "The package set is the desktop meta plus the UFLinux "
 msgstr "パッケージセットは、デスクトップメタおよび UFLinux の "
@@ -15595,11 +15325,10 @@ msgstr "パッケージセットは、デスクトップメタおよび UFLinux 
 msgid ""
 "The packaged copy is smaller, uses the system libraries, and updates with\n"
 "everything else."
-msgstr ""
+msgstr "パッケージ版はサイズが小さく、システムライブラリを使い、他のソフトウェアと一緒に更新されます。"
 
-#, fuzzy
 msgid "The page names are "
-msgstr "。スイートの名前は "
+msgstr "ページ名は "
 
 msgid ""
 "The page tells you the truth in words: whether printing is off, enabled at "
@@ -15634,7 +15363,7 @@ msgstr ""
 "確認できます。"
 
 msgid "The panel, Start menu or desktop icons stopped behaving."
-msgstr ""
+msgstr "パネル、スタートメニュー、デスクトップアイコンの動作がおかしくなった。"
 
 msgid "The physical power button"
 msgstr "物理的な電源ボタン"
@@ -15693,14 +15422,13 @@ msgid "The Ptyxis terminal running a few commands"
 msgstr "いくつかのコマンドを実行しているPtyxisターミナル"
 
 msgid "The radio is off until you ask."
-msgstr ""
+msgstr "無線は、要求するまでオフです。"
 
 msgid "The real BusyBox "
 msgstr "実際の BusyBox "
 
-#, fuzzy
 msgid "The recipe"
-msgstr "ブラウザクライアント"
+msgstr "レシピ"
 
 msgid ""
 "The recorder reads state and metadata; it does not change hardware settings "
@@ -15739,7 +15467,7 @@ msgid "the repositories themselves, which stay the system's"
 msgstr "リポジトリ自体は、システムの"
 
 msgid "The root account exists but has no usable password, so "
-msgstr ""
+msgstr "rootアカウントは存在しますが、使えるパスワードがないため、 "
 
 msgid ""
 "The root partition grows to fill the virtual disk on first boot, so "
@@ -15755,11 +15483,8 @@ msgstr "選択されたフォルダのアクション付き、角丸の Files �
 msgid "the same "
 msgstr "同じ "
 
-#, fuzzy
 msgid "The same address serves four architectures — "
-msgstr ""
-"各\n"
-"アーキテクチャの署名済みインデックスは "
+msgstr "同じアドレスが4つのアーキテクチャを配信します — "
 
 msgid "The same menu, for keyboards with only one Super key"
 msgstr "Super キーが 1 つしかないキーボード用の同じメニュー"
@@ -15781,12 +15506,11 @@ msgstr ""
 "同じものに加えて、最新の NVIDIA オープン GPU カーネルモジュールを第 3 パッ"
 "ケージとして"
 
-#, fuzzy
 msgid "The screen"
-msgstr "画面をロック"
+msgstr "画面"
 
 msgid "The screen locks me out when I connect remotely."
-msgstr ""
+msgstr "リモート接続すると画面に締め出される。"
 
 msgid ""
 "The search field takes focus when available. Arrow keys move through results "
@@ -15841,15 +15565,11 @@ msgstr ""
 "システムパッケージ、カーネル、アプリケーションの UFLinuxリポジトリと それに"
 "合ったAlpine "
 
-#, fuzzy
 msgid "The signed, compressed index for one architecture."
-msgstr ""
-"各\n"
-"アーキテクチャの署名済みインデックスは "
+msgstr "1つのアーキテクチャ用の、署名済み圧縮インデックス。"
 
-#, fuzzy
 msgid "The signing key."
-msgstr "署名鍵"
+msgstr "署名鍵。"
 
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
 msgstr "Simp1e テーマとその Adwaita-dark 版 (2 個)"
@@ -15926,14 +15646,13 @@ msgstr ""
 msgid ""
 "The Store page: summary, description, screenshots, licence, homepage, "
 "categories."
-msgstr ""
+msgstr "Storeのページに概要、説明、スクリーンショット、ライセンス、ホームページ、カテゴリを掲載します。"
 
 msgid "The store's source is "
 msgstr "ストアのソースは です "
 
-#, fuzzy
 msgid "The swap file "
-msgstr "スワップファイル"
+msgstr "スワップファイル "
 
 msgid "The swapfile"
 msgstr "スワップファイル"
@@ -15981,7 +15700,7 @@ msgstr "2 つの "
 msgid ""
 "The UFLinux boot menu, what each entry does, and how to get a machine back "
 "when the desktop will not start."
-msgstr ""
+msgstr "UFLinuxの起動メニュー、各項目の機能、デスクトップが起動しないマシンを元に戻す方法を説明します。"
 
 msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
@@ -16047,16 +15766,16 @@ msgid "The upstream bootloader splash is kept unaltered as "
 msgstr "アップストリームのブートローダースプラッシュは変更せずに "
 
 msgid "The upstream source is pinned to a release or commit with a checksum."
-msgstr ""
+msgstr "上流ソースはリリースまたはコミットに固定され、チェックサムが記録されているか。"
 
 msgid "The USB RTL8153 Ethernet device ("
 msgstr "USB RTL8153 イーサネットデバイス（"
 
 msgid "The volume is encrypted. Enter its passphrase to open it."
-msgstr ""
+msgstr "ボリュームは暗号化されています。パスフレーズを入力して開いてください。"
 
 msgid "The volume is nearly full, so a copy into it may fail."
-msgstr ""
+msgstr "ボリュームがほぼ満杯のため、コピーに失敗する場合があります。"
 
 msgid ""
 "The volume, brightness and mute verbs are what the keyboard's media keys "
@@ -16066,7 +15785,7 @@ msgid ""
 "a password-free action passes JSON on standard input; the password is never "
 "an\n"
 "argument, so it cannot appear in a process list."
-msgstr ""
+msgstr "音量、明るさ、ミュートの動詞は、キーボードのメディアキーが実行しているものと同じです。自分で追加するキー割り当てにもまったく同じコマンドを使えます。パスワードなしで実行できる操作を必要とするスクリプトは、JSONを標準入力に渡します。パスワードは引数にならないため、プロセス一覧に表示されません。"
 
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
 msgstr "壁紙セレクタは、バンドルされたコレクションから起動します。\n"
@@ -16086,10 +15805,10 @@ msgid "The web Store lists apps you can install on UFLinux."
 msgstr "ウェブストアにはUFLinuxにインストールできるアプリが並びます。"
 
 msgid "The web, with uBlock Origin and a codec filter"
-msgstr ""
+msgstr "uBlock Originとコーデックフィルターを備えたウェブブラウザー"
 
 msgid "The window layouts you saved."
-msgstr ""
+msgstr "保存したウィンドウレイアウト。"
 
 msgid ""
 "The wizard offers the same disk choices and software suites as the "
@@ -16139,9 +15858,8 @@ msgstr "次に、 "
 msgid "There is no "
 msgstr "は存在しません "
 
-#, fuzzy
 msgid "There is no root password"
-msgstr "は存在しません "
+msgstr "rootパスワードは存在しません"
 
 msgid ""
 "These are QEMU software-rendering measurements. Background figures include "
@@ -16168,7 +15886,7 @@ msgid ""
 "name in\n"
 "brackets is the upstream project, which is what a repository calls the same "
 "app."
-msgstr ""
+msgstr "スタートメニュー、タスクバー、ファイルに表示される名前です。括弧内は上流プロジェクトの名前で、リポジトリでは同じアプリがこの名前で登録されています。"
 
 msgid "These pages are a reader-facing rewrite of the developer notes in "
 msgstr "これらのページは、 "
@@ -16177,7 +15895,7 @@ msgid "These steps describe the current installer. See "
 msgstr "これらの手順は、現在のインストーラーについて説明しています。 "
 
 msgid "third"
-msgstr ""
+msgstr "3つ目の"
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr "このドキュメントサイトは、\n"
@@ -16297,15 +16015,14 @@ msgstr ""
 "が、\n"
 "基本イメージには含まれていません。"
 
-#, fuzzy
 msgid "Toggle the output and the input."
-msgstr "スタートメニューの切り替え"
+msgstr "出力と入力を切り替えます。"
 
 msgid "Toggle the virtual desktop Overview"
 msgstr "仮想デスクトップを切り替えます"
 
 msgid "Torrents and magnet links"
-msgstr ""
+msgstr "Torrentとマグネットリンク"
 
 msgid ""
 "Translations come from the application when it ships them. Where it does "
@@ -16317,7 +16034,7 @@ msgid ""
 "fallback; an application that ships no usable icon is the one case where a "
 "UFLinux\n"
 "recipe adds artwork of its own, and\n"
-msgstr ""
+msgstr "翻訳は、アプリケーションが同梱している場合はそこから取得します。同梱されていない場合はUFLinuxがランチャーの文言を用意するため、スタートメニューは複数言語の混在ではなく1つの言語で表示されます。アイコンはインストール済みのアイコンテーマから取得し、フォールバックにはAdwaitaを使います。利用可能なアイコンを同梱していないアプリケーションだけは、UFLinuxのレシピで独自のアートワークを追加します。その記録先は\n"
 
 msgid "Trash"
 msgstr "ゴミ箱"
@@ -16329,10 +16046,10 @@ msgid "Tray icons"
 msgstr "トレイアイコン"
 
 msgid "Troubleshooting"
-msgstr ""
+msgstr "トラブルシューティング"
 
 msgid "Trust"
-msgstr ""
+msgstr "信頼"
 
 msgid "Try again"
 msgstr "再試行"
@@ -16340,13 +16057,12 @@ msgstr "再試行"
 msgid ""
 "Try another port, and for an external drive another cable: most\n"
 "\"dead\" drives are a cable."
-msgstr ""
+msgstr "別のポートを試し、外付けドライブならケーブルも交換してください。「故障した」ドライブの多くはケーブルが原因です。"
 
-#, fuzzy
 msgid ""
 "Try or\n"
 "install UFlinux"
-msgstr "UFlinux をインストール"
+msgstr "UFlinuxを試す、またはインストール"
 
 msgid "Try the keys you plan to use in your password."
 msgstr "パスワードに使用する鍵を試してください。"
@@ -16365,13 +16081,11 @@ msgid "Turn printing on to add a printer and share jobs on your network."
 msgstr ""
 "印刷を有効にしてプリンターを追加し、ネットワーク上でジョブを共有します。"
 
-#, fuzzy
 msgid "Turn the CPU vulnerability workarounds back on from the next boot."
-msgstr "CPU 脆弱性の回避策"
+msgstr "次回起動時からCPU脆弱性対策を再度有効にします。"
 
-#, fuzzy
 msgid "Turning a repository source on or off"
-msgstr "リポジトリが応答しない場合"
+msgstr "リポジトリのソースの有効化・無効化"
 
 msgid "Turning it off"
 msgstr "オフにする"
@@ -16382,7 +16096,7 @@ msgstr "印刷をオンにする"
 msgid ""
 "Two app stores come ready to use on UFLinux. Where Flatpak apps come from, "
 "where they are installed, and how they update."
-msgstr ""
+msgstr "UFLinuxには、すぐ使えるアプリストアが2つあります。Flatpakアプリの提供元、インストール先、更新方法を説明します。"
 
 msgid "Two consequences follow:"
 msgstr "2 つの結果が伴います："
@@ -16391,7 +16105,7 @@ msgid "Two decisions, both about what happens before the desktop appears."
 msgstr "デスクトップが表示される前に何が起こるかに関する 2 つの決定です。"
 
 msgid "Two deliberate trade-offs"
-msgstr ""
+msgstr "意図的な2つのトレードオフ"
 
 msgid "Two levers make the desktop easier to read:"
 msgstr "デスクトップを見やすくする 2 つの調整:"
@@ -16400,21 +16114,21 @@ msgid ""
 "Two more choices are readable from a running machine. Transparent huge pages "
 "default\n"
 "to "
-msgstr ""
+msgstr "実行中のマシンから確認できる選択が、ほかに2つあります。透過的ヒュージページの既定値は "
 
 msgid "Two small tools come with Disks for the same job from the other end:"
-msgstr ""
+msgstr "同じ作業を反対側から行う、小さなツールが2つDisksに付属しています："
 
 msgid "Two things that look like bugs and are not"
-msgstr ""
+msgstr "不具合に見えても、そうではないこと"
 
 msgid "Two things worth knowing about the session"
-msgstr ""
+msgstr "セッションについて知っておくべき2つのこと"
 
 msgid ""
 "Two ways to\n"
 "install"
-msgstr ""
+msgstr "インストール方法2つ"
 
 msgid "Two websites cover the same software from two points of view: the "
 msgstr "2 つのウェブページは同じソフトウェアを別の角度から扱います: "
@@ -16480,9 +16194,8 @@ msgstr ""
 "名が提供されていません。Secure Boot を無効にしてゲストを実行してください。"
 "APK と modloop の署名は別のメカニズムであり、影響を受けません。"
 
-#, fuzzy
 msgid "UEFI firmware"
-msgstr "ファームウェア"
+msgstr "UEFIファームウェア"
 
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr ""
@@ -16512,7 +16225,7 @@ msgid ""
 "The installation writes the menu once and keeps it out of the way "
 "afterwards, so\n"
 "an ordinary restart shows the startup animation and then the sign-in screen."
-msgstr ""
+msgstr "UFLinuxはGRUB経由で起動し、システムの起動前に小さなメニューを表示します。インストール時にメニューを一度だけ書き込み、その後は邪魔にならないようにするため、通常の再起動では起動アニメーションの後にサインイン画面が表示されます。"
 
 msgid "UFLinux boots with "
 msgstr "UFLinux は次の設定で起動します。 "
@@ -16595,7 +16308,7 @@ msgid ""
 "notice straight away: the root account is locked, and almost everything that "
 "needs\n"
 "it happens through a prompt for "
-msgstr ""
+msgstr "UFLinuxはAlpineの上に構築され、そのセキュリティモデルを維持しています。すぐ気づく変更が2つあります。rootアカウントがロックされていること、そしてrootを必要とするほぼすべての操作が、 "
 
 msgid "UFLinux ISO initramfs and signed modloop images use "
 msgstr ""
@@ -16779,11 +16492,8 @@ msgstr "UFlinux-project/store"
 msgid "UFLinux's own code and packages are "
 msgstr "UFLinux 独自のコードおよびパッケージは "
 
-#, fuzzy
 msgid "Under "
-msgstr ""
-"\n"
-"下 "
+msgstr "設定画面の "
 
 msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls "
@@ -16794,7 +16504,7 @@ msgstr ""
 "いません。標準のコマンドラインツールを呼び出します（"
 
 msgid "Undo the last change."
-msgstr ""
+msgstr "直前の変更を取り消します。"
 
 msgid "Unmount"
 msgstr "アンマウント"
@@ -16806,13 +16516,11 @@ msgstr ""
 "インストールされたシステムを起動する前に、ターゲットファイルシステムをアンマ"
 "ウントし、メディアを抜いてください。"
 
-#, fuzzy
 msgid "Unsupported"
-msgstr "サポート対象"
+msgstr "未対応"
 
-#, fuzzy
 msgid "Update All"
-msgstr "更新"
+msgstr "すべて更新"
 
 msgid "Update the "
 msgstr "を更新します "
@@ -16906,7 +16614,7 @@ msgid "User preferences live under "
 msgstr "ユーザー設定はの下にあります "
 
 msgid "Users"
-msgstr ""
+msgstr "ユーザー"
 
 msgid ""
 "userspace for the open NVIDIA kernel modules: driver, libraries, utilities, "
@@ -16953,10 +16661,10 @@ msgid "Verifying published artifacts"
 msgstr "公開された成果物の検証"
 
 msgid "Video files and streams"
-msgstr ""
+msgstr "動画ファイルとストリーム"
 
 msgid "Video Player"
-msgstr ""
+msgstr "動画プレーヤー"
 
 msgid "VideoCore firmware"
 msgstr "VideoCore ファームウェア"
@@ -16968,7 +16676,7 @@ msgid "VideoCore firmware, which loads the kernel directly"
 msgstr "カーネルを直接ロードする VideoCore ファームウェア"
 
 msgid "Videos"
-msgstr ""
+msgstr "Videos"
 
 msgid "View and sort"
 msgstr "表示と並べ替え"
@@ -17002,7 +16710,7 @@ msgstr ""
 "専用の壁紙デーモンは不要です。"
 
 msgid "Wallpaper, theme choice, sign-in picture."
-msgstr ""
+msgstr "壁紙、テーマの選択、サインイン画像。"
 
 msgid "Wallpapers"
 msgstr "壁紙"
@@ -17043,9 +16751,8 @@ msgstr "セッションのコスト"
 msgid "What about Secure Boot?"
 msgstr "セキュアブートには対応していますか？"
 
-#, fuzzy
 msgid "What asks for a password"
-msgstr "パスワードなし"
+msgstr "パスワードを求めるもの"
 
 msgid "What enabling does to the network"
 msgstr "有効にするとネットワークに何が起こるか"
@@ -17053,9 +16760,8 @@ msgstr "有効にするとネットワークに何が起こるか"
 msgid "What every target does get checked"
 msgstr "すべてのターゲットでチェックされる内容"
 
-#, fuzzy
 msgid "What Files says"
-msgstr "その概要"
+msgstr "Filesの表示"
 
 msgid "What gets written"
 msgstr "ディスクに書き込まれる内容"
@@ -17064,9 +16770,8 @@ msgid ""
 "What has actually been tested, with the measured numbers — and what has not."
 msgstr "実際にテストされた内容と測定値 — そして、テストされていない内容。"
 
-#, fuzzy
 msgid "What is built"
-msgstr "ビルド方法"
+msgstr "ビルド対象"
 
 msgid "What is covered"
 msgstr "対象範囲"
@@ -17077,41 +16782,35 @@ msgstr "イメージに含まれるもの"
 msgid "What is in the library"
 msgstr "ライブラリの内容"
 
-#, fuzzy
 msgid "What is reachable from the network"
-msgstr "有効にするとネットワークに何が起こるか"
+msgstr "ネットワークから到達できるもの"
 
 msgid "What is UFLinux?"
 msgstr "UFLinux とは？"
 
-#, fuzzy
 msgid "What it decides"
-msgstr "その機能"
+msgstr "決める内容"
 
 msgid "What it does"
 msgstr "その機能"
 
-#, fuzzy
 msgid "What it holds"
-msgstr "その機能"
+msgstr "内容"
 
 msgid "What it is"
 msgstr "その概要"
 
-#, fuzzy
 msgid "What it is for"
-msgstr "対象者"
+msgstr "用途"
 
-#, fuzzy
 msgid "What it means"
-msgstr "測定した内容"
+msgstr "意味"
 
 msgid "What it measured"
 msgstr "測定した内容"
 
-#, fuzzy
 msgid "What it needs at runtime"
-msgstr "イメージに含まれるもの"
+msgstr "実行時に必要なもの"
 
 msgid "What lives there"
 msgstr "そこに何があるか"
@@ -17126,28 +16825,25 @@ msgid "What starts when you sign in"
 msgstr "ログイン時に何が起動するか"
 
 msgid "What the browser does by default"
-msgstr ""
+msgstr "ブラウザーの既定の動作"
 
-#, fuzzy
 msgid "What the entries actually change"
-msgstr "テストが実際に検証するもの"
+msgstr "項目で実際に変わるもの"
 
 msgid "What the feed holds, per package and architecture."
-msgstr ""
+msgstr "フィードが何を保持するかを、パッケージとアーキテクチャごとに。"
 
 msgid "What the initramfs carries"
 msgstr "initramfs に含まれる内容"
 
-#, fuzzy
 msgid "What the Install button does"
-msgstr "各実行で行われること"
+msgstr "インストールボタンの動作"
 
 msgid "What the lockfile pins"
 msgstr "ロックファイルが固定するもの"
 
-#, fuzzy
 msgid "What the repository holds"
-msgstr "Pages リポジトリは "
+msgstr "リポジトリが含むもの"
 
 msgid "What the test suite checks"
 msgstr "テストスイートが確認するもの"
@@ -17162,14 +16858,13 @@ msgstr ""
 "UFLinux セッションの構成要素 — Pila、uflinux-desktop シェル、セッションサービ"
 "ス、および同梱されるアプリケーション。"
 
-#, fuzzy
 msgid "What to do"
-msgstr "その機能"
+msgstr "対処"
 
 msgid ""
 "What to do when something on a UFLinux desktop does not behave — by symptom, "
 "with the commands that answer the question."
-msgstr ""
+msgstr "UFLinuxデスクトップでうまく動かないことがあるときの対処を、症状別と、答えが出るコマンドで紹介します。"
 
 msgid "What to expect on unusual hardware"
 msgstr "特殊なハードウェアでの動作について"
@@ -17229,17 +16924,16 @@ msgid ""
 "When several sources offer one application, Store shows one page for it and "
 "lists\n"
 "the copies under "
-msgstr ""
+msgstr "複数のソースから同じアプリケーションを入手できる場合、Storeは1つのページにまとめ、コピーを管理するための "
 
 msgid "When something fails"
 msgstr "問題が発生した場合"
 
-#, fuzzy
 msgid "When the desktop will not start"
-msgstr "デスクトップが現れないとき"
+msgstr "デスクトップが起動しないとき"
 
 msgid "When the machine feels slow"
-msgstr ""
+msgstr "マシンが遅く感じるとき"
 
 msgid "When to use a PC image instead of the ISO"
 msgstr "PC イメージを ISO ではなく使用する場合"
@@ -17254,7 +16948,7 @@ msgid "Where configuration lives"
 msgstr "設定が保存される場所"
 
 msgid "Where do my desktop settings live, and how do I start over?"
-msgstr ""
+msgstr "デスクトップの設定はどこにあり、最初からやり直すにはどうしますか？"
 
 msgid "Where each asset comes from"
 msgstr "各アセットの由来"
@@ -17262,23 +16956,20 @@ msgstr "各アセットの由来"
 msgid "Where is "
 msgstr "「 "
 
-#, fuzzy
 msgid "Where it runs"
-msgstr "「 "
+msgstr "実行環境"
 
 msgid "Where the files are"
 msgstr "ファイルの保存場所"
 
-#, fuzzy
 msgid "Where the files go"
-msgstr "ファイルの保存場所"
+msgstr "ファイルの保存先"
 
 msgid "Where the kernel comes from"
 msgstr "カーネルの由来"
 
-#, fuzzy
 msgid "Where things take space"
-msgstr "設定ワークスペース"
+msgstr "容量を使う場所"
 
 msgid "Where to file things"
 msgstr "ファイルを提出する場所"
@@ -17302,16 +16993,15 @@ msgstr ""
 msgid ""
 "Where UFLinux software comes from: the signed repository, its signing key, "
 "what the server keeps, and how apk reads it."
-msgstr ""
+msgstr "UFLinuxソフトウェアの入手元、署名済みリポジトリとその署名鍵、サーバーの保持内容、apkによる読み取り方法を説明します。"
 
 msgid ""
 "Where UFLinux's icons, wallpapers and logo come from, and what licences "
 "apply."
 msgstr "UFLinux のアイコン、壁紙、ロゴの由来と、適用されるライセンスについて。"
 
-#, fuzzy
 msgid "Where your own settings are"
-msgstr "自分の設定は "
+msgstr "自分の設定の保存先"
 
 msgid "Which artifact to trust most"
 msgstr "最も信頼すべき成果物"
@@ -17327,7 +17017,7 @@ msgstr ""
 "されている範囲について。"
 
 msgid "Which graphics path the compositor is using."
-msgstr ""
+msgstr "コンポジターが使用中のグラフィックス経路を表示します。"
 
 msgid "Which layout"
 msgstr "どのレイアウト"
@@ -17361,10 +17051,10 @@ msgstr ""
 "びそれがイメージサイズにどのような変化をもたらしたか。"
 
 msgid "Why you may not see the menu"
-msgstr ""
+msgstr "メニューが表示されない理由"
 
 msgid "Wi-Fi is blocked."
-msgstr ""
+msgstr "Wi-Fiがブロックされている。"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Window"
@@ -17412,7 +17102,7 @@ msgid "Workarounds for CPU vulnerabilities."
 msgstr "CPU 脆弱性への対処法。"
 
 msgid "Write a hardware report without running any benchmark."
-msgstr ""
+msgstr "ベンチマークを実行せずにハードウェアレポートを書き出します。"
 
 msgid "Write the "
 msgstr "を "
@@ -17423,9 +17113,8 @@ msgstr "GNOME ディスクを使用して、ISO を USB スティックに書き
 msgid "Writing an image"
 msgstr "イメージの書き込み"
 
-#, fuzzy
 msgid "Writing an image to a stick"
-msgstr "イメージの書き込み"
+msgstr "USBメモリにイメージを書き込む"
 
 msgid "Writing it"
 msgstr "書き込み"
@@ -17449,7 +17138,7 @@ msgid "XFS on thin LVM"
 msgstr "LVM シンプロビジョニング上の XFS"
 
 msgid "Yes — "
-msgstr ""
+msgstr "はい — "
 
 msgid ""
 "Yes — put a file in the right place and it replaces the packaged default "
@@ -17462,11 +17151,8 @@ msgstr ""
 msgid "Yes. The "
 msgstr "はい。 "
 
-#, fuzzy
 msgid "Yes. The Store hides libraries and system tools from browsing, so "
-msgstr ""
-"ストアはデフォルトで、アプリのブラウジングからシステムツール、ライブラリ、そ"
-"の他のコンポーネントを非表示にします。 "
+msgstr "はい。Storeはライブラリとシステムツールを一覧から隠しているため、 "
 
 msgid "You can change these preferences later in "
 msgstr "これらの設定は後で で変更できます "
@@ -17494,12 +17180,12 @@ msgid "You can finish setup without a network connection."
 msgstr "ネットワーク接続なしでセットアップを完了できます。"
 
 msgid "You can type the same words yourself. Highlight an entry, press "
-msgstr ""
+msgstr "同じ語句を自分でも入力できます。項目を選択して "
 
 msgid ""
 "You edited that file and the update would have overwritten it. Compare the "
 "two and keep one. See "
-msgstr ""
+msgstr "そのファイルを編集しており、更新が上書きするはずだった状態です。2つを比較して一方を残してください。詳しくは "
 
 msgid ""
 "you want a re-flashable golden image: a known-good disk state you can put "
@@ -17540,33 +17226,29 @@ msgstr "あなたの選択"
 msgid "Your installed system is unaffected"
 msgstr "インストール済みのシステムには影響しません"
 
-#, fuzzy
 msgid "Your own compositor settings, if you added any."
-msgstr "自分の設定は "
+msgstr "自分で追加した場合のコンポジター設定。"
 
-#, fuzzy
 msgid "Your own files live in "
-msgstr "自分の設定は "
+msgstr "自分のファイルは "
 
 msgid "Your own files, ready to open"
-msgstr ""
+msgstr "すぐに開ける自分のファイル"
 
 msgid "Your own settings live under "
 msgstr "自分の設定は "
 
-#, fuzzy
 msgid "Your password"
-msgstr " パスワード:"
+msgstr "自分のパスワード"
 
 msgid "Your password, for that one tab."
-msgstr ""
+msgstr "そのタブに限り自分のパスワード。"
 
 msgid "Your password, from the panel that changes it."
-msgstr ""
+msgstr "変更を行うパネルで自分のパスワード。"
 
-#, fuzzy
 msgid "Your password."
-msgstr " パスワード:"
+msgstr "自分のパスワード。"
 
 msgid ""
 "your preferences, including the source order and per-application choices"

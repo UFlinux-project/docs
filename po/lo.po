@@ -40,7 +40,7 @@ msgid ""
 "and asks for your password, because changing what a machine installs from is "
 "a\n"
 "system change."
-msgstr ""
+msgstr "\nແລະຖາມລະຫັດຜ່ານ ເພາະການປ່ຽນແຫຼ່ງທີ່ເຄື່ອງຕິດຕັ້ງຊອບແວຈາກແມ່ນການປ່ຽນລະບົບ."
 
 msgid ""
 "\n"
@@ -92,7 +92,7 @@ msgid ""
 "by the project, built from source for four architectures and published to "
 "the same\n"
 "signed repository as the system itself, or it is "
-msgstr ""
+msgstr "\nໂດຍໂຄງການ, ສ້າງຈາກຊອດໂຄດສຳລັບສີ່ສະຖາປັດຕະຍະກຳ ແລະເຜີຍແຜ່ໃນຄັງທີ່ລົງລາຍເຊັນດຽວກັນກັບລະບົບ, ຫຼືອາດຖືກ "
 
 msgid ""
 "\n"
@@ -203,12 +203,12 @@ msgstr ""
 msgid ""
 "\n"
 "installs anything in the enabled repositories, including Alpine's, and\n"
-msgstr ""
+msgstr "\nສາມາດຕິດຕັ້ງສິ່ງໃດກໍໄດ້ໃນຄັງທີ່ເປີດໃຊ້ ລວມທັງຄັງ Alpine ແລະ\n"
 
 msgid ""
 "\n"
 "installs them, verifies the key digest above and "
-msgstr ""
+msgstr "\nຈະຕິດຕັ້ງເຄື່ອງມືເຫຼົ່ານັ້ນ, ກວດລາຍນິ້ວມືກະແຈຂ້າງເທິງ ແລະ "
 
 msgid ""
 "\n"
@@ -339,11 +339,10 @@ msgstr ""
 "\n"
 "ການສະໜັບສະໜູນ"
 
-#, fuzzy
 msgid ""
 "\n"
 "tab, choose "
-msgstr ", ເລືອກ "
+msgstr "\nໃຫ້ເລືອກ "
 
 msgid ""
 "\n"
@@ -476,7 +475,7 @@ msgstr ""
 msgid ""
 "\n"
 "will tell you when an update is available for a device that supports it."
-msgstr ""
+msgstr "\nຈະແຈ້ງທ່ານເມື່ອມີອັບເດດສຳລັບອຸປະກອນທີ່ຮອງຮັບ."
 
 msgid ""
 " — a compressed cache in front of a compressed device would compress\n"
@@ -503,7 +502,7 @@ msgstr " — ແລະ ຂອງ Alpine "
 msgid ""
 " — and three kinds of content, recorded per package so a catalog can\n"
 "filter on them:"
-msgstr ""
+msgstr " — ແລະເນື້ອຫາສາມປະເພດ ທີ່ບັນທຶກແຍກຕໍ່ແພັກເກດເພື່ອໃຫ້ຄັງກອງຂໍ້ມູນໄດ້:"
 
 msgid ""
 " — apply exact advertised refresh modes, scaling, rotation and arrangement; "
@@ -569,7 +568,7 @@ msgid ""
 "files still occupy the disk until you do — then remove applications you no "
 "longer\n"
 "use in "
-msgstr ""
+msgstr " — ຈາກນັ້ນ Trash; ລ້າງມັນຈາກ Files ເພາະໄຟລ໌ທີ່ລຶບແລ້ວຍັງໃຊ້ພື້ນທີ່ຈົນກວ່າຈະລ້າງ — ແລ້ວລຶບແອັບທີ່ບໍ່ໃຊ້ອີກໃນ "
 
 msgid " — how much is in use, cached, and swapped, including the "
 msgstr " — ກີ່ໃຊ້ຢູ່, ເກັບໃນແຄຊ ແລະ ຍ້າຍໄປ swap, ລວມທັງ "
@@ -622,7 +621,7 @@ msgstr ""
 msgid ""
 " — or a comma-separated list of PCI\n"
 "addresses — on the kernel command line or in a file under "
-msgstr ""
+msgstr " — ຫຼືລາຍການທີ່ຄັ່ນດ້ວຍຈຸດຈຸລະພາກຂອງ PCI — ໃນບັນທັດຄຳສັ່ງ kernel ຫຼືໃນໄຟລ໌ພາຍໃຕ້ "
 
 msgid ""
 " — or it will not appear in the\n"
@@ -728,7 +727,7 @@ msgid ""
 "download, and the size above which a download is confirmed. That file is "
 "where those\n"
 "are changed."
-msgstr ""
+msgstr " — ລຳດັບແຫຼ່ງ, ການເລືອກຕໍ່ແອັບ, ຄວາມຖີ່ໃນການອັບເດດ (ເລີ່ມຕົ້ນທຸກຊົ່ວໂມງ), ຈະຖືວ່າເຄືອຂ່າຍມີການຈຳກັດປະລິມານຫຼືບໍ່ ເຊິ່ງຈະຊ່ອນພາບໜ້າຈໍ ແລະຖາມກ່ອນດາວໂຫຼດໄຟລ໌ໃຫຍ່, ພ້ອມຂະໜາດທີ່ຕ້ອງຢືນຢັນກ່ອນດາວໂຫຼດ. ປ່ຽນຄ່າເຫຼົ່ານີ້ໄດ້ໃນໄຟລ໌ນັ້ນ."
 
 msgid " — traffic per interface."
 msgstr " — ການລຳລຽງແຕ່ລະອິນເຕີເຟສ."
@@ -764,13 +763,11 @@ msgstr ""
 " (4 GiB ໂດຍຄ່າເລີ່ມຕົ້ນ) ບໍລິການຕັ້ງ zram ພຽງແຕ່, ທີ່ລຳດັບຄວາມສຳຄັນ 100,\n"
 " ແລະ ປະໄວ້ zswap "
 
-#, fuzzy
 msgid " (Amberol)"
-msgstr "Amberol"
+msgstr " (Amberol)"
 
-#, fuzzy
 msgid " (Celluloid)"
-msgstr "Celluloid"
+msgstr " (Celluloid)"
 
 msgid " (default "
 msgstr " (ຄ່າເລີ່ມຕົ້ນ "
@@ -778,50 +775,41 @@ msgstr " (ຄ່າເລີ່ມຕົ້ນ "
 msgid " (eleven)"
 msgstr " (ໜຶ່ງສິບເອັດ)"
 
-#, fuzzy
 msgid " (File Roller)"
-msgstr "File Roller"
+msgstr " (File Roller)"
 
 msgid " (Firefox ESR)"
-msgstr ""
+msgstr " (Firefox ESR)"
 
-#, fuzzy
 msgid " (Fragments)"
-msgstr "Fragments"
+msgstr " (Fragments)"
 
-#, fuzzy
 msgid " (GNOME Text Editor)"
-msgstr "ເຄື່ອງຮຽບຮຽງຂໍ້ຄວາມ GNOME"
+msgstr " (GNOME Text Editor)"
 
 msgid " (HardInfo2),\n"
 msgstr " (HardInfo2),\n"
 
-#, fuzzy
 msgid " (htop)"
-msgstr "htop"
+msgstr " (htop)"
 
-#, fuzzy
 msgid " (Hylki)"
-msgstr "Hylki"
+msgstr " (Hylki)"
 
-#, fuzzy
 msgid " (Loupe)"
-msgstr "Loupe"
+msgstr " (Loupe)"
 
-#, fuzzy
 msgid " (Mission Center)"
-msgstr "Mission Center"
+msgstr " (Mission Center)"
 
 msgid " (or "
 msgstr " (ຫຼື "
 
-#, fuzzy
 msgid " (Papers)"
-msgstr "ເອກະສານ GNOME"
+msgstr " (Papers)"
 
-#, fuzzy
 msgid " (Ptyxis)"
-msgstr "Ptyxis"
+msgstr " (Ptyxis)"
 
 msgid " (RDP) ships in the image too, but "
 msgstr " (RDP) ຢູ່ໃນຮູບກໍ່ເຊັ່ນກັນ, ແຕ່ "
@@ -829,20 +817,17 @@ msgstr " (RDP) ຢູ່ໃນຮູບກໍ່ເຊັ່ນກັນ, ແຕ
 msgid " (released)"
 msgstr " (ເຜີຍແຜ່ແລ້ວ)"
 
-#, fuzzy
 msgid " (Snapshot)"
-msgstr "ກ້ອງຖ່າຍຮູບ (GNOME Snapshot)"
+msgstr " (Snapshot)"
 
 msgid " (the application is\n"
 msgstr " (ແອັບແມ່ນ\n"
 
-#, fuzzy
 msgid " (UFLinux Files)"
-msgstr "UFLinux ໄຟລ໌"
+msgstr " (UFLinux Files)"
 
-#, fuzzy
 msgid " (UFLinux Software)"
-msgstr "UFLinux ຊອບແວ"
+msgstr " (UFLinux Software)"
 
 msgid " (verbose logging, splash off) and "
 msgstr " (ການບັນທຶກລາຍລະອຽດ, ສະປລາຊ໌ ອອກ) ແລະ "
@@ -872,7 +857,7 @@ msgstr " 989,176 ບີ, "
 msgid ""
 " A new installation starts with Bluetooth\n"
 "switched off, so a machine in a café is not discoverable until you open\n"
-msgstr ""
+msgstr " ການຕິດຕັ້ງໃໝ່ເລີ່ມຕົ້ນໂດຍປິດ Bluetooth ໄວ້ ດັ່ງນັ້ນເຄື່ອງໃນຮ້ານກາເຟຈະບໍ່ຖືກຄົ້ນພົບ ຈົນກວ່າທ່ານຈະເປີດ\n"
 
 msgid ""
 " a release\n"
@@ -891,7 +876,7 @@ msgstr " ຍອມຮັບ "
 msgid ""
 " accepts up to thirty\n"
 "seconds, and "
-msgstr ""
+msgstr " ຫຼື "
 
 msgid " account can run "
 msgstr " ບັນຊີສາມາດເຮັດວຽກໄດ້ "
@@ -941,10 +926,10 @@ msgid " after restoring the UFLinux Files search service."
 msgstr " ຫຼັງຈາກ​ຟື້ນຟູ​ບໍລິການ​ຄົ້ນຫາ​ເອກະສານ UFLinux."
 
 msgid " again can finish an interrupted one.\n"
-msgstr ""
+msgstr " ອີກຄັ້ງຈະສາມາດຈົບການອັບເດດທີ່ຖືກຂັດຈັງຫວະໄດ້.\n"
 
 msgid " again. The package manager picks up where it stopped."
-msgstr ""
+msgstr " ອີກຄັ້ງ. ຕົວຈັດການແພັກເກດຈະດຳເນີນຕໍ່ຈາກບ່ອນທີ່ຢຸດ."
 
 msgid ""
 " against a\n"
@@ -979,9 +964,8 @@ msgstr ""
 msgid " also open Start. Use "
 msgstr " ເປີດ​ການ​ເລີ່ມຕົ້ນ​ດ້ວຍ​ກັນ. Use "
 
-#, fuzzy
 msgid " also opens "
-msgstr " ເປີດ​ການ​ເລີ່ມຕົ້ນ​ດ້ວຍ​ກັນ. Use "
+msgstr " ຍັງເປີດໄຟລ໌ "
 
 msgid ""
 " also starts or stops the listeners — that is\n"
@@ -1004,7 +988,7 @@ msgid ""
 " always shows the current user,\n"
 "the desktop background and a password field. Network status is read-only "
 "while locked."
-msgstr ""
+msgstr " ຈະສະແດງຜູ້ໃຊ້ປັດຈຸບັນ, ພື້ນຫຼັງເດັສທັອບ ແລະຊ່ອງລະຫັດຜ່ານສະເໝີ. ສະຖານະເຄືອຂ່າຍເບິ່ງໄດ້ຢ່າງດຽວເມື່ອລັອກ."
 
 msgid ""
 " An installed machine draws no menu at all: the firmware's own picture\n"
@@ -1072,9 +1056,8 @@ msgstr ""
 msgid " and a fresh "
 msgstr " ແລະ ສົດ "
 
-#, fuzzy
 msgid " and a short video in "
-msgstr " ແລະຖືກຮຽບຮຽງເຂົ້າເປັນ "
+msgstr " ແລະວິດີໂອສັ້ນໜຶ່ງໃນ "
 
 msgid ""
 " and accepts\n"
@@ -1121,7 +1104,7 @@ msgstr ""
 "ສຳລັບແອັບດຽວກັນອາດຈະຖືກລະບຸແຍກຕ່າງຫາກ."
 
 msgid " and confirm."
-msgstr ""
+msgstr " ແລະຢືນຢັນ."
 
 msgid ""
 " and drag a window to another\n"
@@ -1136,7 +1119,7 @@ msgid " and enables MTU probing, and it deliberately does\n"
 msgstr " ແລະ ຊ່ວຍໃຫ້ສາມາດທຳການສອບຖືກ MTU ໄດ້, ແລະ ມັນເຮັດແບບຕັ້ງໃຈ\n"
 
 msgid " and enter your current password to set a new one."
-msgstr ""
+msgstr " ແລະປ້ອນລະຫັດຜ່ານປັດຈຸບັນເພື່ອຕັ້ງລະຫັດໃໝ່."
 
 msgid " and find the result in\n"
 msgstr " ແລະ ຊອກຫາຜົນໃນ\n"
@@ -1160,9 +1143,8 @@ msgstr ""
 "ບວກກັບການຟື້ນຟູ route\n"
 ", ການຮັກສາ route ທີ່ບໍ່ກ່ຽວຂ້ອງ ແລະ ການປະຕິເສດການບໍ່ກົງກັນລະຫວ່າງ server-domain."
 
-#, fuzzy
 msgid " and in its\n"
-msgstr " ແລະ "
+msgstr " ແລະໃນໜ້າ\n"
 
 msgid ""
 " and is published beside the\n"
@@ -1192,7 +1174,7 @@ msgid ""
 "actually busy before changing anything. A machine that swaps constantly "
 "usually\n"
 "wants a different "
-msgstr ""
+msgstr " ແລະເບິ່ງວ່າ CPU, ໜ່ວຍຄວາມຈຳ, ດິສກ໌ ຫຼືເຄືອຂ່າຍອັນໃດກຳລັງໃຊ້ງານຫຼາຍ ກ່ອນປ່ຽນສິ່ງໃດ. ເຄື່ອງທີ່ swap ຕະຫຼອດມັກຕ້ອງການ "
 
 msgid ""
 " and never receive release\n"
@@ -1225,7 +1207,7 @@ msgid ""
 "published, which is why a half-updated mirror is not a state a machine "
 "normally\n"
 "sees."
-msgstr ""
+msgstr " ແລະບໍ່ຢູ່ບ່ອນອື່ນ; ແຕ່ລະສະຖາປັດຕະຍະກຳຕ້ອງມີຊຸດ kernel ທີ່ກົງກັນພອດີ. release ທີ່ບໍ່ຜ່ານການກວດນີ້ຈະບໍ່ຖືກເຜີຍແຜ່ ສະນັ້ນເຄື່ອງປົກກະຕິຈະບໍ່ເຫັນ mirror ທີ່ອັບເດດບໍ່ຄົບ."
 
 msgid ""
 " and pass both microcode images to the boot\n"
@@ -1264,23 +1246,21 @@ msgstr ""
 "ແລະການຕັດການເຊື່ອມຕໍ່ເຊສ\n"
 "ໜຶ່ງ ຈະດຳເນີນການ "
 
-#, fuzzy
 msgid " and read "
-msgstr " ແລະ "
+msgstr " ແລະອ່ານ "
 
 msgid ""
 " and reboot: OpenRC then\n"
 "starts services in order and stops at the one that fails, instead of hiding "
 "it\n"
 "behind three others. Put the line back when you are done."
-msgstr ""
+msgstr " ແລະຣີສະຕາດ: OpenRC ຈະເລີ່ມບໍລິການຕາມລຳດັບ ແລະຢຸດທີ່ບໍລິການທີ່ລົ້ມເຫຼວ ແທນທີ່ຈະຊ່ອນມັນຢູ່ຫຼັງອີກສາມບໍລິການ. ເອົາແຖວນັ້ນກັບຄືນເມື່ອເຮັດແລ້ວ."
 
 msgid " and reboot."
-msgstr ""
+msgstr " ແລະຣີບູດ."
 
-#, fuzzy
 msgid " and regenerates the initramfs."
-msgstr ", ແລ"
+msgstr " ແລະສ້າງ initramfs ໃໝ່."
 
 msgid ""
 " and remove the installation\n"
@@ -1298,7 +1278,7 @@ msgstr ""
 
 msgid ""
 " and save to return to Dark Ivy. Unlock still uses the desktop background."
-msgstr ""
+msgstr " ແລະບັນທຶກເພື່ອກັບໄປໃຊ້ Dark Ivy. ການປົດລັອກຍັງໃຊ້ພື້ນຫຼັງເດັສທັອບ."
 
 msgid ""
 " and search for your language. The wizard changes\n"
@@ -1336,17 +1316,16 @@ msgstr ""
 msgid ""
 " and shows its\n"
 "path. To permanently delete their files, turn on "
-msgstr ""
+msgstr " ແລະສະແດງເສັ້ນທາງ. ຫາກຕ້ອງການລຶບໄຟລ໌ຖາວອນ ໃຫ້ເປີດ "
 
-#, fuzzy
 msgid " and sign in to a UFLinux account."
-msgstr " ແລະເຂົ້າສູ່ລະບົບບັນຊີ UFLinux ໃນ ReGreet."
+msgstr " ແລະເຂົ້າລະບົບບັນຊີ UFLinux."
 
 msgid ""
 " and sign in with your own\n"
 "account. Everything still works from there: the disk, the network, the\n"
 "package manager."
-msgstr ""
+msgstr " ແລະເຂົ້າລະບົບດ້ວຍບັນຊີຂອງທ່ານ. ທຸກຢ່າງຍັງເຮັດວຽກໄດ້: ດິສກ໌, ເຄືອຂ່າຍ ແລະຕົວຈັດການແພັກເກດ."
 
 msgid " and the board's "
 msgstr " ແລະຂອງຄະນະ "
@@ -1354,7 +1333,7 @@ msgstr " ແລະຂອງຄະນະ "
 msgid ""
 " and the compressed memory that sits in front of it\n"
 "belong to the system, not to you. Both are described in\n"
-msgstr ""
+msgstr " ແລະໜ່ວຍຄວາມຈຳບີບອັດທີ່ຢູ່ຂ້າງໜ້າມັນເປັນຂອງລະບົບ ບໍ່ແມ່ນຂອງທ່ານ. ອະທິບາຍທັງສອງໄວ້ໃນ\n"
 
 msgid " and the profile writes them into the initramfs."
 msgstr " ແລະ profile ຂຽນພວກມັນເຂົ"
@@ -1362,9 +1341,8 @@ msgstr " ແລະ profile ຂຽນພວກມັນເຂົ"
 msgid " and the project’s\n"
 msgstr " ແລະ ຂອງໂຄງການ\n"
 
-#, fuzzy
 msgid " and then "
-msgstr " ເທິງ "
+msgstr " ແລະຈາກນັ້ນ "
 
 msgid ""
 " and then rerun the command without that flag.\n"
@@ -1387,7 +1365,7 @@ msgid " and turn on "
 msgstr " ແລ້ວເປີດ "
 
 msgid " and turn the boot menu on, or run:"
-msgstr ""
+msgstr " ແລະເປີດເມນູບູດ ຫຼືເອີ້ນຄຳສັ່ງນີ້:"
 
 msgid " and upgrade transactions retain\n"
 msgstr " ແລະ ການໂອນຍົກລະດັບຮັກສາ\n"
@@ -1415,7 +1393,7 @@ msgstr " ແລະ, ຢູ່ເທິງ x86_64,\n"
 msgid ""
 " appear in Start, in taskbar search and in Files'\n"
 "Applications page exactly like packaged ones."
-msgstr ""
+msgstr " ປາກົດໃນ Start, ໃນການຄົ້ນຫາແຖບໜ້າວຽກ ແລະໜ້າ Applications ຂອງ Files ຄືກັບແອັບທີ່ຕິດຕັ້ງຈາກແພັກເກດທຸກຢ່າງ."
 
 msgid " appears beside Network."
 msgstr " ປາກົດຢູ່ຂ້າງ Network."
@@ -1442,9 +1420,8 @@ msgstr ""
 msgid " are in the image, "
 msgstr " ຢູ່ໃນຮູບ, "
 
-#, fuzzy
 msgid " are labelled "
-msgstr ", ປ້າຍ "
+msgstr " ຈະມີປ້າຍກຳກັບ "
 
 msgid ""
 " are on\n"
@@ -1457,20 +1434,17 @@ msgstr ""
 msgid ""
 " are read as if they were written\n"
 "in the same file, which is how "
-msgstr ""
+msgstr " ຖືກອ່ານຄືກັບວ່າຂຽນຢູ່ໃນໄຟລ໌ດຽວກັນ ຊຶ່ງເຮັດໃຫ້ "
 
-#, fuzzy
 msgid ""
 " are the ones to\n"
 "include. See "
-msgstr ""
-" ໃນເມນູສາມຈຸດ ເພື່ອ\n"
-"ລວມພວກມັນໄວ້ໃນ "
+msgstr " ມານຳ. ເບິ່ງ "
 
 msgid ""
 " are written by the\n"
 "session from your Settings. Edit "
-msgstr ""
+msgstr " ຖືກ session ຂຽນຈາກ Settings ຂອງທ່ານ. ແກ້ໄຂ "
 
 msgid ""
 " as a\n"
@@ -1479,7 +1453,7 @@ msgid ""
 "that has been retired redirects to its GitHub tag page, where the notes "
 "explain\n"
 "what replaced it. See "
-msgstr ""
+msgstr " ເປັນໂຮສສຳຮອງ; ແຕ່ລະໄຟລ໌ຕັ້ງຊື່ຕາມ release ທີ່ມັນສັງກັດ. release ທີ່ເລີກໃຊ້ແລ້ວຈະປ່ຽນເສັ້ນທາງໄປຫາໜ້າ tag ຂອງ GitHub ບ່ອນທີ່ບັນທຶກອະທິບາຍວ່າມີຫຍັງມາແທນ. ເບິ່ງ "
 
 msgid ""
 " as a\n"
@@ -1488,7 +1462,7 @@ msgid ""
 "Start menu entry. This page is about the first, harder route, and about the "
 "metadata\n"
 "both need."
-msgstr ""
+msgstr " ເປັນ Flatpak ແລະສະເໜີຄຽງຄູ່ແອັບຈາກແພັກເກດ. ທັງສອງທາງຈະຈົບຢູ່ລາຍການ Start ດຽວກັນ. ໜ້ານີ້ເວົ້າເຖິງທາງທຳອິດທີ່ຍາກກວ່າ ແລະ metadata ທີ່ທັງສອງຕ້ອງມີ."
 
 msgid " as a separate process."
 msgstr " ເປັນຂະບວນການແຍກຕ່າງຫາກ."
@@ -1509,7 +1483,7 @@ msgstr ""
 msgid ""
 " as two logical volumes in one thin pool, so this is where you\n"
 "can see and grow them. See "
-msgstr ""
+msgstr " ເປັນ logical volume ສອງອັນໃນ thin pool ດຽວ ສະນັ້ນທ່ານສາມາດເບິ່ງ ແລະຂະຫຍາຍພວກມັນໄດ້ຢູ່ນີ້. ເບິ່ງ "
 
 msgid ""
 " ask a running broker to open or close its listeners and therefore work\n"
@@ -1522,7 +1496,7 @@ msgid " ask for confirmation first, with "
 msgstr " ທັງສອງຂໍການຢືນຢັນກ່ອນ, ພ້ອມ "
 
 msgid " asks for the passphrase when it finds one. See\n"
-msgstr ""
+msgstr " ຈະຖາມວະລີຜ່ານເມື່ອພົບອຸປະກອນ. ເບິ່ງ\n"
 
 msgid ""
 " at\n"
@@ -1585,9 +1559,8 @@ msgstr ""
 " ເພາະບໍ່ມີຮູບພາບ UFLinux ໃດທີ່ສ້າງແບ່ງພື້ນທີ່ swap\n"
 ". "
 
-#, fuzzy
 msgid " becomes "
-msgstr " ຊ "
+msgstr " ປ່ຽນເປັນ "
 
 msgid " before checking it."
 msgstr " ກ່ອນກວດສອບມັນ."
@@ -1648,7 +1621,7 @@ msgstr " ແຕ່ປິດໃຊ້ງານ "
 msgid ""
 " button that updates packaged software.\n"
 "On the command line:"
-msgstr ""
+msgstr " ທີ່ໃຊ້ອັບເດດຊອບແວຈາກແພັກເກດ. ໃນບັນທັດຄຳສັ່ງ:"
 
 msgid " button."
 msgstr " ປຸ່ມ."
@@ -1694,12 +1667,12 @@ msgstr ""
 msgid ""
 " can enable or\n"
 "disable a source without editing yours."
-msgstr ""
+msgstr " ສາມາດເປີດ ຫຼືປິດແຫຼ່ງໂດຍບໍ່ແກ້ໄຟລ໌ຂອງທ່ານ."
 
 msgid ""
 " can store a partition as an encrypted device, protected by a\n"
 "passphrase. The drive then appears in Files as "
-msgstr ""
+msgstr " ສາມາດຈັດເກັບພາທິຊັນເປັນອຸປະກອນເຂົ້າລະຫັດ ໂດຍປ້ອງກັນດ້ວຍວະລີຜ່ານ. ຈາກນັ້ນດິສກ໌ຈະປາກົດໃນ Files ເປັນສະຖານະ "
 
 msgid " can undo the most recent supported file operation."
 msgstr " ສາມາດຍົກເລີກການດຳເນີນງານໄຟ"
@@ -1708,7 +1681,7 @@ msgid " cancels and "
 msgstr " ຍົກເລີກ ແລະ "
 
 msgid " cannot read an index."
-msgstr ""
+msgstr " ອ່ານ index ບໍ່ໄດ້."
 
 msgid ""
 " carefully before confirming. The\n"
@@ -1727,7 +1700,7 @@ msgid ""
 "every certificate look invalid, and a network that has just come up can be "
 "slow to\n"
 "reach a time server. "
-msgstr ""
+msgstr " ກວດໂມງ. ໂມງທີ່ຄາດເຄື່ອນຫຼາຍຈະເຮັດໃຫ້ໃບຮັບຮອງທຸກອັນເບິ່ງຄືໃຊ້ບໍ່ໄດ້ ແລະເຄືອຂ່າຍທີ່ຫາກໍເຊື່ອມຕໍ່ອາດຊ້າໃນການເຂົ້າຫາເຊີບເວີເວລາ. "
 
 msgid ""
 " checks for\n"
@@ -1765,7 +1738,7 @@ msgstr " ເຄື່ອງຊິງໂຄຣນໂມງ — ບໍ່ "
 msgid ""
 " Close it and open it again; a\n"
 "window's last size and position are remembered per application."
-msgstr ""
+msgstr " ປິດມັນແລ້ວເປີດອີກ; ຂະໜາດ ແລະຕຳແໜ່ງລ່າສຸດຂອງໜ້າຕ່າງ\nຈະຖືກຈື່ຈຳແຍກຕາມແອັບ."
 
 msgid ""
 " closes the session and returns to the login screen, where you can sign in "
@@ -1778,12 +1751,12 @@ msgstr ""
 msgid ""
 " collects the hardware inventory, kernel, driver and sensor\n"
 "readings into one file you can attach to a report: press "
-msgstr ""
+msgstr " ເກັບລາຍການຮາດແວ, kernel, ໄດຣເວີ ແລະຄ່າເຊັນເຊີໃສ່ໃນໄຟລ໌ດຽວທີ່ແນບໃສ່ລາຍງານໄດ້: ກົດ "
 
 msgid ""
 " collects the same kind of detail as a\n"
 "file you can attach: "
-msgstr ""
+msgstr " ເກັບລາຍລະອຽດແບບດຽວກັນເປັນໄຟລ໌ທີ່ແນບໄດ້: ກົດ "
 
 msgid ""
 " colour scheme, and the\n"
@@ -1831,7 +1804,7 @@ msgstr " ການຕັ້ງຄ່າ. ເບິ່ງ\n"
 msgid ""
 " confirms — the\n"
 "elevator on a solid-state drive is whatever the kernel chose."
-msgstr ""
+msgstr " ໃນບັນທັດຄຳສັ່ງ kernel ຈະຂຽນທັບມັນໃນການບູດຄັ້ງດຽວ. ສ່ວນວິທີຈັດຄິວໃນດິສກ໌ໝຸນແມ່ນ BFQ ທີ່ມີ latency ຕ່ຳ ແລະອ່ານລ່ວງໜ້າ 128 KiB, ຊຶ່ງຢືນຢັນໂດຍ"
 
 msgid ""
 " connection the lock screen\n"
@@ -1885,7 +1858,7 @@ msgstr " ກວມເອົາ Pi 3, 4 ແລະ 5"
 msgid ""
 " covers a machine that does not\n"
 "reach the desktop at all."
-msgstr ""
+msgstr " ອະທິບາຍກໍລະນີທີ່ເຄື່ອງບໍ່ເຂົ້າເຖິງເດັສທັອບເລີຍ."
 
 msgid ""
 " covers all three installer entry points. You can\n"
@@ -1897,20 +1870,20 @@ msgstr ""
 msgid ""
 " covers everything that is not a file: partitions, formats, health\n"
 "checks and whole-drive images. "
-msgstr ""
+msgstr " ຄອບຄຸມທຸກຢ່າງທີ່ບໍ່ແມ່ນໄຟລ໌: ພາທິຊັນ, ຮູບແບບ, ການກວດສຸຂະພາບ ແລະພາບຂອງດິສກ໌ທັງໜ່ວຍ. "
 
 msgid ""
 " covers the everyday half of the same\n"
 "subject — mounting a stick, ejecting a card and seeing how much room is left."
-msgstr ""
+msgstr " ຄອບຄຸມສ່ວນປະຈຳວັນຂອງເລື່ອງດຽວກັນ — ການເຊື່ອມຕໍ່ USB, ຖອດກາດອອກ ແລະເບິ່ງວ່າເຫຼືອພື້ນທີ່ເທົ່າໃດ."
 
 msgid " covers the pipeline, and\n"
-msgstr ""
+msgstr " ກວມຂັ້ນຕອນການສ້າງ ແລະເຜີຍແຜ່, ສ່ວນ\n"
 
 msgid ""
 " covers what the server then\n"
 "serves."
-msgstr ""
+msgstr " ອະທິບາຍວ່າຫຼັງຈາກນັ້ນເຊີບເວີສົ່ງຫຍັງໃຫ້ໃຊ້."
 
 msgid ""
 " creates the standard folders at login\n"
@@ -1956,7 +1929,7 @@ msgid ""
 "side by side and you can point the bootloader at either while keeping the "
 "entry that\n"
 "works."
-msgstr ""
+msgstr " — ສະນັ້ນສາມາດຕິດຕັ້ງສອງລຸ້ນຄຽງກັນ ແລະຊີ້ bootloader ໄປຫາອັນໃດກໍໄດ້ ພ້ອມເກັບລາຍການທີ່ໃຊ້ງານໄດ້ໄວ້."
 
 msgid ""
 " disables animations when the renderer is software\n"
@@ -1966,15 +1939,13 @@ msgstr " ເປີດ​ການ​ເຄື່ອນ​ໄຫວ​ເມື�
 msgid " disables H.264 entirely. The frame rate is capped by "
 msgstr " ປິດ H.264 ຢ່າງສົມບູນ. ອັດຕາເຟຣມຖືກຈຳກັດໂດຍ "
 
-#, fuzzy
 msgid ""
 " documents the graphical path and what the\n"
 "installer writes."
-msgstr " ໃນໂປຣແກຣມຕິດຕັ້ງແບບກຣາຟິກ ຫຼືແບບຂໍ້ຄວາມ.\n"
+msgstr " ອະທິບາຍເສັ້ນທາງຕິດຕັ້ງດ້ວຍກຣາຟິກ ແລະສິ່ງທີ່ຕົວຕິດຕັ້ງຂຽນລົງໃນເຄື່ອງ."
 
-#, fuzzy
 msgid " does the same thing from "
-msgstr " ເ"
+msgstr " ເຮັດສິ່ງດຽວກັນຜ່ານ "
 
 msgid " does the same:"
 msgstr " ເ"
@@ -2041,19 +2012,18 @@ msgstr " ເອັນໂຄເດີ ເຊິ່ງຕ້ອງການສິ�
 msgid ""
 " ending, and it is your decision whether to\n"
 "look at it:"
-msgstr ""
+msgstr " ແລະທ່ານເປັນຜູ້ຕັດສິນວ່າຈະເບິ່ງມັນຫຼືບໍ່:"
 
 msgid " entry"
-msgstr ""
+msgstr " ຂອງເມນູ"
 
 msgid ""
 " entry and an AppStream component are installed, with a licence and a\n"
 "homepage that match the recipe."
-msgstr ""
+msgstr " ແລະ AppStream component ຖືກຕິດຕັ້ງ ພ້ອມໃບອະນຸຍາດ ແລະໜ້າຫຼັກທີ່ກົງກັບສູດ."
 
-#, fuzzy
 msgid " entry beside it"
-msgstr " ປາກົດຢູ່ຂ້າງ Network."
+msgstr " ຢູ່ຂ້າງໆ"
 
 msgid ""
 " environment of all four projects. Compilation uses temporary keys. Back up "
@@ -2078,7 +2048,7 @@ msgstr ""
 "ເປີດໃນເວລາດຽວ, ແລະແຟລໄອອັດຈະຍັງເປີດຢູ່ ຂະນະທີ່ໜຶ່ງໃນເມນູຂອງມັນຍັງຢູ່ເທິງ."
 
 msgid " explains the rest of that screen."
-msgstr ""
+msgstr " ອະທິບາຍສ່ວນອື່ນຂອງໜ້ານັ້ນ."
 
 msgid ""
 " extracts\n"
@@ -2111,18 +2081,18 @@ msgid " feature verifies native renderer takeover; and\n"
 msgstr " ຄຸນສົມບັດກວດສອບການເຂົ້າຄອບຄອງຂອງເຄື່ອງສະແດງຜົນແບບ native; ແລະ\n"
 
 msgid " file and read what it says"
-msgstr ""
+msgstr " ຫຼືໄຟລ໌ ແລະອ່ານເນື້ອຫາຂອງມັນ"
 
 msgid ""
 " file to a USB stick, which is\n"
 "how you make installation media."
-msgstr ""
+msgstr " ຫຼືໄຟລ໌ໄປຍັງ USB ເພື່ອສ້າງສື່ຕິດຕັ້ງ."
 
 msgid " file:"
 msgstr " ໄຟລ໌:"
 
 msgid " file. Leaving them alone is safe: the system keeps using your copy."
-msgstr ""
+msgstr " ນັ້ນອອກ. ປ່ອຍມັນໄວ້ກໍປອດໄພ: ລະບົບຍັງໃຊ້ສຳເນົາຂອງທ່ານ."
 
 msgid ""
 " files and matching GSettings schema defaults.\n"
@@ -2147,7 +2117,7 @@ msgstr ""
 "ເຄີເນນ ຈຶ່ງບໍ່ມີ "
 
 msgid " files: choosing "
-msgstr ""
+msgstr " ແລະໄຟລ໌ "
 
 msgid ""
 " filters. Use Up and Down to\n"
@@ -2176,7 +2146,7 @@ msgid ""
 "gallery. Opening the application's own homepage from its page usually "
 "answers the\n"
 "question."
-msgstr ""
+msgstr " FlatPark ເຜີຍແຜ່ລາຍຊື່ແອັບສັ້ນໆ ແທນທີ່ຈະມີ metadata ເຕັມຄືກັບ Flathub, ດັ່ງນັ້ນ Store ສະແດງໄດ້ວ່າແອັບຊື່ຫຍັງ ແລະມາຈາກໃສ ແຕ່ບໍ່ສະແດງຄັງພາບ. ການເປີດໜ້າຫຼັກຂອງແອັບຈາກໜ້າລາຍການມັກຈະຕອບຄຳຖາມໄດ້."
 
 msgid " flavour"
 msgstr " ລົດຊາດ"
@@ -2189,9 +2159,8 @@ msgid ""
 "patch set)"
 msgstr " ຮູບແບບ (ການປ່ອຍ 7.4 ຫຼ້າສຸດ, ລວມທັງ release candidate, ບວກກັບຊຸດ patch RV2)"
 
-#, fuzzy
 msgid " flavour adds a "
-msgstr " ລົດຊາດ"
+msgstr " ລຸ້ນນີ້ເພີ່ມແພັກເກດທີສາມຄື "
 
 msgid ""
 " flavour and a GRUB built for this board's firmware, and neither has\n"
@@ -2220,18 +2189,18 @@ msgid ""
 "That is what Files offers when you right-click an empty folder and choose a "
 "new\n"
 "document, so the first thing you create is already a file you can open."
-msgstr ""
+msgstr " ໂຟລເດີມີເອກະສານເປົ່າ — ຂໍ້ຄວາມ, Markdown, ໜ້າເວັບ, ຕາຕະລາງ CSV,\nJSON, ສະຄຣິບ shell ແລະຮູບແບບ OpenDocument ສາມຊະນິດ — ໃນພາສາຂອງທ່ານ.\nນີ້ຄືສິ່ງທີ່ Files ສະເໜີເມື່ອທ່ານຄລິກຂວາໃນໂຟລເດີເປົ່າ ແລະເລືອກສ້າງ\nເອກະສານໃໝ່ ດັ່ງນັ້ນໄຟລ໌ທຳອິດທີ່ທ່ານສ້າງກໍພ້ອມເປີດໄດ້ເລີຍ."
 
 msgid ""
 " folder, which\n"
 "already holds a few sample tracks so the player has something to show. The\n"
 "samples are yours to delete."
-msgstr ""
+msgstr " ທີ່ມີເພງຕົວຢ່າງຢູ່ສອງສາມເພງແລ້ວ ເພື່ອໃຫ້ເຄື່ອງຫຼິ້ນມີສິ່ງສະແດງ. ທ່ານສາມາດລຶບເພງຕົວຢ່າງໄດ້."
 
 msgid ""
 " folders, and Files offers them in its sidebar from the\n"
 "first login. Three of them already hold something: a picture in "
-msgstr ""
+msgstr " ແລະ Files ສະແດງໂຟລເດີເຫຼົ່ານັ້ນໃນແຖບຂ້າງຕັ້ງແຕ່\nການເຂົ້າລະບົບຄັ້ງທຳອິດ. ສາມໂຟລເດີມີເນື້ອຫາຢູ່ແລ້ວ: ຮູບໜຶ່ງໃນ "
 
 msgid ""
 " for\n"
@@ -2240,11 +2209,10 @@ msgstr ""
 " ສຳລັບ\n"
 "ກິດຈະກຳຂອງ CPU, ໜ່ວຍຄວາມຈຳ ຫຼື ຂະບວນການທີ່ກຳລັງເຮັດວຽກ, ແລະ\n"
 
-#, fuzzy
 msgid ""
 " for\n"
 "the file manager, "
-msgstr "ຕົວຈັດການໄຟລ໌"
+msgstr " ສຳລັບຕົວຈັດການໄຟລ໌, "
 
 msgid ""
 " for\n"
@@ -2308,7 +2276,7 @@ msgid " for images and archives"
 msgstr " ສຳລັບ"
 
 msgid " for machine policy,\n"
-msgstr ""
+msgstr " ສຳລັບນະໂຍບາຍເຄື່ອງ,\n"
 
 msgid ""
 " for measured\n"
@@ -2351,13 +2319,10 @@ msgstr " ສຳລັບ PowerPC ຖ້າເລືອກໂໝດຢ່າງ�
 msgid " for screenshots and "
 msgstr " ສຳລັບຮູບໜ້າຈໍ ແລະ "
 
-#, fuzzy
 msgid ""
 " for sign-in and locking, starting the UFLinux desktop\n"
 "directly with no session selector;"
-msgstr ""
-"ຍິທະສານໃນຖານະຜູ້ຍິທະສານ, ໂດຍໃຊ້ທີມສີມືດ adw-gtk3, ເລີ່ມ desktop UFLinux "
-"ໂດຍກົງໂດຍບໍ່ມີເຄື່ອງເລືອກເຊສຊັນ;"
+msgstr " ສຳລັບການເຂົ້າລະບົບ ແລະການລັອກ; ເລີ່ມເດັສທັອບ UFLinux ໂດຍກົງໂດຍບໍ່ມີຕົວເລືອກ session;"
 
 msgid ""
 " for SMB, NFS, SFTP, WebDAV\n"
@@ -2387,20 +2352,16 @@ msgstr ""
 " ສຳລັບ\n"
 "ການແຈກຢາຍເອງ. ເບິ່ງ "
 
-#, fuzzy
 msgid ""
 " for the animation\n"
 "itself."
-msgstr ""
-" ສຳລັບ\n"
-"ການແຈກຢາຍເອງ. ເບິ່ງ "
+msgstr " ສຳລັບພາບເຄື່ອນໄຫວ."
 
 msgid " for the architecture — "
 msgstr " ສຳລັບສະຖາປັດຕະຍະກຳ — "
 
-#, fuzzy
 msgid " for the compositor defaults and\n"
-msgstr " ສຳລັບລາຍລະອຽດການເຊື່ອມຕໍ່ ແລະ\n"
+msgstr " ສຳລັບຄ່າເລີ່ມຕົ້ນ compositor ແລະ\n"
 
 msgid " for the configured coverage."
 msgstr " ສຳລັບການຄຸ້ມຄອງທີ"
@@ -2431,14 +2392,14 @@ msgid ""
 "rewrites the\n"
 "version and the checksums it owns, and leaves everything else alone. Run one "
 "with\n"
-msgstr ""
+msgstr " ສຳລັບ Store ແລະອື່ນໆ. ແຕ່ລະສະຄຣິບຮູ້ວ່າໂຄງການຕົ້ນທາງເຜີຍແຜ່ຫຍັງ ແລະຮູ້ວິທີຈຳແນກ release ຈິງ, ຂຽນທັບລຸ້ນກັບ checksum ທີ່ຕົນຮັບຜິດຊອບ ແລະປ່ອຍສ່ວນອື່ນໄວ້. ເອີ້ນໃຊ້ອັນໜຶ່ງດ້ວຍ\n"
 
 msgid ""
 " for the theme. Copy a file to your own\n"
 "configuration rather than editing the packaged one, or the next update will "
 "leave\n"
 "it behind as an "
-msgstr ""
+msgstr " ສຳລັບຊຸດສີ. ຄັດລອກໄຟລ໌ໄປຍັງຄ່າຕັ້ງຄ່າສ່ວນຕົວແທນການແກ້ໄຟລ໌ຈາກແພັກເກດ ບໍ່ດັ່ງນັ້ນການອັບເດດຄັ້ງໜ້າຈະປ່ອຍໄຟລ໌ນັ້ນໄວ້ເປັນ "
 
 msgid ""
 " for the whole raw GPT image. SquashFS keeps 128 KiB blocks,\n"
@@ -2464,9 +2425,8 @@ msgstr ""
 "ການທົດສອບທີ່ກ່ຽວຂ້ອງຕ້ອງຜ່ານອີກຄັ້ງ — ເປົ້າໝາຍທີ່ລົ້ມເຫຼວຈະບໍ່ຖືກຕິດໄຟລະໝາຍວ່າເປັນທາງເລືອກ "
 "ເພື່ອໃຫ້ການເຜີຍແຜ່ເກີດຂຶ້ນ."
 
-#, fuzzy
 msgid " for what an update does."
-msgstr " ສຳລັບລາຍລະອຽດເບຄແອນ ແລະ ຮາດແວ."
+msgstr " ສຳລັບລາຍລະອຽດການອັບເດດ."
 
 msgid " for x86_64 legacy BIOS or\n"
 msgstr " ສຳລັບ x86_64 ມໍລະດົກ BIOS ຫຼື\n"
@@ -2474,9 +2434,8 @@ msgstr " ສຳລັບ x86_64 ມໍລະດົກ BIOS ຫຼື\n"
 msgid " freeze those repositories."
 msgstr " ຢຸດເຊົາການເຂົ້າເຖິງຣີໂພຊິໂຕຣີເຫຼົ່"
 
-#, fuzzy
 msgid " from "
-msgstr "ໄດ້ມາຈາກ "
+msgstr " ຈາກ "
 
 msgid ""
 " from an\n"
@@ -2488,7 +2447,7 @@ msgstr ""
 msgid ""
 " from Flathub or FlatPark install alongside\n"
 "packaged software. A downloaded "
-msgstr ""
+msgstr " ຈາກ Flathub ຫຼື FlatPark ສາມາດຕິດຕັ້ງຄຽງກັບຊອບແວແພັກເກດ. ໄຟລ໌ທີ່ດາວໂຫຼດມາ "
 
 msgid ""
 " from Start. The overview lists the processor,\n"
@@ -2516,7 +2475,7 @@ msgid ""
 "partitions, its size and what is stored in them. The menu over a drive and "
 "the\n"
 "menu over a partition between them offer:"
-msgstr ""
+msgstr " ຈາກເມນູ Start. ເລືອກໄດຣຟ໌ທາງຊ້າຍ ແລະ Disks ຈະສະແດງພາທິຊັນ, ຂະໜາດ ແລະຂໍ້ມູນໃນພາທິຊັນ. ເມນູເທິງດິສກ໌ ແລະເມນູເທິງພາທິຊັນມີຕົວເລືອກ:"
 
 msgid " from the taskbar or press "
 msgstr " ຈາກແທ່ນໜ້າວຽກ ຫຼື ກົດ "
@@ -2561,10 +2520,10 @@ msgid ""
 " gives the key fingerprint, the\n"
 "layout of the repository and the host the installation images are served "
 "from."
-msgstr ""
+msgstr " ລະບຸລາຍນິ້ວມືກະແຈ, ໂຄງສ້າງຄັງ ແລະໂຮສທີ່ສົ່ງພາບຕິດຕັ້ງ."
 
 msgid " goes to the end. Boot "
-msgstr ""
+msgstr " ໄປທ້າຍສຸດ. ບູດເຂົ້າ "
 
 msgid ""
 " GPT disk images for specific\n"
@@ -2583,7 +2542,7 @@ msgstr ""
 msgid ""
 " group during installation, which\n"
 "is what makes you an administrator."
-msgstr ""
+msgstr " ກຸ່ມຂະນະຕິດຕັ້ງ ຊຶ່ງເຮັດໃຫ້ທ່ານເປັນຜູ້ດູແລລະບົບ."
 
 msgid " GRUB is installed as "
 msgstr " GRUB ຖືກຕິດຕັ້ງເປັນ "
@@ -2596,19 +2555,18 @@ msgid ""
 "SMART health, and writing or mounting a saved image of a whole drive. It "
 "talks to\n"
 "the same "
-msgstr ""
+msgstr " ຈັດການທຸກຢ່າງທີ່ບໍ່ແມ່ນໄຟລ໌: ພາທິຊັນ, ຮູບແບບ, swap,\nສະຖານະ SMART ແລະການຂຽນ ຫຼືເຊື່ອມຕໍ່ພາບທີ່ບັນທຶກໄວ້ຂອງດິສກ໌ທັງໜ່ວຍ. ມັນສື່ສານກັບບໍລິການດຽວກັນ "
 
 msgid " hands the screen to the\n"
 msgstr " ສົ່ງໜ້າຈໍໄປ\n"
 
-#, fuzzy
 msgid " has an "
-msgstr " ຍົກເລີກ ແລະ "
+msgstr " ມີສຳເນົາທີ່ລົງທ້າຍ "
 
 msgid ""
 " has not been migrated, and the migration removes\n"
 "them."
-msgstr ""
+msgstr " ຍັງບໍ່ໄດ້ຍ້າຍລະບົບ ແລະຂັ້ນຕອນຍ້າຍຈະລຶບກະແຈເຫຼົ່ານັ້ນ."
 
 msgid ""
 " has Output and Input tabs. Select a device name to change the default.\n"
@@ -2627,9 +2585,8 @@ msgstr ""
 " ມີການທົດສອບການຕິດຕັ້ງ ແລະ ການຣີບູດແຍກຕ່າງຫາກ ທີ່ເປັນກົນໄກຄວບຄຸມ\n"
 "ການເຜີຍແຜ່."
 
-#, fuzzy
 msgid " helper beside it"
-msgstr " ປາກົດຢູ່ຂ້າງ Network."
+msgstr " ຢູ່ຂ້າງໆ"
 
 msgid ""
 " holds the APKBUILD and the\n"
@@ -2661,20 +2618,20 @@ msgid " identifying device, method and observation. Then run:"
 msgstr " ອຸປະກອນກຳນົດ, ວິທີ ແລະ ການສັງເກດ. ຈາກນັ້"
 
 msgid " If the machine hangs during boot, set\n"
-msgstr ""
+msgstr " ຖ້າເຄື່ອງຄ້າງຂະນະບູດ ໃຫ້ຕັ້ງ\n"
 
 msgid " If the trouble began with an update,\n"
-msgstr ""
+msgstr " ຖ້າບັນຫາເລີ່ມຫຼັງອັບເດດ,\n"
 
 msgid ""
 " if the upstream name is not what a person would\n"
 "call it."
-msgstr ""
+msgstr " ຖ້າຊື່ຕົ້ນທາງບໍ່ແມ່ນຊື່ທີ່ຜູ້ໃຊ້ຈະເອີ້ນ."
 
 msgid ""
 " if you want to set something the\n"
 "panels do not offer: the session adds its own layers "
-msgstr ""
+msgstr " ຖ້າຕ້ອງການຕັ້ງຄ່າສິ່ງທີ່ແຜງບໍ່ມີໃຫ້: session ຈະເພີ່ມຊັ້ນຂອງຕົນເອງໄວ້ "
 
 msgid " image"
 msgstr " ຮູບພາບ"
@@ -2761,7 +2718,7 @@ msgstr " ໃນ\n"
 msgid ""
 " in\n"
 "its menu often finds the thing on the first try. Beyond that, "
-msgstr ""
+msgstr " ໃນເມນູມັກຊ່ວຍຄົ້ນພົບສິ່ງທີ່ຕ້ອງການໃນຄັ້ງທຳອິດ. ນອກຈາກນັ້ນ "
 
 msgid ""
 " in\n"
@@ -2774,12 +2731,12 @@ msgstr " ໃນ "
 msgid ""
 " in a terminal gives the same numbers for the whole machine. To make room,\n"
 "start with "
-msgstr ""
+msgstr " ໃນເທີມິນັລຈະສະແດງຕົວເລກດຽວກັນສຳລັບທັງເຄື່ອງ. ເພື່ອເພີ່ມພື້ນທີ່ ໃຫ້ເລີ່ມຈາກ "
 
 msgid ""
 " in its menu before\n"
 "you unplug it. Mounting your own removable media needs no password."
-msgstr ""
+msgstr " ໃນເມນູກ່ອນຖອດອອກ. ການເຊື່ອມຕໍ່ສື່ຖອດໄດ້ຂອງທ່ານເອງບໍ່ຕ້ອງໃຊ້ລະຫັດຜ່ານ."
 
 msgid ""
 " in one LVM thin pool.\n"
@@ -2829,9 +2786,8 @@ msgstr " ໃນການຕັ້ງຄ່າ → ພະລັງງານ: ເ�
 msgid " in Settings and run "
 msgstr " ໃນການຕັ້ງຄ່າ ແລະ ດຳ "
 
-#, fuzzy
 msgid " in that application.\n"
-msgstr " (ແອັບແມ່ນ\n"
+msgstr " ໃນແອັບນັ້ນ.\n"
 
 msgid ""
 " in that file when\n"
@@ -2894,7 +2850,7 @@ msgid " in the MBR, "
 msgstr " ໃນ MBR, "
 
 msgid " in the menu and search again."
-msgstr ""
+msgstr " ໃນເມນູ ແລ້ວຄົ້ນຫາອີກຄັ້ງ."
 
 msgid ""
 " in the Nura\n"
@@ -2963,7 +2919,7 @@ msgstr ""
 " ຕົວຈິງ ແລະ ພຶດຕິກຳ Do nothing ແລະ Shut down ຂອງປຸ່ມທາງກາຍະພາບ."
 
 msgid " inside "
-msgstr ""
+msgstr " ພາຍໃນ "
 
 msgid " installed, turn on "
 msgstr " ຕິດຕັ້ງແລ້ວ, ເປີດ "
@@ -2971,20 +2927,20 @@ msgstr " ຕິດຕັ້ງແລ້ວ, ເປີດ "
 msgid ""
 " installs into your own folder with no authentication at all, and hides\n"
 "those applications from other accounts. See\n"
-msgstr ""
+msgstr " ຈະຕິດຕັ້ງໃນໂຟລເດີສ່ວນຕົວໂດຍບໍ່ຕ້ອງຢືນຢັນຕົວຕົນ ແລະຊ່ອນແອັບເຫຼົ່ານັ້ນຈາກບັນຊີອື່ນ. ເບິ່ງ\n"
 
 msgid " installs three configuration drop-ins."
 msgstr " ຕິດຕັ້ງ drop-in ການຕັ້ງຄ່"
 
 msgid " instead to watch the same messages during startup."
-msgstr ""
+msgstr " ແທນເພື່ອເບິ່ງຂໍ້ຄວາມດຽວກັນຂະນະເລີ່ມລະບົບ."
 
 msgid ""
 " instead: a self-contained bundle that carries its own\n"
 "libraries, so the same file runs on any Linux desktop. Two Flatpak "
 "catalogues are\n"
 "configured before you log in for the first time, and "
-msgstr ""
+msgstr " ແທນ: ຊຸດທີ່ມີທຸກຢ່າງໃນຕົວ ແລະມີຫ້ອງສະໝຸດຂອງຕົນເອງ ດັ່ງນັ້ນໄຟລ໌ດຽວກັນນີ້ຈຶ່ງໃຊ້ໄດ້ໃນເດັສທັອບ Linux ທຸກລຸ້ນ. ມີລາຍການ Flatpak ສອງແຫ່ງຖືກຕັ້ງຄ່າກ່ອນທ່ານເຂົ້າລະບົບຄັ້ງທຳອິດ ແລະ "
 
 msgid " into "
 msgstr " ເຂົ້າໄປໃນ "
@@ -3034,7 +2990,7 @@ msgstr ""
 msgid ""
 " is also where you\n"
 "turn the CPU vulnerability workarounds back on; see\n"
-msgstr ""
+msgstr " ແມ່ນບ່ອນທີ່ເປີດວິທີແກ້ຄວາມອ່ອນແອ CPU ຄືນອີກ; ເບິ່ງ\n"
 
 msgid ""
 " is an alias for the Network panel. The GUI reuses its process and\n"
@@ -3055,7 +3011,7 @@ msgstr ""
 "ມັນໄປຢູ່ບ່ອນອື່ນ."
 
 msgid " is cheap."
-msgstr ""
+msgstr " ມີຄ່າໃຊ້ຈ່າຍຕ່ຳ."
 
 msgid ""
 " is configured before you first start\n"
@@ -3066,11 +3022,10 @@ msgid ""
 "on the home page, no account or sync asked for at startup, and no third-"
 "party\n"
 "DNS override — the browser uses the network the machine uses."
-msgstr ""
+msgstr " ຖືກຕັ້ງຄ່າກ່ອນເປີດໃຊ້ຄັ້ງທຳອິດ: ໂໝດ HTTPS-Only, ການປ້ອງກັນການຕິດຕາມທີ່ບລັອກການຂຸດຄຣິບໂຕ ແລະການພິມລາຍນິ້ວມື, ຕິດຕັ້ງ uBlock Origin, ປິດ telemetry ແລະ studies, ບໍ່ມີເນື້ອຫາສະໜັບສະໜູນໃນໜ້າຫຼັກ, ບໍ່ຖາມຫາບັນຊີ ຫຼືການຊິງຄ໌ຕອນເລີ່ມ ແລະບໍ່ຂຽນທັບ DNS ຈາກພາຍນອກ — ບຣາວເຊີໃຊ້ເຄືອຂ່າຍດຽວກັບເຄື່ອງ."
 
-#, fuzzy
 msgid " is described in "
-msgstr " ຕັ້ງຢູ່ໃນ\n"
+msgstr " ອະທິບາຍໄວ້ໃນ "
 
 msgid " is dropped."
 msgstr " ຖືກປະໄວ້."
@@ -3092,9 +3047,8 @@ msgstr ""
 " ຕ້ອງການພຽງແຕ່ໃນເວລາສ້າງເທົ່ານັ້ນ. ສະປິນເນີມີ 24 ເຟຣມ\n"
 "ໃນຂັ້ນຕອນ 15 ອົງສາ, ຖືກແມັດຊີໂດຍ "
 
-#, fuzzy
 msgid " is not used here — "
-msgstr " ບ່ອນອື່ນ — "
+msgstr " ບໍ່ໄດ້ໃຊ້ທີ່ນີ້ — "
 
 msgid ""
 " is on by\n"
@@ -3129,7 +3083,7 @@ msgid ""
 " is the installer without the window — the same engine the\n"
 "graphical installer drives, and the one to use for a machine you will not "
 "sit at."
-msgstr ""
+msgstr " ແມ່ນຕົວຕິດຕັ້ງທີ່ບໍ່ມີໜ້າຕ່າງ — ໃຊ້ engine ດຽວກັບຕົວຕິດຕັ້ງກຣາຟິກ ແລະເໝາະສຳລັບເຄື່ອງທີ່ທ່ານບໍ່ໄດ້ນັ່ງໃຊ້."
 
 msgid ""
 " is the normal way in:\n"
@@ -3138,18 +3092,17 @@ msgstr ""
 " ແມ່ນວິທີປົກກະຕິໃນ:\n"
 "ມັນເປີດ ແລະ ປິດການບໍລິການ, ແລະ ການປ່ຽນແປງໃດໆທີ່ມັນເຮັດກໍຜ່ານ\n"
 
-#, fuzzy
 msgid ""
 " is the normal way in. It offers the signed UFLinux\n"
 "repository, Alpine's "
-msgstr "ລາຍການຖານຂໍ້ມູນອັບເດດ Stable ທັງໝົດ — ຖານຂໍ້ມູນທີ່ລົງລາຍເຊັນ UFLinux, Alpine ທີ່ກົງກັນ "
+msgstr " ແມ່ນວິທີປົກກະຕິໃນການເຂົ້າໃຊ້. ມັນສະເໜີຄັງ UFLinux ທີ່ລົງລາຍເຊັນແລ້ວ, ຄັງ Alpine ຂອງ "
 
 msgid ""
 " is the normal way to install software on UFLinux, and most\n"
 "programs it offers come from the UFLinux package repository. Some "
 "applications are\n"
 "published as "
-msgstr ""
+msgstr " ເປັນວິທີປົກກະຕິໃນການຕິດຕັ້ງຊອບແວໃນ UFLinux ແລະໂປຣແກຣມສ່ວນໃຫຍ່ທີ່ມັນສະເໜີມາຈາກຄັງແພັກເກດ UFLinux. ບາງແອັບຖືກເຜີຍແຜ່ເປັນ "
 
 msgid " is the online storefront for the same catalogue\n"
 msgstr " ແມ່ນຮ້ານອອນລາຍຂອງກາຕາລ໋ອກດຽວກັນ,\n"
@@ -3164,10 +3117,10 @@ msgstr ""
 msgid ""
 " is the UFLinux way to reach a text\n"
 "session. See "
-msgstr ""
+msgstr " ແມ່ນວິທີຂອງ UFLinux ໃນການເຂົ້າເຖິງ session ຂໍ້ຄວາມ. ເບິ່ງ "
 
 msgid " is the user-facing half of this."
-msgstr ""
+msgstr " ແມ່ນສ່ວນຂອງເລື່ອງນີ້ສຳລັບຜູ້ໃຊ້."
 
 msgid ""
 " is what bounds the RAM zram actually consumes: once it is reached, further "
@@ -3180,13 +3133,10 @@ msgstr ""
 msgid ""
 " is what skips\n"
 "them. See "
-msgstr ""
+msgstr " ແມ່ນຄຳສັ່ງທີ່ຂ້າມມັນ. ເບິ່ງ "
 
-#, fuzzy
 msgid " is where that is recorded."
-msgstr ""
-"\n"
-"ລາຍຊື່ວ່າສິ່ງອື່ນໆທັງໝົດຖືກເກັບໄວ້ຢູ່ໃສ."
+msgstr " ບັນທຶກລາຍລະອຽດໄວ້ທີ່ນີ້."
 
 msgid ""
 " ISO, tested in QEMU with legacy BIOS and UEFI.\n"
@@ -3295,7 +3245,7 @@ msgstr ""
 msgid ""
 " lists which\n"
 "file holds which setting, so you can put back the parts you want."
-msgstr ""
+msgstr " ລະບຸວ່າໄຟລ໌ໃດເກັບການຕັ້ງຄ່າໃດ ເພື່ອທ່ານນຳສ່ວນທີ່ຕ້ອງການກັບຄືນໄດ້."
 
 msgid " load the required modules first."
 msgstr " ໂຫຼດໂມດູນທີ່ຕ້ອງການກ່ອນ."
@@ -3308,7 +3258,7 @@ msgid ""
 "is not locked instead of locking you out, because that session ends when you "
 "log\n"
 "out of it."
-msgstr ""
+msgstr " ລັອກໜ້າຈໍ. ໃນ session ທາງໄກ ມັນຈະແຈ້ງວ່າໜ້າຈໍບໍ່ໄດ້ລັອກ ແທນທີ່ຈະລັອກຈົນເຂົ້າບໍ່ໄດ້ ເພາະ session ນັ້ນສິ້ນສຸດເມື່ອອອກຈາກລະບົບ."
 
 msgid " mail"
 msgstr " ​ផ្ញើ​"
@@ -3316,7 +3266,7 @@ msgstr " ​ផ្ញើ​"
 msgid ""
 " makes for you. Two things the driver needs are worth\n"
 "knowing when a machine has the package but no picture: "
-msgstr ""
+msgstr " ເລືອກໃຫ້. ມີສອງຢ່າງຄວນຮູ້ເມື່ອເຄື່ອງມີແພັກເກດແຕ່ບໍ່ມີພາບ: "
 
 msgid ""
 " may control\n"
@@ -3336,12 +3286,12 @@ msgid " media player and "
 msgstr " ເຄື່ອງຫຼິ້ນສື່ ແລະ "
 
 msgid " Messages go to "
-msgstr ""
+msgstr " ຂໍ້ຄວາມຢູ່ໃນ "
 
 msgid ""
 " mixes\n"
 "their applications into the same list as packaged ones."
-msgstr ""
+msgstr " ນຳແອັບຈາກພວກມັນມາປົນໃນລາຍການດຽວກັນກັບແອັບຈາກແພັກເກດ."
 
 msgid ""
 " mkinitfs collects firmware by\n"
@@ -3391,7 +3341,7 @@ msgstr " ມୋດູນທີ່ມີ "
 msgid ""
 " Move your desktop\n"
 "configuration away and log in again; the session writes a fresh copy:"
-msgstr ""
+msgstr " ຍ້າຍການຕັ້ງຄ່າເດັສທັອບອອກໄປ ແລ້ວເຂົ້າລະບົບໃໝ່; session ຈະຂຽນສຳເນົາໃໝ່:"
 
 msgid " moves focus between panes."
 msgstr " ຍ້າຍຈຸດເນັ້ນລະຫວ່າງແພນ."
@@ -3450,7 +3400,7 @@ msgid ""
 "for, and whether the store checks for updates in the background when you log "
 "in and\n"
 "come online. The rest of its behaviour is recorded in\n"
-msgstr ""
+msgstr " ມີສອງທາງເລືອກ: ຈະຕິດຕັ້ງແອັບ Flatpak ໃຫ້ໃຜ ແລະຮ້ານຈະກວດຫາການອັບເດດໃນພື້ນຫຼັງຫຼັງຈາກເຂົ້າລະບົບ ແລະເຊື່ອມຕໍ່ອອນລາຍຫຼືບໍ່. ພຶດຕິກຳອື່ນໆຖືກບັນທຶກໄວ້ໃນ\n"
 
 msgid " on "
 msgstr " ເທິງ "
@@ -3482,7 +3432,7 @@ msgstr " ເທິງເປົ້າໝາຍທັງສີ່"
 msgid ""
 " On an NVIDIA machine, start the entry\n"
 "labelled "
-msgstr ""
+msgstr " ໃນເຄື່ອງ NVIDIA ໃຫ້ເລີ່ມລາຍການທີ່ຕິດປ້າຍ "
 
 msgid ""
 " on every architecture and target, including the live image\n"
@@ -3504,14 +3454,13 @@ msgstr ""
 msgid " on it rather than trusting the shipped "
 msgstr " ເທິງມັນ ແທນທີ່ຈະໄວ້ວາງໃ "
 
-#, fuzzy
 msgid " on its own "
-msgstr " ເປີດດ້ວຍ "
+msgstr " ຕາມລຳພັງ "
 
 msgid ""
 " on one of those decompresses while it writes, so a downloaded image does\n"
 "not have to be unpacked first."
-msgstr ""
+msgstr " ໃນຮູບແບບເຫຼົ່ານັ້ນຈະຖືກຄາຍການບີບອັດຂະນະຂຽນ ສະນັ້ນບໍ່ຈຳເປັນຕ້ອງແກະໄຟລ໌ພາບທີ່ດາວໂຫຼດກ່ອນ."
 
 msgid ""
 " on release tags. Release builds use Cargo's default\n"
@@ -3594,7 +3543,7 @@ msgid ""
 "one boot. And the queue discipline on a rotating disk is BFQ with low "
 "latency and\n"
 "128 KiB read-ahead, which "
-msgstr ""
+msgstr " ຫຼື "
 
 msgid " on the live desktop or choose "
 msgstr " ເທິງໜ້າຈໍເດສກທອບສົດ ຫຼືເລືອກ "
@@ -3666,10 +3615,10 @@ msgstr " ເປີດເຊລໃນຖານະຜູ້ໃຊ້ໃໝ່ຂ�
 msgid ""
 " opens an image file as a folder, so you can look inside\n"
 "it without writing anything."
-msgstr ""
+msgstr " ເປີດໄຟລ໌ພາບເປັນໂຟລເດີ ເພື່ອໃຫ້ທ່ານເບິ່ງຂ້າງໃນ\nໂດຍບໍ່ຂຽນຂໍ້ມູນໃດໆ."
 
 msgid " opens an RDP listener, and it is "
-msgstr ""
+msgstr " ເປີດຕົວຟັງ RDP ແລະມັນຈະ "
 
 msgid ""
 " opens first on live ISO\n"
@@ -3680,7 +3629,7 @@ msgid " opens hidden and enterprise Wi-Fi setup."
 msgstr " ເປີດການຕັ້ງຄ່າ Wi-Fi ທີ່ຖືກເຊື່ອງ ແລະ ຂອງວ"
 
 msgid " opens in the Store for review."
-msgstr ""
+msgstr " ຈະເປີດໃນ Store ເພື່ອກວດສອບ."
 
 msgid " opens on "
 msgstr " ເປີດດ້ວຍ "
@@ -3713,23 +3662,21 @@ msgid " opens the selection. "
 msgstr " ເປີດການເລືອກ. "
 
 msgid " opens the Settings window, and is useful from a launcher:"
-msgstr ""
+msgstr " ເປີດໜ້າຕ່າງ Settings ແລະເໝາະສຳລັບເອີ້ນຈາກ launcher:"
 
 msgid ""
 " opens the Start menu from a script, which is how a\n"
 "keybinding outside the compositor can reach it."
-msgstr ""
+msgstr " ເປີດເມນູ Start ຈາກສະຄຣິບ ຊຶ່ງເປັນວິທີໃຫ້ປຸ່ມລັດທີ່ຢູ່ນອກ compositor ເອີ້ນໃຊ້ມັນ."
 
-#, fuzzy
 msgid " opens them and "
-msgstr " ເປີດດ້ວຍ "
+msgstr " ເປີດມັນ ແລະ "
 
 msgid " opens when you first start a new "
 msgstr " ເປີດເມື່ອທ່ານເລີ່ມຕົ້ນສິ່ງໃໝ່ "
 
-#, fuzzy
 msgid " opens your "
-msgstr " ເປີດດ້ວຍ "
+msgstr " ຈະເປີດໂຟລເດີ "
 
 msgid " opens your first session. Use your new password on later boots."
 msgstr " ເປີດເຊສຊັນທຳອິດຂອ"
@@ -3778,13 +3725,10 @@ msgstr " ຫຼື ໃນ "
 msgid " or inspect published APKs in the "
 msgstr " ຫຼື ກວດສອບ APK "
 
-#, fuzzy
 msgid ""
 " or log out\n"
 "to end the desktop. The next launch asks you to sign in again."
-msgstr ""
-" ຫຼືອອກຈາກລະບົບ\n"
-"ເພື່ອຢຸດໂຕະເຮັດວຽກ. ການ"
+msgstr " ຫຼືອອກຈາກລະບົບ\nເພື່ອຈົບເດັສທັອບ. ເມື່ອເປີດຄັ້ງຕໍ່ໄປຈະຖາມໃຫ້ເຂົ້າລະບົບອີກຄັ້ງ."
 
 msgid " or NetworkManager"
 msgstr " ຫຼື NetworkManager"
@@ -3912,15 +3856,11 @@ msgstr " ແພັກເກັດຖືກຕິດຕັ້ງສະເໝີ."
 msgid " package is what an installed system gets, and it pulls in:"
 msgstr " ແພັກ"
 
-#, fuzzy
 msgid ""
 " package so that selecting the variant\n"
 "also pulls the scheme it extends. GTK and GSettings pick it up from the drop-"
 "ins below. Pila uses the "
-msgstr ""
-" ແພັກເກີ ເພື່ອໃຫ້ການເລືອກຕົວແປ\n"
-"ຍັງດຶງແຜນການທີ່ມັນຂະຫຍາຍອອກໄປນຳ. GTK ແລະ GSettings ເອົາມັນມາຈາກຕົວເພີ່ມເຂົ້າທີ່ຢູ່ລຸ່ມ,\n"
-"ReGreet ຈາກ "
+msgstr " ແພັກເກດ ເພື່ອໃຫ້ເມື່ອເລືອກຮູບແບບນີ້\nຊຸດສີທີ່ມັນຂະຫຍາຍກໍຖືກຕິດຕັ້ງມານຳ. GTK ແລະ GSettings ຈະນຳໃຊ້ມັນຈາກໄຟລ໌ຕັ້ງຄ່າເສີມດ້ານລຸ່ມ. Pila ໃຊ້ "
 
 msgid ""
 " package uses optimization level 3, full LTO, PGO and LLVM BOLT on\n"
@@ -3939,14 +3879,13 @@ msgstr ""
 " ເວີຊັນຂອງພາກສ່ວນ ແລະ ເວີຊັນຄ່າເລີ່ມຕົ້ນຂອງການແຈກຢາຍ. ເພີ່ມຂຶ້ນ\n"
 "ຂອງຕົ້ນກຳເນີດທີ່ໄດ້ຮັບຜົນກະທົບ "
 
-#, fuzzy
 msgid " package, "
-msgstr " ຊຸດ. "
+msgstr " ແພັກເກດ "
 
 msgid ""
 " package, and every index is signed\n"
 "with it. Older UFLinux keys are retired: a system that still carries\n"
-msgstr ""
+msgstr " ແລະ index ທຸກອັນຖືກລົງລາຍເຊັນດ້ວຍມັນ. ກະແຈ UFLinux ລຸ້ນເກົ່າຖືກຍົກເລີກ: ລະບົບທີ່ຍັງມີກະແຈເກົ່າ ຫຼື\n"
 
 msgid ""
 " package, and falls back to software OpenH264 and then RemoteFX. The web\n"
@@ -4026,14 +3965,13 @@ msgstr ""
 "ການຄົ້ນຫາ, ຜົນຮວມ, ການດຶງໜ້າຕ່າງແໜ້ນ ແລະ ການສະຫຼັບບ່ອນເຮັດວຽກ ລ້ວນມີຄີຍ. ຕົວການຕັ້ງຄ່າ\n"
 "ຄົ້ນຫາດ້ວຍ "
 
-#, fuzzy
 msgid " page, and\n"
-msgstr ", ແລະ\n"
+msgstr " ແລະ\n"
 
 msgid ""
 " page, where each drive reports what it holds and how much of it is\n"
 "free. Click a drive to open it; use "
-msgstr ""
+msgstr " ເຊິ່ງແຕ່ລະໄດຣຟ໌ລະບຸວ່າມີຫຍັງເກັບຢູ່ ແລະເຫຼືອພື້ນທີ່ເທົ່າໃດ. ຄລິກໄດຣຟ໌ເພື່ອເປີດ; ໃຊ້ "
 
 msgid " page."
 msgstr " ໜ້າ."
@@ -4041,9 +3979,8 @@ msgstr " ໜ້າ."
 msgid " panel to find more controls."
 msgstr " ແພລດ໌ເພື່ອຊອກຫາ"
 
-#, fuzzy
 msgid " password rather than a separate one."
-msgstr " ເປັນຂະບວນການແຍກຕ່າງຫາກ."
+msgstr " ຜ່ານຄຳສັ່ງຂໍລະຫັດຜ່ານ ແທນລະຫັດແຍກອີກອັນ."
 
 msgid " password:"
 msgstr " ລະຫັດຜ່ານ:"
@@ -4074,17 +4011,12 @@ msgstr ""
 "ຄີກຳລັງມາຈາກດິຈີດຂອງຊັບສິນໃນເວີຊັນ, ດັ່ງນັ້ນການສ້າງຈຶ່ງຮູ້ວ່າຕົນໄດ້ດາວໂຫຼດຫຍັງແລ້ວ ກ່ອນທີ່ມັນ\n"
 "ຈະຕິດຕັ້ງຫຍັງເລີຍ."
 
-#, fuzzy
 msgid ""
 " pins minirootfs hashes, commit archive hashes for the vendored\n"
 "sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and\n"
 "Pila), feature choices, and the default source epoch. Downloaded files are\n"
 "re-checked on every reuse."
-msgstr ""
-" ປິນ ຮາຊ໌ minirootfs, ຮາຊ໌ອາກາຣິວຄອມມິດສຳລັບແຫຼ່ງທີ່ວານເດີ\n"
-" (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder, the\n"
-"Pila ແລະ ReGreet), ການເລືອກຄຸນສົມບັດ, ແລະ ເອພອກຂອງແຫຼ່ງຄ່າເລີ່ມຕົ້ນ. ໄຟລ໌ທີ່ດາວໂຫຼດແລ້ວ\n"
-"ຈະຖືກກວດຄືນໃໝ່ໃນທຸກຄັ້ງທີ່ນຳໃຊ້ຄືນ."
+msgstr " ລັອກ hash ຂອງ minirootfs, hash ຄັງ commit ສຳລັບແຫຼ່ງທີ່ບັນຈຸມາ (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder ແລະ Pila), ຕົວເລືອກຄຸນສົມບັດ ແລະ epoch ແຫຼ່ງເລີ່ມຕົ້ນ. ໄຟລ໌ທີ່ດາວໂຫຼດຈະຖືກກວດຊ້ຳທຸກຄັ້ງທີ່ນຳກັບມາໃຊ້."
 
 msgid ""
 " plays the\n"
@@ -4141,7 +4073,7 @@ msgstr " ມັກແບບນອກຂະບວນການ "
 msgid ""
 " prefix. Those are the ones this page lists:\n"
 "they are the command-line face of things you can also do in\n"
-msgstr ""
+msgstr " . ໜ້ານີ້ລະບຸໂປຣແກຣມເຫຼົ່ານັ້ນ: ພວກມັນເປັນວິທີໃຊ້ຄຳສັ່ງຂອງສິ່ງທີ່ເຮັດໄດ້ໃນ\n"
 
 msgid " prepares a computer for someone else to set up on first boot."
 msgstr " ກະກຽມຄອມພິວເຕີໃຫ້ຄົນອື່ນຕັ້ງ"
@@ -4149,16 +4081,13 @@ msgstr " ກະກຽມຄອມພິວເຕີໃຫ້ຄົນອື່�
 msgid " printers and\n"
 msgstr " ເຄື່ອງພິມ ແລະ\n"
 
-#, fuzzy
 msgid " Printing is off until you turn it on:\n"
-msgstr ""
-", ດັ່ງນັ້ນຈຶ່ງບໍ່ມີຫຍັງຟັງຢູ່ທາງພ໋ອດໃດໆ ຈົນກວ່າເຈົ້າ\n"
-"ຈະເປີດມັນ — ເບິ່ງ "
+msgstr " ການພິມຖືກປິດຈົນກວ່າຈະເປີດ:\n"
 
 msgid ""
 " prints the graphics path the compositor settled on. It\n"
 "is the first line to include in a graphics bug report."
-msgstr ""
+msgstr " ພິມເສັ້ນທາງກຣາຟິກທີ່ compositor ເລືອກ. ມັນແມ່ນແຖວທຳອິດທີ່ຄວນລວມໃນລາຍງານບັນຫາກຣາຟິກ."
 
 msgid " process"
 msgstr " ຂະບວນການ"
@@ -4185,7 +4114,7 @@ msgid ""
 "that every\n"
 "application the release is supposed to ship is actually present for every\n"
 "architecture, so a release either has an application or does not exist.\n"
-msgstr ""
+msgstr " ຂອງຄັງ UFLinux ຄຽງກັບແພັກເກດລະບົບ ແລະໃຊ້ກະແຈລົງລາຍເຊັນດຽວກັນ. ການເຜີຍແຜ່ກວດວ່າມີແອັບທຸກອັນທີ່ release ຄວນມີ ສຳລັບທຸກສະຖາປັດຕະຍະກຳ ດັ່ງນັ້ນ release ຈະມີແອັບຄົບ ຫຼືບໍ່ມີ release ເລີຍ.\n"
 
 msgid " prompts"
 msgstr " ຄຳແນະນຳ"
@@ -4228,7 +4157,7 @@ msgid ""
 "you are using: a wrong layout turns a right key into a wrong one. "
 "Enterprise\n"
 "networks need the identity and method the network expects, in\n"
-msgstr ""
+msgstr " ປ້ອນລະຫັດເຄືອຂ່າຍອີກຄັ້ງໂດຍໃຊ້ຮູບແບບແປ້ນພິມທີ່ຄິດວ່າກຳລັງໃຊ້: ຮູບແບບຜິດຈະປ່ຽນລະຫັດຖືກໃຫ້ຜິດ. ເຄືອຂ່າຍອົງກອນຕ້ອງການຕົວຕົນ ແລະວິທີທີ່ເຄືອຂ່າຍກຳນົດ ໃນ\n"
 
 msgid ""
 " reads its request from standard\n"
@@ -4240,7 +4169,7 @@ msgstr ""
 msgid ""
 " recipe plus any downstream patches.\n"
 "A recipe names:"
-msgstr ""
+msgstr " ພ້ອມ patch ທີ່ເພີ່ມປັບແຕ່ງ. ສູດຈະລະບຸ:"
 
 msgid ""
 " records\n"
@@ -4264,9 +4193,8 @@ msgstr ""
 " ຣີເຟີຊ໌ທັດສະນະນັ້ນເມື່ອເຂົ້າສະໝັກຊື່ ດັ່ງນັ້ນເຄື່ອງສະແກນ\n"
 "ທີ່ເຊື່ອມຕໍ່ເຂົ້າພາຍຫຼັງຈຶ່ງປາກົດຂຶ້ນໂດຍບໍ່ຕ້ອງຣີບູດ."
 
-#, fuzzy
 msgid " reinstalls the files of one package."
-msgstr ". ປ່ອຍຊ່ອງຫວ່າງສຳລັບໄຟລ໌ທີ່ຕິ"
+msgstr " ຕິດຕັ້ງໄຟລ໌ຂອງແພັກເກດໜຶ່ງໃໝ່."
 
 msgid " release references"
 msgstr " ປ່ອຍການອ້າງອີງ"
@@ -4304,7 +4232,7 @@ msgstr ""
 msgid ""
 " Rename your desktop configuration and log in\n"
 "again; the session writes a fresh copy:"
-msgstr ""
+msgstr " ປ່ຽນຊື່ການຕັ້ງຄ່າເດັສທັອບ ແລະເຂົ້າລະບົບໃໝ່; session ຈະຂຽນສຳເນົາໃໝ່:"
 
 msgid ""
 " renders the\n"
@@ -4332,13 +4260,13 @@ msgstr ""
 msgid ""
 " report. If the problem is in\n"
 "a log, the lines around the failure from "
-msgstr ""
+msgstr " . ຖ້າບັນຫາຢູ່ໃນ log ໃຫ້ແນບແຖວຮອບຈຸດລົ້ມເຫຼວຈາກ "
 
 msgid ""
 " reports that it cannot\n"
 "read an index is a system that has not been given the current package tools. "
 "The\n"
-msgstr ""
+msgstr " ລາຍງານວ່າອ່ານ index ບໍ່ໄດ້ ໝາຍເຖິງຍັງບໍ່ມີເຄື່ອງມືແພັກເກດລຸ້ນປັດຈຸບັນ.\n"
 
 msgid " repositories (see "
 msgstr " ບ່ອນ​ເກັບ​ຂໍ້ມູນ (ເບິ່ງ "
@@ -4351,7 +4279,7 @@ msgstr ""
 "ເປີດໃຊ້ງານຢູ່ ດັ່ງ"
 
 msgid " repository, one directory per package under\n"
-msgstr ""
+msgstr " ໜຶ່ງໂຟລເດີຕໍ່ແພັກເກດພາຍໃຕ້\n"
 
 msgid " requests and "
 msgstr " ຄຳຮ້ອງຂໍ ແລະ "
@@ -4381,9 +4309,8 @@ msgstr ""
 " ກົດລະບຽບເລືອກ BFQ ທີ່ມີຄວາມລ່າຊ້າຕ່ຳ ຖ້າມີ ແລະ\n"
 "128 KiB ການອ່ານໄວ້ລ່ວງໜ້າ ເທິງແຜ່ນຫມຸນ. SSD ຮັກສາໂປຣແກຣມຈັດຕາຕະລາງເວລາເລີ່ມຕົ້ນຂອງຕົນ."
 
-#, fuzzy
 msgid " run the benchmarks first; "
-msgstr "ໃຫ້ດຳເນີນການກວດສອບ repository ກ່ອນ:"
+msgstr " ເອີ້ນການທົດສອບ benchmark ກ່ອນ; "
 
 msgid ""
 " runlevel after\n"
@@ -4414,31 +4341,30 @@ msgstr " ແລ່ນຢູ່ໃນ "
 msgid " runs on version tags and on manual runs with both "
 msgstr " ແລ່ນເທິງແທັກເວີຊັນ ແລະ ເທິງການແລ່ນດ້ວຍມືທີ່ໃຊ້ທັງສອງ "
 
-#, fuzzy
 msgid " runs the first form with the chooser; "
-msgstr " ເທິງໜ້າຈໍເດສກທອບສົດ ຫຼືເລືອກ "
+msgstr " Print\nScreen "
 
 msgid ""
 " say what the\n"
 "network stack can see. See "
-msgstr ""
+msgstr " ເພື່ອເບິ່ງສິ່ງທີ່ network stack ຮັບຮູ້. ເບິ່ງ "
 
 msgid ""
 " says the repository publishes the current index format. Alpine's own\n"
 "repositories are listed next to it, under their own trust root, so a package "
 "from\n"
 "Alpine is verified by Alpine's key and a package from UFLinux by UFLinux's:"
-msgstr ""
+msgstr " ລະບຸວ່າຄັງເຜີຍແຜ່ຮູບແບບ index ປັດຈຸບັນ. ຄັງຂອງ Alpine ຢູ່ຂ້າງກັນ ແຕ່ຢູ່ໃຕ້ຮາກຄວາມເຊື່ອຖືຂອງຕົນເອງ ສະນັ້ນແພັກເກດຈາກ Alpine ກວດຢືນຢັນດ້ວຍກະແຈ Alpine ແລະຂອງ UFLinux ດ້ວຍກະແຈ UFLinux:"
 
 msgid ""
 " says whether the backend is\n"
 "installed and what it can do."
-msgstr ""
+msgstr " ບອກວ່າຕິດຕັ້ງ backend ຫຼືຍັງ ແລະມັນເຮັດຫຍັງໄດ້."
 
 msgid ""
 " says which\n"
 "file holds what."
-msgstr ""
+msgstr " ລະບຸວ່າແຕ່ລະໄຟລ໌ເກັບສິ່ງໃດ."
 
 msgid " scanners."
 msgstr " ເ"
@@ -4449,7 +4375,7 @@ msgstr " ສະແກນເປັນເວລາ 30 ວິນາທີ. ເລ�
 msgid ""
 " Screen capture needs the recorder\n"
 "package for video. "
-msgstr ""
+msgstr " ການຈັບພາບໜ້າຈໍຕ້ອງມີແພັກເກດບັນທຶກສຳລັບວິດີໂອ. "
 
 msgid " secret. Configure\n"
 msgstr " ລັບ. ຕັ້ງຄ່າ\n"
@@ -4512,7 +4438,7 @@ msgstr " ໃຫ້ບໍລິການໜ້າເຂົ້າ "
 msgid ""
 " service that Files uses for automounting, so a drive you\n"
 "format there shows up straight away. See\n"
-msgstr ""
+msgstr " ທີ່ Files ໃຊ້ສຳລັບຕິດຕັ້ງອັດຕະໂນມັດ ສະນັ້ນດິສກ໌ທີ່ທ່ານຟໍແມັດຢູ່ທີ່ນັ້ນ\nຈະປາກົດທັນທີ. ເບິ່ງ\n"
 
 msgid ""
 " session — its own compositor, session bus and autostart —\n"
@@ -4585,29 +4511,26 @@ msgstr ""
 "ເລືອກ Balanced, ແລະ ອຸປະກອນວັດຄວາມໄວເລືອກ Performance."
 
 msgid " shows free space on every drive in its "
-msgstr ""
+msgstr " ສະແດງພື້ນທີ່ວ່າງຂອງທຸກດິສກ໌ໃນໜ້າ "
 
-#, fuzzy
 msgid " shows the setting, and\n"
-msgstr " ເປີດການເລືອກ. "
+msgstr " ສະແດງຄ່ານີ້ ແລະ\n"
 
-#, fuzzy
 msgid " shows what is installed."
-msgstr " ແພັກເກັດຖືກຕິດຕັ້ງສະເໝີ."
+msgstr " ສະແດງວ່າຕິດຕັ້ງຫຍັງໄວ້."
 
-#, fuzzy
 msgid " shows what the session can see."
-msgstr " — ສິ່ງທີ່ການປະຊຸມປະກອບຂຶ້ນມາ."
+msgstr " ສະແດງສິ່ງທີ່ session ເຫັນໄດ້."
 
 msgid ""
 " shows which accounts are administrators and which are\n"
 "standard. A standard account can do everything except change the system."
-msgstr ""
+msgstr " ສະແດງວ່າບັນຊີໃດເປັນຜູ້ດູແລ ແລະບັນຊີໃດເປັນມາດຕະຖານ. ບັນຊີມາດຕະຖານເຮັດທຸກຢ່າງໄດ້ ຍົກເວັ້ນປ່ຽນລະບົບ."
 
 msgid ""
 " shows which time server the machine\n"
 "uses."
-msgstr ""
+msgstr " ສະແດງວ່າເຄື່ອງໃຊ້ເຊີບເວີເວລາໃດ."
 
 msgid ""
 " shows Wi-Fi, Ethernet and VPN tabs when multiple connection types\n"
@@ -4631,7 +4554,7 @@ msgstr ""
 "ດາວໂຫຼດຊັບສິນທີ່ມີຊື່ໃນ "
 
 msgid " skips the startup animation on one boot, and\n"
-msgstr ""
+msgstr " ຂ້າມພາບເຄື່ອນໄຫວຕອນເລີ່ມລະບົບໃນການບູດຄັ້ງດຽວ ແລະ\n"
 
 msgid ""
 " slider steps from 50%\n"
@@ -4654,7 +4577,7 @@ msgid ""
 "turns the radio off in the firmware; the panel says so, and no software "
 "setting\n"
 "overrides it. Otherwise "
-msgstr ""
+msgstr " ບາງເຄື່ອງມີສະວິດຮາດແວ ຫຼືປຸ່ມຟັງຊັນທີ່ປິດວິທະຍຸໃນເຟີມແວ; ແຜງຈະບອກເຫດນີ້ ແລະການຕັ້ງຄ່າຊອບແວບໍ່ສາມາດຂຽນທັບໄດ້. ຖ້າບໍ່ແມ່ນ "
 
 msgid " stack for printing and scanning"
 msgstr " ຊຸດສຳລັບການພິມ ແລະ ການສະແກນ"
@@ -4662,11 +4585,10 @@ msgstr " ຊຸດສຳລັບການພິມ ແລະ ການສະແ
 msgid " starts\n"
 msgstr " ເລີ່ມ\n"
 
-#, fuzzy
 msgid ""
 " starts a\n"
 "recording. See "
-msgstr "ເລີ່ມບັນທຶກ"
+msgstr " Shift+Print Screen "
 
 msgid ""
 " starts a screen recording directly when Screen is the mode selected here.\n"
@@ -4687,7 +4609,7 @@ msgstr ""
 "ຮູບແບບຕາມພາກພື້ນຂອງທ່ານ, ທົດສອບແປ້ນພິມ ແລະ ເລືອກເຂດເວລາ."
 
 msgid " starts the service and then shows what it found. See\n"
-msgstr ""
+msgstr " ຈະເລີ່ມບໍລິການ ແລະສະແດງສິ່ງທີ່ພົບ. ເບິ່ງ\n"
 
 msgid " step uses the same controls as "
 msgstr " ຂັ້ນຕອນນີ້ໃຊ້ຄວາມຄວບຄຸມດຽວກັນກັບ "
@@ -4709,7 +4631,7 @@ msgstr ""
 msgid ""
 " stores a partition as an encrypted device\n"
 "and "
-msgstr ""
+msgstr " ຈັດເກັບພາທິຊັນເປັນອຸປະກອນເຂົ້າລະຫັດ ແລະ "
 
 msgid " subpackages "
 msgstr " ຊຸດຍ່ອຍ "
@@ -4741,7 +4663,7 @@ msgid ""
 "installer puts the driver in place first, so those applications see the "
 "graphics\n"
 "driver they were meant to run against."
-msgstr ""
+msgstr " ທາງເລືອກທີ່ສະເໜີຂະນະຕິດຕັ້ງແມ່ນຊຸດ Flatpak: ຕິດຕັ້ງ Steam ແລະ Discord ຈາກ Flathub. ສຳລັບເຄື່ອງທີ່ມີກາດ NVIDIA ຕົວຕິດຕັ້ງຈະວາງໄດຣເວີກ່ອນ ເພື່ອໃຫ້ແອັບເຫຼົ່ານັ້ນເຫັນໄດຣເວີກຣາຟິກທີ່ຄວນໃຊ້."
 
 msgid " supports both BIOS and UEFI."
 msgstr " ຮອງຮັບທັງ BIOS ແລະ UEFI."
@@ -4787,9 +4709,8 @@ msgstr " ສະວິດເຮັດສີ່ຢ່າງພ້ອມກັນ: 
 msgid " tab manages "
 msgstr " ແທັບຈັດການ "
 
-#, fuzzy
 msgid " tab, choose "
-msgstr ", ເລືອກ "
+msgstr " ໃຫ້ເລືອກ "
 
 msgid ""
 " take\n"
@@ -4804,15 +4725,15 @@ msgid " take precedence."
 msgstr " ມີບຸລິມະສິດ."
 
 msgid " takes "
-msgstr ""
+msgstr " ຮັບຄ່າ "
 
 msgid " takes the shot without the flash or the sound. "
-msgstr ""
+msgstr " ຮັບເວລາໄດ້ເຖິງ 30\nວິນາທີ ແລະ "
 
 msgid ""
 " talks to the running session. It changes the same settings\n"
 "the panels do, and it prints what it did."
-msgstr ""
+msgstr " ສື່ສານກັບ session ທີ່ກຳລັງເຮັດວຽກ. ມັນປ່ຽນຄ່າດຽວກັນກັບແຜງ ແລະພິມສິ່ງທີ່ເຮັດອອກມາ."
 
 msgid ""
 " tap is a\n"
@@ -4862,7 +4783,7 @@ msgid ""
 " That happens when a packaged\n"
 "copy and a Flatpak copy are both installed. They are separate programs with\n"
 "separate settings. Remove the one you do not use in "
-msgstr ""
+msgstr " ສິ່ງນີ້ເກີດຂຶ້ນເມື່ອຕິດຕັ້ງທັງສຳເນົາຈາກແພັກເກດ\nແລະສຳເນົາ Flatpak. ພວກມັນເປັນໂປຣແກຣມແຍກກັນ ມີການຕັ້ງຄ່າແຍກກັນ. ລຶບອັນທີ່ບໍ່ໃຊ້ຜ່ານ "
 
 msgid ""
 " that signs\n"
@@ -4881,7 +4802,7 @@ msgstr ""
 msgid ""
 " The choice is yours and it is\n"
 "remembered for that application:"
-msgstr ""
+msgstr " ທ່ານເປັນຜູ້ເລືອກ ແລະການເລືອກນີ້ຈະຖືກຈື່ຈຳໄວ້ສຳລັບແອັບນັ້ນ:"
 
 msgid ""
 " the HDMI output stayed black — which is what prompted giving the\n"
@@ -4910,7 +4831,7 @@ msgstr ""
 msgid ""
 " the newest release, or to ship a\n"
 "fix without waiting for the daily run."
-msgstr ""
+msgstr " release ລ່າສຸດ ຫຼືສົ່ງການແກ້ໄຂໂດຍບໍ່ລໍຖ້າການເຮັດວຽກປະຈຳວັນ."
 
 msgid ""
 " The page says\n"
@@ -4964,7 +4885,7 @@ msgid " theme, which ships as its own\n"
 msgstr " ຫົວຂໍ້ ເຊິ່ງຖືກສົ່ງເປັນອັນເອງ\n"
 
 msgid " then tells you in one line whether the new index verifies.\n"
-msgstr ""
+msgstr " ຈະບອກທ່ານໃນແຖວດຽວວ່າ index ໃໝ່ກວດຢືນຢັນໄດ້ຫຼືບໍ່.\n"
 
 msgid " therefore sets\n"
 msgstr " ດັ່ງນັ້ນ ຈຶ່ງກຳນົດ\n"
@@ -4972,7 +4893,7 @@ msgstr " ດັ່ງນັ້ນ ຈຶ່ງກຳນົດ\n"
 msgid ""
 " They cost performance on\n"
 "machines whose threat model does not need them, and the choice is yours:\n"
-msgstr ""
+msgstr " ມັນຫຼຸດປະສິດທິພາບໃນເຄື່ອງທີ່ຮູບແບບໄພຄຸກຄາມບໍ່ຕ້ອງການມັນ ແລະທ່ານເປັນຜູ້ເລືອກ:\n"
 
 msgid " thresholds rather than percentages — "
 msgstr " ຂີດຈຳກັດ ແທນທີ່ຈະເປັນເປີເຊັນ — "
@@ -5004,7 +4925,7 @@ msgid ""
 "require a username and password at local and Moonlight sign-in. Unlocking a "
 "desktop\n"
 "still shows the current user."
-msgstr ""
+msgstr " ເພື່ອ\nບັງຄັບໃຫ້ປ້ອນຊື່ຜູ້ໃຊ້ ແລະລະຫັດຜ່ານຕອນເຂົ້າລະບົບໃນເຄື່ອງ ແລະ Moonlight. ການປົດລັອກເດັສທັອບຍັງສະແດງຜູ້ໃຊ້ຄົນປັດຈຸບັນ."
 
 msgid ""
 " to\n"
@@ -5053,7 +4974,7 @@ msgstr " ເພື່ອກ້າວໜ້າ ແລະ "
 msgid ""
 " to be passed as a module option, and the GPU firmware comes from the\n"
 "ordinary firmware package rather than from the driver."
-msgstr ""
+msgstr " ເປັນຕົວເລືອກໂມດູນ ແລະເຟີມແວ GPU ມາຈາກແພັກເກດເຟີມແວທົ່ວໄປ ບໍ່ແມ່ນຈາກໄດຣເວີ."
 
 msgid ""
 " to bookmark it. To keep individual files handy,\n"
@@ -5138,7 +5059,7 @@ msgid ""
 "name, change their role or remove their account. Settings asks for "
 "administrator\n"
 "approval when you save protected changes."
-msgstr ""
+msgstr " ເພື່ອສ້າງບັນຊີມາດຕະຖານ ຫຼືຜູ້ດູແລລະບົບ. ເລືອກຜູ້ໃຊ້ອື່ນເພື່ອຕັ້ງລະຫັດຜ່ານໃໝ່, ແກ້ຊື່ທີ່ສະແດງ, ປ່ຽນບົດບາດ ຫຼືລຶບບັນຊີ. Settings ຈະຂໍການອະນຸມັດຈາກຜູ້ດູແລເມື່ອບັນທຶກການປ່ຽນແປງທີ່ມີການປ້ອງກັນ."
 
 msgid ""
 " to declare it and would be left out. The QUP I2C driver\n"
@@ -5156,7 +5077,7 @@ msgstr " ເພື່ອແກ້ໄຂ ຫຼືເລືອກ."
 msgid ""
 " to edit your full name or review your account type.\n"
 "Choose "
-msgstr ""
+msgstr " ເພື່ອແກ້ຊື່ເຕັມ ຫຼືກວດເບິ່ງປະເພດບັນຊີ. ເລືອກ "
 
 msgid " to enter a path or URI and "
 msgstr " ເພື່ອປ້ອນເສັ້ນທາງ ຫຼື URI ແລ "
@@ -5219,7 +5140,7 @@ msgstr ""
 "ໜ້ານີ້ລາຍການກາດຫຼິ້ນທີ່ຖືກກວດພົບ ແລະ ສະຖານະການສະໜັບສະໜູນຂອງພວກມັນ."
 
 msgid " to jump to it."
-msgstr ""
+msgstr " ເພື່ອໄປຫາມັນ."
 
 msgid ""
 " to keep the desktop available for five minutes. The same\n"
@@ -5314,7 +5235,7 @@ msgid ""
 "PNG, JPEG or WebP picture. When you save with administrator approval, "
 "Settings\n"
 "stores a public copy for local and Moonlight sign-in. Choose "
-msgstr ""
+msgstr " ເພື່ອເບິ່ງວໍເປເປີລ່ວງໜ້າ ຫຼືເລືອກຮູບ PNG, JPEG ຫຼື WebP ຈາກເຄື່ອງ. ເມື່ອບັນທຶກພ້ອມການອະນຸມັດຈາກຜູ້ດູແລ Settings ຈະຈັດເກັບສຳເນົາສາທາລະນະສຳລັບການເຂົ້າລະບົບໃນເຄື່ອງ ແລະ Moonlight. ເລືອກ "
 
 msgid ""
 " to preview Dark and Light with your wallpaper or a solid colour.\n"
@@ -5385,7 +5306,7 @@ msgstr ""
 msgid ""
 " to root does not\n"
 "work and a forgotten password cannot lock you out of administration. Instead:"
-msgstr ""
+msgstr " ເຂົ້າໃຊ້ root ຈຶ່ງບໍ່ໄດ້ ແລະລືມລະຫັດກໍບໍ່ສາມາດຕັດທ່ານອອກຈາກການບໍລິຫານໄດ້. ແທນທີ່ຈະໃຊ້ວິທີນັ້ນ:"
 
 msgid ""
 " to search\n"
@@ -5418,10 +5339,10 @@ msgid ""
 "the installed size, the build date, licence and maintainer, its "
 "dependencies, what it\n"
 "provides, and every version indexed so far."
-msgstr ""
+msgstr " ເພື່ອເບິ່ງລຸ້ນທີ່ release ບໍ່ສະເໜີແລ້ວ. ຄຳຄົ້ນຫາໃນວົງຢືມຈະຄົ້ນຫາຂໍ້ຄວາມທີ່ກົງກັນ; ຊື່ແພັກເກດຈະກົງກັນຕາມຕົວອັກສອນ. ທຸກຕົວກອງ ແລະຄຳຄົ້ນຫາຖືກເກັບໃນທີ່ຢູ່ເວັບ ສະນັ້ນສາມາດ bookmark ຫຼືສົ່ງໜ້າລາຍການໃຫ້ຄົນອື່ນ ແລະເຂົາຈະເຫັນລາຍການດຽວກັນ. ໜ້າແພັກເກດລະບຸຂະໜາດດາວໂຫຼດ ແລະຂະໜາດຫຼັງຕິດຕັ້ງ, ວັນທີສ້າງ, ໃບອະນຸຍາດ ແລະຜູ້ດູແລ, dependency, ສິ່ງທີ່ມັນຈັດຫາ ແລະທຸກລຸ້ນທີ່ຈັດດັດຊະນີຈົນເຖິງຕອນນີ້."
 
 msgid " to see what it would change without changing it:"
-msgstr ""
+msgstr " ເພື່ອເບິ່ງສິ່ງທີ່ຈະປ່ຽນ ໂດຍບໍ່ປ່ຽນມັນ:"
 
 msgid ""
 " to see where\n"
@@ -5476,9 +5397,8 @@ msgstr " ເປີດ​ໜ້າ​ຈໍ​ໃໝ່ "
 msgid " to take a screenshot or start a recording."
 msgstr " ເພື່ອຖ່າຍສະແດງຫນ້າ ຫຼື ເລີ"
 
-#, fuzzy
 msgid " to the features list in\n"
-msgstr " ແລະ ຊອກຫາຜົນໃນ\n"
+msgstr " ໃນລາຍການຄຸນສົມບັດໃນ\n"
 
 msgid ""
 " to the path above before upgrading the kernel, or the\n"
@@ -5513,7 +5433,7 @@ msgid ""
 " to use a\n"
 "different account. The network button shows wired status and lets you scan,\n"
 "join or disconnect Wi-Fi. Moonlight has no network or power controls."
-msgstr ""
+msgstr " ເພື່ອໃຊ້ບັນຊີອື່ນ. ປຸ່ມເຄືອຂ່າຍສະແດງສະຖານະສາຍແລນ ແລະໃຫ້ສະແກນ, ເຊື່ອມຕໍ່ ຫຼືຕັດການເຊື່ອມ Wi-Fi ໄດ້. Moonlight ບໍ່ມີການຄວບຄຸມເຄືອຂ່າຍ ຫຼືພະລັງງານ."
 
 msgid ""
 " to view the system's repositories and Flatpak\n"
@@ -5526,10 +5446,10 @@ msgid " turns the stack on."
 msgstr " ເປີດສ່ວນສະຕັກ."
 
 msgid " turns them on for the next boot. See\n"
-msgstr ""
+msgstr " ເປີດມັນໃນການບູດຄັ້ງຕໍ່ໄປ. ເບິ່ງ\n"
 
 msgid " twin."
-msgstr ""
+msgstr " ຄູ່ກັນ"
 
 msgid " UFLinux boots with them "
 msgstr " UFLinux ບູດພ້ອມກັບພວກມັນ "
@@ -5541,7 +5461,7 @@ msgid ""
 " until you turn it on\n"
 "in Settings. Clients pair with a PIN you read out to them.\n"
 "See "
-msgstr ""
+msgstr " ປິດ "
 
 msgid ""
 " until you type that\n"
@@ -5549,10 +5469,10 @@ msgid ""
 "contents\n"
 "without the passphrase, which is what makes a lost stick survivable. Keep a\n"
 "copy of the data elsewhere: a forgotten passphrase has no recovery path."
-msgstr ""
+msgstr " ຈົນກວ່າຈະປ້ອນວະລີຜ່ານ ແລະຈະລັອກອີກເມື່ອຖອດອອກ ຫຼືຣີສະຕາດ. ບໍ່ມີສິ່ງໃດອ່ານເນື້ອຫາໄດ້ຫາກບໍ່ມີວະລີຜ່ານ ຊຶ່ງຊ່ວຍໃຫ້ຍັງປອດໄພເມື່ອ USB ຫາຍ. ເກັບສຳເນົາຂໍ້ມູນໄວ້ອີກບ່ອນ: ຖ້າລືມວະລີຜ່ານຈະກູ້ຄືນບໍ່ໄດ້."
 
 msgid " URIs:"
-msgstr ""
+msgstr " URI:"
 
 msgid " use "
 msgstr " ໃຊ້ "
@@ -5563,7 +5483,7 @@ msgstr " ຜູ້ໃຊ້, ແລ"
 msgid ""
 " uses that driver and\n"
 "the entries inside "
-msgstr ""
+msgstr " ຈະໃຊ້ໄດຣເວີນັ້ນ ແລະລາຍການໃນ "
 
 msgid ""
 " using\n"
@@ -5594,7 +5514,7 @@ msgid " wallpaper. See\n"
 msgstr " ວັດສະດຸຕິດຝາ. ເບິ່ງ\n"
 
 msgid " wants\n"
-msgstr ""
+msgstr " ຕ້ອງການສົ່ງຄ່າ\n"
 
 msgid ""
 " was selected for\n"
@@ -5662,7 +5582,7 @@ msgstr ""
 "ທີ່ຕິດຕັ້ງແລ້ວ "
 
 msgid " will stay missing until it is switched on."
-msgstr ""
+msgstr " ຈະບໍ່ປາກົດຈົນກວ່າຈະເປີດມັນ."
 
 msgid ""
 " WireGuard tunnels. Import a client configuration\n"
@@ -5818,9 +5738,8 @@ msgstr ""
 "ກໍ່ປິດ​ເມນູ. ການ​ຄລິກ​ຢູ່​ນອກ​ຈະ​ປິດ​ມັນ​ທັນທີ. ການປິດຈະຕັ້ງຄ່າການຄົ້ນຫາ, ການເລືອກ ແລະ ການຢືນຢັນຄືນໃໝ່, "
 "ແຕ່ຈະບໍ່ທຳລາຍ​ຄາຕາໂລກ."
 
-#, fuzzy
 msgid " writes an "
-msgstr " ເຄື່ອງພິມ ແລະ\n"
+msgstr " ຂຽນໄຟລ໌ "
 
 msgid " you are signed in automatically as "
 msgstr " ເຈົ້າຈະເຂົ້າລະບົບອັດຕະໂນມັດເປັນ "
@@ -5828,7 +5747,7 @@ msgstr " ເຈົ້າຈະເຂົ້າລະບົບອັດຕະໂ�
 msgid ""
 " your file, so your\n"
 "wording always wins."
-msgstr ""
+msgstr " ລຸ່ມໄຟລ໌ຂອງທ່ານ ສະນັ້ນຂໍ້ຄວາມຂອງທ່ານຈະມີສິດເໜືອສະເໝີ."
 
 msgid ""
 "-compressed rather than Zstandard, because that is what this\n"
@@ -5853,14 +5772,14 @@ msgstr ""
 msgid ""
 ",\n"
 "because the package manager runs from memory during the upgrade."
-msgstr ""
+msgstr ", ເພາະຕົວຈັດການແພັກເກດເຮັດວຽກຈາກໜ່ວຍຄວາມຈຳລະຫວ່າງອັບເກຣດ."
 
 msgid ""
 ",\n"
 "holding the open GPU kernel modules. Installing the kernel package does not "
 "pull it:\n"
 "the driver version is a separate decision, and it is the one\n"
-msgstr ""
+msgstr ", ທີ່ບັນຈຸໂມດູນ kernel GPU ແບບເປີດ. ການຕິດຕັ້ງແພັກເກດ kernel ຈະບໍ່ດຶງມັນມາ: ລຸ້ນໄດຣເວີເປັນການເລືອກແຍກຕ່າງຫາກ ແລະແມ່ນສິ່ງທີ່\n"
 
 msgid ""
 ",\n"
@@ -5908,7 +5827,7 @@ msgstr ""
 msgid ""
 ", a\n"
 "couple of audio tracks in "
-msgstr ""
+msgstr "ແລະເພງສອງສາມເພງໃນ "
 
 msgid ""
 ", a\n"
@@ -5946,7 +5865,7 @@ msgstr ""
 "ແທຣັກບາດມີແຜງແຍກຕ່າງຫາກສຳລັບເຄືອຂ່າຍ, Bluetooth, ສຽງ ແລະ ພະລັງງານ."
 
 msgid ", a read and write speed measurement for that partition."
-msgstr ""
+msgstr ", ການວັດຄວາມໄວອ່ານ ແລະຂຽນຂອງພາທິຊັນນັ້ນ."
 
 msgid ", a resident GTK4 process written for UFLinux"
 msgstr ", ໂປຣເຊສ GTK4 ທີ່ຢູ່ອາໄສ ຂຽນສຳລັບ UFLinux"
@@ -5961,13 +5880,13 @@ msgstr ""
 msgid ""
 ", add them to\n"
 "the line that starts with "
-msgstr ""
+msgstr ", ເພີ່ມຄຳສັ່ງໃສ່ແຖວທີ່ເລີ່ມດ້ວຍ "
 
 msgid ", adds your account to the "
 msgstr ", ເພີ່ມບັນຊີຂອງທ່ານເຂົ້າໃນ "
 
 msgid ", an administrator can enable\n"
-msgstr ""
+msgstr ", ຜູ້ດູແລລະບົບສາມາດເປີດໃຊ້\n"
 
 msgid ""
 ", an outside click, or a repeated taskbar click dismisses it. The taskbar "
@@ -5996,7 +5915,7 @@ msgstr ", ແລະ ໜຶ່ງ "
 msgid ""
 ", and a machine that needs the unlock before the root\n"
 "filesystem mounts adds "
-msgstr ""
+msgstr ", ແລະເຄື່ອງທີ່ຕ້ອງປົດລັອກກ່ອນ mount root filesystem ຈະເພີ່ມ "
 
 msgid ""
 ", and Banana Pi\n"
@@ -6009,7 +5928,7 @@ msgid ""
 ", and check the mute\n"
 "key: the microphone mute has its own state and its own light on some "
 "keyboards.\n"
-msgstr ""
+msgstr "ແລະເຊັກປຸ່ມປິດສຽງ: ການປິດໄມໂຄຣໂຟນມີສະຖານະແຍກ ແລະໄຟແຍກໃນແປ້ນພິມບາງລຸ້ນ.\n"
 
 msgid ""
 ", and default manual runs build x86_64. Version tags\n"
@@ -6021,11 +5940,10 @@ msgstr ""
 msgid ""
 ", and it\n"
 "loads ahead of the NVIDIA driver. Its firmware lives under\n"
-msgstr ""
+msgstr ", ແລະມັນຈະໂຫຼດກ່ອນໄດຣເວີ NVIDIA. ເຟີມແວຂອງມັນຢູ່ພາຍໃຕ້\n"
 
-#, fuzzy
 msgid ", and it defaults to\n"
-msgstr "ຕົວ​ແບບ​ປ້ອນ​ຂໍ້ມູນ​ແບບ​ເດີມ GTK ແລະ GSettings"
+msgstr ", ແລະຄ່າເລີ່ມຕົ້ນແມ່ນ\n"
 
 msgid ", and its packaged configuration is\n"
 msgstr ", ແລະ ການຕັ້ງຄ່າແບບຫຸ້ມຫໍ່ຂອງມັນແມ່ນ\n"
@@ -6057,10 +5975,10 @@ msgstr ", ແລະ ກົດ "
 msgid ""
 ", and press the key the screen offers to boot.\n"
 "Two are worth knowing: "
-msgstr ""
+msgstr ", ແລ້ວກົດປຸ່ມທີ່ໜ້າຈໍບອກໃຫ້ໃຊ້ບູດ. ມີສອງອັນທີ່ຄວນຮູ້: "
 
 msgid ", and put the publisher's key in "
-msgstr ""
+msgstr ", ແລະໃສ່ກະແຈຂອງຜູ້ເຜີຍແຜ່ໄວ້ໃນ "
 
 msgid ", and regenerate the BOLT profiles."
 msgstr ", ແລ"
@@ -6094,14 +6012,14 @@ msgid ", and the board vendor's tree for "
 msgstr ", ແລະ ຕົ້ນໄມ້ຂອງຜູ້ຜະລິດແຜ່ນສຳລັບ "
 
 msgid ", and the display blanks on the timers in\n"
-msgstr ""
+msgstr ", ແລະໜ້າຈໍຈະດັບຕາມເວລາໃນ\n"
 
 msgid ""
 ", and the Flathub and FlatPark\n"
 "Flatpak remotes, and shows one page per application even when several "
 "sources\n"
 "offer it."
-msgstr ""
+msgstr "ແລະ"
 
 msgid ""
 ", and the image also provides\n"
@@ -6146,7 +6064,7 @@ msgstr ""
 msgid ""
 ", and they are what a script or a keyboard shortcut\n"
 "uses."
-msgstr ""
+msgstr ", ແລະເປັນສິ່ງທີ່ສະຄຣິບ ຫຼືທາງລັດແປ້ນພິມໃຊ້."
 
 msgid ", and used a "
 msgstr ", ແລະໄດ້ໃຊ້ "
@@ -6172,17 +6090,13 @@ msgstr ""
 ", ເພາະວ່າ\n"
 "ການສ້າງສ້າງຂຶ້ນ "
 
-#, fuzzy
 msgid ""
 ", because the package is not in\n"
 "the pinned release's main and community repositories and Alpine's 49 scheme "
 "subpackages would be\n"
 "wasted space. GTK and GSettings pick the theme up from packaged drop-ins. "
 "Pila uses the "
-msgstr ""
-", ເພາະວ່າແພັກເກັດບໍ່ໄດ້ຢູ່ໃນຣີໂພຊິໂຕຣີ main ແລະ community ຂອງຣີລີສ໌ທີ່ຖືກຍຶດ ແລະ "
-"ຊັບແພັກເກັດຍ່ອຍຂອງ scheme 49 ຂອງ Alpine ຈະເປັນພື້ນທີ່ທີ່ຖືກເສຍໄປ. GTK ແລະ GSettings "
-"ຮັບເອົາທີມສີຈາກ drop-ins ທີ່ຫຸ້ມຫໍ່ແລ້ວ, ReGreet ຈາກຂອງມັນ\n"
+msgstr ", ເພາະບໍ່ມີແພັກເກດນີ້ໃນຄັງ main ແລະ community ຂອງ release ທີ່ pin ໄວ້ ແລະ subpackage 49 ຊຸດສີຂອງ Alpine ຈະເປັນການໃຊ້ພື້ນທີ່ເສຍເປົ່າ. GTK ແລະ GSettings ນຳຮູບແບບໄປໃຊ້ຈາກໄຟລ໌ drop-in ທີ່ຈັດເປັນແພັກເກດ. Pila ໃຊ້ "
 
 msgid ", built from pinned upstream source"
 msgstr ", ສ້າງຂຶ້ນຈາກແຫຼ່ງທີ່ຢູ່ທາງເທິງລຳກາຍ ເ"
@@ -6227,11 +6141,10 @@ msgstr ""
 msgid ", choose "
 msgstr ", ເລືອກ "
 
-#, fuzzy
 msgid ""
 ", choose a\n"
 "format and save. See "
-msgstr ", ເລືອກຮູບແບບຮູບພາບ ແລະ "
+msgstr ", ເລືອກຮູບແບບ ແລະບັນທຶກ. ເບິ່ງ "
 
 msgid ", choose the image format and "
 msgstr ", ເລືອກຮູບແບບຮູບພາບ ແລະ "
@@ -6265,7 +6178,7 @@ msgstr ""
 "ຄລິບໂບຣດຕາມຄວາມມັກຂອງທ່ານ."
 
 msgid ", each holding an Alpine "
-msgstr ""
+msgstr ", ແຕ່ລະໂຟລເດີມີສູດ Alpine "
 
 msgid ", each with a "
 msgstr ", ແຕ່ລະອັນມີ "
@@ -6281,9 +6194,8 @@ msgstr ""
 "ການຕັ້ງຄ່າ, ຕົວຕິດຕັ້ງ ແລະ ການຕັ້ງຄ່າຕອນບູດຄັ້ງທຳອິດ ຊ່ວຍໃຫ້ໃຊ້ fat LTO ໄດ້. ສ້າງຕົວຕິດຕັ້ງ\n"
 "ແຍກຕ່າງຫາກດ້ວຍ "
 
-#, fuzzy
 msgid ", enable "
-msgstr ", ທີ່ມີ PAM ເປີດໃຊ້ "
+msgstr ", ເປີດໃຊ້ "
 
 msgid ""
 ", fat LTO,\n"
@@ -6305,7 +6217,7 @@ msgid ", for Flatpak apps."
 msgstr ", ສຳ ລັບ​ແອັບພລິເຄຊັນ Flatpak."
 
 msgid ", for growing or shrinking a partition into free space."
-msgstr ""
+msgstr ", ເພື່ອຂະຫຍາຍ ຫຼືຫຍໍ້ພາທິຊັນເຂົ້າໃນພື້ນທີ່ວ່າງ."
 
 msgid ", from the separate "
 msgstr ", ຈາກທີ່ແຍກຕ່າງຫາກ "
@@ -6317,7 +6229,7 @@ msgid ", GTK4 and libadwaita"
 msgstr ", GTK4 ແລະ libadwaita"
 
 msgid ", in your own folder."
-msgstr ""
+msgstr ", ໃນໂຟລເດີສ່ວນຕົວຂອງທ່ານ."
 
 msgid ""
 ", launched on demand. Screenshots are saved as WebP\n"
@@ -6344,9 +6256,8 @@ msgstr ""
 ", ເຂົ້າລະບົບດ້ວຍບັນຊີຂອງເຈົ້າ ແລ້ວກວດລະບົບ\n"
 "ຈາກນັ້ນ. ເທິງເຄື່ອງທີ່ໜ້າຈໍທ້ອງຖິ່ນບໍ່ເຮັດວຽກ, "
 
-#, fuzzy
 msgid ", look at "
-msgstr " ຮາກຢູ່ "
+msgstr ", ເບິ່ງ "
 
 msgid ""
 ", matching the repository\n"
@@ -6375,9 +6286,8 @@ msgstr ""
 msgid ", no NetworkManager, and no "
 msgstr ", ບໍ່ມີ NetworkManager, ແລະ ບໍ່ມີ "
 
-#, fuzzy
 msgid ", no session picker"
-msgstr "ຍິນດີຕ້ອນຮັບ, adw-gtk3 ສີມືດ, ບໍ່ມີເຄື່ອງເລືອກເຊສຊັນ"
+msgstr ", ບໍ່ມີຕົວເລືອກ session"
 
 msgid ", normally under "
 msgstr ", ໂດຍປົກກະຕິຢູ່ໃຕ້ "
@@ -6385,12 +6295,12 @@ msgstr ", ໂດຍປົກກະຕິຢູ່ໃຕ້ "
 msgid ""
 ", not a new component; memory compression is\n"
 "documented in "
-msgstr ""
+msgstr ", ບໍ່ແມ່ນອົງປະກອບໃໝ່; ການບີບອັດໜ່ວຍຄວາມຈຳອະທິບາຍໄວ້ໃນ "
 
 msgid ""
 ", on a logical volume of its own, so reinstalling\n"
 "the system does not have to touch them."
-msgstr ""
+msgstr ", ຢູ່ໃນ logical volume ຂອງຕົນເອງ ສະນັ້ນການຕິດຕັ້ງລະບົບໃໝ່ຈຶ່ງບໍ່ຕ້ອງແຕະຕ້ອງພວກມັນ."
 
 msgid ", OpenRC service, PAM and D-Bus/polkit data"
 msgstr ", ການບໍລິການ OpenRC, PAM ແລະ"
@@ -6402,7 +6312,7 @@ msgid ", or "
 msgstr ", ຫຼື "
 
 msgid ", or a file of your own under\n"
-msgstr ""
+msgstr ", ຫຼືໃສ່ໄຟລ໌ຂອງທ່ານເອງພາຍໃຕ້\n"
 
 msgid ", or another resolver alongside ConnMan."
 msgstr ", ຫຼື resolver ອີກອັນໜຶ່ງຄຽງຄູ່ກັບ ConnMan."
@@ -6420,7 +6330,7 @@ msgid ", or open the Start menu and choose "
 msgstr ", ຫຼືເປີດເມນູ Start ແລ້ວເລືອກ "
 
 msgid ", or packaged software with\n"
-msgstr ""
+msgstr ", ຫຼືຊອບແວທີ່ຕິດຕັ້ງຈາກແພັກເກດດ້ວຍ\n"
 
 msgid ""
 ", or pair the current tab\n"
@@ -6437,7 +6347,7 @@ msgid ""
 "software only: the Flatpak hubs do not publish a size, so a Flatpak offer "
 "shows what\n"
 "it can."
-msgstr ""
+msgstr ", ຫຼືຮ້ານທີ່ລາຍການມາຈາກ. ຂະໜາດດາວໂຫຼດສະແດງສະເພາະຊອບແວແພັກເກດ: ຮ້ານ Flatpak ບໍ່ເຜີຍແຜ່ຂະໜາດ ສະນັ້ນຈະສະແດງຂໍ້ມູນທີ່ມີ."
 
 msgid ", or:"
 msgstr ", ຫຼື:"
@@ -6464,7 +6374,7 @@ msgid ""
 "usage depends on the tool that measures it, because otherwise the feature is "
 "a blank\n"
 "row rather than a program."
-msgstr ""
+msgstr ", ແຕ່ລະແພັກເກດ. ລາຍການ dependency ຖືກໃຊ້ອະທິບາຍຄຸນສົມບັດທີ່ສະເໜີ: ແອັບທີ່ສະແດງການໃຊ້ເຄືອຂ່າຍຕໍ່ໂປຣເຊສ ຕ້ອງພຶ່ງພາເຄື່ອງມືວັດມັນ ເພາະບໍ່ດັ່ງນັ້ນຄຸນສົມບັດຈະເປັນແຖວຫວ່າງ ບໍ່ແມ່ນໂປຣແກຣມ."
 
 msgid ""
 ", Pila chooses the monitor that received the keyboard activation;\n"
@@ -6512,9 +6422,8 @@ msgstr ""
 msgid ", runs "
 msgstr ", ດຳເນີນ "
 
-#, fuzzy
 msgid ", select the drive and read its "
-msgstr "ເລືອກໄດຣວໃນ "
+msgstr ", ເລືອກດິສກ໌ ແລະອ່ານ "
 
 msgid ""
 ", select your access point,\n"
@@ -6592,10 +6501,10 @@ msgid ""
 "a viewer has something to show before you have copied anything over. They "
 "are yours\n"
 "to delete."
-msgstr ""
+msgstr "ເພື່ອໃຫ້ເຄື່ອງຫຼິ້ນ ຫຼືຕົວເບິ່ງມີສິ່ງສະແດງກ່ອນທີ່ທ່ານຈະຄັດລອກສິ່ງໃດເຂົ້າມາ. ທ່ານລຶບມັນໄດ້."
 
 msgid ", so a program has to ask for them rather than get them by default;\n"
-msgstr ""
+msgstr ", ສະນັ້ນໂປຣແກຣມຕ້ອງຮ້ອງຂໍໃຊ້ ແທນທີ່ຈະໄດ້ມາໂດຍຄ່າເລີ່ມຕົ້ນ;\n"
 
 msgid ""
 ", so from a serial console you can log in with your account, stop\n"
@@ -6656,7 +6565,7 @@ msgstr ""
 msgid ""
 ", so you\n"
 "can start without the driver when it is the thing that broke."
-msgstr ""
+msgstr ", ເພື່ອໃຫ້ເລີ່ມໂດຍບໍ່ໃຊ້ໄດຣເວີໄດ້ ຖ້າມັນເປັນສາເຫດຂອງບັນຫາ."
 
 msgid ", so you can find a setting by name instead of hunting for it."
 msgstr ", ດັ່ງນັ້ນເຈົ້າຊອກຫາການຕັ້ງຄ່າໄດ້ຕາມຊື່ ແທນການໄປຄົ້ນຫາມັນ."
@@ -6686,7 +6595,7 @@ msgid ""
 "sectors, power-on hours and the drive's own verdict. A failing report is "
 "worth\n"
 "acting on while the machine still boots."
-msgstr ""
+msgstr ", ລາຍງານສຸຂະພາບຈາກດິສກ໌ເອງ: ອຸນຫະພູມ, ພາກສ່ວນທີ່ຈັດສັນໃໝ່,\nຊົ່ວໂມງເປີດໃຊ້ ແລະຄຳຕັດສິນຂອງດິສກ໌. ຖ້າລາຍງານລະບຸວ່າກຳລັງເສຍ ຄວນຈັດການກ່ອນ\nເຄື່ອງຈະບູດບໍ່ຂຶ້ນ."
 
 msgid ", the IronRDP-based server that ships\n"
 msgstr ", ເຊີເວີທີ່ອີງໃສ່ IronRDP ທີ່ສົ່ງ\n"
@@ -6696,15 +6605,15 @@ msgid ""
 "Tesla or Quadro card use the desktop features its firmware locks. It is "
 "inert until\n"
 "you ask for it: put "
-msgstr ""
+msgstr ", ໂມດູນທີ່ໃຫ້ກາດ Tesla ຫຼື Quadro ສຳລັບສູນຂໍ້ມູນ ໃຊ້ຄຸນສົມບັດເດັສທັອບທີ່ເຟີມແວລັອກໄວ້. ມັນບໍ່ເຮັດວຽກຈົນກວ່າສັ່ງໃຫ້ໃຊ້: ໃສ່ຄ່າ "
 
 msgid ", the partitions inside a volume group. UFLinux installs\n"
-msgstr ""
+msgstr ", ພາທິຊັນໃນກຸ່ມ volume. UFLinux ຕິດຕັ້ງ\n"
 
 msgid ""
 ", the release you are\n"
 "on ("
-msgstr ""
+msgstr ", release ທີ່ທ່ານໃຊ້ຢູ່ ("
 
 msgid ""
 ", the signed APKv3 repository for UFLinux apps, system packages and kernels."
@@ -6714,13 +6623,13 @@ msgstr ""
 msgid ""
 ", the System map, the module certificate and, on\n"
 "board targets, a "
-msgstr ""
+msgstr ", System map, ໃບຮັບຮອງໂມດູນ ແລະໃນເປົ້າໝາຍ board ຈະມີໂຟລເດີ "
 
 msgid ", the tool behind "
 msgstr ", ເຄື່ອງມືທີ່ຢູ່ເບື້ອງຫຼັງ "
 
 msgid ", the value of "
-msgstr ""
+msgstr ", ຄ່າຂອງ "
 
 msgid ""
 ", the VideoCore firmware, and the device-tree overlays, all\n"
@@ -6762,7 +6671,7 @@ msgstr ""
 "ຂໍ້ມູນ ກໍຈະບໍ່ສາມາດອ່ານພວກມັນໄດ້ໃນທາງອື່ນ."
 
 msgid ", together with the package cache."
-msgstr ""
+msgstr ", ພ້ອມກັບ cache ຂອງແພັກເກດ."
 
 msgid ""
 ", trained on\n"
@@ -6815,7 +6724,7 @@ msgstr ", ກວດສອບປຸ່ມໃຫໃຫໃຫ ແລະ ຕິດ�
 msgid ""
 ", where a program has a part that needs different privileges or a\n"
 "different set of libraries than its window does."
-msgstr ""
+msgstr ", ເມື່ອໂປຣແກຣມມີສ່ວນທີ່ຕ້ອງການສິດທິ ຫຼືຊຸດຫ້ອງສະໝຸດຕ່າງຈາກໜ້າຕ່າງຂອງມັນ."
 
 msgid ""
 ", which\n"
@@ -6831,11 +6740,10 @@ msgstr ""
 ", ເຊິ່ງ\n"
 "ປະເພດທົ່ວໄປ "
 
-#, fuzzy
 msgid ""
 ", which carries the\n"
 "boot files, and "
-msgstr ", ເຊິ່ງດຳເນີນກ "
+msgstr ", ເຊິ່ງບັນຈຸໄຟລ໌ບູດ ແລະ "
 
 msgid ""
 ", which carries the module tree. The\n"
@@ -6844,7 +6752,7 @@ msgid ""
 "the two together and the dependency keeps them together afterwards. The boot "
 "files\n"
 "are named after the flavour — "
-msgstr ""
+msgstr ", ເຊິ່ງບັນຈຸໂຄງສ້າງໂມດູນ. ແພັກເກດ kernel ພຶ່ງພາແພັກເກດໂມດູນໃນ release ດຽວກັນພອດີ ສະນັ້ນໃຫ້ຕິດຕັ້ງຄູ່ກັນ ແລະ dependency ຈະຮັກສາໃຫ້ມັນຢູ່ຄູ່ກັນ. ໄຟລ໌ບູດຕັ້ງຊື່ຕາມລຸ້ນ — "
 
 msgid ", which invokes "
 msgstr ", ເຊິ່ງເອີ້ນໃຊ້ "
@@ -6854,16 +6762,16 @@ msgid ""
 "Store asks for your password the first time. To install without any "
 "authentication,\n"
 "change "
-msgstr ""
+msgstr "ນັ້ນແມ່ນເຫດທີ່ Store ຖາມລະຫັດຜ່ານໃນການຕິດຕັ້ງຄັ້ງທຳອິດ. ຫາກຕ້ອງການຕິດຕັ້ງໂດຍບໍ່ຢືນຢັນຕົວຕົນ ໃຫ້ປ່ຽນ "
 
 msgid ", which is why the first Flatpak install asks for your password.\n"
-msgstr ""
+msgstr ", ນັ້ນແມ່ນເຫດທີ່ການຕິດຕັ້ງ Flatpak ຄັ້ງທຳອິດຈຶ່ງຖາມລະຫັດຜ່ານ.\n"
 
 msgid ", which needs the "
 msgstr ", ເຊິ່ງຕ້ອງກາ "
 
 msgid ", which only recommends the programs above."
-msgstr ""
+msgstr "ຊຶ່ງແນະນຳສະເພາະໂປຣແກຣມຂ້າງເທິງ."
 
 msgid ""
 ", which only ships in the Arrow\n"
@@ -6918,11 +6826,10 @@ msgstr ", ເຊິ່ງໜ້ານີ້ກ່າວໄວ້ ເພື່ອ
 msgid ""
 ", which write a saved copy of a\n"
 "whole drive to a device, or save a device to a file."
-msgstr ""
+msgstr ", ເຊິ່ງຂຽນສຳເນົາທີ່ບັນທຶກໄວ້ຂອງດິສກ໌ທັງໜ່ວຍໄປຍັງອຸປະກອນ ຫຼືບັນທຶກອຸປະກອນເປັນໄຟລ໌."
 
-#, fuzzy
 msgid ", whichever scope you choose."
-msgstr " ເທິງໜ້າຈໍເດສກທອບສົດ ຫຼືເລືອກ "
+msgstr ", ບໍ່ວ່າຈະເລືອກຂອບເຂດໃດກໍຕາມ."
 
 msgid ""
 ", whose firmware reads an uncompressed or gzip\n"
@@ -6952,14 +6859,13 @@ msgstr ""
 msgid ", with\n"
 msgstr ", ດ້ວຍ\n"
 
-#, fuzzy
 msgid ", with "
-msgstr " ພ້ອມກັບ "
+msgstr ", ໂດຍມີ "
 
 msgid ""
 ", with a choice of file system and an\n"
 "optional name. Formatting erases what is on it, so check the drive first."
-msgstr ""
+msgstr ", ເລືອກລະບົບໄຟລ໌ ແລະຕັ້ງຊື່ໄດ້ຖ້າຕ້ອງການ. ການຟໍແມັດຈະລຶບຂໍ້ມູນທັງໝົດ ສະນັ້ນກວດເບິ່ງດິສກ໌ກ່ອນ."
 
 msgid ", with its modules in "
 msgstr ", ດ້ວຍໂມດູນຂອງມັນໃນ "
@@ -6975,14 +6881,13 @@ msgid ", writing below\n"
 msgstr ", ຂຽນຢູ່ລຸ່ມ\n"
 
 msgid "; a source that is switched off in "
-msgstr ""
+msgstr "; ແຫຼ່ງທີ່ປິດໄວ້ໃນ "
 
 msgid "; each has its own "
 msgstr "; ແຕ່ລະອັນມີຂອງຕົນເອງ "
 
-#, fuzzy
 msgid "; for the network,\n"
-msgstr "ສະແກນຫາເຄືອຂ່າຍ"
+msgstr "; ສ່ວນເຄືອຂ່າຍ\n"
 
 msgid ""
 "; hardware encoding requires a supported GPU and driver. The desktop "
@@ -7009,7 +6914,7 @@ msgstr ""
 msgid ""
 "; the layout you choose there is the one the greeter\n"
 "uses."
-msgstr ""
+msgstr "; ຮູບແບບທີ່ເລືອກຢູ່ນັ້ນແມ່ນຮູບແບບທີ່ໜ້າຕ້ອນຮັບໃຊ້."
 
 msgid ""
 "; the packaged schema override is what keeps the theme, icons, cursor and\n"
@@ -7074,9 +6979,8 @@ msgstr ""
 "ກັບຄວາມສາມາດໃນການສ້າງດຣໄອເວີ\n"
 "ດ້ວຍຕົນເອງ."
 
-#, fuzzy
 msgid ": a system whose "
-msgstr "ລະບົບທີ່ຕິດຕັ້ງແລ້ວຕັ້ງ "
+msgstr ": ລະບົບທີ່ "
 
 msgid ""
 ": Alpine annotations can contain non-SPDX strings or omit\n"
@@ -7112,14 +7016,14 @@ msgstr ""
 "ກ່ອນການບີບອັດ."
 
 msgid ": log out to end it. See "
-msgstr ""
+msgstr ": ອອກຈາກລະບົບເພື່ອຈົບ session. ເບິ່ງ "
 
 msgid ""
 ": most recipes build with Clang and link-time optimisation,\n"
 "and the busiest ones use profile-guided optimisation on the native "
 "architectures,\n"
 "where the training run can be measured rather than emulated."
-msgstr ""
+msgstr ": ສູດສ່ວນໃຫຍ່ສ້າງດ້ວຍ Clang ແລະປັບແຕ່ງຕອນເຊື່ອມໂຍງ; ສ່ວນສູດທີ່ໃຊ້ຫຼາຍຈະໃຊ້ການປັບແຕ່ງໂດຍອີງໂປຣໄຟລ໌ຢູ່ສະຖາປັດຕະຍະກຳຈິງ ບ່ອນທີ່ວັດຜົນການຝຶກໄດ້ແທນການຈຳລອງ."
 
 msgid ""
 ": Papirus and\n"
@@ -7131,7 +7035,7 @@ msgstr ""
 msgid ""
 ": reallocated or\n"
 "pending sectors and a failing verdict mean the drive, not the software.\n"
-msgstr ""
+msgstr ": ພາກສ່ວນທີ່ຈັດສັນໃໝ່ ຫຼືລໍຖ້າຈັດສັນ ແລະຄຳຕັດສິນວ່າກຳລັງເສຍ ໝາຍເຖິງດິສກ໌ເປັນບັນຫາ ບໍ່ແມ່ນຊອບແວ.\n"
 
 msgid ""
 ": screenshot format and\n"
@@ -7169,7 +7073,7 @@ msgid ""
 "checksum. A pin is a commit, not a branch, so a rebuild months later "
 "produces the\n"
 "same binary."
-msgstr ""
+msgstr ": ຊອດໂຄດຕົ້ນທາງທີ່ລັອກໄວ້ຢູ່ commit ຫຼື release ໜຶ່ງ ພ້ອມ checksum. ການລັອກນັ້ນແມ່ນ commit ບໍ່ແມ່ນ branch ດັ່ງນັ້ນການສ້າງໃໝ່ໃນອີກຫຼາຍເດືອນຈະໄດ້ binary ດຽວກັນ."
 
 msgid ""
 ": those APKs are built, signed and published so device disk images can\n"
@@ -7358,7 +7262,7 @@ msgid ""
 ".\n"
 "Those applications land in your own folder and only you can see or update "
 "them."
-msgstr ""
+msgstr ".\nແອັບເຫຼົ່ານັ້ນຈະຢູ່ໃນໂຟລເດີສ່ວນຕົວ ແລະມີພຽງທ່ານເທົ່ານັ້ນທີ່ເຫັນ ຫຼືອັບເດດໄດ້."
 
 msgid ""
 ". A\n"
@@ -7374,13 +7278,13 @@ msgstr ""
 msgid ""
 ". A drive that appears there but will not mount\n"
 "usually has a file system the machine does not know."
-msgstr ""
+msgstr ". ດິສກ໌ທີ່ປາກົດຢູ່ໃນນັ້ນແຕ່ເຊື່ອມຕໍ່ບໍ່ໄດ້ ມັກໃຊ້ລະບົບໄຟລ໌ທີ່ເຄື່ອງບໍ່ຮູ້ຈັກ."
 
 msgid ""
 ". A package that cannot\n"
 "build on an emulated architecture says so here rather than failing the "
 "release."
-msgstr ""
+msgstr ". ແພັກເກດທີ່ສ້າງບໍ່ໄດ້ໃນສະຖາປັດຕະຍະກຳຈຳລອງ ຈະລະບຸໄວ້ບ່ອນນີ້ແທນທີ່ຈະລົ້ມເຫຼວໃນການອອກ release."
 
 msgid ""
 ". A regular installation creates the account during\n"
@@ -7392,12 +7296,12 @@ msgstr ""
 msgid ""
 ". A remote session is not locked by that key, because ending\n"
 "the session is the way to leave it. See\n"
-msgstr ""
+msgstr ". ປຸ່ມນັ້ນບໍ່ລັອກ session ທາງໄກ ເພາະການຈົບ session ແມ່ນວິທີອອກຈາກມັນ. ເບິ່ງ\n"
 
 msgid ""
 ". A software path means the driver was not usable; the graphics driver is "
 "then the thing to look at."
-msgstr ""
+msgstr ". ເສັ້ນທາງຊອບແວໝາຍຄວາມວ່າໃຊ້ໄດຣເວີບໍ່ໄດ້; ຈຸດທີ່ຄວນກວດຕໍ່ໄປແມ່ນໄດຣເວີກຣາຟິກ."
 
 msgid ""
 ". A UFLinux desktop is\n"
@@ -7410,7 +7314,7 @@ msgid ""
 "Store, or an operating system that is not UFLinux, the link has nothing to "
 "hand the\n"
 "application to and nothing happens."
-msgstr ""
+msgstr ". ເດັສທັອບ UFLinux ຖືກຕັ້ງຄ່າໃຫ້ເປີດລິ້ງນີ້ດ້ວຍ UFLinux Software ສະນັ້ນລິ້ງຈະເປີດໜ້າຂອງແອັບໃນ Store ຂອງເຄື່ອງ ແລະການຕິດຕັ້ງຈະເຮັດຢູ່ທີ່ນັ້ນຕາມແຫຼ່ງ ແລະຂອບເຂດທີ່ເລືອກ. ມັນເປັນການສົ່ງຕໍ່ ບໍ່ແມ່ນການດາວໂຫຼດ: ຖ້າເຄື່ອງບໍ່ມີ Store ຫຼືບໍ່ໄດ້ໃຊ້ UFLinux ລິ້ງຈະບໍ່ມີແອັບຮັບຕໍ່ ແລະບໍ່ເກີດຫຍັງຂຶ້ນ."
 
 msgid ""
 ". Adding a board is a\n"
@@ -7537,7 +7441,7 @@ msgstr ""
 msgid ""
 ". If that works, the driver is the place to\n"
 "look; "
-msgstr ""
+msgstr ". ຖ້າໃຊ້ໄດ້ ຄວນກວດສອບໄດຣເວີ; "
 
 msgid ""
 ". Images also ship an SPDX inventory of what is\n"
@@ -7670,7 +7574,7 @@ msgstr ""
 msgid ""
 ". Local and Moonlight sign-in then\n"
 "ask for a username and password. "
-msgstr ""
+msgstr ". ຈາກນັ້ນການເຂົ້າລະບົບໃນເຄື່ອງ ແລະ Moonlight ຈະຖາມຊື່ຜູ້ໃຊ້ກັບລະຫັດຜ່ານ. "
 
 msgid ". Mount the boot filesystem at "
 msgstr ". ຕິດຕັ້ງລະບົບໄຟລ໌ boot ທີ່ "
@@ -7678,7 +7582,7 @@ msgstr ". ຕິດຕັ້ງລະບົບໄຟລ໌ boot ທີ່ "
 msgid ""
 ". Move that folder\n"
 "away and log in again for a fresh session;\n"
-msgstr ""
+msgstr ". ຍ້າຍໂຟລເດີນັ້ນອອກ ແລ້ວເຂົ້າລະບົບໃໝ່ເພື່ອເລີ່ມ session ໃໝ່;\n"
 
 msgid ""
 ". No\n"
@@ -7712,9 +7616,8 @@ msgstr ""
 msgid ". Old repository addresses have no redirects."
 msgstr ". ທີ່ຢູ່ repository ເກົ່າບໍ່ມີການລຳພາໄປອີກທີ່ໃດ."
 
-#, fuzzy
 msgid ". Old repository addresses have no redirects.\n"
-msgstr ". ທີ່ຢູ່ repository ເກົ່າບໍ່ມີການລຳພາໄປອີກທີ່ໃດ."
+msgstr ". ທີ່ຢູ່ຄັງເກົ່າບໍ່ມີການ redirect.\n"
 
 msgid ". On a serial console, use\n"
 msgstr "ໃນຄອນໂຊລ໌ແບບຊີຣີອັນ, ໃຊ້\n"
@@ -7729,9 +7632,8 @@ msgstr ""
 msgid ". On device images, create your account on first boot."
 msgstr ". ເທິງຮູບພາບຂອງອຸປະກອນ, ສ້າງບັນຊີຂອງທ່ານໃນຕອນຕິດຕັ້ງຄັ້ງທຳອິດ."
 
-#, fuzzy
 msgid ". On the "
-msgstr " ເທິງ "
+msgstr ". ໃນແຖບ "
 
 msgid ". On the desktop, pick "
 msgstr ". ເທິ "
@@ -7780,7 +7682,7 @@ msgstr ""
 msgid ""
 ". Reallocated or pending sectors mean the drive is\n"
 "failing, not the software."
-msgstr ""
+msgstr ". ພາກສ່ວນທີ່ຈັດສັນໃໝ່ ຫຼືລໍຖ້າຈັດສັນ ໝາຍຄວາມວ່າດິສກ໌ກຳລັງເສຍ ບໍ່ແມ່ນຊອບແວ."
 
 msgid ""
 ". Record immutable commits and actual archive hashes — avoid\n"
@@ -7818,9 +7720,8 @@ msgstr ""
 ". ວຽກຊາດ ແລະ ໄດເຣກຕຳລາດຕ້ອງຄົງແຍກຈາກກັນສຳລັບ\n"
 "ການສ້າງພ້ອມກັນ. ຊາດສະໜັບສະໜູນພຽງແຕ່ "
 
-#, fuzzy
 msgid ". Signing in runs "
-msgstr "ການເຂົ້າລະບົບ"
+msgstr ". ເມື່ອເຂົ້າລະບົບ ຈະເລີ່ມ "
 
 msgid ""
 ". Some actions in\n"
@@ -7897,7 +7798,7 @@ msgstr "ການຕັ້ງຄ່າຖືກສ້າງຂຶ້ນໂດຍ
 msgid ""
 ". The desktop itself is not part of the application set: the\n"
 "session needs "
-msgstr ""
+msgstr ". ເດັສທັອບເອງບໍ່ໄດ້ຢູ່ໃນຊຸດແອັບ: ເຊສຊັນຕ້ອງການ "
 
 msgid ". The everyday commands:"
 msgstr ". ຄຳສັ່ງປະຈຳວັນ:"
@@ -7905,7 +7806,7 @@ msgstr ". ຄຳສັ່ງປະຈຳວັນ:"
 msgid ""
 ". The first list has to be assembled from the enabled sources before it can "
 "be searched."
-msgstr ""
+msgstr ". ລາຍການທຳອິດຕ້ອງປະກອບຂຶ້ນຈາກແຫຼ່ງທີ່ເປີດໃຊ້ ກ່ອນຈະຄົ້ນຫາໄດ້."
 
 msgid ""
 ". The formatters set the filesystem UUID to the root partition GUID too, "
@@ -7915,11 +7816,8 @@ msgstr ""
 "ຕົວຈັດຮູບແບບຍັງຕັ້ງລະບົບໄຟລ໌ UUID ໃຫ້ເປັນ GUID ຂອງພາກສ່ວນຮາກດ້ວຍ, ແລະ\n"
 "initramfs ຂອງ Alpine ສົ່ງ root ໃຫ້ BusyBox "
 
-#, fuzzy
 msgid ". The four panels are "
-msgstr ""
-".\n"
-"ຄ່າທຳມະດາແມ່ນ "
+msgstr ". ແຜງສີ່ອັນແມ່ນ "
 
 msgid ""
 ". The full matrix\n"
@@ -8109,7 +8007,7 @@ msgid ""
 "is the reference for where those packages come from and how the machine "
 "trusts\n"
 "them. For the everyday tasks, see\n"
-msgstr ""
+msgstr ". ໜ້ານີ້ເປັນເອກະສານອ້າງອີງວ່າແພັກເກດມາຈາກໃສ ແລະເຄື່ອງເຊື່ອຖືມັນແນວໃດ. ສຳລັບວຽກປະຈຳວັນ ເບິ່ງ\n"
 
 msgid ""
 ". UFlinux is already installed.\n"
@@ -8123,7 +8021,7 @@ msgid ""
 "for its own tools and for the launchers whose upstream ships none, so the "
 "menu\n"
 "reads in one language rather than a mixture."
-msgstr ""
+msgstr ". UFLinux ຈັດຫາຄຳແປສຳລັບເຄື່ອງມືຂອງຕົນ ແລະຕົວເປີດໃຊ້ທີ່ໂຄງການຕົ້ນທາງບໍ່ໄດ້ສົ່ງຄຳແປມາ ເພື່ອໃຫ້ເມນູອ່ານເປັນພາສາດຽວ ບໍ່ແມ່ນປົນກັນ."
 
 msgid ""
 ". Uncommenting a value\n"
@@ -8136,16 +8034,15 @@ msgstr ""
 msgid ". Use "
 msgstr ". ໃຊ້ "
 
-#, fuzzy
 msgid ""
 ". What the\n"
 "entries are for is in "
-msgstr "ສິ່ງທີ່ initramfs ພາໄປ"
+msgstr ". ລາຍການຕ່າງໆໃຊ້ເຮັດຫຍັງ ເບິ່ງໄດ້ໃນ "
 
 msgid ""
 ". Wi-Fi and networking behave the same way from the\n"
 "network panel."
-msgstr ""
+msgstr ". Wi-Fi ແລະເຄືອຂ່າຍກໍເຮັດວຽກແບບດຽວກັນຈາກແຜງເຄືອຂ່າຍ."
 
 msgid ". You can also install from a fresh image."
 msgstr ". ທ່ານຍັງສາມາດຕິດຕັ້ງຈາກພາບຖ່າຍໃໝ່ໄດ້ອີກດ້ວຍ."
@@ -8170,9 +8067,8 @@ msgstr ""
 "“ຖືກສະໜັບສະໜູນ” ຢູ່ນີ້ໝາຍຄວາມວ່າເປົ້າໝາຍແມ່ນສ່ວນໜຶ່ງຂອງການສ້າງແບບປົກກະຕິ ແລະ ບໍ່ໄດ້ຖືກໝາຍ\n"
 "ວ່າເປັນການທົດລອງໃນແມັດຣິກສະບັບເຜີຍແຜ່. ມັນເຮັດ "
 
-#, fuzzy
 msgid "(standard kernel)"
-msgstr "Zstandard ລະດັບ 12"
+msgstr "(kernel ມາດຕະຖານ)"
 
 msgid ""
 ")\n"
@@ -8214,7 +8110,7 @@ msgstr ") ແລ້ວພິມ "
 msgid ""
 ") and type your own\n"
 "password. Your account was added to the "
-msgstr ""
+msgstr "(ຫຼື "
 
 msgid ") had "
 msgstr ") ໄດ້ "
@@ -8261,9 +8157,8 @@ msgstr ""
 "ມີຜູ້ລົງນາມຕົວຈິງ ແທນທີ່ຈະເຮັດໃຫ້ເຄີເນນເສຍຊີວິດ. ໃບຢັ້ງຢືນທີ່ກົງກັນນັ້ນຖືກສົ່ງມາໃນ\n"
 "ແຕ່ລະແພັກເກີເຄີເນນ ທີ່ "
 
-#, fuzzy
 msgid "), and a "
-msgstr ", ແລະ ໜຶ່ງ "
+msgstr "), ແລະລາຍງານ "
 
 msgid ""
 "), and caps the writeback backlog\n"
@@ -8469,22 +8364,19 @@ msgid "945.00 MiB"
 msgstr "945.00 ມີເບ"
 
 msgid "a"
-msgstr ""
+msgstr "a"
 
 msgid "A "
-msgstr ""
+msgstr "ລາຍການ "
 
-#, fuzzy
 msgid "A built package is published to the "
-msgstr ""
-"\n"
-"ແພັກເກີ ແລະ ຖືກເປີດໃຊ້ໃນ "
+msgstr "ແພັກເກດທີ່ສ້າງແລ້ວຈະຖືກເຜີຍແຜ່ໄປຍັງໂຄງການ "
 
 msgid "A change to a display undid itself."
-msgstr ""
+msgstr "ການປ່ຽນຈໍຖືກຍ້ອນກັບເອງ."
 
 msgid "A checklist for proposing one"
-msgstr ""
+msgstr "ລາຍການກວດສອບສຳລັບການສະເໜີແອັບ"
 
 msgid ""
 "a claim that overstates what upstream actually claims — the project is "
@@ -8497,9 +8389,8 @@ msgstr ""
 " ແລະ ໜ້າໜຶ່ງທີ່ຂຽນວ່າ \"supported\" ໃນຂະນະທີ່ upstream ຂຽນວ່າ \"built but never "
 "booted\" ແມ່ນບັນຫາ;"
 
-#, fuzzy
 msgid "A command line in the desktop; "
-msgstr "ບັນທຶກໜ້າຈໍເດສກທອບ"
+msgstr "ຄຳສັ່ງໃນເດັສທັອບ; "
 
 msgid ""
 "A controlled ConnMan D-Bus fixture for credentials, cancellation, network "
@@ -8523,39 +8414,38 @@ msgstr ""
 "access, ສິດທິ root, ແລະ ມີພື້ນທີ່ຫວ່າງຢ່າງໜ້ອຍ 10 GiB — ຫຼາຍກວ່ານັ້ນຖ້າເຈົ້າເກັບ build ຫຼາຍອັນໄວ້."
 
 msgid "A drive can say more than one thing about itself:"
-msgstr ""
+msgstr "ດິສກ໌ອາດສະແດງຂໍ້ມູນຫຼາຍຢ່າງກ່ຽວກັບຕົນເອງ:"
 
 msgid "A few UFLinux commands are handy on their own:"
 msgstr "ຄຳສັ່ງ UFLinux ບາງອັນເປັນປະໂຫຍດໃນຕົວມັນເອງ:"
 
-#, fuzzy
 msgid "A file in "
-msgstr " ໄຟລ໌:"
+msgstr "ໄຟລ໌ໃນ "
 
 msgid ""
 "A Flatpak can be installed for everyone on the machine or for you alone. "
 "The\n"
 "choice is "
-msgstr ""
+msgstr "Flatpak ສາມາດຕິດຕັ້ງໃຫ້ທຸກຄົນໃນເຄື່ອງ ຫຼືສະເພາະທ່ານຄົນດຽວ. ການເລືອກຢູ່ທີ່ "
 
 msgid ""
 "A Flatpak from a catalogue that is not the project's own repository is not "
 "built\n"
 "or signed by UFLinux. Store says which catalogue an entry came from."
-msgstr ""
+msgstr "Flatpak ຈາກລາຍການທີ່ບໍ່ແມ່ນຄັງຂອງໂຄງການເອງ ບໍ່ໄດ້ສ້າງ ຫຼືລົງລາຍເຊັນໂດຍ UFLinux. Store ລະບຸວ່າລາຍການມາຈາກໃສ."
 
 msgid ""
 "A Flatpak is larger, because it brings its own runtimes, and updates on its "
 "own\n"
 "schedule. It is often the only way to get an application that no repository\n"
 "packages."
-msgstr ""
+msgstr "Flatpak ມີຂະໜາດໃຫຍ່ກວ່າ ເພາະມັນນຳ runtime ຂອງຕົນເອງມານຳ ແລະອັບເດດຕາມກຳນົດຂອງຕົນ. ມັກເປັນວິທີດຽວໃນການຮັບແອັບທີ່ບໍ່ມີຄັງໃດຈັດເປັນແພັກເກດ."
 
 msgid "A FlatPark entry has no description or screenshots."
-msgstr ""
+msgstr "ລາຍການ FlatPark ບໍ່ມີຄຳອະທິບາຍ ຫຼືພາບໜ້າຈໍ."
 
 msgid "A flavour is published as two packages: "
-msgstr ""
+msgstr "ລຸ້ນ kernel ໜຶ່ງຖືກເຜີຍແຜ່ເປັນສອງແພັກເກດ: "
 
 msgid ""
 "A freshly installed or updated machine normally shows the login screen on "
@@ -8569,14 +8459,14 @@ msgstr ""
 "ສະຫຼັບໄປຄອນໂຊລຂໍ້ຄວາມດ້ວຍ "
 
 msgid "A group of notification banners above the taskbar clock"
-msgstr ""
+msgstr "ກຸ່ມແຖບແຈ້ງເຕືອນເໜືອໂມງແຖບໜ້າວຽກ"
 
 msgid "A keyboard layout that is wrong at the sign-in screen is set in\n"
-msgstr ""
+msgstr "ຮູບແບບແປ້ນພິມທີ່ຜິດໃນໜ້າເຂົ້າລະບົບ ປ່ຽນໄດ້ໃນ\n"
 
 msgid ""
 "A line in the Store's alias file, so the application is findable by name."
-msgstr ""
+msgstr "ມີແຖວໃນໄຟລ໌ alias ຂອງ Store ເພື່ອໃຫ້ຄົ້ນຫາແອັບດ້ວຍຊື່ໄດ້."
 
 msgid "A lock means the suite needs a connection to download."
 msgstr "ລັອກໝາຍຄວາມວ່າ ຊຸດຕ້ອງການການເຊື່ອມຕໍ່"
@@ -8589,20 +8479,19 @@ msgstr ""
 "ຕ້ອງມີໂຟລເດີເຮັດວຽກໃໝ່"
 
 msgid "A maintainer bumps by hand to pin something "
-msgstr ""
+msgstr "ຜູ້ດູແລແພັກເກດປັບດ້ວຍມືເພື່ອລັອກບາງຢ່າງ "
 
 msgid "a missing step or wrong flag in a procedure;"
 msgstr "ຂັ້ນຕອນທີ່ຂາດໄປ ຫຼື ສັນຍາລັກຜິດໃນຂະບວນການ;"
 
-#, fuzzy
 msgid "A name in "
-msgstr " ຊ "
+msgstr "ຊື່ໃນ "
 
 msgid "A network will not join."
-msgstr ""
+msgstr "ເຊື່ອມຕໍ່ເຄືອຂ່າຍບໍ່ໄດ້."
 
 msgid "A new account starts with the usual "
-msgstr ""
+msgstr "ບັນຊີໃໝ່ເລີ່ມຕົ້ນດ້ວຍໂຟລເດີມາດຕະຖານ "
 
 msgid "a new regular user with password-authenticated "
 msgstr "ຜູ້ໃຊ້ປົກກະຕິຄົນໃໝ່ທີ່ "
@@ -8614,7 +8503,7 @@ msgid ""
 "A package that installs a binary is not yet an application a person can "
 "find. Four\n"
 "files decide what a user sees:"
-msgstr ""
+msgstr "ແພັກເກດທີ່ຕິດຕັ້ງ binary ຍັງບໍ່ແມ່ນແອັບທີ່ຜູ້ໃຊ້ຈະຄົ້ນຫາພົບ. ມີໄຟລ໌ສີ່ອັນທີ່ກຳນົດສິ່ງທີ່ຜູ້ໃຊ້ເຫັນ:"
 
 msgid ""
 "A publication is checked before it goes out: the core packages must be "
@@ -8622,10 +8511,10 @@ msgid ""
 "every architecture, the applications UFLinux ships must all be there, the "
 "NVIDIA\n"
 "package must exist on "
-msgstr ""
+msgstr "ການເຜີຍແຜ່ຖືກກວດກ່ອນປ່ອຍ: ແພັກເກດຫຼັກຕ້ອງມີສຳລັບທຸກສະຖາປັດຕະຍະກຳ, ແອັບທຸກອັນທີ່ UFLinux ສົ່ງມາຕ້ອງມີຄົບ, ແພັກເກດ NVIDIA ຕ້ອງມີຢູ່ໃນ "
 
 msgid "A remote session is not locked by "
-msgstr ""
+msgstr "session ທາງໄກບໍ່ຖືກລັອກດ້ວຍ "
 
 msgid ""
 "A repository that is down, unplugged or behind a captive portal is a fact "
@@ -8671,10 +8560,10 @@ msgid "A small system. Room for your ideas."
 msgstr "ລະບົບນ້ອຍໆ. ພື້ນທີ່ສຳລັບແນວຄິດຂອງເຈົ້"
 
 msgid "A smaller catalogue maintained by the Flatpak community itself."
-msgstr ""
+msgstr "ລາຍການຂະໜາດນ້ອຍກວ່າ ດູແລໂດຍຊຸມຊົນ Flatpak ເອງ."
 
 msgid "A submenu with the entries below. Press "
-msgstr ""
+msgstr "ເມນູຍ່ອຍທີ່ມີລາຍການດ້ານລຸ່ມ. ກົດ "
 
 msgid ""
 "A UFLinux desktop arrives with a small set of applications that covers "
@@ -8683,31 +8572,30 @@ msgid ""
 "as\n"
 "separate packages, so removing one never pulls the desktop away and adding\n"
 "another never replaces what is already there."
-msgstr ""
+msgstr "ເດັສທັອບ UFLinux ມີແອັບພລິເຄຊັນຈຳນວນໜ້ອຍທີ່ຄອບຄຸມວຽກປະຈຳວັນ\nພ້ອມກັບເຄື່ອງມື UFLinux ທີ່ເຮັດໃຫ້ເດັສທັອບເຮັດວຽກ. ພວກມັນຖືກຕິດຕັ້ງເປັນ\nແພັກເກດແຍກກັນ, ສະນັ້ນການລຶບແອັບໜຶ່ງຈະບໍ່ລຶບເດັສທັອບອອກ ແລະການຕິດຕັ້ງ\nອີກແອັບໜຶ່ງກໍບໍ່ມາແທນທີ່ສິ່ງທີ່ມີຢູ່ແລ້ວ."
 
 msgid ""
 "A UFLinux terminal has the ordinary Alpine and POSIX tools in it, plus one "
 "group\n"
 "of programs that carry the "
-msgstr ""
+msgstr "ເທີມິນັລ UFLinux ມີເຄື່ອງມື Alpine ແລະ POSIX ທົ່ວໄປ ພ້ອມໂປຣແກຣມອີກກຸ່ມໜຶ່ງທີ່ຂຶ້ນຕົ້ນດ້ວຍຄຳນຳໜ້າ "
 
 msgid "A USB stick, memory card or phone shows up in the sidebar of "
-msgstr ""
+msgstr "USB, ກາດຄວາມຈຳ ຫຼືໂທລະສັບຈະປາກົດໃນແຖບຂ້າງຂອງ "
 
 msgid ""
 "A useful report says: what you expected, what happened instead, the output "
 "of\n"
-msgstr ""
+msgstr "ລາຍງານທີ່ເປັນປະໂຫຍດຄວນລະບຸ: ສິ່ງທີ່ຄາດໄວ້, ສິ່ງທີ່ເກີດຂຶ້ນຈິງ, ຜົນລັບຂອງ\n"
 
 msgid "A Wayland desktop"
 msgstr "ໜ້າຈໍເຮັດວຽກ Wayland"
 
 msgid "A window is placed badly and stays that way."
-msgstr ""
+msgstr "ວາງໜ້າຕ່າງຜິດບ່ອນ ແລະມັນຄ້າງຢູ່ແບບນັ້ນ."
 
-#, fuzzy
 msgid "A year, unchanged."
-msgstr " ການຕັ້ງຄ່າບໍ່ປ່ຽນແປງ"
+msgstr "ໜຶ່ງປີ ໂດຍບໍ່ປ່ຽນ."
 
 msgid "aarch64"
 msgstr "aarch64"
@@ -8749,10 +8637,10 @@ msgstr ""
 "ການຕັ້ງຄ່າແຍກ ແລະເຈົ້າຈະພົບມັນຢູ່ "
 
 msgid "Add a line to "
-msgstr ""
+msgstr "ເພີ່ມແຖວໃສ່ "
 
 msgid "Add a mail account to start reading and writing your email."
-msgstr ""
+msgstr "ເພີ່ມບັນຊີອີເມວເພື່ອເລີ່ມອ່ານ ແລະຂຽນອີເມວ."
 
 msgid ""
 "Add any of these to the kernel command line to disable the splash and keep "
@@ -8777,9 +8665,8 @@ msgstr ""
 "ໃສ່ໂຮສ UFLinux ໃນ Moonlight. ປ້ອນ PIN ທີ່ Moonlight ສະແດງ ໃນຄຳຮ້ອງຂໍຈັບຄູ່ທີ່ສອດຄ້ອງ ໃນ "
 "Settings. ສຳລັບເສັ້ນຄຳສັ່ງ Moonlight Qt, ເລືອກ "
 
-#, fuzzy
 msgid "Add User"
-msgstr "ເພີ່ມ "
+msgstr "ເພີ່ມຜູ້ໃຊ້"
 
 msgid "Add-ons and themes"
 msgstr "ອະແດັບອນ ແລະ ທີມ"
@@ -8787,13 +8674,11 @@ msgstr "ອະແດັບອນ ແລະ ທີມ"
 msgid "Adding a printer"
 msgstr "ການເພີ່ມເຄື່ອງພິມ"
 
-#, fuzzy
 msgid "Adding an application"
-msgstr " ແອັບ"
+msgstr "ການເພີ່ມແອັບພລິເຄຊັນ"
 
-#, fuzzy
 msgid "Adding another source"
-msgstr "ການອັບເດດແຫຼ່ງທີ່ຍຶດໄວ້"
+msgstr "ເພີ່ມແຫຼ່ງອື່ນ"
 
 msgid "Additional requirements"
 msgstr "ຂໍ້ກຳນົດເພີ່ມເຕີມ"
@@ -8807,18 +8692,14 @@ msgstr "ປັບສຽງ ແລະ ກຳລັງ"
 msgid "Administration goes through a named user with "
 msgstr "ການບໍລິຫານດຳເນີນຜ່ານຜູ້ໃຊ້ທີ່ມີຊື່ກັບ "
 
-#, fuzzy
 msgid "Administrator password."
-msgstr ""
-" ໂດຍບໍ່ມີ\n"
-"ລະຫັດຜ່ານ."
+msgstr "ລະຫັດຜ່ານຜູ້ດູແລ."
 
 msgid "Adopting a fork"
 msgstr "ການຮັບເອົາຟໍກ"
 
-#, fuzzy
 msgid "Advanced options"
-msgstr "ຕົວເລືອກເພີ່ມເຕີມ"
+msgstr "ຕົວເລືອກຂັ້ນສູງ"
 
 msgid "Adwaita"
 msgstr "Adwaita"
@@ -8876,7 +8757,7 @@ msgid "After upgrading, review "
 msgstr "ຫຼັງຈາກອັບເກດແລ້ວ, ທົບທວນ "
 
 msgid "Algorithm"
-msgstr ""
+msgstr "ອັນກໍຣິທຶມ"
 
 msgid "All"
 msgstr "ທັງໝົດ"
@@ -8891,10 +8772,10 @@ msgid "All desktops"
 msgstr "ໂຕະເຮັດວຽກທັງໝົດ"
 
 msgid "All users"
-msgstr ""
+msgstr "ຜູ້ໃຊ້ທັງໝົດ"
 
 msgid "All users or only you"
-msgstr ""
+msgstr "ທຸກຄົນ ຫຼືສະເພາະທ່ານ"
 
 msgid "Alpine"
 msgstr "Alpine"
@@ -8943,13 +8824,13 @@ msgid "Amberol"
 msgstr "Amberol"
 
 msgid "An application appears twice in the Start menu."
-msgstr ""
+msgstr "ແອັບປາກົດສອງຄັ້ງໃນເມນູ Start."
 
 msgid "An application is not in the list at all."
-msgstr ""
+msgstr "ບໍ່ມີແອັບຢູ່ໃນລາຍການເລີຍ."
 
 msgid "An application reaches a UFLinux desktop by one of two routes. It is "
-msgstr ""
+msgstr "ແອັບພລິເຄຊັນເຂົ້າສູ່ເດັສທັອບ UFLinux ໄດ້ສອງທາງ. ມັນອາດຖືກ "
 
 msgid ""
 "An application that no repository packages can still be installed, because "
@@ -8965,15 +8846,15 @@ msgid ""
 "the Store, the browser — it is packaged. Where it is a game or a vendor's "
 "own tool,\n"
 "Flatpak is usually the better deal for everyone.\n"
-msgstr ""
+msgstr "ແອັບທີ່ບໍ່ມີແພັກເກດໃນຄັງກໍຍັງຕິດຕັ້ງໄດ້ ເພາະມີການຕັ້ງຄ່າ Flathub ແລະ FlatPark ໃນທຸກເດັສທັອບ. ທາງນີ້ຕ້ອງການພຽງການອັບໂຫຼດດຽວຈາກຜູ້ຂາຍ ແລະບໍ່ຕ້ອງມີສູດ; ແອັບມາພ້ອມຫ້ອງສະໝຸດຂອງຕົນເອງ ຊຶ່ງກໍເປັນຂໍ້ເສຍ: ມັນໃຫຍ່ກວ່າ, ອັບເດດຕາມກຳນົດຂອງຕົນ ແລະໂຄງການບໍ່ໄດ້ສ້າງ ຫຼືລົງລາຍເຊັນໃຫ້. ຖ້າແອັບສຳຄັນຕໍ່ເດັສທັອບເອງ — ຕົວຈັດການໄຟລ໌, Store, ບຣາວເຊີ — ມັນຈະຖືກຈັດເປັນແພັກເກດ. ຖ້າເປັນເກມ ຫຼືເຄື່ອງມືຂອງຜູ້ຂາຍ ການໃຊ້ Flatpak ມັກເປັນທາງເລືອກທີ່ດີກວ່າສຳລັບທຸກຄົນ.\n"
 
 msgid ""
 "An application's own settings and cache always go to your home folder, "
 "under\n"
-msgstr ""
+msgstr "ການຕັ້ງຄ່າ ແລະ cache ຂອງແອັບຈະຢູ່ໃນໂຟລເດີຫຼັກຂອງທ່ານ ພາຍໃຕ້\n"
 
 msgid "An AppStream "
-msgstr ""
+msgstr "AppStream "
 
 msgid ""
 "An architecture name does not guarantee an ISO can boot every board using "
@@ -9016,7 +8897,7 @@ msgid "An installation from an earlier release has an "
 msgstr "ການຕິດຕັ້ງຈາກການປ່ອຍອອກມາກ່ອນໜ້າມີ "
 
 msgid "an installed Flatpak application's own settings and data"
-msgstr ""
+msgstr "ການຕັ້ງຄ່າ ແລະຂໍ້ມູນຂອງແອັບ Flatpak ທີ່ຕິດຕັ້ງ"
 
 msgid ""
 "An installed machine lists no boot menu. It goes from the firmware straight "
@@ -9042,10 +8923,10 @@ msgstr "ແພັກເກັດທີ່ບ "
 msgid ""
 "An update never silently replaces a file you edited. It writes the packaged\n"
 "version beside it with an "
-msgstr ""
+msgstr "ການອັບເດດຈະບໍ່ຂຽນທັບໄຟລ໌ທີ່ທ່ານແກ້ໄຂແບບງຽບໆ. ມັນຈະຂຽນສຳເນົາທີ່ມາກັບແພັກເກດໄວ້ຂ້າງໆພ້ອມທ້າຍຊື່ "
 
 msgid "An update stopped halfway."
-msgstr ""
+msgstr "ອັບເດດຢຸດເຄິ່ງທາງ."
 
 msgid "and every installed musl split package in one transaction"
 msgstr "ແລະ ແຕ່ລະຊຸດ musl split ທີ່ຕິດຕັ້ງແລ້ວ ໃນໜຶ່ງກາ"
@@ -9074,7 +8955,7 @@ msgid ""
 "Anything you had to patch is a patch with a comment, and a link to the "
 "upstream\n"
 "issue where it was sent."
-msgstr ""
+msgstr "ທຸກ patch ທີ່ຈຳເປັນມີຄຳເຫັນ ແລະລິ້ງໄປຫາບັນຫາຕົ້ນທາງທີ່ສົ່ງໄປແລ້ວ."
 
 msgid ""
 "Anything you install can notify you. Out of the box you will most often see "
@@ -9090,7 +8971,6 @@ msgstr "ຮູບລັກສະນະ ແລະ ທີມສີ"
 msgid "Appearance settings with Dark selected and the Dark Ivy wallpaper"
 msgstr "ການຕັ້ງຄ່າຮູບລັກສະນະ ໂດຍເລືອກ Dark ແລະ ວາລະພາບ Dark Ivy"
 
-#, fuzzy
 msgid "Application"
 msgstr "ແອັບພລິເຄຊັນ"
 
@@ -9098,17 +8978,16 @@ msgid ""
 "Application names, descriptions and search keywords are translated for the "
 "whole\n"
 "preinstalled set and shown in the display language you chose in\n"
-msgstr ""
+msgstr "ຊື່ແອັບ ຄຳອະທິບາຍ ແລະຄຳຄົ້ນຫາຖືກແປສຳລັບຊຸດທີ່ຕິດຕັ້ງມາທັງໝົດ ແລະສະແດງໃນພາສາທີ່ເລືອກໃນ\n"
 
-#, fuzzy
 msgid "applications"
-msgstr "ແອັບພລິເຄຊັນ"
+msgstr "applications"
 
 msgid "Applications"
 msgstr "ແອັບພລິເຄຊັນ"
 
 msgid "Applications and their data live under "
-msgstr ""
+msgstr "ແອັບ ແລະຂໍ້ມູນຂອງມັນຢູ່ພາຍໃຕ້ "
 
 msgid "Apply"
 msgstr "ນຳໃຊ້"
@@ -9123,7 +9002,7 @@ msgid "Apps"
 msgstr "ແອັບ"
 
 msgid "Apps post notifications as banners in the corner of the screen."
-msgstr ""
+msgstr "ແອັບສົ່ງການແຈ້ງເຕືອນເປັນແຖບໃນມຸມໜ້າຈໍ."
 
 msgid "Architecture"
 msgstr "ສະຖາປັດຕະຍະກຳ"
@@ -9139,15 +9018,14 @@ msgstr ""
 msgid "Architectures and boot"
 msgstr "ສະຖາປັດຕະຍະກຳ ແລະ ການບຸດ"
 
-#, fuzzy
 msgid "Archive Manager"
-msgstr "ຕົວຈັດການໄຟລ໌"
+msgstr "ຕົວຈັດການແຟ້ມບີບອັດ"
 
 msgid "Area"
 msgstr "ພື້ນທີ່"
 
 msgid "Arithmetic, units and programming modes"
-msgstr ""
+msgstr "ຄະນິດສາດ ຫົວໜ່ວຍ ແລະໂໝດຂຽນໂປຣແກຣມ"
 
 msgid "Arrow Dragon Q6A and similar"
 msgstr "Arrow Dragon Q6A ແລະ ທີ່ຄ້າຍຄືກັນ"
@@ -9168,10 +9046,10 @@ msgid "Artwork and licenses"
 msgstr "ຜົນງານສິລະປະ ແລ"
 
 msgid "Ask for a fresh list of networks."
-msgstr ""
+msgstr "ຂໍລາຍຊື່ເຄືອຂ່າຍໃໝ່."
 
 msgid "Asking for help"
-msgstr ""
+msgstr "ການຂໍຄວາມຊ່ວຍເຫຼືອ"
 
 msgid "Aspect"
 msgstr "ດ້ານ"
@@ -9199,9 +9077,8 @@ msgstr "ສຽງ ແລະ ຄວາມສະຫວ່າງ"
 msgid "Audio controls speak the PulseAudio client protocol to "
 msgstr "ການຄວບຄຸມສຽງເວົ້າໂປຣໂຕຄອນລູກຄາ PulseAudio ໄປຫາ "
 
-#, fuzzy
 msgid "Authentication"
-msgstr "ເອກະສານ"
+msgstr "ການຢືນຢັນຕົວຕົນ"
 
 msgid "Authorized helper, its D-Bus service and polkit rules"
 msgstr "ຜູ້ຊ່ວຍທີ່ໄດ້ຮັບອະນຸຍາດ, ການບໍລິການ D-Bus ຂອງມັນ ແລະ ກົດລະບຽບ polkit"
@@ -9259,7 +9136,7 @@ msgid ""
 "stay available, so a machine that is mid-download during a publication "
 "finishes\n"
 "against the copy it started from."
-msgstr ""
+msgstr "ເນື່ອງຈາກໄຟລ໌ແພັກເກດຕັ້ງຊື່ຕາມ checksum ຂອງມັນ ລຸ້ນໃໝ່ຈຶ່ງບໍ່ສາມາດຂຽນທັບໄຟລ໌ທີ່ເຄື່ອງມີຢູ່ ແລະແພັກເກດທີ່ດາວໂຫຼດບໍ່ຄົບກໍເບິ່ງບໍ່ຄືສຳເນົາທີ່ຄົບໄດ້. ການເຜີຍແຜ່ແຕ່ລະຄັ້ງມີໂຟລເດີຂອງຕົນ ແລະເຊີບເວີສະຫຼັບໄປຫາມັນແບບ atomic; ລຸ້ນປັດຈຸບັນ ແລະສອງລຸ້ນກ່ອນຍັງມີໃຫ້ ສະນັ້ນເຄື່ອງທີ່ກຳລັງດາວໂຫຼດໃນຂະນະເຜີຍແຜ່ຈະດາວໂຫຼດຈົນຈົບຈາກສຳເນົາເດີມ."
 
 msgid ""
 "Before release, review PSS, idle CPU, mapped-frame latency, binary and ISO "
@@ -9291,11 +9168,10 @@ msgid "Before your first upgrade"
 msgstr "ກ່ອນ​ທີ່​ຈະ​ອັບເດດ​ຄັ້ງ​ທຳ​ອິດ"
 
 msgid "below"
-msgstr ""
+msgstr "ໃຫ້ເກົ່າກວ່າ"
 
-#, fuzzy
 msgid "Benchmark"
-msgstr "ແລ່ນ Benchmark"
+msgstr "ທົດສອບຄວາມໄວ"
 
 msgid ""
 "Beside the Start button, application buttons come from the pinned favourites "
@@ -9317,9 +9193,8 @@ msgstr "BIOS (ພຽງແຕ່ຮູບພາບ PC)"
 msgid "BIOS and UEFI"
 msgstr "BIOS ແລະ UEFI"
 
-#, fuzzy
 msgid "BitTorrent Client"
-msgstr " ຄລານເທີ BitTorrent"
+msgstr "ລູກຄ້າ BitTorrent"
 
 msgid "Bluetooth"
 msgstr "ບລູ​ທູ​ທ"
@@ -9376,7 +9251,7 @@ msgid "Boot an ISO that matches your architecture and firmware. Prebuilt\n"
 msgstr "ບັງ ISO ທີ່ສອດຄ່ອງກັບສະຖາປັດຕະຍະກຳ ແລະ ເຟີມແວຂອງເຈົ້າ. ສ້າງໄວ້ລ່ວງໜ້າ\n"
 
 msgid "Boot Console only"
-msgstr ""
+msgstr "ບູດ"
 
 msgid "Boot files"
 msgstr "ໄຟລ໌ບູດ"
@@ -9411,12 +9286,12 @@ msgid "Booting"
 msgstr "ການເລີ່ມຕົ້ນ boot"
 
 msgid "Booting and recovery"
-msgstr ""
+msgstr "ການບູດ ແລະການກູ້ຄືນ"
 
 msgid ""
 "Boots with every kernel message on screen and no animation, so you can read "
 "what happened."
-msgstr ""
+msgstr "ບູດໂດຍສະແດງຂໍ້ຄວາມ kernel ທຸກອັນ ແລະບໍ່ມີພາບເຄື່ອນໄຫວ ເພື່ອໃຫ້ອ່ານສິ່ງທີ່ເກີດຂຶ້ນໄດ້."
 
 msgid "both "
 msgstr "ທັງສອງ "
@@ -9425,7 +9300,7 @@ msgid ""
 "Both appear in the Start menu once an image file is selected in Files, and "
 "both\n"
 "ask which drive to write to before they touch anything."
-msgstr ""
+msgstr "ທັງສອງຈະປາກົດໃນເມນູ Start ເມື່ອເລືອກໄຟລ໌ພາບໃນ Files ແລະທັງຄູ່ຖາມວ່າຈະຂຽນໃສ່ດິສກ໌ໃດກ່ອນລົງມື."
 
 msgid "Both images ship "
 msgstr "ຮູບພາບທັງ "
@@ -9436,7 +9311,7 @@ msgid ""
 "which is why they agree with the machine: what is in the feed is on the "
 "sites, and\n"
 "what is not in the feed is not."
-msgstr ""
+msgstr "ທັງສອງເວັບໄຊຖືກສ້າງຈາກຄັງທີ່ເຜີຍແຜ່ ບໍ່ໄດ້ຂຽນດ້ວຍມື ສະນັ້ນຂໍ້ມູນຈຶ່ງກົງກັບເຄື່ອງ: ສິ່ງທີ່ຢູ່ໃນ feed ກໍຢູ່ໃນເວັບໄຊ ແລະສິ່ງທີ່ບໍ່ຢູ່ໃນ feed ກໍບໍ່ປາກົດ."
 
 msgid "Both XFS volumes automatically expand to share the card."
 msgstr "ໂລກ XFS ທັງສອງຂະຫຍາຍອັດຕະໂນມັດເພື່ອແບ່ງປັນກາດ."
@@ -9497,7 +9372,7 @@ msgid "Build device images"
 msgstr "ສ້າງຮູບພາບອຸປະກອນ"
 
 msgid "Build the catalogue now"
-msgstr ""
+msgstr "ສ້າງລາຍການດຽວນີ້"
 
 msgid "Build-signed APKs and their public key"
 msgstr "ສ້າງ APK ທີ່ລົງລາຍເຊັນ ແລະ ກະແຈສາທາລະນະຂອງພວກມັນ"
@@ -9515,7 +9390,7 @@ msgid "Built from"
 msgstr "ຖືກສ້າງຈາກ"
 
 msgid "By default a Flatpak is installed "
-msgstr ""
+msgstr "ໂດຍຄ່າເລີ່ມຕົ້ນ Flatpak ຈະຖືກຕິດຕັ້ງ "
 
 msgid "byte"
 msgstr "ໄບຕ໌"
@@ -9526,22 +9401,20 @@ msgstr "ບໍ່ໄດ້ອ້າງວ່າສາມາດສ້າງຄື
 msgid "Byte-identical whole-ISO rebuild"
 msgstr "ການສ"
 
-#, fuzzy
 msgid "Calculator"
-msgstr "ເຄື່ອງຄິດໄລ່ (GNOME)"
+msgstr "ເຄື່ອງຄິດເລກ"
 
-#, fuzzy
 msgid "Calendar"
-msgstr "ມາດຕະຖານ"
+msgstr "ປະຕິທິນ"
 
 msgid "Camera"
-msgstr ""
+msgstr "ກ້ອງຖ່າຍຮູບ"
 
 msgid "Can I install software the Store does not list?"
-msgstr ""
+msgstr "ຂ້ອຍສາມາດຕິດຕັ້ງຊອບແວທີ່ Store ບໍ່ລະບຸໄດ້ບໍ?"
 
 msgid "Can I see the boot menu again?"
-msgstr ""
+msgstr "ຂ້ອຍຈະເຫັນເມນູບູດອີກຄັ້ງໄດ້ບໍ?"
 
 msgid "Can I use my own panel configuration?"
 msgstr "ຂ້ອຍສາມາດໃຊ້ການຕັ້ງຄ່າແພລນຂອງຂ້ອຍເອງໄດ້ບໍ?"
@@ -9553,14 +9426,13 @@ msgid "cannot be upgraded with "
 msgstr "ບໍ່ສາມາດອັບເກດໄດ້ດ້ວຍ "
 
 msgid "Capture folder, format and recording settings."
-msgstr ""
+msgstr "ໂຟລເດີພາບຈັບ, ຮູບແບບ ແລະຄ່າບັນທຶກ."
 
-#, fuzzy
 msgid "Capturing the screen"
-msgstr "ການລັອກໜ້າຈໍ"
+msgstr "ຈັບພາບໜ້າຈໍ"
 
 msgid "Catalogue"
-msgstr ""
+msgstr "ລາຍການ"
 
 msgid "CC BY-SA 3.0"
 msgstr "CC BY-SA 3.0"
@@ -9572,20 +9444,16 @@ msgid "Celluloid"
 msgstr "Celluloid"
 
 msgid "Certificate Viewer"
-msgstr ""
+msgstr "ຕົວເບິ່ງໃບຮັບຮອງ"
 
-#, fuzzy
 msgid "Change Password"
-msgstr " ລະຫັດຜ່ານ:"
+msgstr "ປ່ຽນລະຫັດຜ່ານ"
 
 msgid "Change repositories or roll back on the command line"
 msgstr "ປ່ຽນກັກສະນຖານ ຫຼື ກັບໄປຄຳສັ່ງບັນທັດ"
 
-#, fuzzy
 msgid "Change the display language, region and keyboard layout here."
-msgstr ""
-" ເພື່ອປ່ຽນພາສາສະແດງ,\n"
-"ຮູບແບບຕາມພາກພື້ນ"
+msgstr "ປ່ຽນພາສາສະແດງ, ພາກພື້ນ ແລະຮູບແບບແປ້ນພິມໄດ້ທີ່ນີ້."
 
 msgid "Change the search control and file options in "
 msgstr "ປ່ຽນ​ການ​ຄວບ​ຄຸມ​ການ​ຄົ້ນຫາ ແລະ ຕົວເລືອກ​ຂອງ​ໄຟລ໌​ໃນ "
@@ -9596,7 +9464,7 @@ msgstr "ການປ່ຽນແປງຖືກຂຽນໄປຍັງ "
 msgid ""
 "Changing power, network, time, users, printing, Bluetooth or the NVIDIA "
 "driver"
-msgstr ""
+msgstr "ປ່ຽນພະລັງງານ, ເຄືອຂ່າຍ, ເວລາ, ຜູ້ໃຊ້, ການພິມ, Bluetooth ຫຼືໄດຣເວີ NVIDIA"
 
 msgid "Changing the choice"
 msgstr "ການປ່ຽນທາງເລືອກ"
@@ -9604,9 +9472,8 @@ msgstr "ການປ່ຽນທາງເລືອກ"
 msgid "Changing the theme"
 msgstr "ການປ່ຽນຫົວຂໍ້"
 
-#, fuzzy
 msgid "Characters"
-msgstr "ຕົວອັກສອນ (GNOME)"
+msgstr "ຕົວອັກສອນ"
 
 msgid "Check again"
 msgstr "ກວດອີກຄັ້ງ"
@@ -9614,10 +9481,10 @@ msgstr "ກວດອີກຄັ້ງ"
 msgid ""
 "Check drive health, format a stick, open an encrypted drive and write a disk "
 "image from the UFLinux desktop."
-msgstr ""
+msgstr "ກວດສຸຂະພາບດິສກ໌, ຟໍແມັດ USB, ເປີດດິສກ໌ເຂົ້າລະຫັດ ແລະຂຽນພາບດິສກ໌ຈາກເດັສທັອບ UFLinux."
 
 msgid "Check for updates"
-msgstr ""
+msgstr "ກວດຫາອັບເດດ"
 
 msgid "Check GTK and compositor window buttons against the "
 msgstr "ກວດປຸ່ມປ່ອງຢ້ຽມ GTK ແລະ compositor ກັບ "
@@ -9682,7 +9549,7 @@ msgid ""
 msgstr "ເລືອກ​ຕົວຄວບຄຸມ​ຂອງ​ແຖບ​ພາລະ​ບົດບາດ​ທີ່​ຈະ​ສະແດງ ແລະ ວິທີການ​ຈັດການ​ພື້ນ​ທີ່​ເຮັດວຽກ​ເສມືນ."
 
 msgid "Choose your account and enter your password to sign in."
-msgstr ""
+msgstr "ເລືອກບັນຊີ ແລະປ້ອນລະຫັດຜ່ານເພື່ອເຂົ້າລະບົບ."
 
 msgid ""
 "Choose your language and keyboard, then install UFlinux or try the desktop."
@@ -9691,9 +9558,8 @@ msgstr "ເລືອກພາສາ ແລະ ກະດານພິມຂອງ�
 msgid "Choose your time zone using the map or search for a nearby city."
 msgstr "ເລືອກເຂດເວລາຂອງທ່ານໂດຍໃຊ້ແຜນທີ່ ຫຼື ຄົ້ນຫາເມືອງທີ່ຢູ່ໃກ້ໆ."
 
-#, fuzzy
 msgid "Choosing where an app comes from"
-msgstr "ບ່ອນທີ່ແຕ່ລະຊັບສິນມາ"
+msgstr "ການເລືອກແຫຼ່ງທີ່ມາຂອງແອັບ"
 
 msgid "CI and publishing"
 msgstr "CI ແລະ ການເຜີຍແຜ່"
@@ -9709,7 +9575,7 @@ msgid "Clamp"
 msgstr "ຄລຳຝັງ"
 
 msgid "Clean up network shares left behind by a dead connection."
-msgstr ""
+msgstr "ລ້າງການແບ່ງປັນເຄືອຂ່າຍທີ່ຄ້າງຈາກການເຊື່ອມຕໍ່ທີ່ຂາດ."
 
 msgid "clear them all at once,"
 msgstr "ທຳຄວາມສະອາດທັງໝົດພ້ອມກັນ,"
@@ -9786,9 +9652,8 @@ msgstr "ສີ"
 msgid "Command"
 msgstr "ຄຳ​ສັ່ງ"
 
-#, fuzzy
 msgid "Command line reference"
-msgstr "ເຄື່ອງຕິດຕັ້ງແບບແຖບຄຳສັ່ງ"
+msgstr "ອ້າງອີງຄຳສັ່ງບັນທັດ"
 
 msgid "Command-line installer"
 msgstr "ເຄື່ອງຕິດຕັ້ງແບບແຖບຄຳສັ່ງ"
@@ -9889,7 +9754,7 @@ msgid "Connect to Wi-Fi or Bluetooth"
 msgstr "ເຊື່ອມຕໍ່ກັບ Wi-Fi ຫຼື Bluetooth"
 
 msgid "Connected, but nothing loads."
-msgstr ""
+msgstr "ເຊື່ອມຕໍ່ແລ້ວ ແຕ່ບໍ່ມີຫຍັງໂຫຼດ."
 
 msgid "ConnMan"
 msgstr "ConnMan"
@@ -9944,7 +9809,7 @@ msgid "ConnMan's SNTP client only"
 msgstr "ພຽງແຕ່ໄຄລິເອນ SNTP ຂອງ ConnMan"
 
 msgid "Console only"
-msgstr ""
+msgstr "ຄອນໂຊນເທົ່ານັ້ນ"
 
 msgid "Contents"
 msgstr "ເນື້ອຫາ"
@@ -9964,9 +9829,8 @@ msgstr "ກຳລັງປະກອບສ່ວນ"
 msgid "Control a running MPRIS-compatible player"
 msgstr "ຄວບຄຸມເຄ"
 
-#, fuzzy
 msgid "Controlling the desktop"
-msgstr "ການຄວບຄຸມໂປຣເຊສທີ່ຢູ່"
+msgstr "ຄວບຄຸມເດັສທັອບ"
 
 msgid "Controlling the resident process"
 msgstr "ການຄວບຄຸມໂປຣເຊສທີ່ຢູ່"
@@ -9980,7 +9844,7 @@ msgstr ""
 "ເປີດເຄື່ອງຊີ້ບອກຄວາມຄືບໜ້າໃນສ່ວນຫົວ ເພື່ອຢຸດຊົ່ວຄາວ, ສືບຕໍ່, ຫຼື ຍົກເລີກ."
 
 msgid "Copy symbols and emoji"
-msgstr ""
+msgstr "ຄັດລອກສັນຍາລັກ ແລະອີໂມຈິ"
 
 msgid "Covers the ISOs"
 msgstr "ກວມເອົາ ISOs"
@@ -9991,15 +9855,14 @@ msgstr "ຊັ້ນ CPU"
 msgid "CPU vulnerability workarounds"
 msgstr "ວິທີແກ້ໄຂຈຸດອ່ອນຂອງ CPU"
 
-#, fuzzy
 msgid "CPU vulnerability workarounds are off by default."
-msgstr "ວິທີແກ້ໄຂຈຸດອ່ອນຂອງ CPU"
+msgstr "ວິທີແກ້ຊ່ອງໂຫວ່ CPU ຖືກປິດໂດຍຄ່າເລີ່ມຕົ້ນ."
 
 msgid "Create Desktop Shortcut"
 msgstr "ສ້າງທາງຫຍໍ້ເດີສະເຕັບ"
 
 msgid "Create Disk Image"
-msgstr ""
+msgstr "ສ້າງພາບດິສກ໌"
 
 msgid "Create your account"
 msgstr "ສ້າງບັນຊີຂອງທ່ານ"
@@ -10111,10 +9974,10 @@ msgstr ""
 msgid ""
 "Debug\n"
 "mode"
-msgstr ""
+msgstr "ໂໝດ\nດີບັກ"
 
 msgid "Debug mode"
-msgstr ""
+msgstr "ໂໝດດີບັກ"
 
 msgid "Decides"
 msgstr "ຕັດສິນໃຈ"
@@ -10137,7 +10000,7 @@ msgstr ""
 "ການເຊື່ອມຕໍ່ປຸ່ມຄ່າເລີ່ມຕົ້ນໃນ UFLinux ໜ້າຈໍເຮັດວຽກ, ແລະ ວິທີທີ່ປຸ່ມສຽງ ແລະ ຄວາມສະຫວ່າງຖືກເຊື່ອມຕໍ່."
 
 msgid "Delete home folder"
-msgstr ""
+msgstr "ລຶບໂຟລເດີຫຼັກ"
 
 msgid ""
 "Deleting the cache directory costs one round of downloads and loses nothing "
@@ -10212,9 +10075,8 @@ msgstr "ຄັງກວດສອບຂອງອຸປະກອນ"
 msgid "Device disk images ("
 msgstr "ຮູບພາບດິສກ໌ຂອງອຸປະກອນ ("
 
-#, fuzzy
 msgid "Device firmware versions are listed by "
-msgstr "ຮູບພາບອຸປະກອນບໍ່ໄດ້ຖືກລະບຸໄວ້ໃນ "
+msgstr "ລຸ້ນເຟີມແວອຸປະກອນຖືກລະບຸໂດຍ "
 
 msgid "device image"
 msgstr "ຮູບພາບອຸປະກອນ"
@@ -10302,23 +10164,20 @@ msgstr "ການຄົ້ນພົບສະແດງໂປຣແກຣມທີ
 msgid "Disk"
 msgstr "ດິສກ໌"
 
-#, fuzzy
 msgid "Disk Image Mounter"
-msgstr "ການຈັດວາງແຜ່ນ"
+msgstr "ຕົວເຊື່ອມພາບດິສກ໌"
 
 msgid "Disk Image Writer"
-msgstr ""
+msgstr "ຕົວຂຽນພາບດິສກ໌"
 
 msgid "Disk layout"
 msgstr "ການຈັດວາງແຜ່ນ"
 
-#, fuzzy
 msgid "Disks"
 msgstr "ດິສກ໌"
 
-#, fuzzy
 msgid "Disks and storage"
-msgstr "ຂັບເຄື່ອນ ແລະ ການແບ່ງປັນເຄືອຂ"
+msgstr "ດິສກ໌ ແລະພື້ນທີ່ເກັບຂໍ້ມູນ"
 
 msgid "dismiss one notification with its close button,"
 msgstr "ເອົາການແຈ້ງເຕືອນອອກອັນໜຶ່ງດ້ວຍປຸ່ມປິດຂອງມັນ,"
@@ -10330,7 +10189,7 @@ msgid "Display language"
 msgstr "ພາສາສຳລັບການສະແດງ"
 
 msgid "Display language and regional formats."
-msgstr ""
+msgstr "ພາສາທີ່ສະແດງ ແລະຮູບແບບພາກພື້ນ."
 
 msgid "Display manager"
 msgstr "ຕົວຈັດການຈໍສະແດງຜົນ"
@@ -10361,7 +10220,7 @@ msgstr ""
 "ສູນເສຍ. ການປິດໃຊ້ການສະແດງຂັ້ນສຸດທ້າຍຈະຖືກປະຕິເສດ."
 
 msgid "Display settings with the scale slider"
-msgstr ""
+msgstr "ການຕັ້ງຄ່າຈໍພ້ອມແຖບປັບຂະໜາດ"
 
 msgid "Displays"
 msgstr "ຈໍ​ສະ​ແດງ​ຜົນ"
@@ -10396,9 +10255,8 @@ msgstr ""
 msgid "Document Scanner"
 msgstr "ຕົວສະແກນເອກະສານ"
 
-#, fuzzy
 msgid "Document Viewer"
-msgstr "ຕົວສະແກນເອກະສານ"
+msgstr "ຕົວເບິ່ງເອກະສານ"
 
 msgid "Documentation"
 msgstr "ເອກະສານ"
@@ -10409,12 +10267,11 @@ msgstr "DOCUMENTATION"
 msgid "Documentation contributions"
 msgstr "ການປະກອບສ່ວນເອກະສານ"
 
-#, fuzzy
 msgid "Documents"
-msgstr "ເອກະສານ"
+msgstr "Documents"
 
 msgid "does"
-msgstr ""
+msgstr "ຈະ"
 
 msgid "Does UFLinux use systemd?"
 msgstr "UFLinux ໃຊ້ systemd ຫຼືບໍ່?"
@@ -10466,16 +10323,16 @@ msgid "Dynamic"
 msgstr "ແບບໄດນາມິກ"
 
 msgid "e"
-msgstr ""
+msgstr "e"
 
 msgid "Each card carries at most one badge, saying "
-msgstr ""
+msgstr "ບັດແຕ່ລະໃບມີປ້າຍໄດ້ສູງສຸດໜຶ່ງອັນ ລະບຸວ່າ "
 
 msgid ""
 "Each entry boots the same kernel with a different set of arguments, so "
 "nothing is\n"
 "installed or configured by choosing one:"
-msgstr ""
+msgstr "ແຕ່ລະລາຍການບູດ kernel ດຽວກັນດ້ວຍ argument ຕ່າງກັນ ດັ່ງນັ້ນການເລືອກມັນບໍ່ໄດ້ຕິດຕັ້ງ ຫຼືຕັ້ງຄ່າຫຍັງເລີຍ:"
 
 msgid ""
 "Each panel has a gear that opens its full Settings page. Short lists fit "
@@ -10505,7 +10362,7 @@ msgid "EC NIST P-384 key and SHA-384"
 msgstr "ກະແຈ EC NIST P-384 ແລະ SHA-384"
 
 msgid "Edit Profile"
-msgstr ""
+msgstr "ແກ້ໄຂໂປຣໄຟລ໌"
 
 msgid "Editing this site"
 msgstr "ການແກ້ໄຂເວັບໄຊນີ້"
@@ -10546,11 +10403,10 @@ msgstr ""
 "ເຂົ້າເຖິງຫຍັງໄດ້, ແລະການປິດການພິມຄືນຈະປິດພອດ ແລະ ຢຸດໂດເມນ."
 
 msgid "Encrypted drives"
-msgstr ""
+msgstr "ດິສກ໌ເຂົ້າລະຫັດ"
 
-#, fuzzy
 msgid "Encryption"
-msgstr "ການກະທຳ"
+msgstr "ການເຂົ້າລະຫັດ"
 
 msgid "End the process explicitly"
 msgstr "ຢຸດຂະບວນການຢ່າງຊັດເຈນ"
@@ -10575,7 +10431,7 @@ msgid "Enterprise Wi-Fi"
 msgstr "ອົງກອນ Wi-Fi"
 
 msgid "Entry"
-msgstr ""
+msgstr "ລາຍການ"
 
 msgid "Esc"
 msgstr "Esc"
@@ -10589,7 +10445,7 @@ msgstr "ESP"
 msgid ""
 "Every application that comes with UFLinux, what each one is for, and how to "
 "add or remove programs."
-msgstr ""
+msgstr "ແອັບທຸກລາຍການທີ່ມາກັບ UFLinux, ແຕ່ລະແອັບໃຊ້ເຮັດຫຍັງ ແລະວິທີເພີ່ມ ຫຼືລຶບໂປຣແກຣມ."
 
 msgid "Every firmware class boots "
 msgstr "ແຕ່ລະປະເພດເຟີມແວຈະບູດ "
@@ -10633,7 +10489,7 @@ msgid ""
 "Every one of these is a polkit action owned by the program that offers it, "
 "so a\n"
 "script cannot quietly do any of them without the same check."
-msgstr ""
+msgstr "ທຸກການກະທຳເຫຼົ່ານີ້ແມ່ນ polkit action ທີ່ໂປຣແກຣມທີ່ສະເໜີມັນເປັນເຈົ້າຂອງ ສະນັ້ນສະຄຣິບຈະເຮັດມັນແບບງຽບໆໂດຍບໍ່ຜ່ານການກວດດຽວກັນບໍ່ໄດ້."
 
 msgid ""
 "Every size scales with installed RAM and is clamped, so a 1 GiB board and a "
@@ -10647,17 +10503,16 @@ msgid "Every target runs the Settings workspace unit tests ("
 msgstr "ເປົ້າໝາຍແຕ່ລະອັນດຳເນີນການທົດສອບຫົວໜ່ວຍພື້ນທີ່ເຮັດວຽກ Settings ("
 
 msgid "Every UFLinux system names its repository in a single line:"
-msgstr ""
+msgstr "ທຸກລະບົບ UFLinux ລະບຸຄັງຂອງຕົນໃນແຖວດຽວ:"
 
-#, fuzzy
 msgid "Everyday applications"
-msgstr " ແອັບ"
+msgstr "ແອັບພລິເຄຊັນປະຈຳວັນ"
 
 msgid ""
 "Everything a user changes is in the home folder, and removing the file "
 "resets that\n"
 "one thing to its default."
-msgstr ""
+msgstr "ທຸກສິ່ງທີ່ຜູ້ໃຊ້ປ່ຽນຢູ່ໃນໂຟລເດີຫຼັກ ແລະການລຶບໄຟລ໌ຈະຕັ້ງຄ່າສິ່ງນັ້ນກັບຄືນເປັນຄ່າເລີ່ມຕົ້ນ."
 
 msgid "Everything reachable by mouse is reachable by keyboard, and the\n"
 msgstr "ທຸກຢ່າງທີ່ເຂົ້າເຖິງດ້ວຍເມົາສ໌ ເຂົ້າເຖິງໄດ້ດ້ວຍແປ້ນພິມເຊັ່ນກັນ, ແລະ\n"
@@ -10666,7 +10521,7 @@ msgid "Everything that has a bootloader of its own uses "
 msgstr "ທຸກຢ່າງທີ່ມີ bootloader ຂອງຕົນເອງໃຊ້ "
 
 msgid "Everything the session knows about itself, as text."
-msgstr ""
+msgstr "ຂໍ້ມູນທັງໝົດທີ່ session ຮູ້ກ່ຽວກັບຕົນເອງ ເປັນຂໍ້ຄວາມ."
 
 msgid "exact upstream bytes in the artwork lock"
 msgstr "ບານຂໍ້ມູນ upstream ທີ່ຊັດເຈນໃນ artwork lock"
@@ -10675,7 +10530,7 @@ msgid "except"
 msgstr "ຍົກເວັ້ນ"
 
 msgid "Expected: FlatPark publishes less metadata than Flathub. See "
-msgstr ""
+msgstr "ຕາມຄາດໝາຍ: FlatPark ເຜີຍແຜ່ metadata ນ້ອຍກວ່າ Flathub. ເບິ່ງ "
 
 msgid "experimental"
 msgstr "ທົດລອງ"
@@ -10701,9 +10556,8 @@ msgstr "ສຳຫຼວດ UFLinux ຊອບແວ"
 msgid "Explore UFLinux Web Browser"
 msgstr "ສຳຫຼວດ UFLinux ເບຣາວເຊີເວັບ"
 
-#, fuzzy
 msgid "Extra files in "
-msgstr "ລາຍລະອຽດໃນ "
+msgstr "ໄຟລ໌ເສີມໃນ "
 
 msgid "F2"
 msgstr "F2"
@@ -10731,7 +10585,6 @@ msgstr "ລາຍການທີ່ມັກແມ່ນຄົງທີ່. ບ�
 msgid "fetched and unpacked"
 msgstr "ເອົາມາ ແລະ ຖອດແພັກ"
 
-#, fuzzy
 msgid "File"
 msgstr "ໄຟລ໌"
 
@@ -10751,16 +10604,16 @@ msgid "Files (UFLinux Files)"
 msgstr "ໄຟລ໌ (UFLinux ໄຟລ໌)"
 
 msgid "Files can read the format but has not mounted it yet. Click "
-msgstr ""
+msgstr "Files ອ່ານຮູບແບບນີ້ໄດ້ ແຕ່ຍັງບໍ່ໄດ້ເຊື່ອມຕໍ່. ຄລິກ "
 
 msgid "Files the packager did not want to overwrite"
-msgstr ""
+msgstr "ໄຟລ໌ທີ່ຕົວຈັດແພັກເກດບໍ່ຕ້ອງການຂຽນທັບ"
 
 msgid "Files, Store and reports"
-msgstr ""
+msgstr "Files, Store ແລະລາຍງານ"
 
 msgid "Files' administrator mode"
-msgstr ""
+msgstr "ໂໝດຜູ້ດູແລຂອງ Files"
 
 msgid "Filesystem"
 msgstr "ລະບົບໄຟລ໌"
@@ -10768,12 +10621,9 @@ msgstr "ລະບົບໄຟລ໌"
 msgid "Filesystem under "
 msgstr "ລະບົບໄຟລ໌ພາຍໃຕ້ "
 
-#, fuzzy
 msgid ""
 "Filter by repository, Alpine branch, architecture or maintainer, and tick "
-msgstr ""
-" ຕັ້ງຊື່\n"
-"ຄລາວເຊີ, ເປົ້າໝາຍທີ່ແຕ່ລະສະ "
+msgstr "ກັ່ນຕອງຕາມຄັງ, ສາຂາ Alpine, ສະຖາປັດຕະຍະກຳ ຫຼືຜູ້ດູແລ ແລະໝາຍເລືອກ "
 
 msgid "Final signed APKs and "
 msgstr "APK ທີ່ໄດ້ລົງນາມແລ້ວສຸດທ້າຍ ແລະ "
@@ -10790,12 +10640,11 @@ msgstr "ຊອກຫາຕົວຄວບຄຸມເບຣວເຊີ"
 msgid "FIND YOUR WAY"
 msgstr "ຫາທາງຂອງທ່ານ"
 
-#, fuzzy
 msgid "Find, install and update applications"
-msgstr "ແອັບພລິເຄຊັນທີ່ຕິດຕັ້ງແລ້ວ"
+msgstr "ຄົ້ນຫາ ຕິດຕັ້ງ ແລະອັບເດດແອັບພລິເຄຊັນ"
 
 msgid "Fingerprint"
-msgstr ""
+msgstr "ລາຍນິ້ວມື"
 
 msgid "Finish setup"
 msgstr "ສຳເລັດການຕັ້ງ"
@@ -10830,29 +10679,26 @@ msgstr "ແ"
 msgid "Flathub"
 msgstr "Flathub"
 
-#, fuzzy
 msgid "Flatpak"
-msgstr "FlatPark"
+msgstr "Flatpak"
 
 msgid "Flatpak applications installed for all users"
-msgstr ""
+msgstr "ແອັບ Flatpak ທີ່ຕິດຕັ້ງໃຫ້ຜູ້ໃຊ້ທຸກຄົນ"
 
 msgid "Flatpak applications installed for you alone"
-msgstr ""
+msgstr "ແອັບ Flatpak ທີ່ຕິດຕັ້ງໃຫ້ທ່ານຄົນດຽວ"
 
 msgid ""
 "Flatpak applications share their runtimes, so Store updates all of them in "
 "one\n"
 "transaction — the same "
-msgstr ""
+msgstr "ແອັບ Flatpak ໃຊ້ runtime ຮ່ວມກັນ ດັ່ງນັ້ນ Store ອັບເດດທັງໝົດໃນການດຳເນີນການດຽວ — ໃຊ້ປຸ່ມດຽວກັນກັບ "
 
-#, fuzzy
 msgid "Flatpak apps"
-msgstr ", ສຳ ລັບ​ແອັບພລິເຄຊັນ Flatpak."
+msgstr "Flatpak"
 
-#, fuzzy
 msgid "Flatpak installs"
-msgstr "ເຄື່ອງຕິດຕັ້ງແບບກຣາຟິກ"
+msgstr "ການຕິດຕັ້ງ Flatpak"
 
 msgid "FlatPark"
 msgstr "FlatPark"
@@ -10875,13 +10721,11 @@ msgstr "ການບິນອອກ PSS"
 msgid "Folder actions"
 msgstr "ການກະທຳໂຟເລດ"
 
-#, fuzzy
 msgid "Folders, archives, drives and network shares"
-msgstr "ຂັບເຄື່ອນ ແລະ ການແບ່ງປັນເຄືອຂ"
+msgstr "ໂຟລເດີ ແຟ້ມບີບອັດ ໄດຣຟ໌ ແລະ ການແບ່ງປັນເຄືອຂ່າຍ"
 
-#, fuzzy
 msgid "Fonts"
-msgstr "ແບບອັກສອນ (GNOME)"
+msgstr "ຟອນຕ໌"
 
 msgid "Footer links"
 msgstr "ລິ້ງທີ່ຕີນໜ້າ"
@@ -10908,23 +10752,21 @@ msgstr ""
 "ຮັກສາຮູບຖ່າຍເກົ່າໄວ້ນອກລະບົບເພື່ອຟື້ນຟູ."
 
 msgid "for all users of this computer"
-msgstr ""
+msgstr "ສຳລັບຜູ້ໃຊ້ທຸກຄົນໃນເຄື່ອງນີ້"
 
 msgid ""
 "For an encrypted volume that used to open, check the keyboard layout: the\n"
 "passphrase is typed exactly as it looks."
-msgstr ""
+msgstr "ສຳລັບວໍລຸມເຂົ້າລະຫັດທີ່ເຄີຍເປີດໄດ້ ໃຫ້ກວດຮູບແບບແປ້ນພິມ: ວະລີຜ່ານຕ້ອງປ້ອນໃຫ້ກົງຕາມທີ່ເຫັນ."
 
-#, fuzzy
 msgid "For anything further, "
-msgstr "ບໍ່ມີໄດຣເວີທີ່ສອດຄ່"
+msgstr "ຫາກຕ້ອງການກວດສອບຕໍ່ ໃຫ້ໃຊ້ "
 
 msgid "For contributors"
 msgstr "ສຳລັບຜູ້ມີສ່ວນຮ່ວມ"
 
-#, fuzzy
 msgid "For packages, see "
-msgstr " ຊຸດຍ່ອຍ "
+msgstr "ສຳລັບແພັກເກດ ເບິ່ງ "
 
 msgid ""
 "For the details of how the page is wired — the command-line tools it calls, "
@@ -10934,21 +10776,17 @@ msgstr ""
 "ສຳລັບລາຍລະອຽດວ່າໜ້ານີ້ເຊື່ອມກັນແນວໃດ — ເຄື່ອງມືຄຳສັ່ງໃດທີ່ມັນເອີ້ນ, ການກະທຳ polkit ຂອງ\n"
 "ແຕ່ລະການດຳເນີນການ ແລະ ມຸມມອງສະແກນທີ່ມັນຈັດໄວ້ — ເບິ່ງ\n"
 
-#, fuzzy
 msgid "Force a second window."
-msgstr ""
-"\n"
-"ຟື້ນຟູໜ້າຕ່າງທີ່ແຕກ."
+msgstr "ບັງຄັບເປີດໜ້າຕ່າງທີສອງ."
 
 msgid "Forget"
 msgstr "ລືມ"
 
 msgid "Format Disk"
-msgstr ""
+msgstr "ຟໍແມັດດິສກ໌"
 
-#, fuzzy
 msgid "Format Partition"
-msgstr "ພາກສ່ວນ"
+msgstr "ຟໍແມັດພາທິຊັນ"
 
 msgid ""
 "Format, folder, clipboard, flash, cursor capture, delay, recording target, "
@@ -10960,7 +10798,7 @@ msgstr ""
 "ແຫຼ່ງສຽງ ແລະ ອັດຕາເຟຣມ ລ້ວນແຕ່ຖືກຕັ້ງຄ່າໃນ\n"
 
 msgid "Formatting a drive or changing partitions"
-msgstr ""
+msgstr "ຟໍແມັດດິສກ໌ ຫຼືປ່ຽນພາທິຊັນ"
 
 msgid ""
 "Formatting a drive, or anything that changes a partition table, asks for "
@@ -10968,7 +10806,7 @@ msgid ""
 "password first. The same rules protect the system partition, so a mistake "
 "in\n"
 "Files cannot make the machine unbootable."
-msgstr ""
+msgstr "ການຟໍແມັດດິສກ໌ ຫຼືການປ່ຽນຕາຕະລາງພາທິຊັນ ຈະຖາມລະຫັດຜ່ານກ່ອນ. ກົດດຽວກັນນີ້ປົກປ້ອງພາທິຊັນລະບົບ ສະນັ້ນຄວາມຜິດພາດໃນ Files ຈະບໍ່ເຮັດໃຫ້ເຄື່ອງບູດບໍ່ຂຶ້ນ."
 
 msgid "Formula"
 msgstr "ສູດ"
@@ -10986,7 +10824,7 @@ msgid "Frequently asked questions"
 msgstr "ຄຳຖາມທີ່ຖາມເລື້ອຍໆ"
 
 msgid "From a script, the store answers to "
-msgstr ""
+msgstr "ຈາກສະຄຣິບ ຮ້ານຕອບສະໜອງຕໍ່ "
 
 msgid "From a terminal, "
 msgstr "ຈາກເທີມິນານ, "
@@ -10994,9 +10832,8 @@ msgstr "ຈາກເທີມິນານ, "
 msgid "From a terminal, without the GUI:"
 msgstr "ຈາກເທີມິນານ, ໂດຍບໍ່ມີ GUI:"
 
-#, fuzzy
 msgid "From the project"
-msgstr " ແລະ ຂອງໂຄງການ\n"
+msgstr "ຈາກໂຄງການ"
 
 msgid "From your first boot to your own build."
 msgstr "ຈາກການບູດຄັ້ງທຳອ"
@@ -11019,15 +10856,13 @@ msgstr ""
 "ppc64le ໃຊ້ XFS. riscv64 ໃຊ້ XFS ແລະ ກວດສອບເມນູ GRUB UEFI."
 
 msgid "G"
-msgstr ""
+msgstr "G"
 
-#, fuzzy
 msgid "Games"
-msgstr " ຊ "
+msgstr "ເກມ"
 
-#, fuzzy
 msgid "Gaming"
-msgstr "ການຕັ້ງຊື່"
+msgstr "Gaming"
 
 msgid "Generic ISO"
 msgstr "ISO ແບບທົ່ວໄປ"
@@ -11050,21 +10885,17 @@ msgstr ""
 msgid "Get the ISO for your machine and its "
 msgstr "ໄດ້ຮັບ ISO ສຳລັບເຄື່ອງຂອງທ່ານ ແລະ ຂອງມັນ "
 
-#, fuzzy
 msgid "Getting help"
-msgstr "ຕົວ​ເລືອກ​ລຸ້ນ​ກ່ອນ"
+msgstr "ຂໍຮັບຄວາມຊ່ວຍເຫຼືອ"
 
-#, fuzzy
 msgid "Getting into the repository"
-msgstr " ບັນທຶກທີ່ຊີ້ໄປທີ່ຖານຂໍ້ມູນ\n"
+msgstr "ການເຂົ້າຄັງ"
 
-#, fuzzy
 msgid "Getting more applications"
-msgstr "ການຕັ້ງຄ່າ → ແອັບພລິເຄຊັນມາດຕະຖານ"
+msgstr "ການຮັບແອັບພລິເຄຊັນເພີ່ມ"
 
-#, fuzzy
 msgid "Getting software"
-msgstr "ເລືອກໂປຣແກຣມ"
+msgstr "ການຮັບຊອບແວ"
 
 msgid ""
 "GitHub schedules eleven independent package jobs for x86_64 and ten for each "
@@ -11118,7 +10949,7 @@ msgid "gpu-screen-recorder"
 msgstr "gpu-screen-recorder"
 
 msgid "gpu-unlock"
-msgstr ""
+msgstr "gpu-unlock"
 
 msgid "Graphical installer"
 msgstr "ເຄື່ອງຕິດຕັ້ງແບບກຣາຟິກ"
@@ -11158,25 +10989,18 @@ msgstr "GTK3 ແລະ GTK4"
 msgid "GTK3 and GTK4 read XDG "
 msgstr "GTK3 ແລະ GTK4 ອ່ານ XDG "
 
-#, fuzzy
 msgid ""
 "GTK3, GTK4 and Mako select the architecture's default icon theme.\n"
 "The desktop shell takes its application icons from the configured GTK icon "
 "theme."
-msgstr ""
-"GTK3, GTK4, ReGreet ແລະ Mako ເລືອກທິມອີໂຄນຄ່າເລີ່ມຕົ້ນຂອງສະຖາປັດຕະຍະກຳ.\n"
-"ເຊລເດັສຄອບເທິນເອົາອີໂຄນແອັບພລິເຄຊັນຂອງຕົນຈາກທິມອີໂຄນ GTK ທີ່ຕັ້ງຄ່າໄວ້."
+msgstr "GTK3, GTK4 ແລະ Mako ເລືອກຊຸດໄອຄອນເລີ່ມຕົ້ນຂອງສະຖາປັດຕະຍະກຳ.\nເຊວເດັສທັອບດຶງໄອຄອນແອັບພລິເຄຊັນຈາກຊຸດໄອຄອນ GTK ທີ່ກຳນົດໄວ້."
 
-#, fuzzy
 msgid ""
 "GTK3, GTK4 and Mako select the packaged theme for the architecture.\n"
 "Adwaita supplies fallback icons, and personal preferences override defaults. "
 "The pointer uses the\n"
 "Adwaita dark scheme of the "
-msgstr ""
-"GTK3, GTK4, ReGreet ແລະ Mako ເລືອກທິມສີທີ່ບັນຈຸໄວ້ສຳລັບສະຖາປັດຕະຍະກຳ.\n"
-"Adwaita ສະໜອງພາບອີໂຄນສຳຮອງ, ແລະຄວາມມັກສ່ວນຕົວຈະຍົກເລີກຄ່າທຳມະດາ. ຕົວຊີ້ໃຊ້\n"
-"ຮູບແບບສີມືດ Adwaita ຂອງ "
+msgstr "GTK3, GTK4 ແລະ Mako ເລືອກຊຸດຮູບແບບທີ່ຈັດເປັນແພັກເກດສຳລັບສະຖາປັດຕະຍະກຳ. Adwaita ຈັດຫາໄອຄອນສຳຮອງ ແລະຄວາມມັກສ່ວນຕົວຈະມີສິດເໜືອຄ່າເລີ່ມຕົ້ນ. ເຄື່ອງຊີ້ໃຊ້ຊຸດສີມືດ Adwaita ຂອງຫົວຂໍ້ "
 
 msgid ""
 "GUI, desktop shell, capture tool, daemon compatibility package, system "
@@ -11197,7 +11021,7 @@ msgid "H.264 is for native clients such as mstsc, FreeRDP and Remmina. "
 msgstr "H.264 ແມ່ນສຳລັບໄຄລິເອນຕົ້ນສະບັບ ເຊັ່ນ mstsc, FreeRDP "
 
 msgid "Hands over to the firmware's own setup screen. Modern PCs only."
-msgstr ""
+msgstr "ສົ່ງຕໍ່ໄປຍັງໜ້າຕັ້ງຄ່າຂອງເຟີມແວເອງ. ສະເພາະ PC ລຸ້ນໃໝ່."
 
 msgid "hardinfo2"
 msgstr "hardinfo2"
@@ -11223,7 +11047,7 @@ msgstr ""
 "ແມ່ນສິ່ງທີ່ອຸປະກອນນັ້ນຕ້ອງການ ແລະ ເປັນສິ່ງທີ່ຮັກສາຂອບຂອງການບັນທຶກໃຫ້ຄົມຊັດໃນທຸກຄວາມລະອຽດ."
 
 msgid "Hardware inventory, live sensors, and an export for support"
-msgstr ""
+msgstr "ລາຍການຮາດແວ, ເຊັນເຊີແບບສົດ ແລະການສົ່ງອອກລາຍງານເພື່ອຮັບການຊ່ວຍເຫຼືອ"
 
 msgid ""
 "Hardware support, available apps, and installer options vary by image. See\n"
@@ -11257,7 +11081,7 @@ msgstr ""
 "ຈາກການຄອມໄພລ໌ໂດຍກົງ ເພື່ອຫຼີກລ່ຽງການອັດພາສະ ແລະ ການດາວໂຫຼດ archive ທີ່ລວມເຂົ້າກັນເພີ່ມເຕີມ."
 
 msgid "Hide user accounts on the sign-in screen"
-msgstr ""
+msgstr "ເຊື່ອງບັນຊີຜູ້ໃຊ້ໃນໜ້າເຂົ້າລະບົບ"
 
 msgid "Historical artifacts"
 msgstr "ວັດຖຸທາງປະຫວັດສາດ"
@@ -11293,10 +11117,10 @@ msgstr "ໂຍນເມັດໄປເທິງເພື່ອເບິ່ງຕ
 msgid ""
 "How a program becomes an application on UFLinux — the recipe, the pin, the "
 "metadata that makes it appear, and how it reaches a user's Store."
-msgstr ""
+msgstr "ວິທີປ່ຽນໂປຣແກຣມໃຫ້ເປັນແອັບພລິເຄຊັນໃນ UFLinux — ສູດສ້າງ, pin, metadata ທີ່ເຮັດໃຫ້ປາກົດ ແລະວິທີສົ່ງມັນໄປຫາ Store ຂອງຜູ້ໃຊ້."
 
 msgid "How do I know a drive is about to fail?"
-msgstr ""
+msgstr "ຈະຮູ້ໄດ້ແນວໃດວ່າດິສກ໌ໃກ້ຈະເສຍ?"
 
 msgid "How do I report a problem?"
 msgstr "ຂ້ອຍຈະລາຍງານບັນຫາໄດ້ແນວໃດ?"
@@ -11310,9 +11134,8 @@ msgstr "ມັນແຕກຕ່າງຈາກ Alpine ປົກກະຕິແ�
 msgid "How it is built"
 msgstr "ມັນຖືກສ້າງຂຶ້ນແນວໃດ?"
 
-#, fuzzy
 msgid "How it is compiled"
-msgstr "ມັນຖືກສ້າງຂຶ້ນແນວໃດ?"
+msgstr "ວິທີຄອມໄພລ໌"
 
 msgid "How it is put together"
 msgstr "ມັນຖືກປະກອບເຂົ້າກັນແນວໃດ?"
@@ -11327,7 +11150,7 @@ msgid "How it works"
 msgstr "ວິທີການເຮັດວຽກ"
 
 msgid "How long a copy may be cached"
-msgstr ""
+msgstr "ໄລຍະເວລາທີ່ເກັບສຳເນົາໃນ cache ໄດ້"
 
 msgid "How much memory do I need?"
 msgstr "ຂ້ອຍຕ້ອງການໜ່ວຍຄວາມຈຳຈຳນວນເທົ່າໃດ?"
@@ -11339,7 +11162,7 @@ msgid "How solid is this?"
 msgstr "ສິ່ງນີ້ໜັກແໜ້ນພຽງໃດ?"
 
 msgid "How the server answers"
-msgstr ""
+msgstr "ວິທີຕອບກັບຂອງເຊີບເວີ"
 
 msgid "how the swapfile is created"
 msgstr "ວິທີການສ້າງ swapfile"
@@ -11361,7 +11184,7 @@ msgstr ""
 msgid ""
 "How UFLinux handles the root account, passwords, polkit prompts, network "
 "exposure and the choices a desktop makes for privacy."
-msgstr ""
+msgstr "ວິທີທີ່ UFLinux ຈັດການບັນຊີ root, ລະຫັດຜ່ານ, ການຖາມຜ່ານ polkit, ການເປີດເຜີຍຕໍ່ເຄືອຂ່າຍ ແລະທາງເລືອກດ້ານຄວາມເປັນສ່ວນຕົວຂອງເດັສທັອບ."
 
 msgid ""
 "How UFLinux images are built locally, the build stages, and what lands in "
@@ -11410,7 +11233,7 @@ msgid "Id"
 msgstr "ອິດ"
 
 msgid "If a drive stops answering"
-msgstr ""
+msgstr "ຖ້າດິສກ໌ບໍ່ຕອບສະໜອງ"
 
 msgid ""
 "If Alpine's init no longer has the expected structure, the wrapper boots it "
@@ -11448,12 +11271,12 @@ msgstr "ຖ້າໜ້າຈໍເຮັດວຽກບໍ່ປາກົດ"
 
 msgid ""
 "If the desktop now starts, the old folder holds the setting that broke it."
-msgstr ""
+msgstr "ຖ້າເດັສທັອບເລີ່ມໄດ້ແລ້ວ ໂຟລເດີເກົ່າຈະມີການຕັ້ງຄ່າທີ່ເຮັດໃຫ້ເກີດບັນຫາ."
 
 msgid ""
 "If things are right now, the setting that caused it is in the folder you "
 "moved.\n"
-msgstr ""
+msgstr "ຖ້າທຸກຢ່າງກັບມາຖືກຕ້ອງ ການຕັ້ງຄ່າທີ່ກໍ່ບັນຫາຈະຢູ່ໃນໂຟລເດີທີ່ທ່ານຍ້າຍ.\n"
 
 msgid "If you are the owner, go straight to the language selection below."
 msgstr "ຖ້າທ່ານເປັນເຈົ້າຂອງ, ໃຫ້ໄປທີ່ການເລືອ"
@@ -11469,12 +11292,11 @@ msgstr ""
 msgid "Image compatibility"
 msgstr "ຄວາມເຂົ້າກັນໄດ້ຂອງຮູບພາບ"
 
-#, fuzzy
 msgid "Image Viewer"
-msgstr " ເຄື່ອງເບິ່ງຮູບ ແລະ "
+msgstr "ຕົວເບິ່ງຮູບພາບ"
 
 msgid "Images are not served from the package repository. They come from\n"
-msgstr ""
+msgstr "ພາບບໍ່ໄດ້ສົ່ງຈາກຄັງແພັກເກດ. ມັນມາຈາກ\n"
 
 msgid "Images are published with Zstandard level 12 compression. See\n"
 msgstr "ຮູບພາບຖືກເຜີຍແຜ່ດ້ວຍການບີບອັດ Zstandard ລະດັບ 12. ເບິ່ງ\n"
@@ -11500,9 +11322,8 @@ msgstr ""
 msgid "In "
 msgstr "ໃນ "
 
-#, fuzzy
 msgid "In a terminal, prefix the command with "
-msgstr " ເທີມິນາລ, ເປີດດ້ວຍ "
+msgstr "ໃນເທີມິນັລ ໃຫ້ໃສ່ "
 
 msgid "In Files, select local files and choose "
 msgstr "ໃນໄຟລ໌, ເລືອກໄຟລ໌ທ້ອງຖິ່ນ ແລະ ເລື "
@@ -11521,13 +11342,13 @@ msgid ""
 "polkit. Nothing runs as root permanently on your behalf: a helper starts, "
 "does the\n"
 "one job, and exits."
-msgstr ""
+msgstr "ໃນເດັສທັອບ ການກະທຳທີ່ຕ້ອງໃຊ້ສິດສູງຈະຖາມລະຫັດດຽວກັນຜ່ານ polkit. ບໍ່ມີຫຍັງເຮັດວຽກເປັນ root ແທນທ່ານຖາວອນ: ຕົວຊ່ວຍເລີ່ມຂຶ້ນ, ເຮັດວຽກດຽວ ແລ້ວຈົບ."
 
 msgid "In the installer, use the network button or choose "
 msgstr "ໃນໂປຣແກຣມຕິດຕັ້ງ, ໃຊ້ປຸ່ມເຄືອຂ່າຍ ຫຼືເລືອກ "
 
 msgid "In your home folder, under "
-msgstr ""
+msgstr "ໃນໂຟລເດີຫຼັກຂອງທ່ານ ພາຍໃຕ້ "
 
 msgid "Inactivity"
 msgstr "ການບໍ່ເຄື່ອນໄຫວ"
@@ -11535,7 +11356,7 @@ msgstr "ການບໍ່ເຄື່ອນໄຫວ"
 msgid ""
 "Include\n"
 "older versions"
-msgstr ""
+msgstr "ລວມລຸ້ນເກົ່າ"
 
 msgid "Include a PReP boot partition."
 msgstr "ລວມແພຣຊັນບູດ PReP."
@@ -11594,9 +11415,8 @@ msgstr "ການຕິດຕັ້ງ"
 msgid "Installation defaults"
 msgstr "ຄ່າເລີ່ມຕົ້ນຂອງການຕິດຕັ້ງ"
 
-#, fuzzy
 msgid "Installation images"
-msgstr "ການຕິດຕັ້ງ"
+msgstr "ພາບຕິດຕັ້ງ"
 
 msgid "installed"
 msgstr "ຕິດຕັ້ງແລ້ວ"
@@ -11626,12 +11446,11 @@ msgstr "ຕິດຕັ້ງ RAM"
 msgid "Installed XFS roots have "
 msgstr "ຮາກ XFS ທີ່ຕິດຕັ້ງແລ້ວມີ "
 
-#, fuzzy
 msgid "Installing"
-msgstr "ຕິດຕັ້ງ"
+msgstr "ເລີ່ມບັນທຶກວິດີໂອ. ເບິ່ງ"
 
 msgid "Installing a package that is not signed by a key you trust"
-msgstr ""
+msgstr "ຕິດຕັ້ງແພັກເກດທີ່ບໍ່ໄດ້ລົງລາຍເຊັນດ້ວຍກະແຈທີ່ທ່ານເຊື່ອຖື"
 
 msgid ""
 "Installing a server package, of course. There is no firewall enabled by "
@@ -11639,16 +11458,16 @@ msgid ""
 "because there is nothing behind it to protect; if you install a listening "
 "service,\n"
 "add the filtering you want with it."
-msgstr ""
+msgstr "ຈົນກວ່າຈະເປີດໃນ Settings. ລູກຂ່າຍຈັບຄູ່ດ້ວຍ PIN ທີ່ທ່ານອ່ານໃຫ້ຟັງ. ເບິ່ງ ການຕິດຕັ້ງແພັກເກດເຊີບເວີ ແນ່ນອນ. ໂດຍຄ່າເລີ່ມຕົ້ນບໍ່ມີໄຟວໍລ໌ ເພາະບໍ່ມີສິ່ງຢູ່ຫຼັງມັນທີ່ຕ້ອງປົກປ້ອງ; ຖ້າຕິດຕັ້ງບໍລິການທີ່ຟັງຄຳຮ້ອງຂໍ ໃຫ້ເພີ່ມການກັ່ນຕອງຕາມຕ້ອງການ."
 
 msgid "Installing and updating software"
 msgstr "ການຕິດຕັ້ງ ແລະ ອັບເດດຊອບແວ"
 
 msgid "Installing for everyone or just for you"
-msgstr ""
+msgstr "ຕິດຕັ້ງສຳລັບທຸກຄົນ ຫຼືສະເພາະທ່ານ"
 
 msgid "Installing or removing an application from an official source"
-msgstr ""
+msgstr "ຕິດຕັ້ງ ຫຼືລຶບແອັບຈາກແຫຼ່ງທາງການ"
 
 msgid ""
 "Installs the custom packages through apk, tests a headless desktop and "
@@ -11675,9 +11494,8 @@ msgstr "Bluetooth ຖືກສະໜັບສະໜູນບໍ?"
 msgid "Is GNOME or KDE required?"
 msgstr "ຕ້ອງໃຊ້ GNOME ຫຼື KDE ບໍ?"
 
-#, fuzzy
 msgid "Is there a firewall?"
-msgstr "ມີ VPN ຫຼືບໍ່?"
+msgstr "ມີໄຟວໍລ໌ຫຼືບໍ?"
 
 msgid "Is there a VPN?"
 msgstr "ມີ VPN ຫຼືບໍ່?"
@@ -11718,7 +11536,7 @@ msgid "issue tracker of the documentation repo"
 msgstr "issue tracker ຂອງ repository ເອ"
 
 msgid "It builds and runs on all four architectures, or explains why not."
-msgstr ""
+msgstr "ສ້າງ ແລະເຮັດວຽກໄດ້ໃນສີ່ສະຖາປັດຕະຍະກຳ ຫຼືອະທິບາຍເຫດຜົນທີ່ເຮັດບໍ່ໄດ້."
 
 msgid "It is disabled by default."
 msgstr "ມັນຖືກປິດໃຊ້ງານໂດຍຄ່າເລີ່ມຕົ້ນ."
@@ -11726,13 +11544,13 @@ msgstr "ມັນຖືກປິດໃຊ້ງານໂດຍຄ່າເລີ
 msgid ""
 "It may only exist as a Flatpak, or as a package Store hides because it is a "
 "system tool. Turn on "
-msgstr ""
+msgstr "ມັນອາດມີສະເພາະໃນຮູບແບບ Flatpak ຫຼືເປັນແພັກເກດທີ່ Store ຊ່ອນໄວ້ ເພາະເປັນເຄື່ອງມືລະບົບ. ເປີດ "
 
 msgid ""
 "It takes the target disk, the account to create, a hostname and any number "
 "of\n"
 "optional suites, and it refuses to touch a disk you have not named.\n"
-msgstr ""
+msgstr "ມັນຮັບດິສກ໌ເປົ້າໝາຍ, ບັນຊີທີ່ຈະສ້າງ, ຊື່ໂຮສ ແລະຊຸດເສີມຈຳນວນໃດກໍໄດ້ ແລະຈະບໍ່ແຕະດິສກ໌ທີ່ທ່ານບໍ່ໄດ້ລະບຸ.\n"
 
 msgid "It uses XFS, the default for ISO installs on x86_64 and aarch64."
 msgstr "ມັນໃຊ້ XFS ເຊິ່ງເປັນຄ່າເລີ່ມຕົ້ນສຳລັບການຕິດຕັ້ງ ISO ໃນ x86_64 ແລະ aarch64."
@@ -11767,7 +11585,7 @@ msgstr ""
 " ຕ້ອງບໍ່ຖືກຂ້າມໄປ. ຮັກສາກົດ D-Bus ຂອງແພັກເກັດໄວ້: ກຸ່ມ "
 
 msgid "Its runtime dependencies are the tools its features actually use."
-msgstr ""
+msgstr "dependency ຕອນເຮັດວຽກແມ່ນເຄື່ອງມືທີ່ຄຸນສົມບັດຂອງແອັບໃຊ້ຈິງ."
 
 msgid "iwd"
 msgstr "iwd"
@@ -11776,10 +11594,10 @@ msgid "Keep the Alpine branch on a currently supported release with "
 msgstr "ໃຫ້ສາຂາ Alpine ຢູ່ໃນ release ທີ່ໄດ້ຮັບການສະໜັບສະໜູນໃນປັດຈຸບັນ ດ້ວຍ "
 
 msgid "Keeping Flatpaks up to date"
-msgstr ""
+msgstr "ຮັກສາ Flatpak ໃຫ້ທັນສະໄໝ"
 
 msgid "Keeping it current"
-msgstr ""
+msgstr "ຮັກສາໃຫ້ເປັນປັດຈຸບັນ"
 
 msgid ""
 "Keeping the Alpine base current, upgrading pinned inputs, signing keys and "
@@ -11788,7 +11606,7 @@ msgstr ""
 "ການເຮັດໃຫ້ base ຂອງ Alpine ທັນສະໄໝ, ການອັບເກດຂໍ້ມູນປ້ອນທີ່ຕິດຢູ່, ການລົງລາຍເຊັນຄີ ແລະ ການໝຸນຄ"
 
 msgid "Keeping the machine honest"
-msgstr ""
+msgstr "ຮັກສາເຄື່ອງໃຫ້ໜ້າເຊື່ອຖື"
 
 msgid "Kernel"
 msgstr "ເຄີເນນ"
@@ -11796,9 +11614,8 @@ msgstr "ເຄີເນນ"
 msgid "Kernel and system tuning"
 msgstr "ການປັບແຕ່ງເຄີເນລ ແລະ ລະບົບ"
 
-#, fuzzy
 msgid "Kernel arguments it adds"
-msgstr "ເຄີນເລິນຖືກສ້າງຢູ່ໃນ\n"
+msgstr "ອາກິວເມັນຂອງ kernel ທີ່ເພີ່ມ"
 
 msgid "kernel is not one of these origins."
 msgstr "ເຄີເນລບໍ່ແມ່ນໜຶ່ງໃນຕົ້ນກຳເນີດເຫຼົ່ານີ້."
@@ -11807,7 +11624,7 @@ msgid ""
 "Kernel modules are signed by a UFLinux key, so a module that did not come "
 "from a\n"
 "UFLinux package is not loaded without a policy change. See\n"
-msgstr ""
+msgstr "ໂມດູນ kernel ຖືກລົງລາຍເຊັນດ້ວຍກະແຈ UFLinux ສະນັ້ນໂມດູນທີ່ບໍ່ໄດ້ມາຈາກແພັກເກດ UFLinux ຈະບໍ່ຖືກໂຫຼດຫາກບໍ່ປ່ຽນນະໂຍບາຍ. ເບິ່ງ\n"
 
 msgid "Kernel names are UFLinux "
 msgstr "ຊື່ເຄີເນນແມ່ນ UFLinux "
@@ -11836,9 +11653,8 @@ msgstr "ປຸ່ມ"
 msgid "Language & Region"
 msgstr "ພາສາ ແລະ ພ"
 
-#, fuzzy
 msgid "Language & Region settings with the display language selected"
-msgstr "UFlinux Setup ທີ່ສະແດງເຄື"
+msgstr "ການຕັ້ງຄ່າພາສາ ແລະພາກພື້ນພ້ອມເລືອກພາສາສະແດງ"
 
 msgid "Language, keyboard and time"
 msgstr "ພາສາ, ກະດານພິມ ແລະ ເວ"
@@ -11863,7 +11679,7 @@ msgid "Layer"
 msgstr "ຊັ້ນ"
 
 msgid "Layout, rotation and scale of each display."
-msgstr ""
+msgstr "ຮູບແບບ, ການໝຸນ ແລະຂະໜາດຂອງແຕ່ລະຈໍ."
 
 msgid "Leaf logo"
 msgstr "ໂລໂກທີ Leaf"
@@ -11905,10 +11721,8 @@ msgstr ""
 "ການບຸດເລີ່ມ, ການຕິດຕັ້ງ ແລະ ການຣີບູດຫຼັງຈາກຕິດຕັ້ງແລ້ວ ໃນແຕ່ລະການຮັບໃຊ້ທີ່ຕັ້ງຄ່າໄວ້. BIOS ຍັງທົດລອງ "
 "Wi-Fi ຜ່ານ hwsim."
 
-#, fuzzy
 msgid "Live CPU, memory, disk, network and process activity"
-msgstr ""
-"ເບິ່ງກິດຈະກຳ CPU, ຄວາມຈຳ, ດິສກ໌, ເຄືອຂ່າຍ ແລະ ໂປຣເຊສ ແບບມີຊີວິດໃນ Mission Center."
+msgstr "ກິດຈະກຳ CPU, ໜ່ວຍຄວາມຈຳ, ດິສກ໌, ເຄືອຂ່າຍ ແລະໂປຣເຊສແບບສົດ"
 
 msgid "live image"
 msgstr "ຮູບພາບ live"
@@ -11931,9 +11745,8 @@ msgstr "ການເຂົ້າສູ່ລະບົບດ້ວຍ serial ແ�
 msgid "Live session credentials"
 msgstr "ຂໍ້ມູນອະນຸຍາດຊຸດການໃຊ້ງານ Live"
 
-#, fuzzy
 msgid "Local audio"
-msgstr "ທີ່ຕັ້ງ"
+msgstr "ສຽງໃນເຄື່ອງ"
 
 msgid "locale implementation notes"
 msgstr "ໝາຍເຫດການຈັດຕັ້ງປະຕິບັດ locale"
@@ -11947,7 +11760,6 @@ msgstr "ລັອກ"
 msgid "Lock the screen"
 msgstr "ລັອກໜ້າຈໍ"
 
-#, fuzzy
 msgid "Locked"
 msgstr "ລັອກ"
 
@@ -11967,20 +11779,19 @@ msgid "Logging in and locking"
 msgstr "ການເຂົ້າລະບົບ ແລະ ການລັອກ"
 
 msgid "Logical Volumes"
-msgstr ""
+msgstr "Logical Volumes"
 
 msgid "login screen"
 msgstr "ໜ້າເຂົ້າລະບົບ"
 
-#, fuzzy
 msgid "Look at the drive in "
-msgstr "ເລືອກໄດຣວໃນ "
+msgstr "ເບິ່ງດິສກ໌ໃນ "
 
 msgid "Loupe"
 msgstr "Loupe"
 
 msgid "Low space"
-msgstr ""
+msgstr "ພື້ນທີ່ເຫຼືອໜ້ອຍ"
 
 msgid "LVM"
 msgstr "LVM"
@@ -11994,9 +11805,8 @@ msgstr "ມ"
 msgid "Machines and boards"
 msgstr "ເຄື່ອງຈັກ ແລະ ບອດ"
 
-#, fuzzy
 msgid "Mail, with a "
-msgstr ", ແຕ່ລະອັນມີ "
+msgstr "ອີເມວ ພ້ອມລາຍການໃນປະຕິທິນ "
 
 msgid "Main navigation"
 msgstr "ການນຳທາງຫຼັກ"
@@ -12025,7 +11835,7 @@ msgid "Make default"
 msgstr "ຕັ້ງເປັນຄ່າທຳມະດາ"
 
 msgid "Making it look right"
-msgstr ""
+msgstr "ປັບໃຫ້ເບິ່ງຖືກຕ້ອງ"
 
 msgid "Mako"
 msgstr "Mako"
@@ -12043,11 +11853,10 @@ msgid "Manage → Repositories"
 msgstr "ຈັດການ → ຖານໂຄງການ"
 
 msgid "Manage → Sign-in background"
-msgstr ""
+msgstr "Manage → Sign-in background"
 
-#, fuzzy
 msgid "Manage → Sign-in screen"
-msgstr "ຈັດການ → ການຕັ້ງຄ່າ"
+msgstr "Manage → Sign-in screen"
 
 msgid "Manage → Updates"
 msgstr "ຈັດການ → ການອັບເດດ"
@@ -12114,10 +11923,10 @@ msgstr ""
 msgid ""
 "Mission Center lists CPU, memory and disk activity and lets you end a "
 "process."
-msgstr ""
+msgstr "Mission Center ສະແດງກິດຈະກຳ CPU, ໜ່ວຍຄວາມຈຳ ແລະດິສກ໌ ແລະໃຫ້ຢຸດໂປຣເຊສໄດ້."
 
 msgid "Mission Center showing CPU graphs with process and memory details"
-msgstr ""
+msgstr "Mission Center ສະແດງກຣາຟ CPU ພ້ອມລາຍລະອຽດໂປຣເຊສ ແລະໜ່ວຍຄວາມຈຳ"
 
 msgid "Models"
 msgstr "ແບບຈຳລອງ"
@@ -12156,9 +11965,8 @@ msgstr "ເຄື່ອງ desktop ສ່ວນໃຫຍ່ຕ້ອງການ
 msgid "Motion"
 msgstr "ການເຄື່ອນໄຫວ"
 
-#, fuzzy
 msgid "Mount"
-msgstr "ຕິດຕັ້ງຢູ່ "
+msgstr "ເຊື່ອມຕໍ່"
 
 msgid "Mount at "
 msgstr "ຕິດຕັ້ງຢູ່ "
@@ -12168,7 +11976,7 @@ msgid ""
 msgstr "ຕິດຕັ້ງໂລກ XFS ແບບບາງສອງໂລກທີ່ແຕກຕ່າງກັນ, ສາມາດຂຽນໄດ້, ທຸກໂລກຈາກໂປລ໌ດຽວກັນທີ່\n"
 
 msgid "Mounting your own USB stick or card"
-msgstr ""
+msgstr "ການເຊື່ອມຕໍ່ USB ຫຼືກາດຂອງທ່ານເອງ"
 
 msgid "Move the window to an adjacent display"
 msgstr "ຍ້າຍໜ້າຈໍໄປຍັງໜ້າຈໍທີ່ຢູ່ຕິດກັນ"
@@ -12183,24 +11991,23 @@ msgid "Multiple monitors"
 msgstr "ຈໍຫຼາຍໜ່ວຍ"
 
 msgid "Music"
-msgstr ""
+msgstr "Music"
 
 msgid "Music Player"
-msgstr ""
+msgstr "ເຄື່ອງຫຼິ້ນເພງ"
 
 # Matched against installed GNOME translation catalogs.
 msgid "Mute"
 msgstr "ປິດສຽງ"
 
-#, fuzzy
 msgid "My Account"
-msgstr " ບັນຊີ;"
+msgstr "ບັນຊີຂອງຂ້ອຍ"
 
 msgid "n"
 msgstr "ນ"
 
 msgid "Names in your language"
-msgstr ""
+msgstr "ຊື່ໃນພາສາຂອງທ່ານ"
 
 msgid "Naming"
 msgstr "ການຕັ້ງຊື່"
@@ -12256,7 +12063,7 @@ msgstr ""
 "Files."
 
 msgid "needs a reboot afterwards"
-msgstr ""
+msgstr "ຕ້ອງຣີບູດຫຼັງຈາກນັ້ນ"
 
 msgid "Neither. The session is Pila, the "
 msgstr "ບໍ່ແມ່ນທັງສອງ. ເຊສຊັນແມ່ນ Pila, ການ "
@@ -12268,7 +12075,7 @@ msgid "Network setup with example Wi-Fi and the option to continue offline"
 msgstr "ການຕັ້ງຄ່າເຄືອຂ່າຍດ້ວຍຕົວຢ່າງ Wi-Fi ແລະ ຂໍ້ເລືອກເພື່ອສືບຕໍ່ໃນສະພາບບໍ່ມີອິນເຕີເນັດ"
 
 msgid "Network, Bluetooth, sound, power, displays, users and the desktop"
-msgstr ""
+msgstr "ເຄືອຂ່າຍ, Bluetooth, ສຽງ, ພະລັງງານ, ຈໍສະແດງຜົນ, ຜູ້ໃຊ້ ແລະເດັສທັອບ"
 
 msgid "Networking"
 msgstr "ການເຊື່ອ"
@@ -12308,9 +12115,8 @@ msgstr "ການຈັດວາງໃໝ່"
 msgid "New Shortcut…"
 msgstr "ທາງຫຍໍ້ໃໝ່…"
 
-#, fuzzy
 msgid "NIST P-384, SHA-384"
-msgstr "ກະແຈ EC NIST P-384 ແລະ SHA-384"
+msgstr "NIST P-384, SHA-384"
 
 msgid "No artificial delay is added to a normal boot either way."
 msgstr "ບໍ່ມີການເພີ່ມຄວາມລ່າຊ້າທີ່ສ້"
@@ -12323,7 +12129,7 @@ msgid ""
 "for one to\n"
 "protect. What that means for a machine on a shared network, and what changes "
 "it, is in\n"
-msgstr ""
+msgstr "ບໍ່ໄດ້ເປີດໃຊ້ໄຟວໍລ໌ ເພາະເດັສທັອບບໍ່ຕິດຕັ້ງບໍລິການທີ່ຟັງຄຳຮ້ອງຂໍໃດໆໃຫ້ຕ້ອງປົກປ້ອງ. ຄວາມໝາຍສຳລັບເຄື່ອງໃນເຄືອຂ່າຍຮ່ວມ ແລະສິ່ງທີ່ປ່ຽນພຶດຕິກຳນີ້ ອະທິບາຍໃນ\n"
 
 msgid "No global "
 msgstr "ບໍ່ມີລະດັບໂລກ "
@@ -12344,10 +12150,10 @@ msgstr "ບໍ່ມີໄດຣເວີທີ່ສອດຄ່"
 msgid ""
 "No sound usually means the wrong output is selected, not that audio is "
 "broken. Open\n"
-msgstr ""
+msgstr "ບໍ່ມີສຽງມັກໝາຍເຖິງເລືອກສຽງອອກຜິດ ບໍ່ແມ່ນສຽງເສຍ. ເປີດ\n"
 
 msgid "No tool on this machine can read that format."
-msgstr ""
+msgstr "ບໍ່ມີເຄື່ອງມືໃນເຄື່ອງນີ້ທີ່ອ່ານຮູບແບບນີ້ໄດ້."
 
 msgid ""
 "No. It is OpenRC, as Alpine is. Boot services run in parallel where "
@@ -12368,7 +12174,7 @@ msgid "Non-native architectures need QEMU user emulation and "
 msgstr "ສະຖາປັດຕະຍະກຳທີ່ບໍ່ແມ່ນຂອງພື້ນເມືອງ ຕ "
 
 msgid "None"
-msgstr ""
+msgstr "ບໍ່ມີ"
 
 msgid ""
 "None of this is a fork of Alpine. UFLinux builds a set of custom packages on "
@@ -12386,7 +12192,7 @@ msgid "not"
 msgstr "ບໍ່"
 
 msgid "Not mounted"
-msgstr ""
+msgstr "ຍັງບໍ່ໄດ້ເຊື່ອມຕໍ່"
 
 msgid "Not supported. UEFI images boot with Secure Boot "
 msgstr "ບໍ່ຮອງຮັບ. UEFI ຮູບພາບບູດດ້ວຍ Secure Boot "
@@ -12401,13 +12207,13 @@ msgid "Notes for Pi users"
 msgstr "ໝາຍເ"
 
 msgid "Nothing after the firmware logo."
-msgstr ""
+msgstr "ບໍ່ມີຫຍັງເກີດຫຼັງໂລໂກ້ເຟີມແວ."
 
 msgid "Nothing happens when I press Print Screen."
-msgstr ""
+msgstr "ບໍ່ມີຫຍັງເກີດເມື່ອກົດ Print Screen."
 
 msgid "Nothing in your own session; the first system change asks."
-msgstr ""
+msgstr "ບໍ່ມີໃນ session ສ່ວນຕົວ; ການປ່ຽນລະບົບຄັ້ງທຳອິດຈະຖາມ."
 
 msgid ""
 "Nothing is read from a board table. The service looks at the machine it is "
@@ -12428,11 +12234,8 @@ msgstr ""
 "ຖືກເກັບໄວ້ຕາມທີ່ມັນມາຮອດ, ແລະຄັງຂໍ້ມູນຊົ່ວຄາວຖືກສ້າງຂຶ້ນໃໝ່ຈາກດັດຊະນີເຫຼົ່ານັ້ນ\n"
 "ແບບອອບໄລນ໌ ຖ້າເຈົ້າຮ້ອງຂໍ."
 
-#, fuzzy
 msgid "Nothing."
-msgstr ""
-"ບໍ່ເຮັດ\n"
-"ຫຍັງ"
+msgstr "ບໍ່ມີ."
 
 msgid "notification centre"
 msgstr "ສູນກາງການແຈ້ງເຕືອນ"
@@ -12450,7 +12253,7 @@ msgid "NVIDIA Graphics"
 msgstr "NVIDIA ກຣາຟິກ"
 
 msgid "NVIDIA machines and gpu-unlock"
-msgstr ""
+msgstr "ເຄື່ອງ NVIDIA ແລະ gpu-unlock"
 
 msgid "NVIDIA-enabled x86_64 installations"
 msgstr "NVIDIA-enabled x86_64 ການຕິດຕັ້ງ"
@@ -12488,9 +12291,8 @@ msgstr ""
 msgid "On a "
 msgstr "ໃນຄອນໂຊລ "
 
-#, fuzzy
 msgid "On a machine that runs the NVIDIA driver, "
-msgstr "), ແລະ ການຕິດຕັ້ງ ຫຼື ການຖອດໄດຣເວີ NVIDIA ("
+msgstr "ໃນເຄື່ອງທີ່ໃຊ້ໄດຣເວີ NVIDIA, "
 
 msgid "On an Ubuntu 26.04 build host, install "
 msgstr "ໃນໂຮສຕ໌ສ້າງ Ubuntu 26.04, ຕິດຕັ້ງ "
@@ -12537,9 +12339,8 @@ msgstr ""
 "ໃນລະບົບທີ່ມີໜ້າສະແດງທີ່ສາມາດໃຊ້ໄດ້, Plymouth ຈະວາງ UFLinux spinner ແລະ\n"
 "logotype "
 
-#, fuzzy
 msgid "On the "
-msgstr "ເປີດ "
+msgstr "ໃນແຖບ "
 
 msgid "On the live image, the desktop logs in automatically as "
 msgstr "ໃນຮູບພາບສົດ, ໜ້າຈໍເຮັດວຽກຈະເຂົ້າສູ່ລະບົບໂດຍອ "
@@ -12583,17 +12384,16 @@ msgid "One disk, both firmware classes"
 msgstr "ແຜ່ນດິສໜຶ່ງ, ທັງສອງປະເພດເຟີມ"
 
 msgid "One line, two publishers"
-msgstr ""
+msgstr "ແຖວດຽວ ຜູ້ເຜີຍແຜ່ສອງລາຍ"
 
 msgid "One package, addressed by its own checksum."
-msgstr ""
+msgstr "ແພັກເກດໜຶ່ງອັນ ລະບຸດ້ວຍ checksum ຂອງຕົນ."
 
 msgid "One sidecar per image"
 msgstr "ໂຊນເຊີໜຶ່ງອັນຕໍ່ຮູບ"
 
-#, fuzzy
 msgid "One source did not answer."
-msgstr "ເມື່ອທະນາຄານຂໍ້ມູນບໍ່ຕອບ"
+msgstr "ແຫຼ່ງໜຶ່ງບໍ່ຕອບກັບ."
 
 msgid "only"
 msgstr "ພຽງແຕ່"
@@ -12613,7 +12413,7 @@ msgstr ""
 "ດ້ວຍ swap ທີ່ຖືກບີບອັດ ແລະ ໜຶ່ງ "
 
 msgid "Only me"
-msgstr ""
+msgstr "ສະເພາະຂ້ອຍ"
 
 msgid ""
 "Only one screen can control setup at a time. To switch screens, return to\n"
@@ -12625,9 +12425,8 @@ msgstr "ພຽງແຕ່ PowerPC ໃຊ້ແກນທົ່ວໄປຂອງ
 msgid "Open "
 msgstr "ເປີດ "
 
-#, fuzzy
 msgid "Open a "
-msgstr "ເປີດ "
+msgstr "ເປີດໄຟລ໌ "
 
 msgid ""
 "Open a destination folder and a source folder in two tabs. Right-click the\n"
@@ -12637,7 +12436,7 @@ msgstr ""
 "ແທັບທີສອງ ແລ້ວເລືອກ "
 
 msgid "Open a folder in Files, or a new tab in a running window."
-msgstr ""
+msgstr "ເປີດໂຟລເດີໃນ Files ຫຼືເປີດແຖບໃໝ່ໃນໜ້າຕ່າງທີ່ກຳລັງເຮັດວຽກ."
 
 msgid ""
 "Open a status icon at the end of the taskbar. Network, Bluetooth, Sound, "
@@ -12673,15 +12472,14 @@ msgstr "ເປີດ Document Scanner"
 msgid "Open Live Shell"
 msgstr "ເປີດ Live Shell"
 
-#, fuzzy
 msgid "Open one application's page."
-msgstr "ເປີດ ແລະ ຕິດແອັບພລິເຄຊັນ"
+msgstr "ເປີດໜ້າຂອງແອັບໜຶ່ງ."
 
 msgid "Open taskbar Search"
 msgstr "ເປີດ​ການ​ຄົ້ນຫາ​ໃນ​រບາ​ກ​ງານ"
 
 msgid "Open that page and press its install button."
-msgstr ""
+msgstr "ເປີດໜ້ານັ້ນ ແລະກົດປຸ່ມຕິດຕັ້ງ."
 
 msgid "Open the "
 msgstr "ເປີດ "
@@ -12690,7 +12488,7 @@ msgid "Open the app page. If it has more than one offer, use "
 msgstr "ເປີດໜ້າແອັບ. ຖ້າມີຫຼາຍກວ່າໜຶ່ງຂໍ້ສະເໜີ, ໃຊ້ "
 
 msgid "Open the clock to see the calendar and everything you have missed."
-msgstr ""
+msgstr "ເປີດໂມງເພື່ອເບິ່ງປະຕິທິນ ແລະການແຈ້ງເຕືອນທີ່ພາດໄປ."
 
 msgid "Open the overlay and select recording mode."
 msgstr "ເປີດໂອເວີເລຍ ແລະ ເລືອກ"
@@ -12699,7 +12497,7 @@ msgid "Open the Start menu"
 msgstr "ເປີດເມນູ Start"
 
 msgid "Open, create and extract archives"
-msgstr ""
+msgstr "ເປີດ ສ້າງ ແລະແຍກແຟ້ມບີບອັດ"
 
 msgid "Opening a terminal"
 msgstr "ການເປີດເທີມນັນ"
@@ -12782,9 +12580,8 @@ msgstr "ເຄື່ອງມືຄຳສັ່ງອື່ນໆ"
 msgid "out of process"
 msgstr "ນອກຂະບວນການ"
 
-#, fuzzy
 msgid "Output"
-msgstr "ຜົນຜະລິດ"
+msgstr "Output"
 
 msgid "Outputs"
 msgstr "ຜົນຜະລິດ"
@@ -12822,29 +12619,23 @@ msgstr "ກາຕາລ໋ອກຊຸດ"
 msgid "Package repository"
 msgstr "ຖ່ານເກັບແພັກເກັດ"
 
-#, fuzzy
 msgid "packaged"
-msgstr "ແພັກເກັດ"
+msgstr "ຈັດເປັນແພັກເກດ"
 
-#, fuzzy
 msgid "Packaged applications live in the "
-msgstr ""
-"\n"
-"ແພັກເກີ ແລະ ຖືກເປີດໃຊ້ໃນ "
+msgstr "ແອັບທີ່ຈັດເປັນແພັກເກດຢູ່ໃນຄັງ "
 
 msgid "Packaged desktop defaults"
 msgstr "ຄ່າເລີ່ມຕົ້ນຂອງໜ້າຈໍເຮືອນທີ່ບັນຈຸແລ້ວ"
 
-#, fuzzy
 msgid "packages"
-msgstr "ແພັກເກັດ"
+msgstr "ແພັກເກດ"
 
 msgid "Packages"
 msgstr "ແພັກເກັດ"
 
-#, fuzzy
 msgid "Packages and repositories"
-msgstr "ຖ່ານເກັບແພັກເກັດ"
+msgstr "ແພັກເກດ ແລະຄັງ"
 
 msgid "Packages catalog"
 msgstr "ຄາຕາລັອກແພັກເກັດ"
@@ -12888,13 +12679,13 @@ msgid "Partition"
 msgstr "ພາກສ່ວນ"
 
 msgid "Partitions, file systems, encryption, health checks and disk images"
-msgstr ""
+msgstr "ພາທິຊັນ, ລະບົບໄຟລ໌, ການເຂົ້າລະຫັດ, ການກວດສຸຂະພາບ ແລະພາບດິສກ໌"
 
 msgid ""
 "Passwords you type into the desktop are kept where a desktop should keep "
 "them:\n"
 "Email uses the system keyring, and Files keeps network-share credentials in\n"
-msgstr ""
+msgstr "ລະຫັດຜ່ານທີ່ທ່ານປ້ອນໃນເດັສທັອບຖືກເກັບໄວ້ບ່ອນທີ່ເດັສທັອບຄວນເກັບ: Email ໃຊ້ keyring ຂອງລະບົບ ແລະ Files ເກັບຂໍ້ມູນຢືນຢັນຕົວຕົນສຳລັບການແບ່ງປັນເຄືອຂ່າຍໄວ້ໃນ\n"
 
 msgid "patched ConnMan: runtime, OpenRC, dev, docs, debug (seven)"
 msgstr "ConnMan ທີ່ແກ້ໄຂແລ້ວ: runtime, OpenRC, dev, docs, debug (ເຈັດ)"
@@ -12908,7 +12699,7 @@ msgid ""
 "rather than a fork. Each one carries a comment saying what it does and why "
 "UFLinux\n"
 "wants it, and the goal is always to send it upstream and delete the file."
-msgstr ""
+msgstr "Patch ແມ່ນການປ່ຽນແປງຝັ່ງ downstream ທີ່ໂຄງການຕົ້ນທາງຍັງບໍ່ມີ ແລະເກັບເປັນຊຸດແທນການແຍກໂຄງການ. ແຕ່ລະອັນມີຄຳເຫັນບອກວ່າເຮັດຫຍັງ ແລະເຫດໃດ UFLinux ຕ້ອງການມັນ; ເປົ້າໝາຍຄືສົ່ງໃຫ້ໂຄງການຕົ້ນທາງ ແລະລຶບໄຟລ໌ນັ້ນອອກ."
 
 msgid "Path"
 msgstr "ເສັ້ນທາງ"
@@ -12973,12 +12764,11 @@ msgstr ""
 "ການປ່ຽນສະພາບຂອງແບັດເຕີຣີ\n"
 " ແລະ ການຢຸດຊົ່ວຄາວ/ການສືບຕໍ່ ຕ້ອງມີການທົດສອບຮາດແວແຍກຕ່າງຫາກ — ເບິ່ງ\n"
 
-#, fuzzy
 msgid "Pictures"
-msgstr "ສະຖາປັດຕະຍະກຳ"
+msgstr "Pictures"
 
 msgid "Pictures, with rotation and zoom"
-msgstr ""
+msgstr "ຮູບພາບ ພ້ອມການໝຸນ ແລະຊູມ"
 
 msgid "Pictures/Screenshots"
 msgstr "Pictures/Screenshots"
@@ -13008,10 +12798,10 @@ msgstr ""
 "ແທັບເລັດ​ແຕ້ມບໍ່​ໄດ້​ຮັບ​ການ​ສະໜັບສະໜູນ​ໃນ​ເວີຊັນ​ນີ້."
 
 msgid "Pinned applications and the panel's position."
-msgstr ""
+msgstr "ແອັບທີ່ປັກໝຸດ ແລະຕຳແໜ່ງແຜງ."
 
 msgid "Pins are re-checked once a day by a script per package: "
-msgstr ""
+msgstr "ສະຄຣິບຈະກວດສອບ pin ໃໝ່ມື້ລະຄັ້ງຕໍ່ແພັກເກດ: "
 
 msgid "PipeWire and WirePlumber, with "
 msgstr "PipeWire ແລະ WirePlumber, ພ້ອມກັບ "
@@ -13032,14 +12822,13 @@ msgid "pkgs.uflinux.org"
 msgstr "pkgs.uflinux.org"
 
 msgid "Plain text and source files"
-msgstr ""
+msgstr "ຂໍ້ຄວາມທຳມະດາ ແລະໄຟລ໌ຊອດໂຄດ"
 
 msgid "Playback controls"
 msgstr "ການຄວບຄຸມການຫຼິ້ນ"
 
-#, fuzzy
 msgid "Plugging something in"
-msgstr "ເມື່ອມີບາງຢ່າງລົ້ມເຫຼວ"
+msgstr "ເຊື່ອມຕໍ່ອຸປະກອນ"
 
 msgid "Pointer"
 msgstr "ຕົວຊີ້"
@@ -13062,9 +12851,8 @@ msgstr "ການກະທຳພະລັງ"
 msgid "Power management"
 msgstr "ການຈັດການພະລັງ"
 
-#, fuzzy
 msgid "power profile"
-msgstr "), ໂປຣໄຟລ໌ພ"
+msgstr "ໂປຣໄຟລ໌ພະລັງງານ"
 
 msgid "Power profile drop-ins"
 msgstr "ສ່ວນເສີມໂປຣໄຟລ໌ພະລັງ"
@@ -13093,26 +12881,22 @@ msgstr "ກົດ "
 msgid "Press Print Screen to choose the part of the desktop to capture."
 msgstr "ກົດ Print Screen ເພື່ອເລືອກສ່ວນຂອງໜ້າຈໍເຮັດວຽກທີ່ຈະບັນທຶກ."
 
-#, fuzzy
 msgid "Preview and install fonts"
-msgstr "ຊອກຫາ ແລະ ຕິດຕັ້ງແອັບ"
+msgstr "ເບິ່ງຕົວຢ່າງ ແລະຕິດຕັ້ງຟອນຕ໌"
 
 msgid "Previous gzip/XZ image"
 msgstr "ຮູບພາບ gzip/XZ ກ່ອນໜ້າ"
 
-#, fuzzy
 msgid ""
 "Print\n"
 "Screen"
-msgstr "Print Screen"
+msgstr "ຈັບພາບໂດຍບໍ່ມີແຟລັດ ຫຼືສຽງ."
 
-#, fuzzy
 msgid "Print "
-msgstr "ການພິມ"
+msgstr "ພິມ "
 
-#, fuzzy
 msgid "Print Preview"
-msgstr "Print Screen"
+msgstr "ຕົວຢ່າງການພິມ"
 
 msgid "Print Screen"
 msgstr "Print Screen"
@@ -13136,7 +12920,7 @@ msgid "Printing and scanning ship "
 msgstr "ເຮືອພິມ ແລະ ສະແກນ "
 
 msgid "Printing shows no printers."
-msgstr ""
+msgstr "ການພິມບໍ່ສະແດງເຄື່ອງພິມ."
 
 msgid "Privacy and video playback"
 msgstr "ຄວາມເປັນສ່ວນຕົວ ແລະ ການຫຼິ້ນວິດ"
@@ -13153,27 +12937,23 @@ msgstr "ບັນຫາ"
 msgid "Process"
 msgstr "ຂະບວນການ"
 
-#, fuzzy
 msgid "Process Viewer"
-msgstr "ໂປຣເຊສ"
+msgstr "ຕົວເບິ່ງໂປຣເຊສ"
 
 msgid "Processes"
 msgstr "ໂປຣເຊສ"
 
-#, fuzzy
 msgid "Processes in a terminal"
-msgstr "ການເປີດເທີມນັນ"
+msgstr "ໂປຣເຊສໃນເທີມິນັລ"
 
 msgid "Processor"
 msgstr "ໂປຣເຊເຊີ"
 
-#, fuzzy
 msgid "Project"
-msgstr "ນຳ​ອອກ"
+msgstr "ໂຄງການ"
 
-#, fuzzy
 msgid "Prompt"
-msgstr " ຄຳແນະນຳ"
+msgstr "ສິ່ງທີ່ຖາມ"
 
 msgid "Provenance control"
 msgstr "ການຄວບຄຸມຕົ້ນກຳເນີດ"
@@ -13196,7 +12976,7 @@ msgstr ""
 "ຂອງ build ໃດໜຶ່ງ."
 
 msgid "published by its upstream"
-msgstr ""
+msgstr "ເຜີຍແຜ່ໂດຍໂຄງການຕົ້ນທາງ"
 
 msgid "Pull requests, pushes to "
 msgstr "ຄຳຮ້ອງຂໍດຶງ, ການດັນໄປຍັງ "
@@ -13237,15 +13017,14 @@ msgid "R"
 msgstr "R"
 
 msgid "Radio state and paired devices. The other verbs drive pairing."
-msgstr ""
+msgstr "ສະຖານະວິທະຍຸ ແລະອຸປະກອນທີ່ຈັບຄູ່. ຄຳສັ່ງອື່ນໃຊ້ຄວບຄຸມການຈັບຄູ່."
 
-#, fuzzy
 msgid "Radios and the whole stack."
-msgstr "ວ່າອ່ານລະບົບທັງໝົດແນວໃດ"
+msgstr "ວິທະຍຸ ແລະ stack ທັງໝົດ."
 
 msgid ""
 "Raise the scale to make text and icons larger on a high-resolution display."
-msgstr ""
+msgstr "ເພີ່ມຂະໜາດເພື່ອໃຫ້ຂໍ້ຄວາມ ແລະໄອຄອນໃຫຍ່ຂຶ້ນໃນຈໍຄວາມລະອຽດສູງ."
 
 msgid "RAM / 2"
 msgstr "RAM / 2"
@@ -13271,31 +13050,26 @@ msgstr ""
 " ແພັກເກັດທາງການທີ່ບໍ່ກ່ຽວຂ້ອງຈຶ່ງບໍ່ສາມາດລຶບການແກ້ໄຂອອກໄປແບບງຽບໆໄດ້."
 
 msgid "Read "
-msgstr ""
+msgstr "ອ່ານ "
 
-#, fuzzy
 msgid "Read a PDF, with a "
-msgstr ", ແຕ່ລະອັນມີ "
+msgstr "ອ່ານ PDF ພ້ອມຕົວຊ່ວຍ "
 
 msgid "Read and send mail with the Email application on UFLinux."
 msgstr "ອ່ານ ແລະ ສົ່ງຈົດໝາຍດ້ວຍແອັບຈົດໝາຍໃນ UFLinux."
 
-#, fuzzy
 msgid "Read one JSON request on standard input and run it."
-msgstr ""
-" ອ່ານຄຳຮ້ອງຂໍຂອງມັນຈາກອິນພຸດມາດຕະຖານ\n"
-"; "
+msgstr "ອ່ານຄຳຮ້ອງຂໍ JSON ໜຶ່ງອັນຈາກ standard input ແລ້ວເອີ້ນໃຊ້."
 
 msgid ""
 "Read the two versions side by side, keep what you need, then delete the\n"
-msgstr ""
+msgstr "ອ່ານສອງສຳເນົາທຽບກັນ, ເກັບສິ່ງທີ່ຕ້ອງການ ແລ້ວລຶບໄຟລ໌\n"
 
 msgid "Read what the machine has to say."
-msgstr ""
+msgstr "ອ່ານຂໍ້ຄວາມຈາກເຄື່ອງ."
 
-#, fuzzy
 msgid "Read-only"
-msgstr "ພຽງແຕ່"
+msgstr "ອ່ານຢ່າງດຽວ"
 
 msgid "Reading notifications later"
 msgstr "ການອ່ານການແຈ້ງເຕືອນພາຍຫຼັງ"
@@ -13304,7 +13078,7 @@ msgid ""
 "Reading the index needs a package manager that understands its compression. "
 "That\n"
 "is the capability "
-msgstr ""
+msgstr "ການອ່ານ index ຕ້ອງມີຕົວຈັດການແພັກເກດທີ່ເຂົ້າໃຈການບີບອັດ. ຄວາມສາມາດນີ້ແມ່ນ "
 
 msgid "Real "
 msgstr "ແທ້ "
@@ -13418,19 +13192,17 @@ msgstr "ການຕັ້ງຄ່າ Remote Desktop Services"
 msgid "Remove"
 msgstr "ລົບ​ອອກ"
 
-#, fuzzy
 msgid "Remove an app in "
-msgstr "ເພື່ອລຶບແອັບ, ເປີດມັນຈາກ "
+msgstr "ລຶບແອັບໃນ "
 
 msgid ""
 "Removing a catalogue in Store does not remove the applications installed "
 "from it:\n"
 "they stay and keep working, they simply stop offering updates."
-msgstr ""
+msgstr "ການລຶບລາຍການໃນ Store ບໍ່ໄດ້ລຶບແອັບທີ່ຕິດຕັ້ງຈາກມັນ: ແອັບຍັງຢູ່ແລະໃຊ້ງານໄດ້, ພຽງແຕ່ຈະບໍ່ມີການອັບເດດອີກ."
 
-#, fuzzy
 msgid "Removing an application"
-msgstr "ເປີດ ແລະ ຕິດແອັບພລິເຄຊັນ"
+msgstr "ການລຶບແອັບພລິເຄຊັນ"
 
 msgid "Renderer selection"
 msgstr "ການເລືອກ Renderer"
@@ -13468,7 +13240,7 @@ msgid "Require separate hardware tests"
 msgstr "ຕ້ອງການການທົດສອບຮາດແວແຍກຕ່າງຫາກ"
 
 msgid "Resize"
-msgstr ""
+msgstr "ປັບຂະໜາດ"
 
 msgid "resolved-package inventory"
 msgstr "ສິນຄ້າຄົງຄັງ resolved-package"
@@ -13479,11 +13251,10 @@ msgstr "ເລີ່ມຄືນ"
 msgid "Restart now"
 msgstr "ຣີສະເຕີຕອນນີ້"
 
-#, fuzzy
 msgid ""
 "Restore default\n"
 "wallpaper"
-msgstr "ຟື້ນ"
+msgstr "ກູ້ຄືນ\nວໍເປເປີເລີ່ມຕົ້ນ"
 
 msgid "Restore default wallpaper"
 msgstr "ຟື້ນ"
@@ -13491,15 +13262,13 @@ msgstr "ຟື້ນ"
 msgid "Restore Defaults"
 msgstr "ຟື້ນຟູຄ່າທຳນຽມ"
 
-#, fuzzy
 msgid ""
 "Restore Disk\n"
 "Image"
-msgstr "ຟື້ນຟູມັນ"
+msgstr "ກູ້ຄືນ\nພາບດິສກ໌"
 
-#, fuzzy
 msgid "Restore Disk Image"
-msgstr "ຟື້ນຟູມັນ"
+msgstr "ກູ້ຄືນພາບດິສກ໌"
 
 msgid "Restore it"
 msgstr "ຟື້ນຟູມັນ"
@@ -13517,17 +13286,16 @@ msgid "Retry"
 msgstr "ລອງອີກເທື່ອ"
 
 msgid "Revalidated constantly, so "
-msgstr ""
+msgstr "ກວດຢືນຢັນຊ້ຳຢູ່ຕະຫຼອດ ສະນັ້ນ "
 
 msgid "Revalidated constantly."
-msgstr ""
+msgstr "ກວດຢືນຢັນຊ້ຳເລື້ອຍໆ."
 
 msgid "reveals the "
 msgstr "ສະແດງ "
 
-#, fuzzy
 msgid "Review a downloaded package or bundle."
-msgstr "ເພື່ອທົບທວນສິ່ງທີ່ດາວໂຫຼດ "
+msgstr "ກວດເບິ່ງແພັກເກດ ຫຼືຊຸດທີ່ດາວໂຫຼດມາ."
 
 msgid "Review and finish"
 msgstr "ທົບທວນ ແລະ ສຳເລັດ"
@@ -13586,10 +13354,10 @@ msgid "Root installs recipe dependencies with "
 msgstr "root ຕິດຕັ້ງການເ "
 
 msgid "Rule out the graphics driver."
-msgstr ""
+msgstr "ກວດຫາວ່າໄດຣເວີກຣາຟິກເປັນສາເຫດຫຼືບໍ່."
 
 msgid "Rule out your own settings."
-msgstr ""
+msgstr "ຕັດບັນຫາຈາກການຕັ້ງຄ່າຂອງທ່ານ."
 
 msgid "Run "
 msgstr "ລອດ "
@@ -13598,7 +13366,7 @@ msgid "Run Benchmark"
 msgstr "ແລ່ນ Benchmark"
 
 msgid "Run commands in the terminal to inspect and control your computer."
-msgstr ""
+msgstr "ເອີ້ນຄຳສັ່ງໃນເທີມິນັລເພື່ອກວດເບິ່ງ ແລະຄວບຄຸມຄອມພິວເຕີ."
 
 msgid ""
 "Run privileged builds on a machine you are willing to destroy. The build "
@@ -13619,7 +13387,7 @@ msgstr "ການດຳເນີນ UFLinux ຮູບພາບອຸປະກອ
 
 msgid ""
 "Runs a memory test instead of booting. Appears when the test is installed."
-msgstr ""
+msgstr "ທົດສອບຄວາມຈຳແທນການບູດ. ຈະປາກົດເມື່ອຕິດຕັ້ງຕົວທົດສອບ."
 
 msgid "S"
 msgstr "S"
@@ -13643,27 +13411,25 @@ msgid "Scan"
 msgstr "ສະແກນ"
 
 msgid "Scan on a local or network scanner; appears once printing is on"
-msgstr ""
+msgstr "ສະແກນດ້ວຍເຄື່ອງສະແກນໃນເຄື່ອງ ຫຼືຜ່ານເຄືອຂ່າຍ; ຈະປາກົດເມື່ອເປີດການພິມ"
 
 msgid "Scanning"
 msgstr "ການສະແກນ"
 
 msgid "Scope"
-msgstr ""
+msgstr "ຂອບເຂດ"
 
 msgid "Screen"
 msgstr "ໜ້າຈໍ"
 
-#, fuzzy
 msgid "Screen blanking and suspend timers."
-msgstr " ສຳລັບການຈັບຄູ່ ແລະ ການສົ່ງໄຟລ໌."
+msgstr "ເວລາປິດຈໍ ແລະໂຈະລະບົບ."
 
 msgid "Screen capture"
 msgstr "ການຖ່າຍພາບໜ້າຈໍ"
 
-#, fuzzy
 msgid "Screen Capture"
-msgstr "ການຖ່າຍພາບໜ້າຈໍ"
+msgstr "ຈັບພາບໜ້າຈໍ"
 
 msgid "Screen capture guide"
 msgstr "ຄູ່ມືການຖ່າຍພາບໜ້າຈໍ"
@@ -13672,7 +13438,7 @@ msgid "Screen capture settings"
 msgstr "ການຕັ້ງຄ່າການຖ່າຍພາບໜ້າຈໍ"
 
 msgid "Screen lock is on "
-msgstr ""
+msgstr "ລັອກໜ້າຈໍດ້ວຍ "
 
 msgid "Screenshot and recording overlay"
 msgstr "ຊອບເຄີດສະກຣິນ ແລະ ຊັ້ນປົກຂອງການບັນທຶກ ⟦1⟧"
@@ -13686,9 +13452,8 @@ msgstr "ຮູບໜ້າຈໍກຳລັງຈະຖືກເພີ່ມ"
 msgid "Screenshots and recording"
 msgstr "ສະກຣິດສະກຣິນ ແລະ ການບັນທຶກ ⟦1⟧"
 
-#, fuzzy
 msgid "Screenshots and short screen recordings"
-msgstr "ສະກຣິດສະກຣິນ ແລະ ການບັນທຶກ ⟦1⟧"
+msgstr "ພາບໜ້າຈໍ ແລະວິດີໂອບັນທຶກໜ້າຈໍສັ້ນໆ"
 
 msgid "Search"
 msgstr "ຄົ້ນ​ຫາ"
@@ -13707,15 +13472,14 @@ msgid ""
 "result."
 msgstr "ຄົ້ນຫາ​ລາຍຊື່​ທີ່​ກົງ​ກັບ​ໂປແກຼມ​ທີ່​ຢູ່​ຂ້າງ​ເທິງ​ຂອງ​ເອກະສານ ແລະ ສະແດງ​ການ​ເຮັດ​ໃຫ້​ຜົນ​ທີ່​ໄດ້​ເລືອກ."
 
-#, fuzzy
 msgid "Searching the web Store"
-msgstr "ຮ້ານເວັບ"
+msgstr "ຄົ້ນຫາໃນ Store ຜ່ານເວັບ"
 
 msgid "Secure Boot"
 msgstr "Secure Boot"
 
 msgid "Security and privileges"
-msgstr ""
+msgstr "ຄວາມປອດໄພ ແລະສິດທິ"
 
 msgid "See "
 msgstr "ເບິ່ງ "
@@ -13727,7 +13491,7 @@ msgid "Select "
 msgstr "ເລືອກ "
 
 msgid "Select a copy to manage it."
-msgstr ""
+msgstr "ເລືອກສຳເນົາເພື່ອຈັດການມັນ"
 
 msgid ""
 "Select a display in the preview or its matching tab. Drag it into place or\n"
@@ -13847,9 +13611,8 @@ msgstr "ການຕັ້ງຄ່າບັນຊີ"
 msgid "Settings"
 msgstr "ການ​ຕັ້ງ​ຄ່າ"
 
-#, fuzzy
 msgid "Settings → About"
-msgstr "ການຕັ້ງຄ່າ → ພະລັງງານ"
+msgstr "Settings → About"
 
 msgid "Settings → Appearance"
 msgstr "ການຕັ້ງຄ່າ → ຮູບລັກສະນະ"
@@ -13860,9 +13623,8 @@ msgstr "ການຕັ້ງຄ່າ → ຮູບລັກສະນະ → �
 msgid "Settings → Bluetooth"
 msgstr "ການຕັ້ງຄ່າ → Bluetooth"
 
-#, fuzzy
 msgid "Settings → Date & Time"
-msgstr "ການຕັ້ງຄ່າ → ພາສາ ແລະ ພາກພື້ນ"
+msgstr "Settings → Date & Time"
 
 msgid "Settings → Default Applications"
 msgstr "ການຕັ້ງຄ່າ → ແອັບພລິເຄຊັນມາດຕະຖານ"
@@ -13885,9 +13647,8 @@ msgstr "ການຕັ້ງຄ່າ → ພາສາ ແລະ ພາກພ�
 msgid "Settings → Network"
 msgstr "ການຕັ້ງຄ່າ → ເຄືອຂ່າຍ"
 
-#, fuzzy
 msgid "Settings → Network → Enterprise Wi-Fi"
-msgstr "ການຕັ້ງຄ່າ → ເຄືອຂ່າຍ"
+msgstr "Settings → Network → Enterprise Wi-Fi"
 
 msgid "Settings → NVIDIA Graphics"
 msgstr "ການຕັ້ງຄ່າ → NVIDIA ກຣາ"
@@ -13910,17 +13671,14 @@ msgstr "ການຕັ້ງຄ່າ → ການຖ່າຍສະເປຣ�
 msgid "Settings → Screen Capture"
 msgstr "ການຕັ້ງຄ່າ → ການຖ່າຍສະເປຣນ"
 
-#, fuzzy
 msgid "Settings → Sound"
-msgstr "ການຕັ້ງຄ່າ → ພະລັງງານ"
+msgstr "Settings → Sound"
 
-#, fuzzy
 msgid "Settings → Users"
-msgstr "ການຕັ້ງຄ່າ → ພະລັງງານ"
+msgstr "Settings → Users"
 
-#, fuzzy
 msgid "Settings → Users → Manage → Sign-in screen"
-msgstr "ການຕັ້ງຄ່າ → ຮູບລັກສະນະ → ການເບິ່ງຕົວຢ່າງປ່ອງຢ້ຽມ"
+msgstr "Settings → Users → Manage → Sign-in screen"
 
 msgid "Settings → Window Tiling"
 msgstr "ການຕັ້ງຄ່າ → ການຈັດ"
@@ -13973,9 +13731,8 @@ msgstr "ການຕິດຕັ້ງໃຊ້ "
 msgid "shared XFS root and home"
 msgstr "ຮາກ ແລະ ເຮືອນ XFS ທີ່ແບ່ງປັນ"
 
-#, fuzzy
 msgid "Shift+Print Screen"
-msgstr "Print Screen"
+msgstr "ເອີ້ນແບບຟອມທຳອິດພ້ອມຕົວເລືອກ;"
 
 msgid ""
 "Short answers about Alpine base, networking, systemd, Secure Boot, memory "
@@ -14013,9 +13770,8 @@ msgstr "ສະແດງເມນູບູດ."
 msgid "Show the desktop"
 msgstr "ສະແດງໜ້າຈໍເຮັດວຽກ"
 
-#, fuzzy
 msgid "Show the GRUB menu again. See "
-msgstr "ສະແດງເມນູບູດ."
+msgstr "ສະແດງເມນູ GRUB ອີກຄັ້ງ. ເບິ່ງ "
 
 msgid "Show the virtual desktop Overview"
 msgstr "ສະແດງ​ການ​ສັງເກດ​ເບິ່ງ​ພື້ນ​ທີ່​ເຮັດວຽກ​ເສມືນ"
@@ -14030,13 +13786,13 @@ msgid ""
 "Sign the user out before removing their account. By default, Settings moves "
 "their\n"
 "home folder to a protected location under "
-msgstr ""
+msgstr "ອອກຈາກລະບົບຂອງຜູ້ໃຊ້ກ່ອນລຶບບັນຊີ. ໂດຍຄ່າເລີ່ມຕົ້ນ Settings ຈະຍ້າຍໂຟລເດີຫຼັກຂອງເຂົາໄປຍັງບ່ອນປອດໄພພາຍໃຕ້ "
 
 msgid "Sign-in screen and desktop lock"
-msgstr ""
+msgstr "ໜ້າເຂົ້າລະບົບ ແລະການລັອກເດັສທັອບ"
 
 msgid "Sign-in screen and desktop lock (one)"
-msgstr ""
+msgstr "ໜ້າເຂົ້າລະບົບ ແລະການລັອກເດັສທັອບ (ໜຶ່ງ)"
 
 msgid "Signed APKs plus "
 msgstr "APKs ທີ່ໄດ້ລາຍເຊັນ ບວກ "
@@ -14055,9 +13811,8 @@ msgstr ""
 "ການເຂົ້າລະບົບແລ່ນຕົວເລີ່ມວາລະນ້ອຍໆ ທີ່ກະກຽມສະພາບແວດລ້ອມໜ້າຈໍເຮັດວຽກຂອງເຈົ້າ ແລ້ວ\n"
 "ເປີດຕົວສະຫຼັບຮວມ. ມັນຍົກສຽງ, ຕົວຊ່ວຍພິມ ແລະ "
 
-#, fuzzy
 msgid "Signing key"
-msgstr "ກ"
+msgstr "ກະແຈລົງລາຍເຊັນ"
 
 msgid "Signing keys"
 msgstr "ກ"
@@ -14107,7 +13862,7 @@ msgid "Small footprint."
 msgstr "ພື້ນທີ່ໃຊ້ງານນ້ອຍ."
 
 msgid "SMART attributes"
-msgstr ""
+msgstr "ຄຸນສົມບັດ SMART"
 
 msgid "Snap the focused window to that screen edge"
 msgstr "ດຶງໜ້າຕ່າງທີ່ກຳລັງເນັ້ນໃສ່ໄປທີ່ຂອບຈໍນັ້ນ"
@@ -14122,10 +13877,10 @@ msgid ""
 "Software comes from one signed repository, and every package file is "
 "addressed by\n"
 "its own checksum. See "
-msgstr ""
+msgstr "ຊອບແວມາຈາກຄັງທີ່ລົງລາຍເຊັນອັນດຽວ ແລະໄຟລ໌ແພັກເກດທຸກອັນມີຊື່ຕາມ checksum ຂອງຕົນ. ເບິ່ງ "
 
 msgid "Software on UFLinux is installed, updated and removed as "
-msgstr ""
+msgstr "ຊອບແວໃນ UFLinux ຖືກຕິດຕັ້ງ, ອັບເດດ ແລະລຶບໃນຮູບແບບ "
 
 msgid "Software suites with downloads unavailable offline"
 msgstr "ຊຸດຊອບແວທີ່ການດາວໂຫຼດບໍ່ສາມາດໃຊ້ໄດ້ເມື່ອຢູ່ນອກອິນເ"
@@ -14146,9 +13901,8 @@ msgstr "ສຽງ"
 msgid "Sound and audio"
 msgstr "ສຽງ ແລະ ອາດິໂອ"
 
-#, fuzzy
 msgid "Sound and input"
-msgstr "ສຽງ ແລະ ອາດິໂອ"
+msgstr "ສຽງ ແລະອິນພຸດ"
 
 msgid "Source"
 msgstr "ແຫຼ່ງ"
@@ -14232,23 +13986,21 @@ msgstr "ເລີ່ມ ຫຼື ຮັບປະກັນຂະບວນກາ�
 msgid "Start service"
 msgstr "ເລີ່ມບໍລິການ"
 
-#, fuzzy
 msgid "Start services one at a time."
-msgstr "ເລີ່ມບໍລິການ"
+msgstr "ເລີ່ມບໍລິການທີລະອັນ."
 
-#, fuzzy
 msgid "Start UFlinux"
-msgstr "ລອງ UFlinux"
+msgstr "ເລີ່ມ UFlinux"
 
 msgid "Start with the essentials."
 msgstr "ເລີ່ມດ້ວຍສິ່ງຈຳເປັນ."
 
 msgid "Start with the two lines that tell you most of what a report needs:"
-msgstr ""
+msgstr "ເລີ່ມຈາກສອງແຖວທີ່ບອກຂໍ້ມູນສ່ວນໃຫຍ່ທີ່ຕ້ອງມີໃນລາຍງານ:"
 
 msgid ""
 "Starts the machine without the desktop: a text login, with the network up."
-msgstr ""
+msgstr "ເລີ່ມເຄື່ອງໂດຍບໍ່ເປີດເດັສທັອບ: ໜ້າເຂົ້າລະບົບຂໍ້ຄວາມ ແລະເຄືອຂ່າຍເຮັດວຽກ."
 
 msgid "starts the print scheduler and the network discovery service,"
 msgstr "ເປີດແຜນການພິມ ແລະ ບໍລິການຄົ້ນພົບເຄືອຂ່າຍ,"
@@ -14285,7 +14037,7 @@ msgid "Staying on a supported combination"
 msgstr "ຢູ່ເທິງການປະສົມທີ່ໄດ້ຮັບການສະໜັບສະໜູນ"
 
 msgid "Steps of five, in either direction."
-msgstr ""
+msgstr "ປັບເພີ່ມຫຼືຫຼຸດຄັ້ງລະຫ້າຂັ້ນ."
 
 msgid "Still open"
 msgstr "ຍັງເປີດຢູ່"
@@ -14299,25 +14051,23 @@ msgstr "ເກັບຮັກສາ"
 msgid "Store → Discover"
 msgstr "ເກັບຮັກສາ → ຄົ້ນພົບ"
 
-#, fuzzy
 msgid "Store → Manage → Installed"
-msgstr "ຈັດການ → ຕິດຕັ້ງແລ້ວ"
+msgstr "Store → Manage → Installed"
 
-#, fuzzy
 msgid "Store → Manage → Preferences"
-msgstr "ຈັດການ → ການຕັ້ງຄ່າ"
+msgstr "Store → Manage → Preferences"
 
 msgid "Store and package catalog online"
 msgstr "ຮ້ານອອນລາຍ ແລະ ກາຕາລ໋ອກຊຸດ"
 
 msgid "Store says the catalogue has not been built yet."
-msgstr ""
+msgstr "Store ບອກວ່າລາຍການຍັງບໍ່ຖືກສ້າງ."
 
 msgid "Store sources, refresh interval, install scope."
-msgstr ""
+msgstr "ແຫຼ່ງ Store, ໄລຍະເວລາອັບເດດ, ຂອບເຂດການຕິດຕັ້ງ."
 
 msgid "Store still shows the rest. Check the connection, then "
-msgstr ""
+msgstr "Store ຍັງສະແດງລາຍການທີ່ເຫຼືອ. ກວດການເຊື່ອມຕໍ່ ແລ້ວ "
 
 msgid "Store the same PEM pair as "
 msgstr "ເກັບຄູ່ PEM ຄືກັນ​ເປັນ "
@@ -14328,9 +14078,8 @@ msgstr "store.uflinux.org"
 msgid "Stripped executables: "
 msgstr "ໄຟລ໌ປະຕິບັດທີ່ຖືກຖອດອອກ: "
 
-#, fuzzy
 msgid "Subpackages"
-msgstr " ຊຸດຍ່ອຍ "
+msgstr "ແພັກເກດຍ່ອຍ"
 
 msgid "Super+Down"
 msgstr "Super+Down"
@@ -14367,14 +14116,13 @@ msgid "Suspend"
 msgstr "ພັກເຄື່ອງ"
 
 msgid "Switch the power profile without opening a panel."
-msgstr ""
+msgstr "ສະຫຼັບໂປຣໄຟລ໌ພະລັງງານໂດຍບໍ່ເປີດແຜງ."
 
 msgid "Switch to "
 msgstr "ປ່ຽນໄປຫາ "
 
-#, fuzzy
 msgid "Switch user"
-msgstr "ປ່ຽນໄປຫາ "
+msgstr "ສະຫຼັບຜູ້ໃຊ້"
 
 msgid "Switch workspace"
 msgstr "ປ່ຽນເວທີເຮັດວຽກ"
@@ -14383,11 +14131,10 @@ msgid "switched off by default"
 msgstr "ປິດເປັນເລີ່ມຕົ້ນ"
 
 msgid "Symptom"
-msgstr ""
+msgstr "ອາການ"
 
-#, fuzzy
 msgid "System"
-msgstr "ລະບົບໄຟລ໌"
+msgstr "ຄືຫຍັງ"
 
 msgid "System Information"
 msgstr "ຂໍ້ມູນລະບົບ"
@@ -14396,26 +14143,23 @@ msgid ""
 "System Information lists every storage device the kernel found, with its "
 "model,\n"
 "capacity and driver, and exports the list as a report — see\n"
-msgstr ""
+msgstr "System Information ສະແດງອຸປະກອນເກັບຂໍ້ມູນທຸກອັນທີ່ kernel ພົບ ພ້ອມຮຸ່ນ, ຄວາມຈຸ ແລະໄດຣເວີ ແລະສົ່ງອອກເປັນລາຍງານ — ເບິ່ງ\n"
 
-#, fuzzy
 msgid "System Monitor"
-msgstr "ຂໍ້ມູນລະບົບ"
+msgstr "ຕົວຕິດຕາມລະບົບ"
 
 msgid ""
 "System packages, kernels, applications and the browser share one P-384 key, "
 msgstr "ລະບົບແພລດຟອມ, ເຄຣນ, ໂຄງການ ແລະ ຕົວທ່ອງເວັບ ແບ່ງປັນປຸ່ມ P-384 ດຽວ, "
 
-#, fuzzy
 msgid "System tools"
-msgstr "ເຄື່ອງມື ແລະ ອົງປະກອບຂອງລະບົບ"
+msgstr "ເຄື່ອງມືລະບົບ"
 
 msgid "System tools and components"
 msgstr "ເຄື່ອງມື ແລະ ອົງປະກອບຂອງລະບົບ"
 
-#, fuzzy
 msgid "System-wide defaults live under "
-msgstr "ຄວາມມັກຂອງຜູ້ໃຊ້ຢູ່ພາຍໃຕ້ "
+msgstr "ຄ່າເລີ່ມຕົ້ນລະດັບລະບົບຢູ່ພາຍໃຕ້ "
 
 msgid "Systems obtain kernel updates from "
 msgstr "ລະບົບໄດ້ຮັບການອັບເດດເຄີເນນຈາກ "
@@ -14424,7 +14168,7 @@ msgid "Tab"
 msgstr "Tab"
 
 msgid "Take a picture with the machine's camera"
-msgstr ""
+msgstr "ຖ່າຍຮູບດ້ວຍກ້ອງຂອງເຄື່ອງ"
 
 msgid ""
 "Take screenshots or record part of your UFLinux desktop using the Print "
@@ -14457,9 +14201,8 @@ msgstr "ການ​ຄົ້ນຫາ​ໃນ​ແຖບ​ວຽກ​ສະ
 msgid "Tasks"
 msgstr "ໜ້າວຽກ"
 
-#, fuzzy
 msgid "Templates"
-msgstr "ການອັບເດດ"
+msgstr "Templates"
 
 msgid ""
 "Ten package origins run independently on each architecture. They include "
@@ -14472,7 +14215,7 @@ msgid "Terminal (Ptyxis)"
 msgstr "ເທີມິນາລ໌ (ປຕິກຊິສ)"
 
 msgid "Test memory (Memtest86+)"
-msgstr ""
+msgstr "ທົດສອບໜ່ວຍຄວາມຈຳ (Memtest86+)"
 
 msgid ""
 "Test-only hostapd and dnsmasq packages are not desktop dependencies, and the "
@@ -14487,13 +14230,11 @@ msgstr ""
 "ຂອງການທົດສອບທີ່ຂາດ\n"
 " ຈະເຮັດໃຫ້ຜ່ານ gate ລົ້ມເຫຼວ ແທນທີ່ຈະອ້າງ coverage ໄປຢ່າງງຽບໆ."
 
-#, fuzzy
 msgid "Text Editor"
-msgstr "ເຄື່ອງຮຽບຮຽງຂໍ້ຄວາມ GNOME"
+msgstr "ຕົວແກ້ໄຂຂໍ້ຄວາມ"
 
-#, fuzzy
 msgid "Text installer"
-msgstr "ເຄື່ອງຕິດຕັ້ງແບບອີງໃສ່ໂຕ້ຄວາມ"
+msgstr "ຕົວຕິດຕັ້ງແບບຂໍ້ຄວາມ"
 
 msgid "text setup wizard"
 msgstr "ວິຊາການຕັ້ງຄ່າໂຕ້ຄວາມ"
@@ -14507,7 +14248,7 @@ msgstr "ເຄື່ອງຕິດຕັ້ງແບບອີງໃ"
 msgid ""
 "That control talks to the monitor over DDC/CI, and some monitors ignore it. "
 "Use the monitor's own menu."
-msgstr ""
+msgstr "ຕົວຄວບຄຸມນັ້ນສື່ສານກັບຈໍຜ່ານ DDC/CI ແລະຈໍບາງຮຸ່ນບໍ່ຕອບສະໜອງ. ໃຊ້ເມນູຂອງຈໍເອງ."
 
 msgid ""
 "That device tree describes the display pipeline and its HDMI output, so a "
@@ -14525,7 +14266,7 @@ msgid ""
 "That is the fifteen-second rollback: a mode the panel cannot confirm is "
 "reverted, so a monitor that cannot show it does not leave you blind. Try a "
 "lower resolution or a smaller scale."
-msgstr ""
+msgstr "ນັ້ນແມ່ນການຍ້ອນກັບໃນ 15 ວິນາທີ: ຮູບແບບທີ່ແຜງບໍ່ສາມາດຢືນຢັນໄດ້ຈະຖືກຍ້ອນກັບ ດັ່ງນັ້ນຈໍທີ່ສະແດງມັນບໍ່ໄດ້ຈະບໍ່ປະໃຫ້ທ່ານມືດບອດ. ລອງຄວາມລະອຽດຕ່ຳລົງ ຫຼືຂະໜາດນ້ອຍລົງ."
 
 msgid ""
 "That is why two of the six targets are labelled experimental and why release "
@@ -14536,9 +14277,8 @@ msgstr ""
 "ເຫດຜົນທີ່ໝາຍເຫດການເຜີຍແຜ່ອະທິບາຍຮູບພາບອຸປະກອນ\n"
 "ວ່າເປັນຕົວຢ່າງເບິ່ງລ່ວງໜ້າ."
 
-#, fuzzy
 msgid "That third package also carries "
-msgstr "ແພັກເກັດ desktop ຍັງຕິດຕ "
+msgstr "ແພັກເກດທີສາມນັ້ນຍັງມີ "
 
 msgid "the "
 msgstr "ດັ່ງ "
@@ -14563,7 +14303,7 @@ msgstr ""
 
 msgid ""
 "The actions that ask, and what they are allowed to do, are listed below."
-msgstr ""
+msgstr "ລາຍການການກະທຳທີ່ຖາມລະຫັດ ແລະສິ່ງທີ່ອະນຸຍາດໃຫ້ເຮັດ ຢູ່ດ້ານລຸ່ມ."
 
 msgid "The Adreno GPU firmware is in the initramfs too."
 msgstr "ເຟີມແວ Adreno GPU ກໍຢູ່ໃນ initramfs ນຳ."
@@ -14571,9 +14311,8 @@ msgstr "ເຟີມແວ Adreno GPU ກໍຢູ່ໃນ initramfs ນຳ."
 msgid "The Applications page in UFLinux Files showing installed apps"
 msgstr "ໜ້າແອັບພລິເຄຊັນໃນໄຟລ໌ UFlinux ສະແດງແອັບພລິເຂຊັນທີ່ຕິດຕັ້ງແລ້ວ"
 
-#, fuzzy
 msgid "The applications UFLinux builds or republishes itself."
-msgstr "ໜ້າແອັບພລິເຄຊັນໃນໄຟລ໌ UFlinux ສະແດງແອັບພລິເຂຊັນທີ່ຕິດຕັ້ງແລ້ວ"
+msgstr "ແອັບທີ່ UFLinux ສ້າງ ຫຼືເຜີຍແຜ່ຄືນເອງ."
 
 msgid ""
 "The base system installs from the signed media repository. After "
@@ -14598,7 +14337,7 @@ msgstr ""
 " ແລະ ຂຽນອິມັງແບບເປັນເອກະລາດໄປຍັງ "
 
 msgid "The brightness slider does nothing on an external monitor."
-msgstr ""
+msgstr "ແຖບປັບຄວາມສະຫວ່າງບໍ່ມີຜົນເມື່ອໃຊ້ຈໍພາຍນອກ."
 
 msgid "The browser client"
 msgstr "ຄລານເຕີເບຣວຊີ"
@@ -14615,7 +14354,7 @@ msgid "The build uses Clang, ThinLTO where supported, and "
 msgstr "ການສ້າງໃຊ້ Clang, ThinLTO ບ່ອນທີ່ຮອງຮັບ ແລະ "
 
 msgid "The button is a link of the form "
-msgstr ""
+msgstr "ປຸ່ມນີ້ແມ່ນລິ້ງຮູບແບບ "
 
 msgid ""
 "The card waits briefly for its first images and shows icons for windows it "
@@ -14642,7 +14381,7 @@ msgid ""
 "searching the web for a UFLinux package usually finds this documentation "
 "rather than\n"
 "the catalog."
-msgstr ""
+msgstr "ລາຍການຈະດາວໂຫຼດຄັ້ງດຽວ ແລະຄົ້ນຫາພາຍໃນບຣາວເຊີ ສະນັ້ນຜົນຄົ້ນຫາປາກົດຂະນະພິມ ແລະບໍ່ສົ່ງຄຳຄົ້ນຫາໄປໃສ. ເວັບໄຊເປັນພາບສຳເນົາຂອງຄັງ ທີ່ສ້າງໃໝ່ມື້ລະຄັ້ງ ດັ່ງນັ້ນສິ່ງທີ່ເຜີຍແຜ່ໃນຊົ່ວໂມງລ່າສຸດອາດຍັງບໍ່ປາກົດ — Store ໃນເຄື່ອງອ່ານຄັງສົດຈຶ່ງເຫັນກ່ອນ. Store ຜ່ານເວັບບໍ່ຖືກຈັດດັດຊະນີໂດຍຕັ້ງໃຈ ສະນັ້ນການຄົ້ນເວັບຫາແພັກເກດ UFLinux ມັກຈະພົບເອກະສານນີ້ແທນລາຍການ."
 
 msgid "the catalogue, the search index, the downloaded indexes and the icons"
 msgstr "ຄາຕາລັອກ, ດັດຊະນີການຄົ້ນຫາ, ດັດຊະນີທີ່ດາວ"
@@ -14658,7 +14397,7 @@ msgid ""
 "against, and UFLinux keeps the clock in step with public time servers "
 "through\n"
 "ConnMan. See "
-msgstr ""
+msgstr "ໂມງມີຄວາມສຳຄັນ: ໃບຮັບຮອງຈະດີໄດ້ເທົ່າກັບເວລາທີ່ໃຊ້ກວດມັນ ແລະ UFLinux ປັບໂມງໃຫ້ຕົງກັບເຊີບເວີເວລາສາທາລະນະຜ່ານ ConnMan. ເບິ່ງ "
 
 msgid ""
 "The clock opens a popover with a month-navigable calendar and a notification "
@@ -14675,12 +14414,12 @@ msgstr ""
 "ຢູ່ມຸມລຸ່ມຂວາ ທາງເທິງແຖບໜ້າວຽກ."
 
 msgid "The clock popover with a calendar and the notification list"
-msgstr ""
+msgstr "ໜ້າປັອບອັບໂມງພ້ອມປະຕິທິນ ແລະລາຍການແຈ້ງເຕືອນ"
 
 msgid ""
 "The commands UFLinux adds to a standard Alpine system, what each one takes, "
 "and where your own settings are stored."
-msgstr ""
+msgstr "ຄຳສັ່ງທີ່ UFLinux ເພີ່ມໃຫ້ລະບົບ Alpine ມາດຕະຖານ, ແຕ່ລະຄຳສັ່ງຮັບຄ່າຫຍັງ ແລະເກັບການຕັ້ງຄ່າສ່ວນຕົວໄວ້ບ່ອນໃດ."
 
 msgid "the compressor"
 msgstr "ເຄື່ອງອັດ"
@@ -14785,7 +14524,7 @@ msgid ""
 "outgoing connections — DNS, time, updates — and does not accept incoming "
 "ones.\n"
 "Two things change that, and both are your decision:"
-msgstr ""
+msgstr "ພາບເດັສທັອບບໍ່ໄດ້ຕິດຕັ້ງ SSH server, web server ຫຼື print server ຂອງຕົນເອງ ສະນັ້ນເຄື່ອງໃນເຄືອຂ່າຍເກືອບບໍ່ເປີດຮັບການເຊື່ອມຕໍ່ໃດໆ: ມັນຮ້ອງຂໍການເຊື່ອມຕໍ່ຂາອອກ — DNS, ເວລາ, ອັບເດດ — ແຕ່ບໍ່ຮັບການເຊື່ອມຕໍ່ຂາເຂົ້າ. ມີສອງສິ່ງທີ່ປ່ຽນສະພາບນີ້ ແລະທັງສອງແມ່ນການຕັດສິນໃຈຂອງທ່ານ:"
 
 msgid ""
 "The desktop includes Files, Software, System Information, Mission Center, "
@@ -14805,9 +14544,8 @@ msgstr ""
 "ເປີດຕົວຢ່າງໃນ ເອກະສານ ເພື່ອທົດລອງໃຊ້ຮູບໂຕ້ຖຽງ ຫຼື ເບິ່ງກ່ອນ, ຫຼື ກົດຂວາ​ໃສ່​ໃນ​ໂຕ້ຖ່າຍ ເພື່ອສ້າງ​ເອກະສານ​"
 "ຈາກ​ແບບຟອມ​ທີ່​ໄດ້​ລວມ​ໄວ້. ເບິ່ງ "
 
-#, fuzzy
 msgid "The desktop itself"
-msgstr "ໂຕະເຮັດວຽກທັງໝົດ"
+msgstr "ຕົວເດັສທັອບເອງ"
 
 msgid "The desktop meta package pulls in "
 msgstr "ແພັກເກັດ meta ຂອງ desktop ດຶງເຂົ້າ "
@@ -14845,10 +14583,10 @@ msgstr ""
 "ໃນແທຣັດສະໜາມຢູ່ "
 
 msgid "The desktop starts, but animations stutter or a window is garbled."
-msgstr ""
+msgstr "ເດັສທັອບເລີ່ມຂຶ້ນ ແຕ່ພາບເຄື່ອນໄຫວກະຕຸກ ຫຼືໜ້າຕ່າງມີພາບເສຍ."
 
 msgid "The desktop, its settings, the session, defaults, installer and tools."
-msgstr ""
+msgstr "ເດັສທັອບ, ການຕັ້ງຄ່າ, session, ຄ່າເລີ່ມຕົ້ນ, ຕົວຕິດຕັ້ງ ແລະເຄື່ອງມື."
 
 msgid ""
 "The device build stage has tests for disk geometry, identifiers, package "
@@ -14862,11 +14600,10 @@ msgstr ""
 "ກັບອິນເດັກ Alpine ທີ່ດຳເນີນງານ ແລະ ອິນເດັກ Nura ທີ່ຍຶດຄົງ."
 
 msgid "The Email app asking you to add your first account"
-msgstr ""
+msgstr "ແອັບ Email ຖາມໃຫ້ເພີ່ມບັນຊີທຳອິດ"
 
-#, fuzzy
 msgid "The entries"
-msgstr "ໄລຍະຕ່າງໆ"
+msgstr "ລາຍການ"
 
 msgid "The ESP carries both boot chains, and both read the same generated "
 msgstr "ESP ຖືທັງສອງລະບົບຕໍ່ເນື່ອງການບູດ, ແລະ ທັງສອງອ່ານຜົນທີ່ສ້າງຂ "
@@ -14899,19 +14636,19 @@ msgid "The Files index also powers "
 msgstr "ລາຍການ​ບັນທຶກ​ຂອງ​ໄຟລ໌​ຍັງ​ມີ​ພະລັງ "
 
 msgid "The files that begin "
-msgstr ""
+msgstr "ໄຟລ໌ທີ່ຂຶ້ນຕົ້ນດ້ວຍ "
 
 msgid ""
 "The first is what the session thinks it is running, the second is the "
 "graphics path\n"
 "the compositor chose. "
-msgstr ""
+msgstr "ແຖວທຳອິດແມ່ນສິ່ງທີ່ session ຄິດວ່າກຳລັງໃຊ້ ແຖວທີສອງແມ່ນເສັ້ນທາງກຣາຟິກທີ່ compositor ເລືອກ. "
 
 msgid "The first plain launch of "
-msgstr ""
+msgstr "ການເປີດ Music Player ຕາມປົກກະຕິຄັ້ງທຳອິດ "
 
 msgid "The Flatpak route"
-msgstr ""
+msgstr "ເສັ້ນທາງ Flatpak"
 
 msgid ""
 "The flyout is a grid of square icons above the panel, four to eight columns "
@@ -15144,7 +14881,7 @@ msgid ""
 "the\n"
 "same way every time and the countdown only slows it down. To bring it back, "
 "open\n"
-msgstr ""
+msgstr "ຕົວຕິດຕັ້ງປິດເມນູເມື່ອເຮັດສຳເລັດ ເພາະເຄື່ອງບູດແບບດຽວກັນທຸກຄັ້ງ ແລະການນັບຖອຍຫຼັງພຽງແຕ່ຖ່ວງເວລາ. ເພື່ອເອີ້ນມັນກັບຄືນ ໃຫ້ເປີດ\n"
 
 msgid ""
 "The installer writes the system unencrypted, which is what makes a system "
@@ -15152,13 +14889,13 @@ msgid ""
 "boots everywhere also boot on a machine with an unusual controller. Encrypt "
 "the\n"
 "data that leaves the machine: "
-msgstr ""
+msgstr "ຕົວຕິດຕັ້ງຂຽນລະບົບໂດຍບໍ່ເຂົ້າລະຫັດ ຊຶ່ງເຮັດໃຫ້ລະບົບທີ່ບູດໄດ້ທຸກບ່ອນ ຍັງບູດໄດ້ໃນເຄື່ອງທີ່ມີ controller ຜິດປົກກະຕິ. ໃຫ້ເຂົ້າລະຫັດຂໍ້ມູນທີ່ອອກຈາກເຄື່ອງ: "
 
 msgid ""
 "The installer's optional suites — Office, Graphics, Development, HTPC,\n"
 "Virtualization and Gaming — add larger collections in one step. Choose them\n"
 "while installing, or install the same packages later from Store."
-msgstr ""
+msgstr "ຊຸດທາງເລືອກຂອງຕົວຕິດຕັ້ງ — Office, Graphics, Development, HTPC, Virtualization ແລະ Gaming — ເພີ່ມຊຸດແອັບຂະໜາດໃຫຍ່ໃນຂັ້ນຕອນດຽວ. ເລືອກມັນຂະນະຕິດຕັ້ງ ຫຼືຕິດຕັ້ງແພັກເກດດຽວກັນພາຍຫຼັງຈາກ Store."
 
 msgid ""
 "The IronRDP-based remote desktop server — per-user private sessions, a "
@@ -15174,7 +14911,7 @@ msgid "The kernel command line uses "
 msgstr "ແຖບຄຳສັ່ງ kernel ໃຊ້ "
 
 msgid "The kernel flavours, their modules and the NVIDIA driver pair."
-msgstr ""
+msgstr "ລຸ້ນ kernel, ໂມດູນ ແລະຊຸດໄດຣເວີ NVIDIA."
 
 msgid ""
 "The kernel is installed from an APK and its version is pinned on the device "
@@ -15195,9 +14932,8 @@ msgstr ""
 "ເຄີເນລບໍ່ໄດ້ຖືກຄອມໄພເລທີ່ນີ້. ຂັ້ນຕອນທຳອິດຂອງການຣັນຈະເລືອກເອົາເວີຊັນຫຼ້າສຸດຂອງຮ່ອງເກັບເຄີເນລ\n"
 " ແລະ ສົ່ງອອກແທກນັ້ນເປັນ "
 
-#, fuzzy
 msgid "The key is installed by the "
-msgstr "ເຄີເນນທີ່ຕິດຕັ້ງແລ້ວແມ່ນ "
+msgstr "ກະແຈຖືກຕິດຕັ້ງໂດຍແພັກເກດ "
 
 msgid "the layout, and every size"
 msgstr "ການຈັດວາງ ແລະ ທຸກຂະໜາດ"
@@ -15213,7 +14949,7 @@ msgid ""
 "component it is. Alpine publishes no application metadata of its own, so "
 "without this line a program is a package with a name, not an entry in a "
 "catalogue."
-msgstr ""
+msgstr "ແຖວທີ່ບອກ Store ວ່າແພັກເກດນີ້ແມ່ນແອັບ ແລະເປັນ component ໃດ. Alpine ບໍ່ມີ metadata ແອັບເອງ ສະນັ້ນຖ້າບໍ່ມີແຖວນີ້ ໂປຣແກຣມຈະເປັນພຽງແພັກເກດທີ່ມີຊື່ ບໍ່ແມ່ນລາຍການໃນຄັງ."
 
 msgid "The live image includes the "
 msgstr "ຮູບພາບສົດປະກອບມີ "
@@ -15225,7 +14961,7 @@ msgid "The live media carries "
 msgstr "ສື່​ທີ່​ມີ​ຊີວິດ​ຈະ​ນຳ​ເອົາ "
 
 msgid "The live media shows its own menu for thirty seconds on every boot: "
-msgstr ""
+msgstr "ສື່ Live ສະແດງເມນູຂອງຕົນເປັນເວລາ 30 ວິນາທີໃນທຸກການບູດ: "
 
 msgid ""
 "The live root unpacks the desktop into tmpfs, whose default capacity is 75% "
@@ -15257,12 +14993,11 @@ msgstr ""
 "ການສະແດງສົດເຮັດວຽກທັງໝົດຈາກສື່ ແລະ ບໍ່ຕ້ອງການການເຊື່ອມຕໍ່ເຄືອຂ່າຍເພື່ອ\n"
 "ເຂົ້າເຖິງໜ້າຈໍເດັສຄທອບ. ສອງຢ່າງທີ່ຄວນຮູ້:"
 
-#, fuzzy
 msgid "The local greeter runs inside "
-msgstr "ຜູ້ຕ້ອນຮັບແມ່ນ ReGreet ທີ່ດຳເນີນຢູ່ພາຍໃນ "
+msgstr "ໜ້າຕ້ອນຮັບໃນເຄື່ອງເຮັດວຽກຢູ່ໃນ "
 
 msgid "The local sign-in screen selects the last user. Choose "
-msgstr ""
+msgstr "ໜ້າເຂົ້າລະບົບໃນເຄື່ອງຈະເລືອກຜູ້ໃຊ້ຄົນລ່າສຸດ. ເລືອກ "
 
 msgid ""
 "The login form posts to the gateway, which authenticates through the same "
@@ -15279,16 +15014,16 @@ msgstr ""
 "RDP ທີ່ແທ້ຈິງ. ບໍ່ມີຫຍັງກ່ຽວກັບເຊສຊັນທີ່ຖືກເກັບໄວ້ຢູ່ຟາມເຊີເວີ ນອກຈາກໂທເຄນ."
 
 msgid "The main Flatpak site. Most vendors publish here first."
-msgstr ""
+msgstr "ເວັບໄຊ Flatpak ຫຼັກ. ຜູ້ຂາຍສ່ວນໃຫຍ່ເຜີຍແຜ່ທີ່ນີ້ກ່ອນ."
 
 msgid "The mapping is handled by "
 msgstr "ການຈັດຕຳແໜ່ງຖືກຈັດການໂດຍ "
 
 msgid "The media is write-protected or mounted read-only."
-msgstr ""
+msgstr "ສື່ຖືກປ້ອງກັນການຂຽນ ຫຼືເຊື່ອມຕໍ່ໃນໂໝດອ່ານຢ່າງດຽວ."
 
 msgid "The menu then waits five seconds. "
-msgstr ""
+msgstr "ຈາກນັ້ນເມນູຈະລໍຖ້າຫ້າວິນາທີ. "
 
 msgid "The module index is regenerated for the installed kernel."
 msgstr "ດັດຊະນີໂມດູນຖືກສ້າງໃໝ່ສຳລັ"
@@ -15309,12 +15044,12 @@ msgstr "ປຸ່ມມາລະຕິເມດຖືກຜູກໄວ້ໃນ
 msgid ""
 "The name UFLinux shows, when the upstream name is a project name rather than "
 "what the program is. "
-msgstr ""
+msgstr "ຊື່ທີ່ UFLinux ສະແດງ ເມື່ອຊື່ຕົ້ນທາງເປັນຊື່ໂຄງການ ບໍ່ແມ່ນຊື່ທີ່ບອກວ່າໂປຣແກຣມເຮັດຫຍັງ. "
 
 msgid ""
 "The name, icon, comment, categories and search keywords in the Start menu, "
 "the panel and Files."
-msgstr ""
+msgstr "ຊື່, ໄອຄອນ, ຄຳເຫັນ, ໝວດໝູ່ ແລະຄຳຄົ້ນຫາໃນເມນູ Start, ແຜງ ແລະ Files."
 
 msgid ""
 "The net ISO reduction is 3.00 MiB: the initramfs shrank, the modloop grew, "
@@ -15336,14 +15071,13 @@ msgstr ""
 "ບວກກັບຊຸດແປ້ນຂອງ Orange Pi RV2 ແລະ "
 
 msgid "The normal boot: graphical desktop, quiet messages, startup animation."
-msgstr ""
+msgstr "ການບູດປົກກະຕິ: ເດັສທັອບກຣາຟິກ, ຂໍ້ຄວາມງຽບ ແລະພາບເຄື່ອນໄຫວເລີ່ມລະບົບ."
 
 msgid "The onboard AIC USB Wi-Fi device ("
 msgstr "ອຸປະກອນ AIC USB Wi-Fi ທີ່ຕິດຢູ່ເທິງເຮືອ ("
 
-#, fuzzy
 msgid "The optional "
-msgstr " ຕົວ​ເລືອກ​ໃນ\n"
+msgstr "ຊຸດ "
 
 msgid ""
 "The optional Nura repository is a separate distribution. When the Alpine "
@@ -15407,7 +15141,7 @@ msgid "The package manager is "
 msgstr "ຕົວຈັດການຊຸດແມ່ນ "
 
 msgid "The package manager is too old for the repository format. Follow the "
-msgstr ""
+msgstr "ຕົວຈັດການແພັກເກດເກົ່າເກີນໄປສຳລັບຮູບແບບຄັງ. ເຮັດຕາມ "
 
 msgid "The package set is the desktop meta plus the UFLinux "
 msgstr "ຊຸດ package ແມ່ນ desktop meta ບວກກັບ UFLinux "
@@ -15415,13 +15149,10 @@ msgstr "ຊຸດ package ແມ່ນ desktop meta ບວກກັບ UFLinux "
 msgid ""
 "The packaged copy is smaller, uses the system libraries, and updates with\n"
 "everything else."
-msgstr ""
+msgstr "ສຳເນົາທີ່ຕິດຕັ້ງຈາກແພັກເກດມີຂະໜາດນ້ອຍກວ່າ ໃຊ້ຫ້ອງສະໝຸດຂອງລະບົບ ແລະອັບເດດພ້ອມສິ່ງອື່ນໆ."
 
-#, fuzzy
 msgid "The page names are "
-msgstr ""
-". ຊື່ຊຸດ\n"
-"ແມ່ນ "
+msgstr "ຊື່ໜ້າແມ່ນ "
 
 msgid ""
 "The page tells you the truth in words: whether printing is off, enabled at "
@@ -15454,7 +15185,7 @@ msgstr ""
 "ຕາຕະລາງເສັ້ນທາງບໍ່ເຄີຍຖືກລຶບໃຫ້ສະອາດ. ເສັ້ນທາງ IPv4 ແລະ IPv6 ປັດຈຸບັນສາມາດເຫັນໄດ້ໃນ UI."
 
 msgid "The panel, Start menu or desktop icons stopped behaving."
-msgstr ""
+msgstr "ແຜງ, ເມນູ Start ຫຼືໄອຄອນເດັສທັອບເຮັດວຽກຜິດປົກກະຕິ."
 
 msgid "The physical power button"
 msgstr "ປຸ່ມກຳລັງທາງກາຍະພາບ"
@@ -15489,7 +15220,7 @@ msgstr ""
 "ເລີ່ມຕົ້ນຢູ່ເທິງດິສກໜຶ່ງ."
 
 msgid "The Printing page in Settings with the enable switch"
-msgstr ""
+msgstr "ໜ້າການພິມໃນ Settings ພ້ອມສະວິດເປີດໃຊ້"
 
 msgid ""
 "The progress bar shows the current installation stage. You can retry or "
@@ -15506,17 +15237,16 @@ msgstr ""
 "ແລ້ວເປີດຄືນເພື່ອເບິ່ງຄວາມຄືບໜ້າ."
 
 msgid "The Ptyxis terminal running a few commands"
-msgstr ""
+msgstr "ເທີມິນັລ Ptyxis ກຳລັງເອີ້ນຄຳສັ່ງສອງສາມອັນ"
 
 msgid "The radio is off until you ask."
-msgstr ""
+msgstr "ວິທະຍຸຖືກປິດໄວ້ຈົນກວ່າທ່ານຈະສັ່ງໃຊ້."
 
 msgid "The real BusyBox "
 msgstr "BusyBox ຕົວຈິງ "
 
-#, fuzzy
 msgid "The recipe"
-msgstr "ຄລານເຕີເບຣວຊີ"
+msgstr "ສູດສ້າງ"
 
 msgid ""
 "The recorder reads state and metadata; it does not change hardware settings "
@@ -15554,7 +15284,7 @@ msgid "the repositories themselves, which stay the system's"
 msgstr "ຕົວ repository ເອງ, ເຊິ່ງຄົງເປັນຂອງລະບົບ"
 
 msgid "The root account exists but has no usable password, so "
-msgstr ""
+msgstr "ບັນຊີ root ມີຢູ່ ແຕ່ບໍ່ມີລະຫັດທີ່ໃຊ້ໄດ້ ສະນັ້ນ "
 
 msgid ""
 "The root partition grows to fill the virtual disk on first boot, so "
@@ -15570,11 +15300,8 @@ msgstr "ເມນູບໍລິບົດ Files ແບບມົນ ພ້ອມ�
 msgid "the same "
 msgstr "ຄືກັນ "
 
-#, fuzzy
 msgid "The same address serves four architectures — "
-msgstr ""
-"ດັດຊະນີທີ່ໄດ້ລົງນາມສຳລັບແຕ່ລະ\n"
-"ສະຖາປັ "
+msgstr "ທີ່ຢູ່ດຽວກັນຮອງຮັບສີ່ສະຖາປັດຕະຍະກຳ — "
 
 msgid "The same menu, for keyboards with only one Super key"
 msgstr "ເມນູດຽວກັນ, ສຳລັບແປ້ນພິມທີ່ມີພຽງປຸ່ມ Super ໜຶ່ງ"
@@ -15594,12 +15321,11 @@ msgid ""
 "the same, plus the latest NVIDIA open GPU kernel modules as a third package"
 msgstr "ຄືກັນ, ບວກກັບໂມດູນເຄີເນນ GPU ແບບເປີດ NVIDIA ລ່າ"
 
-#, fuzzy
 msgid "The screen"
-msgstr "ລັອກໜ້າຈໍ"
+msgstr "ໜ້າຈໍ"
 
 msgid "The screen locks me out when I connect remotely."
-msgstr ""
+msgstr "ໜ້າຈໍລັອກຂ້ອຍອອກເມື່ອເຊື່ອມຕໍ່ຈາກທາງໄກ."
 
 msgid ""
 "The search field takes focus when available. Arrow keys move through results "
@@ -15649,15 +15375,11 @@ msgstr ""
 "ບ່ອນເກັບຂໍ້ມູນ UFLinux ທີ່ລົງນາມແລ້ວ ສຳ ລັບ​ຄໍ​ແວ​ລະບົບ, ເຄຣນ ແລະ ແອັບພລິເຄຊັນ, ພ້ອມ​ທັງ Alpine ທີ່​"
 "ເໝາະສົມ "
 
-#, fuzzy
 msgid "The signed, compressed index for one architecture."
-msgstr ""
-"ດັດຊະນີທີ່ໄດ້ລົງນາມສຳລັບແຕ່ລະ\n"
-"ສະຖາປັ "
+msgstr "index ບີບອັດທີ່ລົງລາຍເຊັນສຳລັບສະຖາປັດຕະຍະກຳໜຶ່ງ."
 
-#, fuzzy
 msgid "The signing key."
-msgstr "ກ"
+msgstr "ກະແຈລົງລາຍເຊັນ."
 
 msgid "the Simp1e scheme and its Adwaita-dark variant (two)"
 msgstr "ແຜນ Simp1e ແລະຮູບແບບ Adwaita-dark ຂອງມ"
@@ -15730,14 +15452,13 @@ msgstr ""
 msgid ""
 "The Store page: summary, description, screenshots, licence, homepage, "
 "categories."
-msgstr ""
+msgstr "ໜ້າ Store: ບົດສະຫຼຸບ, ຄຳອະທິບາຍ, ພາບໜ້າຈໍ, ໃບອະນຸຍາດ, ໜ້າຫຼັກ ແລະໝວດໝູ່."
 
 msgid "The store's source is "
 msgstr "ແຫຼ່ງຂອງຮ້ານແມ່ນ "
 
-#, fuzzy
 msgid "The swap file "
-msgstr "ໄຟລ໌ສະວາບ"
+msgstr "ໄຟລ໌ swap "
 
 msgid "The swapfile"
 msgstr "ໄຟລ໌ສະວາບ"
@@ -15783,7 +15504,7 @@ msgstr "ສອງ "
 msgid ""
 "The UFLinux boot menu, what each entry does, and how to get a machine back "
 "when the desktop will not start."
-msgstr ""
+msgstr "ເມນູບູດຂອງ UFLinux, ລາຍການແຕ່ລະອັນເຮັດຫຍັງ ແລະວິທີກູ້ເຄື່ອງເມື່ອເດັສທັອບເລີ່ມບໍ່ໄດ້."
 
 msgid ""
 "the UFLinux C library: runtime, dev, debug, utils, libintl (five) — see "
@@ -15812,7 +15533,7 @@ msgstr ""
 "ແບບຄ່າເລີ່ມຕົ້ນ, ແລະ ການປັບແຕ່ງ I/O ແລະ ໜ່ວຍຄວາມຈຳທີ່ລະບົບນຳໃຊ້."
 
 msgid "The UFLinux login screen with one account selected and a Login button"
-msgstr ""
+msgstr "ໜ້າເຂົ້າລະບົບ UFLinux ທີ່ເລືອກບັນຊີໜຶ່ງ ແລະມີປຸ່ມ Login"
 
 msgid ""
 "The UFLinux Settings window uses GTK4 and libadwaita. It shares page logic\n"
@@ -15828,7 +15549,7 @@ msgid "The UFLinux Web Browser in its dark appearance"
 msgstr "ເວັບໄຊເບຣາວເຊີ UFLinux ໃນຮູບລັກສະນະມືດ"
 
 msgid "The UFLinux web Store front page with featured apps"
-msgstr ""
+msgstr "ໜ້າຫຼັກ Store ເວັບຂອງ UFLinux ພ້ອມແອັບແນະນຳ"
 
 msgid "The uncompressed image is 6144 MiB, or 5120 MiB for "
 msgstr "ຮູບພາບທີ່ບໍ "
@@ -15843,16 +15564,16 @@ msgid "The upstream bootloader splash is kept unaltered as "
 msgstr "ພາບ splash ຂອງ bootloader ທາງດ້ານເທິງຖືກຮັກສາໄວ້ໂດຍບໍ່ປ່ຽນແປງ "
 
 msgid "The upstream source is pinned to a release or commit with a checksum."
-msgstr ""
+msgstr "ຊອດໂຄດຕົ້ນທາງຖືກລັອກໄວ້ທີ່ release ຫຼື commit ພ້ອມ checksum."
 
 msgid "The USB RTL8153 Ethernet device ("
 msgstr "ອຸປະກອນ Ethernet USB RTL8153 ("
 
 msgid "The volume is encrypted. Enter its passphrase to open it."
-msgstr ""
+msgstr "ວໍລຸມຖືກເຂົ້າລະຫັດ. ປ້ອນວະລີຜ່ານເພື່ອເປີດ."
 
 msgid "The volume is nearly full, so a copy into it may fail."
-msgstr ""
+msgstr "ວໍລຸມໃກ້ເຕັມແລ້ວ ສະນັ້ນການຄັດລອກໄຟລ໌ເຂົ້າໄປອາດລົ້ມເຫຼວ."
 
 msgid ""
 "The volume, brightness and mute verbs are what the keyboard's media keys "
@@ -15862,7 +15583,7 @@ msgid ""
 "a password-free action passes JSON on standard input; the password is never "
 "an\n"
 "argument, so it cannot appear in a process list."
-msgstr ""
+msgstr "ຄຳສັ່ງສຽງດັງ, ຄວາມສະຫວ່າງ ແລະປິດສຽງ ແມ່ນສິ່ງທີ່ປຸ່ມສື່ຂອງແປ້ນພິມໃຊ້ ສະນັ້ນການຜູກປຸ່ມທີ່ທ່ານຕັ້ງເອງກໍໃຊ້ຄຳສັ່ງດຽວກັນໄດ້. ສະຄຣິບທີ່ຕ້ອງເຮັດວຽກໂດຍບໍ່ມີລະຫັດຜ່ານສົ່ງ JSON ຜ່ານ standard input; ລະຫັດຜ່ານບໍ່ເຄີຍເປັນ argument ຈຶ່ງບໍ່ປາກົດໃນລາຍການໂປຣເຊສ."
 
 msgid "The wallpaper chooser starts in the bundled collection, and\n"
 msgstr "ເຄື່ອງເລືອກຜ້າປູຝາເລີ່ມຈາກຊຸດສິ່ງລວມ ແລະ\n"
@@ -15878,13 +15599,13 @@ msgid "The web Store"
 msgstr "ຮ້ານເວັບ"
 
 msgid "The web Store lists apps you can install on UFLinux."
-msgstr ""
+msgstr "Store ເວັບສະແດງແອັບທີ່ຕິດຕັ້ງໃນ UFLinux ໄດ້."
 
 msgid "The web, with uBlock Origin and a codec filter"
-msgstr ""
+msgstr "ເວັບ, ພ້ອມ uBlock Origin ແລະຕົວກອງ codec"
 
 msgid "The window layouts you saved."
-msgstr ""
+msgstr "ຮູບແບບຈັດວາງໜ້າຕ່າງທີ່ທ່ານບັນທຶກ."
 
 msgid ""
 "The wizard offers the same disk choices and software suites as the "
@@ -15931,9 +15652,8 @@ msgstr "ຈາກນັ້ນກວດສອບການຢັ້ງຢືນກ
 msgid "There is no "
 msgstr "ບໍ່ມີ "
 
-#, fuzzy
 msgid "There is no root password"
-msgstr "ບໍ່ມີ "
+msgstr "ບໍ່ມີລະຫັດຜ່ານ root"
 
 msgid ""
 "These are QEMU software-rendering measurements. Background figures include "
@@ -15957,7 +15677,7 @@ msgid ""
 "name in\n"
 "brackets is the upstream project, which is what a repository calls the same "
 "app."
-msgstr ""
+msgstr "ຊື່ເຫຼົ່ານີ້ແມ່ນຊື່ທີ່ເມນູ Start, ແຖບໜ້າວຽກ ແລະ Files ສະແດງ. ຊື່ໃນ\nວົງເລັບແມ່ນຊື່ໂຄງການຕົ້ນທາງ ຊຶ່ງເປັນຊື່ທີ່ຄັງເອີ້ນແອັບດຽວກັນນີ້."
 
 msgid "These pages are a reader-facing rewrite of the developer notes in "
 msgstr "ໜ້າເຫຼົ່ານີ້ແມ່ນການຂຽນຄືນໃໝ່ທີ່ອອກແບບສຳລັບຜູ້ອ່ານຂອງໝ "
@@ -15966,7 +15686,7 @@ msgid "These steps describe the current installer. See "
 msgstr "ຂັ້ນຕອນເຫຼົ່ານີ້ອະທິບາຍເຖິງໂປຣແກຣມຕິ "
 
 msgid "third"
-msgstr ""
+msgstr "ທີສາມ"
 
 msgid "This documentation site is derived from the developer notes in\n"
 msgstr "ເວັບໄຊເອກະສານນີ້ໄດ້ມາຈາກໝາຍເຫດຂອງນັກພັດທະນາໃນ\n"
@@ -16079,13 +15799,13 @@ msgstr ""
 "ບໍ່ແມ່ນສ່ວນໜຶ່ງຂອງຮູບພາບພື້ນຖານ."
 
 msgid "Toggle the output and the input."
-msgstr ""
+msgstr "ສະຫຼັບສຽງອອກ ແລະສຽງເຂົ້າ."
 
 msgid "Toggle the virtual desktop Overview"
 msgstr "ປິດ/ ເປີດ​ການ​ເບິ່ງ​ລວມ​ຂອງ​ພື້ນ​ທີ່​ເຮັດວຽກ​ແບບ​ເສມືນ"
 
 msgid "Torrents and magnet links"
-msgstr ""
+msgstr "Torrent ແລະລິ້ງ magnet"
 
 msgid ""
 "Translations come from the application when it ships them. Where it does "
@@ -16097,7 +15817,7 @@ msgid ""
 "fallback; an application that ships no usable icon is the one case where a "
 "UFLinux\n"
 "recipe adds artwork of its own, and\n"
-msgstr ""
+msgstr "ຄຳແປມາຈາກແອັບເມື່ອມັນສົ່ງມາ. ຫາກບໍ່ມີ UFLinux ຈະຈັດຫາຂໍ້ຄວາມສຳລັບຕົວເປີດໃຊ້ ເພື່ອໃຫ້ເມນູ Start ອ່ານເປັນພາສາດຽວ ແທນທີ່ຈະປົນກັນ. ໄອຄອນມາຈາກຊຸດໄອຄອນທີ່ຕິດຕັ້ງ ໂດຍໃຊ້ Adwaita ເປັນຄ່າສຳຮອງ; ຖ້າແອັບບໍ່ມີໄອຄອນທີ່ໃຊ້ໄດ້ ນັ້ນແມ່ນກໍລະນີດຽວທີ່ສູດ UFLinux ເພີ່ມຮູບປະກອບເອງ ແລະ\n"
 
 msgid "Trash"
 msgstr "ຂີ້ເຫຍື້ອ"
@@ -16109,10 +15829,10 @@ msgid "Tray icons"
 msgstr "ພາບລັກໃນ tray"
 
 msgid "Troubleshooting"
-msgstr ""
+msgstr "ການແກ້ໄຂບັນຫາ"
 
 msgid "Trust"
-msgstr ""
+msgstr "ຄວາມເຊື່ອຖື"
 
 msgid "Try again"
 msgstr "ລອງອີກຄັ້ງ"
@@ -16120,13 +15840,12 @@ msgstr "ລອງອີກຄັ້ງ"
 msgid ""
 "Try another port, and for an external drive another cable: most\n"
 "\"dead\" drives are a cable."
-msgstr ""
+msgstr "ລອງພອດອື່ນ ແລະຖ້າເປັນດິສກ໌ພາຍນອກ ໃຫ້ລອງສາຍອື່ນ: ດິສກ໌ທີ່ຄິດວ່າ “ເສຍ” ສ່ວນໃຫຍ່ເກີດຈາກສາຍ."
 
-#, fuzzy
 msgid ""
 "Try or\n"
 "install UFlinux"
-msgstr "ຕິດຕັ້ງ UFlinux"
+msgstr "ລອງໃຊ້ ຫຼື\nຕິດຕັ້ງ UFlinux"
 
 msgid "Try the keys you plan to use in your password."
 msgstr "ພະຍາຍາມໃຊ້ປຸ່ມທີ່ເຈົ້າວາງແຜນຈະໃຊ້ໃນລະຫັດຜ່ານຂອງເຈົ້າ."
@@ -16139,17 +15858,14 @@ msgid ""
 "Document Scanner."
 msgstr "ເປີດການພິມ ແລະ ການສະແກນໃນ UFLinux, ເພີ່ມເຄື່ອງພິມ ແລະ ໃຊ້ຕົວສະແກນເອກະສານ."
 
-#, fuzzy
 msgid "Turn printing on to add a printer and share jobs on your network."
-msgstr "ເປີດການພິມ ແລະ ການສະແກນໃນ UFLinux, ເພີ່ມເຄື່ອງພິມ ແລະ ໃຊ້ຕົວສະແກນເອກະສານ."
+msgstr "ເປີດການພິມເພື່ອເພີ່ມເຄື່ອງພິມ ແລະແບ່ງປັນວຽກພິມໃນເຄືອຂ່າຍ."
 
-#, fuzzy
 msgid "Turn the CPU vulnerability workarounds back on from the next boot."
-msgstr "ວິທີແກ້ໄຂຈຸດອ່ອນຂອງ CPU"
+msgstr "ເປີດວິທີແກ້ຄວາມອ່ອນແອ CPU ຄືນໃນການບູດຄັ້ງຕໍ່ໄປ."
 
-#, fuzzy
 msgid "Turning a repository source on or off"
-msgstr "ເມື່ອທະນາຄານຂໍ້ມູນບໍ່ຕອບ"
+msgstr "ເປີດ ຫຼືປິດແຫຼ່ງຄັງ"
 
 msgid "Turning it off"
 msgstr "ການປິດມັນ"
@@ -16160,7 +15876,7 @@ msgstr "ການເປີດການພິມ"
 msgid ""
 "Two app stores come ready to use on UFLinux. Where Flatpak apps come from, "
 "where they are installed, and how they update."
-msgstr ""
+msgstr "ມີຮ້ານແອັບສອງແຫ່ງທີ່ພ້ອມໃຊ້ໃນ UFLinux. ແອັບ Flatpak ມາຈາກໃສ, ຕິດຕັ້ງຢູ່ໃສ ແລະອັບເດດແນວໃດ."
 
 msgid "Two consequences follow:"
 msgstr "ມີຜົນສະທ້ອນສອງຢ່າງຕາມມາ:"
@@ -16169,7 +15885,7 @@ msgid "Two decisions, both about what happens before the desktop appears."
 msgstr "ການຕັດສິນໃຈສອງຢ່າງ, ທັງສອງກ່ຽວກັບສິ່ງທີ່ເກີດຂ"
 
 msgid "Two deliberate trade-offs"
-msgstr ""
+msgstr "ສອງການແລກປ່ຽນທີ່ຕັ້ງໃຈໄວ້"
 
 msgid "Two levers make the desktop easier to read:"
 msgstr "ສອງເຄື່ອງມືເຮັດໃຫ້ໜ້າຈໍເຮັດວຽກອ່ານງ່າຍຂຶ້ນ:"
@@ -16178,21 +15894,21 @@ msgid ""
 "Two more choices are readable from a running machine. Transparent huge pages "
 "default\n"
 "to "
-msgstr ""
+msgstr "ອີກສອງຄ່າອ່ານໄດ້ຈາກເຄື່ອງທີ່ເຮັດວຽກ. ຄ່າເລີ່ມຕົ້ນຂອງ transparent huge pages ແມ່ນ "
 
 msgid "Two small tools come with Disks for the same job from the other end:"
-msgstr ""
+msgstr "Disks ມີເຄື່ອງມືນ້ອຍສອງອັນສຳລັບວຽກດຽວກັນ ແຕ່ເຮັດຈາກອີກດ້ານ:"
 
 msgid "Two things that look like bugs and are not"
-msgstr ""
+msgstr "ສອງຢ່າງທີ່ເບິ່ງຄືບັກ ແຕ່ບໍ່ແມ່ນ"
 
 msgid "Two things worth knowing about the session"
-msgstr ""
+msgstr "ສອງສິ່ງຄວນຮູ້ກ່ຽວກັບ session"
 
 msgid ""
 "Two ways to\n"
 "install"
-msgstr ""
+msgstr "ສອງວິທີຕິດຕັ້ງ"
 
 msgid "Two websites cover the same software from two points of view: the "
 msgstr "ສອງເວັບໄຊຄຸມຊອບແວດຽວກັນຈາກສອງມຸມມອງ: "
@@ -16257,9 +15973,8 @@ msgstr ""
 "ໃຫ້ຣັດເກສດ໌ໂດຍປິດ Secure Boot. ລາຍເຊັນ APK ແລະ modloop ເປັນກົນໄກແຍກຕ່າງຫາກ ແລະ "
 "ບໍ່ໄດ້ຮັບຜົນກະທົບ."
 
-#, fuzzy
 msgid "UEFI firmware"
-msgstr "ເຟີມແວ"
+msgstr "ເຟີມແວ UEFI"
 
 msgid "UEFI GRUB menu, serial installation and installed XFS reboot"
 msgstr ""
@@ -16289,7 +16004,7 @@ msgid ""
 "The installation writes the menu once and keeps it out of the way "
 "afterwards, so\n"
 "an ordinary restart shows the startup animation and then the sign-in screen."
-msgstr ""
+msgstr "UFLinux ບູດຜ່ານ GRUB ເຊິ່ງສະເໜີເມນູນ້ອຍໆກ່ອນລະບົບເລີ່ມ.\nການຕິດຕັ້ງຂຽນເມນູນີ້ຄັ້ງດຽວ ແລະຈາກນັ້ນຊ່ອນມັນໄວ້ ສະນັ້ນການຣີສະຕາດທົ່ວໄປຈະສະແດງພາບເຄື່ອນໄຫວເລີ່ມລະບົບ ແລ້ວໜ້າເຂົ້າລະບົບ."
 
 msgid "UFLinux boots with "
 msgstr "UFLinux ບູດພ້ອມ "
@@ -16368,7 +16083,7 @@ msgid ""
 "notice straight away: the root account is locked, and almost everything that "
 "needs\n"
 "it happens through a prompt for "
-msgstr ""
+msgstr "UFLinux ສ້າງຢູ່ເທິງ Alpine ແລະຮັກສາຮູບແບບຄວາມປອດໄພຂອງມັນ ໂດຍມີສອງການປ່ຽນແປງທີ່ສັງເກດໄດ້ທັນທີ: ບັນຊີ root ຖືກລັອກ ແລະສິ່ງສ່ວນໃຫຍ່ທີ່ຕ້ອງໃຊ້ສິດສູງຈະຖາມ "
 
 msgid "UFLinux ISO initramfs and signed modloop images use "
 msgstr "UFLinux ISO initramfs ແລະຮູບພາບ modloop ທີ່ມີລາຍເຊັນໃຊ້ "
@@ -16544,11 +16259,8 @@ msgstr "UFlinux-project/store"
 msgid "UFLinux's own code and packages are "
 msgstr "ລະຫັດ ແລະ ຊຸດໂປຣແກຣມຂອງ UFLinux ເອງ "
 
-#, fuzzy
 msgid "Under "
-msgstr ""
-"\n"
-"ຂ້າງ​ລຸ່ມ "
+msgstr "ພາຍໃຕ້ "
 
 msgid ""
 "Underneath, the session service links neither libcups nor libsane: it calls "
@@ -16560,7 +16272,7 @@ msgstr ""
 " ("
 
 msgid "Undo the last change."
-msgstr ""
+msgstr "ຍ້ອນການປ່ຽນແປງລ່າສຸດກັບຄືນ."
 
 msgid "Unmount"
 msgstr "ຖອດມັນອອກ"
@@ -16570,13 +16282,11 @@ msgid ""
 "installed system."
 msgstr "ຖອດລະບົບໄຟລ໌ເປົ້າໝາຍອອກ ແລະ ກຳຈັດສື່ກາງ ກ່ອນຈະບູດລະບົບທີ່ຕິດຕັ້ງແລ້ວ."
 
-#, fuzzy
 msgid "Unsupported"
-msgstr "ສະໜັບສະໜູນ"
+msgstr "ບໍ່ຮອງຮັບ"
 
-#, fuzzy
 msgid "Update All"
-msgstr "ການອັບເດດ"
+msgstr "ອັບເດດທັງໝົດ"
 
 msgid "Update the "
 msgstr "ອັບເດດ "
@@ -16666,7 +16376,7 @@ msgid "User preferences live under "
 msgstr "ຄວາມມັກຂອງຜູ້ໃຊ້ຢູ່ພາຍໃຕ້ "
 
 msgid "Users"
-msgstr ""
+msgstr "ຜູ້ໃຊ້"
 
 msgid ""
 "userspace for the open NVIDIA kernel modules: driver, libraries, utilities, "
@@ -16712,10 +16422,10 @@ msgid "Verifying published artifacts"
 msgstr "ການກວດສອບ artifact ທີ່"
 
 msgid "Video files and streams"
-msgstr ""
+msgstr "ໄຟລ໌ວິດີໂອ ແລະສະຕຣີມ"
 
 msgid "Video Player"
-msgstr ""
+msgstr "ເຄື່ອງຫຼິ້ນວິດີໂອ"
 
 msgid "VideoCore firmware"
 msgstr "ເຟີມແວ VideoCore"
@@ -16727,7 +16437,7 @@ msgid "VideoCore firmware, which loads the kernel directly"
 msgstr "firmware VideoCore, ເຊິ່ງໂຫຼດ kernel ໂດຍກົງ"
 
 msgid "Videos"
-msgstr ""
+msgstr "Videos"
 
 msgid "View and sort"
 msgstr "ການເບິ່ງ ແລະ ການຈັດລຽງ"
@@ -16760,7 +16470,7 @@ msgstr ""
 "ພື້ນຫຼັງ — ບໍ່ມີ daemon ວອລເພີຣ໌ແຍກຕ່າງຫາກ."
 
 msgid "Wallpaper, theme choice, sign-in picture."
-msgstr ""
+msgstr "ຮູບພື້ນຫຼັງ, ຊຸດສີ ແລະຮູບໜ້າເຂົ້າລະບົບ."
 
 msgid "Wallpapers"
 msgstr "ວິດສະດຸຝາ"
@@ -16800,9 +16510,8 @@ msgstr "ເຊສຊັນໜຶ່ງມີຄ່າໃຊ້ຈ່າຍເທ
 msgid "What about Secure Boot?"
 msgstr "ແລ້ວ Secure Boot ລະ?"
 
-#, fuzzy
 msgid "What asks for a password"
-msgstr "ໂດຍບໍ່ມີລະຫັດຜ່ານ"
+msgstr "ສິ່ງໃດທີ່ຖາມລະຫັດຜ່ານ"
 
 msgid "What enabling does to the network"
 msgstr "ການເປີດເຮັດຫຍັງກັບເຄືອຂ່າຍ"
@@ -16810,9 +16519,8 @@ msgstr "ການເປີດເຮັດຫຍັງກັບເຄືອຂ່
 msgid "What every target does get checked"
 msgstr "ສິ່ງທີ່ເປົ້າໝາຍແຕ່ລະອັນຖືກກວດສອບແທ້ໆ"
 
-#, fuzzy
 msgid "What Files says"
-msgstr "ມັນແມ່ນຫຍັງ"
+msgstr "ສິ່ງທີ່ Files ສະແດງ"
 
 msgid "What gets written"
 msgstr "ສິ່ງທີ່ຖືກຂຽນ"
@@ -16821,9 +16529,8 @@ msgid ""
 "What has actually been tested, with the measured numbers — and what has not."
 msgstr "ສິ່ງທີ່ໄດ້ຖືກທົດສອບແທ້ໆ ພ້ອມຕົວເລກທີ່ວັດແທກໄດ້ — ແລະ ສິ່ງທີ່ຍັງບໍ່ໄດ້ຖືກທົດສອບ."
 
-#, fuzzy
 msgid "What is built"
-msgstr "ມັນຖືກສ້າງຂຶ້ນແນວໃດ?"
+msgstr "ສິ່ງທີ່ສ້າງ"
 
 msgid "What is covered"
 msgstr "ສິ່ງທີ່ກວມເອົາ"
@@ -16834,41 +16541,35 @@ msgstr "ສິ່ງທີ່ຢູ່ໃນຮູບ"
 msgid "What is in the library"
 msgstr "ສິ່ງທີ່ຢູ່ໃນຫໍສະໝຸດ"
 
-#, fuzzy
 msgid "What is reachable from the network"
-msgstr "ການເປີດເຮັດຫຍັງກັບເຄືອຂ່າຍ"
+msgstr "ສິ່ງໃດເຂົ້າເຖິງໄດ້ຈາກເຄືອຂ່າຍ"
 
 msgid "What is UFLinux?"
 msgstr "UFLinux ແມ່ນຫຍັງ?"
 
-#, fuzzy
 msgid "What it decides"
-msgstr "ມັນເຮັດຫຍັງ"
+msgstr "ກຳນົດຫຍັງ"
 
 msgid "What it does"
 msgstr "ມັນເຮັດຫຍັງ"
 
-#, fuzzy
 msgid "What it holds"
-msgstr "ມັນເຮັດຫຍັງ"
+msgstr "ມີຫຍັງຢູ່ໃນນັ້ນ"
 
 msgid "What it is"
 msgstr "ມັນແມ່ນຫຍັງ"
 
-#, fuzzy
 msgid "What it is for"
-msgstr "ມັນເໝາະກັບໃຜ"
+msgstr "ໃຊ້ເຮັດຫຍັງ"
 
-#, fuzzy
 msgid "What it means"
-msgstr "ມັນວັດແທກຫຍັງ"
+msgstr "ຄວາມໝາຍ"
 
 msgid "What it measured"
 msgstr "ມັນວັດແທກຫຍັງ"
 
-#, fuzzy
 msgid "What it needs at runtime"
-msgstr "ສິ່ງທີ່ຢູ່ໃນຮູບ"
+msgstr "ສິ່ງທີ່ຕ້ອງມີຕອນເຮັດວຽກ"
 
 msgid "What lives there"
 msgstr "ມີຫຍັງຢູ່ທີ່ນັ້ນ"
@@ -16883,28 +16584,25 @@ msgid "What starts when you sign in"
 msgstr "ຫຍັງເປີດເມື່ອເຈົ້າເຂົ້າລະບົບ"
 
 msgid "What the browser does by default"
-msgstr ""
+msgstr "ສິ່ງທີ່ບຣາວເຊີເຮັດໂດຍຄ່າເລີ່ມຕົ້ນ"
 
-#, fuzzy
 msgid "What the entries actually change"
-msgstr "ສິ່ງທີ່ການທົດສອບປະຕິບັດຕົວຈິງ"
+msgstr "ສິ່ງທີ່ລາຍການເຫຼົ່ານີ້ປ່ຽນແທ້ໆ"
 
 msgid "What the feed holds, per package and architecture."
-msgstr ""
+msgstr "ສິ່ງທີ່ feed ບັນຈຸ ຕໍ່ແພັກເກດ ແລະສະຖາປັດຕະຍະກຳ."
 
 msgid "What the initramfs carries"
 msgstr "ສິ່ງທີ່ initramfs ພາໄປ"
 
-#, fuzzy
 msgid "What the Install button does"
-msgstr "ສິ່ງທີ່ຊຸດການທົດສອບກວດສອບ"
+msgstr "ປຸ່ມຕິດຕັ້ງເຮັດຫຍັງ"
 
 msgid "What the lockfile pins"
 msgstr "ສິ່ງທີ່ lockfile ກຳນົດໄວ້"
 
-#, fuzzy
 msgid "What the repository holds"
-msgstr "Repository Pages ສະໜອງ "
+msgstr "ສິ່ງທີ່ມີໃນຄັງ"
 
 msgid "What the test suite checks"
 msgstr "ສິ່ງທີ່ຊຸດການທົດສອບກວດສອບ"
@@ -16919,14 +16617,13 @@ msgstr ""
 "ສິ່ງທີ່UFLinux session ປະກອບຂຶ້ນ — Pila, uflinux-desktop shell, ການບໍລິການ session, "
 "ແລະ ແອັບພລິເຄຊັນທີ່ສົ່ງມາພ້ອມ."
 
-#, fuzzy
 msgid "What to do"
-msgstr "ມັນເຮັດຫຍັງ"
+msgstr "ຄວນເຮັດຫຍັງ"
 
 msgid ""
 "What to do when something on a UFLinux desktop does not behave — by symptom, "
 "with the commands that answer the question."
-msgstr ""
+msgstr "ວິທີເຮັດເມື່ອບາງຢ່າງໃນເດັສທັອບ UFLinux ເຮັດວຽກບໍ່ຖືກ — ແບ່ງຕາມອາການ ພ້ອມຄຳສັ່ງທີ່ຊ່ວຍຕອບຄຳຖາມ."
 
 msgid "What to expect on unusual hardware"
 msgstr "ຄວນຄາດຫວັງຫຍັງໃນຮາດແວທີ່ບໍ່ປົກກະຕິ"
@@ -16982,17 +16679,16 @@ msgid ""
 "When several sources offer one application, Store shows one page for it and "
 "lists\n"
 "the copies under "
-msgstr ""
+msgstr "ເມື່ອມີຫຼາຍແຫຼ່ງສະເໜີແອັບດຽວກັນ Store ສະແດງໜ້າດຽວ ແລະລະບຸສຳເນົາແຕ່ລະອັນພາຍໃຕ້ "
 
 msgid "When something fails"
 msgstr "ເມື່ອມີບາງຢ່າງລົ້ມເຫຼວ"
 
-#, fuzzy
 msgid "When the desktop will not start"
-msgstr "ຖ້າໜ້າຈໍເຮັດວຽກບໍ່ປາກົດ"
+msgstr "ເມື່ອເດັສທັອບບໍ່ເລີ່ມ"
 
 msgid "When the machine feels slow"
-msgstr ""
+msgstr "ເມື່ອເຄື່ອງຮູ້ສຶກຊ້າ"
 
 msgid "When to use a PC image instead of the ISO"
 msgstr "ເມື່ອໃດຄວນໃຊ້ຮູບພາບ PC ແທນ ISO"
@@ -17007,7 +16703,7 @@ msgid "Where configuration lives"
 msgstr "ບ່ອນທີ່ການຕັ້ງຄ່າຢູ່"
 
 msgid "Where do my desktop settings live, and how do I start over?"
-msgstr ""
+msgstr "ການຕັ້ງຄ່າເດັສທັອບຂອງຂ້ອຍຢູ່ໃສ ແລະຈະຕັ້ງຕົ້ນໃໝ່ແນວໃດ?"
 
 msgid "Where each asset comes from"
 msgstr "ບ່ອນທີ່ແຕ່ລະຊັບສິນມາ"
@@ -17015,23 +16711,20 @@ msgstr "ບ່ອນທີ່ແຕ່ລະຊັບສິນມາ"
 msgid "Where is "
 msgstr "ຢູ່ບ່ອນໃດ "
 
-#, fuzzy
 msgid "Where it runs"
-msgstr "ຢູ່ບ່ອນໃດ "
+msgstr "ມັນເຮັດວຽກຢູ່ໃສ"
 
 msgid "Where the files are"
 msgstr "ໄຟລ໌ຢູ່ບ່ອນໃດ"
 
-#, fuzzy
 msgid "Where the files go"
-msgstr "ໄຟລ໌ຢູ່ບ່ອນໃດ"
+msgstr "ບ່ອນທີ່ໄຟລ໌ຖືກຈັດເກັບ"
 
 msgid "Where the kernel comes from"
 msgstr "ເຄີເນນມາຈາກບ່ອນໃດ"
 
-#, fuzzy
 msgid "Where things take space"
-msgstr "ເວັບເວີກ໌ Settings"
+msgstr "ສິ່ງຕ່າງໆໃຊ້ພື້ນທີ່ຢູ່ໃສ"
 
 msgid "Where to file things"
 msgstr "ບ່ອນໃດຄວນເກັບໄຟລ໌ຕ່າງໆ"
@@ -17052,16 +16745,15 @@ msgstr "ບ່ອນທີ່ UFLinux ສະແດງການແຈ້ງເຕ
 msgid ""
 "Where UFLinux software comes from: the signed repository, its signing key, "
 "what the server keeps, and how apk reads it."
-msgstr ""
+msgstr "ຊອບແວ UFLinux ມາຈາກໃສ: ຄັງທີ່ລົງລາຍເຊັນ, ກະແຈລົງລາຍເຊັນ, ສິ່ງທີ່ເຊີບເວີເກັບໄວ້ ແລະວິທີ apk ອ່ານມັນ."
 
 msgid ""
 "Where UFLinux's icons, wallpapers and logo come from, and what licences "
 "apply."
 msgstr "ບ່ອນທີ່ໄອໂຄນ, ວາລ໌ເພີ ແລະ ໂລໂກຂອງ UFLinux ມາຈາກໃສ, ແລະ ອະນຸຍາດປະເພດໃດແດ່ທີ່ໃຊ້."
 
-#, fuzzy
 msgid "Where your own settings are"
-msgstr "ການຕັ້ງຄ່າສ່ວນຕົວຂອງເຈົ້າຢູ່ "
+msgstr "ບ່ອນທີ່ເກັບການຕັ້ງຄ່າສ່ວນຕົວ"
 
 msgid "Which artifact to trust most"
 msgstr "ອາຕິເຟັກໃດທີ່ໜ້າໄວ້ວາງໃຈຫຼາຍທີ່ສຸດ"
@@ -17077,7 +16769,7 @@ msgstr ""
 "ມີຈຳນວນເທົ່າໃດຂອງສິ່ງນັ້ນທີ່ໄດ້ຮັບການທົດສອບການບຸດຈິງໆ."
 
 msgid "Which graphics path the compositor is using."
-msgstr ""
+msgstr "ເສັ້ນທາງກຣາຟິກທີ່ compositor ໃຊ້."
 
 msgid "Which layout"
 msgstr "ແບບຈັດວາງໃດ"
@@ -17111,10 +16803,10 @@ msgstr ""
 "ແລະສິ່ງນັ້ນໄດ້ປ່ຽນຫຍັງກ່ຽວກັບຂະໜາດອິມັງ."
 
 msgid "Why you may not see the menu"
-msgstr ""
+msgstr "ເຫດໃດທ່ານອາດບໍ່ເຫັນເມນູ"
 
 msgid "Wi-Fi is blocked."
-msgstr ""
+msgstr "Wi-Fi ຖືກບລັອກ."
 
 # Matched against installed GNOME translation catalogs.
 msgid "Window"
@@ -17162,7 +16854,7 @@ msgid "Workarounds for CPU vulnerabilities."
 msgstr "ວິທີແກ້ໄຂຊົ່ວຄາວສຳລັບຊ່ອງໂຫວ່ຂອງ CPU."
 
 msgid "Write a hardware report without running any benchmark."
-msgstr ""
+msgstr "ຂຽນລາຍງານຮາດແວໂດຍບໍ່ເອີ້ນການທົດສອບ benchmark."
 
 msgid "Write the "
 msgstr "ຂຽນ "
@@ -17173,9 +16865,8 @@ msgstr "ຂຽນ ISO ໃສ່ USB stick ດ້ວຍ GNOME Disks, "
 msgid "Writing an image"
 msgstr "ການຂຽນຮູບພາບ"
 
-#, fuzzy
 msgid "Writing an image to a stick"
-msgstr "ການຂຽນຮູບພາບ"
+msgstr "ຂຽນພາບລົງໃນ USB"
 
 msgid "Writing it"
 msgstr "ການຂຽນມັນ"
@@ -17199,7 +16890,7 @@ msgid "XFS on thin LVM"
 msgstr "XFS ໃນ thin LVM"
 
 msgid "Yes — "
-msgstr ""
+msgstr "ໄດ້ — "
 
 msgid ""
 "Yes — put a file in the right place and it replaces the packaged default "
@@ -17212,11 +16903,8 @@ msgstr ""
 msgid "Yes. The "
 msgstr "ແມ່ນແລ້ວ. ສິ່ງ "
 
-#, fuzzy
 msgid "Yes. The Store hides libraries and system tools from browsing, so "
-msgstr ""
-"ຮ້ານຄ້າຈະປິດບັງເຄື່ອງມືລະບົບ, ຫໍສະໝຸດ ແລະ ອົງປະກອບອື່ນໆ ຈາກການເບິ່ງ app\n"
-" ໂດຍຄ່າເລີ່ມຕົ້ນ. ເລືອກ "
+msgstr "ໄດ້. Store ຊ່ອນຫ້ອງສະໝຸດ ແລະເຄື່ອງມືລະບົບຈາກລາຍການຄົ້ນຫາ ສະນັ້ນການເລືອກ "
 
 msgid "You can change these preferences later in "
 msgstr "ເຈົ້າສາມາດປ່ຽນຄວາມມັ "
@@ -17244,12 +16932,12 @@ msgid "You can finish setup without a network connection."
 msgstr "ທ່ານສາມາດສຳເລັດການຕັ້ງຄ່າໄດ້ໂດຍບໍ່ຕ"
 
 msgid "You can type the same words yourself. Highlight an entry, press "
-msgstr ""
+msgstr "ທ່ານສາມາດພິມຄຳດຽວກັນເອງໄດ້. ເນັ້ນລາຍການ, ກົດ "
 
 msgid ""
 "You edited that file and the update would have overwritten it. Compare the "
 "two and keep one. See "
-msgstr ""
+msgstr "ທ່ານແກ້ໄຟລ໌ນັ້ນ ແລະການອັບເດດຈະຂຽນທັບມັນ. ປຽບທຽບສອງອັນແລ້ວເລືອກເກັບອັນໜຶ່ງ. ເບິ່ງ "
 
 msgid ""
 "you want a re-flashable golden image: a known-good disk state you can put "
@@ -17290,33 +16978,29 @@ msgstr "ການເລືອກຂອງທ່ານ"
 msgid "Your installed system is unaffected"
 msgstr "ລະບົບທີ່ຕິດຕັ້ງໄວ້ຂອງທ່ານບໍ່ໄດ້ຮັບຜົນກະທົບ"
 
-#, fuzzy
 msgid "Your own compositor settings, if you added any."
-msgstr "ການຕັ້ງຄ່າສ່ວນຕົວຂອງເຈົ້າຢູ່ "
+msgstr "ການຕັ້ງຄ່າ compositor ຂອງທ່ານ ຖ້າໄດ້ເພີ່ມໄວ້."
 
-#, fuzzy
 msgid "Your own files live in "
-msgstr "ການຕັ້ງຄ່າສ່ວນຕົວຂອງເຈົ້າຢູ່ "
+msgstr "ໄຟລ໌ຂອງທ່ານຢູ່ໃນ "
 
 msgid "Your own files, ready to open"
-msgstr ""
+msgstr "ໄຟລ໌ຂອງທ່ານ ພ້ອມໃຫ້ເປີດ"
 
 msgid "Your own settings live under "
 msgstr "ການຕັ້ງຄ່າສ່ວນຕົວຂອງເຈົ້າຢູ່ "
 
-#, fuzzy
 msgid "Your password"
-msgstr " ລະຫັດຜ່ານ:"
+msgstr "ລະຫັດຜ່ານຂອງທ່ານ"
 
 msgid "Your password, for that one tab."
-msgstr ""
+msgstr "ລະຫັດຜ່ານຂອງທ່ານ ສຳລັບແຖບນັ້ນເທົ່ານັ້ນ."
 
 msgid "Your password, from the panel that changes it."
-msgstr ""
+msgstr "ລະຫັດຜ່ານຂອງທ່ານ ຈາກແຜງທີ່ໃຊ້ປ່ຽນ."
 
-#, fuzzy
 msgid "Your password."
-msgstr " ລະຫັດຜ່ານ:"
+msgstr "ລະຫັດຜ່ານຂອງທ່ານ."
 
 msgid ""
 "your preferences, including the source order and per-application choices"
