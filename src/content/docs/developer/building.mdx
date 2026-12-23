@@ -52,7 +52,7 @@ instead of an ISO — see [Device images](../devices/index.md).
 
 `config/sources.lock.json` pins minirootfs hashes, commit archive hashes for the vendored
 sources (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder and
-Pila), feature choices, and the default source epoch. Downloaded files are
+the UFLinux compositor), feature choices, and the default source epoch. Downloaded files are
 re-checked on every reuse.
 
 The `apps` section pins the apps repository URL, indexed architectures and hashes of the
@@ -76,7 +76,7 @@ The build produces 48 custom APKs on x86_64 and 43 on each other architecture.
 | `gpu-screen-recorder` | patched recorder: runtime, dev, docs, debug (four) |
 | `uflinux-settings` | GUI, desktop shell, capture tool, daemon compatibility package, system helper, OpenRC, documentation and debug symbols (eight) |
 | `uflinux-install` | [Live installer](../installing.md) with graphical, text and command-line interfaces, backend and translations (one) |
-| `pila` | Wayland compositor and related packages (three) |
+| `uflinux-compositor` | Mutter-based Wayland compositor |
 | `uflinux-oobe` | [First-boot setup](../first-boot.md) for graphical and console sessions (one) |
 | `uflinux` | Distribution packages including `uflinux-setup-common` (eleven) |
 | `simp1e-cursors` | the Simp1e scheme and its Adwaita-dark variant (two) |
@@ -167,7 +167,7 @@ debug-info level, and Alpine still splits any available debug symbols into the d
 There is no `target-cpu=native` or host instruction-set tuning.
 
 On release tags, native x86_64 and aarch64 Settings builds use `opt-level=3`, fat LTO,
-PGO and BOLT. The training workloads use a private D-Bus session and headless Pila
+PGO and BOLT. The training workloads use a private D-Bus session and the headless UFLinux compositor
 and run again against the final executables. To run the same package build locally,
 pass `--settings-pgo` with `--stage packages --package uflinux-settings` on a matching
 native host. The clean rebuild replays the archived `settings-pgo-profiles.tar.gz`.
@@ -222,8 +222,6 @@ not stale the Cargo fingerprint and dependency caches survive.
 
 <UpstreamSource path="docs/building.md" />
 
-## Building Pila
+## Building the compositor
 
-The `pila` package uses optimization level 3, full LTO, PGO and LLVM BOLT on
-x86_64 and aarch64. The training session runs on two private virtual outputs.
-The ppc64le and riscv64 builds use ThinLTO.
+The `uflinux-compositor` package builds the plugin and private Mutter libraries with Clang and full LTO. See [Compositor](./compositor.md).

@@ -108,7 +108,7 @@ export default defineConfig({
 				cs: 'Dokumentace UFlinux',
 			},
 			description:
-				'Official documentation for UFLinux: a minimal Alpine Linux desktop with Pila.',
+				'Official documentation for UFLinux: a minimal Alpine Linux desktop for Wayland.',
 			defaultLocale: 'root',
 			locales: localeConfig,
 			sidebar: localizeSidebar(sidebar),

@@ -55,7 +55,7 @@ configuration or a different bootloader lacks that setting.
 | Location | Contents |
 | --- | --- |
 | `/etc/xdg` | Packaged desktop defaults |
-| `~/.config/pila/config.toml` | Personal compositor overrides |
+| `~/.config/uflinux/tiling.toml` and `~/.config/uflinux/pointing.toml` | Window layouts and pointing device settings |
 | `~/.config/uflinux/` | UFLinux Settings, taskbar and Start menu preferences |
 | `/etc/uflinux/boot.conf` | Boot policy the boot entries are written from: CPU vulnerability workarounds, and whether the boot menu is shown |
 | `/etc/uflinux/rds.json` | Remote Desktop Services configuration |
@@ -85,9 +85,6 @@ the intended tool — not a snapshot restore.
 
 System packages, kernels, applications and the browser share one P-384 key, `uflinux-2026.ec384.pub`. APKv3 packages and `Packages.adb` indexes use Zstandard level 9.
 
-## Moving from labwc to Pila
+## Moving from Pila
 
-On first login the session copies supported shortcuts, window rules and keyboard
-settings to `~/.config/pila/uflinux-migrated.toml`. It preserves the originals.
-Review imported and skipped entries in `~/.local/state/uflinux/pila-migration.txt`.
-Personal settings in `~/.config/pila/config.toml` take precedence.
+The development tree switched to a Mutter-based compositor. Keep files under `~/.config/pila` as a reference for the older session. Recreate shortcuts, window rules and layouts in **Settings → Desktop** and **Window Tiling**. See [Image compatibility](./reference/releases.md#image-compatibility).

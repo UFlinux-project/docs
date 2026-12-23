@@ -58,10 +58,10 @@ uflinux-settings --quick-settings       # celý pohled rychlého nastavení
 
 Názvy stránek jsou `network`, `bluetooth`, `displays`, `audio`, `power`,
 `performance`, `default-apps`, `datetime`, `language`, `users`, `appearance`,
-`desktop`, `tiling`, `screen-capture`, `remote-desktop`, `printing`, `nvidia` a
+`desktop`, `pointing-devices`, `graphics`, `tiling`, `screen-capture`, `remote-desktop`, `printing`, `nvidia` a
 `about`. Čtyři panely jsou `network`, `bluetooth`, `sound` a `power`.
 
-`uflinux-lock` zamkne obrazovku. Uvnitř vzdálené relace vám místo zamčení řekne, že
+`/usr/libexec/uflinux-lock` zamkne obrazovku. Uvnitř vzdálené relace vám místo zamčení řekne, že
 zamčená není, protože taková relace končí odhlášením.
 
 ## Snímání obrazovky
@@ -73,7 +73,7 @@ uflinux-screencapture --stop
 ```
 
 `--target` bere `screen`, `window` nebo `area`, `--delay` povoluje až třicet sekund
-a `--silent` pořídí snímek bez blesku i zvuku. **Print Screen** spustí první způsob s
+a `--silent` potlačuje oznámení o chybě. **Print Screen** spustí první způsob s
 výběrem, **Shift+Print Screen** začne nahrávat. Viz
 [Snímání obrazovky](../desktop/screen-capture.md).
 
@@ -121,18 +121,12 @@ věc na výchozí hodnotu.
 | `~/.config/uflinux/screen-capture.json` | Složku snímků, formát a nastavení nahrávání. |
 | `~/.config/uflinux/localization.json` | Jazyk zobrazení a regionální formáty. |
 | `~/.config/uflinux/software/preferences.json` | Zdroje Store, interval obnovování a rozsah instalace. |
-| `~/.config/pila/config.toml` | Vaše vlastní nastavení kompozitoru, pokud jste něco přidali. |
-| `~/.config/pila/uflinux-tiling.toml` | Rozložení oken, která jste uložili. |
+| `~/.config/uflinux/tiling.toml` | Rozložení oken. |
+| `~/.config/uflinux/pointing.toml` | Předvolby ukazovacích zařízení. |
+| `~/.config/uflinux/theme.json` a `themes.json` | Aktivní a uložené motivy. |
+| `~/.config/uflinux/graphics.json` | Volba GPU pro jednotlivé aplikace. |
 
-Soubory v `~/.config/pila`, které začínají `uflinux-`, píše relace z vašeho
-Nastavení. Upravte `config.toml`, pokud chcete nastavit něco, co panely nenabízejí:
-relace přidává své vrstvy *pod* váš soubor, takže vaše slovo vždycky vyhraje.
-
-Výchozí hodnoty pro celý systém jsou pod `/etc`: `/etc/uflinux` pro politiku stroje,
-`/etc/xdg/pila/uflinux.toml` pro výchozí hodnoty kompozitoru a
-`/etc/xdg/gtk-4.0/settings.ini` pro motiv. Soubor zkopírujte do vlastní konfigurace
-místo upravování toho balíčkového, jinak ho příští aktualizace nechá stát jako
-`.apk-new`.
+Cesty používají `$XDG_CONFIG_HOME`, pokud je nastavený. Systémové předvolby jsou v `/etc/uflinux`.
 
 ## Dvě věci o relaci, které stojí za to znát
 

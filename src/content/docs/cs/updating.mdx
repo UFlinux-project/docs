@@ -55,7 +55,7 @@ s podporou této volby. Na starší konfiguraci či jiný zavaděč Nastavení u
 | Umístění | Obsah |
 | --- | --- |
 | `/etc/xdg` | Výchozí nastavení zabalené plochy |
-| `~/.config/pila/config.toml` | Osobní přepisy kompozitoru |
+| `~/.config/uflinux/tiling.toml` a `~/.config/uflinux/pointing.toml` | Rozložení oken a nastavení ukazovacích zařízení |
 | `~/.config/uflinux/` | UFLinux Nastavení, hlavní panel a předvolby nabídky Start |
 | `/etc/uflinux/boot.conf` | Politika startu, ze které se zapisují položky menu: workarounds na zranitelnosti CPU a zda se boot menu zobrazuje |
 | `/etc/uflinux/rds.json` | Konfigurace Remote Desktop Services |
@@ -84,10 +84,6 @@ zamýšleným nástrojem je vrácení balíčku – nikoli obnovení snímku.
 
 Balíčky systému, jádra, aplikací i prohlížeče ověřuje jediný klíč P-384 `uflinux-2026.ec384.pub`. Balíčky APKv3 a indexy `Packages.adb` používají kompresi Zstandard na úrovni 9.
 
-## Přechod z labwc na Pila
+## Přechod z Pily
 
-Při prvním přihlášení se podporované klávesové zkratky, pravidla oken a rozložení
-klávesnice zkopírují do `~/.config/pila/uflinux-migrated.toml`. Původní soubory
-zůstanou zachované. Přehled přenesených a vynechaných položek najdete v
-`~/.local/state/uflinux/pila-migration.txt`. Osobní nastavení patří do
-`~/.config/pila/config.toml` a má přednost.
+Vývojová větev přešla na kompozitor založený na Mutteru. Soubory v `~/.config/pila` slouží jako záloha ze starší relace. Klávesové zkratky, pravidla oken a rozložení nastavte znovu v **Nastavení → Plocha** a **Dlaždice oken**. Viz [kompatibilita obrazů](./reference/releases.md).

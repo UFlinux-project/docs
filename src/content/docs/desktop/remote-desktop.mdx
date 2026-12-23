@@ -11,7 +11,7 @@ import UpstreamSource from '../../../components/UpstreamSource.astro';
 UFLinux ships a remote desktop server, `uflinux-rds`, built on
 [IronRDP](https://github.com/Devolutions/IronRDP). It is modelled on Windows Remote Desktop
 Services: one broker, one private session per logged-in user, and no shared desktop. Each
-connected user gets their own headless `pila` compositor, so two people on one machine
+connected user gets their own headless compositor, so two people on one machine
 neither see nor drive each other's desktop.
 
 **It is disabled by default.** Once enabled and started, the service opens the
@@ -140,8 +140,6 @@ With `uflinux-rds-moonlight` installed, turn on **Moonlight (GameStream)** in
    paired client can resume without signing in again. Use **Quit** or log out
    to end the desktop. The next launch asks you to sign in again.
 
-Moonlight uses the resolution and frame rate requested by the client within the
-server's limits. You can change them before reconnecting. The session count
-limit covers Moonlight, RDP and the browser client.
+In the development session, the 1920 × 1080 desktop scales to the private Moonlight viewer. Moonlight, RDP and the browser client share the account allow-lists and session limit.
 
 <UpstreamSource path="docs/settings.md" />

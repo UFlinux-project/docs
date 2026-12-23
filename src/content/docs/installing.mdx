@@ -75,11 +75,24 @@ The live media carries `uflinux-install` for graphical, text, and command-line
 installation. Preinstalled device images and systems prepared with **OEM installation**
 use `uflinux-oobe` for [first-boot setup](./first-boot.md).
 
-After creating your account, select any combination of Office (LibreOffice),
-Graphics (GIMP and Inkscape), Development (GNOME Builder, Git and build tools), HTPC (Kodi)
-and Virtualization (Virtual Machine Manager and QEMU/KVM). Gaming adds Steam
-and Discord from Flathub on x86_64. All suites start unchecked and require
-internet access. The other five suites use Alpine packages on every architecture.
+After creating your account, choose any combination of software suites to download.
+Each selection installs the whole suite.
+
+| Suite | Apps |
+| --- | --- |
+| Photography & Design | PhotoCraft, LightCraft and VectorCraft |
+| Layout and Publishing | DesignCraft, FigCraft and PDFCraft |
+| Video, Animation and Audio | FilmCraft, AniCraft, EffectCraft, SoundCraft, LoopCraft and OBS Studio |
+| 3D CAD and Fabrication | CADCraft, SolidCraft, StencilCraft, TextureCraft, MaterialCraft and Blender |
+| Office and Productivity | WordCraft, GridCraft, DeckCraft and NoteCraft |
+| Development | GNOME Builder, Git and build tools |
+| HTPC | Kodi |
+| Gaming | Steam and Discord |
+| Virtualization | Virtual Machine Manager and QEMU/KVM |
+
+All suites start unchecked and require internet access. The v0.3.4 images have the earlier Office and Graphics suites, selected on the command line with `--suite office` and `--suite graphics`. OBS Studio and Blender are included on x86_64,
+aarch64 and ppc64le. Gaming uses Flathub on x86_64 and shows a fresh-install
+download estimate of about 1.5 GiB, including typical shared runtimes.
 Virtualization enables libvirt and gives your account access to it. KVM acceleration
 depends on the hardware and kernel.
 
@@ -141,9 +154,10 @@ a password.
 Use `--hostname NAME` to set the computer name. The default `--boot-mode auto` detects
 the running firmware. Use `--boot-mode bios` for x86_64 legacy BIOS or
 `--boot-mode native` for PowerPC if selecting a mode explicitly. Repeat `--suite` to add
-optional downloads, for example `--suite office --suite htpc`. The suite names
-are `office`, `graphics`, `development`, `htpc`, `virtualization` and, on x86_64,
-`gaming`.
+optional downloads, for example `--suite office-productivity --suite htpc`.
+The suite names are `photography-design`, `layout-publishing`,
+`video-animation-audio`, `3d-cad-fabrication`, `office-productivity`,
+`development`, `htpc`, `virtualization` and, on x86_64, `gaming`.
 
 ## What gets written
 

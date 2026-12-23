@@ -54,7 +54,7 @@ rozhodnutí:
 
 Na hodinách záleží: certifikáty stojí za tolik, na kolik odpovídá čas, proti kterému
 se kontrolují, a UFLinux drží hodiny v souladu s veřejnými časovými servery přes
-ConnMan. Viz [Synchronizace času](../desktop/settings.md#time-sync).
+ConnMan. Viz [Synchronizace času](../desktop/settings.md#synchronizace-času).
 
 ## Šifrování
 
@@ -62,7 +62,7 @@ Instalátor zapíše systém nešifrovaný, a právě to dělá ze systému, kte
 všude, i systém, který nastartuje i na počítači s nezvyklým řadičem. Šifrujte data,
 která z počítače odchází: **Disky** umí uložit oddíl jako šifrované zařízení a
 [Soubory](../desktop/files.md) se na jeho heslo ptají, když takové najdou. Viz
-[Disky a úložiště](../desktop/storage.md#encrypted-drives).
+[Disky a úložiště](../desktop/storage.md#šifrované-disky).
 
 Hesla, která do pracovního prostředí napíšete, se drží tam, kde je pracovní prostředí
 má držet: E-mail používá systémovou klíčenku a Soubory drží přihlášení k síťovým
@@ -80,7 +80,7 @@ a bez override DNS třetí strany — prohlížeč používá síť, kterou pou�
 
 **Práce kolem zranitelností procesoru jsou ve výchozím stavu vypnuté.** Stojí výkon u
 počítačů, jejichž ohrožení je nepotřebuje, a rozhodnutí je na vás: **Nastavení →
-Výkon** je od příštího startu zapne. Viz [Kernel a ladění systému](./kernel.md#cpu-vulnerability-workarounds).
+Výkon** je od příštího startu zapne. Viz [Kernel a ladění systému](./kernel.md#opatření-proti-zranitelnostem-procesoru).
 
 **Rádio je vypnuté, dokud si to nevyžádáte.** Nová instalace začíná s vypnutým
 Bluetooth, takže počítač v kavárně není objevitelný, dokud neotevřete **Nastavení →
@@ -90,10 +90,10 @@ Bluetooth**. Wi-Fi a síť se chovají stejně z panelu sítě.
 
 - Software přichází z jednoho podepsaného repozitáře a každý soubor balíčku je
   adresován svým vlastním kontrolním součtem. Viz
-  [Balíčky a repozitáře](./packages.md#trust).
+  [Balíčky a repozitáře](./packages.md#důvěra).
 - Moduly kernelu jsou podepsané klíčem UFLinux, takže modul, který nepochází z
   balíčku UFLinux, se bez změny politiky nenahraje. Viz
-  [Podpis modulů](./kernel.md#module-signing).
+  [Podpis modulů](./kernel.md#podpis-modulů).
 - Verze firmwaru zařízení vypisují **Informace o systému** a `fwupdmgr` vám řekne,
   když je aktualizace dostupná pro zařízení, které ji podporuje.
 - Zámek obrazovky je na **Super+L** a displej zhasíná podle časovačů v

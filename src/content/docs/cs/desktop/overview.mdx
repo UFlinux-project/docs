@@ -1,6 +1,6 @@
 ---
 title: "Přehled pracovního prostředí"
-description: "Součásti relace UFLinuxu, od kompozitoru Pila a prostředí uflinux-desktop po služby a dodávané aplikace."
+description: Součásti pracovní plochy UFLinuxu, od kompozitoru a hlavního panelu po služby a aplikace.
 source: README.md
 ---
 
@@ -15,7 +15,7 @@ nebo napsána pro konkrétní úlohu. Nemá žádné závislosti GNOME nebo KDE.
 
 | Vrstva | Komponenta |
 | --- | --- |
-| Kompozitor | [Pila](https://github.com/igalmarino/pila) |
+| Kompozitor | `uflinux-compositor` (Mutter) |
 | Panel / hlavní panel | `uflinux-desktop`, rezidentní proces GTK4 napsaný pro UFLinux |
 | Nabídka Start | stejný proces `uflinux-desktop` |
 | Nastavení UI | `uflinux-settings`, GTK4 a libadwaita |
@@ -24,15 +24,15 @@ nebo napsána pro konkrétní úlohu. Nemá žádné závislosti GNOME nebo KDE.
 | Přihlášení a zamykání plochy | `uflinux-lockscreen` |
 | Terminál | Ptyxis |
 | Správce souborů | [Soubory UFLinux](./files.md) (`uflinux-files`, z podepsaného repozitáře UFLinux) |
-| Oznámení | Mako |
-| Portály plochy | Pila zajišťuje ScreenCast, Screenshot a GlobalShortcuts. Ostatní portály zajišťuje UFLinux. |
+| Oznámení | `uflinux-desktop` |
+| Portály plochy | GNOME pro ScreenCast. UFLinux zajišťuje Screenshot, GlobalShortcuts a další rozhraní. |
 | Zvuk | PipeWire a WirePlumber, s `pipewire-pulse` |
 | vytváření sítí | ConnMan s iwd |
 | Moc | TLP, plus háček BusyBox `acpid` power-button |
 | Synchronizace času | Klient SNTP ConnMan |
 
 Nabídka Start a hlavní panel tvoří proces `uflinux-desktop`. Nastavení a Soubory UFLinux
-používají libadwaita. Mako zobrazuje oznámení nad hodinami, které otevírají kalendář
+používají libadwaita. Panel zobrazuje oznámení nad hodinami, které otevírají kalendář
 a centrum oznámení. Nabídka Start zobrazí názvy a popisy dodávaných spouštěčů
 v jazyce rozhraní, pokud je k dispozici překlad.
 
@@ -53,28 +53,11 @@ V části **Nastavení → Uživatelé → Správa → Přihlašovací obrazovka
 pak vyžadují uživatelské jméno a heslo. Po zamčení pomocí **Super+L** se vždy
 zobrazí aktuální uživatel, pozadí plochy a pole pro heslo. Stav sítě lze jen zobrazit.
 
-Místní přihlašovací obrazovka běží v kompozitoru `cage`. Přihlášení spustí `/usr/bin/uflinux-session`, který
-nastaví prostředí relace, otevře soukromou relační sběrnici D-Bus a předá řízení
-`/usr/libexec/uflinux-compositor`. Tento skript ověří konfiguraci a spustí
-kompozitor Pila. Ten pomocí skriptu `/usr/libexec/uflinux-autostart` spustí zvukové
-služby, pomocný program pro tisk a `uflinux-desktop --supervise`, který dohlíží
-na běh prostředí a služeb relace. Nabídka Start je zkompilována, ale začíná skrytě, s již připravenými widgety,
-rozložením a katalogem aplikací, takže její otevření je rychlé. Při spuštění
-živého ISO se nejdřív otevře [instalátor](../installing.md#grafický-instalátor).
-Volba **Vyzkoušet UFlinux** spustí relaci uživatele `live`.
+Místní přihlášení běží v režimu kiosku. Po přihlášení spustí `uflinux-session` vlastní relační sběrnici D-Bus a kompozitor. Skript `uflinux-autostart` spouští zvukové služby, pomocný proces tisku a `uflinux-desktop --supervise`. Při startu z živého ISO se nejprve zobrazí [instalátor](../installing.md). Volba **Vyzkoušet UFlinux** otevře plochu uživatele `live`.
 
 ## Výběr vykreslovacího modulu
 
-Pila používá pro místní relaci DRM/KMS. Nejprve zkouší hardwarové OpenGL ES,
-poté hardwarový Mesa Zink nad Vulkanem a nakonec softwarové vykreslování.
-Při softwarovém vykreslování používá GTK ve výchozím nastavení Cairo.
-Automatické omezení pohybu vypne animace při softwarovém nebo neznámém
-vykreslování. Stíny, rozostření a trhání obrazu jsou ve výchozím nastavení
-vypnuté. Pila podporuje výstup SDR.
-Dotykové obrazovky a grafické tablety zatím Pila 0.15 nepodporuje.
-
-Relaci RDP ukončíte odhlášením. Pila na zamčené obrazovce blokuje vstup
-z virtuální klávesnice, proto není zamykání přes RDP dostupné.
+Místní relace používá DRM/KMS a může při selhání spuštění zkusit Zink a programové vykreslování. V něm GTK ve výchozím nastavení používá Cairo. Detaily najdete v [příručce ke grafice](./graphics.md). V RDP ukončíte relaci odhlášením. Zamykání v RDP je vypnuté.
 
 ## Nainstalované aplikace
 
@@ -85,7 +68,6 @@ Nainstalovaný systém dostane meta balíček `uflinux-desktop-meta` a do něj p
 - přehrávač médií **Celuloid** a klient BitTorrent **Fragments**
 - **Fotoaparát GNOME** (Snapshot) pro pořizování fotografií a videí
 - **Kalkulačka GNOME**, **Znaky GNOME** a **Písma GNOME**
-- upozornění **Mako**
 - **GNOME Disks** a **File Roller** pro obrazy a archivy
 - **Snímání obrazovky UFLinux** pro snímky a **gpu-screen-recorder** pro záznam videa
   na podporovaných kodérech

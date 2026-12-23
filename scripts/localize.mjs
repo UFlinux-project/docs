@@ -264,7 +264,13 @@ function extract() {
     const strings = new Map([['', { msgid: '', msgstr: [''] }]]);
     for (const [msgid, cs] of [...entries].sort(([a],[b]) => a.localeCompare(b))) {
       const kept = previous[msgid]?.msgstr?.[0];
-      strings.set(msgid, { msgid, msgstr: [language ? (cs || kept || '') : ''] });
+      const translation = language ? (cs || kept || '') : '';
+      // Gettext requires translations to preserve a source fragment's boundary newlines.
+      const content = translation.replace(/^\n+|\n+$/g, '');
+      const msgstr = content
+        ? msgid.match(/^\n*/)[0] + content + msgid.match(/\n*$/)[0]
+        : '';
+      strings.set(msgid, { msgid, msgstr: [msgstr] });
     }
     const data = gettext.po.compile({
       charset: 'utf-8',

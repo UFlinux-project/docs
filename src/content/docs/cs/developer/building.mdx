@@ -51,7 +51,7 @@ ISO – viz [Obrazy zařízení](../devices/index.md).
 
 Soubor `config/sources.lock.json` připíná kontrolní součty minirootfs a archivů revizí
 převzatých zdrojů (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder a
-Pila). Určuje také volby funkcí a výchozí časové razítko
+kompozitor UFLinux). Určuje také volby funkcí a výchozí časové razítko
 zdrojů. Stažené soubory se kontrolují při každém opětovném použití.
 
 Sekce `apps` připíná adresu repozitáře aplikací, indexované architektury a kontrolní
@@ -75,7 +75,7 @@ Sestavení vytváří 48 vlastních souborů APK na x86_64 a 43 na každé dalš
 | `gpu-screen-recorder` | opravený rekordér: runtime, dev, docs, debug (čtyři) |
 | `uflinux-settings` | grafické Nastavení, shell plochy, nástroj pro snímání, balíček pro kompatibilitu s démonem, systémový pomocník, OpenRC, dokumentace a ladicí symboly (osm) |
 | `uflinux-install` | [Instalátor](../installing.md) s grafickým a textovým rozhraním, příkazovou řádkou, backendem a překlady (jeden) |
-| `pila` | Kompozitor pro Wayland a související balíčky (tři) |
+| `uflinux-compositor` | Kompozitor Wayland založený na Mutteru |
 | `uflinux-oobe` | [Nastavení při prvním spuštění](../first-boot.md) v grafickém i textovém režimu (jeden) |
 | `uflinux` | Distribuční balíčky včetně `uflinux-setup-common` (jedenáct) |
 | `simp1e-cursors` | schéma Simp1e a jeho varianta Adwaita-dark (dvě) |
@@ -167,7 +167,7 @@ pro instrukční sadu hostitele.
 
 Při sestavování označených vydání se Nastavení na nativních strojích x86_64 a aarch64
 kompilují s `opt-level=3`, plným LTO, PGO a BOLT. Profily vznikají v soukromé relaci
-D-Bus a v Pila bez grafického výstupu. Stejné scénáře ověřují výsledné binární soubory.
+D-Bus a v kompozitoru UFLinux bez grafického výstupu. Stejné scénáře ověřují výsledné binární soubory.
 Pro místní sestavení na odpovídající architektuře přidejte `--settings-pgo` k příkazu
 s `--stage packages --package uflinux-settings`. Čisté sestavení profily znovu načte
 z archivu `settings-pgo-profiles.tar.gz`.
@@ -222,8 +222,6 @@ razítka zdroje neznečišťují otisk prstu Cargo a mezipaměti závislostí p�
 
 <UpstreamSource path="docs/building.md" />
 
-## Sestavení kompozitoru Pila
+## Sestavení kompozitoru
 
-Balíček `pila` používá na x86_64 a aarch64 optimalizaci na úrovni 3, úplné LTO,
-PGO a LLVM BOLT. Trénink probíhá v samostatné relaci se dvěma virtuálními
-výstupy. Na ppc64le a riscv64 používá sestavení ThinLTO.
+Balíček `uflinux-compositor` sestavuje plugin a soukromé knihovny Mutteru pomocí Clangu a úplného LTO. Viz [Kompozitor](./compositor.md).

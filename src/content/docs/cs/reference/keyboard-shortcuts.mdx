@@ -8,8 +8,7 @@ import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
 import Screenshot from '../../../../components/Screenshot.astro';
 
-Toto jsou zabalené výchozí hodnoty. Konfigurace kompozitoru žije v `/etc/xdg` a `~/.config/pila/config.toml`
-ji přepíše – viz [Vzhled a témata](../desktop/appearance.md).
+Zkratky kompozitoru upravíte v **Nastavení → Plocha → Klávesové zkratky**.
 
 ## Relace
 
@@ -44,19 +43,15 @@ sítě nebo zamkne relaci.
 | Klíče | Akce |
 | --- | --- |
 | `Print Screen` | Překryvný snímek obrazovky a nahrávání |
-| `Shift` + `Print Screen` | Okamžitě spusťte nahrávání |
-| `Ctrl` + `Print Screen` | Okamžitě spusťte nahrávání |
+| `Shift` + `Print Screen` | Spustit záznam |
+| `Ctrl` + `Print Screen` | Spustit záznam |
 
 <Screenshot name="capture-overlay" />
 
-Překryvná vrstva je `uflinux-screencapture`, uvedená na trh na vyžádání. Snímky obrazovky se
-uloží jako WebP do složky Obrazy a zkopírují se do schránky. Záznam probíhá přes patchovaný
-`gpu-screen-recorder`; hardwarové kódování vyžaduje podporovanou grafickou kartu a ovladač.
-Součástí prostředí je podpora Mesa VA-API a na x86_64 další ovladače Intel VA-API.
-
-Formát, složka, schránka, blesk, zachycení kurzoru, zpoždění, cíl nahrávání, předvolba
-kvality, zdroj zvuku a snímková frekvence jsou všechny konfigurovány v [Nastavení → Snímek
-obrazovky](../desktop/settings.md#snímání-obrazovky).
+Nástroj `uflinux-screencapture` použije zvolený formát, adresář a nastavení
+schránky. Obě zkratky nahrávání spustí záznam ihned při nastaveném cíli
+**Obrazovka**. U okna nebo oblasti nejdřív vyberte cíl v překryvu. Viz
+[průvodce snímáním obrazovky](../desktop/screen-capture.md).
 
 ## Zvuk a jas
 

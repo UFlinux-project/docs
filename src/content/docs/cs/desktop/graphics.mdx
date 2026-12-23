@@ -1,0 +1,43 @@
+---
+title: Grafika a obrazovky
+description: Výběr GPU pro aplikaci, režimy zobrazení, HDR a proměnlivá obnovovací frekvence v UFLinuxu.
+source: docs/compositor.md
+---
+
+Tyto ovládací prvky popisují [vývojovou plochu založenou na Mutteru](../reference/releases.md#kompatibilita-obrazů).
+
+## Výběr GPU pro aplikaci
+
+Otevřete **Nastavení → Grafika** nebo spusťte `uflinux-settings --page graphics`.
+Se dvěma nebo více kompatibilními GPU můžete zvolit automatický výběr, úsporný
+režim, vysoký výkon nebo konkrétní kartu. Pod názvem aplikace uvidíte
+upřednostněné zařízení. Přepínač **Customized** ukáže aplikace s vlastní
+volbou. Tlačítko pro obnovení vrátí aplikaci k automatickému výběru.
+
+Po změně aplikaci úplně ukončete a znovu spusťte. Volbu používá Start, hlavní
+panel a kompatibilní verze Souborů a Obchodu. Nativní aplikace, uživatelský
+Flatpak a systémový Flatpak mají samostatné předvolby. Když karta není
+dostupná, aplikace se spustí obvyklým způsobem. Ovladač může dostupné volby
+omezit. Aplikace mohou použít vlastní výběr grafiky nebo spouštění přes D-Bus.
+
+## Nastavení obrazovek
+
+Otevřete **Nastavení → Obrazovky**. Každý monitor vyberte v náhledu a nastavte
+režim, měřítko, otočení nebo polohu. Nabídku určují monitor, konektor a
+ovladač. Kompozitor konfiguraci nejprve ověří a vyzkouší. Změnu potvrďte do
+15 sekund, jinak se obnoví předchozí konfigurace. Návrat může vyvolat i
+odpojení displeje nebo zánik klienta. Alespoň jeden displej musí zůstat zapnutý.
+
+- **Proměnlivá obnovovací frekvence** vybírá proměnlivý režim na podporovaném výstupu.
+- **HDR** vybírá barevný režim BT.2100, pokud je dostupný.
+- **Šestibitové SDR** požaduje nejvýše šest bitů na barevnou složku na
+  podporovaném konektoru. S HDR se vylučuje a závisí na možnostech hardwaru.
+
+Potvrzená konfigurace se obnovuje podle identity displeje. Nedostupný uložený
+režim může být nahrazen použitelným preferovaným režimem.
+
+## Kontrola vykreslování plochy
+
+Příkaz `uflinux-settingsctl renderer` popisuje vykreslování relace. Volba GPU
+v Nastavení platí pro příští spuštění aplikace. Podrobnosti o startu, více
+GPU a časování snímků najdete v příručce ke [kompozitoru](../developer/compositor.md).

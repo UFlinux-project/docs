@@ -22,11 +22,15 @@ time to open another menu before the screenshot.
 ## Record the desktop
 
 1. Open the overlay and select recording mode.
-2. Select a screen or area and start recording. If **Window** was selected for
-   screenshots, the recorder asks you to choose an area.
+2. Select a screen, window or area and start recording. On the v0.3.4 image,
+   recording supports a screen or area.
 3. Click the red timer in the taskbar to stop. Right-click it to pause or resume.
 
-Recording requires the recording backend and a supported hardware encoder.
-Open **Settings → Screen Capture** to check the backend status and choose an
-audio source, frame rate, and quality. See
-[Screen capture settings](./settings.md#screen-capture) for backend and hardware details.
+In the development session, PipeWire supplies the selected video source.
+Window recording keeps a fixed video canvas if you resize the window.
+Closing the recorded window ends the recording.
+
+Hardware encoding depends on the available GPU, driver and encoder. When the
+software renderer cannot supply DMA-BUF frames, the tool uses GStreamer with
+H.264 and AAC for requested audio. Open **Settings → Screen Capture** to check
+backend availability and choose an audio source, frame rate and quality.

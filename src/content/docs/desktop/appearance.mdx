@@ -8,23 +8,19 @@ import Screenshot from '../../../components/Screenshot.astro';
 
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
-UFLinux ships a dark desktop assembled from upstream themes rather than bespoke ones. The
-icon theme and default wallpaper follow those selected by the
-[original UFLinux configuration](https://github.com/UFlinux-project/main): Papirus and
-GNOME's *Dark Ivy*.
+UFLinux defaults to its dark palette, the Dark Ivy wallpaper and the icon themes listed below.
 
 | Aspect | Default | Source |
 | --- | --- | --- |
 | Icons | Papirus-Dark on x86_64, aarch64 and riscv64. Adwaita on ppc64le. | Alpine icon theme packages |
 | Pointer | `simp1e-cursors-adw-dark` | `simp1e-cursors`, built from pinned upstream source |
-| GTK3 and GTK4 | `adw-gtk3-dark` | Alpine's signed `adw-gtk3` |
+| Theme | Dark UFLinux | Managed colours for GTK 4, libadwaita and adw-gtk3 |
 | Interface font | Ubuntu Sans 10 (450) | GTK and GSettings defaults |
 | Monospace font | Ubuntu Sans Mono 10 | GSettings defaults |
-| Window decorations | GTK3 | Pila |
 | Wallpaper | Dark Ivy | GNOME 3.38 artwork |
 | Fallback icons | Adwaita | Alpine |
 
-GTK3, GTK4 and Mako select the architecture's default icon theme.
+GTK3 and GTK4 select the architecture's default icon theme.
 The desktop shell takes its application icons from the configured GTK icon theme.
 
 The pointer uses the Adwaita dark scheme of the `simp1e-cursors` theme, built from the
@@ -33,7 +29,7 @@ generated, so the recipe is a trimmed copy of Alpine's `testing/simp1e-cursors`:
 is not in the pinned release's main and community repositories, and Alpine's 49 scheme
 subpackages would be wasted space. The variant ships as its own `simp1e-cursors-adw-dark`
 package, which depends on the base `simp1e-cursors` package so that selecting the variant
-also pulls the scheme it extends. GTK and GSettings pick it up from the drop-ins below. Pila uses the `[cursor]` section of `/etc/xdg/pila/uflinux.toml`.
+also pulls the scheme it extends. GTK and GSettings pick it up from the drop-ins below.
 
 No global `GTK_THEME` override is set, so personal themes and accessibility preferences
 can take precedence.
@@ -53,25 +49,47 @@ colour emoji. Symbols Nerd Font Mono supplies terminal icons.
 
 ## Changing the theme
 
-Use **Settings → Appearance** to preview Dark and Light with your wallpaper or a solid colour.
-The managed GTK theme, Pila decorations, and taskbar follow the selected colour scheme.
-A display-specific background takes precedence over the shared one.
+In **Settings → Appearance**, choose a theme and independently select **Light**
+or **Dark**. UFLinux offers nine accent colours. Nord, Catppuccin, Gruvbox,
+Rosé Pine, Solarized and Everforest supply their own accents for each mode.
+The desktop and Settings update immediately. Use **Undo** to restore the
+previous palette. Reopen other apps and the browser if they keep old colours.
 
 <Screenshot name="settings-appearance" />
 
-The wallpaper chooser starts in the bundled collection, and
-**Restore default wallpaper** selects Dark Ivy again.
+### Create and share a theme
 
-Personal preferences always win over the packaged defaults:
+Choose **Create theme** or **Duplicate** and edit both variants. **Save and
+apply** checks text contrast. **Export** saves both variants in one JSON file
+and **Import** opens a copy in the editor for review.
 
-- GTK3 and GTK4 read XDG `settings.ini` files and matching GSettings schema defaults.
-  GTK3 on Wayland reads the desktop schemas when installed, which take precedence over
-  `settings.ini`; the packaged schema override is what keeps the theme, icons, cursor and
-  font consistent and selects the dark colour scheme. Your own GSettings preferences for
-  GTK3 and your personal `settings.ini` for GTK4 still take precedence over it.
-- Window title colours follow the GTK3 theme. Override them in `~/.config/pila/config.toml`.
+Version 1 files contain a unique `name`, numeric `version` and `light` and
+`dark` objects. Each variant contains `window`, `text`, `view`, `sidebar`,
+`header`, `card` and `accent` colours in `#RRGGBB` format. Text needs
+at least 4.5:1 contrast. Imports are limited to 16 KiB.
+
+### Applications and sign-in
+
+GTK 4, libadwaita and adw-gtk3 use managed colours in a marked block in
+`gtk.css`. The desktop portal reports the mode and accent. Applications
+with their own styles may show different colours. **Flatpak themes** is on by
+default and can be turned off globally or per app. GTK 3 Flatpaks need the
+matching `org.gtk.Gtk3theme.adw-gtk3` and
+`org.gtk.Gtk3theme.adw-gtk3-dark` extensions for full support.
+
+**Blur and transparency** starts off. It affects panels, popovers and
+supported header bars. On a software renderer the desktop uses solid panels.
+High contrast suspends the custom palette and effects.
+
+The lock screen uses your desktop colours. An administrator can set the
+palette for future local and Moonlight sign-ins under **Settings → Users →
+Manage → Sign-in theme**. The system stores a separate copy in
+`/etc/uflinux/sign-in-theme.json`. **Restore default theme** keeps your light
+or dark preference, wallpaper, saved themes and Flatpak choices.
 
 ## Wallpapers
+
+**Restore default wallpaper** selects Dark Ivy. A per-display background takes precedence over the shared one.
 
 Six original GNOME 3.38 wallpapers are installed unmodified in `/usr/share/backgrounds/uflinux/`:
 Dark Ivy, Cold Warm, Endless Shapes, Road, and the two Symbolics images. Dark Ivy is the
@@ -81,9 +99,7 @@ fetched at login.
 The wallpaper gallery loads bundled previews for the built-in collection.
 Selecting a wallpaper still uses the full-resolution image on the desktop.
 
-Wallpaper settings accept local files up to 32 MiB and 16 megapixels, with fit, colour and
-per-output preferences. The resident desktop shell draws them itself on background
-surfaces — there is no separate wallpaper daemon.
+Wallpaper settings accept local files up to 32 MiB and 16 megapixels. You can set fit, colour and per-display backgrounds. The desktop uploads the wallpaper to the compositor and draws it with GTK if the upload fails.
 
 ## The leaf logo
 

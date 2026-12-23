@@ -50,6 +50,7 @@ export const sidebar = [
 			page({ label: 'Start menu', cs: 'Start menu', slug: 'desktop/start-menu' }),
 			page({ label: 'Notifications and the clock', cs: 'Oznámení a hodiny', slug: 'desktop/notifications' }),
 			page({ label: 'Appearance and themes', cs: 'Vzhled a motivy', slug: 'desktop/appearance' }),
+			page({ label: 'Graphics and displays', cs: 'Grafika a obrazovky', slug: 'desktop/graphics' }),
 			page({ label: 'Accessibility and comfort', cs: 'Přístupnost a pohodlí', slug: 'desktop/accessibility' }),
 			page({ label: 'Using the terminal', cs: 'Práce s terminálem', slug: 'desktop/terminal' }),
 			page({ label: 'Printing and scanning', cs: 'Tisk a skenování', slug: 'desktop/printing' }),
@@ -128,6 +129,7 @@ export const sidebar = [
 		collapsed: true,
 		items: [
 			page({ label: 'Building', cs: 'Sestavování', slug: 'developer/building' }),
+			page({ label: 'Compositor', cs: 'Kompozitor', slug: 'developer/compositor' }),
 			page({
 				label: 'CI and publishing',
 				cs: 'CI a publikování',

@@ -1,0 +1,55 @@
+---
+title: Kompozitor
+description: Spuštění relace, náhradní vykreslování, časování snímků a ověření kompozitoru UFLinux založeného na Mutteru.
+source: docs/compositor.md
+---
+
+import UpstreamSource from '../../../../components/UpstreamSource.astro';
+
+Vývojový balíček `uflinux-compositor` spojuje modul v C se soukromými
+knihovnami Mutter 51.2, Clutter a Cogl. Zdrojový archiv a patche soukromého
+API se aktualizují společně.
+
+## Spuštění a vykreslování
+
+`uflinux-session` vytvoří soukromou sběrnici a spustí
+`/usr/libexec/uflinux-compositor`. Plocha používá Wayland a má k dispozici
+Xwayland. Selhání před startem klienta může vyvolat nový pokus se Zinkem,
+pokud je dostupný, a potom se softwarovým OpenGL. Přihlášení, instalátor
+a první spuštění používají režim kiosku s jedním klientem bez X11 a vzdáleného přístupu.
+
+Proměnná `UFLINUX_RENDER_DEVICE=/dev/dri/card1` v prostředí relace
+upřednostní danou kartu DRM. Pokud karta není dostupná, Mutter vybere použitelné
+zařízení. Sdílení vyrovnávacích pamětí při práci s více GPU závisí na
+ovladačích a formátech. Volby pro aplikace popisuje [grafická příručka](../desktop/graphics.md).
+
+## Časování snímků a integrace plochy
+
+Výchozí `UFLINUX_FRAME_SCHEDULER=adaptive` po opožděném snímku dočasně
+zvyšuje časovou rezervu u vhodných hodin s pevnou frekvencí. VRR používá
+proměnlivé hodiny Mutteru. Pro srovnání lze zvolit původní plánovač
+`mutter` nebo časné plánování `immediate`.
+
+Plocha využívá `org.uflinux.Compositor1` pro sledování a aktivaci oken,
+přehled, nastavení vstupu a napájení obrazovek. Změny monitorů používají
+Mutter DisplayConfig. Snímání a vzdálené relace využívají PipeWire.
+Vzdálený vstup poskytuje Mutter RemoteDesktop. Podporované místní relace mohou
+dočasně zvýšit váhu procesoru pro aktivní aplikaci pomocí cgroup v2.
+Ochrana grafické paměti při zobrazení na celou obrazovku závisí na jádře a ovladači.
+
+## Ověření změny
+
+Na testovacím obrazu s kompozitorem, plochou, zámkem, gtk4-demo a swayidle spusťte:
+
+```sh
+python3 scripts/check.py
+sh tests/mutter-session-smoke.sh
+```
+
+Test používá soukromou sběrnici, oddělený domovský adresář a virtuální
+displeje. Ověřuje zachování zámku po pádu zamykacího procesu. Na hardwaru
+se ověřují také skutečné výstupy, připojování displejů, zámek a uspání,
+náhradní vykreslování, smíšené obnovovací frekvence, snímání a vzdálené
+přihlášení. Viz [záznam ověření](./validation.md).
+
+<UpstreamSource path="docs/compositor.md" />

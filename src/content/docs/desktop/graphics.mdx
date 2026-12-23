@@ -1,0 +1,47 @@
+---
+title: Graphics and displays
+description: Choose a GPU for an application and configure display modes, HDR and variable refresh rate in UFLinux.
+source: docs/compositor.md
+---
+
+These controls describe the [Mutter-based development desktop](../reference/releases.md#image-compatibility).
+
+## Choose a GPU for an app
+
+Open **Settings → Graphics** or run `uflinux-settings --page graphics`. With
+two or more compatible GPUs, pick **Automatic**, **Power saving**, **High
+performance**, or a specific card. The subtitle names the preferred device.
+**Customized** filters to apps with overrides. Use the reset button to return
+an app to Automatic.
+
+Fully quit and reopen the app after changing its preference. Start, the
+taskbar, and compatible versions of Files and Software use it when launching
+the app. Native apps and user and system Flatpak installations have separate
+entries. If the selected GPU disappears, the normal launch path is used.
+Some drivers expose fewer choices, and apps that choose their own renderer
+or launch through D-Bus may bypass the preference.
+
+## Configure displays
+
+Open **Settings → Displays**. Select each monitor in the preview to change its
+mode, scale, transform or position. The choices depend on what the connector,
+monitor and driver report. The compositor checks the configuration before
+testing it. Keep the change within 15 seconds or the previous configuration
+is restored. The session can also roll back after a disconnect or loss of the
+requesting client. At least one display must remain enabled.
+
+- **Variable refresh rate** appears on outputs that support adaptive sync and
+  selects a variable-refresh variant of the mode.
+- **HDR** selects the BT.2100 colour mode when available.
+- **6-bit SDR** requests a maximum link depth of six bits per component on
+  connectors that advertise it. It is mutually exclusive with HDR and depends
+  on the modes and link capabilities already reported by the hardware.
+
+Confirmed configurations are restored by display identity. An unavailable
+saved mode can fall back to a usable preferred mode.
+
+## Check the desktop renderer
+
+Run `uflinux-settingsctl renderer`. The output describes the desktop session.
+The GPU choice under Graphics applies to the app's next launch. For compositor
+startup, multi-GPU and frame scheduling, see [Compositor](../developer/compositor.md).

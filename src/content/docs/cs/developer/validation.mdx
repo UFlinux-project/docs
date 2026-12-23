@@ -60,7 +60,7 @@ in-repo `uflinux-desktop` a čísla jsou zachována tak, jak byla zaznamenána.
 
 ## Co testy skutečně ověřují
 
-- Skutečná bezhlavá správa výstupu Pila: test a aplikace, přesné režimy, odmítnutí
+- Skutečná správa výstupu bez fyzického displeje: test a aplikace, přesné režimy, odmítnutí
   last-display, termín 15-second, vrácení caller-loss, dílčí škálování, rotace, hotplug a
   saved-layout záložní.
 - Předplatné PipeWire přes výstupy, výchozí nastavení, hlasitost, ztlumení, nahrávání a
@@ -126,7 +126,7 @@ ploše, restart poskytovatele a výsledky aplikací, souborů a složek v Start;
 ověřuje převzetí nativního rendereru; a `UFLINUX_TEST_ICON_MEMORY` v kombinaci s integračním
 testem zkontroluje rozpočet 12 MiB rezidentního shellu na 200 ikon bez požadavků na miniatury.
 
-Ověřte pořadí tlačítek oken v GTK i v dekoracích Pila. Pro Pila platí volba `button-layout` v `/etc/xdg/pila/uflinux.toml`.
+Ověřte pořadí tlačítek v oknech GTK i v dekoracích kompozitoru.
 
 Tyto údaje pocházejí z jednoho prostředí headless-pixman na jednom jádře a jsou schválením
 vydání **ne**. Kolektor neměří latenci interaktivních snímků, widget nebo nárůst předplatného

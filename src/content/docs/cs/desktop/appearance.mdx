@@ -8,22 +8,19 @@ import Screenshot from '../../../../components/Screenshot.astro';
 
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
-UFLinux dodává temnou plochu sestavenou z upstream témat spíše než na míru. Motiv ikony a
-výchozí tapeta se řídí těmi, které vybraly [původní konfigurace
-UFLinux](https://github.com/UFlinux-project/main): Papirus a GNOME *Tmavý břečťan*.
+Výchozí je tmavý motiv UFLinux, tapeta Dark Ivy a ikony uvedené níže.
 
 | Aspekt | Výchozí | Zdroj |
 | --- | --- | --- |
 | Ikony | Papirus-Dark na x86_64, aarch64 a riscv64. Adwaita na ppc64le. | Balíčky motivů ikon z Alpine |
 | Ukazatel | `simp1e-cursors-adw-dark` | `simp1e-cursors`, postavený z připojeného upstream zdroje |
-| GTK3 a GTK4 | `adw-gtk3-dark` | Alpine podepsal `adw-gtk3` |
+| Motiv | Tmavý UFLinux | Spravované barvy pro GTK 4, libadwaita a adw-gtk3 |
 | Písmo rozhraní | Ubuntu Sans 10 (450) | Výchozí nastavení GTK a GSettings |
 | Neproporcionální písmo | Ubuntu Sans Mono 10 | Výchozí nastavení GSettings |
-| Okenní dekorace | GTK3 | Pila |
 | Tapeta | Tmavý břečťan | GNOME 3.38 umělecké dílo |
 | Záložní ikony | Adwaita | alpský |
 
-GTK3, GTK4 a Mako používají výchozí motiv pro danou architekturu.
+GTK3 a GTK4 používají výchozí motiv pro danou architekturu.
 Prostředí plochy přebírá ikony aplikací z nastaveného motivu GTK.
 
 Ukazatel používá tmavé schéma Adwaita motivu `simp1e-cursors`, vytvořené z připojeného zdroje
@@ -32,7 +29,7 @@ oříznutou kopií Alpine `testing/simp1e-cursors`: balíček není v hlavním a
 repozitáři připnutého vydání a 49 dílčích balíčků schématu Alpine by bylo plýtváním místem.
 Varianta se dodává jako vlastní balíček `simp1e-cursors-adw-dark`, který závisí na základním
 balíčku `simp1e-cursors`, takže výběr varianty také vytáhne schéma, které rozšiřuje. GTK a
-GTK a GSettings používají systémové nastavení. Pila používá sekci `[cursor]` v souboru `/etc/xdg/pila/uflinux.toml`.
+GTK a GSettings používají systémové nastavení.
 
 Není nastaveno žádné globální přepsání `GTK_THEME`, takže přednost mohou mít osobní témata a
 preference usnadnění.
@@ -52,25 +49,40 @@ emodži. Symboly v terminálu poskytuje Symbols Nerd Font Mono.
 
 ## Změna motivu
 
-V **Nastavení → Vzhled** si můžete prohlédnout tmavý a světlý režim s tapetou nebo jednobarevným
-pozadím. Výchozí motiv GTK, dekorace Pila a hlavní panel se řídí vybraným režimem.
-Pozadí nastavené pro konkrétní displej má přednost před společným pozadím.
+V **Nastavení → Vzhled** vyberte motiv a samostatně světlý nebo tmavý režim.
+Motiv UFLinux má devět barev zvýraznění. Nord, Catppuccin, Gruvbox, Rosé Pine,
+Solarized a Everforest používají vlastní barvu pro každý režim. Plocha a
+Nastavení se změní ihned. Tlačítko **Zpět** obnoví předchozí barvy. Ostatní
+aplikace a prohlížeč mohou vyžadovat restart.
 
 <Screenshot name="settings-appearance" />
 
-Výběr tapety začíná v přibalené kolekci a **Obnovit výchozí
-tapetu** opět vybere Dark Ivy.
+### Vlastní motivy
 
-Osobní preference vždy vítězí nad výchozím nastavením balíčku:
+Použijte **Create theme** nebo **Duplicate** a upravte obě barevné varianty.
+Při uložení se ověří kontrast textu. Motiv lze exportovat do JSON. Import se
+otevře v editoru ke kontrole. Soubor verze 1 má název a objekty `light`
+a `dark`. Každý obsahuje barvy `window`, `text`, `view`, `sidebar`,
+`header`, `card` a `accent` ve formátu `#RRGGBB`. Vyžaduje se kontrast
+textu alespoň 4,5 : 1 a velikost souboru nejvýše 16 KiB.
 
-- GTK3 a GTK4 čtou soubory XDG `settings.ini` a odpovídající výchozí hodnoty schématu
-  GSettings. GTK3 na Wayland čte po instalaci schémata plochy, která mají přednost před
-  `settings.ini`; přepsání sbaleného schématu je to, co udržuje motiv, ikony, kurzor a písmo
-  konzistentní a vybírá tmavé barevné schéma. Vaše vlastní předvolby GSettings pro GTK3 a vaše
-  osobní `settings.ini` pro GTK4 mají stále přednost.
-- Barvy záhlaví oken sledují motiv GTK3. Vlastní barvy nastavte v souboru `~/.config/pila/config.toml`.
+### Aplikace a přihlášení
+
+Styly GTK se spravují v označeném bloku souboru `gtk.css`. Styly motivů
+Flatpaku jsou výchozí a lze je vypnout pro jednotlivé aplikace nebo globálně.
+Pro aplikace GTK 3 ve Flatpaku jsou dostupná rozšíření
+`org.gtk.Gtk3theme.adw-gtk3` a `org.gtk.Gtk3theme.adw-gtk3-dark`.
+Rozmazání a průhlednost jsou výchozím nastavením vypnuté. Na softwarovém
+vykreslování mají panely plné pozadí. Vysoký kontrast dočasně přebírá barvy i efekty.
+
+Zamykací obrazovka používá barvy plochy. Správce může přes **Nastavení →
+Uživatelé → Spravovat → Motiv přihlášení** uložit samostatnou kopii motivu
+pro příští místní přihlášení a Moonlight. Obnovení výchozího motivu zachová
+světlý či tmavý režim, tapetu, uložené motivy a volby Flatpaku.
 
 ## Tapety
+
+Galerie tapet se otevře u dodávané kolekce. Obnovení výchozí tapety vybere Dark Ivy. Pozadí konkrétního displeje má přednost před společným.
 
 Šest původních tapet GNOME 3.38 je nainstalováno bez úprav v
 `/usr/share/backgrounds/uflinux/`: Dark Ivy, Cold Warm, Endless Shapes, Road a dva obrazy
@@ -80,9 +92,7 @@ démon nastavení a při přihlášení se nenačte žádná tapeta.
 Galerie používá přibalené náhledy vestavěných tapet. Vybraná tapeta
 se na ploše zobrazí v plném rozlišení.
 
-Nastavení tapety přijímají místní soubory až do velikosti 32 MiB a 16 megapixelů, s
-předvolbami přizpůsobení, barvy a per-output. Rezidentní desktopový shell je sám kreslí na
-povrchy pozadí – neexistuje žádný samostatný tapetový démon.
+Soubory tapet mohou mít až 32 MiB a 16 megapixelů. Lze nastavit barvu, přizpůsobení a pozadí pro jednotlivé displeje.
 
 ## Logo s listem
 

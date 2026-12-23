@@ -19,7 +19,7 @@ se stará o počítač, který se k ploše vůbec nedostane.
 
 | Příznak | Co s tím |
 | --- | --- |
-| Po logu firmwaru nic není. | Nastartujte **Console only** a přečtěte `/var/log/messages`. Viz [Bootování a obnova](./boot-and-recovery.md#when-the-desktop-will-not-start). |
+| Po logu firmwaru nic není. | Nastartujte **Console only** a přečtěte `/var/log/messages`. Viz [Bootování a obnova](./boot-and-recovery.md#když-se-pracovní-prostředí-nespustí). |
 | Prostředí naběhne, ale animace sekají nebo je okno rozsypané. | Vypište `$UFLINUX_RENDERER`. Programová cesta znamená, že ovladač nebyl použitelný; grafický ovladač je pak to, co řešit. |
 | Změna displeje se sama vrátila. | To je patnáctisekundové vrácení: režim, který panel nedokáže potvrdit, se vrátí, aby monitor, který ho neumí, nenechal vás naslepo. Zkuste nižší rozlišení nebo menší škálu. |
 | Posuvník jasu u externího monitoru nedělá nic. | Tohle ovládání mluví na monitor přes DDC/CI a některé monitory ho ignorují. Použijte vlastní nabídku monitoru. |
@@ -50,7 +50,7 @@ vypadají všechny certifikáty neplatné a čerstvě připojená síť se k ča
 dostává pomalu. **Nastavení → Datum a čas** ukazuje, který časový server počítač používá.
 
 Pro cokoliv dalšího `connmanctl state` a `connmanctl technologies` řeknou, co vidí
-síťový zásobník. Viz [Práce s terminálem](../desktop/terminal.md#checking-the-network).
+síťový zásobník. Viz [Práce s terminálem](../desktop/terminal.md#kontrola-sítě).
 
 ## Získávání softwaru
 
@@ -59,10 +59,10 @@ síťový zásobník. Viz [Práce s terminálem](../desktop/terminal.md#checking
 | Store říká, že katalog ještě nebyl sestaven. | Zmáčkněte **Build the catalogue now**. První seznam se musí ze zapnutých zdrojů sestavit, než se dá prohledávat. |
 | Jeden zdroj neodpověděl. | Store dál ukazuje zbytek. Zkontrolujte spojení a pak **Zkontrolovat aktualizace**; zdroj vypnutý v **Správa → Repozitáře** bude chybět, dokud ho nezapnete. |
 | Aplikace v seznamu vůbec není. | Možná existuje jen jako Flatpak, nebo jako balíček, který Store skrývá, protože je to systémový nástroj. Zapněte v nabídce **Show Packages** a hledejte znovu. |
-| Položka z FlatParku nemá popis ani obrázky. | Očekávejte to: FlatPark zveřejňuje méně metadat než Flathub. Viz [Aplikace Flatpak](../desktop/flatpak.md#two-things-that-look-like-bugs-and-are-not). |
+| Položka z FlatParku nemá popis ani obrázky. | Očekávejte to: FlatPark zveřejňuje méně metadat než Flathub. Viz [Aplikace Flatpak](../desktop/flatpak.md#dvě-věci-které-vypadají-jako-chyba-a-nejsou). |
 | `apk update` neumí přečíst index. | Správce balíčků je na formát repozitáře starý. Postupujte [příručkou migrace](https://github.com/UFlinux-project/uflinux/blob/main/docs/apkv3.md) a restartujte. |
 | Aktualizace se zastavila v půlce. | `doas apk update && doas apk upgrade` — správce balíčků naváže, kde skončil. |
-| Soubor v `/etc` má vedle sebe dvojníka `.apk-new`, tedy zálohu. | Ten soubor jste upravili a aktualizace by ho přepsala. Porovnejte obě verze a jednu si nechte. Viz [Balíčky a repozitáře](./packages.md#files-the-packager-did-not-want-to-overwrite). |
+| Soubor v `/etc` má vedle sebe dvojníka `.apk-new`, tedy zálohu. | Ten soubor jste upravili a aktualizace by ho přepsala. Porovnejte obě verze a jednu si nechte. Viz [Balíčky a repozitáře](./packages.md#soubory-které-balíčkovací-nástroj-nechtěl-přepsat). |
 
 ## Samotné pracovní prostředí
 
@@ -74,7 +74,7 @@ mv ~/.config/uflinux ~/.config/uflinux.bak
 ```
 
 Když je teď všechno v pořádku, nastavení, které to způsobilo, je ve složce, kterou jste
-přemístili. [Reference příkazového řádku](./command-line.md#where-your-own-settings-are)
+přemístili. [Reference příkazového řádku](./command-line.md#kde-je-vaše-nastavení)
 říká, který soubor co obsahuje, takže si můžete vrátit jen to, co chcete.
 
 **Okno je špatně umístěné a tam i zůstává.** Zavřete ho a otevřete znovu; poslední
@@ -101,4 +101,4 @@ Užitečné hlášení říká, co jste čekali, co se stalo místo toho, výstu
 `uflinux-settingsctl status`, hodnotu `$UFLINUX_RENDERER`, vydání, které máte
 (**Nastavení → O systému**), a hlášení z **Informací o systému**. Když je problém
 v protokolu, patří k němu řádky kolem selhání z `/var/log/messages`. Viz
-[Časté dotazy](./faq.md#how-do-i-report-a-problem).
+[Časté dotazy](./faq.md#jak-nahlásím-problém).

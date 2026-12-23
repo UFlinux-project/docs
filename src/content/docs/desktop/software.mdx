@@ -60,9 +60,18 @@ remotes or add a source. The store puts its own APK entries in
 to change the default source order. A source chosen for an application on its
 own page is remembered for that application.
 
-To review a downloaded `.apk` or `.flatpakref`, choose **Install from File…**
-in the three-dot menu or open it from Files. An APK whose signature cannot be
-verified requires separate confirmation and fresh administrator authorization.
+### Install from a file
+
+In current Software builds, choose **Install from File…** in the three-dot
+menu in Store or Manage. Open a local `.apk`, `.flatpakref`, `.flatpak`,
+or Type 2 AppImage. You can also drop the file onto **Applications** in Files
+or pass its path to `uflinux-software` to open the review dialog.
+
+APK files install system-wide. An APK with an unverified signature requires
+separate confirmation and fresh administrator authorization. Flatpak bundles
+and references use the selected installation scope and show any additional
+repositories before installation. An AppImage installs for the current user
+and can be opened from Start or opened and removed in **Manage → Installed**.
 
 ### All users or only you
 

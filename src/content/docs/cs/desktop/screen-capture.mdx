@@ -22,12 +22,15 @@ otevřít jinou nabídku před pořízením snímku.
 ## Záznam plochy
 
 1. Otevřete překryv a zvolte režim záznamu.
-2. Vyberte obrazovku nebo oblast a spusťte nahrávání. Pokud jste pro snímky zvolili
-   **Okno**, nástroj se zeptá na oblast.
+2. Vyberte obrazovku, okno nebo oblast a spusťte nahrávání. Ve vydání v0.3.4
+   lze nahrávat obrazovku nebo oblast.
 3. Kliknutím na červený časovač na panelu záznam ukončíte. Pravým tlačítkem jej
-   pozastavíte nebo opět spustíte.
+   pozastavíte nebo obnovíte.
 
-Záznam vyžaduje příslušný nástroj a podporovaný hardwarový enkodér.
-V **Nastavení → Snímání obrazovky** ověřte dostupnost nástroje a zvolte
-zdroj zvuku, snímkovou frekvenci a kvalitu. Podrobnosti najdete v části
-[Nastavení snímání obrazovky](./settings.md#snímání-obrazovky).
+Ve vývojové relaci přenáší vybraný obraz PipeWire. Když nahrávané okno zavřete,
+záznam skončí. Rozměry výsledného videa se při změně velikosti okna nemění.
+
+Podporovaný grafický ovladač a enkodér umožní hardwarové kódování. Při
+softwarovém vykreslování bez DMA-BUF nástroj použije GStreamer, H.264 a AAC
+pro vybraný zvuk. V **Nastavení → Snímání obrazovky** zvolte zdroj zvuku,
+snímkovou frekvenci a kvalitu a zkontrolujte dostupnost nástroje.

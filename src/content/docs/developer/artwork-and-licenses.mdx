@@ -26,14 +26,14 @@ The GNOME archive is verified against GNOME's published checksum file as well, a
 package builder retains the archive with other rebuild inputs and verifies it during
 extraction. No wallpaper is fetched at login.
 
-GTK3, GTK4 and Mako select the packaged theme for the architecture.
+GTK3 and GTK4 select the packaged theme for the architecture.
 Adwaita supplies fallback icons, and personal preferences override defaults. The pointer uses the
 Adwaita dark scheme of the `simp1e-cursors` theme, which ships as its own
 `simp1e-cursors-adw-dark` package depending on the base `simp1e-cursors` package, so selecting
 the variant pulls the scheme it extends. Only the base theme and that variant are generated:
 the recipe is a trimmed copy of Alpine's `testing/simp1e-cursors`, because the package is not in
 the pinned release's main and community repositories and Alpine's 49 scheme subpackages would be
-wasted space. GTK and GSettings pick the theme up from packaged drop-ins. Pila uses the `[cursor]` section of `/etc/xdg/pila/uflinux.toml`.
+wasted space. GTK and GSettings pick the theme up from packaged drop-ins.
 
 The simplified leaf logo is copied unchanged from the
 [UFLinux website](https://uflinux.org/assets/logo.svg) as of 17 November 2026. It appears on the

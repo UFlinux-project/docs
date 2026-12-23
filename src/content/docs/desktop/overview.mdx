@@ -1,6 +1,6 @@
 ---
 title: Desktop overview
-description: What the UFLinux session is made of — Pila, the uflinux-desktop shell, the session service, and the applications that ship.
+description: The UFLinux Wayland compositor, desktop shell, session services and bundled applications.
 source: README.md
 ---
 
@@ -16,7 +16,7 @@ applications and libraries. For older images, see
 
 | Layer | Component |
 | --- | --- |
-| Compositor | [Pila](https://github.com/igalmarino/pila) |
+| Compositor | `uflinux-compositor` (Mutter) |
 | Panel / taskbar | `uflinux-desktop`, a resident GTK4 process written for UFLinux |
 | Start menu | the same `uflinux-desktop` process |
 | Settings UI | `uflinux-settings`, GTK4 and libadwaita |
@@ -25,14 +25,14 @@ applications and libraries. For older images, see
 | Sign-in screen and desktop lock | `uflinux-lockscreen` |
 | Terminal | Ptyxis |
 | File manager | [UFLinux Files](./files.md) (`uflinux-files`, from the signed UFLinux repository) |
-| Notifications | Mako |
-| Desktop portals | Pila for ScreenCast, Screenshot and GlobalShortcuts. UFLinux supplies the other portals. |
+| Notifications | `uflinux-desktop` |
+| Desktop portals | GNOME handles ScreenCast. UFLinux supplies Screenshot, GlobalShortcuts and other interfaces. |
 | Audio | PipeWire and WirePlumber, with `pipewire-pulse` |
 | Networking | ConnMan with iwd |
 | Power | TLP, plus a BusyBox `acpid` power-button hook |
 | Time sync | ConnMan's SNTP client |
 
-The desktop shell hosts the panel and Start menu. Mako shows notifications above the
+The desktop shell hosts the panel and Start menu. The shell displays notifications above the
 clock, which opens a calendar and notification centre. Settings and UFLinux Files use
 libadwaita. Start shows the names and descriptions of bundled app launchers in the
 display language when a translation is available.
@@ -54,27 +54,11 @@ Under **Settings → Users → Manage → Sign-in screen**, an administrator can
 ask for a username and password. **Super+L** always shows the current user,
 the desktop background and a password field. Network status is read-only while locked.
 
-The local greeter runs inside `cage`. Signing in runs `/usr/bin/uflinux-session`, which sets the
-session environment, opens a private D-Bus session bus and hands over to
-`/usr/libexec/uflinux-compositor`. This launcher checks the configuration and starts
-Pila. Pila runs `/usr/libexec/uflinux-autostart`, which starts the audio services,
-the printing helper and `uflinux-desktop --supervise`. The supervisor keeps the
-shell and its session services running. The Start menu is compiled in but starts hidden, with
-its widgets, layout and application catalog already prepared, so opening it is fast.
-The [live installer](../installing.md#graphical-installer) opens first on live ISO
-boots. Choose **Try UFlinux** to start the desktop session as `live`.
+Local sign-in runs in compositor kiosk mode. After sign-in, `uflinux-session` starts a private D-Bus bus and the compositor. The session runs `uflinux-autostart` to start audio, printing integration and `uflinux-desktop --supervise`. The [live installer](../installing.md#graphical-installer) opens first on live ISO boots. Choose **Try UFlinux** to start the desktop session as `live`.
 
 ## Renderer selection
 
-Pila uses DRM/KMS for the local desktop. It tries hardware OpenGL ES first,
-then hardware Mesa Zink over Vulkan, then software rendering. Software GL
-sessions default to GTK Cairo. Automatic reduced motion disables animations
-on software and unknown renderers. Shadows, blur and tearing default to off.
-Pila supports SDR output.
-Touchscreens and drawing tablets are unsupported in this version.
-
-In RDP sessions, log out to end the session. Pila blocks input from the virtual
-keyboard on a locked screen, so Lock is unavailable over RDP.
+The local session uses DRM/KMS and can retry with Zink or software rendering if backend startup fails. On the software path GTK defaults to Cairo. See [Graphics and displays](./graphics.md) for renderer diagnostics. Log out to end an RDP session. Locking is disabled over RDP.
 
 ## Installed applications
 
@@ -85,7 +69,6 @@ The `uflinux-desktop-meta` package is what an installed system gets, and it pull
 - **Celluloid** media player and **Fragments** BitTorrent client
 - **GNOME Snapshot** for photos and videos from a camera
 - **GNOME Calculator**, **GNOME Characters**, and **GNOME Fonts**
-- **Mako** notifications
 - **GNOME Disks** and **File Roller** for images and archives
 - **UFLinux Screen Capture** for screenshots and **gpu-screen-recorder** for
   video recording on supported encoders

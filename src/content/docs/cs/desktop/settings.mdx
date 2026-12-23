@@ -259,6 +259,10 @@ Automatické omezení pohybu vypne animace při softwarovém nebo neznámém
 vykreslování. Omezení můžete zapnout pro každé vykreslování nebo vypnout
 a zvolit jednotlivé efekty oken, přepínání ploch, přehledu a nabídek plochy.
 
+Volba **Prioritize the active app** může při podporované konfiguraci zvýšit prioritu aktivní aplikace a chránit grafickou paměť aplikace na celou obrazovku. Viz [kompozitor](../developer/compositor.md).
+
+V **Nastavení → Plocha** lze upravit klávesové zkratky a pravidla pro nová okna. Pravidlo odpovídá ID aplikace nebo třídě X11 a může filtrovat podle titulku. První odpovídající pravidlo určuje umístění a způsob otevření okna.
+
 ## Dlaždicové uspořádání oken
 
 Přetáhněte okno s měnitelnou velikostí k indikátoru uprostřed horní části
@@ -282,18 +286,7 @@ Displej vyberte v náhledu nebo na kartě. Přetáhněte jej nebo zadejte souřa
 v části **Poloha**. Posuvník měřítka má rozsah 50 až 400 % po 25 procentních
 bodech a zahrnuje i stávající vlastní hodnotu.
 
-Nastavení zobrazení používá protokol output-management sazbu pro inzerované rozlišení a režimy
-obnovy, zlomkové měřítko, transformace, umístění a povolení. Pila testuje konfiguraci před
-jejím použitím: služba relace vyžaduje potvrzení do 15 sekund a obnoví předchozí rozložení při
-vypršení časového limitu, ztrátě volajícího nebo ztrátě výstupu. Deaktivace konečného
-zobrazení je odmítnuta.
-
-Potvrzené rozvržení jsou uloženy podle identity displeje a obnoveny při přihlášení a na
-hotplug. Chybějící výstupy, duplicitní identity, nedostupné režimy a neplatná uložená
-rozvržení se obnoví na použitelný displej preferred-mode.
-
-Přepínač proměnlivé obnovovací frekvence se zobrazí u displejů, které hlásí
-podporu adaptivní synchronizace. Pila 0.15 podporuje SDR.
+Kompozitor ověří konfiguraci monitorů před dočasným použitím. Změnu potvrďte do 15 sekund. Informace o VRR, HDR a šestibitovém SDR najdete v [příručce ke grafice](./graphics.md).
 
 Hodnoty podsvícení a aktualizace zařízení hotplug prostřednictvím filtrovaných událostí eudev.
 Jas DDC/CI používá ohraničené asynchronní operace `ddcutil` proti připojené identitě DRM/EDID;
@@ -313,25 +306,14 @@ umístěny za rozšířeným expandérem, který zrcadlí vlastní frontend back
 expandér otevřený, je samo o sobě prioritou. Stránka hlásí, zda byl detekován backend
 `gpu-screen-recorder`, a může re-run tento testovat.
 
-`Print Screen` otevře překrytí ztlumeného snímání, které nabízí režimy **Obrazovka**, **okno**
-a **Oblast**. Při výběru okna pro nahrávání vás nástroj vyzve k výběru oblasti.
-Příkaz `--record --target window` vrátí chybu. `Shift` + `Print Screen` nebo `Ctrl` + `Print
-Screen` spustí nahrávání obrazovky přímo, když je zde vybraný režim Obrazovka. Během nahrávání
-se na hlavním panelu zobrazuje červený časovač: kliknutím na něj zastavíte nebo right-click
-pozastavíte a obnovíte.
-
-Hardwarové kódování vyžaduje ovladač VA-API. Meta desktop obsahuje ovladač Mesa gallium plus
-oba ovladače Intel VA-API, takže nahrávání funguje hned po vybalení na AMD a Intel GPU. Na
-deskách, jejichž kodérem je zařízení Qualcomm Iris/Venus V4L2 — například Arrow Dragon Q6A —
-se vyrovnávací paměť pro zachycení před dosažením kodéru zarovná na 128 × 32, což je to, co
-toto zařízení vyžaduje a co udržuje okraje záznamu čisté při jakémkoli rozlišení.
+Klávesa **Print Screen** otevře nabídku snímání obrazovky, okna nebo oblasti. Vývojová verze podporuje všechny tři cíle i pro video. Při záznamu klikněte na červený časovač pro zastavení nebo pravým tlačítkem pro pozastavení a pokračování. [Průvodce snímáním](./screen-capture.md) popisuje hardwarové a softwarové kódování.
 
 ## Vzdálená plocha
 
 Stránka Vzdálená plocha spravuje `uflinux-rds`, server IronRDP-based, který dodává
 **zakázáno**. Zapíná a vypíná službu, nastavuje nativní port RDP a port web-client, omezuje
 přihlášení na seznam uživatelů nebo skupin a omezuje souběžné relace. Každý připojený uživatel
-získá soukromou bezhlavou relaci `pila` — vlastní kompozitor, relační sběrnici a autostart —
+získá soukromou bezhlavou relaci `uflinux-compositor` — vlastní kompozitor, relační sběrnici a autostart —
 takže se stroj chová jako terminálový server, nikoli sdílení jedné plochy. Sekce kodeků vybírá
 H.264 (`auto`, `force`, `software` nebo `off`), RemoteFX a strop snímkové frekvence; `auto`
 preferuje kodér out-of-process `ffmpeg -c:v h264_vaapi`,
@@ -373,6 +355,10 @@ operacích akcí `org.uflinux.settings.printing`. Zjišťování skenerů běž�
 a `uflinux-printing-sync` tento pohled při přihlášení obnoví, takže později zapojený skener se
 objeví bez restartu.
 
+## Grafika a ukazovací zařízení
+
+[Příručka ke grafice](./graphics.md) popisuje výběr GPU pro jednotlivé aplikace. V **Nastavení → Ukazovací zařízení** lze změnit rychlost, zrychlení, tlačítka a posouvání podle možností zařízení. Nastavení konkrétní myši má přednost před společným profilem myší.
+
 ## NVIDIA Graphics
 
 Aktuální instalátor pro x86_64 stáhne ovladač NVIDIA, pokud je připojen k
@@ -396,7 +382,7 @@ poskytuje kopírovatelné systémové informace a toleruje nedostupná hardwarov
 
 | proces | Role |
 | --- | --- |
-| `uflinux-settingsd` | Služba bezhlavé relace. Spící pracovník Waylandu zpracovává výstupní protokoly; libpulse se integruje asynchronně s GLib. Zveřejňuje sdílený snímek prostředí plochy a čtení panelů. |
+| `uflinux-desktop` | Poskytuje nastavení relace a zpracovává změny zobrazení a zvuku. |
 | `uflinux-settings` | Model GTK4 UI. Jediný proces, který registruje autentizačního agenta polkit. |
 | `uflinux-settings-system` | Kořenový pomocník D-Bus, autorizovaný na typizovanou operaci s polkitem. Ukončí se po 45 sekundách nečinnosti. |
 
@@ -415,7 +401,7 @@ ovladače NVIDIA (`nvidia`). Žádné příkazy shellu, žádné libovolné cest
 ověřují vlastním heslem; root zůstane uzamčen. Autorizaci bez
 aktivní lokální relace lze odepřít — v takovém případě použijte `doas` na konzole.
 
-Uživatelské předvolby žijí pod `~/.config/uflinux` plus vaše osobní soubory Pila, GTK a XDG.
+Uživatelské předvolby žijí pod `~/.config/uflinux` plus vaše osobní soubory GTK a XDG.
 Upgrady balíčků je zachovají.
 
 <UpstreamSource path="docs/settings.md" />

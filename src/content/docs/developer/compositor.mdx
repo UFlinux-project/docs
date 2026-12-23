@@ -1,0 +1,57 @@
+---
+title: Compositor
+description: Session launch, renderer fallback, frame scheduling and validation for the Mutter-based UFLinux compositor.
+source: docs/compositor.md
+---
+
+import UpstreamSource from '../../../components/UpstreamSource.astro';
+
+The development tree packages `uflinux-compositor`, which links a C plugin
+with private Mutter 51.2, Clutter and Cogl archives. The source archive and
+private API patches are updated together.
+
+## Launch and rendering
+
+`uflinux-session` creates a private bus and invokes the launcher at
+`/usr/libexec/uflinux-compositor`. The desktop starts in native Wayland mode
+with Xwayland available. A backend failure before the client starts can trigger
+retries with Zink when available, then software GL. Login, installer and
+first-boot setup use a single-client kiosk mode with X11 and remote access
+disabled.
+
+Set `UFLINUX_RENDER_DEVICE=/dev/dri/card1` in the session launch environment
+to prefer that DRM card. Mutter selects a usable device if the requested card
+is unavailable. Buffer sharing and multi-GPU presentation depend on the drivers
+and buffer formats. For app-specific settings see [Graphics and displays](../desktop/graphics.md).
+
+## Frame scheduling and desktop integration
+
+`UFLINUX_FRAME_SCHEDULER=adaptive` is the default. Eligible fixed-rate frame
+clocks temporarily increase their dispatch margin after a late presentation.
+VRR uses Mutter's variable clock. Use `mutter` for the upstream scheduler
+or `immediate` to dispatch eligible frames early for comparison.
+
+The desktop talks to `org.uflinux.Compositor1` for window tracking, activation,
+overview, input preferences and display power. Monitor changes use Mutter
+DisplayConfig. Capture and remote sessions use PipeWire, with Mutter
+RemoteDesktop providing remote input. On eligible local logins, cgroup v2
+delegation allows the focused app to receive a temporary CPU weight increase.
+Fullscreen VRAM reclaim protection also depends on the kernel and graphics driver.
+
+## Validate a change
+
+Run the following on a disposable installed test image with the compositor,
+desktop, locker, gtk4-demo and swayidle installed.
+
+```sh
+python3 scripts/check.py
+sh tests/mutter-session-smoke.sh
+```
+
+The smoke test uses a private bus, separate home and virtual displays. It
+checks that the session remains locked after the locker crashes. Hardware
+validation also covers real outputs, hotplug, lock and suspend, fallback
+rendering, mixed refresh rates, capture, and authenticated remote login.
+See [Validation record](./validation.md) for the wider release checks.
+
+<UpstreamSource path="docs/compositor.md" />

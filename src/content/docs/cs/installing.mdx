@@ -69,13 +69,26 @@ připravené volbou **Instalace OEM** používají balíček `uflinux-oobe`
 pro [nastavení při prvním spuštění](./first-boot.md).
 Po připojení obnovíte nabídku softwaru volbou **Zkontrolovat znovu**.
 
-Po vytvoření účtu můžete vybrat libovolnou kombinaci sad Kancelář (LibreOffice),
-Grafika (GIMP a Inkscape), Vývoj (GNOME Builder, Git a nástroje pro sestavování), HTPC (Kodi)
-a Virtualizace (Správce virtuálních strojů a QEMU/KVM). Tyto sady využívají
-balíčky Alpine na všech architekturách. Na x86_64 je navíc k dispozici sada
-Hraní her se službami Steam a Discord z Flathubu. Žádná sada není předem
-vybrána. Všechny vyžadují připojení k internetu. Sada Virtualizace zapne libvirt a
-zpřístupní jej vašemu účtu. Hardwarová akcelerace KVM závisí na hardwaru a jádře.
+Po vytvoření účtu můžete vybrat libovolnou kombinaci softwarových sad.
+Každá vybraná sada se stáhne a nainstaluje celá.
+
+| Sada | Aplikace |
+| --- | --- |
+| Fotografie a design | PhotoCraft, LightCraft a VectorCraft |
+| Sazba a publikování | DesignCraft, FigCraft a PDFCraft |
+| Video, animace a zvuk | FilmCraft, AniCraft, EffectCraft, SoundCraft, LoopCraft a OBS Studio |
+| 3D CAD a výroba | CADCraft, SolidCraft, StencilCraft, TextureCraft, MaterialCraft a Blender |
+| Kancelář a produktivita | WordCraft, GridCraft, DeckCraft a NoteCraft |
+| Vývoj | GNOME Builder, Git a nástroje pro sestavování |
+| HTPC | Kodi |
+| Hraní her | Steam a Discord |
+| Virtualizace | Správce virtuálních strojů a QEMU/KVM |
+
+Žádná sada není předem vybraná a všechny vyžadují internet. Obrazy v0.3.4 mají starší nabídku Kancelář a Grafika s volbami `--suite office` a `--suite graphics`. OBS Studio a Blender jsou součástí sad na
+x86_64, aarch64 a ppc64le. Sada Hraní her je dostupná na x86_64 a používá
+Flathub. Pro novou instalaci ukazuje odhad stahování přibližně 1,5 GiB včetně
+obvyklých sdílených běhových prostředí. Sada Virtualizace zapne libvirt a
+zpřístupní jej vašemu účtu. Akcelerace KVM závisí na hardwaru a jádře.
 
 Na x86_64 s připojením k internetu instalátor automaticky stáhne ovladač
 NVIDIA pro UFlinux, pokud jsou všechny grafické karty NVIDIA řady GTX 16,
@@ -134,8 +147,10 @@ Přepínačem `--hostname NAME` nastavíte název počítače. Výchozí
 `--boot-mode auto` zjistí použitý firmware. Režim můžete určit výslovně pomocí
 `--boot-mode bios` pro legacy BIOS na x86_64 nebo `--boot-mode native` pro PowerPC.
 Volitelné sady přidáte opakovaným použitím přepínače `--suite`, například
-`--suite office --suite htpc`. K dispozici jsou `office`, `graphics`,
-`development`, `htpc`, `virtualization` a na x86_64 také `gaming`.
+`--suite office-productivity --suite htpc`. K dispozici jsou `photography-design`,
+`layout-publishing`, `video-animation-audio`, `3d-cad-fabrication`,
+`office-productivity`, `development`, `htpc`, `virtualization` a na x86_64 také
+`gaming`.
 
 ## Co se zapíše
 

@@ -19,11 +19,7 @@ sestavení k tomu, co publikuje.
 
 ## Kompatibilita obrazů
 
-Stránka [Stahování](https://uflinux.org/cs/downloads/) uvádí zveřejněné obrazy
-a odkazuje na poznámky k jejich vydání. Příručky popisují prostředí UFLinux
-s kompozitorem Pila, grafický instalátor a nastavení při prvním spuštění.
-Starší obrazy mohou používat labwc, jiné aplikace nebo jiný postup nastavení.
-Před použitím příručky si přečtěte poznámky k vydání svého obrazu.
+[Stránka se stažením](https://uflinux.org/downloads/) nabízí vydané obrazy a jejich poznámky k vydání. Verze v0.3.4 používá Pilu a místní přihlášení v Cage. Tyto příručky popisují i vývojový kompozitor založený na Mutteru a nové softwarové sady instalátoru. Při instalaci z vydaného obrazu mají přednost jeho poznámky k vydání.
 
 ## Obsah vydání
 
@@ -55,7 +51,7 @@ vyberte ze souboru `SHA256SUMS` odpovídající řádek. Příkazy spusťte ve s
 se staženým obrazem a dosaďte jeho název:
 
 ```sh
-iso=uflinux-0.3.0-x86_64.iso
+iso=uflinux-0.3.4-x86_64.iso
 awk -v file="$iso" '$2 == file || $2 == "*" file' SHA256SUMS | sha256sum -c -
 ```
 
@@ -63,13 +59,13 @@ Pokračujte, pokud kontrola označí váš soubor jako `OK`. Pro obraz zařízen
 použijte jeho samostatný soubor `.sha256`:
 
 ```sh
-sha256sum -c uflinux-0.3.0-rpi-aarch64.img.zst.sha256
+sha256sum -c uflinux-0.3.4-rpi-aarch64.img.zst.sha256
 ```
 
 Poté ověřte atest sestavení pomocí [`gh` CLI](https://cli.github.com/):
 
 ```sh
-gh attestation verify uflinux-0.3.0-x86_64.iso --repo UFlinux-project/uflinux
+gh attestation verify uflinux-0.3.4-x86_64.iso --repo UFlinux-project/uflinux
 ```
 
 Atestace spojuje artefakt s průběhem pracovního postupu, který jej vytvořil, což samotný

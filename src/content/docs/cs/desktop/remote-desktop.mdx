@@ -11,7 +11,7 @@ import UpstreamSource from '../../../../components/UpstreamSource.astro';
 UFLinux dodává server vzdálené plochy `uflinux-rds` postavený na
 [IronRDP](https://github.com/Devolutions/IronRDP). Je postavený podle Windows Remote Desktop
 Services: jeden broker, jedna soukromá relace na přihlášeného uživatele a žádná sdílená
-plocha. Každý připojený uživatel dostane vlastní headless kompozitor `pila`, takže dva
+plocha. Každý připojený uživatel dostane vlastní kompozitor bez fyzického displeje, takže dva
 lidé na jednom stroji se navzájem do plochy nevidí ani si ji neovládají.
 
 **Ve výchozím stavu je vypnutý.** Po zapnutí a spuštění služba naslouchá na
@@ -137,8 +137,6 @@ funguje nezávisle na RDP a webovém klientovi.
    může znovu připojit bez přihlášení. **Ukončení** v Moonlightu nebo odhlášení
    relaci ukončí. Při dalším spuštění se znovu přihlásíte.
 
-Moonlight používá rozlišení a obnovovací frekvenci požadované klientem v mezích
-serveru. Před opětovným připojením je můžete změnit. Limit počtu relací platí
-pro Moonlight, RDP i webového klienta.
+Ve vývojové relaci má plocha 1920 × 1080 a přizpůsobuje se velikosti přehrávače Moonlight. Stejné seznamy povolených účtů a limit relací platí pro Moonlight, RDP i webového klienta.
 
 <UpstreamSource path="docs/settings.md" />

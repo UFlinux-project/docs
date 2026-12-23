@@ -18,7 +18,7 @@ Hardware support, available apps, and installer options vary by image. See
 
 ## What you get
 
-- **A Wayland desktop** on the [Pila](https://github.com/igalmarino/pila) compositor with the
+- **A Wayland desktop** on the `uflinux-compositor` compositor with the
   `uflinux-desktop` shell — a taskbar written in plain GTK4 and maintained in the
   distribution repository, shipped with a matching dark theme.
 - **UFLinux Settings**, a GTK4 application covering network, Bluetooth, displays,
@@ -47,7 +47,7 @@ those choices for you and maintains the result:
 | Networking | `wpa_supplicant` or NetworkManager | ConnMan + iwd, managed from Settings |
 | Privilege escalation | `sudo` | `doas`, root account locked |
 | Display manager | your choice | `uflinux-lockscreen`, no session picker |
-| Panel and session | your choice | `uflinux-desktop` + Pila with UFLinux configuration |
+| Panel and session | your choice | `uflinux-desktop` + `uflinux-compositor` with UFLinux configuration |
 | Settings UI | `setup-alpine` prompts | UFLinux Settings and a session service |
 | Power management | your choice | TLP with three profiles and a power-button policy |
 | Time sync | `ntpd` / `chronyd` | ConnMan's SNTP client only |

@@ -59,10 +59,10 @@ uflinux-settings --quick-settings       # the whole quick-settings view
 
 The page names are `network`, `bluetooth`, `displays`, `audio`, `power`,
 `performance`, `default-apps`, `datetime`, `language`, `users`, `appearance`,
-`desktop`, `tiling`, `screen-capture`, `remote-desktop`, `printing`, `nvidia` and
+`desktop`, `pointing-devices`, `graphics`, `tiling`, `screen-capture`, `remote-desktop`, `printing`, `nvidia` and
 `about`. The four panels are `network`, `bluetooth`, `sound` and `power`.
 
-`uflinux-lock` locks the screen. Inside a remote session it tells you the screen
+`/usr/libexec/uflinux-lock` locks the screen. Inside a remote session it tells you the screen
 is not locked instead of locking you out, because that session ends when you log
 out of it.
 
@@ -75,7 +75,7 @@ uflinux-screencapture --stop
 ```
 
 `--target` takes `screen`, `window` or `area`, `--delay` accepts up to thirty
-seconds, and `--silent` takes the shot without the flash or the sound. **Print
+seconds, and `--silent` suppresses failure notifications. **Print
 Screen** runs the first form with the chooser; **Shift+Print Screen** starts a
 recording. See [Screen capture](../desktop/screen-capture.md).
 
@@ -124,19 +124,12 @@ one thing to its default.
 | `~/.config/uflinux/screen-capture.json` | Capture folder, format and recording settings. |
 | `~/.config/uflinux/localization.json` | Display language and regional formats. |
 | `~/.config/uflinux/software/preferences.json` | Store sources, refresh interval, install scope. |
-| `~/.config/pila/config.toml` | Your own compositor settings, if you added any. |
-| `~/.config/pila/uflinux-tiling.toml` | The window layouts you saved. |
+| `~/.config/uflinux/tiling.toml` | Saved window layouts. |
+| `~/.config/uflinux/pointing.toml` | Pointing device preferences. |
+| `~/.config/uflinux/theme.json` and `themes.json` | Active and saved themes. |
+| `~/.config/uflinux/graphics.json` | Per-application GPU choices. |
 
-The files that begin `uflinux-` inside `~/.config/pila` are written by the
-session from your Settings. Edit `config.toml` if you want to set something the
-panels do not offer: the session adds its own layers *below* your file, so your
-wording always wins.
-
-System-wide defaults live under `/etc`: `/etc/uflinux` for machine policy,
-`/etc/xdg/pila/uflinux.toml` for the compositor defaults and
-`/etc/xdg/gtk-4.0/settings.ini` for the theme. Copy a file to your own
-configuration rather than editing the packaged one, or the next update will leave
-it behind as an `.apk-new`.
+These paths follow `$XDG_CONFIG_HOME` when set. Machine-wide policy lives in `/etc/uflinux`.
 
 ## Two things worth knowing about the session
 

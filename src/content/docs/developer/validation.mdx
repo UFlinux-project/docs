@@ -61,7 +61,7 @@ in-repo `uflinux-desktop` shell, and the numbers are kept as recorded.
 
 ## What the tests actually exercise
 
-- Real headless Pila output management: test and apply, exact modes, last-display rejection,
+- Real headless compositor output management: test and apply, exact modes, last-display rejection,
   the 15-second deadline, caller-loss rollback, fractional scaling, rotation, hotplug and
   saved-layout fallback.
 - PipeWire subscriptions over outputs, defaults, volume, mute, recording and playback streams,
@@ -127,7 +127,7 @@ Files binary built with the `desktop-icons` feature verifies native renderer tak
 `UFLINUX_TEST_ICON_MEMORY`, combined with the integration test, checks the resident shell's
 12 MiB budget for 200 icons without thumbnail requests.
 
-Check GTK and compositor window buttons against the `button-layout` setting in `/etc/xdg/pila/uflinux.toml`.
+Check the button order in GTK windows and compositor-drawn decorations.
 
 Those figures come from one headless-pixman environment on one kernel and are **not** a release
 approval. The collector does not measure interactive frame latency, widget or D-Bus subscription

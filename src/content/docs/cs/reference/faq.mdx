@@ -58,15 +58,12 @@ záznam](../developer/validation.md).
 
 ## Potřebuji GNOME nebo KDE?
 
-Ani. Relace je Pila, prostředí hlavního panelu `uflinux-desktop` a vlastní aplikace GTK4
+Ani. Relace používá kompozitor UFLinux, prostředí hlavního panelu `uflinux-desktop` a vlastní aplikace GTK4
 UFLinux. Relace nevyžaduje další pracovní prostředí. Nastavení a Soubory UFLinux používají libadwaita; prostředí plochy používá GTK4.
 
 ## Mohu použít vlastní konfiguraci panelu?
 
-Ano – umístěte soubor na správné místo a nahradí zabalené výchozí nastavení, nikoli jej
-rozšíří. Konfigurace osobního kompozitoru se nachází v `~/.config/pila/config.toml`, předvolby UFLinux v
-`~/.config/uflinux/` a připnuté oblíbené položky na hlavním panelu v
-`~/.config/uflinux/taskbar.json`. Upgrady balíčků zachovají všechny tři.
+Předvolby panelu upravíte v **Nastavení → Plocha**. Připnuté aplikace se ukládají do `~/.config/uflinux/taskbar.json`.
 
 ## Proč je účet root uzamčený?
 
@@ -99,15 +96,15 @@ softwaru balíčkového. Stažený `.apk` se otevře v Obchodu k posouzení.
 
 ## Kde je moje nastavení prostředí a jak začnu znovu od nuly?
 
-Ve vaší domovské složce, pod `~/.config/uflinux` a `~/.config/pila`. Přemístěte tu složku
+Ve vaší domovské složce, pod `~/.config/uflinux`. Přemístěte tu složku
 jinam a znovu se přihlaste; relace napíše čerstvou kopii. [Reference příkazového
-řádku](./command-line.md#where-your-own-settings-are) říká, který soubor co obsahuje.
+řádku](./command-line.md#kde-je-vaše-nastavení) říká, který soubor co obsahuje.
 
 ## Je tam firewall?
 
 Žádný není zapnutý, protože pracovní prostředí nenainstaluje žádné naslouchající služby,
 které by bylo čeho chránit. Co to znamená pro počítač ve sdílené síti a co to mění, je v
-[Zabezpečení a oprávnění](./security.md#what-is-reachable-from-the-network).
+[Zabezpečení a oprávnění](./security.md#co-je-dosažitelné-ze-sítě).
 
 ## Poznám, že disku brzy dojdou síly?
 

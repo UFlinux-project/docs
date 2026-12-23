@@ -8,8 +8,7 @@ import UpstreamSource from '../../../components/UpstreamSource.astro';
 
 import Screenshot from '../../../components/Screenshot.astro';
 
-These are the packaged defaults. The compositor configuration lives in `/etc/xdg`, and
-`~/.config/pila/config.toml` overrides it — see [Appearance and themes](../desktop/appearance.md).
+Customize compositor bindings in **Settings → Desktop → Keyboard shortcuts**.
 
 ## Session
 
@@ -45,19 +44,15 @@ locks the session where those keys are available.
 | Keys | Action |
 | --- | --- |
 | `Print Screen` | Screenshot and recording overlay |
-| `Shift` + `Print Screen` | Start a recording immediately |
-| `Ctrl` + `Print Screen` | Start a recording immediately |
+| `Shift` + `Print Screen` | Start recording |
+| `Ctrl` + `Print Screen` | Start recording |
 
 <Screenshot name="capture-overlay" />
 
-The overlay is `uflinux-screencapture`, launched on demand. Screenshots are saved as WebP
-in your Pictures folder and copied to the clipboard. Recording goes through a patched
-`gpu-screen-recorder`; hardware encoding requires a supported GPU and driver. The desktop includes
-Mesa VA-API support, with additional Intel VA-API drivers on x86_64.
-
-Format, folder, clipboard, flash, cursor capture, delay, recording target, quality preset,
-audio source and frame rate are all configured in
-[Settings → Screen capture](../desktop/settings.md#screen-capture).
+The capture tool uses the format, save location and clipboard settings you
+choose. Both recording shortcuts start immediately when **Screen** is the
+selected target. For a window or area, select the target in the overlay first.
+See [Screen capture](../desktop/screen-capture.md) for recording requirements.
 
 ## Audio and brightness
 

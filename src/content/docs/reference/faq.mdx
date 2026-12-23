@@ -61,15 +61,12 @@ live boot test uses 8 GiB. Installed systems and device images enable compressed
 
 ## Is GNOME or KDE required?
 
-Neither. The session is Pila, the `uflinux-desktop` taskbar shell, and UFLinux's own GTK4
+Neither. The session is the UFLinux compositor, the `uflinux-desktop` taskbar shell, and UFLinux's own GTK4
 applications. Nothing pulls in a desktop environment. Settings and UFLinux Files use libadwaita; the desktop shell uses GTK4.
 
 ## Can I use my own panel configuration?
 
-Yes — put a file in the right place and it replaces the packaged default rather than
-extending it. Personal compositor config goes in `~/.config/pila/config.toml`, UFLinux preferences in
-`~/.config/uflinux/`, and pinned taskbar favourites in `~/.config/uflinux/taskbar.json`.
-Package upgrades preserve all three.
+Use **Settings → Desktop** to change the taskbar controls. Pinned apps are saved in `~/.config/uflinux/taskbar.json`.
 
 ## Why is the root account locked?
 
@@ -101,7 +98,7 @@ packaged software. A downloaded `.apk` opens in the Store for review.
 
 ## Where do my desktop settings live, and how do I start over?
 
-In your home folder, under `~/.config/uflinux` and `~/.config/pila`. Move that folder
+In your home folder, under `~/.config/uflinux`. Move that folder
 away and log in again for a fresh session;
 [Command line reference](./command-line.md#where-your-own-settings-are) says which
 file holds what.
