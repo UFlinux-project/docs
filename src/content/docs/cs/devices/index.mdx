@@ -8,56 +8,61 @@ source: docs/device-images.md
 
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
-Kromě ISO vydává UFLinux i **nainstalované** GPT diskové obrazy `.img.zst` pro počítače,
-konkrétní desky a virtuální stroje. Narozdíl od ISO se rovnou zapisují na celý disk a
-systém na nich už je nainstalovaný — instalátor nespouštíte. Každý z nich se při prvním
-startu rozšíří na celé úložiště. Není na nich
-squashfs modloop, účet `live` ani live relace.
+Kromě obecných live ISO vydává UFLinux i **nainstalované** GPT diskové obrazy pro konkrétní
+počítače a desky. Obraz pro zařízení se zapisuje rovnou na disk, SD kartu nebo eMMC, startuje
+na přihlašovací obrazovku a kořenový systém má normálně nainstalovaný. Každý obraz se při prvním
+startu rozšíří na celé úložiště. Není na nich squashfs modloop, účet `live` ani live relace.
 
-Obrazy pro zařízení jsou **doplňkové**. Vydání se řídí obrazy ISO; obraz, který se nepodařilo
-sestavit, vydání nezdrží. Obrazy PC a VM mají nastavené testy spuštění v QEMU.
-Berte je jako náhled.
+Obrazy pro zařízení jsou **doplňkové**. Vydávají se při značkování verzí a patří ke stejnému
+vydání jako ISO, ale nezdařený nebo chybějící obraz nikdy nezdrží vydání ISO a podepsaného
+repozitáře balíčků. Obrazy PC a VM mají nastavené testy spuštění v QEMU; obrazy desek
+vyžadují ověření na fyzickém hardwaru.
 
 ## Dostupné obrazy
 
 | Id | Stroje a desky | Architektura | Jádro | Start | Kořen | Stav |
 | --- | --- | --- | --- | --- | --- | --- |
-| `pc-xfs` | Počítače s pevným diskem nebo SSD | `x86_64` | `x86_64` | GRUB, BIOS + UEFI | XFS | Podporováno |
-| `rpi` | Raspberry Pi 3, 4 a 5 | `aarch64` | `rpi` | firmware VideoCore | XFS | Podporováno |
-| `vm` | QEMU, KVM a další hypervize | `x86_64`, `aarch64` | `virt-x86_64`, `virt-aarch64` | UEFI + GRUB | XFS | Podporováno |
-| `qcs6490` | Arrow Dragon Q6A a podobné | `aarch64` | `dragon-q6a` | firmware desky + GRUB | XFS | Experimentální |
-| `spacemit-k1` | Orange Pi RV2, Orange Pi R2S, BananaPi-F3 | `riscv64` | `orangepi-rv2` | distro boot U-Bootu | XFS | Experimentální |
+| `pc-xfs` | Počítače s pevným diskem nebo SSD | x86_64 | `x86_64` | GRUB, BIOS + UEFI | XFS | Podporováno |
+| `rpi` | Raspberry Pi 3, 4 a 5 | aarch64 | `rpi` | firmware VideoCore | XFS | Podporováno |
+| `vm` | QEMU, KVM a další hypervize | x86_64, aarch64 | `virt-x86_64`, `virt-aarch64` | UEFI + GRUB | XFS | Podporováno |
+| `qcs6490` | Arrow Dragon Q6A a podobné | aarch64 | `dragon-q6a` | firmware desky + GRUB | XFS | Experimentální |
+| `spacemit-k1` | Orange Pi RV2, Orange Pi R2S, BananaPi-F3 | riscv64 | `orangepi-rv2` | distro boot U-Bootu | XFS | Experimentální |
 
-Názvy v sloupci Jádro jsou varianty (**flavours**) kernelu UFLinux, sestavované v
+Názvy v sloupci Jádro jsou **varianty** (flavours) kernelu UFLinux, sestavované v
 [`UFlinux-project/kernel`](https://github.com/UFlinux-project/kernel) ze stromu, který daná
 deska potřebuje: stabilní LTS strom pro x86_64 a obrazy pro virtuální stroje, nejnovější vydání
 řady 7.4 pro `orangepi-rv2`, jehož sada záplat je pro tuto řadu psaná, strom nadace Raspberry Pi
 pro `rpi` a vendor strom desky pro `dragon-q6a`. Viz
 [Kernel a ladění systému](../reference/kernel.md).
 
-Obraz `pc-xfs` pro x86_64 podporuje BIOS i UEFI.
+Na [obrazu pro počítače](./pc.md) funguje BIOS i UEFI.
 
-Stav podpory jednotlivých zařízení je na jejich stránkách:
-[Raspberry Pi](./raspberry-pi.md), [Qualcomm RB5 a RB3 Gen 2](./qcs6490.md),
-[SpacemiT K1](./spacemit-k1.md), [Virtuální stroje](./vm.md).
+Každý obraz nese sbírku `linux-firmware` od Alpine, a to všechny podsady **kromě**
+`linux-firmware-qcom` a `linux-firmware-none` (`config/firmware-packages.txt`). 163 MiB
+Snapdragon blobů se dodává jen v obraze `qcs6490`, který balíček vyjmenovává sám. Qualcomm
+M.2 Wi-Fi a Bluetooth to nepostihuje — jejich firmware je v podsadách `ath10k`, `ath11k`,
+`ath12k`, `qca` a `ar3k`, které zařazené jsou.
 
+## Rozdělení disku
 
-Každý obraz nese sbírku `linux-firmware` od Alpine, tedy všechny její podsady kromě
-`linux-firmware-qcom` a `linux-firmware-none` (`config/firmware-packages.txt`). Žádný z těchto
-strojů nepotřebuje 163 MiB Snapdragon blobů, a proto se `linux-firmware-qcom` dodává jen v
-obraze `qcs6490`, který balíček vyjmenovává sám. Qualcomm M.2 Wi-Fi a Bluetooth to nepostihuje
-— jejich firmware je v podsadách `ath10k`, `ath11k`, `ath12k`, `qca` a `ar3k`, které zařazené
-jsou.
+Každý obraz má GPT s oddílem ESP a kořenovým oddílem; obraz pro počítače má mezi nimi navíc
+zaváděcí oddíl BIOS, protože core image GRUBu pro BIOS potřebuje místo, které není souborovým
+systémem:
 
-## Společná struktura
+| Oddíl | Start (512B sektory) | Velikost | Souborový systém |
+| --- | --- | --- | --- |
+| ESP | 2048 | 512 MiB | FAT32, název `UFLINUX` |
+| BIOS (jen obrazy PC) | 1050624 | 1 MiB | žádný, zaváděcí oddíl BIOS pro GRUB |
+| LVM | 1050624, nebo 1052672 u PC | zbytek místa minus zarovnání | společný fond XFS pro systém a domovské adresáře |
 
-Každý obraz má zaváděcí oddíl a fyzický svazek LVM se společným fondem pro systém a domovské adresáře.
+Nerozbalovaný obraz má 6144 MiB, obraz `vm` jen 5120 MiB, takže stačí jakákoli větší karta,
+eMMC nebo disk a kořenový oddíl se rozšíří na celý prostor. Identifikátory disku, oddílů a
+FAT svazků se odvozují od verze, id desky a architektury, takže nové sestavení dá stejná GUID.
 
-Příkazový řádek jádra používá `root=UUID=<UUID souborového systému ROOT> rootwait
-rootfstype=<fs> rootflags=ro`. Formátovače nastaví UUID souborového systému na stejné GUID jako
-kořenový oddíl a Alpine initramfs předává root příkazu BusyBox `mount`, který umí rozluštit
-`UUID=` a `LABEL=`, ale ne `PARTUUID=`. Explicitní typ souborového systému znamená, že initramfs
-nese jen ten jeden modul, který potřebuje.
+Příkazový řádek jádra používá `root=UUID=<ROOT filesystem UUID> rootwait rootfstype=<fs>
+rootflags=ro`. Formátovače nastaví UUID souborového systému na stejné GUID jako kořenový
+oddíl a Alpine initramfs předává root příkazu BusyBox `mount`, který umí rozluštit `UUID=`
+a `LABEL=`. Initramfs před připojením kořenu aktivuje tenký fond.
 
 ## Zápis obrazu
 
@@ -70,27 +75,49 @@ Nejdřív zkontrolujte přiložený kontrolní součet:
 
 ```sh
 sha256sum -c uflinux-0.3.0-rpi-aarch64.img.zst.sha256
+gh attestation verify uflinux-0.3.0-rpi-aarch64.img.zst --repo UFlinux-project/uflinux
 ```
 
-Zápis maže všechno na cílovém zařízení. U Raspberry Pi se zapisuje na kartu, u Qualcomm desek
-do úložiště v režimu flash — detaily jsou na stránkách zařízení. Obrazy se publikují
-komprimované Zstandardem na úroveň 12.
+Obrazy se publikují komprimované Zstandardem na úroveň 12. Viz
+[Komprese zaváděcího obrazu](../developer/compression.md).
 
 ## První přihlášení
 
 Při prvním spuštění si v průvodci [Nastavení UFlinuxu](../first-boot.md) vytvořte účet na obrazovce nebo
 přes sériovou konzoli. Své heslo používejte i pro `sudo` a `doas`.
 
-Průvodce lze dokončit i bez internetu. Pro textové nastavení použijte tty2 nebo sériovou
-konzoli. Po dokončení se poprvé přihlásíte automaticky. Při dalším přihlášení zadejte heslo.
+Průvodce lze dokončit i bez internetu. Zvolte jazyk, místní formáty, rozložení klávesnice a
+časové pásmo, nastavte heslo a vyberte volitelné aplikace. Pro textové nastavení použijte tty2
+nebo sériovou konzoli desky. Za stránkou Vítejte může najednou pokračovat jen jedna konzole.
+Volba **Začít** otevře vaši první relaci. Při dalším startu už použijte nové heslo.
 
-## Co je při startu jinak
+`greetd` s uvítacím programem UFLinux je ve výchozím nastavení zapnutý, takže se účet může
+přihlásit graficky. Sériová getty jsou nastavená podle desky (`ttyMSM0`, `ttyAMA0` nebo
+`ttyS0` s nastavením 115200 8n1) a k tomu `tty1` a `tty2`.
 
-- **Žádný instalátor.** Systém je nainstalovaný; po nastavení sítě si založte účet a nastavte
-  heslo.
-- Služba `uflinux-device` při každém startu zkontroluje velikost disku a podle potřeby rozšíří oddíl, fond LVM i oba svazky XFS. Skutečné využití ukáže `doas lvs`. Volné místo z `df` nesčítejte.
-- **Přenosná konzole.** Getty je zapnuté na rozhraní, které deska používá — u Pi `tty1`, u
-  Qualcomm a SpacemiT desek sériová konzole.
+Balíček pracovní plochy instaluje také `util-linux-login`, jehož `/bin/login` s podporou PAM
+nahrazuje přihlašovací applet BusyBoxu. Přihlášení na nově otevřeném lokálním TTY proto dostane
+relaci elogind a `XDG_RUNTIME_DIR`, takže se přes sériovou konzoli můžete přihlásit svým účtem,
+v případě potřeby zastavit greetd a spustit `uflinux-session` bez sudo. Balíček nainstalovaný až
+po přihlášení se projeví až po odhlášení a znovu přihlášení — běžící shell nedostane relaci
+dodatečně. Nenahrazujte to sdíleným adresářem runtime ani cestou do `/tmp`
+exportovanou ručně.
+
+## Při prvním startu se kořenový oddíl rozšíří
+
+Po připojení obou souborových systémů služba OpenRC `uflinux-device` při každém startu
+zkontroluje, zda na disku zbývá místo. Na obrazech i instalacích na celý disk rozšíří poslední
+oddíl, fyzický svazek, společný tenký fond, oba logické svazky i oba souborové systémy XFS.
+Nedokončené rozšíření zopakuje při dalším startu. Připravená rozdělení zůstávají v rukou
+správce.
+
+Skutečné využití zjistíte příkazem `doas lvs -o vg_name,lv_name,lv_size,data_percent,metadata_percent`.
+Dvojice údajů o volném místě z `df` se překrývají; sdílenou kapacitu ukáže Nastavení. Při
+vytížení 80 % a 90 % zkontrolujte systémový protokol a volné místo. Při 95 % mohou spravované
+fondy použít nouzovou rezervu 2 % (nejvýše 2 GiB). Plný fond může přerušit zápis do obou
+souborových systémů. Smažte zbytečné soubory a spusťte `doas fstrim /` a `doas fstrim /home`,
+které uvolní nepoužívané bloky. Když rozšíření selže, zkontrolujte rozdělení disku, napravte
+příčinu a znovu spusťte `doas rc-service uflinux-device restart`, čímž se rozšíření zopakuje.
 
 Obrazy zařízení spouštějí `uflinux-zram`. Velikost komprimovaného swapu se odvozuje od
 kapacity RAM a kompresor od procesoru. Nad 4 GiB může služba přidat diskový swap a
@@ -120,8 +147,17 @@ vendor stromu desky a instalovaná normálně.
 
 Stavební fáze pro zařízení má testy geometrie disku, identifikátorů, množiny balíčků, zaváděcí
 konfigurace a ověření hotového disku, a každé jméno balíčku se kontroluje proti živému indexu
-Alpine a proti určenému indexu Nura. Dva ze šesti cílů jsou označené jako experimentální a
-obrazy desek vyžadují ověření na fyzickém hardwaru. Viz
-[Ověření na fyzickém hardwaru](../developer/validation.md).
+Alpine a proti určenému indexu Nura.
+
+Na skutečném hardwaru je důkazů méně. Obraz `qcs6490` byl spuštěn na desce Arrow Dragon Q6A
+z USB disku: firmware dosáhl na zavaděč a položka se načetla, ale s alpine `linux-lts` zůstal
+výstup HDMI černý — proto deska dostala vlastní variantu kernelu. Ten záznam je starší než
+současný zaváděcí řetězec: obraz dnes nese variantu `dragon-q6a` a GRUB sestavený pro firmware
+této desky a ani jedno z toho nebylo na fyzickém hardwaru znovu ověřeno. Ani ostatní obrazy,
+včetně obrazu pro počítače, nebyly spuštěny na fyzickém hardwaru. Obrazy PC a VM mají nastavené
+testy spuštění v QEMU, které ale kompatibilitu s fyzickým hardwarem neprokazují.
+
+Právě proto jsou dva ze šesti cílů označeny jako experimentální a poznámky k vydání popisují
+obrazy pro zařízení jako náhled.
 
 <UpstreamSource path="docs/device-images.md" />

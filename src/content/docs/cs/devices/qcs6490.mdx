@@ -18,7 +18,7 @@ ověření na skutečném hardwaru, proto je obraz experimentální.
 | ID desky | `qcs6490` |
 | Desky | Arrow Dragon Q6A a podobné desky QCS6490 |
 | Architektura | aarch64 |
-| Jádro | varianta UFLinux `dragon-q6a` |
+| Jádro | varianta UFLinux `dragon-q6a` pro tuto desku |
 | Spouštění | UEFI desky + GRUB postavený pro tento firmware |
 | Kořenový souborový systém | XFS na tenkém svazku LVM |
 | Velikost | 6144 MiB nekomprimováno |
@@ -31,7 +31,7 @@ nakonfigurován, ani záplatován pro displej platformy – takže HDMI zůstáv
 pozorováno na skutečném hardwaru: firmware desky dosáhl zavaděče a záznam se načetl, ale
 na obrazovce se nic neobjevilo.
 
-Obraz tedy provozuje vlastní variantu jádra, postavenou v repozitáři kernelu UFLinux z
+Obraz tedy provozuje vlastní **variantu jádra**, postavenou v repozitáři kernelu UFLinux z
 vendor stromu desky s ovladači Qualcomm, které platforma potřebuje, a s devicetreen Dragon
 Q6A. Jeho initramfs je komprimován `gzip` místo Zstandardu, protože to je jediný formát, který
 firmwar této desky přečte, a nese bloby Qualcomm firmwaru, které GPU a displej potřebují
@@ -104,7 +104,7 @@ Podpora závisí na tom, jaké rozhraní používáte:
 
 - Ethernetové zařízení USB RTL8153 (`0bda:8153`) je řízeno `r8152`, které potřebuje modul
   `mii` – další důvod, proč je index závislosti regenerován.
-- Palubní zařízení AIC USB Wi-Fi (`a69c:8d80`) **nemělo odpovídající ovladač** v balíčku
+- Palubní zařízení AIC USB Wi-Fi (`a69c:8d80`) nemělo **žádný odpovídající ovladač** v balíčku
   modulů Nura 7.0.8, zkoumaném při prvním sestavování tohoto obrazu. Samotný firmware ani `iwd`
   chybějící ovladač nedodá, takže Wi-Fi na desce je třeba považovat za nepodporovanou;
   vlastní varianta kernelu pro tuto desku nebyla znovu kontrolována. Použijte externí
@@ -114,6 +114,6 @@ Podpora závisí na tom, jaké rozhraní používáte:
 
 Stejný postup jako u každého obrazu jiného zařízení – viz [Obrazy
 zařízení](./index.md#zápis-obrazu). Dokončete [nastavení systému](../first-boot.md) přes HDMI na `tty1`
-nebo na sériové konzoli `ttyMSM0`.
+nebo na `ttyMSM0`, což je sériová konzole.
 
 <UpstreamSource path="docs/device-images.md" />

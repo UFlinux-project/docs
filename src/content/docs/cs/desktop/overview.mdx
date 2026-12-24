@@ -8,8 +8,8 @@ import Screenshot from '../../../../components/Screenshot.astro';
 
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
-Desktop UFLinux je relace Wayland sestavená z malého počtu komponent, z nichž každá je vybrána
-nebo napsána pro konkrétní úlohu. Nemá žádné závislosti GNOME nebo KDE.
+Pracovní plocha UFLinuxu je samostatná relace Wayland. Používá některé aplikace
+a knihovny GNOME. Starší obrazy popisuje [Kompatibilita obrazů](../reference/releases.md#kompatibilita-obrazů).
 
 ## Součásti pracovního prostředí
 
@@ -17,9 +17,9 @@ nebo napsána pro konkrétní úlohu. Nemá žádné závislosti GNOME nebo KDE.
 | --- | --- |
 | Kompozitor | `uflinux-compositor` (Mutter) |
 | Panel / hlavní panel | `uflinux-desktop`, rezidentní proces GTK4 napsaný pro UFLinux |
-| Nabídka Start | stejný proces `uflinux-desktop` |
+| Nabídka Start | stejný `uflinux-desktop` proces |
 | Nastavení UI | `uflinux-settings`, GTK4 a libadwaita |
-| Nastavení relace | Služba `org.uflinux.Settings1` v procesu hlavního panelu |
+| Nastavení relace | `org.uflinux.Settings1`, poskytuje je proces shellu |
 | Privilegovaný pomocník | `uflinux-settings-system`, kořen D-Bus + polkit |
 | Přihlášení a zamykání plochy | `uflinux-lockscreen` |
 | Terminál | Ptyxis |
@@ -27,13 +27,13 @@ nebo napsána pro konkrétní úlohu. Nemá žádné závislosti GNOME nebo KDE.
 | Oznámení | `uflinux-desktop` |
 | Portály plochy | GNOME pro ScreenCast. UFLinux zajišťuje Screenshot, GlobalShortcuts a další rozhraní. |
 | Zvuk | PipeWire a WirePlumber, s `pipewire-pulse` |
-| vytváření sítí | ConnMan s iwd |
-| Moc | TLP, plus háček BusyBox `acpid` power-button |
+| Síť | ConnMan s iwd |
+| Napájení | TLP a skript BusyBox `acpid` pro tlačítko napájení |
 | Synchronizace času | Klient SNTP ConnMan |
 
-Nabídka Start a hlavní panel tvoří proces `uflinux-desktop`. Nastavení a Soubory UFLinux
-používají libadwaita. Panel zobrazuje oznámení nad hodinami, které otevírají kalendář
-a centrum oznámení. Nabídka Start zobrazí názvy a popisy dodávaných spouštěčů
+Panel i nabídku Start hostí proces shellu. Shell zobrazuje oznámení nad hodinami,
+která otevírají kalendář a centrum oznámení. Nastavení a Soubory UFLinux používají
+libadwaita. Nabídka Start zobrazí názvy a popisy dodávaných spouštěčů
 v jazyce rozhraní, pokud je k dispozici překlad.
 
 ## Spuštění relace
@@ -63,34 +63,33 @@ Místní relace používá DRM/KMS a může při selhání spuštění zkusit Zi
 
 Nainstalovaný systém dostane meta balíček `uflinux-desktop-meta` a do něj patří:
 
-- terminál **Ptyxis**, otevíraný pomocí `Super` + `Enter`
-- prohlížeč obrázků **Loupe** a **htop**
-- přehrávač médií **Celuloid** a klient BitTorrent **Fragments**
+- **Ptyxis** terminál, otevíraný pomocí `Super` + `Enter`
+- **Loupe** prohlížeč obrázků a **htop**
+- **Celuloid** přehrávač médií a **Fragments** klient BitTorrent
 - **Fotoaparát GNOME** (Snapshot) pro pořizování fotografií a videí
 - **Kalkulačka GNOME**, **Znaky GNOME** a **Písma GNOME**
 - **GNOME Disks** a **File Roller** pro obrazy a archivy
 - **Snímání obrazovky UFLinux** pro snímky a **gpu-screen-recorder** pro záznam videa
   na podporovaných kodérech
 - **Soubory UFLinux**, **Software UFLinux**, **Informace o systému** (HardInfo2),
-  **Mission Center** a poštovní klient **Hylki**
+  **Mission Center** a **Hylki** pro poštu
 - **Textový editor GNOME**, **Amberol** a **GNOME Papers**
 - **BlueZ** pro Bluetooth a VPN démon ConnMan pro WireGuard tunely
 - zásobník **CUPS** a **SANE** pro tisk a skenování
 
-**Webový prohlížeč UFLinux** je součástí živé plochy a je dostupný z podepsaného
+Součástí živé plochy je i **Webový prohlížeč UFLinux**, dostupný z podepsaného
 repozitáře UFLinux pro všechny čtyři architektury. Vychází z Firefoxu ESR
 a obsahuje uBlock Origin a filtr podle hardwarové podpory kodeků.
-Viz [Kompatibilita obrazů](../reference/releases.md#kompatibilita-obrazů).
 
 Tisk a skenování jsou **nainstalované, ale nečinné**: `cupsd` a `avahi-daemon` nejsou v žádném
-runlevelu a Dokumentový skener zůstává skrytý, dokud zásobník nezapne přepínač v
-[Nastavení → Tisk](./settings.md#tisk).
+runlevelu a Skener dokumentů zůstává skrytý, dokud přepínač v
+[Nastavení → Tisk](./settings.md#tisk) zásobník nezapne.
 
 **Vzdálená plocha** (RDP) se dodává také v obrazu, ale **ve výchozím nastavení
 zakázána**, takže na žádném portu nic neposlouchá, dokud ji nezapnete — viz [Vzdálená
 plocha](./remote-desktop.md).
 
-Nastavení repozitáře popisuje příručka [Aktualizace a balíčky](../updating.md).
+Konfiguraci repozitáře popisuje část [Aktualizace a balíčky](../updating.md) této dokumentace.
 
 ## Paměť
 
@@ -100,9 +99,10 @@ Testy živého obrazu používají na všech čtyřech architekturách 8 GiB RAM
 Výchozím motivem ikon na PowerPC je Adwaita.
 
 Součásti pozadí jsou rozpočteny na ≤16 MiB PSS, úplné nastavení UI na ≤80 MiB a rozbalovací
-nabídka na ≤64 MiB. Naměřená čísla viz [Ověřovací záznam](../developer/validation.md).
+nabídka na ≤64 MiB. Naměřená čísla uvádí část [Ověřovací záznam](../developer/validation.md)
+této dokumentace.
 
-Postupy najdete v průvodcích [Rychlé nastavení](./quick-settings.md), [Snímání obrazovky](./screen-capture.md), [Webový prohlížeč UFLinux](./web-browser.md) a [Informace o systému](./system-information.md). [Prozkoumejte funkce UFLinux](https://uflinux.org/cs/features/).
+Postupy najdete v průvodcích [Rychlé nastavení](./quick-settings.md), [Snímání obrazovky](./screen-capture.md), [Webový prohlížeč UFLinux](./web-browser.md) a [Informace o systému](./system-information.md), vždy krok za krokem. [Prozkoumejte funkce UFLinux](https://uflinux.org/cs/features/).
 
 ## Rozložení hlavního panelu
 

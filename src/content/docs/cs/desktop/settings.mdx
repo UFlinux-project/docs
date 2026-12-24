@@ -11,7 +11,7 @@ import UpstreamSource from '../../../../components/UpstreamSource.astro';
 Okno Nastavení UFLinuxu používá GTK4 a libadwaita. Logiku stránek sdílí s
 rychlými panely, které v prostředí plochy používají přímo GTK4.
 
-Klávesy `Super` + `I` otevřou Nastavení. V úzkém okně se postranní panel sbalí.
+`Super` + `I` otevřou Nastavení. V úzkém okně se postranní panel sbalí.
 Tlačítko Zpět vrátí z podrobností na předchozí obrazovku nebo zobrazí postranní panel.
 Stránky se načítají podle potřeby.
 
@@ -56,10 +56,11 @@ Ozubené kolo otevře odpovídající stránku v Nastavení. Krátké seznamy se
 do panelu, delší lze posouvat. Při přepínání karet se velikost panelu nemění.
 
 - **Síť** zobrazuje karty Wi-Fi, Ethernet a VPN podle dostupných typů připojení.
-  Přepínač na kartě Wi-Fi ovládá Wi-Fi. Vyhledávání obnoví seznam sítí a další
-  možnosti umožní připojení ke skrytým a podnikovým sítím.
-- **Bluetooth** má přepínač u názvu panelu. Volba pro přidání zařízení spustí
-  vyhledávání. V dalších možnostech lze přijímat soubory.
+  Přepínač na kartě Wi-Fi ovládá Wi-Fi. **Vyhledávání** obnoví seznam sítí a
+  **Další možnosti** umožní připojení ke skrytým a podnikovým sítím.
+- **Bluetooth** má přepínač u názvu panelu. Volbou **Přidat zařízení** spustíte
+  vyhledávání, **Další možnosti** slouží k příjmu souborů a název zařízení
+  otevře jeho ovládání.
 - **Zvuk** má karty Výstup a Vstup. Kliknutím na název změníte výchozí zařízení,
   ikonou reproduktoru nebo mikrofonu ztlumíte zařízení či aplikaci.
 - **Napájení** ukazuje stav baterie a jas ovladatelných displejů. Pokud jsou
@@ -112,13 +113,13 @@ ze skutečného stavu jádra, nikoli z úspěšného vyhledávání DNS.
 Otevřete **Nastavení → Bluetooth** nebo použijte tlačítko Bluetooth vedle tlačítka Síť.
 Po nové instalaci je Bluetooth vypnuté. Vypnutí platí pro celý počítač a odpojí zařízení.
 
-Volba **Add Device** spustí vyhledávání na 30 sekund. Zvolte **Pair**, zkontrolujte kód
+**Přidat zařízení** spustí vyhledávání na 30 sekund. Zvolte **Spárovat**, zkontrolujte kód
 na obou zařízeních a potvrďte ho. Přes ozubené kolo můžete uložené zařízení přejmenovat,
 označit za důvěryhodné nebo odebrat. Kompatibilní sluchátka mohou nabídnout potlačení
 hluku a hlásit stav baterie.
 
-Ve správci souborů vyberte místní soubory a použijte **Send via Bluetooth** pro spárované
-zařízení s podporou Object Push. Volba **Receive Files** umožní spárovaným zařízením
+Ve správci souborů vyberte místní soubory a použijte **Odeslat přes Bluetooth** pro spárované
+zařízení s podporou Object Push. Volba **Přijmout soubory** umožní spárovaným zařízením
 posílat soubory po dobu 10 minut. Každý příchozí soubor potvrďte do 30 sekund. Zamknutí
 obrazovky příjem ukončí. Moduly pro konkrétní zařízení jsou experimentální.
 Podrobnosti najdete v [poznámkách k integraci Bluetooth](https://github.com/UFlinux-project/uflinux/blob/main/docs/bluetooth.md).
@@ -159,7 +160,7 @@ požadavky na blokování vypnutí a uspání a předá akci službě elogind. N
 výchozí chování elogind. Jiná služba `acpid` nebo služba pro správu profilů napájení
 je s tímto balíčkem v konfliktu.
 
-Volby **Uspat**, **Restartovat** a **Vypnout** v nabídce Start nastavení vypínače nemění.
+Běžné volby uspání, restartu a vypnutí v nabídce Start tuto politiku nemění.
 
 ### Nečinnost
 
@@ -167,8 +168,8 @@ V **Napájení → Nečinnost** nastavíte samostatné časovače pro napájení
 Nula akci vypne. Při napájení ze sítě se displeje ve výchozím nastavení vypnou po
 15 minutách. Na baterii se ztlumí po 3 minutách a vypnou po 6. Stisk klávesy nebo
 pohyb myší displeje probudí a vrátí vás na plochu. Automatické uspání je ve výchozím
-nastavení vypnuté a v živé relaci se nepoužívá. Relaci zamknete přes
-**Start → Zamknout** nebo klávesami **Super+L**.
+nastavení vypnuté a v živé relaci se nepoužívá. Přes
+**Start → Zamknout** nebo klávesami **Super+L** relaci zamknete.
 
 ## Výkon
 
@@ -243,50 +244,53 @@ z aktuální plochy, nebo ze všech ploch.
 <Screenshot name="settings-desktop" />
 
 Nabídka Start i hledání na hlavním panelu používají index aplikace Soubory UFLinux.
-Zahrnutí souborů je ve výchozím nastavení zapnuté. Hledání skrytých souborů a
-jejich obsahu je vypnuté. Obsah se prohledává jen ve složkách, pro které jste
+**Zahrnout soubory** je ve výchozím nastavení zapnuté, skryté soubory a obsah
+se neprohledávají. **Hledat v obsahu souborů** platí jen pro složky, kde jste
 v aplikaci Soubory zapnuli indexování obsahu.
 
-Výchozí režim jedné plochy zobrazuje všechna okna na stejné ploše. Dynamický
-režim udržuje na konci jednu prázdnou plochu, celkem nejvýše 32 ploch.
+Výchozí režim **Jedna plocha** drží všechna okna pohromadě. **Dynamické**
+plochy udržují na konci jednu prázdnou plochu, celkem nejvýše 32 ploch.
 I minimalizované okno svou plochu udrží. Přehled otevřete klávesami
 **Super+Tab** a přetažením přesunete okno na jinou plochu. Aktivní roh je
 ve výchozím stavu vypnutý. Můžete vybrat libovolný roh a nastavit prodlevu.
 
 <Screenshot name="desktop-overview" />
 
-Automatické omezení pohybu vypne animace při softwarovém nebo neznámém
-vykreslování. Omezení můžete zapnout pro každé vykreslování nebo vypnout
-a zvolit jednotlivé efekty oken, přepínání ploch, přehledu a nabídek plochy.
+**Omezení pohybu → Automaticky** vypne animace při softwarovém nebo neznámém
+vykreslování. Volbou **Zapnuto** omezíte pohyb na každém vykreslování,
+**Vypnuto** použije vybrané efekty. Jednotlivé přepínače ovládají přechody
+oken, přepínání ploch, přehledu a vyskakovacích nabídek plochy.
 
-Volba **Prioritize the active app** může při podporované konfiguraci zvýšit prioritu aktivní aplikace a chránit grafickou paměť aplikace na celou obrazovku. Viz [kompozitor](../developer/compositor.md).
+**Prioritize the active app** může při podporované konfiguraci zvýšit prioritu aktivní aplikace a chránit grafickou paměť aplikace na celou obrazovku. Viz [kompozitor](../developer/compositor.md).
 
-V **Nastavení → Plocha** lze upravit klávesové zkratky a pravidla pro nová okna. Pravidlo odpovídá ID aplikace nebo třídě X11 a může filtrovat podle titulku. První odpovídající pravidlo určuje umístění a způsob otevření okna.
+Pomocí **Plocha → Klávesové zkratky** změníte vazby zkratek plochy. **Pravidla oken** hledají podle ID aplikace nebo třídy okna X11 a volitelně podle textu v titulku. První vyhovující pravidlo určuje konektor displeje, plochu v dynamickém režimu a způsob otevření nového okna.
 
 ## Dlaždicové uspořádání oken
 
 Přetáhněte okno s měnitelnou velikostí k indikátoru uprostřed horní části
 obrazovky. Najeďte na dlaždici a pusťte okno. Přetažením až k hornímu okraji
 okno maximalizujete. S klávesnicí stiskněte **Super+Z**, vyberte dlaždici
-šipkami nebo klávesou **Tab** a potvrďte klávesou **Enter** nebo mezerníkem.
+šipkami nebo klávesou **Tab** a potvrďte klávesou **Enter** nebo **Mezerník**.
 **Escape** výběr zruší a **Super+Down** obnoví velikost okna.
 
 <Screenshot name="window-tiling" />
 
-Na příslušnou stránku Nastavení přejdete příkazem `uflinux-settings --page tiling`.
-Můžete vybrat rozložení, upravit citlivost aktivace a mezery nebo vypnout
-indikátor, náhled či klávesovou zkratku. Předvolbu upravíte vytvořením kopie.
-Dlaždice lze rozdělit a posouvat jejich dělicí čáry. Z nejvýše 24 rozložení
-musí zůstat alespoň jedno zobrazené. Každé má 2 až 12 dlaždic. Obnovení
-výchozího nastavení po potvrzení odstraní vlastní rozložení.
+Otevřete **Nastavení → Dlaždicové uspořádání oken** nebo spusťte
+`uflinux-settings --page tiling`. Můžete vybrat rozložení, upravit citlivost
+aktivace a mezery mezi okny nebo vypnout indikátor, náhled či zkratku.
+Předvolbu upravíte vytvořením kopie, případně zvolte **Nové rozložení**.
+Dlaždice lze rozdělit, posunout dělicí čáru nebo zadat její pozici; rozložení
+pak pojmenujte a uložte. Z nejvýše 24 rozložení musí zůstat alespoň jedno
+zobrazené, každé má 2 až 12 dlaždic. **Obnovit výchozí** po potvrzení
+odstraní vlastní rozložení.
 
 ## Obrazovky
 
-Displej vyberte v náhledu nebo na kartě. Přetáhněte jej nebo zadejte souřadnice
-v části **Poloha**. Posuvník měřítka má rozsah 50 až 400 % po 25 procentních
-bodech a zahrnuje i stávající vlastní hodnotu.
+Displej vyberte v náhledu nebo na kartě. Přetáhněte jej nebo rozbalte **Poloha**
+a zadejte souřadnice. Posuvník **Mítko** má rozsah 50 až 400 % po 25 procentních
+bodech a zahrnuje i stávající vlastní hodnotu displeje.
 
-Kompozitor ověří konfiguraci monitorů před dočasným použitím. Změnu potvrďte do 15 sekund. Informace o VRR, HDR a šestibitovém SDR najdete v [příručce ke grafice](./graphics.md).
+Kompozitor ověří konfiguraci monitorů před dočasným použitím. Změnu potvrďte do 15 sekund. Informace o VRR, HDR a šestibitovém SDR najdete v [příručce ke grafice](./graphics.md), která popisuje i vrácení změny.
 
 Hodnoty podsvícení a aktualizace zařízení hotplug prostřednictvím filtrovaných událostí eudev.
 Jas DDC/CI používá ohraničené asynchronní operace `ddcutil` proti připojené identitě DRM/EDID;
@@ -295,18 +299,18 @@ skenování, protože protokol neposkytuje žádnou událost push.
 
 ## Snímání obrazovky
 
-Postup pořízení snímku nebo spuštění záznamu najdete v [průvodci snímáním obrazovky](./screen-capture.md).
+Pro pořízení snímku nebo spuštění záznamu viz [průvodce snímáním obrazovky](./screen-capture.md), který popisuje celý postup.
 
 Konfiguruje `uflinux-screencapture`, nástroj za `Print Screen`: formát a složku snímku
-obrazovky, kopírování do schránky, flash, zachycení kurzoru a zpoždění, plus cíl nahrávání,
-předvolbu kvality, zdroj zvuku a snímkovou frekvenci. Snímky i záznamy mají společné
-umístění pro ukládání. Vyberte složku nebo zadejte absolutní cestu. Vymazáním cesty
-a použitím změny obnovíte složku Screenshots v Obrázcích. Zbývající možnosti nahrávání jsou
-umístěny za rozšířeným expandérem, který zrcadlí vlastní frontend backendu; zda je tento
-expandér otevřený, je samo o sobě prioritou. Stránka hlásí, zda byl detekován backend
-`gpu-screen-recorder`, a může re-run tento testovat.
+obrazovky, kopírování do schránky, záblesk, zachycení kurzoru a zpoždění, dále cíl
+záznamu, předvolbu kvality, zdroj zvuku a snímkovou frekvenci. Snímky i záznamy mají
+společné **Umístění pro uložení**. Vyberte složku nebo zadejte absolutní cestu.
+Vymazáním cesty a použitím změny obnovíte složku Screenshots v Obrázcích. Zbývající
+možnosti záznamu jsou skryté pod rozbalovacím panelem Advanced, což zrcadlí vlastní
+rozhraní backendu; zda je tento panel otevřený, je samo o sobě předvolbou. Stránka
+hlásí, zda byl detekován backend `gpu-screen-recorder`, a může zjištění zopakovat.
 
-Klávesa **Print Screen** otevře nabídku snímání obrazovky, okna nebo oblasti. Vývojová verze podporuje všechny tři cíle i pro video. Při záznamu klikněte na červený časovač pro zastavení nebo pravým tlačítkem pro pozastavení a pokračování. [Průvodce snímáním](./screen-capture.md) popisuje hardwarové a softwarové kódování.
+**Print Screen** otevře nabídku snímání obrazovky, okna nebo oblasti. Vývojová verze podporuje všechny tři cíle i pro video. Při záznamu klikněte na červený časovač pro zastavení nebo pravým tlačítkem pro pozastavení a pokračování. Podrobnosti o kodérech viz [průvodce snímáním](./screen-capture.md), který se jimi zabývá.
 
 ## Vzdálená plocha
 
@@ -323,10 +327,10 @@ a dát mu vlastní certifikát namísto vygenerovaného self-signed.
 
 <Screenshot name="remote-settings" />
 
-Změny jsou zapsány do `/etc/uflinux/rds.json` a odeslány běžícímu brokerovi, takže jejich
+Změny se zapisují do `/etc/uflinux/rds.json` a odesílají běžícímu brokerovi, takže jejich
 použití nezastaví živé relace. Povolení služby, její spuštění a odpojení relace proveďte přes
-`org.uflinux.rds.configure` a tedy přes polkit. Úplné podrobnosti jsou na stránce [Vzdálená
-plocha](./remote-desktop.md).
+`org.uflinux.rds.configure`, tedy přes polkit. Úplné podrobnosti najdete na stránce
+[Vzdálená plocha](./remote-desktop.md) věnované tomuto serveru.
 
 ## Tisk
 
@@ -346,7 +350,8 @@ a *m* skenery.
 Při zapnutém tisku je stránka správou tiskáren: každá nastavená fronta ukazuje svůj stav s
 **Vytisknout zkušební stránku**, **Pozastavit** nebo **Pokračovat**, **Nastavit jako výchozí** a
 **Odebrat**, navíc **Přidat tiskárnu…** a sekci hledání zařízení, která ještě nastavená nejsou.
-Sekce skeneru vypisuje nalezené skenery s tlačítkem **Otevřít Dokumentový skener**.
+Sekce skeneru vypisuje nalezené skenery a tlačítko **Otevřít Dokumentový skener**
+pro práci s nimi.
 
 Pod tím služba relace nenavazuje ani libcups, ani libsane: základní příkazové nástroje
 (`lpadmin`, `cupsdisable`, `lp`) volá přes kořenový pomocník, autorizované po jednotlivých
@@ -357,7 +362,7 @@ objeví bez restartu.
 
 ## Grafika a ukazovací zařízení
 
-[Příručka ke grafice](./graphics.md) popisuje výběr GPU pro jednotlivé aplikace. V **Nastavení → Ukazovací zařízení** lze změnit rychlost, zrychlení, tlačítka a posouvání podle možností zařízení. Nastavení konkrétní myši má přednost před společným profilem myší.
+Viz [Příručka ke grafice](./graphics.md), která popisuje výběr GPU pro jednotlivé aplikace. V **Nastavení → Ukazovací zařízení** lze změnit rychlost, zrychlení, tlačítka a posouvání podle možností zařízení. Nastavení konkrétní myši má přednost před společným profilem myší.
 
 ## NVIDIA Graphics
 

@@ -63,7 +63,7 @@ Síť má na starosti **ConnMan** s **iwd** jako backendem Wi-Fi. Není tam `wpa
 
 V instalátoru použijte tlačítko sítě nebo zvolte **Pokračovat offline**. Na ploše klikněte v panelu úloh na **Síť**, nebo otevřete **Nastavení → Síť**, vyberte svou síť Wi-Fi a
 zadejte heslo. Z konzole funguje obvyklé `connmanctl`. Nastavené tunely WireGuard se zobrazí v rychlém panelu Síť. S kompatibilním
-hardwarem se vedle něj zobrazí samostatný [panel Bluetooth](./desktop/settings.md#bluetooth).
+hardwarem se [panel Bluetooth](./desktop/settings.md#bluetooth) zobrazí vedle sítě.
 
 ## 4. Prohlídka live relace
 
@@ -97,7 +97,11 @@ Viz [Přehled pracovního prostředí](./desktop/overview.md) a
 ## 5. Instalace, až budete připraveni
 
 Na živé ploše otevřete **Nainstalovat UFLinux** nebo v nabídce aktuálního ISO
-vyberte **Text-based Installer**. Instalace smaže celý disk. Systém a domovské adresáře sdílejí kapacitu fondu LVM.
-Viz [Instalace](./installing.md) a [obrazy pro zařízení](./devices/index.md).
+vyberte **Text-based Installer**. Řízená instalace smaže celý vybraný disk. Instalátor vytvoří
+zaváděcí souborový systém o velikosti 1 GiB a dva logické svazky XFS pro `/` a `/home`
+v jednom tenkém fondu LVM. Oba čerpají ze stejné fyzické kapacity, jak se do nich zapisuje,
+a žádný pevný poměr mezi nimi není. Před přeinstalací zálohujte domovský adresář,
+instalátor maže oba svazky. [Instalace](./installing.md) popisuje všechny tři způsoby
+spuštění instalátoru. Lze použít i předinstalovaný [obraz pro zařízení](./devices/index.md).
 
 <UpstreamSource path="README.md" />

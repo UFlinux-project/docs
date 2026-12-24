@@ -29,7 +29,7 @@ oříznutou kopií Alpine `testing/simp1e-cursors`: balíček není v hlavním a
 repozitáři připnutého vydání a 49 dílčích balíčků schématu Alpine by bylo plýtváním místem.
 Varianta se dodává jako vlastní balíček `simp1e-cursors-adw-dark`, který závisí na základním
 balíčku `simp1e-cursors`, takže výběr varianty také vytáhne schéma, které rozšiřuje. GTK a
-GTK a GSettings používají systémové nastavení.
+GSettings ji převezmou z níže uvedených drop-in souborů.
 
 Není nastaveno žádné globální přepsání `GTK_THEME`, takže přednost mohou mít osobní témata a
 preference usnadnění.
@@ -49,8 +49,8 @@ emodži. Symboly v terminálu poskytuje Symbols Nerd Font Mono.
 
 ## Změna motivu
 
-V **Nastavení → Vzhled** vyberte motiv a samostatně světlý nebo tmavý režim.
-Motiv UFLinux má devět barev zvýraznění. Nord, Catppuccin, Gruvbox, Rosé Pine,
+V **Nastavení → Vzhled** vyberte motiv a samostatně režim **Světlý** nebo
+**Tmavý**. Motiv UFLinux má devět barev zvýraznění. Nord, Catppuccin, Gruvbox, Rosé Pine,
 Solarized a Everforest používají vlastní barvu pro každý režim. Plocha a
 Nastavení se změní ihned. Tlačítko **Zpět** obnoví předchozí barvy. Ostatní
 aplikace a prohlížeč mohou vyžadovat restart.
@@ -59,30 +59,38 @@ aplikace a prohlížeč mohou vyžadovat restart.
 
 ### Vlastní motivy
 
-Použijte **Create theme** nebo **Duplicate** a upravte obě barevné varianty.
-Při uložení se ověří kontrast textu. Motiv lze exportovat do JSON. Import se
-otevře v editoru ke kontrole. Soubor verze 1 má název a objekty `light`
-a `dark`. Každý obsahuje barvy `window`, `text`, `view`, `sidebar`,
-`header`, `card` a `accent` ve formátu `#RRGGBB`. Vyžaduje se kontrast
-textu alespoň 4,5 : 1 a velikost souboru nejvýše 16 KiB.
+Použijte **Vytvořit motiv** nebo **Duplikovat** a upravte obě barevné varianty. **Save and
+apply** zkontroluje kontrast textu. **Export** uloží obě varianty do jednoho souboru JSON
+a **Import** otevře kopii v editoru ke kontrole.
+
+Soubory verze 1 obsahují jedinečný `name`, číselné `version` a objekty `light` a
+`dark`. Každá varianta obsahuje barvy `window`, `text`, `view`, `sidebar`,
+`header`, `card` a `accent` ve formátu `#RRGGBB`. Text vyžaduje kontrast
+alespoň 4,5 : 1. Import je omezen na 16 KiB.
 
 ### Aplikace a přihlášení
 
-Styly GTK se spravují v označeném bloku souboru `gtk.css`. Styly motivů
-Flatpaku jsou výchozí a lze je vypnout pro jednotlivé aplikace nebo globálně.
-Pro aplikace GTK 3 ve Flatpaku jsou dostupná rozšíření
-`org.gtk.Gtk3theme.adw-gtk3` a `org.gtk.Gtk3theme.adw-gtk3-dark`.
-Rozmazání a průhlednost jsou výchozím nastavením vypnuté. Na softwarovém
-vykreslování mají panely plné pozadí. Vysoký kontrast dočasně přebírá barvy i efekty.
+GTK 4, libadwaita a adw-gtk3 berou spravované barvy z označeného bloku souboru
+`gtk.css`. Portál plochy hlásí režim a barvu zvýraznění. Aplikace s vlastním
+stylem mohou ukazovat jiné barvy. Přepínač **Flatpak themes** je zapnutý ve
+výchozím stavu a lze ho vypnout globálně nebo pro jednotlivé aplikace. Flatpaky
+s GTK 3 potřebují pro plnou podporu odpovídající rozšíření
+`org.gtk.Gtk3theme.adw-gtk3` a
+`org.gtk.Gtk3theme.adw-gtk3-dark`, jinak se jim motiv nepřenese.
 
-Zamykací obrazovka používá barvy plochy. Správce může přes **Nastavení →
-Uživatelé → Spravovat → Motiv přihlášení** uložit samostatnou kopii motivu
-pro příští místní přihlášení a Moonlight. Obnovení výchozího motivu zachová
-světlý či tmavý režim, tapetu, uložené motivy a volby Flatpaku.
+**Rozmazání a průhlednost** jsou ve výchozím stavu vypnuté. Ovlivňují panely,
+vyskakovací nabídky a podporovaná záhlaví oken. Na softwarovém vykreslování
+mají panely plné pozadí. Vysoký kontrast pozastaví vlastní paletu i efekty.
+
+Zamykací obrazovka používá barvy plochy. Správce může nastavit paletu pro příští
+místní přihlášení a Moonlight v **Nastavení →
+Uživatelé → Spravovat → Motiv přihlášení**. Systém ukládá samostatnou kopii do
+`/etc/uflinux/sign-in-theme.json`. **Obnovit výchozí motiv** zachová volbu
+světlého či tmavého režimu, tapetu, uložené motivy a volby Flatpaku.
 
 ## Tapety
 
-Galerie tapet se otevře u dodávané kolekce. Obnovení výchozí tapety vybere Dark Ivy. Pozadí konkrétního displeje má přednost před společným.
+**Obnovit výchozí tapetu** vybere Dark Ivy. Pozadí konkrétního displeje má přednost před společným.
 
 Šest původních tapet GNOME 3.38 je nainstalováno bez úprav v
 `/usr/share/backgrounds/uflinux/`: Dark Ivy, Cold Warm, Endless Shapes, Road a dva obrazy
@@ -92,7 +100,7 @@ démon nastavení a při přihlášení se nenačte žádná tapeta.
 Galerie používá přibalené náhledy vestavěných tapet. Vybraná tapeta
 se na ploše zobrazí v plném rozlišení.
 
-Soubory tapet mohou mít až 32 MiB a 16 megapixelů. Lze nastavit barvu, přizpůsobení a pozadí pro jednotlivé displeje.
+Nastavení tapet berou místní soubory do 32 MiB a 16 megapixelů. Lze nastavit přizpůsobení, barvu a pozadí pro jednotlivé displeje. Plocha nahraje tapetu kompozitoru a když se to nepovede, vykreslí ji pomocí GTK.
 
 ## Logo s listem
 
@@ -105,11 +113,11 @@ díla, takže jeho ikona odpovídá motivu ikony.
 
 ## Licence
 
-Vlastní kód a balíčky UFLinux jsou `GPL-3.0-only`. Přibalené umělecké dílo si zachovává své
-vlastní podmínky: webová stránka SVG neobsahuje žádné licenční upozornění a jeho zdroj je
-uveden v upozornění na umělecké dílo; Dark Ivy je od Garretta LeSage, Endless Shapes and the
-Symbolics obrazy od Jakuba Steinera, pod CC BY-SA 3.0; Cold Warm je od invisiblepower a Road
-od Joshuy Welche, pod CC0.
+Vlastní kód a balíčky UFLinuxu jsou `GPL-3.0-only`. Přibalené umělecké dílo si zachovává své
+vlastní podmínky. SVG má uvedení autora v nainstalovaném upozornění o uměleckých dílech a
+web nabízí [související licenci](https://uflinux.org/assets/LOGO-LICENSE.txt).
+Autorem Dark Ivy je Garrett LeSage, Endless Shapes a obrazy Symbolics vytvořil Jakub
+Steiner pod CC BY-SA 3.0. Cold Warm vytvořil invisiblepower a Road Joshua Welch pod CC0.
 
 Úplné uvedení zdroje, text GPL a upozornění na umělecká díla jsou nainstalovány pod
 `/usr/share/licenses/uflinux-defaults/`. Obrazy také dodávají inventář SPDX toho, co je

@@ -60,13 +60,13 @@ in-repo `uflinux-desktop` a čísla jsou zachována tak, jak byla zaznamenána.
 
 ## Co testy skutečně ověřují
 
-- Skutečná správa výstupu bez fyzického displeje: test a aplikace, přesné režimy, odmítnutí
-  last-display, termín 15-second, vrácení caller-loss, dílčí škálování, rotace, hotplug a
-  saved-layout záložní.
+- Skutečná správa výstupu kompozitoru bez fyzického displeje: test a aplikace, přesné režimy,
+  odmítnutí změny na posledním displeji, patnáctisekundový termín, vrácení změny při ztrátě
+  volajícího, dělené škálování, rotace, hotplug a obnovení uloženého rozložení.
 - Předplatné PipeWire přes výstupy, výchozí nastavení, hlasitost, ztlumení, nahrávání a
-  přehrávání a opětovné připojení po restartu `pipewire-pulse`.
+  přehrávání a opětovné připojení, které restart služby `pipewire-pulse` přečká.
 - Řízené zařízení ConnMan D-Bus pro pověření, zrušení, napájení sítě, adresování, DNS, proxy a
-  zapomínání – to **ne** certifikuje bezdrátové spojení.
+  zapomínání – bezdrátové spojení tím **není** prokázáno.
 - Testy s `mac80211_hwsim` a hostapd ověřují WPA2 Personal, WPA3 SAE, skryté sítě,
   PEAP/MSCHAPv2, TTLS/PAP a EAP-TLS. Kontrolují DHCP, opětovné připojení, odebrání sítě,
   obnovení tras, zachování nesouvisejících tras a odmítnutí při neshodě domény serveru.

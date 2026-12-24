@@ -7,8 +7,7 @@ source: docs/device-images.md
 
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
-Obraz `spacemit-k1` je jediný obraz UFLinuxu pro desky s architekturou RISC-V. Před zápisem obrazu počítejte s ovládáním přes sériovou konzoli
-nebo s provozem bez monitoru.
+Obraz `spacemit-k1` je jediným cílem UFLinuxu pro zařízení s architekturou RISC-V. Je určen k ovládání přes sériovou konzoli nebo k provozu bez monitoru — počítejte s tím před zápisem obrazu.
 
 ## Parametry obrazu
 
@@ -29,7 +28,7 @@ SpacemiT Ky X1 od Orange Pi RV2 je RISC-V SoC z rodiny K1, takže obraz je riscv
 vlastní variantu kernelu: nenásleduje stabilní vydání kernel.org jako obrazy pro PC, protože jeho
 sada záplat je psaná pro 7.4 — staví na nejnovějším vydání řady 7.4, ať už je jím release
 candidate, nebo opravné vydání, s konfigurací `rv2_defconfig` ve zdrojovém stromu a devicetree
-`spacemit/k1-orangepi-rv2.dtb`.
+`spacemit/k1-orangepi-rv2.dtb` pro tuto desku.
 
 Ten devicetree popisuje zobrazovací pipeline i jeho HDMI výstup, takže konzoli unese i monitor —
 ale nic z této varianty zatím nebylo spuštěno na desce a **chybí uzel GPU**, tedy ani 3D

@@ -14,8 +14,9 @@ Spusťte ISO odpovídající architektuře a firmwaru počítače.
 Předinstalované [obrazy pro zařízení](./devices/index.md) se zapisují na celý disk
 a už obsahují nainstalovaný systém.
 
-Tento postup popisuje aktuální instalátor. Rozdíly mezi označenými verzemi
-a aktuálním sestavením najdete na stránce [Stahování a ověření](./reference/releases.md#kompatibilita-obrazů).
+Tento postup popisuje aktuální instalátor. Podívejte se na
+[Stahování a ověření](./reference/releases.md#kompatibilita-obrazů), kde se dozvíte,
+v čem se označené obrazy liší od aktuálních sestavení.
 
 Živý obraz obsahuje balíček `uflinux-install` s grafickým a textovým instalátorem
 a příkazem `uflinux-install`. Tyto nástroje se do nového systému neinstalují.
@@ -27,8 +28,9 @@ instalátoru **Instalace OEM**. Vyberte disk, zkontrolujte změny a potvrďte
 instalaci. Poté zvolte **Vypnout** a vyjměte instalační médium. V příkazové
 řádce použijte `--oem` místo `--user` a vynechte `--hostname` a `--suite`.
 
-Při prvním spuštění si majitel vytvoří účet a vybere aplikace. Postup na obrazovce
-i přes sériovou konzoli popisuje průvodce [První spuštění a nastavení systému](./first-boot.md).
+Majitel si při prvním spuštění vytvoří účet a vybere software. Krok za krok to
+popisuje stránka [První spuštění a nastavení systému](./first-boot.md) včetně
+obrázků a nastavení přes sériovou konzoli.
 
 ## Grafický instalátor
 
@@ -50,24 +52,30 @@ Pokud rozložení změníte po zadání hesla, zadejte heslo i jeho potvrzení z
 Krok **Síť** nabízí stejné ovládání jako **Nastavení → Síť**. Můžete použít
 ethernet, připojit se k Wi-Fi včetně skrytých a podnikových sítí nebo ručně
 nastavit adresy, další trasy a WireGuard. Připojení přeskočíte volbou
-**Pokračovat offline**. Tlačítkem sítě v horní liště se můžete připojit později.
-Při spuštění instalátoru z živé plochy tlačítko otevře **Nastavení → Síť**.
+**Pokračovat offline**. Tlačítkem sítě v horní liště se můžete připojit později
+a při spuštění instalátoru z živé plochy totéž tlačítko otevírá
+**Nastavení → Síť** pracovní plochy.
 
 <Screenshot name="installer-network" />
 
-Průvodce smaže celý disk a vytvoří samostatné svazky XFS pro systém a domovské adresáře. Oba čerpají místo ze společného fondu LVM podle potřeby.
+Průvodce smaže celý vybraný disk. Vytvoří zaváděcí souborový systém o velikosti 1 GiB
+a dva logické svazky XFS pro `/` a `/home` v jednom tenkém fondu LVM.
+Oba čerpají ze stejné fyzické kapacity, jak se do nich zapisuje, a žádný pevný poměr
+mezi nimi není.
 Průvodce podporuje disky do 32 TiB. Pro případ nouze zůstávají volná přibližně
 2 % kapacity skupiny svazků (nejvýše 2 GiB). Každý souborový systém uvádí
 vlastní virtuální kapacitu. Společné volné místo zjistíte v Nastavení.
+Před přeinstalací zálohujte domovský adresář, instalátor maže oba svazky.
 
 <Screenshot name="installer-storage" />
 
-Základní systém se vždy instaluje z podepsaného repozitáře na médiu.
+Základní systém se instaluje z podepsaného repozitáře na médiu. Po připojení zvolte
+**Zkontrolovat znovu** a nabídka softwaru se obnoví.
+
 Živé médium obsahuje balíček `uflinux-install` pro grafickou a textovou
 instalaci i instalaci z příkazové řádky. Předinstalované obrazy a systémy
 připravené volbou **Instalace OEM** používají balíček `uflinux-oobe`
 pro [nastavení při prvním spuštění](./first-boot.md).
-Po připojení obnovíte nabídku softwaru volbou **Zkontrolovat znovu**.
 
 Po vytvoření účtu můžete vybrat libovolnou kombinaci softwarových sad.
 Každá vybraná sada se stáhne a nainstaluje celá.
@@ -123,6 +131,8 @@ stažení selže, stiskněte R pro opakování nebo S pro přeskočení.
 ## Příkazový instalátor
 
 Připojte dva prázdné zapisovatelné tenké svazky XFS ze stejného fondu LVM do `/mnt` a `/mnt/home`. Zaváděcí oddíl připojte do `/mnt/boot`.
+Nechte místo pro nainstalované soubory a cache balíčků. Příkazový instalátor
+zachovává tabulku oddílů.
 
 | Firmware | Souborový systém na `/mnt/boot` | Další požadavky |
 | --- | --- | --- |
@@ -188,11 +198,11 @@ s vypnutými workarounds na zranitelnosti CPU; ta politika je zapsaná v
 
 Nainstalovaný systém dostane:
 
-- nový běžný účet s `doas` ověřovaným heslem a **zamčeným účtem root**;
+- nový běžný účet s ověřováním hesla pro `doas` a **zamčený účet** uživatele root;
 - podepsaný repozitář UFLinux pro systémové balíčky, jádra a aplikace a odpovídající
   repozitáře Alpine `main` a `community`
   (viz [Aktualizace](./updating.md));
-- přihlašovací obrazovku `uflinux-lockscreen`, která spouští prostředí
+- `uflinux-lockscreen` jako přihlašovací obrazovku, která spouští prostředí
   přímo a bez výběru relace;
 - initramfs s grafickými ovladači, které byly aktivní během instalace, takže raná grafika
   potřebuje málo firmwaru. Ostatní ovladače a zbytek sbírky firmwaru se načtou po připojení

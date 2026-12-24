@@ -5,16 +5,17 @@ description: "Jak v Obchodě instalovat a aktualizovat aplikace a vybírat jejic
 
 import Screenshot from '../../../../components/Screenshot.astro';
 
-Aplikace **Obchod** instaluje, odebírá a aktualizuje aplikace a balíčky z
+Aplikace Obchod instaluje, odebírá a aktualizuje aplikace a balíčky z
 nastavených repozitářů APK a zdrojů Flatpak.
 
 Procházejte [webový obchod](https://store.uflinux.org/cs/) nebo si prohlédněte vydané APK v [katalogu balíčků](https://pkgs.uflinux.org/cs/).
 
 ## Co v něm uvidíte
 
-V části **Obchod** začínáte přehledem doporučených aplikací, kategorií a
-seznamem všech aplikací. Část **Správa** obsahuje nainstalovaný software,
-aktualizace, repozitáře a předvolby. Hledání si pamatuje dotaz pro každou část.
+**Obchod** se otevírá stránkou **Objevovat** s doporučenými aplikacemi,
+kategoriemi a seznamem **Všechny aplikace**. **Správa** obsahuje
+**Nainstalováno**, **Aktualizace**, **Repozitáře** a **Předvolby**.
+Hledání si pamatuje dotaz pro každou část.
 
 <Screenshot name="software-discover" />
 
@@ -22,14 +23,15 @@ aktualizace, repozitáře a předvolby. Hledání si pamatuje dotaz pro každou 
 
 1. V části **Obchod** si prohlédněte doporučené aplikace, otevřete kategorii
    nebo vyhledejte aplikaci podle názvu.
-2. Otevřete stránku aplikace. Pokud je k dispozici více variant, v nabídce
-   zdrojů zjistíte, odkud pocházejí, a vyberete požadovanou.
-3. Zvolte instalaci a potvrďte případnou výzvu k ověření. Průběh sledujte
-   v úlohách a výsledek najdete v seznamu nainstalovaných aplikací ve **Správě**.
+2. Otevřete stránku aplikace. Pokud je k dispozici více variant, nabídka
+   **Zdroj** ukáže, odkud která pochází, a vyberte tu požadovanou.
+3. Zvolte **Instalovat** a potvrďte případnou výzvu k ověření pro vybraný
+   zdroj. Průběh sledujte v části **Úlohy** a výsledek najdete v
+   **Správa → Nainstalováno**.
 
-Chcete-li aplikaci odebrat, otevřete ji ze seznamu nainstalovaných aplikací
-a vyberte kopii k odebrání. Balíček APK a Flatpak téže aplikace mohou být
-uvedeny samostatně.
+Chcete-li aplikaci odebrat, otevřete ji v části **Správa → Nainstalováno** a vyberte
+kopii k odebrání. Balíček APK a Flatpak téže aplikace mohou být uvedeny
+samostatně.
 
 [Prohlédnout si aplikaci Obchod](https://uflinux.org/cs/apps/software/)
 
@@ -55,22 +57,23 @@ mají repozitáře APK přednost před zdroji Flatpak.
 
 V části **Správa → Repozitáře** zobrazíte repozitáře systému a zdroje Flatpak
 nebo přidáte nový zdroj. Vlastní záznamy APK centrum ukládá do
-`/etc/apk/repositories.d/uflinux-software.list`. Výchozí pořadí lze změnit
-v předvolbách. Zdroj zvolený na stránce aplikace se uloží pro tuto aplikaci.
+`/etc/apk/repositories.d/uflinux-software.list`. Otevřete **Správa → Předvolby**
+a změňte výchozí pořadí zdrojů. Zdroj zvolený na stránce aplikace se uloží pro
+tuto aplikaci.
 
 ### Instalace ze souboru
 
 V aktuálním Obchodu vyberte **Instalovat ze souboru…** v nabídce se třemi
 tečkami na hlavní stránce nebo v části Spravovat. Otevřete místní soubor
-`.apk`, `.flatpakref`, `.flatpak` nebo AppImage typu 2. Stejné okno otevře
-přetažení souboru na **Aplikace** v Souborech nebo spuštění příkazu
-`uflinux-software /cesta/k/souboru`.
+`.apk`, `.flatpakref`, `.flatpak` nebo AppImage typu 2. Soubor můžete také
+přetáhnout na **Aplikace** v Souborech nebo předat jeho cestu příkazu
+`uflinux-software /cesta/k/souboru`; obojí otevře stejné potvrzovací okno.
 
 APK se instalují do systému. APK s neověřeným podpisem vyžaduje samostatné
 potvrzení a nové ověření správce. Pro balíčky a odkazy Flatpak se použije
 zvolený rozsah instalace. Před potvrzením zkontrolujte případné nové zdroje.
-AppImage se nainstaluje pro aktuálního uživatele a zpřístupní v nabídce
-Start a v **Spravovat → Nainstalováno**, kde jej lze také odebrat.
+AppImage se instaluje pro aktuálního uživatele a objeví se v nabídce Start.
+Spustit i odebrat jej můžete na stránce **Správa → Nainstalováno**.
 
 ### Instalace všem, nebo jen vám
 
@@ -94,7 +97,7 @@ stahování potvrzuje. Tohle je ten soubor, kde se to mění.
 
 Centrum ve výchozím nastavení při procházení aplikací skrývá systémové
 nástroje, knihovny a další součásti. Volbou **Zobrazit balíčky** v nabídce
-se třemi tečkami je přidáte do seznamu všech aplikací i do výsledků
+se třemi tečkami je přidáte do **Všechny aplikace** i do výsledků
 vyhledávání. Rozdělení vychází z metadat AppStream, položek nainstalovaných
 aplikací a tabulky, která přiřazuje balíčky APK k aplikacím.
 
@@ -102,13 +105,14 @@ aplikací a tabulky, která přiřazuje balíčky APK k aplikacím.
 
 Pokud to předvolby umožňují, UFLinux po zobrazení panelu a připojení k síti
 obnoví katalog. Po úspěšném obnovení při přihlášení lze stávající katalog
-používat šest hodin. V živé relaci jsou automatické kontroly a oznámení
-o aktualizacích vypnuté. Kontrolu můžete spustit ručně tlačítkem **Obnovit**.
+používat šest hodin. Další kontrolu vyžádáte tlačítkem **Obnovit**. V živé
+relaci kontrolu provedete ručně tlačítkem **Obnovit**. Automatické kontroly
+i oznámení o aktualizacích jsou v ní vypnuté.
 
 <Screenshot name="software-updates" />
 
 V části **Správa → Aktualizace** najdete nové verze a velikosti stahování.
-Průběh instalace nebo aktualizace můžete sledovat v úlohách.
+Průběh transakce sledujte v části **Úlohy**.
 
 ## Když repozitář neodpoví
 
@@ -136,7 +140,8 @@ Stažené indexy se uchovávají a katalog z nich lze znovu sestavit i bez sít�
 Smazání adresáře s cache stojí jedno dotáhnutí dat a nic víc se neztratí: je to
 cache, příští obnovení ji postaví znovu.
 
-Z terminálu obchod odpovídá na odkazy `appstream://`:
+Z terminálu obchod odpovídá na odkazy `appstream://` s identifikátorem
+aplikace:
 
 ```sh
 uflinux-software --show org.gimp.GIMP        # otevře stránku jedné aplikace
@@ -145,7 +150,8 @@ uflinux-software --install org.gimp.GIMP     # otevře ji a aplikaci nainstaluje
 
 Viz [Reference příkazového řádku](../reference/command-line.md).
 
-Podrobnosti o balíčcích obecněji má stránka [Aktualizace a balíčky](../updating.md).
+Viz stránka [Aktualizace a balíčky](../updating.md), která se věnuje správě
+systémových balíčků obecněji.
 
 Zdroj centra je [UFlinux-project/store](https://github.com/UFlinux-project/store) a
 předpis pro sestavení je `aports/apps/uflinux-software/APKBUILD` v

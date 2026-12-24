@@ -21,7 +21,11 @@ obrazy QCS6490 a SpacemiT K1 jsou experimentální. Viz
 
 ## Jaké souborové systémy lze použít pro kořen?
 
-Průvodce smaže celý disk. Ruční instalace vyžaduje dva tenké svazky XFS ve stejném fondu LVM.
+Řízená instalace smaže celý vybraný disk. Instalátor vytvoří
+zaváděcí souborový systém o velikosti 1 GiB a dva logické svazky XFS pro `/` a `/home`
+v jednom tenkém fondu LVM. Oba čerpají ze stejné fyzické kapacity, jak se do nich
+zapisuje, a žádný pevný poměr mezi nimi není. Před přeinstalací zálohujte domovský
+adresář, instalátor maže oba svazky. Viz [Instalace](../installing.md).
 
 ## Proč se nepoužívá NetworkManager?
 
@@ -49,12 +53,12 @@ neregistruje. Podpisy APK a modloop používají samostatné mechanismy.
 
 ## Kolik paměti potřebuji?
 
-Test instalace x86_64 používá **512 MiB s jedním displejem a swapem v zram**.
-Živý obraz rozbaluje pracovní prostředí do RAM. Pro x86_64 počítejte se 4 GiB,
+Nainstalovaný systém se vyvíjí i schvaluje při **512 MiB s jedním displejem a swapem
+v zram**. Živý obraz rozbaluje pracovní prostředí do RAM. Pro x86_64 počítejte se 4 GiB,
 test živého obrazu PowerPC používá 8 GiB. Nainstalované systémy a obrazy zařízení
 povolují komprimovaný swap. Viz [Komprese
-paměti](./memory-compression.md). Naměřené hodnoty viz [Ověřovací
-záznam](../developer/validation.md).
+paměti](./memory-compression.md) a [záznam
+ověření](../developer/validation.md) s naměřenými hodnotami.
 
 ## Potřebuji GNOME nebo KDE?
 
@@ -109,8 +113,8 @@ které by bylo čeho chránit. Co to znamená pro počítač ve sdílené síti 
 ## Poznám, že disku brzy dojdou síly?
 
 Otevřete **Disky**, zvolte disk a přečtěte jeho **atributy SMART**: přealokované nebo
-čekající sektory a rozsudek „selhávající“ znamenají disk, ne software. Zbytek té obrazovky
-vysvětluje [Disky a úložiště](../desktop/storage.md).
+čekající sektory a rozsudek „selhávající“ znamenají disk, ne software.
+[Disky a úložiště](../desktop/storage.md) vysvětlují zbytek této obrazovky.
 
 ## Můžu si znovu prohlédnout nabídku při startu?
 

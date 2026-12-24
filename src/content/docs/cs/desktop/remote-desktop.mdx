@@ -20,13 +20,13 @@ Kompozitor a kodér uživatele se spustí při připojení a skončí s relací.
 
 ## Zapnutí
 
-Běžná cesta je stránka **Vzdálená plocha** v [Nastavení](./settings.md#vzdálená-plocha):
-službu zapne i vypne a každá změna v ní jde přes polkit akci
+Běžná cesta je [stránka Vzdálená plocha v Nastavení](./settings.md#vzdálená-plocha):
+služba se tu zapne i vypne a každá změna v ní jde přes polkit akci
 `org.uflinux.rds.configure`, takže ji může spravovat běžný uživatel pracovního prostředí.
 
 <Screenshot name="remote-settings" />
 
-Z terminálu dělá totéž `uflinux-rdsctl`:
+Z terminálu totéž obstará `uflinux-rdsctl` několika příkazy:
 
 ```sh
 doas uflinux-rdsctl enable # povolí službu ve výchozí úrovni běhu
@@ -44,7 +44,7 @@ služby se odmítne: nejdřív ji povolte.
 
 ## Konfigurace
 
-Jediným konfiguračním souborem je `/etc/uflinux/rds.json`, který upravuje právě stránka v
+`/etc/uflinux/rds.json` je jediný konfigurační soubor a upravuje ho právě stránka v
 Nastavení. Několik běžných hodnot lze zadat i v shell syntaxi v `/etc/conf.d/uflinux-rds`.
 
 | Skupina | Klíče |
@@ -71,7 +71,7 @@ přepínač v Nastavení — kdežto jakékoli jiné pole se převezme bez ruše
 `codec.h264 = "auto"` dává přednost hardwarovému kodéru a vrací se na softwarový OpenH264 a
 pak na RemoteFX nebo obyčejné bitmapové aktualizace podle toho, na čem se klient domluvil.
 Hardwarové kódování spouští `ffmpeg -c:v h264_vaapi` **mimo proces**, takže pád ovladače
-srazí jeden kodér místo relace; potřebuje volitelný balíček `uflinux-rds-vaapi`. `force` u
+srazí jeden kodér místo relace; potřebuje volitelný balíček `uflinux-rds-vaapi`. Volba `force` u
 nativních spojení vyžaduje podporu AVC a kodér, `software` H.264 nechá, ale GPU do toho nezapojuje,
 a `off` H.264 zcela vypíná. Snímkovou frekvenci omezuje `codec.max_fps`, ve výchozím stavu na 30.
 
@@ -125,16 +125,16 @@ vzdálenou plochu nikdy nezapne, mohl být bez něj.
 
 ## Streamování přes Moonlight
 
-V **Nastavení → Vzdálená plocha** zapněte **Moonlight (GameStream)**. Přepínač
-funguje nezávisle na RDP a webovém klientovi.
+Po instalaci `uflinux-rds-moonlight` zapněte **Moonlight (GameStream)** v
+**Nastavení → Vzdálená plocha**. Přepínač funguje nezávisle na RDP a webovém klientovi.
 
 1. Přidejte počítač s UFLinuxem do Moonlightu. PIN zobrazený v Moonlightu zadejte
    u příslušné žádosti o spárování v Nastavení. Pro příkazovou řádku Moonlight Qt
-   zvolte v Nastavení **Zobrazit PIN** a do 60 sekund spusťte na klientovi
-   `moonlight pair HOST --pin PIN`.
+   zvolte v Nastavení **Zobrazit PIN** a spusťte na klientovi
+   `moonlight pair HOST --pin PIN`, a to do 60 sekund.
 2. Vyberte **Desktop** a přihlaste se k účtu v UFLinuxu.
-3. **Odpojení** ponechá plochu pět minut k dispozici. Stejný spárovaný klient se
-   může znovu připojit bez přihlášení. **Ukončení** v Moonlightu nebo odhlášení
+3. Volbou **Odpojit** zůstane plocha pět minut k dispozici. Stejný spárovaný klient se
+   může znovu připojit bez přihlášení. **Ukončit** v Moonlightu nebo odhlášení
    relaci ukončí. Při dalším spuštění se znovu přihlásíte.
 
 Ve vývojové relaci má plocha 1920 × 1080 a přizpůsobuje se velikosti přehrávače Moonlight. Stejné seznamy povolených účtů a limit relací platí pro Moonlight, RDP i webového klienta.

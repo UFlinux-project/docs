@@ -5,23 +5,23 @@ description: Procházení složek, práce s kartami a panely a připojení disk�
 
 import Screenshot from '../../../../components/Screenshot.astro';
 
-Otevřete **Soubory** z hlavního panelu nebo klávesami **Super+E**. V přehledu
-**Počítač** jsou oblíbené složky a místní svazky. Tato příručka popisuje
+Otevřete **Soubory** z hlavního panelu nebo klávesami **Super+E**. **Počítač**
+ukazuje oblíbené složky a místní svazky. Tato příručka popisuje
 aktuální zdrojový kód aplikace. Nainstalované verze mohou mít jiné rozložení.
 
 ## Procházení a hledání souborů
 
 - V nabídce zobrazení vyberte mřížku ikon, seznam nebo Millerovy sloupce.
   Sloupce zobrazují sousední úrovně adresářů.
-- Velikost ikon změníte v nabídce zobrazení a řazení, kolečkem s klávesou
-  **Ctrl** nebo pomocí **Ctrl++** a **Ctrl+−**. **Ctrl+0** obnoví výchozí
-  velikost. Mřížka, seznam a sloupce si velikost pamatují samostatně.
+- Pomocí **Zobrazení a řazení**, **Ctrl+scroll** nebo **Ctrl++** a **Ctrl+−**
+  změníte velikost ikon. **Ctrl+0** ji obnoví. Mřížka, seznam a sloupce si
+  velikost pamatují samostatně.
 - Klávesami **Ctrl+L** zadáte cestu nebo URI a **Alt+Up** přejdete do
   nadřazené složky. **Ctrl+D** přidá nebo odebere záložku aktuální složky.
-- **Ctrl+F** filtruje aktuální složku a **Ctrl+Shift+F** prohledává index.
-  Stisknutím **Esc** filtr nebo hledání zavřete.
-- **Ctrl+T** otevře aktuální umístění v nové kartě, **Ctrl+W** kartu zavře
-  a **Ctrl+Shift+T** zavřenou kartu znovu otevře. **F3** zobrazí dvě karty
+- Použijte **Ctrl+F** k filtrování aktuální složky nebo **Ctrl+Shift+F**
+  k prohledání indexu. Stisknutím **Esc** filtr nebo hledání zavřete.
+- Pomocí **Ctrl+T** otevřete aktuální umístění v nové kartě, **Ctrl+W** kartu
+  zavře a **Ctrl+Shift+T** zavřenou kartu znovu otevře. **F3** zobrazí dvě karty
   vedle sebe nebo je oddělí. **F6** přepíná mezi panely.
 - Archivy ZIP, TAR a 7z se otevírají jako složky pouze pro čtení.
   **Ctrl+E** archiv rozbalí do složky.
@@ -29,34 +29,35 @@ aktuální zdrojový kód aplikace. Nainstalované verze mohou mít jiné rozlo�
 <Screenshot name="files-home" />
 
 Index Souborů používá také [nabídka Start a hledání na hlavním panelu](./start-menu.md#hledání-aplikací-a-souborů).
-Složky k indexování vyberte v aplikaci Soubory. Chcete-li z hlavního panelu hledat
-v obsahu souborů, zapněte indexování obsahu složky a povolte hledání v obsahu
-v části **Nastavení → Plocha**.
+Složky k indexování vyberte v aplikaci Soubory. Shoda v obsahu vyžaduje
+indexování obsahu dané složky a volbu **Hledat v obsahu souborů**
+v části **Nastavení → Plocha** pro hledání na hlavním panelu.
 
 ### Akce složky
 
-Kliknutím pravým tlačítkem na místní soubor nebo složku můžete vytvořit
-zástupce na ploše. Na prázdném místě ve složce, do které můžete zapisovat,
-lze vytvořit zástupce souboru, složky nebo webové adresy.
+Kliknutím pravým tlačítkem na místní soubor nebo složku zvolte
+**Vytvořit zástupce na ploše**, aby se dal otevírat z plochy. Na prázdném místě
+ve složce, do které můžete zapisovat, zvolte **Nový zástupce…** a vytvořte
+zástupce souboru, složky nebo webové adresy.
 
 <Screenshot name="files-context" />
 
 ### Třídění a náhled souborů
 
 1. Otevřete zdrojovou a cílovou složku na dvou kartách. Klikněte pravým tlačítkem
-   na druhou kartu a zobrazte ji vedle aktuální. Klávesou **F3** spojíte aktuální
-   kartu s naposledy použitou kartou.
+   na druhou kartu a zvolte **Zobrazit vedle aktuální karty**, nebo aktuální kartu
+   s naposledy použitou kartou spojte klávesou **F3**.
 2. Vyberte obrázek nebo textový soubor a klávesou **Mezerník** otevřete náhled.
    Často používanou složku přidejte do záložek pomocí **Ctrl+D**. Jednotlivé
    soubory označte klávesami **Ctrl+Shift+S** a najdete je v části **S hvězdičkou**.
 3. Zkopírujte nebo přesuňte soubory do cílového panelu. Pokud přenos trvá déle,
    ukazatel průběhu v záhlaví umožňuje přenos pozastavit, obnovit nebo zrušit.
 
-V hlavní nabídce můžete zapnout miniatury místních souborů. Soubory umí
-zobrazit miniatury obrázků, snímky z videí, první stránky PDF, vložené
-obaly alb a vložené náhledy dokumentů OpenDocument a Microsoft Office.
-Zapnutím automatického náhledu ho otevřete při výběru souboru. V úzkém okně
-otevře **Mezerník** náhled přes seznam souborů.
+**Náhledy souborů** v hlavní nabídce ovládají miniatury místních souborů.
+Soubory umí zobrazit miniatury obrázků, snímky z videí, první stránky PDF,
+vložené obaly alb a vložené náhledy dokumentů OpenDocument a Microsoft Office.
+Chcete-li náhled otevírat při výběru souboru, zapněte **Automatický náhled**.
+V úzkém okně stiskněte **Mezerník** a náhled se otevře přes seznam souborů.
 
 <Screenshot name="files-preview" />
 
@@ -64,7 +65,7 @@ otevře **Mezerník** náhled přes seznam souborů.
 
 Archiv ZIP, TAR nebo 7z otevřete a prohlédněte si jeho obsah. Klávesami
 **Ctrl+E** archiv rozbalíte. Chcete-li soubory zabalit, vyberte položky ze stejné
-složky, v místní nabídce zvolte kompresi a nastavte formát a umístění.
+složky, v místní nabídce zvolte **Zabalit** a nastavte formát a umístění.
 
 [Prozkoumat Soubory UFLinux](https://uflinux.org/cs/apps/files/)
 
@@ -81,25 +82,25 @@ také volbou **Vytvořit zástupce na ploše** v místní nabídce.
 
 Přetáhněte místní soubor APK, Flatpak nebo AppImage na **Aplikace** a
 potvrďte instalaci v [Obchodu](./software.md#instalace-ze-souboru).
-Při otevření AppImage bez oprávnění ke spuštění umožní Soubory buď
-spuštění z aktuálního místa, nebo kontrolu v Obchodu. Podporován je typ 2
-pro stejnou architekturu jako systém.
+Při otevření AppImage bez oprávnění ke spuštění zvolte **Spustit** pro
+spuštění z aktuálního místa nebo **Instalovat** pro kontrolu v Obchodu.
+Soubory kontrolují, zda jde o AppImage typu 2 sestavený pro architekturu stroje.
 
 ## Disky a síťová sdílení
 
 Disk otevřete z přehledu **Počítač** nebo z postranního panelu. Pokud aplikace
 běží, může automaticky připojit podporované nešifrované svazky USB.
-Jednotlivý svazek odpojíte samostatně. Vysunutí nejprve odpojí všechny svazky
-disku. Pokud se svazek používá, zavřete otevřené soubory nebo aplikace a
-zkuste to znovu. U vhodných prázdných či výměnných svazků lze otevřít dialog
-formátování v aplikaci Disky GNOME.
+Tlačítkem **Odpojit** odpojíte jednotlivý svazek a **Vysunout** odpojí všechny
+svazky disku před jeho vyjmutím. Pokud se svazek používá, zavřete otevřené
+soubory nebo aplikace a zkuste to znovu. U vhodných prázdných či výměnných
+svazků lze otevřít dialog formátování v aplikaci Disky GNOME.
 
-V části **Síť** použijte volbu pro připojení k serveru přes SMB, NFS, SFTP,
-WebDAV nebo FTP. Při ručním připojení přes SMB či NFS se zadává heslo
+V části **Síť** zvolte **Připojit k serveru** pro SMB, NFS, SFTP, WebDAV
+nebo FTP. Při ručním připojení přes SMB či NFS se zadává heslo
 místního účtu. Přihlašovací údaje k serveru SMB se zadávají samostatně.
-Odpojení zachová uložené připojení pro pozdější použití. Zapomenutí odstraní
-položku i její uložené přihlašovací údaje. Připojení vyžadující autorizaci
-po přihlášení znovu otevřete v části Síť.
+**Odpojit** zachová uložené připojení, které pak lze navolit přes
+**Znovu připojit**. **Zapomenout** odstraní uloženou položku i její přihlašovací
+údaje. Připojení vyžadující autorizaci po přihlášení znovu otevřete v části Síť.
 
 <Screenshot name="files-connect" />
 
@@ -109,9 +110,11 @@ V **Koši** lze obnovit smazané soubory z domácí složky a z podporovaných
 připojených svazků. **Ctrl+Z** vrátí poslední operaci, pokud ji aplikace
 umí vrátit zpět.
 
-Se zapnutým Bluetooth vyberte až 64 místních souborů, zvolte odeslání přes
-Bluetooth a vyberte spárované zařízení s podporou Object Push. Párování a
-příjem souborů popisuje [Bluetooth v Nastavení](./settings.md#bluetooth).
+Se zapnutým Bluetooth vyberte až 64 místních souborů a zvolte
+**Odeslat přes Bluetooth**. Vyberte spárované zařízení s podporou Object Push.
+Párování i příjem souborů popisuje stránka
+[Bluetooth v Nastavení](./settings.md#bluetooth) v této příručce.
 
 Další klávesové zkratky a podrobnosti o připojování najdete v
-[repozitáři aplikace Soubory UFLinux](https://github.com/UFlinux-project/uflinux-files).
+[repozitáři aplikace Soubory UFLinux](https://github.com/UFlinux-project/uflinux-files),
+který obsahuje úplný přehled zkratek i připojování.

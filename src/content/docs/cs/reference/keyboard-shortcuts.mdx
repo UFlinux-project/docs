@@ -21,10 +21,11 @@ Zkratky kompozitoru upravíte v **Nastavení → Plocha → Klávesové zkratky*
 | `Super` + `Tab` | Otevře nebo zavře přehled virtuálních ploch |
 | `Super` + `Enter` | Terminál (Ptyxis) |
 | `Super` + `E` | Soubory (UFLinux soubory) |
+| `Super` + `I` | Nastavení UFLinuxu |
 | `Super` + `D` | Minimalizuje nebo obnoví okna na aktuální ploše |
-| `Super` + `I` | Nastavení UFLinux |
 | `Super` + `Left` / `Right` | Přichytí okno k levému či pravému okraji |
-| `Super` + `Up` / `Down` | Maximalizuje okno nebo obnoví jeho velikost |
+| `Super` + `Up` | Maximalizuje okno |
+| `Super` + `Down` | Obnoví jeho velikost |
 | `Super` + `M` | Minimalizuje okno |
 | `Super` + `Z` | Otevře [výběr dlaždic](../desktop/settings.md#dlaždicové-uspořádání-oken) |
 | `Super` + `P` nebo klávesa displeje | Otevře nastavení obrazovek |
@@ -34,9 +35,9 @@ Zkratky kompozitoru upravíte v **Nastavení → Plocha → Klávesové zkratky*
 | `Alt` + `Tab` | Přepne mezi okny |
 | `Alt` + `F4` | Zavře vybrané okno |
 
-Uvolněním kterékoli klávesy `Super` se otevře nabídka Start, takže jediné klepnutí na `Super`
-otevře nabídku. Pokud klávesnice nabízí klávesu WLAN nebo zámku, otevře nastavení
-sítě nebo zamkne relaci.
+Nabídka Start je vázána na **uvolnění** kterékoli klávesy `Super`, samotné klepnutí na `Super`
+tedy otevírá spouštěč. Klávesa WLAN otevírá nastavení sítě a klávesa zámku zamkne
+relaci, pokud je na klávesnici k dispozici.
 
 ## Snímky obrazovky a nahrávání
 
@@ -48,16 +49,25 @@ sítě nebo zamkne relaci.
 
 <Screenshot name="capture-overlay" />
 
-Nástroj `uflinux-screencapture` použije zvolený formát, adresář a nastavení
-schránky. Obě zkratky nahrávání spustí záznam ihned při nastaveném cíli
+Nástroj pro snímání použije zvolený formát, adresář a nastavení
+schránky. Obě zkratky nahrávání spustí záznam ihned, pokud je zvolen cíl
 **Obrazovka**. U okna nebo oblasti nejdřív vyberte cíl v překryvu. Viz
-[průvodce snímáním obrazovky](../desktop/screen-capture.md).
+[průvodce snímáním obrazovky](../desktop/screen-capture.md), který popisuje požadavky na nahrávání.
 
 ## Zvuk a jas
 
-Klávesové zkratky pro hlasitost a jas používají stejné nastavení jako nabídky panelu a
-aplikace Nastavení, takže změna klávesové zkratky a změna posuvníku aktualizují stejný stav. Z
-terminálu je stejný backend dostupný pomocí:
+| Klíče | Akce |
+| --- | --- |
+| Zvýšení / snížení hlasitosti | `uflinux-settingsctl volume ±5` |
+| Ztlumení | `uflinux-settingsctl mute` |
+| Ztlumení mikrofonu | `uflinux-settingsctl mic-mute` při odemčené relaci |
+| Ovládání přehrávání | Ovládá běžící přehrávač kompatibilní s MPRIS |
+| Zvýšení / snížení jasu | `uflinux-settingsctl brightness ±5` |
+
+Multimediální klávesy jsou v dodávané konfiguraci kompozitoru svázány s týmiž příkazy
+`uflinux-settingsctl`, které používají nabídky panelu, takže změna klávesové zkratky i posuvník
+ovlivní stejný stav PipeWire nebo podsvícení a aktualizují se obě zobrazení. Stav se
+nikde nezjišťuje dotazováním. Z terminálu je stejný backend dostupný pomocí:
 
 ```sh
 uflinux-settingsctl volume -5
@@ -73,8 +83,8 @@ ze všech aplikací a nakonec zavře nabídku.
 
 ## Přihlašovací údaje živé relace
 
-Na živém obrazu se plocha automaticky přihlásí jako `live`. Na sériové konzoli použijte **žít
-/ žít**. Účet `live` má místní `doas` bez hesla, root je uzamčen a SSH je zakázán. Živý obraz
+Na živém obrazu se plocha automaticky přihlásí jako `live`. Na sériové konzoli použijte **live
+/ live**. Účet `live` má místní `doas` bez hesla, root je uzamčen a SSH je zakázán. Živý obraz
 také poskytuje účet **user / user** s ověřovaný heslem `sudo` a `doas`. Na předinstalovaných zařízeních si účet vytvoříte při prvním spuštění.
 
 <UpstreamSource path="README.md" />

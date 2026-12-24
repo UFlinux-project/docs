@@ -44,12 +44,12 @@ vyžaduje nový pracovní adresář**, i když ověřené stahování lze znovu 
 kompilátoru práva pro čtení všemi uživateli. Nástroj abuild jim nastavuje UID 1000
 a práva 640, takže uživatel hostitele by je jinak nemohl archivovat ani obnovit.
 
-S `--device TARGET`, `device` (nebo `all`) sestaví instalovaný obraz disku zařízení namísto
+S `--device TARGET`, fáze `device` (nebo `all`) sestaví instalovaný obraz disku zařízení namísto
 ISO – viz [Obrazy zařízení](../devices/index.md).
 
 ## Co uzamyká soubor se závislostmi
 
-Soubor `config/sources.lock.json` připíná kontrolní součty minirootfs a archivů revizí
+`config/sources.lock.json` připíná kontrolní součty minirootfs a archivů revizí
 převzatých zdrojů (aports, ConnMan, gnome-backgrounds, gpu-screen-recorder a
 kompozitor UFLinux). Určuje také volby funkcí a výchozí časové razítko
 zdrojů. Stažené soubory se kontrolují při každém opětovném použití.
@@ -84,7 +84,7 @@ Sestavení vytváří 48 vlastních souborů APK na x86_64 a 43 na každé dalš
 `uflinux-nvidia` se sestavuje jen pro x86_64, protože open kernel moduly, ke kterým se hodí, se
 publikují jen pro tuto architekturu; matice, slučovací krok ani repozitář ho jinde nezařazují.
 
-**Jádro mezi těmito původy není.** Flavoury jádra UFLinux se sestavují v
+Výjimkou je **jádro, které mezi těmito původy není.** Flavoury jádra UFLinux se sestavují v
 [`UFlinux-project/kernel`](https://github.com/UFlinux-project/kernel) a publikují s jeho
 vydáními; toto sestavení stáhne podepsané balíčky potřebných flavourů, zkontroluje každé aktivum
 proti digestu, který zveřejní GitHub, a připraví je jako index pro danou architekturu. Nastavením

@@ -7,7 +7,7 @@ source: docs/first-boot.md
 import Screenshot from '../../../components/Screenshot.astro';
 import UpstreamSource from '../../../components/UpstreamSource.astro';
 
-Průvodce **Nastavení UFlinuxu** se otevře při prvním spuštění nového
+**Nastavení UFlinuxu** se otevře při prvním spuštění nového
 [obrazu pro zařízení](./devices/index.md) nebo počítače připraveného pomocí
 volby **Instalace OEM**. Systém už je nainstalovaný. Nastavení můžete dokončit
 i bez připojení k internetu.
@@ -30,9 +30,9 @@ a po restartu se rovnou přihlásíte.
 
 ## Jazyk, klávesnice a čas
 
-1. Otevřete nabídku jazyků a vyhledejte svůj jazyk. Průvodce se hned přepne.
+1. Otevřete **Jazyk prostředí** a vyhledejte svůj jazyk. Průvodce se hned přepne.
    Nepřeložené texty se zobrazí anglicky.
-2. Vyberte místní formáty a zkontrolujte náhled data, čísel a času. Můžete
+2. Vyberte **Regionální formáty** a zkontrolujte náhled data, čísel a času. Můžete
    například používat anglické rozhraní a český formát data.
 3. Vyberte rozložení klávesnice a do zkušebního pole napište několik znaků.
    Rozložení se použije okamžitě. Vyzkoušejte i interpunkci a symboly, které
@@ -70,7 +70,8 @@ aplikací. Pokud jste se právě připojili k internetu, zvolte **Zkontrolovat z
 Výběr můžete přeskočit a aplikace později nainstalovat v
 [Centru softwaru](./desktop/software.md).
 
-Podrobnosti najdete v [přehledu softwarových sad](./installing.md).
+Podrobnosti najdete v [přehledu sad instalátoru](./installing.md#grafický-instalátor),
+včetně aplikací a omezení architektur.
 
 <Screenshot name="oobe-software" />
 
@@ -89,19 +90,19 @@ Při dalším přihlášení použijte své nové heslo.
 
 ## Nastavení přes konzoli
 
-Stisknutím **Ctrl+Alt+F2** přepněte na `tty2` nebo se připojte k
+Přepněte na `tty2` klávesovou zkratkou **Ctrl+Alt+F2** nebo se připojte k
 [sériové konzoli zařízení](./devices/index.md) rychlostí 115200 Bd v režimu 8N1.
 Textový průvodce se zobrazí před přihlášením. Žádné výchozí heslo nepotřebujete.
 
-- Mezi položkami se pohybujete tabulátorem nebo šipkami. Klávesou **Enter** položku vyberete nebo upravíte.
+- Pohybujete se klávesou **Tab** nebo šipkami, klávesou **Enter** položku vyberete nebo upravíte.
 - Klávesou **F2** nebo **Ctrl+N** pokračujete dál, klávesou **F3** se vrátíte.
 - Při selhání stahování ho klávesou **R** zopakujete a klávesou **S** přeskočíte.
-- Volba **Začít** otevře příkazový řádek pod vaším účtem. Příště už zadáte heslo.
+- **Začít** otevře příkazový řádek pod vaším účtem. Příště už zadáte heslo.
 
 ## Přerušené nastavení
 
-Průvodce lze ovládat vždy jen z jedné obrazovky. Pokud chcete pokračovat na jiné
-konzoli, vraťte se nejprve na aktivní obrazovce na úvodní stránku.
+Průvodce lze ovládat vždy jen z jedné obrazovky. Chcete-li přepnout obrazovku,
+vrátíte se na té aktivní na stránku **Vítejte** a teprve pak pokračujete na jiné konzoli.
 
 Po výpadku napájení počítač znovu zapněte a zopakujte své volby. Pokud se
 už začal vytvářet účet, použijte stejné uživatelské jméno. Nainstalované sady

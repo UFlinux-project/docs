@@ -19,7 +19,7 @@ sestavení k tomu, co publikuje.
 
 ## Kompatibilita obrazů
 
-[Stránka se stažením](https://uflinux.org/downloads/) nabízí vydané obrazy a jejich poznámky k vydání. Verze v0.3.4 používá Pilu a místní přihlášení v Cage. Tyto příručky popisují i vývojový kompozitor založený na Mutteru a nové softwarové sady instalátoru. Při instalaci z vydaného obrazu mají přednost jeho poznámky k vydání.
+Na [stránce se stažením](https://uflinux.org/downloads/) najdete vydané obrazy a odkazy na jejich poznámky k vydání. Obrazy v0.3.4 používají Pilu a přihlašovací obrazovku Cage. Tyto příručky popisují i vývojový strom včetně jeho kompozitoru založeného na Mutteru a přepracovaných sad instalátoru. Než použijete postup, který závisí na verzi kompozitoru nebo instalátoru, přečtěte si poznámky ke svému obrazu.
 
 ## Obsah vydání
 
@@ -56,7 +56,7 @@ awk -v file="$iso" '$2 == file || $2 == "*" file' SHA256SUMS | sha256sum -c -
 ```
 
 Pokračujte, pokud kontrola označí váš soubor jako `OK`. Pro obraz zařízení
-použijte jeho samostatný soubor `.sha256`:
+použijte jeho samostatný soubor `.sha256` s kontrolními součty:
 
 ```sh
 sha256sum -c uflinux-0.3.4-rpi-aarch64.img.zst.sha256

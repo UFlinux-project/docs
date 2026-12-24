@@ -33,6 +33,7 @@ Na MMC, USB a vyměnitelných médiích je nutné nastavit `DISK_SWAP=yes` v
 `/etc/conf.d/uflinux-zram`. Volba `DISK_SWAP=no` vypíná diskový swap.
 Zswap je globální a může ukládat i stránky mířící do zramu. Nastavením
 `USE_ZSWAP=no` zabráníte jeho zapnutí službou.
+Zkontrolujte `/run/uflinux-zram/disk.log`, jestli nehlásí selhání při přidělování paměti.
 
 ## Který kompresor
 

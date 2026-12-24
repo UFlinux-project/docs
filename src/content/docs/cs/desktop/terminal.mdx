@@ -7,7 +7,7 @@ import Screenshot from '../../../../components/Screenshot.astro';
 
 Pracovní prostředí zvládne vše bez terminálu, ale příkazová řádka je pořád nejrychlejší cesta,
 jak nainstalovat balíček, zkontrolovat spojení nebo si přečíst protokol. UFLinux dodává
-terminál **Ptyxis**.
+terminál **Ptyxis**, který najdete i v nabídce Start.
 
 <Screenshot name="terminal" />
 
@@ -43,11 +43,12 @@ doas apk upgrade           # aktualizovat vše s novější verzí
 ```
 
 To samé uděláte graficky v [Softwaru](./software.md); jde o stejné balíčky. Jak jsou nastaveny
-repozitáře a jak vrátit balíček starší verzi, najdete v [Aktualizacích a balíčcích](../updating.md).
+repozitáře a jak vrátit balíček starší verzi, říká část [Aktualizace a balíčky](../updating.md)
+této dokumentace.
 
 ## Kontrola sítě
 
-Síť spravuje ConnMan. Z terminálu ho zobrazíte a ovládáte přes `connmanctl`:
+Síť spravuje ConnMan. Z terminálu slouží `connmanctl`, který připojení vypisuje a ovládá:
 
 ```sh
 connmanctl technologies     # jaká vysílačka a rozhraní existují

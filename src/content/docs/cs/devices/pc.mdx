@@ -30,7 +30,8 @@ zavaděče, takže microcode procesoru se nahraje dřív, než začne kernel.
 Balíček GRUB normálně instaluje trigger, který při každé transakci s kernelem regeneruje
 konfiguraci bootloaderu. Tyto obrazy nastavují `disable_trigger=1` v `/etc/update-grub.conf`,
 protože build `grub.cfg` vygeneruje jednou a spravuje ho — jinak by se s ním distro pomocník
-přel na každé aktualizaci balíčku.
+přel na každé aktualizaci balíčku, a u obrazu `qcs6490` by sestavil záznam kolem kernelu, který
+deska neumí nabootovat.
 
 ## Jak ho zapsat
 
@@ -40,19 +41,19 @@ zstd -d < $IMG | sudo dd of=/dev/sda bs=8M oflag=direct status=progress
 sync
 ```
 
-Nekomprimovaný obraz má 6144 MiB, takže postačí jakýkoli větší disk, SSD nebo flash.
-Služba `uflinux-device` při startu rozšíří oba svazky podle velikosti disku.
+Obraz má 6144 MiB a na větších discích se při startu rozšíří automaticky.
 
 Při prvním spuštění si v průvodci [Nastavení UFlinuxu](../first-boot.md) vytvořte účet na obrazovce nebo
 přes sériovou konzoli (`ttyS0`, 115200 8n1). Své heslo používejte i pro `sudo` a `doas`.
 
 ## Co obraz obsahuje
 
-Sada balíčků je desktop meta plus kernel UFLinux `x86_64`, `grub-efi`, `grub-bios`,
+Sada balíčků je desktop meta plus kernel UFLinux pro `x86_64`, dále `grub-efi`, `grub-bios`,
 `amd-ucode`, `intel-ucode` a Mesa Vulkan ovladače pro grafiky Intel, Nouveau a virtio.
 Aktuální obrazy pro PC obsahují balíčky ovladače NVIDIA a odpovídající jádro.
-Výchozí je běžné jádro. Na podporovaném hardwaru nastavíte položku pro spuštění
-jádra NVIDIA v [Nastavení → NVIDIA Graphics](../desktop/settings.md#nvidia-graphics).
+Výchozí je běžné jádro. Na podporovaném hardwaru slouží
+[Nastavení → NVIDIA Graphics](../desktop/settings.md#nvidia-graphics) k nastavení záznamu pro
+spuštění s NVIDIA.
 
 Firmware tvoří subbalíčky `linux-firmware` z Alpine **kromě** `linux-firmware-qcom`
 a `linux-firmware-none` — 163 MiB blobů pro Snapdragon desky, které žádný počítač
@@ -67,7 +68,6 @@ zvolte, když:
 
 - chcete stroj připravit skriptem nebo z měřicí stanice místo odpovídání otázek
   instalátoru;
-  systému;
 - chcete znovu přehratelný zlatý obraz: známý dobrý stav disku, který na stroj vrátíte
   jedním `dd` místo reinstalace.
 
