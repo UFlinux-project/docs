@@ -1,777 +1,197 @@
 ---
 title: POWER 8 installation guide
 status: Experimental
-description: Install UFlinux ppc64le on an IBM Power S814 with Petitboot and the text installer, then check serial login, Radeon graphics, Ethernet and Remote Desktop.
+description: Install UFlinux ppc64le over a serial connection with Petitboot and the text installer. Follow the examples from an IBM Power S814.
 ---
 
-This guide replaces Debian on the internal SAS disk of an IBM Power S814
-(8286-41A, POWER8E). You can do the entire installation from a serial terminal
-using **Petitboot** and the **UFlinux text installer**. Keep the serial cable
-connected until you have checked the installed system. A monitor and a network
-connection are optional.
+Use the **UFlinux text installer** to set up a POWER8 server over serial.
+You can install offline without a monitor.
 
-| What you have | Which instructions to follow |
-| --- | --- |
-| USB with **Text installer (POWER hvc1)** and the updated installer | Select the entry for your console and go straight to [the text installer](#set-up-the-system-in-the-text-installer). |
-| Original **v0.3.4 ppc64le** USB with `uflinux-install-0.3.4-r90` | [Edit the USB entry](#boot-the-usb-installer), [prepare the live session](#prepare-the-v034-live-session) and run the same wizard. Use the bootloader repair only if GRUB fails. |
-| Installed system with serial login but a blank monitor or missing Ethernet | Start with [the display checks](#check-the-monitor-and-serial-login-together) or [wired networking](#check-wired-networking). |
+This guide covers **ppc64le images with the updated POWER installer and
+kernel**. In Petitboot, the USB menu should offer separate text installers
+for **hvc0** and **hvc1**. The installer remembers your console for first
+boot and subsequent logins.
 
-We tested v0.3.4 with the OEM option on this S814. The release kernel was
-`7.3.10-uflinux-ppc64le`. The working Radeon and Realtek results below
-come from a separate local **7.4** build. The terminal illustrations show
-selected lines from the S814 and examples with identifying details removed.
+The examples use an IBM Power S814 (8286-41A) with a 300 GB internal SAS
+disk. Your disk model, device names and console number may differ.
 
-:::caution[Back up the Debian disk first]
-Guided installation erases the entire selected disk, including home directories
-and any other partitions. Check your backup and record the disk model, capacity
-and partition layout while Debian is still available.
+:::caution[Guided installation erases the entire selected disk]
+Back up anything you want to keep. Note the target disk's model and capacity
+so you can recognize it in the installer.
 :::
 
 ## Prepare the USB drive
 
-Download the **ppc64le** ISO and `SHA256SUMS` from the same
-[UFlinux release](../reference/releases.md). On the computer preparing
-the USB drive, run the check in the download directory. For v0.3.4 use
-the following filename.
-
-```sh
-iso=uflinux-0.3.4-ppc64le.iso
-awk -v file="$iso" '$2 == file || $2 == "*" file' SHA256SUMS | sha256sum -c -
-```
-
-Continue only if the matching filename reports `OK`. In your disk image
-writer, choose the ISO as the source and the whole USB drive as the
-destination. Check its model and capacity before writing. This erases the
-USB drive. Eject it after the write finishes and insert it into the S814.
+1. Choose a **ppc64le ISO** that includes the POWER installer and driver
+   updates. Check the build's release notes and [verify the download](../reference/releases.md#verifying-a-download).
+2. In your disk image writer, select the ISO and the USB drive. Check the
+   destination before writing. This erases the USB drive.
+3. Eject the drive and plug it into the server.
 
 ## Connect the console
 
-1. Connect a terminal to the server's system port. We used a USB-to-serial
-   adapter on a separate Linux computer. Set **19,200 baud, 8 data bits, no parity,
-   1 stop bit** and turn off flow control.
-2. Open the serial port using [GNU Screen](#connect-or-reconnect-with-gnu-screen)
-   or your preferred terminal program before powering on.
-3. With the server on standby, press **Enter**. On this S814 the service processor
-   displayed `Welcome`, `Machine type-model: 8286-41A` and `User ID:`.
-   Leave that prompt alone and press the server's power button.
+Connect the serial cable to the server's **system port**. On the S814,
+use **19,200 baud, 8N1** with flow control off.
 
-### Connect or reconnect with GNU Screen
-
-Run these commands **on the computer with the USB serial adapter**. If it is
-remote, SSH to that computer first. Use the device name for your adapter.
+On the computer with the USB serial adapter, open your terminal program.
+For example, with GNU Screen and an adapter at `/dev/ttyUSB0`, run
 
 ```sh
-ls -l /dev/serial/by-id/
-screen -ls
-fuser /dev/ttyUSB0
+screen -S s814 /dev/ttyUSB0 19200
 ```
 
-If a detached session named `s814` already owns the port, use
-`screen -r s814`. If the port is free, start one session with serial access.
-
-```sh
-screen -S s814 /dev/ttyUSB0 19200,cs8,-parenb,-cstopb,-ixon,-ixoff,-crtscts
-```
-
-Press **Ctrl+A**, then **D** to detach and leave the session running.
-To close it and release the adapter, press **Ctrl+A**, then **K** and
-confirm with **Y**. This closes the terminal connection and leaves the server running.
-
-If words have missing letters or several login prompts appear interleaved,
-check for another reader on the same adapter. We saw this when three sessions
-were reading one port. Close the extra sessions you own, then reconnect to
-one session. At a login prompt, press **Enter** for a fresh line. In a menu,
-use an arrow key to redraw the selection without accepting it.
-
-## Stop automatic boot in Petitboot
-
-During startup the console prints a series of codes such as `C100C170` and
-`CC009183`. Wait for **Petitboot**. Press an arrow key as soon as the menu
-appears to interrupt automatic boot. On this server, the first screen said
-**Waiting for device discovery**. The disk entries appeared later.
-
-![Petitboot on the S814, with Rescan devices and Exit to shell above the waiting message.](/assets/power8/petitboot.svg)
-
-Press **x** to enter the Petitboot shell. This is the firmware's Linux
-environment. Check which disks it has discovered.
-
-```sh
-cat /proc/partitions
-blkid
-```
-
-If you see only RAM disks, wait and repeat the check. On this S814 both
-drives appeared about 28 seconds after the firmware kernel started.
-Check the model of each disk and where Petitboot mounted it.
-
-```sh
-for d in /sys/block/sd*; do echo "$d"; cat "$d/device/model"; done
-mount | grep /dev/mapper
-```
-
-![Petitboot lists 292968750 KiB for the ST9300653SS internal disk and 117220824 KiB for the USB drive.](/assets/power8/storage.svg)
-
-| Device in Petitboot | How we identified it | Purpose |
-| --- | --- | --- |
-| `sda` | 300 GB ST9300653SS, Debian GRUB menu on the ext4 partition `sda1` | Installation target |
-| `sdb` | 120 GB USB drive, mounted as ISO 9660, containing `uflinux-install-0.3.4-r90.apk` | Keep intact |
-
-These device names can change when Linux starts. To check the files in the
-firmware shell, substitute your own paths from the mount list.
-
-```sh
-cd /var/petitboot/mnt/dev
-grep '^menuentry' sda1/grub/grub.cfg | head -1
-ls sdb/apks/ppc64le | grep '^uflinux-install-'
-exit
-```
+If you already have a detached session, use `screen -r s814`. Only one
+program should read the port at a time. Press **Ctrl+A**, then **D** to
+detach without shutting down the server.
 
 ## Boot the USB installer
 
-Under **USB**, highlight the text installer. The kernel path should be
-`/boot/vmlinuz-uflinux-ppc64le` and the initial RAM disk should be
-`/boot/initramfs-uflinux-ppc64le`. Leave the USB connected.
+1. Power on the server. If the S814 shows a service processor **User ID**
+   prompt while on standby, leave it alone and press the power button.
+2. When **Petitboot** appears, press an arrow key to stop automatic boot.
+   Wait for the USB drive to appear. On the S814 this took about 30 seconds.
 
-On this S814, the physical serial port uses **hvc1** in Linux. If your image
-offers **Text installer (POWER hvc1)**, select it and press **Enter**.
-When the welcome screen appears, [continue in the wizard](#set-up-the-system-in-the-text-installer).
-On v0.3.4, edit the existing entry instead.
+   ![Petitboot on the S814 waiting for device discovery.](/assets/power8/petitboot.svg)
 
-1. Press **e** and use **Tab** to reach **Boot arguments**.
-2. Replace `console=hvc0` with `console=hvc1`. Leave only one `hvc` console
-   argument. Remove `quiet` and use `loglevel=7` to see startup messages.
-   Our complete line was
-
-   ```text
-   modules=loop,squashfs,sd-mod,usb-storage,ibmvscsi rootflags=mode=0755,size=75% console=hvc1 loglevel=7 plymouth.enable=0 rc_runlevel=tty uflinux.installer=both
-   ```
-
-3. Select **OK** and press **Enter**, then press **Enter** again to boot.
-   Keep the terminal at 19,200 baud. Hardware discovery took over a minute.
-   A splash timeout appeared while drivers loaded, then startup continued.
-
-### Identify the physical console
-
-On this S814 the v0.3.4 entry selected `hvc0` and the screen went quiet after
-`Performing kexec reboot`. The monitor on the Radeon was also blank. If the
-installer already appears, [continue in the wizard](#set-up-the-system-in-the-text-installer).
-
-To diagnose a silent console, highlight **Text installer**, press **e**, then
-press **Tab** until **Boot arguments** is selected. Append a space followed
-by `keep_bootcon loglevel=7`. Select **OK** and press **Enter**, then press
-**Enter** again to boot. This edit applies to the current boot only.
-
-Look for the line ending in `(boot console)`. On this server Linux listed
-two OPAL consoles. The serial cable reached `hvc1` while the USB entry
-requested `hvc0`. The kernel reached Alpine Init despite the earlier silence.
-
-![The S814 lists hvc0 with the raw protocol and hvc1 with the HVSI protocol, marked as the boot console.](/assets/power8/kernel.svg)
-
-## Use a serial terminal throughout installation
-
-On builds with separate POWER entries, choose the same console for each mode.
-Use **Text installer** for the wizard, **Try or install UFlinux** for a live
-login alongside the desktop, or **Debug mode** for detailed early boot and
-initramfs output. Choose `hvc0` for the usual virtual console or `hvc1` for
-the physical port on this S814. The installer saves the active console for
-the installed system.
-
-The updated POWER entries use `console=tty0 console=hvc1 loglevel=8 plymouth.enable=0`
-on this port. Keep the HVC last so the installer can read input from serial.
-**Debug mode** also sets `ignore_loglevel keep_bootcon debug_init`. Use it
-to see where boot stops before the root filesystem mounts. Return to the
-text installer for setup.
-
-## Prepare the v0.3.4 live session
-
-Skip this section if the wizard has already opened on an updated image.
-The original image opens a login prompt on `hvc1`. Sign in with username
-`live` and password `live`. Set the terminal size and identify the drives again.
-
-```sh
-stty rows 24 cols 80
-tty
-cat /sys/class/tty/console/active
-apk info -v uflinux-install
-lsblk -o NAME,SIZE,MODEL,TRAN,FSTYPE,MOUNTPOINT
-lsmod | grep ipr
-```
-
-:::danger[The disk names switched]
-On this machine the live system mounted the USB drive at `/media/sda`.
-The Debian disk was now **/dev/sdb**. We matched its model and size and
-confirmed both partition UUIDs with `doas blkid /dev/sdb1 /dev/sdb2`.
-:::
-
-The following workaround applies to v0.3.4 on this **hvc1** and **ipr**
-configuration. It edits the installer in the live session. It makes the
-installed boot menu and login use the same console and includes the IBM IPR
-driver when building the initial RAM disk. Skip it on images that already
-include these fixes.
-
-```sh
-doas sed -i -e 's/"hvc0"/"hvc1"/g' \
-  -e '/^    with initfs_conf.open/i\    with (target / "etc/mkinitfs/features.d/scsi.modules").open("a") as f:\n        print("kernel/drivers/scsi/ipr.ko*", file=f)' \
-  /usr/sbin/uflinux-install
-grep -nE 'hvc1|ipr.ko|scsi.modules' /usr/sbin/uflinux-install
-```
-
-Check for two `hvc1` assignments and the new IPR module line. If they
-are missing, stop and check the installer version. Otherwise start the
-wizard as `live` in the same terminal.
-
-```sh
-uflinux-installer-tui
-```
+3. Under **USB**, select **Text installer (POWER hvc1)** for the S814's
+   physical serial port. For an `hvc0` console, such as QEMU pSeries,
+   select **Text installer (POWER hvc0)**. If the two entries are missing,
+   check that you wrote the updated ppc64le image to the USB drive.
+4. Press **Enter** and leave the USB drive connected. Boot messages appear
+   on the selected console. The installer opens **Welcome to UFlinux**
+   automatically. Hardware detection can take over a minute.
 
 ## Set up the system in the text installer
 
-Use **Up** and **Down** to move between controls, **Left** and **Right**
-to change a choice, and **Enter** to activate it. **F2** goes forward and
-**F3** goes back. If the terminal intercepts function keys, select **Next**
-or **Back** on screen.
-
-![The S814 welcome screen offers Install UFlinux and OEM installation, with optional downloads offline.](/assets/power8/welcome.svg)
-
-Choose **Install UFlinux** to create your account now. Choose **OEM installation**
-to install from the same USB and defer personal settings to the first boot.
-For OEM, follow steps 3, 6 and 7 below. The S814 screens show this path.
-
-1. On the welcome screen choose your language and **Install UFlinux**.
-2. Select regional formats and the keyboard layout. Search for your city
-   and select the time zone.
-3. On the drive screen, use **Left** and **Right** to find the internal disk.
-   Check its model and size again. Linux may assign different device names
-   from Petitboot. The 300 GB ST9300653SS in this example is about 279 GiB.
-   The live drive should be unavailable. If only the USB drive appears,
-   wait for the SAS controller and choose **Refresh drives**. Stop if the
-   target is still missing.
-
-   ![Storage marks the live USB unavailable and selects the 279.4 GiB ST9300653SS on /dev/sdb.](/assets/power8/drive.svg)
-
-4. Enter your name, username, computer name and password. Press **Enter**
-   to edit a field, **Ctrl+U** to clear a suggestion and **Tab** to leave it.
-5. On **Software suites**, leave optional downloads unchecked for an offline
-   installation. You can install software later.
-6. Review the disk changes. Guided installation on ppc64le creates an
-   8 MiB PReP partition, a 1 GiB ext4 boot filesystem and an LVM thin pool
-   for the XFS root and home volumes. Check that the selected disk is the
-   one you intend to erase. Scroll through **Review disk changes**. Change
-   **I understand the listed disk changes** to **Yes** and select **Install**.
-
-   ![OEM review on the S814 shows ST9300653SS, 279.4 GiB, native ext4 boot, PReP and a thin pool.](/assets/power8/review.svg)
-
-7. Monitor the installation log. Use **Up** and **Down** to scroll. On updated
-   builds, **Left** and **Right** reveal long lines and **Home** returns to the
-   start of the line. When the installer reports success, choose
-   **Shut Down**, remove the USB drive once the server is off and
-   [verify the installed system](#verify-the-installed-system).
-
-## Recover from the v0.3.4 bootloader error
-
-On the test S814, the original TUI stopped at 86% after it had written the operating system.
-GRUB reported that the PReP partition was not empty. After clearing it, we
-also saw `ofpathname: is not supported on the PowerNV Host platform`.
-The updated guided installer clears its new PReP area and skips NVRAM
-registration on OPAL systems.
-
-:::danger[Only for a failed guided install on this layout]
-Skip this section after a successful install. These commands overwrite a boot
-partition. Check the disk model, every partition number, size and type before
-continuing. The example uses the live system's drive names. Never run it on
-the USB drive, a data partition or an existing system you intend to keep.
-:::
-
-On v0.3.4, press **Ctrl+C** after the installer has stopped. Inspect the
-partitions. In this example `sdb1` was the new 8 MiB PReP partition, `sdb2`
-was ext4 and `sdb3` held LVM. We mounted the boot filesystem at an unused
-mount point and checked that the kernel, initramfs and GRUB menu existed.
-
-```sh
-doas lsblk -o NAME,MODEL,SIZE,PARTTYPE,FSTYPE,MOUNTPOINT
-doas mount /dev/sdb2 /mnt
-ls /mnt
-grep ' linux ' /mnt/grub/grub.cfg
-```
-
-Only if GRUB specifically reports a nonempty PReP partition, clear the newly
-created area. The checks below require its exact GPT type and size.
-
-```sh
-prep=/dev/sdb1
-test "$(doas lsblk -dnro PARTTYPE "$prep")" = 9e1a2d38-c612-4316-aa26-8b49521e5a8b &&
-  test "$(doas lsblk -bdnro SIZE "$prep")" = 8388608 &&
-  doas dd if=/dev/zero of="$prep" bs=1M count=8 conv=fsync
-```
-
-Install GRUB without writing firmware variables. Wait for
-`Installation finished. No error reported.` Check that the boot image contains
-the IPR, XFS and thin pool modules.
-
-```sh
-doas /usr/lib/uflinux/grub/sbin/grub-install --no-nvram \
-  --target=powerpc-ieee1275 --boot-directory=/mnt /dev/sdb1
-doas gzip -dc /mnt/initramfs-uflinux-ppc64le | cpio -t | grep -E 'ipr.ko|dm-thin-pool|xfs.ko'
-```
-
-If any required module is missing, fix the boot image before continuing.
-For this older Petitboot we added a top-level entry to `/mnt/grub/grub.cfg`.
-Save a copy with `doas cp -p /mnt/grub/grub.cfg /mnt/grub/grub.cfg.orig`,
-then use `doas vi /mnt/grub/grub.cfg`. Keep the original entries.
-Copy the **root filesystem UUID** from the existing `linux` line in place of
-`ROOT-UUID`. The extra time allows the SAS controller to discover its disks.
-
-```text
-menuentry 'UFlinux serial console' {
-    linux /vmlinuz-uflinux-ppc64le root=UUID=ROOT-UUID rootfstype=xfs rw console=hvc1 modules=ipr usbdelay=60 loglevel=8 plymouth.enable=0 rc_runlevel=tty
-    initrd /initramfs-uflinux-ppc64le
-}
-```
-
-### Check the repaired installation before shutdown
-
-Use `doas lvs -o vg_name,lv_name,lv_path,lv_attr` and `doas blkid` to
-identify the XFS root by UUID. If the new volume group is inactive, activate
-that group with `doas vgchange -ay VG_NAME`, substituting its name.
-If the root is already mounted, use its existing mount point. Otherwise
-replace `ROOT-UUID` and mount it separately from the boot filesystem.
-
-```sh
-doas mkdir -p /mnt-root
-doas mount -U ROOT-UUID /mnt-root
-doas grep hvc1 /mnt-root/etc/inittab
-```
-
-Look for a login process on `hvc1`. For **OEM** only, check that
-`doas ls /mnt-root/var/lib/uflinux/oobe/pending` finds the setup marker.
-The early OEM script can receive a terminal size of `0 0`. On this release,
-we edited `/mnt-root/usr/libexec/uflinux-oobe-console` and inserted the
-following inside the `--` branch before starting the wizard. Updated builds
-already set a fallback size.
-
-```sh
-if [ "$(stty size 2>/dev/null)" = "0 0" ]; then
-    stty rows 24 cols 80
-fi
-```
-
-Leave the mounted directories, run `sync` and unmount only the filesystems
-you mounted above with `doas umount /mnt-root` and `doas umount /mnt`.
-Once both have unmounted successfully, run `doas poweroff` and remove the USB drive.
-
-## Verify the installed system
-
-Power on and stop the countdown in Petitboot. Under the internal **Disk**
-heading select **UFlinux serial console** for text setup on the repaired
-v0.3.4 system. On updated builds, **Start UFlinux** runs the desktop and
-keeps the selected serial console available. Allow time for IPR to find the
-SAS disk. On this S814, Linux mounted the XFS root by UUID.
-
-If you created an account during installation, sign in and go to the
-[login checks](#check-your-login-and-storage). OEM installations show
-[first-boot setup](../first-boot.md) instead.
-
-![First boot from the S814 internal disk shows Welcome to UFlinux, Display language and Continue.](/assets/power8/firstboot.svg)
-
-1. Select the display language and **Continue**. Set the regional formats
-   and keyboard independently. The tested combination was English, Czech
-   formats, a Czech keyboard and **Europe/Prague**.
-2. Connect to a network or continue offline. Create your administrator
-   account, set the computer name and enter a password. The terminal host
-   controls which characters the serial keyboard sends.
-3. Leave optional software unchecked for offline setup. Review your choices,
-   wait for **Getting ready** to finish and choose **Get Started**.
-4. If setup signs you in automatically, run `exit` and sign in again with
-   your new account. The live USB credentials no longer apply.
-
-### Check your login and storage
-
-With the USB disconnected, run these commands from the serial session.
-
-```sh
-cat /etc/os-release
-uname -m
-uname -r
-tty
-lsblk -o NAME,MODEL,SIZE,FSTYPE,MOUNTPOINTS
-doas id -u
-doas lvs -o vg_name,lv_name,lv_attr,data_percent,metadata_percent
-```
-
-Look for UFlinux, `ppc64le` and the internal disk backing `/` and `/boot`.
-On this S814, `tty` printed `/dev/hvc1`. Enter your account password when
-`doas` prompts you. A result of `0` confirms administrator access.
-Check that `/home` is mounted and the thin pool has space for both data and
-metadata. On this system `/` and `/home` were separate writable XFS volumes.
-
-## Check the monitor and serial login together
-
-Connect the display to the Radeon before booting. Choose **Start UFlinux**
-on the updated installed menu, or **UFlinux 7.4 desktop and serial** if you
-created the local entry described below. Keep the serial terminal open
-while you check the monitor for the UFlinux login screen.
-
-```sh
-uname -r
-tty
-cat /sys/class/tty/console/active
-cat /proc/cmdline
-rc-status -r
-rc-service greetd status
-for output in /sys/class/drm/card*-*/status; do
-    [ -r "$output" ] || continue
-    echo "$output $(cat "$output")"
-done
-```
-
-![Serial login on hvc1 with tty0 and hvc1 active, the default runlevel, greetd started and the Radeon DP-5 output connected and enabled.](/assets/power8/display.svg)
-
-On this S814, the monitor showed a graphical login while `tty` still printed
-`/dev/hvc1`. The active DisplayPort output was `card0-DP-5` at 1920 × 1200
-and 60 Hz. Substitute your own connector name when checking its `enabled`
-file. The names and mode depend on the card, cable and display.
-
-### If the monitor stays blank
-
-| Observation over serial | What to check next |
-| --- | --- |
-| `rc-status -r` prints `tty` | **UFlinux serial console** and **Debug mode** intentionally start in text mode. Boot the graphical entry without `rc_runlevel=tty`. |
-| Only `hvc1` or only `tty0` is active | Check the selected entry for `console=tty0 console=hvc1`. Also check `grep hvc1 /etc/inittab` for a serial login process. |
-| A DRM card exists but there are no connector files | Check the driver, firmware and display configuration below. The original 7.3.10 kernel detected the Radeon but lacked AMD Display Core. |
-| All outputs say `disconnected` | Check monitor power, input selection and cable, then read the status files again. |
-| The output is connected but there is no login screen | Check `cat /sys/class/drm/card0-DP-5/enabled`, the status of `greetd` and the kernel log. A signed-in desktop can replace the greeter. |
-
-```sh
-doas dmesg | grep -Ei 'amdgpu|display core|drm|firmware'
-zcat /proc/config.gz | grep -E '^CONFIG_DRM_(AMDGPU|AMD_DC|AMD_DC_FP|XE|XE_DISPLAY|NOUVEAU)='
-```
-
-If `/proc/config.gz` is unavailable, inspect the configuration supplied with
-the **running** kernel. The local ppc64le build included `DRM_AMDGPU=m`,
-`DRM_AMD_DC=y` and `DRM_AMD_DC_FP=y`. On the Navi 10 Radeon, the log
-reported **Display Core v3.2.401 initialized on DCN 2.0**. Intel Xe with
-display support and Nouveau were also built as modules. Only the Radeon
-was tested with a monitor on this machine.
-
-## Keep a recovery kernel when testing 7.4
-
-Skip this section if your installed kernel already supports your hardware.
-This example explains the **local S814 test**. The v0.3.4 USB does not
-supply this 7.4 build. Keep the known working 7.3.10 kernel, its initramfs,
-its modules and its serial entry until you have tested the replacement.
-
-:::caution[Before testing a local build]
-The S814 test used unsigned modules and an existing boot policy with
-`mitigations=off`. For deployment, use a trusted signed build and enable
-CPU mitigations. Keep the recovery console available. A failed boot may
-also take Ethernet offline.
-:::
-
-### Prepare a separate kernel and initramfs
-
-The [UFlinux kernel repository](https://github.com/UFlinux-project/kernel)
-uses the `ppc64le` target for this architecture. The updated build uses
-GCC for AMD Display Core and 4 KiB pages for Xe. The page size affects
-the entire kernel. Keep each kernel with its own modules, especially when
-moving from a 64 KiB build.
-
-1. Confirm that `/boot` is mounted on the internal ext4 partition and has
-   room for another kernel and initramfs. Save a copy of the working menu.
-   Use a fresh backup name if you have already made one.
-
-   ```sh
-   lsblk -f
-   df -h /boot /
-   doas cp -p /boot/grub/grub.cfg /boot/grub/grub.cfg.pre-test74
-   grep -E '^(menuentry|[[:space:]]+(linux|initrd) )' /boot/grub/grub.cfg
-   ```
-
-2. Obtain a matching **ppc64le** kernel, module tree and required firmware.
-   If the old kernel cannot use the network adapter, transfer them on USB
-   or use a supported adapter. Stage the files outside `/boot` first.
-   A build archive can contain the same unversioned filenames as the
-   recovery kernel. Give the new kernel a distinct name and install its
-   matching modules under `/lib/modules/` using the exact kernel release.
-   The example below assumes a verified build unpacked under
-   `/var/tmp/power-kernel`. Adjust the directory and release for your build.
-   Check for existing destinations first. If any destination exists, stop and
-   identify the installed build before continuing.
-
-   ```sh
-   v=7.4.0-uflinux-ppc64le
-   stage=/var/tmp/power-kernel
-   ls "$stage/boot" "$stage/lib/modules"
-   if [ ! -e "/boot/vmlinuz-$v" ] && [ ! -e "/lib/modules/$v" ] &&
-      [ ! -e "/boot/initramfs-$v" ]; then
-       doas cp -a "$stage/lib/modules/$v" /lib/modules/ &&
-       doas cp "$stage/boot/vmlinuz-uflinux-ppc64le" "/boot/vmlinuz-$v"
-   fi
-   ls -l "/boot/vmlinuz-$v"
-   ls "/lib/modules/$v/kernel/drivers/scsi"/ipr.ko*
-   grep ipr /etc/mkinitfs/features.d/scsi.modules
-   ```
-
-3. For the modular IPR driver, check that the SCSI feature includes
-   `kernel/drivers/scsi/ipr.ko*` and that the SCSI feature is enabled
-   in `/etc/mkinitfs/mkinitfs.conf`. Keep using the same shell so `$v`
-   still names the new release. Build the **new** image only. The
-   last command checks the gzip-compressed image used on this installation.
-
-   ```sh
-   doas depmod -a "$v"
-   doas mkinitfs -o "/boot/initramfs-$v" "$v"
-   doas gzip -dc "/boot/initramfs-$v" | cpio -t | grep -E '/(ipr|sd_mod|dm-thin-pool|xfs)\.ko'
-   ```
-
-   If a driver required to mount the root filesystem is modular and missing
-   from the image, correct the features and rebuild before booting.
-
-### Test once before changing the default
-
-Use `doas vi /boot/grub/grub.cfg` and append a separate top-level entry
-**after** the working entries. The paths below are relative to the separate
-boot filesystem. Use the actual filenames and the XFS root UUID from the
-working `linux` line. Keep that line on one physical line.
-
-```text
-menuentry 'UFlinux 7.4 GPU test' {
-    linux /vmlinuz-7.4.0-uflinux-ppc64le root=UUID=ROOT-UUID rootfstype=xfs rw modules=ipr usbdelay=60 console=tty0 console=hvc1 loglevel=8 plymouth.enable=0
-    initrd /initramfs-7.4.0-uflinux-ppc64le
-}
-```
-
-- `modules=ipr usbdelay=60` gives the IBM SAS controller time to find the disk.
-- `console=tty0 console=hvc1` keeps video and serial output active, with
-  the serial port handling early prompts.
-- `loglevel=8 plymouth.enable=0` keeps the kernel messages visible.
-  Leaving out `rc_runlevel=tty` allows the default graphical runlevel.
-
-Check both files with `ls -lh /boot/*7.4*`. Use `grub-script-check /boot/grub/grub.cfg`
-if installed, or locate the packaged checker with
-`find /usr/lib/uflinux/grub -name grub-script-check` and run it by full path.
-A syntax check cannot verify a UUID or load a kernel.
-
-1. With the serial console attached, reboot, interrupt Petitboot and manually
-   select **UFlinux 7.4 GPU test**. If it fails, choose the original
-   **UFlinux serial console** on the next boot.
-2. Check `uname -r`, [both logins](#check-the-monitor-and-serial-login-together)
-   and [wired Ethernet](#check-wired-networking) before changing the default.
-3. Save the tested menu with
-   `doas cp -p /boot/grub/grub.cfg /boot/grub/grub.cfg.pre-default74`.
-   Move the complete working test entry above the other entries, rename it
-   **UFlinux 7.4 desktop and serial** and keep `set default=0`.
-   Leave the recovery entries intact and repeat the syntax and file checks.
-
-![The S814 menu lists UFlinux 7.4 desktop and serial first, followed by UFlinux serial console, Start UFlinux and Debug mode.](/assets/power8/bootmenu.svg)
-
-This is the custom order on the S814. The last three entries still point
-to **7.3.10**. The serial recovery entry works without a monitor, but
-that kernel lacks the Realtek driver. To undo the reorder, restore the
-saved menu with `doas cp -p /boot/grub/grub.cfg.pre-default74 /boot/grub/grub.cfg`.
-Check custom entries again after any update that regenerates the boot menu.
-
-We verified a manual boot of 7.4, checked the reordered menu syntax and
-confirmed that the referenced files existed. Automatic selection still
-needs a cold boot check. Keep an eye on the Petitboot countdown and verify
-`uname -r` after the next unattended selection.
-
-## Check wired networking
-
-Connect the cable to a **host network adapter**. On the S814 the rear
-RJ45 sockets marked **HMC 1** (`P1-T3`) and **HMC 2** (`P1-T4`) belong
-to the service processor. They cannot provide a Linux network connection.
+Use **↑** and **↓** to move, **←** and **→** to change a choice and
+**Enter** to select it. Press **F2** for **Next** or **F3** for **Back**.
+You can also select the on-screen buttons.
+
+![Welcome screen with Install UFlinux and OEM installation available offline.](/assets/power8/welcome.svg)
+
+1. **Welcome** — Choose your language and **Install UFlinux**. To create
+   the account on first boot instead, choose **OEM installation**.
+   For OEM, follow steps 3, 6 and 7.
+2. **Region & Keyboard** — Set your regional formats and keyboard layout,
+   then select your time zone.
+3. **Storage** — Select the internal disk by model and capacity. The S814's
+   300 GB ST9300653SS appeared as **279.4 GiB**. It was `sda` in Petitboot
+   and `sdb` in the installer. If only the USB drive appears, wait for the
+   SAS controller and choose **Refresh drives**. Stop if you cannot identify
+   the target.
+
+   ![The installer selects the 279.4 GiB ST9300653SS on /dev/sdb and marks the live USB unavailable.](/assets/power8/drive.svg)
+
+4. **Create your account** — Enter your name, username, computer name and
+   password. Press **Enter** to edit a field and **Tab** to leave it.
+5. **Software suites** — Leave optional downloads unchecked to install offline.
+6. **Review your choices** — Check the disk model and size one last time.
+   The installer prepares the PReP boot partition, creates the boot
+   filesystem and sets up the system volumes. On the S814 it also includes
+   the IBM IPR driver so the server can find its SAS disk on first boot.
+   Set **I understand the listed disk changes** to **Yes**, then select **Install**.
+
+   ![OEM installation review showing the target disk and planned partitions.](/assets/power8/review.svg)
+
+7. Wait for the installer to report success.
+   - **Install UFlinux** — Choose **Restart now**. Remove the USB drive
+     when the server restarts, before Petitboot selects a boot device.
+   - **OEM installation** — Choose **Shut Down**. Remove the USB drive
+     when the server is off, then power it on when ready to complete setup.
+
+## First boot
+
+In Petitboot, choose **Start UFlinux** under the internal disk. Keep the
+serial terminal open. The server may take a minute to find the SAS disk.
+
+![Installed disk menu with Start UFlinux selected, UFlinux serial console and Debug mode.](/assets/power8/bootmenu.svg)
+
+- **Install UFlinux** — Sign in with the account you created in the installer.
+- **OEM installation** — Complete [first-boot setup](../first-boot.md)
+  over serial. Choose your language, region, keyboard and time zone.
+  Create your administrator account and review your choices. Select
+  **Finish setup**, then **Get Started** when setup completes.
+
+![First boot on the S814 after an OEM installation, showing the language selector and Continue.](/assets/power8/firstboot.svg)
+
+Once you can sign in with the USB drive removed, installation is complete.
+
+## Optional setup
+
+### Monitor and serial login
+
+Connect the monitor before powering on and choose **Start UFlinux**.
+The desktop login appears on supported graphics hardware while the serial
+port stays available. On the S814, the Radeon drove a 1920 × 1200 display
+at 60 Hz while we signed in on `hvc1`. For text-only startup, choose
+**UFlinux serial console**.
+
+![The S814 shows both tty0 and hvc1 active with the Radeon display connected.](/assets/power8/display.svg)
+
+### Ethernet and Remote Desktop
+
+On the S814, plug the cable into a host Ethernet adapter. The rear
+**HMC 1** and **HMC 2** sockets are for the service processor.
 See [IBM's S814 connector diagrams, figures 7 and 8](https://public.dhe.ibm.com/systems/power/docs/hw/p8/p8ham.pdf#page=41).
 
-Run these checks on the server over serial. Identify the cabled port by
-its physical location or MAC address. The Realtek changed from `eth2` to
-`eth0` across kernels on the same machine.
+To find the server's address, run
 
 ```sh
-ip -br link
-ip -br -4 address
-ip route
-for i in /sys/class/net/eth*; do
-    [ -d "$i/device" ] || continue
-    echo "$i"
-    readlink "$i/device/driver"
-    loc="$i/device/of_node/ibm,loc-code"
-    if [ -r "$loc" ]; then tr -d '\0' < "$loc"; echo; fi
-done
+ip -br -4 addr
 ```
 
-| Physical port on the S814 | Linux driver | Result with the 7.4 build |
-| --- | --- | --- |
-| Realtek RTL8168 PCIe, `P1-C12-T1` | `r8169` with the Realtek PHY driver | `eth0`, 1 Gbit/s full duplex, IPv4 by DHCP |
-| Intel PCIe, `P1-C10-T1` and `P1-C10-T2` | `ixgbe` | `eth1` and `eth2`, no carrier with both ports unplugged |
+Look for the Ethernet interface marked `UP`. The example uses
+`192.0.2.38`. Use the address shown on your server, without the slash
+and prefix length.
 
-![Example wired connection with the r8169 driver, carrier present, 1000 Mbit/s full duplex and the sample address 192.0.2.38.](/assets/power8/network.svg)
+![S814 example with a Realtek adapter at 1 Gbit/s and a sample IPv4 address.](/assets/power8/network.svg)
 
-The example address `192.0.2.38` stands in for the DHCP lease. Use the
-address shown on **your** server for remote access.
+For remote access on a trusted LAN, follow [Enable Remote Desktop](../desktop/remote-desktop.md#enabling-it).
+The service is disabled by default. Restrict access to the intended users
+and keep both ports off the public internet.
 
-- **Missing interface** — Check `lspci -k` if available, then
-  `doas dmesg | grep -Ei 'r8169|realtek|ixgbe|firmware'`. The original
-  kernel lacked the RTL8168 driver. Check for `CONFIG_R8169` and
-  `CONFIG_REALTEK_PHY` in the replacement build. Never force modules from
-  another kernel version.
-- **No carrier** — Check the cable and switch port. For the connected
-  interface, `cat /sys/class/net/eth0/carrier` should return `1`.
-- **Carrier but no address** — Check `rc-service connman status`,
-  `rc-service iwd status` and `ip route`. A working connection needs
-  an address and, for off-subnet access, a route.
+<details>
+<summary>Example of Remote Desktop running on the S814</summary>
 
-### If the Wi-Fi service blocks wired startup
+![Remote Desktop listening on port 3389 and the HTTPS gateway on port 3390.](/assets/power8/rds.svg)
 
-The first local 7.4 build lacked RFKILL and CFG80211, so `iwd` failed
-and blocked ConnMan. With the expanded 7.4 driver set, both services
-started on the S814. There was no Wi-Fi adapter to test a connection.
+</details>
 
-Check the running kernel before changing service dependencies.
+## Troubleshooting
 
-```sh
-doas modprobe cfg80211
-ls -l /dev/rfkill
-rc-service iwd status
-rc-service connman status
-doas dmesg | grep -i regulatory.db
-```
+<details>
+<summary>The serial output is garbled or stops after Petitboot</summary>
 
-If the log reports a missing `regulatory.db`, install the signed database
-with `doas apk add wireless-regdb` once wired networking is available.
-Check the log again after rebooting. A missing `cfg80211` module requires
-a kernel with Wi-Fi support and its matching modules.
+Close any extra programs reading the same serial adapter and check the
+port settings. If output stops after **Performing kexec reboot**, try the
+other **Text installer** console entry. Use **Debug mode** to see early
+boot messages. Look for the console marked `(boot console)`, then boot
+the text installer for that console.
 
-Use the following workaround only if `iwd` fails and you see the same dependency in
-`/etc/conf.d/connman`. Stay on serial because restarting ConnMan can
-interrupt an SSH or Remote Desktop session.
+![OPAL identifies hvc1 as the boot console on the S814.](/assets/power8/kernel.svg)
 
-```sh
-grep iwd /etc/conf.d/connman
-doas cp -p /etc/conf.d/connman /etc/conf.d/connman.before-wired
-doas vi /etc/conf.d/connman
-```
+</details>
 
-Change `rc_need="iwd"` to `rc_after="iwd"`, preserving any other
-dependencies. This allows wired networking to start when Wi-Fi is unavailable.
+<details>
+<summary>The USB drive or internal disk is missing</summary>
 
-```sh
-doas rc-service connman restart
-rc-service connman status
-ip -br -4 address
-ip route
-```
+Choose **Rescan devices** in Petitboot. To check what the firmware sees,
+press **x**, run `cat /proc/partitions` and type `exit` to return to the
+menu. A blank disk can appear without any partitions. In the installer,
+choose **Refresh drives** and identify the target by its model and size.
 
-## Enable UFlinux Remote Desktop
+![Petitboot lists the internal SAS disk and USB drive on the S814.](/assets/power8/storage.svg)
 
-Once the server has a LAN address, use the installed administrator account
-over serial to enable [Remote Desktop](../desktop/remote-desktop.md).
-RDS opens a private desktop for the signed-in user. The physical monitor
-can stay at the local greeter.
+</details>
 
-:::caution[Limit access before starting RDS]
-The tested configuration listens on all IPv4 interfaces. Keep it on a
-trusted LAN and restrict access to intended clients. The native listener
-uses TLS with NLA disabled. Avoid forwarding either port to the internet.
-:::
+<details>
+<summary>The monitor is blank or the Ethernet adapter is missing</summary>
 
-### Restrict sign-in and start the service
+- **Blank monitor** — Choose **Start UFlinux**. The serial and debug
+  entries start in text mode. Check the monitor input and the cable to
+  the graphics card.
+- **No Ethernet address** — Check the cable and switch port. On the S814,
+  the Realtek RTL8168 PCIe adapter obtained an address automatically.
+  The interface name can vary.
 
-1. Run `id -un` to check your login name. Back up the configuration
-   and open it for editing.
-
-   ```sh
-   doas cp -p /etc/uflinux/rds.json /etc/uflinux/rds.json.before-enable
-   doas vi /etc/uflinux/rds.json
-   ```
-
-2. Set `"allowed_users": ["yourlogin"]` using your actual username.
-   For a single account, leave `"allowed_groups": []`. Preserve the other
-   keys and JSON punctuation. For the browser client, check that `enabled`
-   and `https` inside the `web` object are both `true`.
-3. Enable startup in the **default** runlevel and start the service now.
-
-   ```sh
-   doas uflinux-rdsctl enable
-   doas rc-service uflinux-rds start
-   doas uflinux-rdsctl status
-   ```
-
-![RDS is enabled and running with RDP on TCP 3389 and the HTTPS gateway on TCP 3390, ready for the first session.](/assets/power8/rds.svg)
-
-Wait a few seconds and check again if the web listener is still starting.
-If the service is disabled after boot, confirm the selected entry starts
-the default runlevel. The serial recovery entry uses the text runlevel.
-
-### Connect from another computer
-
-- **Native RDP** — Enter `192.0.2.38:3389` with your own server address.
-  Select TLS and allow a connection without Network Level Authentication
-  for this server profile. Sign in with the installed UFlinux account.
-- **Web browser** — Open `https://192.0.2.38:3390/` with the same address
-  substitution. For the default self-signed web certificate, compare the
-  browser's SHA-256 fingerprint with the following output from the trusted
-  serial console before entering credentials. Stop if they differ.
-
-```sh
-doas openssl x509 -in /var/lib/uflinux-rds/web-cert.pem -noout -fingerprint -sha256
-```
-
-Run `doas uflinux-rdsctl sessions` over serial while connected. The S814
-ran a native 1232 × 900 session using H.264 VA-API. We also verified the
-HTTPS login page and its certificate. Browser sign-in, clipboard and audio
-were untested. To close the listeners and disable future startup, use
-`doas uflinux-rdsctl stop` followed by `doas uflinux-rdsctl disable`.
-
-## Check the next boot and collect diagnostics
-
-At the next planned power cycle, leave the USB disconnected and watch the
-serial terminal from power-on. Let the boot timer expire. Confirm the
-intended kernel starts, the monitor shows the greeter and the serial port
-accepts a login. If you enabled RDS, check that it started automatically
-and reconnect using the current DHCP address. Automatic RDS startup after
-reboot still needs verification on the test S814.
-
-```sh
-uname -r
-cat /proc/cmdline
-cat /sys/class/tty/console/active
-rc-status -r
-rc-status
-loginctl list-sessions
-ip -br -4 address
-ip route
-doas uflinux-rdsctl status
-doas dmesg | grep -Ei 'hvc|ipr|xfs|eeh|xhci|amdgpu|r8169'
-```
-
-On this machine OpenRC reported a second `elogind` startup failure while
-the original daemon was serving sessions. The route helper exited without
-a custom routes file, but the default route worked. Check actual sessions
-and routes before diagnosing a login or network outage.
-
-The live reboot also reported an EEH fault. On the installed system the
-Navi 10 Radeon's secondary USB controller failed to resume with error
-`-19`. The monitor still worked. If you see the same error, highlight
-the installed entry in Petitboot, press **e** and append
-`usbcore.autosuspend=-1` to the kernel arguments for one boot. Leave the
-root device and both console arguments in place. After login, check
-the controllers over serial.
-
-```sh
-doas dmesg | grep -Ei 'xhci|HC died|designware'
-for hub in /sys/bus/usb/devices/usb*; do
-    readlink -f "$hub"
-    cat "$hub/power/runtime_status"
-done
-```
-
-With that diagnostic setting, the expanded 7.4 test kernel on the S814
-showed all four USB root hubs active and the resume error disappeared.
-The option changes power management for **all** USB devices. Leave it
-out of the normal boot entry. Test an attached device separately to
-confirm that a particular port works.
-
-When reporting
-a fault, include the image version, selected menu entry, kernel release and
-last relevant lines of output. Remove credentials, hostnames, addresses,
-serial numbers and disk identifiers before sharing logs.
+</details>
