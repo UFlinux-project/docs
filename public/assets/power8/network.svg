@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="684" height="233" viewBox="0 0 684 233">
+  <title>Wired link on the Realtek adapter with an example IPv4 address</title>
+  <rect width="100%" height="100%" fill="#000"/>
+  <g fill="#fff" font-family="DejaVu Sans Mono, monospace" font-size="18" style="white-space:pre">
+    <text xml:space="preserve" x="16" y="30">$ basename "$(readlink /sys/class/net/eth0/device/driver)"</text>
+    <text xml:space="preserve" x="16" y="53">r8169</text>
+    <text xml:space="preserve" x="16" y="76">$ cd /sys/class/net/eth0</text>
+    <text xml:space="preserve" x="16" y="99">$ cat carrier speed duplex</text>
+    <text xml:space="preserve" x="16" y="122">1</text>
+    <text xml:space="preserve" x="16" y="145">1000</text>
+    <text xml:space="preserve" x="16" y="168">full</text>
+    <text xml:space="preserve" x="16" y="191">$ ip -br -4 address show dev eth0</text>
+    <text xml:space="preserve" x="16" y="214">eth0             UP             192.0.2.38/24</text>
+  </g>
+</svg>

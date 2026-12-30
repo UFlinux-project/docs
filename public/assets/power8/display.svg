@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="684" height="348" viewBox="0 0 684 348">
+  <title>Radeon output and serial login on the S814</title>
+  <rect width="100%" height="100%" fill="#000"/>
+  <g fill="#fff" font-family="DejaVu Sans Mono, monospace" font-size="18" style="white-space:pre">
+    <text xml:space="preserve" x="16" y="30">$ uname -r</text>
+    <text xml:space="preserve" x="16" y="53">7.4.0-uflinux-ppc64le</text>
+    <text xml:space="preserve" x="16" y="76">$ tty</text>
+    <text xml:space="preserve" x="16" y="99">/dev/hvc1</text>
+    <text xml:space="preserve" x="16" y="122">$ cat /sys/class/tty/console/active</text>
+    <text xml:space="preserve" x="16" y="145">tty0 hvc1</text>
+    <text xml:space="preserve" x="16" y="168">$ rc-status -r</text>
+    <text xml:space="preserve" x="16" y="191">default</text>
+    <text xml:space="preserve" x="16" y="214">$ rc-service greetd status</text>
+    <text xml:space="preserve" x="16" y="237"> * status: started</text>
+    <text xml:space="preserve" x="16" y="260">$ cat /sys/class/drm/card0-DP-5/status</text>
+    <text xml:space="preserve" x="16" y="283">connected</text>
+    <text xml:space="preserve" x="16" y="306">$ cat /sys/class/drm/card0-DP-5/enabled</text>
+    <text xml:space="preserve" x="16" y="329">enabled</text>
+  </g>
+</svg>

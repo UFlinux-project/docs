@@ -67,6 +67,7 @@ export const sidebar = [
 		items: [
 			page({ label: 'Device images', cs: 'Obrazy pro zařízení', slug: 'devices' }),
 			page({ label: 'PCs', cs: 'Počítače', slug: 'devices/pc' }),
+			{ label: 'POWER 8 installation guide', slug: 'devices/power8' },
 			page({ label: 'Raspberry Pi 3–5', cs: 'Raspberry Pi 3–5', slug: 'devices/raspberry-pi' }),
 			page({ label: 'Dragon Q6A-class boards', cs: 'Desky Dragon Q6A', slug: 'devices/qcs6490' }),
 			page({ label: 'SpacemiT K1 boards', cs: 'Desky SpacemiT K1', slug: 'devices/spacemit-k1' }),

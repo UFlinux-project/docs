@@ -68,11 +68,13 @@ export function segments(text) {
   return items;
 }
 
+// These guides use Starlight's English fallback in every other locale.
+const englishOnly = new Set(['devices/power8']);
 const localeFolders = new Set(Object.keys(locales).map(routeLocale));
 const sources = files(root).filter(path => /\.mdx?$/.test(path)
   && !localeFolders.has(relative(root, path).split(sep)[0])).map(path => {
   const content = readFileSync(path, 'utf8');
-  return { path, content, items: segments(content) };
+  return { path, content, items: englishOnly.has(sourceSlug(path)) ? [] : segments(content) };
 });
 
 /** The collection slug of a source file: its path without the extension, `index` folded away. */
@@ -116,6 +118,7 @@ export function generateDocs() {
     const catalog = messages[code] ?? {};
     for (const { path, content, items } of sources) {
       const slug = sourceSlug(path);
+      if (englishOnly.has(slug)) continue;
       const target = join(directory, relative(root, path));
       // An authored page for this locale wins and is complete by definition.
       if (existsSync(target)) {
@@ -179,6 +182,7 @@ export function interfaceEntries() {
   // catalog holds one and in English wherever none does.
   function navigation(items) {
     for (const item of items) {
+      if (englishOnly.has(item.slug)) continue;
       entries.set(item.label, item.translations?.cs ?? '');
       if (item.items) navigation(item.items);
     }
