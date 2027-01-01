@@ -5,9 +5,11 @@ description: Čtěte a pište e-maily pomocí aplikace E-mail v UFLinuxu.
 
 import Screenshot from '../../../../components/Screenshot.astro';
 
-UFLinux obsahuje e-mailového klienta, ve spouštěči zobrazeného jako **E-mail** (aplikace se jmenuje
-**Hylki**). Otevřete ji z nabídky Start a čtěte a pište poštu v obyčejném okně přátelském ke
-klávesnici.
+Při instalaci nebo prvním spuštění vyberte volitelnou sadu **E-mailový klient**.
+Stáhne se Hylki a v nabídce Start se objeví **E-mail** a **Kalendář**.
+Hylki můžete nainstalovat i později v aplikaci [Obchod](./software.md)
+nebo příkazem `doas apk add hylki`. Při aktualizaci stávající instalace
+vám Hylki zůstane.
 
 <Screenshot name="email" />
 
@@ -19,7 +21,6 @@ můžete libovolný počet účtů.
 
 ## O této aplikaci
 
-E-mail je aplikace od upstream projektu, kterou UFLinux zabalil a dodává v sadě pracovního
-prostředí, takže jeho funkce následují tento projekt, nikoli UFLinux. Pokud preferujete jiného
-klienta, [Software](./software.md) jich nabízí více, a pošta, kterou zde nastavíte, je standardní
-IMAP/SMTP — bude fungovat v jakémkoliv klientu, na který přejdete.
+UFLinux distribuuje Hylki jako balíček od původních vývojářů. Pokud dáváte
+přednost jinému poštovnímu klientu, další najdete v aplikaci [Obchod](./software.md).
+Stejné nastavení IMAP a SMTP můžete použít i v jiném klientu.

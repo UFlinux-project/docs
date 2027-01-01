@@ -33,9 +33,16 @@ proměnlivé hodiny Mutteru. Pro srovnání lze zvolit původní plánovač
 Plocha využívá `org.uflinux.Compositor1` pro sledování a aktivaci oken,
 přehled, nastavení vstupu a napájení obrazovek. Změny monitorů používají
 Mutter DisplayConfig. Snímání a vzdálené relace využívají PipeWire.
-Vzdálený vstup poskytuje Mutter RemoteDesktop. Podporované místní relace mohou
-dočasně zvýšit váhu procesoru pro aktivní aplikaci pomocí cgroup v2.
-Ochrana grafické paměti při zobrazení na celou obrazovku závisí na jádře a ovladači.
+Vzdálený vstup poskytuje Mutter RemoteDesktop. V podporovaných místních relacích i v relacích RDP
+a Moonlight zařadí plocha přímo spouštěné aplikace do skupin cgroup v2 ještě
+před spuštěním. Volba **Prioritize the active app** zvýší po 150 ms váhu CPU
+aktivní aplikace ze 100 na 400. Pokud aplikace běží na celé obrazovce a jádro
+i ovladač to podporují, požádá kompozitor o měkkou ochranu 90 % grafické paměti.
+Hromadné indexování a automatická obnova katalogu obchodu mají nižší prioritu.
+
+Aktualizace ponechá již nainstalovaný Ananicy beze změny. Chcete-li jej
+odebrat ručně, spusťte `doas apk del uflinux-ananicy`, odhlaste se a znovu
+se přihlaste.
 
 ## Ověření změny
 

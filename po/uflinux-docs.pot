@@ -1030,6 +1030,9 @@ msgid ""
 "package manager."
 msgstr ""
 
+msgid " and sign out and back in."
+msgstr ""
+
 msgid " and the board's "
 msgstr ""
 
@@ -1987,11 +1990,10 @@ msgid ""
 " for window tracking, activation,\n"
 "overview, input preferences and display power. Monitor changes use Mutter\n"
 "DisplayConfig. Capture and remote sessions use PipeWire, with Mutter\n"
-"RemoteDesktop providing remote input. On eligible local logins, cgroup v2\n"
-"delegation allows the focused app to receive a temporary CPU weight "
-"increase.\n"
-"Fullscreen VRAM reclaim protection also depends on the kernel and graphics "
-"driver."
+"RemoteDesktop providing remote input. On supported local, RDP and Moonlight "
+"logins, the desktop uses cgroup v2\n"
+"to group directly launched apps before execution. After 150 ms of stable "
+"focus,\n"
 msgstr ""
 
 msgid " for x86_64 legacy BIOS or\n"
@@ -3434,6 +3436,13 @@ msgid " prompts"
 msgstr ""
 
 msgid " puts the radio switch next to the title. Choose "
+msgstr ""
+
+msgid ""
+" raises an app’s CPU weight from 100 to 400.\n"
+"Focused fullscreen apps also request soft protection for 90% of VRAM on\n"
+"supported kernels and drivers. Bulk indexing and unattended Store refreshes\n"
+"run at lower priority."
 msgstr ""
 
 msgid ""
@@ -14305,6 +14314,12 @@ msgid "Updating"
 msgstr ""
 
 msgid "Updating a pinned source"
+msgstr ""
+
+msgid ""
+"Upgrades leave an existing Ananicy installation alone. To remove it "
+"manually,\n"
+"run "
 msgstr ""
 
 msgid "URL and SHA-512 pinned in the source lock"

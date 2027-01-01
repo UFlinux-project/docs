@@ -5,9 +5,10 @@ description: Read and send mail with the Email application on UFLinux.
 
 import Screenshot from '../../../components/Screenshot.astro';
 
-UFLinux includes a mail client, shown in the launcher as **Email** (the application is
-**Hylki**). Open it from the Start menu to read and send mail from a plain, keyboard-friendly
-window.
+Select **Email client** during installation or first-boot setup to download
+Hylki. The Start menu will show **Email** and **Calendar**. You can also
+install Hylki later in [Store](./software.md) or run `doas apk add hylki`.
+Existing installations keep Hylki when upgrading.
 
 <Screenshot name="email" />
 
@@ -19,7 +20,6 @@ many accounts as you need.
 
 ## About this application
 
-Email is an upstream application that UFLinux packages and ships in the desktop set, so its
-features follow the upstream project rather than UFLinux. If you prefer a different client,
-[Software](./software.md) offers others, and the mail you set up here is standard IMAP/SMTP — it
-will work in any client you switch to.
+UFLinux packages Hylki from the upstream project. If you prefer a different
+mail client, [Store](./software.md) offers alternatives. You can use the
+same IMAP and SMTP settings in another client.

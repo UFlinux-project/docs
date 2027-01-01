@@ -34,9 +34,15 @@ or `immediate` to dispatch eligible frames early for comparison.
 The desktop talks to `org.uflinux.Compositor1` for window tracking, activation,
 overview, input preferences and display power. Monitor changes use Mutter
 DisplayConfig. Capture and remote sessions use PipeWire, with Mutter
-RemoteDesktop providing remote input. On eligible local logins, cgroup v2
-delegation allows the focused app to receive a temporary CPU weight increase.
-Fullscreen VRAM reclaim protection also depends on the kernel and graphics driver.
+RemoteDesktop providing remote input. On supported local, RDP and Moonlight logins, the desktop uses cgroup v2
+to group directly launched apps before execution. After 150 ms of stable focus,
+**Prioritize the active app** raises an app’s CPU weight from 100 to 400.
+Focused fullscreen apps also request soft protection for 90% of VRAM on
+supported kernels and drivers. Bulk indexing and unattended Store refreshes
+run at lower priority.
+
+Upgrades leave an existing Ananicy installation alone. To remove it manually,
+run `doas apk del uflinux-ananicy` and sign out and back in.
 
 ## Validate a change
 

@@ -6,9 +6,7 @@ description: Každá aplikace, kterou UFLinux obsahuje, k čemu slouží a jak p
 import Screenshot from '../../../../components/Screenshot.astro';
 
 UFLinux přichází s malou sadou aplikací, které pokrývají běžnou práci, a s nástroji
-UFLinux, které provozují samotné pracovní prostředí. Instalují se jako samostatné
-balíčky, takže odebrání jedné aplikace nikdy nestrhne pracovní prostředí a přidání
-další nic z toho, co už tam je, nenahradí.
+UFLinux, které provozují samotné pracovní prostředí. Další aplikace, včetně e-mailového klienta, si můžete vybrat při instalaci nebo přidat později.
 
 <Screenshot name="applications-start" />
 
@@ -24,7 +22,7 @@ závorkách je původní projekt, tedy to, jak program v repozitáři najdete.
 | **Webový prohlížeč** (Firefox ESR) | Web s uBlock Origin a filtrem kodeků |
 | **Terminál** (Ptyxis) | Příkazový řádek v pracovním prostředí; `Super` + `Enter` |
 | **Textový editor** (GNOME Text Editor) | Běžný text i zdrojové soubory |
-| **E-mail** (Hylki) | Pošta, vedle níž je i položka **Kalendář** s termíny |
+| **E-mail** (Hylki) | Volitelná sada **E-mailový klient** přidá také **Kalendář** |
 | **Kalkulačka** | Výpočty, jednotky a programátorský režim |
 | **Znaky** | Kopírování symbolů a emoji |
 | **Fonty** | Náhled a instalace písem |
@@ -84,10 +82,10 @@ Co dělá aktualizace, popisuje [Aktualizace a balíčky](../updating.md).
 
 ## Odebrání aplikace
 
-Aplikaci odeberete v **Store → Správa → Instalované**, nebo u balíčkového programu
-příkazem `doas apk del NÁZEV`. Pracovní prostředí není součástí výčtu aplikací:
-relace potřebuje `uflinux-desktop-meta`, a ten má výše uvedené programy jen jako
-doporučené.
+Volitelnou aplikaci odeberete v části **Obchod → Správa → Instalované** nebo
+příkazem `doas apk del NÁZEV`. Před potvrzením zkontrolujte seznam balíčků.
+Balíček `uflinux-desktop-base` vyžaduje některé předinstalované aplikace.
+Na starších instalacích patří Hylki mezi závislosti balíčku `uflinux-desktop-meta`.
 
 ## Názvy ve vašem jazyce
 
