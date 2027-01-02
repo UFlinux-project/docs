@@ -24,6 +24,136 @@ vyžadují příslušný hardware nebo spuštěnou službu.
 Na stránce [Jazyk a oblast](./language-and-region.md) lze změnit jazyk prostředí,
 regionální formáty a rozložení klávesnice.
 
+## AI a sémantické hledání
+
+Výchozí stav je AI vypnutá. Zapnete ji tak, že po instalaci otevřete
+**Nastavení → AI**, zapnete **Povolit AI** a pak zvolíte **Nastavit AI**. Dokud
+nastavení nedokončíte, kouzelná hůlka otevře Nastavení a služba AI zůstane zastavená.
+Vypnutí AI skryje tlačítka a zastaví proces na pozadí. Až AI znovu zapnete, uložené
+nastavení zůstane k dispozici.
+
+| Volba | Co zadat |
+| --- | --- |
+| Cloud | Zvolte poskytovatele chatu a model. Vyberte **Přihlásit se přes ChatGPT** pro využití oprávněného tarifu, nebo **OpenAI** pro klíč API. Ostatní poskytovatelé používají vlastní klíč nebo token. Hledání souborů je volitelné. |
+| Vzdálené | Zadejte základní URL API kompatibilní s OpenAI včetně `/v1`, chatovací model a multimodální embedding model. Základní URL embeddingu může na stejném hostiteli použít jiný port nebo cestu. Mimo rozhraní loopback používejte HTTPS. |
+| Místní | Počítejte s balíčkem UFlinux AI a stažením modelů o velikosti asi 4,4 GB. Nastavení oba modely před uložením vyzkouší. |
+
+Pro Cloud zvolte **Prozatím přeskočit**, pokud chcete používat jen chat. Pro hledání
+souborů použijte stejného poskytovatele, kde to jde, samostatný účet pro hledání,
+vlastní multimodální server, nebo místní Qwen3 VL. Stažení pro místní hledání Spark
+neobsahuje. Nastavení vyzkouší krátkou odpověď proudem a neškodný nástroj. Model,
+který umí odpovídat jen textem, může chatovat dál. V **Nastavení → AI** zvolte
+**Spravovat využití**, kde zkontrolujete využití tarifu ChatGPT.
+
+Místní provoz vyžaduje GPU, který backend Vulkan v llama.cpp podporuje, a alespoň
+4 GiB paměti přímo na zařízení. Integrovaná grafika potřebuje navíc 4 GiB dostupného
+rozpočtu na zařízení. Chat má na starosti Spark. Qwen3 VL a jeho projekce obrazu
+vytvářejí vektory z textu a obrázků. Přepínání úkolů chvíli trvá, protože najednou je
+načtený vždy jen jeden model.
+
+### Najít dokument nebo fotografii
+
+1. Otevřete **Nastavení → AI → Přidat složku** a vyberte místní složku.
+2. Zapněte **Text a dokumenty**, **Obrázky**, nebo obojí. Pro Cloud a Vzdálené
+   poskytovatel hledání dostane vybraný obsah a hledané dotazy. Poskytovatel chatu
+   dostane odpovídající názvy souborů a úryvky textu tehdy, když chat hledání
+   používá. Místní hledání s cloudovým chatem počítá index v zařízení a odpovídající
+   nálezy poskytovateli chatu sdílí.
+3. Ve vyhledávání na ploše nebo v Souborech zvolte kouzelnou hůlku. Zkuste třeba
+   frázi „recept na čokoládové sušenky“. Zvolením hůlky znovu se vrátíte k běžnému
+   hledání.
+
+Indexování spustí schválení obsahu, použití vyhledávání pomocí AI, nebo volba
+**Aktualizovat index**. Velké složce nechte čas na dokončení. Příští hledání změny
+zachytí. Skryté soubory, symbolické odkazy a několik citlivých typů souborů se
+přeskakují. Místní index ukládá cesty, metadata souborů a vektory. Složku odeberete
+volbou jejího tlačítka mínus.
+
+### Chat a oprávnění
+
+Chat otevřete volbou hůlky napravo od vyhledávacího pole na hlavním panelu. Na
+úzkém panelu hůlka sedí vedle tlačítka hledání. Když hledání otevřete, hůlka v
+editovatelném poli přepíná sémantické hledání souborů.
+
+Nový rozhovor začněte klávesovou zkratkou **Ctrl+N**. Stiskněte **Enter** pro
+odeslání a
+**Shift+Enter** pro nový řádek. Klávesovou zkratkou **Ctrl+F** prohledáte uložené
+názvy a zprávy v tomto zařízení. Zvolením výsledku se do daného chatu vrátíte. Na
+malých obrazovkách se v seznamech chatů pohybujte šipkou zpět. **F9** přepíná
+postranní panel.
+
+U dotazů na schválené dokumenty nebo fotografie umí asistent hledat podle významu.
+Zvolte **Hledat soubory** vedle **Nástroje**, čímž hledání spustíte před další
+zprávou. Rozbalením **Zdroje** otevřete odpovídající soubor nebo zobrazíte jeho
+složku. Odpovídající fotografie je výsledkem hledání; neznamená to, že si ji model
+prohlédl. Ostatní rozhovory zapojené nejsou.
+
+Chat formátuje odpovědi v Markdownu, jak přicházejí. Vaše zadání zůstávají doslovná.
+Tlačítkem nad blokem kódu zkopírujete jeho obsah. Číslované odkazy pod odpovědí ukážou
+webové adresy, dřív než je otevřete. Chat nestahuje obrázky z odpovědí automaticky.
+
+Nabídkou **Nástroje → Vizuální odpovědi** vyzkoušíte graf, informační list nebo rozbalovací
+průvodce. Zvolte příklad, který se zadá do pole zprávy, a před odesláním si ho upravte.
+Příklady začínají `/visual`, což použije jen tuto zprávu a vlastní znalosti modelu.
+Přeskočí předchozí zprávy a pro tuto odpověď vypne volání nástrojů. Vámi nastavený
+poskytovatel zprávu stejně dostane.
+
+Graf nebo informační list postavený na aktuálních hodnotách získáte dotazem bez předpony.
+Zkuste „Zkontroluj můj CPU, GPU a profil správy napájení a ukaž informační list“.
+
+Sloupcový graf slouží ke srovnání množství, spojnicový k hodnotám v časovém pořadí.
+Pod spojnicovým grafem rozbalením **Všechny hodnoty** přečtete každý bod. **Kopírovat
+data** přenese název a řádky jako text. Vizuální odpovědi ukazují, co asistent nahlásil
+v daný okamžik. Pro aktuální hodnoty se zeptejte znovu.
+
+Zeptejte se nebo požádejte o akci. Zkuste třeba „Najdi dokumentaci UFlinuxu ke
+klávesovým zkratkám“ nebo „Ukaž aktuální profil správy napájení“. Cílu každé
+navržené změny se podívejte, než zvolíte **Povolit jednou**. Systémové akce mohou
+žádat i vaše obvyklé ověření.
+
+V záhlaví chatu zvolte **Nástroje**, kde projdete dostupné ovládací prvky. Rozbalte
+kategorii a zvolte **Použít příklad**, čímž se dotaz zadá do pole zprávy. Před
+odesláním si ho můžete upravit. Zkuste „Nastav hlasitost reproduktoru na 40 procent“
+nebo „Který formát snímků obrazovky používám?“
+
+Úkoly můžete spojit do jedné zprávy. Zeptejte se třeba „Zkontroluj hlasitost
+reproduktoru, nastav ji na 37 %, pak přepni formát snímků obrazovky na PNG a ověř
+obě změny.“ Chat mezi kroky kontroluje výsledky. Rozbalením **Aktivita nástrojů**
+si projedete jednotlivé operace. Každá změna potřebuje vlastní **Povolit jednou**.
+
+**Ověřeno** znamená, že Nastavení po změně nahlásilo požadovanou hodnotu. **Nelze
+ověřit** znamená, že požadavek byl přijat, ale novou hodnotu se nepodařilo potvrdit.
+Agent v tom okamžiku skončí. Před dalším pokusem se podívejte do Nastavení. Chod také
+můžete ukončit volbou **Zastavit**. Zastavení nebo odepření pozdějšího kroku ponechá
+dřívější změny platit.
+
+Podívejte se na řádek aktivity nad odpovědí. **Nebyly použity žádné nástroje** znamená, že
+asistent žádný systémový nástroj nevolal. **Požadavek přijat** znamená, že ho nástroj
+přijal. Některé úlohy, například aktualizace balíčků, ještě mohou běžit. **Zamítnout**
+žádost ukončí. Pozdější změna potřebuje nové schválení.
+
+Pro Cloud a Vzdálené si prohlédněte zadání, než sdílíte informace o zařízení. Přístup
+k soubům se řídí vašimi nastaveními složek. Přihlašovací údaje, párovací kódy a
+některé pokročilé změny stále vyžadují příslušnou aplikaci.
+
+Vyzkoušet režim zobrazení můžete dotazem „Přepni mé rozlišení na 1920 × 1080 při
+60 Hz“. Agent zastaví u náhledu, aby si mohl zvolit monitor a režim. Zvolte
+**Změnit rozlišení…**, volbu zkontrolujte a pak zvolte **Náhled**. Uložte volbou
+**Ponechat nastavení** nebo se vraťte volbou **Vrátit změny**. Pokud patnáct vteřin
+nic neuděláte, Nastavení obnoví předchozí režim.
+
+Chcete-li sdílet stránku v prohlížeči, požádejte AI o přečtení panelu. Zvolte v
+prohlížeči běžný panel a potvrďte to. Sdílí se jen ta stránka. Přístup skončí s novým
+přechodem, zavřením panelu nebo chatu, nebo po pěti minutách. Soukromé panely zapojené
+nejsou. Text stránky může obsahovat osobní údaje.
+
+Nová nastavení ukládají dokončené rozhovory do zařízení. Dřívější odmítnutí zůstávají
+vypnutá. V novém chatu zvolte **Zapnout historii** a ukládání začne. V nabídce chatu ho
+přejmenujete nebo smažete. Vypnutím **Ukládat historii chatu do tohoto zařízení** můžete
+starší rozhovory nechat skryté nebo smazat. Přepnutí poskytovatele chatu, účtu nebo
+modelu uložené rozhovory smaže. Změna poskytovatele hledání zachová chaty a vynuluje
+oprávnění složek. Vypnutí AI ponechá stažené modely i místní data.
+
 ## Panely a příkazová řádka
 
 Každý panel je kompaktní plovoucí verzí své stránky, která se zobrazuje nad tlačítkem na
@@ -80,7 +210,7 @@ jsou serializovány, při selhání se vrací zpět a odstraňují pouze přesn�
 UFLinux. Směrovací tabulky se nikdy nevyprázdní. Aktuální trasy IPv4 a IPv6 jsou viditelné v
 UI.
 
-**Enterprise Wi-Fi** podporuje EAP-TLS, PEAP/MSCHAPv2 a TTLS/PAP. Dodejte platný CA,
+**Podniková Wi-Fi** podporuje EAP-TLS, PEAP/MSCHAPv2 a TTLS/PAP. Dodejte platný CA,
 očekávanou doménu serveru a odpovídající identitu/heslo nebo klientský certifikát a klíč.
 Ověřování probíhá v chráněném profilu iwd, zatímco ConnMan zůstává řadičem připojení. Profily
 a importované certifikáty jsou machine-wide a root-readable; tajemství jsou držena mimo
@@ -261,7 +391,7 @@ vykreslování. Volbou **Zapnuto** omezíte pohyb na každém vykreslování,
 **Vypnuto** použije vybrané efekty. Jednotlivé přepínače ovládají přechody
 oken, přepínání ploch, přehledu a vyskakovacích nabídek plochy.
 
-**Prioritize the active app** může při podporované konfiguraci zvýšit prioritu aktivní aplikace a chránit grafickou paměť aplikace na celou obrazovku. Viz [kompozitor](../developer/compositor.md).
+**Upřednostňovat aktivní aplikaci** může při podporované konfiguraci zvýšit prioritu aktivní aplikace a chránit grafickou paměť aplikace na celou obrazovku. Viz [kompozitor](../developer/compositor.md).
 
 Pomocí **Plocha → Klávesové zkratky** změníte vazby zkratek plochy. **Pravidla oken** hledají podle ID aplikace nebo třídy okna X11 a volitelně podle textu v titulku. První vyhovující pravidlo určuje konektor displeje, plochu v dynamickém režimu a způsob otevření nového okna.
 
@@ -364,12 +494,12 @@ objeví bez restartu.
 
 Viz [Příručka ke grafice](./graphics.md), která popisuje výběr GPU pro jednotlivé aplikace. V **Nastavení → Ukazovací zařízení** lze změnit rychlost, zrychlení, tlačítka a posouvání podle možností zařízení. Nastavení konkrétní myši má přednost před společným profilem myší.
 
-## NVIDIA Graphics
+## Grafika NVIDIA
 
 Aktuální instalátor pro x86_64 stáhne ovladač NVIDIA, pokud je připojen k
 internetu a všechny nalezené karty NVIDIA jsou generace Turing (GTX 16 nebo
 RTX 20) či novější. Po instalaci bez připojení můžete ovladač doplnit na
-stránce **NVIDIA Graphics**. U nepodporovaných karet se použije základní
+stránce **Grafika NVIDIA**. U nepodporovaných karet se použije základní
 grafická sada. Na stránce je seznam zjištěných karet a jejich stav podpory.
 
 Nastavení nainstaluje balíček, zkopíruje odpovídající jádro a initramfs na

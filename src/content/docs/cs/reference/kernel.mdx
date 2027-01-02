@@ -7,7 +7,7 @@ source: docs/building.md
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
 UFLinux používá vlastní varianty jádra pro ISO x86_64 a aarch64 a pro obrazy
-zařízení. ISO pro ppc64le používá `linux-lts` z Alpine.
+zařízení. ISO pro ppc64le používá kernel z Alpine, `linux-lts`.
 
 ## Odkud kernel pochází
 
@@ -29,14 +29,14 @@ Aktualizace jádra systém získává z `v3 https://repo.uflinux.org/apk/v3.25/u
 
 | Varianta | Architektura | Sestaveno ze | Používá ji |
 | --- | --- | --- | --- |
-| `x86_64` | x86_64 | nejnovější stabilní vydání kernel.org, stabilní obecná konfigurace Alpine | instalace z ISO, `pc-xfs` |
+| `x86_64` | x86_64 | stabilní Linux | instalace z ISO, `pc-xfs` |
+| `riscv64` | riscv64 | stabilní Linux | obecné ISO |
 | `nvidia` | x86_64 | totéž plus nejnovější open GPU kernel moduly NVIDIA jako třetí balíček | instalace x86_64 se zapnutým ovladačem NVIDIA |
 | `virt-x86_64` | x86_64 | týž zdroj, stabilní konfigurace VirtIO hosta od Alpine | obraz `vm` |
 | `aarch64` | aarch64 | nejnovější stabilní vydání kernel.org, stabilní obecná konfigurace Alpine | instalace z ISO na aarch64 |
 | `virt-aarch64` | aarch64 | týž zdroj, stabilní konfigurace VirtIO hosta od Alpine | obraz `vm` |
 | `dragon-q6a` | aarch64 | strom, na nějž odkazuje nejnovější stabilní vydání `linux-qcom` od Radxy pro Q6A | obraz `qcs6490` |
 | `rpi` | aarch64 | strom, na nějž odkazuje nejnovější stabilní vydání firmwaru Raspberry Pi, `bcm2711_defconfig`, jako jeden `kernel8.img` pro Pi 3, 4 a 5 | obraz `rpi` |
-| `riscv64` | riscv64 | stabilní Linux | obecné ISO |
 | `orangepi-rv2` | riscv64 | nejnovější vydání řady 7.4, včetně release candidate, protože sada záplat je psaná pro 7.4, plus konfigurace `rv2_defconfig` ve zdrojovém stromu, nesoucí `spacemit/k1-orangepi-rv2.dtb` | obraz `spacemit-k1` |
 
 Každá varianta navíc aplikuje záplatu řízení kongesce BBRv3, která je povinná a je zabudována
@@ -87,7 +87,7 @@ funguje, zůstává.
 
 Varianta `nvidia` přidává **třetí** balíček, `linux-uflinux-nvidia-nvidia-open-…`, který
 nese otevřené moduly jádra pro GPU. Instalace balíčku jádra ho za sebou netáhne: verze
-ovladače je samostatné rozhodnutí a to za vás udělá **Nastavení → NVIDIA Graphics**. Dvě
+ovladače je samostatné rozhodnutí a to za vás udělá **Nastavení → Grafika NVIDIA**. Dvě
 věci, které ovladač potřebuje, stojí za to znát, když počítač balíček má, ale žádný obraz:
 `nvidia-drm` chce jako volbu modulu předat `modeset=1` a firmware grafického čipu pochází z
 běžného balíčku firmwaru, ne z ovladače.
@@ -129,7 +129,7 @@ swap při nedostatku paměti (`vm.swappiness=130`) a omezuje frontu writeback
 `vm.dirty_bytes=64 MiB` — protože na stroji s velkou RAM výchozí procenta nechají nahromadit
 stovky megabajtů špinavých stránek a jedno spláchnutí pak zablokuje sezení desktopu na pevném
 disku. Nastavuje `net.core.default_qdisc=fq_codel` a povoluje MTU probing, a záměrně
-**nenastavuje** `net.ipv4.tcp_congestion_control`: kernel už má výchozí BBRv3 a přepisovat jej
+**nenastavuje** nastavení `net.ipv4.tcp_congestion_control`: kernel už má výchozí BBRv3 a přepisovat jej
 tady by tiše zahodilo to, co přináší.
 
 **`/usr/lib/modules-load.d/uflinux-fq-codel.conf`** zavádí `sch_fq_codel`, který kernel sestavuje

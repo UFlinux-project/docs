@@ -64,7 +64,11 @@ Add new pages to `sidebar.mjs`, then run `node scripts/localize.mjs --extract` t
 labels in the catalog. The Astro build generates complete translated pages from the
 catalogs and retains the authored Czech pages. The Czech prose of a page that mirrors its
 English source segment for segment is lifted from that page itself, so a Czech page worth
-pairing is worth writing to pair; `--import-czech` prints the pairs it could not read.
+pairing is worth writing to pair: the two files have to hold the same runs in the same
+order, with the same headings, bold words and links, and `--import-czech` prints the pages
+whose count or order drifted instead of pairing them, because pairing a drifted page would
+write a heading down as the translation of a sentence. `scripts/page-pairs.mjs` prints the
+same report on its own.
 
 A generated page carries whatever its catalog holds, paragraph by paragraph, and shows the
 English source for the rest. `generateDocs()` records which languages hold all of each page in

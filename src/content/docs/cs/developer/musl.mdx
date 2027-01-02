@@ -6,7 +6,7 @@ source: docs/building.md
 
 import UpstreamSource from '../../../../components/UpstreamSource.astro';
 
-UFLinux dodává vlastní build muslu jako origin `musl`. `aports/musl` obsahuje APKBUILD a
+UFLinux dodává vlastní build muslu jako origin `musl`. Recept `aports/musl` obsahuje APKBUILD a
 soubory, které jsou jen pro UFLinux; builder doplní nezměněné soubory z Alpine z připnutého
 archivu aports, takže recept neobsahuje zdvojené alpine záplaty.
 
@@ -27,8 +27,8 @@ pro rebuild bez sítě. Sdílená knihovna se navíc přepíše **BOLTem na x86_
 riscv64**.
 
 Aktuální dynamický zavaděč na x86_64 také vyhrazuje statické úložiště vláken
-pro dynamicky načítanou knihovnu NVIDIA OpenGL. Zapíná je parametr
-`LIBC_NVIDIA_BUILD` v receptu pro x86_64.
+pro dynamicky načítanou knihovnu NVIDIA OpenGL. Zapíná to parametr v receptu pro
+x86_64, `LIBC_NVIDIA_BUILD`.
 
 ## Nahrát BOLT profil a znovu ho přehrát
 

@@ -69,7 +69,15 @@ export function segments(text) {
 }
 
 // These guides use Starlight's English fallback in every other locale.
-const englishOnly = new Set(['devices/power8']);
+export const englishOnly = new Set(['devices/power8']);
+
+/**
+ * What kind of run each segment is, in one short string: a frontmatter value, a heading, or
+ * body text. Two pages that hold the same runs in the same order have the same shape, and a
+ * page whose shape drifted cannot be paired segment by segment: the run beside a Czech heading
+ * would be written down as the translation of an English sentence.
+ */
+export const shape = items => items.map(item => (item.yaml ? 'y' : item.heading ? 'h' : 't')).join('');
 const localeFolders = new Set(Object.keys(locales).map(routeLocale));
 const sources = files(root).filter(path => /\.mdx?$/.test(path)
   && !localeFolders.has(relative(root, path).split(sep)[0])).map(path => {
@@ -210,7 +218,9 @@ export function interfaceEntries() {
  * Czech for page prose, taken from the authored Czech page: a page written in two languages here
  * is paired segment by segment, because both files are written to be the same page. The pairing
  * needs the two to hold the same runs in the same order — the same headings, the same bold words,
- * the same links — which is what a translation of a page should hold anyway.
+ * the same links — which is what a translation of a page should hold anyway. A page whose count or
+ * shape drifted is reported instead of paired: positional pairing would otherwise fill the catalog
+ * with a heading for a sentence, silently overwriting wording that was right.
  * @returns {{ pairs: Map<string, string>, unpaired: string[] }}
  */
 export function czechPairing() {
@@ -222,6 +232,13 @@ export function czechPairing() {
     const czech = segments(readFileSync(twin, 'utf8'));
     if (czech.length !== items.length) {
       unpaired.push(`${sourceSlug(path)}: ${items.length} English segments, ${czech.length} Czech`);
+      continue;
+    }
+    if (shape(czech) !== shape(items)) {
+      // The two pages hold the same number of runs, so pairing them anyway would write a
+      // heading down as the translation of a sentence and a sentence down as a heading.
+      unpaired.push(`${sourceSlug(path)}: ${items.length} segments each, but the headings, bold`
+        + ' words and links come in a different order, so the runs cannot be paired');
       continue;
     }
     for (const [index, item] of items.entries()) {

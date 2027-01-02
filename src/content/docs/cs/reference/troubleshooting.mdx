@@ -56,9 +56,9 @@ síťový zásobník. Viz [Práce s terminálem](../desktop/terminal.md#kontrola
 
 | Co vidíte | Co to znamená |
 | --- | --- |
-| Store říká, že katalog ještě nebyl sestaven. | Zmáčkněte **Build the catalogue now**. První seznam se musí ze zapnutých zdrojů sestavit, než se dá prohledávat. |
+| Store říká, že katalog ještě nebyl sestaven. | Zmáčkněte **Vytvořit katalog**. První seznam se musí ze zapnutých zdrojů sestavit, než se dá prohledávat. |
 | Jeden zdroj neodpověděl. | Store dál ukazuje zbytek. Zkontrolujte spojení a pak **Zkontrolovat aktualizace**; zdroj vypnutý v **Správa → Repozitáře** bude chybět, dokud ho nezapnete. |
-| Aplikace v seznamu vůbec není. | Možná existuje jen jako Flatpak, nebo jako balíček, který Store skrývá, protože je to systémový nástroj. Zapněte v nabídce **Show Packages** a hledejte znovu. |
+| Aplikace v seznamu vůbec není. | Možná existuje jen jako Flatpak, nebo jako balíček, který Store skrývá, protože je to systémový nástroj. Zapněte v nabídce **Zobrazit balíčky** a hledejte znovu. |
 | Položka z FlatParku nemá popis ani obrázky. | Očekávejte to: FlatPark zveřejňuje méně metadat než Flathub. Viz [Aplikace Flatpak](../desktop/flatpak.md#dvě-věci-které-vypadají-jako-chyba-a-nejsou). |
 | `apk update` neumí přečíst index. | Správce balíčků je na formát repozitáře starý. Postupujte [příručkou migrace](https://github.com/UFlinux-project/uflinux/blob/main/docs/apkv3.md) a restartujte. |
 | Aktualizace se zastavila v půlce. | `doas apk update && doas apk upgrade` — správce balíčků naváže, kde skončil. |
